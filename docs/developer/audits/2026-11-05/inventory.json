@@ -1,0 +1,696 @@
+{
+  "base": "d8b03c7843ee1ce1f2f5b58e95d241c0bae1a4c9",
+  "framework_pair": "ui-c4d39d528148",
+  "ru_pages": 554,
+  "section_counts": {
+    "404.md": 1,
+    "components": 73,
+    "guide": 144,
+    "index.md": 1,
+    "pro": 22,
+    "smart": 76,
+    "utilities": 237
+  },
+  "pages_with_old_names": 86,
+  "rename_occurrences_in_pages": 790,
+  "example_files_with_old_names": 305,
+  "rename_occurrences_in_examples": 1032,
+  "missing_description_pages": [
+    "content/ru/index.md",
+    "content/ru/utilities/animation/index.md",
+    "content/ru/utilities/backdrop-filter/index.md",
+    "content/ru/utilities/border/index.md",
+    "content/ru/utilities/divider/index.md",
+    "content/ru/utilities/filters/index.md",
+    "content/ru/utilities/flex/index.md",
+    "content/ru/utilities/forms/index.md",
+    "content/ru/utilities/grid/index.md",
+    "content/ru/utilities/grid-and-flexbox-utilities/index.md",
+    "content/ru/utilities/indents/index.md",
+    "content/ru/utilities/interactivity/index.md",
+    "content/ru/utilities/layout/index.md",
+    "content/ru/utilities/layout-break/index.md",
+    "content/ru/utilities/links/index.md",
+    "content/ru/utilities/mask/index.md",
+    "content/ru/utilities/objects/index.md",
+    "content/ru/utilities/outline/index.md",
+    "content/ru/utilities/overscroll/index.md",
+    "content/ru/utilities/print/index.md",
+    "content/ru/utilities/shadows/index.md",
+    "content/ru/utilities/sizes/index.md",
+    "content/ru/utilities/svg/index.md",
+    "content/ru/utilities/tables/index.md",
+    "content/ru/utilities/text-formatting/index.md",
+    "content/ru/utilities/transform/index.md",
+    "content/ru/utilities/typography/index.md"
+  ],
+  "missing_example_directories": [],
+  "locked_smart_reference_mentions": [
+    {
+      "entity": "smart.accordion",
+      "tag": "sf-accordion",
+      "reference_mentions": [
+        "content/ru/smart/content/accordion.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.alert",
+      "tag": "sf-alert",
+      "reference_mentions": [
+        "content/ru/smart/feedback/alert.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.avatar",
+      "tag": "sf-avatar",
+      "reference_mentions": [
+        "content/ru/pro/chat/chat-message.md",
+        "content/ru/pro/chat/chat-window.md",
+        "content/ru/pro/chat/thread-list.md",
+        "content/ru/smart/content/avatar.md",
+        "content/ru/smart/content/avatars.md",
+        "content/ru/smart/feedback/progress-ring.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.avatars",
+      "tag": "sf-avatars",
+      "reference_mentions": [
+        "content/ru/smart/content/avatars.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.badge",
+      "tag": "sf-badge",
+      "reference_mentions": [
+        "content/ru/pro/chat/chat-message.md",
+        "content/ru/pro/chat/thread-list.md",
+        "content/ru/smart/editor/inline-editor.md",
+        "content/ru/smart/feedback/badges.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.breadcrumbs",
+      "tag": "sf-breadcrumbs",
+      "reference_mentions": [
+        "content/ru/smart/composite/page-header.md",
+        "content/ru/smart/navigation/breadcrumbs.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.button",
+      "tag": "sf-button",
+      "reference_mentions": [
+        "content/ru/pro/mail/mail-library.md",
+        "content/ru/smart/actions/button-group.md",
+        "content/ru/smart/actions/buttons.md",
+        "content/ru/smart/actions/icon-buttons.md",
+        "content/ru/smart/actions/segmented.md",
+        "content/ru/smart/composite/page-header.md",
+        "content/ru/smart/composite/search.md",
+        "content/ru/smart/content/accordion.md",
+        "content/ru/smart/editor/inline-editor.md",
+        "content/ru/smart/feedback/empty-state.md",
+        "content/ru/smart/feedback/spinner.md",
+        "content/ru/smart/feedback/tooltip.md",
+        "content/ru/smart/forms/textarea.md",
+        "content/ru/smart/navigation/context-menu.md",
+        "content/ru/smart/navigation/tabs.md",
+        "content/ru/smart/overlays/popover.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.button-group",
+      "tag": "sf-button-group",
+      "reference_mentions": [
+        "content/ru/pro/mail/mail-canvas.md",
+        "content/ru/smart/actions/button-group.md",
+        "content/ru/smart/actions/segmented.md",
+        "content/ru/smart/composite/site-header.md",
+        "content/ru/smart/navigation/tabs.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.checkbox",
+      "tag": "sf-checkbox",
+      "reference_mentions": [
+        "content/ru/smart/forms/checkbox.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.close",
+      "tag": "sf-close",
+      "reference_mentions": [
+        "content/ru/smart/actions/close.md",
+        "content/ru/smart/content/gallery.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.code-input",
+      "tag": "sf-code-input",
+      "reference_mentions": [
+        "content/ru/smart/forms/code-input.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.color",
+      "tag": "sf-color",
+      "reference_mentions": [
+        "content/ru/smart/forms/color.md",
+        "content/ru/smart/forms/theme-generator.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.composition-overlay",
+      "tag": "sf-composition-overlay",
+      "reference_mentions": [
+        "content/ru/pro/mail/mail-canvas.md",
+        "content/ru/smart/editor/composition-overlay.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.contents",
+      "tag": "sf-contents",
+      "reference_mentions": [
+        "content/ru/smart/navigation/contents.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.context-menu",
+      "tag": "sf-context-menu",
+      "reference_mentions": [
+        "content/ru/pro/chat/chat-interlocutor.md",
+        "content/ru/pro/mail/mail-letters.md",
+        "content/ru/smart/navigation/context-menu.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.copy-button",
+      "tag": "sf-copy-button",
+      "reference_mentions": [
+        "content/ru/smart/actions/copy-button.md",
+        "content/ru/smart/composite/page-header.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.country-code",
+      "tag": "sf-country-code",
+      "reference_mentions": [
+        "content/ru/smart/forms/country-code.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.datepicker",
+      "tag": "sf-datepicker",
+      "reference_mentions": [
+        "content/ru/pro/admin/property-view.md",
+        "content/ru/smart/forms/datepicker.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.download-file",
+      "tag": "sf-download-file",
+      "reference_mentions": [
+        "content/ru/pro/editor/content-editor.md",
+        "content/ru/smart/actions/download-file.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.drawer",
+      "tag": "sf-drawer",
+      "reference_mentions": [
+        "content/ru/smart/overlays/drawer.md",
+        "content/ru/smart/overlays/modal.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.dropdown",
+      "tag": "sf-dropdown",
+      "reference_mentions": [
+        "content/ru/pro/mail/mail-inspector.md",
+        "content/ru/smart/content/list-item.md",
+        "content/ru/smart/navigation/contents.md",
+        "content/ru/smart/navigation/dropdown.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.empty-state",
+      "tag": "sf-empty-state",
+      "reference_mentions": [
+        "content/ru/pro/admin/table.md",
+        "content/ru/smart/feedback/empty-state.md",
+        "content/ru/smart/navigation/contents.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.file-preview",
+      "tag": "sf-file-preview",
+      "reference_mentions": [
+        "content/ru/smart/content/file-preview.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.file-upload",
+      "tag": "sf-file-upload",
+      "reference_mentions": [
+        "content/ru/pro/admin/property-view.md",
+        "content/ru/smart/forms/file-upload.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.gallery",
+      "tag": "sf-gallery",
+      "reference_mentions": [
+        "content/ru/smart/content/gallery.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.help-mark",
+      "tag": "sf-help-mark",
+      "reference_mentions": [
+        "content/ru/pro/admin/property-view.md",
+        "content/ru/smart/feedback/help-mark.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.icon",
+      "tag": "sf-icon",
+      "reference_mentions": [
+        "content/ru/pro/chat/chat-message.md",
+        "content/ru/smart/content/icons.md",
+        "content/ru/smart/editor/inline-editor.md",
+        "content/ru/smart/navigation/tree-item.md",
+        "content/ru/smart/navigation/tree.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.icon-button",
+      "tag": "sf-icon-button",
+      "reference_mentions": [
+        "content/ru/smart/actions/close.md",
+        "content/ru/smart/actions/icon-buttons.md",
+        "content/ru/smart/composite/search.md",
+        "content/ru/smart/feedback/progress-ring.md",
+        "content/ru/smart/forms/slider.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.image-field",
+      "tag": "sf-image-field",
+      "reference_mentions": [
+        "content/ru/pro/mail/mail-inspector.md",
+        "content/ru/smart/forms/image-field.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.include",
+      "tag": "sf-include",
+      "reference_mentions": [
+        "content/ru/smart/content/include.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.inline-editor",
+      "tag": "sf-inline-editor",
+      "reference_mentions": [
+        "content/ru/pro/editor/content-editor.md",
+        "content/ru/smart/editor/inline-editor.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.input",
+      "tag": "sf-input",
+      "reference_mentions": [
+        "content/ru/pro/admin/property-view.md",
+        "content/ru/pro/mail/mail-inspector.md",
+        "content/ru/smart/content/accordion.md",
+        "content/ru/smart/forms/code-input.md",
+        "content/ru/smart/forms/datepicker.md",
+        "content/ru/smart/forms/inputs.md",
+        "content/ru/smart/forms/lookup.md",
+        "content/ru/smart/forms/textarea.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.list-item",
+      "tag": "sf-list-item",
+      "reference_mentions": [
+        "content/ru/smart/content/list-item.md",
+        "content/ru/smart/navigation/dropdown.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.lookup",
+      "tag": "sf-lookup",
+      "reference_mentions": [
+        "content/ru/pro/chat/chat-window.md",
+        "content/ru/smart/forms/lookup.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.menu",
+      "tag": "sf-menu",
+      "reference_mentions": [
+        "content/ru/smart/navigation/menu.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.modal",
+      "tag": "sf-modal",
+      "reference_mentions": [
+        "content/ru/smart/content/gallery.md",
+        "content/ru/smart/overlays/modal.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.page-header",
+      "tag": "sf-page-header",
+      "reference_mentions": [
+        "content/ru/smart/composite/page-header.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.pager",
+      "tag": "sf-pager",
+      "reference_mentions": [
+        "content/ru/smart/navigation/pager.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.pagination",
+      "tag": "sf-pagination",
+      "reference_mentions": [
+        "content/ru/pro/admin/table.md",
+        "content/ru/smart/navigation/pagination.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.popover",
+      "tag": "sf-popover",
+      "reference_mentions": [
+        "content/ru/pro/editor/content-editor.md",
+        "content/ru/smart/overlays/drawer.md",
+        "content/ru/smart/overlays/modal.md",
+        "content/ru/smart/overlays/popover.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.profile-picker",
+      "tag": "sf-profile-picker",
+      "reference_mentions": [
+        "content/ru/smart/composite/profile-picker.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.progress-bar",
+      "tag": "sf-progress-bar",
+      "reference_mentions": [
+        "content/ru/smart/feedback/progress-bar.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.progress-ring",
+      "tag": "sf-progress-ring",
+      "reference_mentions": [
+        "content/ru/smart/feedback/progress-ring.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.progress-scale",
+      "tag": "sf-progress-scale",
+      "reference_mentions": [
+        "content/ru/smart/feedback/progress-scale.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.quantity",
+      "tag": "sf-quantity",
+      "reference_mentions": [
+        "content/ru/smart/forms/quantity.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.radio",
+      "tag": "sf-radio",
+      "reference_mentions": [
+        "content/ru/smart/forms/radio.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.range-slider",
+      "tag": "sf-range-slider",
+      "reference_mentions": [
+        "content/ru/smart/forms/range-slider.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.reference-link",
+      "tag": "sf-reference-link",
+      "reference_mentions": [
+        "content/ru/smart/content/reference-link.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.resizer",
+      "tag": "sf-resizer",
+      "reference_mentions": [
+        "content/ru/pro/admin/admin-menu.md",
+        "content/ru/smart/overlays/resizer.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.rich-text",
+      "tag": "sf-rich-text",
+      "reference_mentions": [
+        "content/ru/smart/forms/rich-text.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.search",
+      "tag": "sf-search",
+      "reference_mentions": [
+        "content/ru/smart/composite/search.md",
+        "content/ru/smart/forms/lookup.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.site-header",
+      "tag": "sf-site-header",
+      "reference_mentions": [
+        "content/ru/smart/composite/site-header.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.skeleton",
+      "tag": "sf-skeleton",
+      "reference_mentions": [
+        "content/ru/smart/feedback/skeleton.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.slider",
+      "tag": "sf-slider",
+      "reference_mentions": [
+        "content/ru/smart/content/gallery.md",
+        "content/ru/smart/forms/slider.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.sortable",
+      "tag": "sf-sortable",
+      "reference_mentions": [
+        "content/ru/pro/admin/table.md",
+        "content/ru/pro/mail/mail-canvas.md",
+        "content/ru/pro/mail/mail-inspector.md",
+        "content/ru/pro/mail/mail-structure.md",
+        "content/ru/smart/content/list-item.md",
+        "content/ru/smart/editor/composition-overlay.md",
+        "content/ru/smart/editor/sortable.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.spinner",
+      "tag": "sf-spinner",
+      "reference_mentions": [
+        "content/ru/smart/feedback/spinner.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.steps",
+      "tag": "sf-steps",
+      "reference_mentions": [
+        "content/ru/smart/navigation/steps.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.switch",
+      "tag": "sf-switch",
+      "reference_mentions": [
+        "content/ru/pro/mail/mail-inspector.md",
+        "content/ru/smart/forms/switch.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.tabs",
+      "tag": "sf-tabs",
+      "reference_mentions": [
+        "content/ru/smart/navigation/tabs.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.tag",
+      "tag": "sf-tag",
+      "reference_mentions": [
+        "content/ru/smart/content/tags.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.textarea",
+      "tag": "sf-textarea",
+      "reference_mentions": [
+        "content/ru/pro/mail/mail-inspector.md",
+        "content/ru/smart/forms/rich-text.md",
+        "content/ru/smart/forms/textarea.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.theme-generator",
+      "tag": "sf-theme-generator",
+      "reference_mentions": [
+        "content/ru/smart/forms/theme-generator.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.toast",
+      "tag": "sf-toast",
+      "reference_mentions": [
+        "content/ru/smart/feedback/toast.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.tooltip",
+      "tag": "sf-tooltip",
+      "reference_mentions": [
+        "content/ru/smart/feedback/tooltip.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.tree",
+      "tag": "sf-tree",
+      "reference_mentions": [
+        "content/ru/smart/navigation/tree-item.md",
+        "content/ru/smart/navigation/tree.md"
+      ],
+      "status": "mentions_only"
+    },
+    {
+      "entity": "smart.tree-item",
+      "tag": "sf-tree-item",
+      "reference_mentions": [
+        "content/ru/smart/navigation/tree-item.md",
+        "content/ru/smart/navigation/tree.md"
+      ],
+      "status": "mentions_only"
+    }
+  ],
+  "decided_names_missing_from_locked_runtime": [
+    "sf-avatar-group",
+    "sf-button-close",
+    "sf-button-copy",
+    "sf-button-icon",
+    "sf-chart-bar",
+    "sf-chart-line",
+    "sf-chart-metric",
+    "sf-chart-parts",
+    "sf-chart-pie",
+    "sf-chart-sparkline",
+    "sf-chat-threads",
+    "sf-confirm-change",
+    "sf-editor-content",
+    "sf-editor-inline",
+    "sf-editor-overlay",
+    "sf-file-download",
+    "sf-header-page",
+    "sf-header-site",
+    "sf-input-code",
+    "sf-input-color",
+    "sf-input-country",
+    "sf-input-date",
+    "sf-input-image",
+    "sf-input-lookup",
+    "sf-input-quantity",
+    "sf-input-rich",
+    "sf-input-textarea",
+    "sf-menu-context",
+    "sf-slider-range",
+    "sf-view",
+    "sf-view-feed",
+    "sf-view-properties",
+    "sf-view-table"
+  ],
+  "note": "Exact token matches include code, prose, migration notes and historical examples. They are review candidates, not proven bugs. Runtime not tested."
+}
