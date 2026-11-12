@@ -12,12 +12,23 @@ const tabs = {
 const labels = ['Поля', 'Вид'];
 
 function show(index) {
+  // «Поля» shows any number of fields: one checkbox per row. «Вид» is one
+  // view of three: a radio group of one name, so only one is ever on. Each
+  // list is one Tab stop; the arrows walk its rows, and the mark stands at
+  // the row's end whatever the label's length.
   rows.replaceChildren(...tabs[index].map((text, position) => {
     const row = document.createElement('label');
     row.className = 'sf-context-menu-row';
-    row.innerHTML = '<span class="sf-context-menu-row-text"></span><sf-checkbox></sf-checkbox>';
-    row.querySelector('.sf-context-menu-row-text').textContent = text;
-    if (index === 1 ? position === 0 : position < 4) row.querySelector('sf-checkbox').setAttribute('checked', '');
+    const mark = document.createElement(index === 1 ? 'sf-radio' : 'sf-checkbox');
+    if (index === 1) {
+      mark.setAttribute('name', 'context-menu-panel-view');
+      mark.setAttribute('value', String(position));
+    }
+    if (index === 1 ? position === 0 : position < 4) mark.setAttribute('checked', '');
+    const label = document.createElement('span');
+    label.className = 'sf-context-menu-row-text';
+    label.textContent = text;
+    row.append(label, mark);
     return row;
   }));
   result.textContent = `Открыта вкладка «${labels[index]}».`;
