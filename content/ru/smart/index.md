@@ -47,7 +47,6 @@ description: "Смарт-компоненты по задачам интерфе
 - [Вкладки](/ru/smart/navigation/tabs/)
 - [Шаги](/ru/smart/navigation/steps/)
 - [Дерево](/ru/smart/navigation/tree/)
-- [Элемент дерева](/ru/smart/navigation/tree-item/)
 - [Выпадающий список](/ru/smart/navigation/dropdown/)
 - [Контекстное меню](/ru/smart/navigation/context-menu/)
 - [Настройки](/ru/smart/navigation/settings/)

@@ -41,7 +41,6 @@
         "dropdown",
         "context-menu",
         "tree",
-        "tree-item",
         "step"
       ]
     },
@@ -152,7 +151,6 @@
         "tabs",
         "steps",
         "tree",
-        "tree-item",
         "dropdown",
         "context-menu",
         "settings",

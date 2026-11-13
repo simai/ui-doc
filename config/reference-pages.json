@@ -384,18 +384,18 @@
         "sf-tabs"
       ]
     },
-    "components/navigation/tree-item.md": {
-      "kind": "component",
-      "component": "tree-item",
-      "blocks": [
-        "sf-tree-item"
-      ]
-    },
     "components/navigation/tree.md": {
       "kind": "component",
       "component": "tree",
       "blocks": [
         "sf-tree"
+      ],
+      "parts": [
+        {
+          "heading": "Узел дерева",
+          "component": "tree-item",
+          "block": "sf-tree-item"
+        }
       ]
     },
     "components/overlays-media/carousel.md": {
@@ -679,13 +679,15 @@
       "kind": "smart",
       "standard": 3
     },
-    "smart/navigation/tree-item.md": {
-      "kind": "smart",
-      "standard": 3
-    },
     "smart/navigation/tree.md": {
       "kind": "smart",
-      "standard": 3
+      "standard": 3,
+      "parts": [
+        {
+          "heading": "Узел дерева",
+          "tag": "sf-tree-item"
+        }
+      ]
     },
     "smart/overlays/drawer.md": {
       "kind": "smart",

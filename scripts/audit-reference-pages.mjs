@@ -105,8 +105,23 @@ for (const [page, entry] of Object.entries(settings.pages)) {
   if (beforeFirst.replace(/^# .*$/mu, '').trim().length === 0) add('introduction_missing');
 
   const headings = [...body.matchAll(/^## (.+)$/gmu)].map(([, title]) => title.trim());
+  // A tag that lives only inside this one (owner C127, 2026-11-13: the tree's
+  // node) is documented here in a section of its own, named in the entry's
+  // `parts`. It stands after «Пример» and before the reference sections.
+  const partHeadings = (entry.parts ?? []).map((part) => part.heading);
+  const REFERENCE = ['Классы', 'Переменные', 'Справочник', 'Справочник API', 'См. также'];
+  for (const heading of partHeadings) {
+    const at = headings.indexOf(heading);
+    if (at === -1) {
+      add('part_section_missing', {heading});
+      continue;
+    }
+    const example = headings.indexOf('Пример');
+    const reference = headings.findIndex((item) => REFERENCE.includes(item));
+    if (at < example || (reference !== -1 && at > reference)) add('part_section_misplaced', {heading});
+  }
   for (const heading of headings) {
-    if (!standard.order.includes(heading)) add('section_not_in_standard', {heading});
+    if (!standard.order.includes(heading) && !partHeadings.includes(heading)) add('section_not_in_standard', {heading});
   }
   const known = headings.filter((heading) => standard.order.includes(heading));
   const positions = known.map((heading) => standard.order.indexOf(heading));

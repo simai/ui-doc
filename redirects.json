@@ -436,7 +436,7 @@
     },
     {
       "from": "ru/components/reference/tree-item",
-      "to": "ru/components/navigation/tree-item"
+      "to": "ru/components/navigation/tree"
     },
     {
       "from": "ru/components/reference/verification",
@@ -520,7 +520,7 @@
     },
     {
       "from": "ru/components/tree-item",
-      "to": "ru/components/navigation/tree-item"
+      "to": "ru/components/navigation/tree"
     },
     {
       "from": "ru/components/verification",
@@ -956,7 +956,7 @@
     },
     {
       "from": "ru/framework-components/reference/tree-item",
-      "to": "ru/components/navigation/tree-item"
+      "to": "ru/components/navigation/tree"
     },
     {
       "from": "ru/framework-components/reference/verification",
@@ -1032,7 +1032,7 @@
     },
     {
       "from": "ru/framework-components/tree-item",
-      "to": "ru/components/navigation/tree-item"
+      "to": "ru/components/navigation/tree"
     },
     {
       "from": "ru/framework-components/verification",
@@ -2168,7 +2168,7 @@
     },
     {
       "from": "ru/smart-components/reference/tree-item",
-      "to": "ru/smart/navigation/tree-item"
+      "to": "ru/smart/navigation/tree"
     },
     {
       "from": "ru/smart-components/templates-and-assets",
@@ -3856,7 +3856,7 @@
     },
     {
       "from": "ru/smart-components/navigation/tree-item",
-      "to": "ru/smart/navigation/tree-item"
+      "to": "ru/smart/navigation/tree"
     },
     {
       "from": "ru/smart-components/navigation/tree",
@@ -3889,6 +3889,14 @@
     {
       "from": "ru/smart/forms/slider",
       "to": "ru/smart/content/slider"
+    },
+    {
+      "from": "ru/components/navigation/tree-item",
+      "to": "ru/components/navigation/tree"
+    },
+    {
+      "from": "ru/smart/navigation/tree-item",
+      "to": "ru/smart/navigation/tree"
     }
   ]
 }

@@ -586,17 +586,30 @@ const publicVariablesSection = (entry) => {
   ];
 };
 
-const componentVariablesSection = (component, blocks) => {
+const componentVariablesSection = (component, blocks, parts = []) => {
   // A component's public variables may sit on a part rather than on its block
   // (the modal's on .sf-modal-surface): the contract names the component.
-  const offered = publicContract.components.filter((item) => blocks.includes(item.selector.replace(/^\./u, '')) || item.component === component);
+  // A tag that lives only inside this one (owner C127: the tree's node) has
+  // no page of its own; its variables join the parent's (`parts` in the entry).
+  const owners = new Set([component, ...parts.map((part) => part.component)]);
+  const partOf = (item) => parts.find((part) => part.component === item.component && item.component !== component);
+  const offered = publicContract.components
+    .filter((item) => blocks.includes(item.selector.replace(/^\./u, '')) || owners.has(item.component))
+    .sort((a, b) => Number(Boolean(partOf(a))) - Number(Boolean(partOf(b))));
   const publicNames = new Set(offered.flatMap((item) => item.variables.map((variable) => variable.name)));
-  const variables = blocks.flatMap((item) => componentVariables(component, item)).filter(({name}) => !publicNames.has(name));
+  const variables = [
+    ...blocks.flatMap((item) => componentVariables(component, item)),
+    ...parts.flatMap((part) => componentVariables(part.component, part.block)),
+  ].filter(({name}) => !publicNames.has(name));
   if (offered.length) {
     return [
       '### Настройка',
       '',
-      ...offered.flatMap((item, index) => [...(index ? [''] : []), ...publicVariablesSection(item)]),
+      ...offered.flatMap((item, index) => [
+        ...(index ? [''] : []),
+        ...(partOf(item) ? [`#### ${partOf(item).heading}`, ''] : []),
+        ...publicVariablesSection(item),
+      ]),
       ...(variables.length ? [
         '',
         '### Устройство',
@@ -685,7 +698,7 @@ for (const [page, entry] of Object.entries(settings.pages)) {
       ? componentClasses(entry.component, blocks[0])
       : blocks.flatMap((block, index) => [...(index ? [''] : []), `**${code(block)}**`, '', ...componentClasses(entry.component, block)]);
     next = setSection(next, 'component', 'Классы', [...classes, '', SOURCE_NOTE]);
-    next = setSection(next, 'component', 'Переменные', componentVariablesSection(entry.component, blocks));
+    next = setSection(next, 'component', 'Переменные', componentVariablesSection(entry.component, blocks, entry.parts ?? []));
   }
   if (entry.kind === 'component') {
     next = withBadges(next, (entry.blocks ?? [entry.block])[0], passportVersion(entry.component));

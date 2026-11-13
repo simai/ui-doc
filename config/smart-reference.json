@@ -33,7 +33,8 @@
     "editor": "pro/editor/editor.md",
     "alert-bar": "smart/feedback/alert-bar.md",
     "list": "smart/content/list.md",
-    "list-feed": "smart/content/list-feed.md"
+    "list-feed": "smart/content/list-feed.md",
+    "tree-item": "smart/navigation/tree.md"
   },
   "skip": {
     "wizard": "New in ui-b58b5dec35e4 (sf-wizard); the site has no page for it yet. The page is a separate docs task; remove this entry when it lands.",
