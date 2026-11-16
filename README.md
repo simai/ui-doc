@@ -52,9 +52,12 @@ node scripts/audit-utility-executable-examples.mjs /absolute/path/to/exact-core 
 `scripts/build-documentation.php` runs the build with every step in order.
 Code blocks are coloured at build time with Shiki (`page_transforms` in
 `docara.json` runs `scripts/highlight-code.mjs` before Docara measures the
-pages): GitHub's light and dark themes,
-the grammars VS Code uses; the Framework's Highlight component
-skips a block coloured that way. Shiki is the one npm dependency
+pages): the grammars VS Code uses split the code into tokens, and each token
+takes a class naming its role in the Framework's highlight palette
+(`--sf-highlight-*`, owner decision C186), so light and dark come from the
+Framework and a block holds no colour of its own. The page links the
+Highlight sheet of its pinned pair for the first paint; the Framework's
+Highlight component skips a block coloured that way. Shiki is the one npm dependency
 (`package.json`, exact version).
 
 The site is pinned to one Framework release (release lock v2, `ui-<12>`:
