@@ -37,6 +37,7 @@
         "breadcrumbs",
         "menu",
         "pagination",
+        "outline",
         "tabs",
         "tab",
         "context-menu",
@@ -49,6 +50,7 @@
       "items": [
         "alerts",
         "toast",
+        "tooltip",
         "badges",
         "dot",
         "progress-bar",
@@ -83,7 +85,6 @@
       "title": "Слои и медиаконтент",
       "items": [
         "modal",
-        "tooltip",
         "carousel",
         "slider"
       ]
@@ -93,7 +94,6 @@
       "items": [
         "scrollbar",
         "hide-show",
-        "outline",
         "theme",
         "swiper"
       ]

@@ -160,7 +160,7 @@
     },
     {
       "from": "ru/components/outline",
-      "to": "ru/components/tools/outline"
+      "to": "ru/components/navigation/outline"
     },
     {
       "from": "ru/components/pagination",
@@ -332,7 +332,7 @@
     },
     {
       "from": "ru/components/reference/outline",
-      "to": "ru/components/tools/outline"
+      "to": "ru/components/navigation/outline"
     },
     {
       "from": "ru/components/reference/pagination",
@@ -428,7 +428,7 @@
     },
     {
       "from": "ru/components/reference/tooltip",
-      "to": "ru/components/overlays-media/tooltip"
+      "to": "ru/components/feedback/tooltip"
     },
     {
       "from": "ru/components/reference/tree",
@@ -512,7 +512,7 @@
     },
     {
       "from": "ru/components/tooltip",
-      "to": "ru/components/overlays-media/tooltip"
+      "to": "ru/components/feedback/tooltip"
     },
     {
       "from": "ru/components/tree",
@@ -680,7 +680,7 @@
     },
     {
       "from": "ru/framework-components/outline",
-      "to": "ru/components/tools/outline"
+      "to": "ru/components/navigation/outline"
     },
     {
       "from": "ru/framework-components/pagination",
@@ -852,7 +852,7 @@
     },
     {
       "from": "ru/framework-components/reference/outline",
-      "to": "ru/components/tools/outline"
+      "to": "ru/components/navigation/outline"
     },
     {
       "from": "ru/framework-components/reference/pagination",
@@ -948,7 +948,7 @@
     },
     {
       "from": "ru/framework-components/reference/tooltip",
-      "to": "ru/components/overlays-media/tooltip"
+      "to": "ru/components/feedback/tooltip"
     },
     {
       "from": "ru/framework-components/reference/tree",
@@ -1024,7 +1024,7 @@
     },
     {
       "from": "ru/framework-components/tooltip",
-      "to": "ru/components/overlays-media/tooltip"
+      "to": "ru/components/feedback/tooltip"
     },
     {
       "from": "ru/framework-components/tree",
@@ -4961,6 +4961,14 @@
     {
       "from": "ru/components/navigation/dropdown",
       "to": "ru/components/forms/dropdown"
+    },
+    {
+      "from": "ru/components/tools/outline",
+      "to": "ru/components/navigation/outline"
+    },
+    {
+      "from": "ru/components/overlays-media/tooltip",
+      "to": "ru/components/feedback/tooltip"
     }
   ]
 }

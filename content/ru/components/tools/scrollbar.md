@@ -96,4 +96,4 @@ profile: reference
 
 ## См. также
 
-- [Оглавление](/ru/components/tools/outline/)
+- [Оглавление](/ru/components/navigation/outline/)

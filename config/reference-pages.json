@@ -413,7 +413,7 @@
         "swiper"
       ]
     },
-    "components/overlays-media/tooltip.md": {
+    "components/feedback/tooltip.md": {
       "kind": "component",
       "component": "tooltip",
       "blocks": [
@@ -426,7 +426,7 @@
       "css": false,
       "badge": "sf-hide-show"
     },
-    "components/tools/outline.md": {
+    "components/navigation/outline.md": {
       "kind": "component",
       "component": "outline",
       "blocks": [

@@ -137,4 +137,4 @@ kbd {
 
 ## См. также
 
-- [Подсказки](/ru/components/overlays-media/tooltip/)
+- [Подсказки](/ru/components/feedback/tooltip/)

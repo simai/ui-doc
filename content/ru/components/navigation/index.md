@@ -1,6 +1,6 @@
 ---
 title: "Навигация и процесс"
-description: "Навигация на классах: что взять для ссылки, пути, меню, страниц, вкладок, дерева и шагов процесса."
+description: "Навигация на классах: что взять для ссылки, пути, меню, оглавления, страниц, вкладок, дерева и шагов процесса."
 profile: reference
 ---
 
@@ -14,6 +14,7 @@ profile: reference
 | Путь от корня сайта до текущей страницы | [Хлебные крошки](/ru/components/navigation/breadcrumbs/) |
 | Разделы сайта или приложения | [Меню](/ru/components/navigation/menu/) |
 | Части длинного списка | [Пагинация](/ru/components/navigation/pagination/) |
+| Заголовки длинной страницы | [Оглавление](/ru/components/navigation/outline/) |
 | Соседние разделы одного экрана | [Вкладки](/ru/components/navigation/tabs/) |
 | Действия над выбранным объектом | [Контекстное меню](/ru/components/navigation/context-menu/) |
 | Вложенная иерархия | [Дерево](/ru/components/navigation/tree/) |
@@ -25,6 +26,7 @@ profile: reference
 - **[Хлебные крошки](/ru/components/navigation/breadcrumbs/)** — путь пользователя в иерархии сайта или приложения.
 - **[Меню](/ru/components/navigation/menu/)** — список навигационных ссылок и действий.
 - **[Пагинация](/ru/components/navigation/pagination/)** — переход между частями длинного списка.
+- **[Оглавление](/ru/components/navigation/outline/)** — навигация по заголовкам текущей длинной страницы.
 - **[Вкладки](/ru/components/navigation/tabs/)** — переключение между связанными разделами содержимого.
 - **[Вкладка (совместимость)](/ru/components/navigation/tab/)** — прежняя разметка вкладок на списке пунктов; в новом интерфейсе берите вкладки.
 - **[Контекстное меню](/ru/components/navigation/context-menu/)** — действия, связанные с выбранным объектом или областью.

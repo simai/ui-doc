@@ -620,6 +620,29 @@
       ]
     },
     {
+      "place": "content/ru/components/feedback/tooltip.md",
+      "units": [
+        {
+          "id": "component.tooltip",
+          "version": "1.0.0",
+          "content_sha256": "70d7bdba83ae3bdb8c7f34164250fe0bcebbcb2452fc719b3a0da666976c7c81",
+          "source": "simai/ui-source"
+        },
+        {
+          "id": "smart.icon-button",
+          "version": "1.2.1",
+          "content_sha256": "fe26ebb961ddef0418910401bc490daeddea594e64d2f450fea552b1ebc7ef5f",
+          "source": "simai/ui-source"
+        },
+        {
+          "id": "smart.tooltip",
+          "version": "1.1.3",
+          "content_sha256": "dd01d1ba5427a1ad93afc6655d5f20066072acf13acb3d5a5301ba892a6817ec",
+          "source": "simai/ui-source"
+        }
+      ]
+    },
+    {
       "place": "content/ru/components/forms/checkbox.md",
       "units": [
         {
@@ -980,6 +1003,17 @@
       ]
     },
     {
+      "place": "content/ru/components/navigation/outline.md",
+      "units": [
+        {
+          "id": "component.outline",
+          "version": "1.0.0",
+          "content_sha256": "dab28d214c03be4b6ee4e8d3dbe6a2a43385603703ba9347bc37faa1b64394cb",
+          "source": "simai/ui-source"
+        }
+      ]
+    },
+    {
       "place": "content/ru/components/navigation/pagination.md",
       "units": [
         {
@@ -1170,40 +1204,6 @@
           "id": "component.swiper",
           "version": "1.0.0",
           "content_sha256": "155d8a5313caa74fdf1c0255e1ab18a546af11e38729cda0f2171fdb29b39875",
-          "source": "simai/ui-source"
-        }
-      ]
-    },
-    {
-      "place": "content/ru/components/overlays-media/tooltip.md",
-      "units": [
-        {
-          "id": "component.tooltip",
-          "version": "1.0.0",
-          "content_sha256": "70d7bdba83ae3bdb8c7f34164250fe0bcebbcb2452fc719b3a0da666976c7c81",
-          "source": "simai/ui-source"
-        },
-        {
-          "id": "smart.icon-button",
-          "version": "1.2.1",
-          "content_sha256": "fe26ebb961ddef0418910401bc490daeddea594e64d2f450fea552b1ebc7ef5f",
-          "source": "simai/ui-source"
-        },
-        {
-          "id": "smart.tooltip",
-          "version": "1.1.3",
-          "content_sha256": "dd01d1ba5427a1ad93afc6655d5f20066072acf13acb3d5a5301ba892a6817ec",
-          "source": "simai/ui-source"
-        }
-      ]
-    },
-    {
-      "place": "content/ru/components/tools/outline.md",
-      "units": [
-        {
-          "id": "component.outline",
-          "version": "1.0.0",
-          "content_sha256": "dab28d214c03be4b6ee4e8d3dbe6a2a43385603703ba9347bc37faa1b64394cb",
           "source": "simai/ui-source"
         }
       ]
