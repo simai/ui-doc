@@ -8,7 +8,7 @@ profile: reference
 
 :badge[sf-carousel]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
 
-`sf-carousel` — прежнее имя [слайдера контента](/ru/components/overlays-media/slider/).
+`sf-carousel` — прежнее имя [слайдера контента](/ru/components/content/slider/).
 Во Framework теперь один слайдер: `sf-slider`. Карусель работает до
 2027-01-01, а при первом подключении один раз записывается в
 `SF.deprecations`. Для новой разметки берите слайдер.
@@ -33,7 +33,7 @@ profile: reference
 
 Доступность карусели — та же, что у слайдера: область с именем, слайды с
 номером «2 из 5», одна остановка клавиши Tab у точек и кнопка паузы у
-автопрокрутки. Подробнее — на странице [слайдера](/ru/components/overlays-media/slider/#доступность).
+автопрокрутки. Подробнее — на странице [слайдера](/ru/components/content/slider/#доступность).
 
 ## Классы
 
@@ -62,5 +62,5 @@ profile: reference
 
 ## См. также
 
-- [движок перелистывания](/ru/components/tools/swiper/)
-- [Слайдер контента](/ru/components/overlays-media/slider/)
+- [движок перелистывания](/ru/components/content/swiper/)
+- [Слайдер контента](/ru/components/content/slider/)

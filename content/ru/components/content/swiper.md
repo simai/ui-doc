@@ -9,7 +9,7 @@ profile: reference
 Движок перелистывания Framework (Swiper) сдвигает ряд слайдов по кнопкам,
 клавишам и вызовам из скрипта. Движок не оформляет слайды и не выбирает
 поведение за проект. Для готовых переключателей, пагинации и автопрокрутки
-берите [карусель](/ru/components/overlays-media/carousel/).
+берите [карусель](/ru/components/content/carousel/).
 
 ## Пример
 
@@ -116,5 +116,5 @@ swiper.on('slideChange', (instance) => console.log(instance.activeIndex));
 
 ## См. также
 
-- [Карусель](/ru/components/overlays-media/carousel/)
-- [Слайдер контента](/ru/components/overlays-media/slider/)
+- [Карусель](/ru/components/content/carousel/)
+- [Слайдер контента](/ru/components/content/slider/)

@@ -102,7 +102,7 @@ const cases = [
   },
   {
     name: 'modal',
-    page: 'content/ru/components/overlays-media/modal.md',
+    page: 'content/ru/components/overlays/modal.md',
     examples: ['overview', 'positions', 'smart-overview', 'smart-positions', 'smart-overlay', 'smart-minimized', 'smart-local-content', 'smart-inline'],
     selector: '.sf-modal',
     sourceJs: 'src/component/modal/js/_modal.js',

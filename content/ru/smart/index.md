@@ -49,7 +49,6 @@ description: "Смарт-компоненты по задачам интерфе
 - [Шаги](/ru/smart/navigation/steps/)
 - [Дерево](/ru/smart/navigation/tree/)
 - [Контекстное меню](/ru/smart/navigation/context-menu/)
-- [Настройки](/ru/smart/navigation/settings/)
 - [Выбор языка](/ru/smart/navigation/language/)
 
 ## Уведомления и состояния
@@ -77,6 +76,7 @@ description: "Смарт-компоненты по задачам интерфе
 - [Теги](/ru/smart/content/tags/)
 - [Строка списка](/ru/smart/content/list-item/)
 - [Список](/ru/smart/content/list/)
+- [Перетаскивание](/ru/smart/content/sortable/)
 - [Лента](/ru/smart/content/list-feed/)
 - [Аккордеон](/ru/smart/content/accordion/)
 - [Плитка показателя](/ru/smart/content/tile-metric/) — Одно важное число на панели: значение, изменение за период, предел со шкалой и состояние.
@@ -100,7 +100,6 @@ description: "Смарт-компоненты по задачам интерфе
 ## Редактор страниц
 
 - [Оверлей редактора](/ru/smart/editor/composition-overlay/)
-- [Перетаскивание](/ru/smart/editor/sortable/)
 - [Inline-редактор](/ru/smart/editor/inline-editor/)
 
 ## Составные компоненты
@@ -109,4 +108,5 @@ description: "Смарт-компоненты по задачам интерфе
 - [Шапка сайта](/ru/smart/composite/site-header/)
 - [Поиск по сайту](/ru/smart/composite/search/)
 - [Выбор профиля](/ru/smart/composite/profile-picker/)
+- [Настройки](/ru/smart/composite/settings/)
 

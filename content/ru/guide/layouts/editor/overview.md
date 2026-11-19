@@ -28,7 +28,7 @@ HTML**. Страница описана Document. Редактор показы�
 
 Редактор собирается из смарт-компонентов: оверлея холста
 `<sf-editor-overlay>` ([справочник](/ru/smart/editor/composition-overlay/)), перетаскивания `<sf-sortable>`
-([справочник](/ru/smart/editor/sortable/)), редактора текста `<sf-editor-inline>` ([справочник](/ru/smart/editor/inline-editor/)) и закреплённых
+([справочник](/ru/smart/content/sortable/)), редактора текста `<sf-editor-inline>` ([справочник](/ru/smart/editor/inline-editor/)) и закреплённых
 панелей `<sf-drawer docked>` ([справочник](/ru/smart/overlays/drawer/)). Их код
 загружается только на странице редактора, поэтому обычные страницы сайта не
 получают лишний JavaScript, а опубликованный HTML одинаков с открытым и

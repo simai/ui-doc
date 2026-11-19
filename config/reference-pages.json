@@ -284,7 +284,7 @@
         "sf-range-slider"
       ]
     },
-    "components/overlays-media/slider.md": {
+    "components/content/slider.md": {
       "kind": "component",
       "component": "slider",
       "blocks": [
@@ -392,21 +392,21 @@
         "sf-tree-item"
       ]
     },
-    "components/overlays-media/carousel.md": {
+    "components/content/carousel.md": {
       "kind": "component",
       "component": "carousel",
       "blocks": [
         "sf-carousel"
       ]
     },
-    "components/overlays-media/modal.md": {
+    "components/overlays/modal.md": {
       "kind": "component",
       "component": "modal",
       "blocks": [
         "sf-modal"
       ]
     },
-    "components/tools/swiper.md": {
+    "components/content/swiper.md": {
       "kind": "component",
       "component": "swiper",
       "blocks": [
@@ -420,7 +420,7 @@
         "sf-tooltip"
       ]
     },
-    "components/tools/hide-show.md": {
+    "components/content/hide-show.md": {
       "kind": "component",
       "component": "hideShow",
       "css": false,
@@ -433,14 +433,14 @@
         "sf-outline"
       ]
     },
-    "components/tools/scrollbar.md": {
+    "components/content/scrollbar.md": {
       "kind": "component",
       "component": "scrollbar",
       "blocks": [
         "sf-scrollbar"
       ]
     },
-    "components/tools/theme.md": {
+    "components/actions/theme.md": {
       "kind": "component",
       "component": "theme",
       "css": false,
@@ -523,7 +523,7 @@
       "kind": "smart",
       "standard": 3
     },
-    "smart/editor/sortable.md": {
+    "smart/content/sortable.md": {
       "kind": "smart",
       "standard": 3
     },
@@ -2067,7 +2067,7 @@
       "kind": "smart",
       "standard": 3
     },
-    "smart/navigation/settings.md": {
+    "smart/composite/settings.md": {
       "kind": "smart",
       "standard": 3
     },

@@ -36,7 +36,7 @@
     },
     {
       "from": "ru/components/carousel",
-      "to": "ru/components/overlays-media/carousel"
+      "to": "ru/components/content/carousel"
     },
     {
       "from": "ru/components/catalog",
@@ -116,7 +116,7 @@
     },
     {
       "from": "ru/components/hide-show",
-      "to": "ru/components/tools/hide-show"
+      "to": "ru/components/content/hide-show"
     },
     {
       "from": "ru/components/highlight",
@@ -152,7 +152,7 @@
     },
     {
       "from": "ru/components/modal",
-      "to": "ru/components/overlays-media/modal"
+      "to": "ru/components/overlays/modal"
     },
     {
       "from": "ru/components/monaco",
@@ -232,7 +232,7 @@
     },
     {
       "from": "ru/components/reference/carousel",
-      "to": "ru/components/overlays-media/carousel"
+      "to": "ru/components/content/carousel"
     },
     {
       "from": "ru/components/reference/checkbox",
@@ -296,7 +296,7 @@
     },
     {
       "from": "ru/components/reference/hide-show",
-      "to": "ru/components/tools/hide-show"
+      "to": "ru/components/content/hide-show"
     },
     {
       "from": "ru/components/reference/highlight",
@@ -324,7 +324,7 @@
     },
     {
       "from": "ru/components/reference/modal",
-      "to": "ru/components/overlays-media/modal"
+      "to": "ru/components/overlays/modal"
     },
     {
       "from": "ru/components/reference/monaco",
@@ -368,7 +368,7 @@
     },
     {
       "from": "ru/components/reference/scrollbar",
-      "to": "ru/components/tools/scrollbar"
+      "to": "ru/components/content/scrollbar"
     },
     {
       "from": "ru/components/reference/skeleton",
@@ -376,7 +376,7 @@
     },
     {
       "from": "ru/components/reference/slider",
-      "to": "ru/components/overlays-media/slider"
+      "to": "ru/components/content/slider"
     },
     {
       "from": "ru/components/reference/spinner",
@@ -388,7 +388,7 @@
     },
     {
       "from": "ru/components/reference/swiper",
-      "to": "ru/components/tools/swiper"
+      "to": "ru/components/content/swiper"
     },
     {
       "from": "ru/components/reference/switch",
@@ -412,7 +412,7 @@
     },
     {
       "from": "ru/components/reference/theme",
-      "to": "ru/components/tools/theme"
+      "to": "ru/components/actions/theme"
     },
     {
       "from": "ru/components/reference/theme-builder",
@@ -444,7 +444,7 @@
     },
     {
       "from": "ru/components/scrollbar",
-      "to": "ru/components/tools/scrollbar"
+      "to": "ru/components/content/scrollbar"
     },
     {
       "from": "ru/components/skeleton",
@@ -452,7 +452,7 @@
     },
     {
       "from": "ru/components/slider",
-      "to": "ru/components/overlays-media/slider"
+      "to": "ru/components/content/slider"
     },
     {
       "from": "ru/components/spinner",
@@ -464,7 +464,7 @@
     },
     {
       "from": "ru/components/swiper",
-      "to": "ru/components/tools/swiper"
+      "to": "ru/components/content/swiper"
     },
     {
       "from": "ru/components/switch",
@@ -488,7 +488,7 @@
     },
     {
       "from": "ru/components/theme",
-      "to": "ru/components/tools/theme"
+      "to": "ru/components/actions/theme"
     },
     {
       "from": "ru/components/theme-builder",
@@ -564,7 +564,7 @@
     },
     {
       "from": "ru/framework-components/carousel",
-      "to": "ru/components/overlays-media/carousel"
+      "to": "ru/components/content/carousel"
     },
     {
       "from": "ru/framework-components/catalog",
@@ -640,7 +640,7 @@
     },
     {
       "from": "ru/framework-components/hide-show",
-      "to": "ru/components/tools/hide-show"
+      "to": "ru/components/content/hide-show"
     },
     {
       "from": "ru/framework-components/highlight",
@@ -672,7 +672,7 @@
     },
     {
       "from": "ru/framework-components/modal",
-      "to": "ru/components/overlays-media/modal"
+      "to": "ru/components/overlays/modal"
     },
     {
       "from": "ru/framework-components/monaco",
@@ -752,7 +752,7 @@
     },
     {
       "from": "ru/framework-components/reference/carousel",
-      "to": "ru/components/overlays-media/carousel"
+      "to": "ru/components/content/carousel"
     },
     {
       "from": "ru/framework-components/reference/checkbox",
@@ -816,7 +816,7 @@
     },
     {
       "from": "ru/framework-components/reference/hide-show",
-      "to": "ru/components/tools/hide-show"
+      "to": "ru/components/content/hide-show"
     },
     {
       "from": "ru/framework-components/reference/highlight",
@@ -844,7 +844,7 @@
     },
     {
       "from": "ru/framework-components/reference/modal",
-      "to": "ru/components/overlays-media/modal"
+      "to": "ru/components/overlays/modal"
     },
     {
       "from": "ru/framework-components/reference/monaco",
@@ -888,7 +888,7 @@
     },
     {
       "from": "ru/framework-components/reference/scrollbar",
-      "to": "ru/components/tools/scrollbar"
+      "to": "ru/components/content/scrollbar"
     },
     {
       "from": "ru/framework-components/reference/skeleton",
@@ -896,7 +896,7 @@
     },
     {
       "from": "ru/framework-components/reference/slider",
-      "to": "ru/components/overlays-media/slider"
+      "to": "ru/components/content/slider"
     },
     {
       "from": "ru/framework-components/reference/spinner",
@@ -908,7 +908,7 @@
     },
     {
       "from": "ru/framework-components/reference/swiper",
-      "to": "ru/components/tools/swiper"
+      "to": "ru/components/content/swiper"
     },
     {
       "from": "ru/framework-components/reference/switch",
@@ -932,7 +932,7 @@
     },
     {
       "from": "ru/framework-components/reference/theme",
-      "to": "ru/components/tools/theme"
+      "to": "ru/components/actions/theme"
     },
     {
       "from": "ru/framework-components/reference/theme-builder",
@@ -964,7 +964,7 @@
     },
     {
       "from": "ru/framework-components/scrollbar",
-      "to": "ru/components/tools/scrollbar"
+      "to": "ru/components/content/scrollbar"
     },
     {
       "from": "ru/framework-components/skeleton",
@@ -972,7 +972,7 @@
     },
     {
       "from": "ru/framework-components/slider",
-      "to": "ru/components/overlays-media/slider"
+      "to": "ru/components/content/slider"
     },
     {
       "from": "ru/framework-components/spinner",
@@ -984,7 +984,7 @@
     },
     {
       "from": "ru/framework-components/swiper",
-      "to": "ru/components/tools/swiper"
+      "to": "ru/components/content/swiper"
     },
     {
       "from": "ru/framework-components/switch",
@@ -1008,7 +1008,7 @@
     },
     {
       "from": "ru/framework-components/theme",
-      "to": "ru/components/tools/theme"
+      "to": "ru/components/actions/theme"
     },
     {
       "from": "ru/framework-components/theme-builder",
@@ -3356,7 +3356,7 @@
     },
     {
       "from": "ru/utilities/overscroll/scrollbar-presets",
-      "to": "ru/components/tools/scrollbar"
+      "to": "ru/components/content/scrollbar"
     },
     {
       "from": "ru/guide/smart-components-2",
@@ -3688,7 +3688,7 @@
     },
     {
       "from": "ru/smart-components/editor/sortable",
-      "to": "ru/smart/editor/sortable"
+      "to": "ru/smart/content/sortable"
     },
     {
       "from": "ru/smart-components/feedback/alert",
@@ -3884,7 +3884,7 @@
     },
     {
       "from": "ru/components/forms/slider",
-      "to": "ru/components/overlays-media/slider"
+      "to": "ru/components/content/slider"
     },
     {
       "from": "ru/smart/forms/slider",
@@ -3892,7 +3892,7 @@
     },
     {
       "from": "ru/components/overlays-media/swiper",
-      "to": "ru/components/tools/swiper"
+      "to": "ru/components/content/swiper"
     },
     {
       "from": "ru/components/feedback/progress-ring",
@@ -4969,6 +4969,50 @@
     {
       "from": "ru/components/overlays-media/tooltip",
       "to": "ru/components/feedback/tooltip"
+    },
+    {
+      "from": "ru/smart/navigation/settings",
+      "to": "ru/smart/composite/settings"
+    },
+    {
+      "from": "ru/smart/editor/sortable",
+      "to": "ru/smart/content/sortable"
+    },
+    {
+      "from": "ru/components/overlays-media/carousel",
+      "to": "ru/components/content/carousel"
+    },
+    {
+      "from": "ru/components/overlays-media/slider",
+      "to": "ru/components/content/slider"
+    },
+    {
+      "from": "ru/components/overlays-media/modal",
+      "to": "ru/components/overlays/modal"
+    },
+    {
+      "from": "ru/components/overlays-media",
+      "to": "ru/components/overlays"
+    },
+    {
+      "from": "ru/components/tools/hide-show",
+      "to": "ru/components/content/hide-show"
+    },
+    {
+      "from": "ru/components/tools/scrollbar",
+      "to": "ru/components/content/scrollbar"
+    },
+    {
+      "from": "ru/components/tools/swiper",
+      "to": "ru/components/content/swiper"
+    },
+    {
+      "from": "ru/components/tools/theme",
+      "to": "ru/components/actions/theme"
+    },
+    {
+      "from": "ru/components/tools",
+      "to": "ru/components"
     }
   ]
 }

@@ -10,7 +10,8 @@
         "fab",
         "close",
         "clipboard",
-        "download-file"
+        "download-file",
+        "theme"
       ]
     },
     "forms": {
@@ -31,7 +32,7 @@
       ]
     },
     "navigation": {
-      "title": "Навигация и процесс",
+      "title": "Навигация",
       "items": [
         "link",
         "breadcrumbs",
@@ -46,7 +47,7 @@
       ]
     },
     "feedback": {
-      "title": "Обратная связь и состояние",
+      "title": "Уведомления и состояния",
       "items": [
         "alerts",
         "toast",
@@ -61,15 +62,18 @@
       ]
     },
     "content": {
-      "title": "Содержимое и представление",
+      "title": "Содержимое и медиа",
       "items": [
         "file-preview",
         "accordion",
+        "hide-show",
         "avatars",
         "card",
         "content-divider",
         "doc",
         "figure",
+        "carousel",
+        "slider",
         "highlight",
         "icons",
         "emoji",
@@ -78,24 +82,15 @@
         "featured-icon",
         "tags",
         "procedure",
-        "reference-link"
+        "reference-link",
+        "swiper",
+        "scrollbar"
       ]
     },
-    "overlays-media": {
-      "title": "Слои и медиаконтент",
+    "overlays": {
+      "title": "Окна и панели",
       "items": [
-        "modal",
-        "carousel",
-        "slider"
-      ]
-    },
-    "tools": {
-      "title": "Системные и расширенные",
-      "items": [
-        "scrollbar",
-        "hide-show",
-        "theme",
-        "swiper"
+        "modal"
       ]
     },
     "internal": {
@@ -153,7 +148,6 @@
         "steps",
         "tree",
         "context-menu",
-        "settings",
         "language"
       ]
     },
@@ -185,6 +179,7 @@
         "tags",
         "list-item",
         "list",
+        "sortable",
         "list-feed",
         "accordion",
         "tile-metric",
@@ -212,7 +207,6 @@
       "title": "Редактор страниц",
       "items": [
         "composition-overlay",
-        "sortable",
         "inline-editor"
       ]
     },
@@ -222,7 +216,8 @@
         "page-header",
         "site-header",
         "search",
-        "profile-picker"
+        "profile-picker",
+        "settings"
       ]
     }
   },

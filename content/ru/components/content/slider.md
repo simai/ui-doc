@@ -26,7 +26,7 @@ profile: reference
 и точками `sf-slider-dots`.
 
 - Скрипт компонента находит слайдеры по `.sf-slider` и строит их на движке
-  [движок перелистывания](/ru/components/tools/swiper/) из компонента `swiper`.
+  [движок перелистывания](/ru/components/content/swiper/) из компонента `swiper`.
   Классы `swiper`, `swiper-wrapper` и `swiper-slide` нужны движку.
 - Стрелки — кнопки с иконкой (`sf-icon-button`) с классами
   `sf-slider-button-prev` и `sf-slider-button-next` и своими `aria-label`.
@@ -236,5 +236,5 @@ swiper?.on('slideChange', () => console.log(swiper.realIndex));
 
 ## См. также
 
-- [движок перелистывания](/ru/components/tools/swiper/)
+- [движок перелистывания](/ru/components/content/swiper/)
 - [Смарт-слайдер](/ru/smart/content/slider/)

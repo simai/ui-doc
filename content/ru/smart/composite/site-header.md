@@ -165,7 +165,7 @@ header.addEventListener('sf-header-site-opened', () => {
 Все инструменты сайта — в слоте `tools`: они остаются в полосе и на узком
 экране, когда разделы уходят в панель. Слева направо: значок
 [поиска](/ru/smart/composite/search/), меню языков, кнопка
-[темы](/ru/components/tools/theme/) и [аватар](/ru/smart/content/avatar/#меню-пользователя)
+[темы](/ru/components/actions/theme/) и [аватар](/ru/smart/content/avatar/#меню-пользователя)
 с меню пользователя. Все одного размера `1/2`, как полоса. Сузьте окно
 примера, чтобы увидеть панель.
 

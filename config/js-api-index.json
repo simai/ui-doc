@@ -235,7 +235,7 @@
       "label": "Группа кнопок"
     },
     "SF.Carousel": {
-      "page": "/ru/components/overlays-media/carousel/",
+      "page": "/ru/components/content/carousel/",
       "label": "Карусель"
     },
     "SF.Checkbox": {
@@ -287,11 +287,11 @@
       "label": "Слайдер диапазона"
     },
     "SF.Scrollbar": {
-      "page": "/ru/components/tools/scrollbar/#javascript",
+      "page": "/ru/components/content/scrollbar/#javascript",
       "label": "Полоса прокрутки"
     },
     "SF.Slider": {
-      "page": "/ru/components/overlays-media/slider/#javascript",
+      "page": "/ru/components/content/slider/#javascript",
       "label": "Слайдер контента"
     },
     "SF.Spinner": {
@@ -339,7 +339,7 @@
       "label": "Изменение ширины"
     },
     "SF.Sortable": {
-      "page": "/ru/smart/editor/sortable/#методы",
+      "page": "/ru/smart/content/sortable/#методы",
       "label": "Перетаскивание"
     },
     "SF.fieldRenderers": {

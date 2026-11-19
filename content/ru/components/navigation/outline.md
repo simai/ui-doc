@@ -91,4 +91,4 @@ profile: reference
 
 ## См. также
 
-- [Полоса прокрутки](/ru/components/tools/scrollbar/)
+- [Полоса прокрутки](/ru/components/content/scrollbar/)

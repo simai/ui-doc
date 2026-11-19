@@ -71,8 +71,8 @@ description: "Поиск, фильтр, колонки, сохранённые �
 | Часть | Компонент | Как задано |
 |:---|:---|:---|
 | Поиск — залитое поле | [Текстовое поле](/ru/smart/forms/inputs/) | `appearance="filled"` `icon-start="search"` `input-type="search"`, `aria-label` |
-| Фильтр: «Применить (N)» и «Сбросить» | [Настройки](/ru/smart/navigation/settings/) | `look="panel"` `apply="button"`; кнопка внутри — вход |
-| Колонки: отметка, порядок, закрепление, поиск; применяются сразу | [Настройки](/ru/smart/navigation/settings/) | `look="panel"` `search`, пункт `type: 'fields'` |
+| Фильтр: «Применить (N)» и «Сбросить» | [Настройки](/ru/smart/composite/settings/) | `look="panel"` `apply="button"`; кнопка внутри — вход |
+| Колонки: отметка, порядок, закрепление, поиск; применяются сразу | [Настройки](/ru/smart/composite/settings/) | `look="panel"` `search`, пункт `type: 'fields'` |
 | Сохранённые виды — после фильтра и колонок | [Кнопка](/ru/smart/actions/buttons/) | `menu`; выбранный вид — в `text`; «Сохранить как вид…» последним |
 | Таблица или список | [Сегментный переключатель](/ru/smart/actions/segmented/) | меняет `layout` таблицы; выбор хранится в виде |
 | «Добавить товар» с меню | [Кнопка](/ru/smart/actions/buttons/) | `split`, `menu` — редкие действия |
@@ -140,4 +140,4 @@ description: "Поиск, фильтр, колонки, сохранённые �
 
 - [Выбор строк и общие действия](/ru/recipes/remove/bulk-actions/)
 - [Список записей](/ru/recipes/find/resource-list/), [Фильтры в шторке](/ru/recipes/find/filter-drawer/)
-- [Настройки](/ru/smart/navigation/settings/), [Представление данных](/ru/pro/admin/table/)
+- [Настройки](/ru/smart/composite/settings/), [Представление данных](/ru/pro/admin/table/)

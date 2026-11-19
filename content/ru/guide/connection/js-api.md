@@ -104,7 +104,7 @@ API компонента (`SF.Input`, `SF.Tabs` и другие) описан н
 | `SF.AdminMenu` | [Основа Admin Menu](/ru/components/internal/admin-menu/#javascript) |
 | `SF.AnchoredBadge` | [Бейджи](/ru/components/feedback/badges/#бейдж-на-якоре) |
 | `SF.ButtonGroup` | [Группа кнопок](/ru/components/actions/button-group/#javascript) |
-| `SF.Carousel` | [Карусель](/ru/components/overlays-media/carousel/) |
+| `SF.Carousel` | [Карусель](/ru/components/content/carousel/) |
 | `SF.Checkbox` | [Флажок](/ru/components/forms/checkbox/#javascript) |
 | `SF.Clipboard` | [Копирование](/ru/components/actions/clipboard/#javascript) |
 | `SF.CompositionOverlay` | [Оверлей редактора](/ru/smart/editor/composition-overlay/#методы) |
@@ -122,9 +122,9 @@ API компонента (`SF.Input`, `SF.Tabs` и другие) описан н
 | `SF.Radio` | [Радиокнопки](/ru/components/forms/radio/#javascript) |
 | `SF.RangeSlider` | [Слайдер диапазона](/ru/components/forms/range-slider/#javascript) |
 | `SF.Resizer` | [Изменение ширины](/ru/smart/overlays/resizer/#методы) |
-| `SF.Scrollbar` | [Полоса прокрутки](/ru/components/tools/scrollbar/#javascript) |
-| `SF.Slider` | [Слайдер контента](/ru/components/overlays-media/slider/#javascript) |
-| `SF.Sortable` | [Перетаскивание](/ru/smart/editor/sortable/#методы) |
+| `SF.Scrollbar` | [Полоса прокрутки](/ru/components/content/scrollbar/#javascript) |
+| `SF.Slider` | [Слайдер контента](/ru/components/content/slider/#javascript) |
+| `SF.Sortable` | [Перетаскивание](/ru/smart/content/sortable/#методы) |
 | `SF.Spinner` | [Спиннер](/ru/components/feedback/spinner/#javascript) |
 | `SF.Switch` | [Переключатель](/ru/components/forms/switch/#javascript) |
 | `SF.Tab` | [Вкладка (совместимость)](/ru/components/navigation/tab/#javascript) |

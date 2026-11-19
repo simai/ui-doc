@@ -58,7 +58,7 @@ profile: reference
 только настоящей кнопке-переключателю, которая включает и выключает свой
 параметр независимо от остальных. Исключение — группа выбора темы из кнопок
 `sf-theme-button` с `data-theme`: `aria-pressed` в ней ставит сам Framework,
-нажата кнопка выбранного режима (см. [Тема](/ru/components/tools/theme/)).
+нажата кнопка выбранного режима (см. [Тема](/ru/components/actions/theme/)).
 
 :::example {id="components/button-group/state-pressed" label="Группа кнопок-переключателей"}
 :::

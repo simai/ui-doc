@@ -254,5 +254,5 @@ SF.Resizer.attach(table, {
 
 ## См. также
 
-- [Перетаскивание](/ru/smart/editor/sortable/)
+- [Перетаскивание](/ru/smart/content/sortable/)
 - [Представление данных](/ru/pro/admin/table/)

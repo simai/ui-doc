@@ -183,6 +183,17 @@
       ]
     },
     {
+      "place": "content/ru/components/actions/theme.md",
+      "units": [
+        {
+          "id": "component.theme",
+          "version": "1.1.1",
+          "content_sha256": "6abe8e2c7e6fd9df050379e00de915606924b7f4c76a9d00debc0c15eee8c974",
+          "source": "simai/ui-source"
+        }
+      ]
+    },
+    {
       "place": "content/ru/components/content/accordion.md",
       "units": [
         {
@@ -235,6 +246,17 @@
           "id": "component.card",
           "version": "1.0.0",
           "content_sha256": "e4229feb9eccb59c6830d2872218bb977bb148555a502407648734b84291a548",
+          "source": "simai/ui-source"
+        }
+      ]
+    },
+    {
+      "place": "content/ru/components/content/carousel.md",
+      "units": [
+        {
+          "id": "component.carousel",
+          "version": "1.0.0",
+          "content_sha256": "67089466521d353ace8aeca7ba2add4d9babf3865748e51bc1c43aab71ac1801",
           "source": "simai/ui-source"
         }
       ]
@@ -415,6 +437,28 @@
           "id": "smart.reference-link",
           "version": "1.0.5",
           "content_sha256": "cfa94622b7f1fb78de2484b80a929af1b448af374aa76e17805067100266d6b1",
+          "source": "simai/ui-source"
+        }
+      ]
+    },
+    {
+      "place": "content/ru/components/content/scrollbar.md",
+      "units": [
+        {
+          "id": "component.scrollbar",
+          "version": "1.0.0",
+          "content_sha256": "28232007b577df4e50812e6a7de017efa42bca572169453272c98aff4391c726",
+          "source": "simai/ui-source"
+        }
+      ]
+    },
+    {
+      "place": "content/ru/components/content/swiper.md",
+      "units": [
+        {
+          "id": "component.swiper",
+          "version": "1.0.0",
+          "content_sha256": "155d8a5313caa74fdf1c0255e1ab18a546af11e38729cda0f2171fdb29b39875",
           "source": "simai/ui-source"
         }
       ]
@@ -1170,18 +1214,7 @@
       ]
     },
     {
-      "place": "content/ru/components/overlays-media/carousel.md",
-      "units": [
-        {
-          "id": "component.carousel",
-          "version": "1.0.0",
-          "content_sha256": "67089466521d353ace8aeca7ba2add4d9babf3865748e51bc1c43aab71ac1801",
-          "source": "simai/ui-source"
-        }
-      ]
-    },
-    {
-      "place": "content/ru/components/overlays-media/modal.md",
+      "place": "content/ru/components/overlays/modal.md",
       "units": [
         {
           "id": "component.modal",
@@ -1193,39 +1226,6 @@
           "id": "smart.modal",
           "version": "1.4.4",
           "content_sha256": "507696d547452dabaff49124aeb39cb8e445d514b1a8b3b68282985ae083988b",
-          "source": "simai/ui-source"
-        }
-      ]
-    },
-    {
-      "place": "content/ru/components/overlays-media/swiper.md",
-      "units": [
-        {
-          "id": "component.swiper",
-          "version": "1.0.0",
-          "content_sha256": "155d8a5313caa74fdf1c0255e1ab18a546af11e38729cda0f2171fdb29b39875",
-          "source": "simai/ui-source"
-        }
-      ]
-    },
-    {
-      "place": "content/ru/components/tools/scrollbar.md",
-      "units": [
-        {
-          "id": "component.scrollbar",
-          "version": "1.0.0",
-          "content_sha256": "28232007b577df4e50812e6a7de017efa42bca572169453272c98aff4391c726",
-          "source": "simai/ui-source"
-        }
-      ]
-    },
-    {
-      "place": "content/ru/components/tools/theme.md",
-      "units": [
-        {
-          "id": "component.theme",
-          "version": "1.1.1",
-          "content_sha256": "6abe8e2c7e6fd9df050379e00de915606924b7f4c76a9d00debc0c15eee8c974",
           "source": "simai/ui-source"
         }
       ]
@@ -3809,6 +3809,17 @@
       ]
     },
     {
+      "place": "content/ru/smart/content/sortable.md",
+      "units": [
+        {
+          "id": "smart.sortable",
+          "version": "1.1.5",
+          "content_sha256": "223377b7f4d52a5de2f7aad3dbcbefe806370b20bc4f6565548499bc9aaada2d",
+          "source": "simai/ui-source"
+        }
+      ]
+    },
+    {
       "place": "content/ru/smart/content/tags.md",
       "units": [
         {
@@ -3878,17 +3889,6 @@
           "id": "smart.inline-editor",
           "version": "1.3.0",
           "content_sha256": "827ba90b0679d12e3b59f8cca00881e38d91fd29383d89765654a872f137ddbe",
-          "source": "simai/ui-source"
-        }
-      ]
-    },
-    {
-      "place": "content/ru/smart/editor/sortable.md",
-      "units": [
-        {
-          "id": "smart.sortable",
-          "version": "1.1.5",
-          "content_sha256": "223377b7f4d52a5de2f7aad3dbcbefe806370b20bc4f6565548499bc9aaada2d",
           "source": "simai/ui-source"
         }
       ]
