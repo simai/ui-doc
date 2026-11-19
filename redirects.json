@@ -88,7 +88,7 @@
     },
     {
       "from": "ru/components/dropdown",
-      "to": "ru/components/navigation/dropdown"
+      "to": "ru/components/forms/dropdown"
     },
     {
       "from": "ru/components/emoji",
@@ -276,7 +276,7 @@
     },
     {
       "from": "ru/components/reference/dropdown",
-      "to": "ru/components/navigation/dropdown"
+      "to": "ru/components/forms/dropdown"
     },
     {
       "from": "ru/components/reference/emoji",
@@ -616,7 +616,7 @@
     },
     {
       "from": "ru/framework-components/dropdown",
-      "to": "ru/components/navigation/dropdown"
+      "to": "ru/components/forms/dropdown"
     },
     {
       "from": "ru/framework-components/emoji",
@@ -796,7 +796,7 @@
     },
     {
       "from": "ru/framework-components/reference/dropdown",
-      "to": "ru/components/navigation/dropdown"
+      "to": "ru/components/forms/dropdown"
     },
     {
       "from": "ru/framework-components/reference/emoji",
@@ -2028,7 +2028,7 @@
     },
     {
       "from": "ru/smart-components/reference/dropdown",
-      "to": "ru/smart/navigation/dropdown"
+      "to": "ru/smart/forms/dropdown"
     },
     {
       "from": "ru/smart-components/reference/editor",
@@ -3828,7 +3828,7 @@
     },
     {
       "from": "ru/smart-components/navigation/dropdown",
-      "to": "ru/smart/navigation/dropdown"
+      "to": "ru/smart/forms/dropdown"
     },
     {
       "from": "ru/smart-components/navigation",
@@ -4953,6 +4953,14 @@
     {
       "from": "en/utilities/typography/word-break",
       "to": "ru/utilities/typography/word-break"
+    },
+    {
+      "from": "ru/smart/navigation/dropdown",
+      "to": "ru/smart/forms/dropdown"
+    },
+    {
+      "from": "ru/components/navigation/dropdown",
+      "to": "ru/components/forms/dropdown"
     }
   ]
 }

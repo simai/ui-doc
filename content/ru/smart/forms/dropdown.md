@@ -13,7 +13,7 @@ description: "Выбирает одно или несколько значени
 [флажками](/ru/smart/forms/checkbox/), или когда значения нужно показать
 тегами.
 
-То же на классах — [Выпадающий список](/ru/components/navigation/dropdown/):
+То же на классах — [Выпадающий список](/ru/components/forms/dropdown/):
 для статической разметки без JavaScript.
 
 ## Пример
@@ -330,4 +330,4 @@ SIMAI Framework язык не запоминает.
 
 - [Контекстное меню](/ru/smart/navigation/context-menu/) — меню действий у элемента.
 - [Строка списка](/ru/smart/content/list-item/) — пункт списка вариантов.
-- [Выпадающий список на классах](/ru/components/navigation/dropdown/) — то же поле в статической разметке.
+- [Выпадающий список на классах](/ru/components/forms/dropdown/) — то же поле в статической разметке.

@@ -79,7 +79,7 @@ description: "Короткая форма в окне: два-три поля, �
 |:---|:---|:---|
 | Окно | [Окно](/ru/smart/overlays/modal/) | `heading` — действие; `initial-focus="first"`; `close-on-overlay="false"` — окно с полями не закрывается по затемнению |
 | Сводка ошибок | [Сообщение](/ru/smart/feedback/alert/) | `status="error"` со ссылками на поля; обёртка с `tabindex="-1"` получает фокус; показывается от двух ошибок |
-| Поля | [Текстовое поле](/ru/smart/forms/inputs/), [Выпадающий список](/ru/smart/navigation/dropdown/), [Флажок](/ru/smart/forms/checkbox/) | подпись над полем, одна колонка, `required` и `error-message` у обязательного |
+| Поля | [Текстовое поле](/ru/smart/forms/inputs/), [Выпадающий список](/ru/smart/forms/dropdown/), [Флажок](/ru/smart/forms/checkbox/) | подпись над полем, одна колонка, `required` и `error-message` у обязательного |
 | Ответы | [Кнопка](/ru/smart/actions/buttons/) | главная первой в начале: `native-type="submit"` и `form`; «Отмена» последней, `appearance="ghost"` `scheme="on-surface"`; между ними `gap-1/3` |
 | Сохранение | [Кнопка](/ru/smart/actions/buttons/) | `loading` у главной, поля `readonly`, «Отмена» выключена, окно не закрывается |
 | Закрыть без сохранения? | [Окно](/ru/smart/overlays/modal/) | второе окно `size="question"`: на `sf-modal-close` с правками — `preventDefault()` и вопрос; «Не сохранять» `status="danger"` первой, «Продолжить правку» тихая с фокусом |

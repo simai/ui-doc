@@ -329,4 +329,4 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 ## См. также
 
 - [Пагинация на классах](/ru/components/navigation/pagination/) — та же раскладка в статической разметке.
-- [Выпадающий список](/ru/smart/navigation/dropdown/) — выбор размера страницы устроен так же.
+- [Выпадающий список](/ru/smart/forms/dropdown/) — выбор размера страницы устроен так же.

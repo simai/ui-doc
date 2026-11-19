@@ -677,6 +677,35 @@
       ]
     },
     {
+      "place": "content/ru/components/forms/dropdown.md",
+      "units": [
+        {
+          "id": "component.dropdown",
+          "version": "1.0.1",
+          "content_sha256": "24c2d176dd2700e114e4b38ab429b46f2d4fec26cfd0d4d950fe7b075b417e16",
+          "source": "simai/ui-source"
+        },
+        {
+          "id": "smart.dropdown",
+          "version": "1.5.2",
+          "content_sha256": "cd5943a3ecc639c2d0755a887c686072b62d630761b5627f1cfdad7ff50a7cb4",
+          "source": "simai/ui-source"
+        },
+        {
+          "id": "smart.input",
+          "version": "1.4.3",
+          "content_sha256": "aff5d5f8251b66dca65e6fe79d6a141003040ee26b101c9b36035905ee7ec6b5",
+          "source": "simai/ui-source"
+        },
+        {
+          "id": "smart.list-item",
+          "version": "1.2.5",
+          "content_sha256": "0163b77568d465ca1b37752236406d3ba46e8a53b6911bea4a49efb4be4f2ab0",
+          "source": "simai/ui-source"
+        }
+      ]
+    },
+    {
       "place": "content/ru/components/forms/file-upload.md",
       "units": [
         {
@@ -918,35 +947,6 @@
           "id": "smart.context-menu",
           "version": "1.5.2",
           "content_sha256": "ebb7252d68bdc1d64359512a913d0b6355721b29b0e0fb3762e525d87f7bb0a9",
-          "source": "simai/ui-source"
-        }
-      ]
-    },
-    {
-      "place": "content/ru/components/navigation/dropdown.md",
-      "units": [
-        {
-          "id": "component.dropdown",
-          "version": "1.0.1",
-          "content_sha256": "24c2d176dd2700e114e4b38ab429b46f2d4fec26cfd0d4d950fe7b075b417e16",
-          "source": "simai/ui-source"
-        },
-        {
-          "id": "smart.dropdown",
-          "version": "1.5.2",
-          "content_sha256": "cd5943a3ecc639c2d0755a887c686072b62d630761b5627f1cfdad7ff50a7cb4",
-          "source": "simai/ui-source"
-        },
-        {
-          "id": "smart.input",
-          "version": "1.4.3",
-          "content_sha256": "aff5d5f8251b66dca65e6fe79d6a141003040ee26b101c9b36035905ee7ec6b5",
-          "source": "simai/ui-source"
-        },
-        {
-          "id": "smart.list-item",
-          "version": "1.2.5",
-          "content_sha256": "0163b77568d465ca1b37752236406d3ba46e8a53b6911bea4a49efb4be4f2ab0",
           "source": "simai/ui-source"
         }
       ]
@@ -4112,6 +4112,23 @@
       ]
     },
     {
+      "place": "content/ru/smart/forms/dropdown.md",
+      "units": [
+        {
+          "id": "smart.dropdown",
+          "version": "1.5.2",
+          "content_sha256": "cd5943a3ecc639c2d0755a887c686072b62d630761b5627f1cfdad7ff50a7cb4",
+          "source": "simai/ui-source"
+        },
+        {
+          "id": "smart.list-item",
+          "version": "1.2.5",
+          "content_sha256": "0163b77568d465ca1b37752236406d3ba46e8a53b6911bea4a49efb4be4f2ab0",
+          "source": "simai/ui-source"
+        }
+      ]
+    },
+    {
       "place": "content/ru/smart/forms/file-upload.md",
       "units": [
         {
@@ -4332,23 +4349,6 @@
           "id": "smart.context-menu",
           "version": "1.5.2",
           "content_sha256": "ebb7252d68bdc1d64359512a913d0b6355721b29b0e0fb3762e525d87f7bb0a9",
-          "source": "simai/ui-source"
-        }
-      ]
-    },
-    {
-      "place": "content/ru/smart/navigation/dropdown.md",
-      "units": [
-        {
-          "id": "smart.dropdown",
-          "version": "1.5.2",
-          "content_sha256": "cd5943a3ecc639c2d0755a887c686072b62d630761b5627f1cfdad7ff50a7cb4",
-          "source": "simai/ui-source"
-        },
-        {
-          "id": "smart.list-item",
-          "version": "1.2.5",
-          "content_sha256": "0163b77568d465ca1b37752236406d3ba46e8a53b6911bea4a49efb4be4f2ab0",
           "source": "simai/ui-source"
         }
       ]

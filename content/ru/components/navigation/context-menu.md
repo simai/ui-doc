@@ -11,7 +11,7 @@ profile: reference
 Контекстное меню — приподнятая панель с коротким списком действий над
 выбранным объектом: строкой таблицы, файлом, карточкой. Ширина панели
 подстраивается под самый длинный пункт. Для выбора значения в форме берите
-[выпадающий список](/ru/components/navigation/dropdown/).
+[выпадающий список](/ru/components/forms/dropdown/).
 
 ## Пример
 
@@ -188,6 +188,6 @@ profile: reference
 
 ## См. также
 
-- [Выпадающий список](/ru/components/navigation/dropdown/)
+- [Выпадающий список](/ru/components/forms/dropdown/)
 - [Кнопки](/ru/components/actions/buttons/)
 - [Контекстное меню — смарт-компонент](/ru/smart/navigation/context-menu/)

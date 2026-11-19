@@ -36,7 +36,7 @@ description: "Даёт найти и выбрать людей или объек
 
 - **До семи известных вариантов** — их видно сразу без поиска:
   [Радиокнопки](/ru/smart/forms/radio/) или [Выпадающий
-  список](/ru/smart/navigation/dropdown/).
+  список](/ru/smart/forms/dropdown/).
 - **Свободный текст, а не выбор из готового** — [Текстовое
   поле](/ru/smart/forms/inputs/).
 - **Независимые отметки** — [Флажок](/ru/smart/forms/checkbox/).
@@ -324,5 +324,5 @@ members.addEventListener('change', (event) => {
 
 ## См. также
 
-- [Выпадающий список](/ru/smart/navigation/dropdown/) — короткий постоянный список без поиска.
+- [Выпадающий список](/ru/smart/forms/dropdown/) — короткий постоянный список без поиска.
 - [Текстовое поле](/ru/smart/forms/inputs/) — поле ввода того же размера и вида.

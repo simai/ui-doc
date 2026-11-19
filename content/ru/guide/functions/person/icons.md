@@ -43,5 +43,5 @@ SF.icons.choices.length;   // сколько значков в списке
 
 ## См. также
 
-- [Выпадающий список](/ru/smart/navigation/dropdown/) — вид сетки и пункты со значком.
+- [Выпадающий список](/ru/smart/forms/dropdown/) — вид сетки и пункты со значком.
 - [Иконки](/ru/components/content/icons/) — шрифт значков и как его загружает Loader.

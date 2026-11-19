@@ -20,6 +20,7 @@
         "textarea",
         "checkbox",
         "radio",
+        "dropdown",
         "switch",
         "quantity",
         "range-slider",
@@ -38,7 +39,6 @@
         "pagination",
         "tabs",
         "tab",
-        "dropdown",
         "context-menu",
         "tree",
         "step"
@@ -127,6 +127,7 @@
         "textarea",
         "rich-text",
         "lookup",
+        "dropdown",
         "checkbox",
         "radio",
         "input-choice",
@@ -151,7 +152,6 @@
         "tabs",
         "steps",
         "tree",
-        "dropdown",
         "context-menu",
         "settings",
         "language"

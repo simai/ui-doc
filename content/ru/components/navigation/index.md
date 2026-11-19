@@ -15,7 +15,6 @@ profile: reference
 | Разделы сайта или приложения | [Меню](/ru/components/navigation/menu/) |
 | Части длинного списка | [Пагинация](/ru/components/navigation/pagination/) |
 | Соседние разделы одного экрана | [Вкладки](/ru/components/navigation/tabs/) |
-| Значение или действие из скрытого списка | [Выпадающий список](/ru/components/navigation/dropdown/) |
 | Действия над выбранным объектом | [Контекстное меню](/ru/components/navigation/context-menu/) |
 | Вложенная иерархия | [Дерево](/ru/components/navigation/tree/) |
 | Этапы процесса и текущий шаг | [Шаги](/ru/components/navigation/step/) |
@@ -28,7 +27,6 @@ profile: reference
 - **[Пагинация](/ru/components/navigation/pagination/)** — переход между частями длинного списка.
 - **[Вкладки](/ru/components/navigation/tabs/)** — переключение между связанными разделами содержимого.
 - **[Вкладка (совместимость)](/ru/components/navigation/tab/)** — прежняя разметка вкладок на списке пунктов; в новом интерфейсе берите вкладки.
-- **[Выпадающий список](/ru/components/navigation/dropdown/)** — выбор значения или действия из скрытого списка.
 - **[Контекстное меню](/ru/components/navigation/context-menu/)** — действия, связанные с выбранным объектом или областью.
 - **[Дерево](/ru/components/navigation/tree/)** — навигация по вложенной иерархии.
 - **[Шаги](/ru/components/navigation/step/)** — последовательность этапов и текущий прогресс пользователя.

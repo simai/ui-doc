@@ -15,7 +15,7 @@ description: "Поле формы, где один вариант или нес�
 
 Вариантов много или пояснения не нужны — [Радиокнопки](/ru/smart/forms/radio/),
 [Флажок](/ru/smart/forms/checkbox/) или
-[Выпадающий список](/ru/smart/navigation/dropdown/).
+[Выпадающий список](/ru/smart/forms/dropdown/).
 
 ## Пример
 

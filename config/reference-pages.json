@@ -333,7 +333,7 @@
         "sf-context-menu"
       ]
     },
-    "components/navigation/dropdown.md": {
+    "components/forms/dropdown.md": {
       "kind": "component",
       "component": "dropdown",
       "blocks": [
@@ -667,7 +667,7 @@
       "kind": "smart",
       "standard": 3
     },
-    "smart/navigation/dropdown.md": {
+    "smart/forms/dropdown.md": {
       "kind": "smart",
       "standard": 3
     },

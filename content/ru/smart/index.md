@@ -25,6 +25,7 @@ description: "Смарт-компоненты по задачам интерфе
 - [Многострочное поле](/ru/smart/forms/textarea/)
 - [Форматированный текст](/ru/smart/forms/rich-text/)
 - [Выбор из поиска](/ru/smart/forms/lookup/)
+- [Выпадающий список](/ru/smart/forms/dropdown/)
 - [Флажок](/ru/smart/forms/checkbox/)
 - [Радиокнопки](/ru/smart/forms/radio/)
 - [Выбор карточками](/ru/smart/forms/input-choice/) — Даёт выбрать один вариант или несколько из карточек с названием, пояснением и иконкой.
@@ -47,7 +48,6 @@ description: "Смарт-компоненты по задачам интерфе
 - [Вкладки](/ru/smart/navigation/tabs/)
 - [Шаги](/ru/smart/navigation/steps/)
 - [Дерево](/ru/smart/navigation/tree/)
-- [Выпадающий список](/ru/smart/navigation/dropdown/)
 - [Контекстное меню](/ru/smart/navigation/context-menu/)
 - [Настройки](/ru/smart/navigation/settings/)
 - [Выбор языка](/ru/smart/navigation/language/)
