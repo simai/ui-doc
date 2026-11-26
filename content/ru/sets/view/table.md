@@ -1,9 +1,9 @@
 ---
-title: "Представление данных"
+title: "Таблица"
 description: "Показывает серверную коллекцию таблицей с поиском, фильтрами, выбором строк, действиями, настройками колонок и пагинацией."
 ---
 
-# Представление данных
+# Таблица
 
 :badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.39.1]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.38.1]{variant=outline scheme=on-surface size=1/2}
 

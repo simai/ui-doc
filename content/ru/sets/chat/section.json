@@ -1,5 +1,5 @@
 {
   "schema": "docara.section.v1",
   "title": "Чат",
-  "navigation": {"order": 70}
+  "navigation": {"order": 30}
 }

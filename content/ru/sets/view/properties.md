@@ -1,9 +1,9 @@
 ---
-title: "Представление свойств"
+title: "Карточка записи"
 description: "Показывает и правит поля одного объекта по разделам и областям, сохраняя область одной ревизией через приложение."
 ---
 
-# Представление свойств
+# Карточка записи
 
 :badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.31.3]{variant=outline scheme=on-surface size=1/2}
 
