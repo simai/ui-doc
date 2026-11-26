@@ -250,6 +250,11 @@ if (! $withoutPackages && array_diff(array_keys(PACKAGES), array_keys($receipts)
 $projectLockPath = $projectRoot . '/simai-framework.lock.json';
 $packageLockPath = $packageRoot . '/docs/site/simai-framework.lock.json';
 $stubLockPath = $packageRoot . '/stubs/portable/simai-framework.lock.json';
+// Docara decides which ui.* manifests a site may admit, and its catalogue
+// describes exactly those (since 3.19 nine, not ui.alert and ui.button alone).
+// Read the installed copy before this script writes it below; on a rerun it
+// holds what the last run wrote, which carries the same admission.
+$shippedLock = json_decode((string) file_get_contents($stubLockPath), true, 512, JSON_THROW_ON_ERROR);
 $lock = json_decode(
     $git($projectRoot, ['show', 'HEAD:simai-framework.lock.json']),
     true,
@@ -344,12 +349,33 @@ $lock['runtime_projection']['manifest']['path'] = 'portable/vendor/simai-framewo
 $lock['runtime_projection']['manifest']['public'] = '_docara/vendor/simai-framework/runtime/'
     . UI_RUNTIME_REVISION . '/runtime-manifest.json';
 
-foreach (['ui-alert.json', 'ui-button.json'] as $manifestName) {
+// Same pair as the installed Docara: admit the manifests it ships. Another
+// pair keeps the manifests this site's lock already admits.
+if (($shippedLock['runtime']['pair_id'] ?? null) === $docaraPair && is_array($shippedLock['manifests'] ?? null)) {
+    $lock['manifests'] = $shippedLock['manifests'];
+    // And the Loader facts Docara records for a component (sf-close and
+    // sf-button-close load through cl-button-close since 3.20).
+    foreach ($shippedLock['runtime']['components'] ?? [] as $tag => $component) {
+        if (is_array($component) && isset($component['loader'], $lock['runtime']['components'][$tag])) {
+            $lock['runtime']['components'][$tag]['loader'] = $component['loader'];
+        }
+    }
+}
+ksort($lock['manifests'], SORT_STRING);
+foreach (array_keys($lock['manifests']) as $key) {
+    // ui.button-copy -> ui-button-copy.json
+    $manifestName = str_replace('.', '-', $key) . '.json';
     $manifestPath = $packageRoot . '/resources/framework/manifests/' . $manifestName;
+    if (! is_file($manifestPath)) {
+        throw new RuntimeException('FRAMEWORK_MANIFEST_MISSING: ' . $manifestName);
+    }
     $manifest = json_decode((string) file_get_contents($manifestPath), true, 512, JSON_THROW_ON_ERROR);
-    $manifest['provenance']['upstream_revision'] = UI_RUNTIME_REVISION;
-    $writeJson($manifestPath, $manifest);
-    $key = $manifestName === 'ui-alert.json' ? 'ui.alert' : 'ui.button';
+    // Rewrite only a manifest of another pair: decoding to arrays turns the
+    // empty objects some manifests hold ({} presets) into lists.
+    if (($manifest['provenance']['upstream_revision'] ?? null) !== UI_RUNTIME_REVISION) {
+        $manifest['provenance']['upstream_revision'] = UI_RUNTIME_REVISION;
+        $writeJson($manifestPath, $manifest);
+    }
     $lock['manifests'][$key]['sha256'] = hash_file('sha256', $manifestPath);
 }
 
