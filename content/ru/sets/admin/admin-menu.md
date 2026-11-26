@@ -15,8 +15,8 @@ description: "Навигация админки по ответам прилож
 [Шапка страницы](/ru/smart/composite/page-header/).
 
 **Компонент набора `admin`.** Входит в набор компонентов
-[`admin`](/ru/guide/sets/) из репозитория `simai/ui-admin`, а не в выпуск
-SIMAI Framework; лицензия — как у [Pro](/ru/pro/#лицензия). Полная
+[`admin`](/ru/sets/admin/) из репозитория `simai/ui-admin`, а не в выпуск
+SIMAI Framework; лицензия — [Pro](/ru/sets/licence/). Полная
 документация набора, каркас админки и уведомления — на сайте
 [admin.simai.io](https://admin.simai.io/ru/components/admin-menu/).
 
@@ -45,7 +45,7 @@ SIMAI Framework; лицензия — как у [Pro](/ru/pro/#лицензия)
 
 Чтобы закрепить версию, её пишут после имени: `data-sf-sets="admin@1.2.2"`.
 Свой адрес сборки задают в `SF_BOOT_CONFIG.packages.admin` до скрипта ядра.
-Подробнее — в разделе [Подключение набора](/ru/guide/sets/connect/).
+Подробнее — в разделе [Подключение набора](/ru/sets/connect/).
 
 ### Навигационный порт
 
@@ -240,7 +240,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 ## См. также
 
 - [Шапка страницы](/ru/smart/composite/page-header/) — шапка страницы рядом с меню.
-- [Представление свойств](/ru/pro/admin/property-view/) — карточка записи из пакета `pro`.
-- [Наборы компонентов](/ru/guide/sets/) — что такое набор `admin` и как его подключают.
+- [Представление свойств](/ru/sets/view/properties/) — карточка записи из набора `view`.
+- [Админка](/ru/sets/admin/) — набор `admin`: состав, выпуск и подключение.
 - [Документация набора `admin`](https://admin.simai.io/) — каркас админки, уведомления и меню.
 - [Admin Menu](/ru/components/internal/admin-menu/) — классы SIMAI Framework, на которых построено меню.

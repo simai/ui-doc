@@ -20,7 +20,7 @@ description: "Поиск, фильтр, колонки, сохранённые �
 :::example {id="recipes/list-toolbar/overview" label="Товары" preview=sandbox log="sf-button-select sf-settings-change sf-settings-reset sf-view-table-apply" log_console=true log_open=false}
 :::
 
-Таблица — компонент [Представление данных](/ru/pro/admin/table/) набора Pro:
+Таблица — компонент [Представление данных](/ru/sets/view/table/) набора Pro:
 своя панель у неё выключена (`toolbar="false"`), панель над ней собирает
 страница.
 
@@ -76,7 +76,7 @@ description: "Поиск, фильтр, колонки, сохранённые �
 | Сохранённые виды — после фильтра и колонок | [Кнопка](/ru/smart/actions/buttons/) | `menu`; выбранный вид — в `text`; «Сохранить как вид…» последним |
 | Таблица или список | [Сегментный переключатель](/ru/smart/actions/segmented/) | меняет `layout` таблицы; выбор хранится в виде |
 | «Добавить товар» с меню | [Кнопка](/ru/smart/actions/buttons/) | `split`, `menu` — редкие действия |
-| Таблица | [Представление данных](/ru/pro/admin/table/) | `toolbar="false"`, `quick-actions`, `row-actions-visible="hover"` |
+| Таблица | [Представление данных](/ru/sets/view/table/) | `toolbar="false"`, `quick-actions`, `row-actions-visible="hover"` |
 | Промежутки | страница | кнопки группы через 8 (`gap-1/3`), группы через 16 (`gap-1`) |
 
 ## Доступность
@@ -140,4 +140,4 @@ description: "Поиск, фильтр, колонки, сохранённые �
 
 - [Выбор строк и общие действия](/ru/recipes/remove/bulk-actions/)
 - [Список записей](/ru/recipes/find/resource-list/), [Фильтры в шторке](/ru/recipes/find/filter-drawer/)
-- [Настройки](/ru/smart/navigation/settings/), [Представление данных](/ru/pro/admin/table/)
+- [Настройки](/ru/smart/navigation/settings/), [Представление данных](/ru/sets/view/table/)

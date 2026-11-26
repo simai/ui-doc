@@ -484,14 +484,14 @@
       "kind": "smart",
       "standard": 4
     },
-    "pro/admin/admin-menu.md": {
+    "sets/admin/admin-menu.md": {
       "kind": "smart"
     },
     "smart/composite/page-header.md": {
       "kind": "smart",
       "standard": 3
     },
-    "pro/admin/property-view.md": {
+    "sets/view/properties.md": {
       "kind": "smart"
     },
     "smart/content/avatar.md": {
@@ -526,7 +526,7 @@
       "kind": "smart",
       "standard": 3
     },
-    "pro/admin/table.md": {
+    "sets/view/table.md": {
       "kind": "smart"
     },
     "smart/content/tags.md": {
@@ -2017,19 +2017,19 @@
       "kind": "smart",
       "standard": 3
     },
-    "pro/chat/chat-composer.md": {
+    "sets/chat/chat-composer.md": {
       "kind": "smart",
       "standard": 2
     },
-    "pro/chat/chat-interlocutor.md": {
+    "sets/chat/chat-interlocutor.md": {
       "kind": "smart",
       "standard": 2
     },
-    "pro/chat/chat-message.md": {
+    "sets/chat/chat-message.md": {
       "kind": "smart",
       "standard": 2
     },
-    "pro/chat/chat-window.md": {
+    "sets/chat/chat-window.md": {
       "kind": "smart",
       "standard": 2
     },
@@ -2073,7 +2073,7 @@
       "kind": "smart",
       "standard": 3
     },
-    "pro/chat/chat-threads.md": {
+    "sets/chat/chat-threads.md": {
       "kind": "smart",
       "standard": 2
     },

@@ -1,0 +1,50 @@
+{
+  "schema": "ui-doc.sets-catalogue.v1",
+  "why": "The Russian words of the catalogue under /ru/sets/ (scripts/build-sets-catalogue.mjs). The facts -- versions, releases, components, npm names -- come from contracts/sets/; only what a set is for and where its pages are lives here. `site_live` is true only for a set site that answers today: a set site that does not resolve is not linked.",
+  "sets": {
+    "admin": {
+      "name": "Админка",
+      "purpose": "Оболочка административного интерфейса: меню администратора `sf-admin-menu` (разделы сайта по порту навигации, поиск, меню объекта, режим правки и настройки), рамка страницы `sf-admin-shell`, список уведомлений `sf-admin-notifications` и индикатор фоновых задач `sf-admin-activity`.",
+      "section": "/ru/sets/admin/",
+      "site_live": true
+    },
+    "chart": {
+      "name": "Графики",
+      "purpose": "Графики и диаграммы: линии, столбцы, круговые, тепловые карты, воронки, шкалы, точечные, ящики с усами, радары, свечи, водопады, древовидные карты, временные шкалы, диаграммы Санки, солнечные диаграммы и карты. У каждого графика подсказка, курсор с клавиатуры, описание словами и данные таблицей.",
+      "section": "/ru/sets/chart/",
+      "site_live": false
+    },
+    "chat": {
+      "name": "Чат",
+      "purpose": "Разговоры на странице: окно чата `sf-chat-window` (список разговоров, разговор, поле ввода, люди), сообщение `sf-chat-message`, поле ввода `sf-chat-composer`, выбор собеседника `sf-chat-interlocutor` и список разговоров `sf-chat-threads`.",
+      "section": "/ru/sets/chat/",
+      "site_live": false
+    },
+    "editor": {
+      "name": "Редактор страниц",
+      "purpose": "Единый редактор блоков страницы `sf-editor`: раскладка и текст — один документ, правка по глубине, каталог блоков, параметры, связь с данными, конструктор блоков и панель страницы. Страницу, блоки, тему, права и источники данных даёт приложение.",
+      "section": "/ru/sets/editor/",
+      "site_live": false
+    },
+    "effects": {
+      "name": "Эффекты",
+      "purpose": "Анимированные фоны страниц: элемент `sf-effect`, его движок и каталог эффектов.",
+      "section": "/ru/sets/effects/",
+      "site_live": true
+    },
+    "view": {
+      "name": "Представления данных",
+      "purpose": "Записи приложения в разных видах: представление `sf-view` над портом данных, таблица `sf-view-table` (поиск, фильтры, сортировка, страницы, колонки, действия строк), карточка записи `sf-view-properties`, поток `sf-view-flow`, доска `sf-view-board`, карточки `sf-view-cards` и календарь `sf-view-calendar`.",
+      "section": "/ru/sets/view/",
+      "site_live": false
+    }
+  },
+  "licences": {
+    "simai-pro": "Pro — бесплатно для малого бизнеса и некоммерческого использования, остальным — коммерческая лицензия SIMAI",
+    "framework": "Apache-2.0, как SIMAI Framework"
+  },
+  "statuses": {
+    "released": "",
+    "preview": "предварительный"
+  }
+}

@@ -51,6 +51,8 @@ $headerExpected = [
     ['Утилиты', '/ru/utilities/'],
     ['Компоненты', '/ru/components/'],
     ['Смарт-компоненты', '/ru/smart/'],
+    // The component sets' catalogue and a section per set (owner, 2026-11-26).
+    ['Наборы', '/ru/sets/'],
     ['Рецепты', '/ru/recipes/'],
 ];
 $check($headerActual === $headerExpected, 'header_navigation_mismatch', ['actual' => $headerActual]);

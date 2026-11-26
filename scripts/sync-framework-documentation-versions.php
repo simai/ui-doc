@@ -122,9 +122,9 @@ foreach ($targets as $relative => $render) {
     }
 }
 
-// Smart pages: the Framework's catalogue and the Pro section.
+// Smart pages: the Framework's catalogue, the component sets and the Pro section.
 $iterator = new AppendIterator();
-foreach (['smart', 'pro'] as $catalogue) {
+foreach (['smart', 'sets', 'pro'] as $catalogue) {
     $iterator->append(new RecursiveIteratorIterator(new RecursiveDirectoryIterator($root . '/content/ru/' . $catalogue, FilesystemIterator::SKIP_DOTS)));
 }
 foreach ($iterator as $file) {

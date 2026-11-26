@@ -18,6 +18,9 @@ $check($actualHeader === [
     ['Утилиты', '/ru/utilities/'],
     ['Компоненты', '/ru/components/'],
     ['Смарт-компоненты', '/ru/smart/'],
+    // The component sets: a catalogue built from the sets index and a
+    // reference section per set (owner, 2026-11-26).
+    ['Наборы', '/ru/sets/'],
     // Recipes assemble the reference parts into screens: a guide-side
     // section after the references, never a reference of its own.
     ['Рецепты', '/ru/recipes/'],

@@ -1,6 +1,6 @@
 ---
 title: "Лицензия"
-description: "Платные наборы (admin, view, chat, mail, editor, chart) идут под одной общей лицензией Pro; набор эффектов бесплатен и распространяется под лицензией SIMAI Framework."
+description: "Платные наборы (admin, view, chat, editor, chart) идут под одной общей лицензией Pro; набор эффектов бесплатен и распространяется под лицензией SIMAI Framework."
 ---
 
 # Лицензия
@@ -11,7 +11,7 @@ description: "Платные наборы (admin, view, chat, mail, editor, char
 
 ## Наборы Pro
 
-Наборы `admin`, `view`, `chat`, `mail`, `editor` и `chart` идут под одной
+Наборы `admin`, `view`, `chat`, `editor` и `chart` идут под одной
 общей лицензией Pro. Отдельной лицензии на каждый набор нет.
 
 | Кто использует | Условия |

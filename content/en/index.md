@@ -54,29 +54,30 @@ Framework is open under Apache-2.0.
 :::features
 - **[Themes](/ru/guide/colour/themes/)** Light, dark and your own theme from one colour.
 - **[Updating](/ru/guide/connection/updating/)** A pinned release and the change journal.
-- **[Component sets](/ru/guide/sets/)** What a set is, connecting, versions and the licence.
+- **[Component sets](/ru/sets/)** What a set is, connecting, versions and the licence.
 - **[Working with AI](/ru/guide/standards/ai/)** The `ai.json` index and a text version of every page.
 :::
 
 ## Component sets
 
-A set is ready Smart Components for one task on top of SIMAI Framework.
-Each set has its own site; until it does, the set is documented here (in
+A set is ready Smart Components for one task on top of SIMAI Framework. All
+sets, their releases and contents are in the [Sets](/ru/sets/) section (in
 Russian).
 
 :::features
-- **[Admin — admin](/ru/pro/admin/)** Menu, work screens, settings. Pro · own site coming.
-- **[Data — view](/ru/pro/admin/table/)** A table with sorting and filters, record properties, kanban. Pro · coming.
-- **[Chat — chat](/ru/pro/chat/)** Message feed, composer, thread list. Pro · own site coming.
-- **[Mail — mail](/ru/pro/mail/)** Letter builder and viewer. Pro · own site coming.
+- **[Admin — admin](/ru/sets/admin/)** Admin menu, page frame, notifications. Pro · site [admin.simai.io](https://admin.simai.io/).
+- **[Data — view](/ru/sets/view/)** Table, record card, board, cards, calendar. Pro.
+- **[Chat — chat](/ru/sets/chat/)** Chat window, message, composer, thread list. Pro.
 :::
 
 :::features
-- **[Editor — editor](/ru/pro/editor/editor/)** Page and text editor. Pro · own site coming.
-- **Charts — chart** Charts and diagrams. Pro · coming.
-- **[Effects — effects](https://effects.simai.io/)** Background effects and animations. Free · released.
-- **[How sets work](/ru/guide/sets/)** Connecting in one line, versions, licence.
+- **[Editor — editor](/ru/sets/editor/)** The one page block editor. Pro.
+- **[Charts — chart](/ru/sets/chart/)** Charts and diagrams. Pro.
+- **[Effects — effects](/ru/sets/effects/)** Animated backgrounds. Free · site [effects.simai.io](https://effects.simai.io/).
 :::
+
+Components outside every set come with the earlier package `pro`, see the
+[Pro](/ru/pro/) section.
 
 ---
 

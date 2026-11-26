@@ -132,11 +132,12 @@ for (const [name, projection] of Object.entries(lock.package_projections ?? {}))
 
 // ---- pages ------------------------------------------------------------------
 
-// Smart pages live in two catalogues: the Framework's smart components and the
-// Pro section (simai/ui-pro). A named page is a path under content/ru.
+// Smart pages live in three catalogues: the Framework's smart components, the
+// component sets (each set a group) and the Pro section (simai/ui-pro). A named
+// page is a path under content/ru.
 const contentRoot = join(root, 'content/ru');
 const pageByName = new Map();
-for (const catalogue of ['smart', 'pro']) {
+for (const catalogue of ['smart', 'sets', 'pro']) {
   const catalogueRoot = join(contentRoot, catalogue);
   for (const group of readdirSync(catalogueRoot, {withFileTypes: true})) {
     if (!group.isDirectory()) continue;

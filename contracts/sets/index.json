@@ -1,0 +1,909 @@
+{
+  "schema": "simai.framework.set-index",
+  "schema_version": 1,
+  "summary": "Every released SIMAI component set version and the SIMAI Framework it runs over.",
+  "sets": [
+    {
+      "id": "admin",
+      "title": "SIMAI Admin",
+      "repository": "simai/ui-admin",
+      "npm": "@simai-studio/admin",
+      "licence": {
+        "class": "simai-pro",
+        "spdx": "PolyForm-Small-Business-1.0.0 OR PolyForm-Noncommercial-1.0.0 OR LicenseRef-SIMAI-Commercial"
+      },
+      "docs": "https://admin.simai.io/"
+    },
+    {
+      "id": "chart",
+      "title": "SIMAI Chart",
+      "repository": "simai/ui-chart",
+      "npm": "@simai-studio/chart",
+      "licence": {
+        "class": "simai-pro",
+        "spdx": "PolyForm-Small-Business-1.0.0 OR PolyForm-Noncommercial-1.0.0 OR LicenseRef-SIMAI-Commercial"
+      },
+      "docs": "https://chart.simai.io/"
+    },
+    {
+      "id": "chat",
+      "title": "SIMAI Chat",
+      "repository": "simai/ui-chat",
+      "npm": "@simai-studio/chat",
+      "licence": {
+        "class": "simai-pro",
+        "spdx": "PolyForm-Small-Business-1.0.0 OR PolyForm-Noncommercial-1.0.0 OR LicenseRef-SIMAI-Commercial"
+      },
+      "docs": "https://chat.simai.io/"
+    },
+    {
+      "id": "editor",
+      "title": "SIMAI Editor",
+      "repository": "simai/ui-editor",
+      "npm": "@simai-studio/editor",
+      "licence": {
+        "class": "simai-pro",
+        "spdx": "PolyForm-Small-Business-1.0.0 OR PolyForm-Noncommercial-1.0.0 OR LicenseRef-SIMAI-Commercial"
+      },
+      "docs": "https://editor.simai.io/"
+    },
+    {
+      "id": "effects",
+      "title": "SIMAI Effects",
+      "repository": "simai/ui-effects",
+      "npm": "@simai-studio/effects",
+      "licence": {
+        "class": "framework",
+        "spdx": "Apache-2.0"
+      },
+      "docs": "https://effects.simai.io/"
+    },
+    {
+      "id": "view",
+      "title": "SIMAI View",
+      "repository": "simai/ui-view",
+      "npm": "@simai-studio/view",
+      "licence": {
+        "class": "simai-pro",
+        "spdx": "PolyForm-Small-Business-1.0.0 OR PolyForm-Noncommercial-1.0.0 OR LicenseRef-SIMAI-Commercial"
+      },
+      "docs": "https://view.simai.io/"
+    }
+  ],
+  "releases": [
+    {
+      "set": "admin",
+      "release": "admin-8cff3084cfaf",
+      "version": "1.0.0",
+      "source_revision": "8cff3084cfafe4bc2aed94ddc6e88c145c9f016f",
+      "framework": {
+        "core_runtime": ">=1.61.0",
+        "source_revision": "e7ea89e07a3a6494cd2e6d4b4dd2dfa3a4d560cf",
+        "pair": "ui-9ceecc24c988"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "dd8e02bdfad76fb7eb5d52877c5ee2f16c17d0989b3a2895b7fab6d14b1de722",
+      "archive_sha256": "511407d05e8404a00f210717f2204498249781d3fd4c47c8ccef1f3fb426b7ef",
+      "published_on": "2026-11-22",
+      "range": {
+        "sha256": "004a75d122c53918c5160654f1b91d25ddb7ca76081baed6009d0132a596dadf",
+        "interface_sha256": "ad865782635eabbab1b18bba1ceec2cc1446466ea5c498d3a6cdf0c2148d7b7f"
+      }
+    },
+    {
+      "set": "admin",
+      "release": "admin-25245d70cde8",
+      "version": "1.1.0",
+      "source_revision": "25245d70cde8360fcdf795b47359220e0def72a5",
+      "framework": {
+        "core_runtime": ">=1.67.0",
+        "source_revision": "e59dbad1c10848ec4f2663f52c04aa14b7be39f6",
+        "pair": "ui-b4f79e1c58b7"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "2396f98f346dc4752749405da52ca4135981947609c995115c41671ccd12b06a",
+      "archive_sha256": "6c2b67630b2dd3d7045f1d8df26173ec4dedd30cb166a68f51dccb0be2480883",
+      "published_on": "2026-11-23",
+      "range": {
+        "sha256": "e0c0c805bd24db3ca3d97a79e52cdcae08e024ad711675f35657a44cbe28c627",
+        "interface_sha256": "dcde5ffd2a4252e43911f2f440be5d93e6613ea2be94c9603ede088328f88e9f"
+      }
+    },
+    {
+      "set": "admin",
+      "release": "admin-ebc242e8fa56",
+      "version": "1.2.0",
+      "source_revision": "ebc242e8fa56026737eb371543c9fe72c49da57c",
+      "framework": {
+        "core_runtime": ">=1.67.0",
+        "source_revision": "e59dbad1c10848ec4f2663f52c04aa14b7be39f6",
+        "pair": "ui-b4f79e1c58b7"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "581e1fdfb49cb76902ae09b967e896df4a0b8e1d37f377afddf820b77dd6e111",
+      "archive_sha256": "a2d346aaf5738e72ce33a2356b83395a8c01b9e87e07151833ae700883362d56",
+      "published_on": "2026-11-23",
+      "range": {
+        "sha256": "96ff235aac7528073b9da92eb16ca14f8a73e09bd28763cf9edf2db1e5248ce9",
+        "interface_sha256": "21ae3dcc2af04a3ac79931b74998c62d7c64ad1e9ea4c0ae3639c21f5a20e07c"
+      }
+    },
+    {
+      "set": "admin",
+      "release": "admin-13b82de3be68",
+      "version": "1.2.1",
+      "source_revision": "13b82de3be685b4e7cb8ab68d4edac0e4374e91c",
+      "framework": {
+        "core_runtime": ">=1.67.0",
+        "source_revision": "96234dd717fb11084d2cc0ae7897961f28228a41",
+        "pair": "ui-3963bfe39302"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "24306c7564eae6226e92d8f227f8e928f5587443894bde53cea0f154a5cb84e5",
+      "archive_sha256": "0a43c7f520d50b43dbd8d8873ec40c8086897d08c4d68b409b75910975292eb0",
+      "published_on": "2026-11-25",
+      "range": {
+        "sha256": "bb19011be37b9d09c739fd1c17bd4369221f6f11e8c1a914abb8f77614689264",
+        "interface_sha256": "21ae3dcc2af04a3ac79931b74998c62d7c64ad1e9ea4c0ae3639c21f5a20e07c"
+      }
+    },
+    {
+      "set": "admin",
+      "release": "admin-45b580402884",
+      "version": "1.2.2",
+      "source_revision": "45b580402884bd9d7e067d95629303b8df2a2f8a",
+      "framework": {
+        "core_runtime": ">=1.67.0",
+        "source_revision": "5e30b946fd0e620a4d00ab771af143dc286be1b8",
+        "pair": "ui-73df5d1b4d4c"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "fb2cb05c4b05db4ab9974950d51163766153ae832ab48252848f3e4aa3bebaaa",
+      "archive_sha256": "f9cafa030d548df97daedf4ed1aab52caddc50455c26d4113c82f94fb74add70",
+      "published_on": "2026-11-25",
+      "range": {
+        "sha256": "07bf1b5ef60c30c2d1dd57b1317eca1f429106010124e305d0c1a69b6878ac12",
+        "interface_sha256": "dbd82dad8deb5f6c1bdf83393369550457c55fb3d31ebf295aa9e2cab645414f"
+      }
+    },
+    {
+      "set": "chart",
+      "release": "chart-01992b554963",
+      "version": "1.0.0",
+      "source_revision": "01992b554963d2a725b55e02640bc71a11420ee4",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "5443d10d710be65429b296750b97a503de5d1d0b",
+        "pair": "ui-e7b79c3a9e05"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "c5eb7900a987bf8f245272ef3322e2126719e5bd564c0b5f6590efd1359f41c3",
+      "archive_sha256": "7dcbd68a19f56ba52347b61bbd4ba8edbf19610832065c2a079164c84b94e9cb",
+      "published_on": "2026-11-06"
+    },
+    {
+      "set": "chart",
+      "release": "chart-085f260bbb2d",
+      "version": "1.0.1",
+      "source_revision": "085f260bbb2d104c3e20fcf56cb7fce31a442bda",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "82cf89e23ce8f7eb9c255dcaf3b1f251943ae2af",
+        "pair": "ui-1ec283e856cd"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "db95bf4cf22b455b06e7fb2bdc02ded4a285576e69eb1ca66d335bb63edea6a0",
+      "archive_sha256": "abc5c30d6b8c2075ed6cf3331c8dd3a4f942b2e2a3ebc5c0acc1867920032581",
+      "published_on": "2026-11-07"
+    },
+    {
+      "set": "chart",
+      "release": "chart-41a2b6ccf3da",
+      "version": "1.0.2",
+      "source_revision": "41a2b6ccf3da8a3b78cce9b491ad6e58b24a17a1",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "195fc22bad4b725cf4f5bb3778b78fb3739e5e20",
+        "pair": "ui-b58b5dec35e4"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "2242f63483e8c06975923439a79d95cd9fe4a68b4ecb53dd110d27a1e16e059a",
+      "archive_sha256": "1f6c3b76c47385ae3f2e3adf8d0078d7328acb2e7ef3ce03b64d19eb2bd6d5b4",
+      "published_on": "2026-11-07"
+    },
+    {
+      "set": "chart",
+      "release": "chart-b9d62c6d81a0",
+      "version": "1.0.3",
+      "source_revision": "b9d62c6d81a0028ae16487583f2732cb38ff0852",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "da48ba8fde776bbbb6b01b3010d32d8475a9686e",
+        "pair": "ui-0c23f6a0af12"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "22b5d8d75ef43f0f1d124844918901de6c57124ef5fca34082aae1e9ac865e9b",
+      "archive_sha256": "56cf6859eeed33a0d6cf4852fa81b5b23fe1124a6eb4d3147a2631979f407531",
+      "published_on": "2026-11-08",
+      "range": {
+        "sha256": "bcc7e97c28466b7c71be88cf481de56a99445f5361f4e379caa4fc24adfbcdf1",
+        "interface_sha256": "339841ea702d53c97109e354afb09af94ae654234057520634dc76eff8f386ab"
+      }
+    },
+    {
+      "set": "chart",
+      "release": "chart-58ba480db497",
+      "version": "1.1.0",
+      "source_revision": "58ba480db4973161aeb10fd2858ce991fb69a64e",
+      "framework": {
+        "core_runtime": ">=1.38.0",
+        "source_revision": "44a5efda6649def849c960c11ac56b2db90693b8",
+        "pair": "ui-cb287da78ab1"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "d34a144e5d5002f9cb28c7db619072ad9bf4fef1d20162ca91817eaee502f797",
+      "archive_sha256": "f1037ca04a5a3c0519b0854d88396063f589de81da8c31ec671d486605b9434e",
+      "published_on": "2026-11-09",
+      "range": {
+        "sha256": "7bde125c3730b4389bb9a136bc302eba38ea6cb79852aa6c8780d538e4fdea2f",
+        "interface_sha256": "a308a7ff2cd57d9e4267d50dfee4ba17916dfe6d787c290c8fc5eea2f0e840e4"
+      }
+    },
+    {
+      "set": "chart",
+      "release": "chart-f5bff4e90a69",
+      "version": "1.2.0",
+      "source_revision": "f5bff4e90a69525956cdd615c3e5c8871a93c790",
+      "framework": {
+        "core_runtime": ">=1.38.0",
+        "source_revision": "10145e63b9dc3325eeffd62731b4bb5881b21c12",
+        "pair": "ui-078a4b4c6f6e"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "4b9c059881b5bdf6e43381f27d2c5a1e07d7b2179eaa46d6637b701732d0d3db",
+      "archive_sha256": "1f3ca63d8ecfaed0d85507093324ee7003f9c5d6667ae9c6cf2dfdd791f36538",
+      "published_on": "2026-11-17",
+      "range": {
+        "sha256": "5083e0536e8b17d7be0f616d640e0d1eb8c90b472b40ba59c458a7ea95199f59",
+        "interface_sha256": "c352f67d212576732b186fcfc8d7f30df62ebd04410f14a72a559fc783ed8c12"
+      }
+    },
+    {
+      "set": "chart",
+      "release": "chart-105ea59b8819",
+      "version": "1.3.0",
+      "source_revision": "105ea59b88198faef2054c3f6e0a07b71458877a",
+      "framework": {
+        "core_runtime": ">=1.38.0",
+        "source_revision": "10145e63b9dc3325eeffd62731b4bb5881b21c12",
+        "pair": "ui-078a4b4c6f6e"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "d0255be51a96f9e0199a1ef627bb70764c62c28902628c8e6c1f9091378b74eb",
+      "archive_sha256": "1b9f1c00c4546b116ebc83f9a3536f24c1db92cb37129f70325d592a62033df9",
+      "published_on": "2026-11-22",
+      "range": {
+        "sha256": "74bafa5b5f061393f20b36bc704a10a96f9490c93c96f70cef9702db4a9d9a32",
+        "interface_sha256": "6e00fdc13974c16668e4fa68410488f51f31b13bff4b1321174c781f370e6e58"
+      }
+    },
+    {
+      "set": "chat",
+      "release": "chat-306c026fa81f",
+      "version": "1.0.0",
+      "source_revision": "306c026fa81f6b2e0714c11cebb46c81de16def1",
+      "framework": {
+        "core_runtime": ">=1.51.0",
+        "source_revision": "09cf1b0f4e22af6f1d48d8ffdef496ba07f0d894",
+        "pair": "ui-994f9db407fa"
+      },
+      "requires_sets": [
+        {
+          "id": "view",
+          "range": ">=1.3.0 <2.0.0"
+        }
+      ],
+      "receipt_sha256": "76fed180fe21ce6b4ecb5767c6d79ec6e3564c2e1b161e1c8e31417e77cc591d",
+      "archive_sha256": "789fafe2a71aedfaf89b31011288e24801fb9ca262edcc69dc4fe4fe9d06d181",
+      "published_on": "2026-11-14",
+      "range": {
+        "sha256": "0b7c5990901602ef5f920a8d8fdf0105c6f5f3f0e3002a9ad0c6f6c81d83a7f7",
+        "interface_sha256": "bae0d80a41393e12bdef53c4342c68fa944691dea5a31f3a54a29b14e07ef5a8"
+      }
+    },
+    {
+      "set": "chat",
+      "release": "chat-c1685279fedc",
+      "version": "1.1.0",
+      "source_revision": "c1685279fedc9c2d1019ff7bf19a72efe2468b29",
+      "framework": {
+        "core_runtime": ">=1.58.0",
+        "source_revision": "5e30b946fd0e620a4d00ab771af143dc286be1b8",
+        "pair": "ui-73df5d1b4d4c"
+      },
+      "requires_sets": [
+        {
+          "id": "view",
+          "range": ">=1.3.0 <2.0.0"
+        }
+      ],
+      "receipt_sha256": "f34034c900cacf402481d3a0f02d2bf6e1fa202e742a7aa152ab0510d23c861b",
+      "archive_sha256": "c039489b499a55d5fc728ea1d8812f9fb7fa69326c58e32941c1ae5ec567eafb",
+      "published_on": "2026-11-26",
+      "range": {
+        "sha256": "bc8d91cd5cfa681b4aeac4d591eb52ae0cfc6d4f18ab5cc315cdff2dd160762c",
+        "interface_sha256": "e5325c4c928b815c876a6f66dca42afd4e17ca0b5c2660fc8d93e9c13f43dc2a"
+      }
+    },
+    {
+      "set": "chat",
+      "release": "chat-55344d6f995a",
+      "version": "1.1.1",
+      "source_revision": "55344d6f995ae5b07f74cea008a55e04f5952b62",
+      "framework": {
+        "core_runtime": ">=1.58.0",
+        "source_revision": "5e30b946fd0e620a4d00ab771af143dc286be1b8",
+        "pair": "ui-73df5d1b4d4c"
+      },
+      "requires_sets": [
+        {
+          "id": "view",
+          "range": ">=1.3.0 <2.0.0"
+        }
+      ],
+      "receipt_sha256": "e3200569727e11a7210e381c418293418671a0533000d5512487043f680b4256",
+      "archive_sha256": "68c72d98c324f39478fd78d1c754e5c72bc08ff7a3dcb3bdce8a5a14c99be9ab",
+      "published_on": "2026-11-26",
+      "range": {
+        "sha256": "972bf619fde697c1edebd98b2064920dad09f6dfdc66483965e60074e0374b77",
+        "interface_sha256": "e5325c4c928b815c876a6f66dca42afd4e17ca0b5c2660fc8d93e9c13f43dc2a"
+      }
+    },
+    {
+      "set": "editor",
+      "release": "editor-8057e7b4beb2",
+      "version": "1.0.0",
+      "source_revision": "8057e7b4beb2ec30ef3bfdf18485225cd5ccb073",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "54c89e61ef9b89ed683fe530d43bdbf215fbafdd",
+        "pair": "ui-1e5ec795a1ce"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "079c8e9ef2c418a884f933b0a9b3710370bd1c05f086a47e48a47d4a0164322f",
+      "archive_sha256": "39b5555fe9011af42914ca4765b938dbbb1bde13805fed102f47dc298e4b01b5",
+      "published_on": "2026-11-06"
+    },
+    {
+      "set": "editor",
+      "release": "editor-0893d3077342",
+      "version": "1.0.1",
+      "source_revision": "0893d307734271860329b0e66adfc4cabd828848",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "da48ba8fde776bbbb6b01b3010d32d8475a9686e",
+        "pair": "ui-0c23f6a0af12"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "6b8431cd57a5170597084e38eeb61d011639f5aad58b66ce2b3e505eaeff11c0",
+      "archive_sha256": "9f7d25b52d5203807131fcfda78e43c212d1d97410e83c1b6cb1f669f02bc554",
+      "published_on": "2026-11-08",
+      "range": {
+        "sha256": "3b409b223bc03e10cd81a3233e665667287f4af93c60b241a38e7088b26a5d5c",
+        "interface_sha256": "d4343591fb9b7fd14b53ed416400ada9db1f71dde496066a3877c7d9f21f0955"
+      }
+    },
+    {
+      "set": "editor",
+      "release": "editor-f142dcfc53ca",
+      "version": "1.1.0",
+      "source_revision": "f142dcfc53ca15fde9088ab6d8e2c1c821c53cdf",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "44a5efda6649def849c960c11ac56b2db90693b8",
+        "pair": "ui-cb287da78ab1"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "ae06e79d0c1208abc9a7f04a3176416079d2590bdbf3a498fba2fd043c1daf76",
+      "archive_sha256": "1e03462106648965926187103462d464d26fbb1cf54a9a02504fee047e50f5f3",
+      "published_on": "2026-11-09",
+      "range": {
+        "sha256": "bcb38c56b2d59c181fba186e23ad2b8cea61d97a03347902d8dffc1d0303596f",
+        "interface_sha256": "a20f1102b4d38061735cea240ba5896ad126cfef6efcda2a45dc53931a33ff95"
+      }
+    },
+    {
+      "set": "editor",
+      "release": "editor-6b1736f863ee",
+      "version": "1.1.1",
+      "source_revision": "6b1736f863ee5ac31f560fdc4de9db515bdf62dd",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "a29cc9989bebace9a98c235b074ce23998ad39c6",
+        "pair": "ui-b4a77681f0a7"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "89bfc29559f27a4ac38a9a54cedf8ff6cb43b310796aec2c4b41fa98777a765d",
+      "archive_sha256": "10d1e44d1c3a87da5182c93219abe21196ef2fa144f273e818df450a030d7eec",
+      "published_on": "2026-11-09",
+      "range": {
+        "sha256": "421ed830d5cde7f3f33776f41ba527adfc8e7b40577e5590d1da4a70855785f2",
+        "interface_sha256": "a20f1102b4d38061735cea240ba5896ad126cfef6efcda2a45dc53931a33ff95"
+      }
+    },
+    {
+      "set": "editor",
+      "release": "editor-9f3130485be1",
+      "version": "1.4.0",
+      "source_revision": "9f3130485be136a40ca724ab9a1a582db9e25f7d",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "1dd18375cbc23cf3392576d2e046fde52a047060",
+        "pair": "ui-dc9fc39aeb26"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "bdeee0c9de5d15b537e2fbe4d7518b18d35a331d2b8a3d340fde0528cefc928f",
+      "archive_sha256": "d0976f41a10faf2dc2141d84171a5521b70b77e60d58c651bc30c14500be15cd",
+      "published_on": "2026-11-19",
+      "range": {
+        "sha256": "7946440157b796bed2393ab545fb760004247bacea6caf7c752ba7aae057d6da",
+        "interface_sha256": "9c0c93eb26b47336097e6072bcd55dc76f2bb8184fe59bf7892846d63f2e7e6d"
+      }
+    },
+    {
+      "set": "editor",
+      "release": "editor-6912015a62bd",
+      "version": "1.5.0",
+      "source_revision": "6912015a62bd6c234e0c8f77a868885b45da60ec",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "e7ea89e07a3a6494cd2e6d4b4dd2dfa3a4d560cf",
+        "pair": "ui-9ceecc24c988"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "c6b19483136c36fa22bf1413db809f33d5dcca9e5878adf2d5908f3f10fad1fa",
+      "archive_sha256": "b8ca5029724f31dc3b1a38b143f1d6d6a61a814ae11c30a2ce66832eb47f0a49",
+      "published_on": "2026-11-22",
+      "range": {
+        "sha256": "6c249a3a64b7dc798566a988c232d891a9deb93b2974bd70c13b050c91f9c87d",
+        "interface_sha256": "9c0c93eb26b47336097e6072bcd55dc76f2bb8184fe59bf7892846d63f2e7e6d"
+      }
+    },
+    {
+      "set": "editor",
+      "release": "editor-57f16aec0183",
+      "version": "1.5.2",
+      "source_revision": "57f16aec0183562700b70328dea21104400f02aa",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "5e30b946fd0e620a4d00ab771af143dc286be1b8",
+        "pair": "ui-73df5d1b4d4c"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "6cce159bf116056d601d69be5a408b6a546cf49b747bcb7f0b8103eba1f47584",
+      "archive_sha256": "5a35cef807fbffe07f1ad2de0f1e828e485533db7ed541e28934b152a1f6a027",
+      "published_on": "2026-11-26",
+      "range": {
+        "sha256": "2c38f98ab897a4d1723094d79a152d9595fff5e961dd571a2a8a2cc3c0385546",
+        "interface_sha256": "9c0c93eb26b47336097e6072bcd55dc76f2bb8184fe59bf7892846d63f2e7e6d"
+      }
+    },
+    {
+      "set": "effects",
+      "release": "effects-ad9823f83a56",
+      "version": "1.0.0",
+      "source_revision": "ad9823f83a565ce879c2180c9f917238825c05cb",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "c4df9ae6fc057c192ffee0e6ca4e6dcdea299979",
+        "pair": "ui-eea8c0a97cc7"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "4662d93c88b267aa64c757ee1167e85dbd074c6efb60a6aaaa631d892e322fc1",
+      "archive_sha256": "f5abbd8b546820cbcf4e123408f6e688e3bc918ee5b5eb32ea6947c99851a55a",
+      "published_on": "2026-11-03"
+    },
+    {
+      "set": "view",
+      "release": "view-9c963d217188",
+      "version": "1.0.0",
+      "source_revision": "9c963d2171889103269af3cb9c4f923b3b90f86e",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "ec2f29dfa5df657a027887ec413150118740d28d",
+        "pair": "ui-62b1d9b6dc8d"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "7de36782fc755d4ea211129dbcf3798c4da90c52042debaeafeabb9947e90deb",
+      "archive_sha256": "3a1875b0ee1728377b53ca4be64994ba158fa887034afae6be4781cefe71b2ad",
+      "published_on": "2026-11-05"
+    },
+    {
+      "set": "view",
+      "release": "view-4d7070623fe1",
+      "version": "1.1.0",
+      "source_revision": "4d7070623fe181ccc5f0b7b9230098c4ea24e8dd",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "ec2f29dfa5df657a027887ec413150118740d28d",
+        "pair": "ui-62b1d9b6dc8d"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "22d59c1e66a0a6b1fcfe24d1a477044e4825a7371c5042ee47e28440f8b28ebc",
+      "archive_sha256": "8de1749c047f73f09e3009dc867cfddaee7a2676cbe8975ddc725a09b6e18442",
+      "published_on": "2026-11-05"
+    },
+    {
+      "set": "view",
+      "release": "view-f529c2354b0d",
+      "version": "1.2.0",
+      "source_revision": "f529c2354b0d0c622d0a8fa3feed19b17fefe30a",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "54c89e61ef9b89ed683fe530d43bdbf215fbafdd",
+        "pair": "ui-1e5ec795a1ce"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "b58411efba6578bc59aad5116721cad9324a99c6a7d75dfbe1cafffed625591e",
+      "archive_sha256": "b8e433f916e3e1d8cd20b5fb4a3d8411a3d0c980d545b72c964b38d91fdbccb9",
+      "published_on": "2026-11-06"
+    },
+    {
+      "set": "view",
+      "release": "view-cd0d82aeb756",
+      "version": "1.3.0",
+      "source_revision": "cd0d82aeb756245f9803c558e5464536db83c99b",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "54c89e61ef9b89ed683fe530d43bdbf215fbafdd",
+        "pair": "ui-1e5ec795a1ce"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "9e8a6ad09214c0b473ee48401eceff9d1b9c99013808173de2836d260966ff55",
+      "archive_sha256": "93d3c49be80d077e685ebf5c9b63a2a3f50bb81109d18448aa9921669e834b1e",
+      "published_on": "2026-11-07"
+    },
+    {
+      "set": "view",
+      "release": "view-99c8dd1585fd",
+      "version": "1.4.0",
+      "source_revision": "99c8dd1585fd8e573e1559e17b6b8dedf09bcab9",
+      "framework": {
+        "core_runtime": ">=1.25.0",
+        "source_revision": "da48ba8fde776bbbb6b01b3010d32d8475a9686e",
+        "pair": "ui-0c23f6a0af12"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "c9f294b9fbf875f84a6c52b4b5a3b41c1012e4325d8199c9c34927273fd7c133",
+      "archive_sha256": "505c08951a530407fcdda46da50a8303e0da73ca6de414246754ec5229827ec7",
+      "published_on": "2026-11-08",
+      "range": {
+        "sha256": "7075e54ee63ba6122052f2cacc20c346348314f19a8adf9d4146a0f09d98e05f",
+        "interface_sha256": "9653d2fb093fa9edb9b359ccda21e9a0f1fada719ec5bd5f5b9aa2369e9c63c8"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-99763f547560",
+      "version": "1.5.0",
+      "source_revision": "99763f547560857ba89511aaa963e5a7408d1d61",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "44a5efda6649def849c960c11ac56b2db90693b8",
+        "pair": "ui-cb287da78ab1"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "fafac92cd1ec784773f6725f5444a7bc8c23f9428392be2164d7fc3299b52d8b",
+      "archive_sha256": "bb7c6525d2c62fb6ea2c8de87569145e6014d1e4795587adb50bc2189148e81e",
+      "published_on": "2026-11-09",
+      "range": {
+        "sha256": "3c8aef37ee1f684fd04fc5fde974f45628561b60d558f3d32afded6f4b9cb713",
+        "interface_sha256": "5abaf62e4563ab08bf9143cb5aee675b6407eb75b505872b6063f10464fbd264"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-aea031ba718b",
+      "version": "1.5.1",
+      "source_revision": "aea031ba718b8a9cf35b8a865c167678450d5b12",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "a29cc9989bebace9a98c235b074ce23998ad39c6",
+        "pair": "ui-b4a77681f0a7"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "d69e22ae7c1d46150fff3404b1e1da37ce8f332e568cbe8a7b8790fff4c68ec9",
+      "archive_sha256": "ae168024e18cddb77c72a157bb120bda1cd330ad546b0c6c9d2e64642dd97b3b",
+      "published_on": "2026-11-09",
+      "range": {
+        "sha256": "97cad2a57a619c1e076222be1a5da2443b690ea0b1e603d7d24259f971366038",
+        "interface_sha256": "11ec138f9a61f20b8ed1fb7b6f363dca7953d526e1660f5b801aa4c56a126a07"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-23ed2acf30d7",
+      "version": "1.6.0",
+      "source_revision": "23ed2acf30d780fc550b9aafcfd535c0dc3fa040",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "7d2f4dc74fdf0a0b4fcbb37f38983c492dab6778",
+        "pair": "ui-a0370c0c99fb"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "5d99d06e47c6a1903845675263593d89613010efd750a0e828aeee4ddf037495",
+      "archive_sha256": "995426c44bb7832e425161f7e643f8e39fa75c32a5690da92d00a95b858ecfcf",
+      "published_on": "2026-11-10",
+      "range": {
+        "sha256": "148089df84db4d5a9a5993bfccaf5d894b5653b0dc9c773f76ce5c6d5b02689a",
+        "interface_sha256": "678298f5ab5fda11742bd36299aea505449403a2adff0d5f5656ffb170345ce7"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-0e589597e2d9",
+      "version": "1.7.0",
+      "source_revision": "0e589597e2d9c068990936bbddfd250369a0715f",
+      "framework": {
+        "core_runtime": ">=1.51.0",
+        "source_revision": "d25a01f9989df2ec920364a23ed76d494d91844c",
+        "pair": "ui-2bd5a3ab478a"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "054521ac3ff24bd27d500d32038ecf4451dd6243aa7f83c410d51c8edffa1dd8",
+      "archive_sha256": "b9183e5173354f70929e1d911e738eadb0936c13726c2766c1232a913fe4b33d",
+      "published_on": "2026-11-11",
+      "range": {
+        "sha256": "a2f15d403103f0de218b152218f3402453603b96f116461540b1d39a1a1ba681",
+        "interface_sha256": "e4d7734c475286106e0d073473b9ec539186759f81834d2db2207a5001b3ab6c"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-9eff67bbf11f",
+      "version": "1.7.1",
+      "source_revision": "9eff67bbf11fc24d813f1113f1ae1099a6f102b5",
+      "framework": {
+        "core_runtime": ">=1.51.0",
+        "source_revision": "8c13bf45aecaae2c31188b729ef4765fc91bffae",
+        "pair": "ui-7fb26d395af2"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "722ae108b4a63cdd40e520593f9bde5926e4440cce16cb9ea3d59d6dd633c2bb",
+      "archive_sha256": "9bae791b3599b127af6ca80bad8981f1bf7d1dc09bd4e70dbaf8e5ed874e04ae",
+      "published_on": "2026-11-12",
+      "range": {
+        "sha256": "f2ef09c17dbb970ffba402f214c01447bf6280800e97acd42b51059138771b62",
+        "interface_sha256": "da0f2c836d61d8595136c07ff96212704af8f7d6755c9c4048e54a0e41fa6897"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-80e24b1bd7cc",
+      "version": "1.8.0",
+      "source_revision": "80e24b1bd7cc9967ae6e0c81b58e7fcb89e0521d",
+      "framework": {
+        "core_runtime": ">=1.51.0",
+        "source_revision": "f92aeee745188e42285c61ac26b4753823665be2",
+        "pair": "ui-141822273efe"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "076e9b4af4e55533a732df2d0d66aae48925509f584457af4fd6ea53d7f1cd41",
+      "archive_sha256": "cecd6b34ac03cf00886ce49c4df7ac09e2ca09575c69afa5f0a6f3254559d496",
+      "published_on": "2026-11-15",
+      "range": {
+        "sha256": "713f8e93cf825bc112c2bd955352fdbac9e5a26d7b817ccd79234ea4d92eb8af",
+        "interface_sha256": "b41b60d0d749812c9c63eb23df846a767e636cfe2f50cdcd77a1cbf2e9017943"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-69a213f6773f",
+      "version": "1.8.1",
+      "source_revision": "69a213f6773f79964838883247a29fc06842f022",
+      "framework": {
+        "core_runtime": ">=1.51.0",
+        "source_revision": "f92aeee745188e42285c61ac26b4753823665be2",
+        "pair": "ui-141822273efe"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "46aa7a8419fc7dded26d857ce110c1704ec2585b3589bc739683419c029559f7",
+      "archive_sha256": "38a50aa52fb29a4f22f5099b12f73ea48a8c6e47c1267b40a27d289b83719ec8",
+      "published_on": "2026-11-15",
+      "range": {
+        "sha256": "3343929212f8b4e85127d90c1c9011cce32f1d58fd4f0496d79b629949a41c61",
+        "interface_sha256": "4c891a48ee420c6a1a99462a6244b66baa9a90e36ca94764736946cac4dc0543"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-054588ce236c",
+      "version": "1.8.2",
+      "source_revision": "054588ce236c231ef54172941c0164ffb4cf4359",
+      "framework": {
+        "core_runtime": ">=1.51.0",
+        "source_revision": "f92aeee745188e42285c61ac26b4753823665be2",
+        "pair": "ui-141822273efe"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "c1f50dea7ae5b87291e9d323f7d0b5eafa65d19f58d75f6b27b30465ba31a62c",
+      "archive_sha256": "020e5584fee7551cdfbc273d93b5b9de4710ecba1e66b178699ae02c9c036ccd",
+      "published_on": "2026-11-18",
+      "range": {
+        "sha256": "371ba5ae9f8a2b8dd16d4934ba5b3a2d5877331b220dbe6cf7f0ede5d76ef6e9",
+        "interface_sha256": "4c891a48ee420c6a1a99462a6244b66baa9a90e36ca94764736946cac4dc0543"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-0bd7d7284c5a",
+      "version": "1.8.3",
+      "source_revision": "0bd7d7284c5aa62ce29c92176014bdc5f7b1491f",
+      "framework": {
+        "core_runtime": ">=1.51.0",
+        "source_revision": "f92aeee745188e42285c61ac26b4753823665be2",
+        "pair": "ui-141822273efe"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "3081258bc0575af8c3f3e57da8f8bc165d76236cdccd738ddc83baea51038317",
+      "archive_sha256": "3fe6f4f6c047763d73b8f7547540dfa60f13e14dfc00fdf88e20f581dac6e8dd",
+      "published_on": "2026-11-18",
+      "range": {
+        "sha256": "d56311db9aee18543403e3f7dd3e6f0e3c4220abdbecbad633111c9f541ac3d6",
+        "interface_sha256": "4c891a48ee420c6a1a99462a6244b66baa9a90e36ca94764736946cac4dc0543"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-acd69c85b6aa",
+      "version": "1.9.0",
+      "source_revision": "acd69c85b6aa1043ec58ed02707a30139a22e007",
+      "framework": {
+        "core_runtime": ">=1.51.0",
+        "source_revision": "1dd18375cbc23cf3392576d2e046fde52a047060",
+        "pair": "ui-dc9fc39aeb26"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "fe959b5efb020c5c2f7f2d672fd01e5aa3443f86e90f24e4cca25c0fc879b8bf",
+      "archive_sha256": "74d4d205905d32c36243af110309b06c69c76bb67b8e4ecdbbc2672b432b1e9c",
+      "published_on": "2026-11-19",
+      "range": {
+        "sha256": "8120198344422ae33f27959bf97da4a6f074c0a6c33d7def2b917a13c6e8f4b3",
+        "interface_sha256": "499c9fee252e3b8a2d45126ffa532ee05c7361339bc087d6bbee7888eacaeb14"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-705a90193256",
+      "version": "1.10.0",
+      "source_revision": "705a901932564ad4f6642caa4312988f52f70e7c",
+      "framework": {
+        "core_runtime": ">=1.51.0",
+        "source_revision": "049a2ba3dc7d35cbec5c95eb495fab71eddac6f2",
+        "pair": "ui-b654460cad2a"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "1855b956d0e8fb1d499eb1ffd7fb97aab5e8a839ebfa280655a489dd67181195",
+      "archive_sha256": "43f367b092f2e265d9ede0a0724dd23b2afc49c9ec71eb85be87e1b9e2bfa0ed",
+      "published_on": "2026-11-21",
+      "range": {
+        "sha256": "30d1942fb4045553e07a37e1ed4f8fccf5ab9f3dafdb806b8c6ef3ec8c211e33",
+        "interface_sha256": "0727222465583b88444621fcd8d8c092244c26471578be638f0de4e4d2f458a3"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-3dc9ad31d0f4",
+      "version": "1.10.1",
+      "source_revision": "3dc9ad31d0f43ee94b52256145a6f8c9ba00ccb6",
+      "framework": {
+        "core_runtime": ">=1.51.0",
+        "source_revision": "049a2ba3dc7d35cbec5c95eb495fab71eddac6f2",
+        "pair": "ui-b654460cad2a"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "598373d43fa7f852d860636575507cde202ad351e5b8bef7878a270aa62ab52e",
+      "archive_sha256": "ccea424f9d8095171b88d46ecd3a47513695fa6e823ef11bfa92d66cae75ce87",
+      "published_on": "2026-11-21",
+      "range": {
+        "sha256": "52c362e8716c20f00c00a1b1308fd817bba01dc5a59213a01e3418bf28d078eb",
+        "interface_sha256": "0727222465583b88444621fcd8d8c092244c26471578be638f0de4e4d2f458a3"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-2cc3a6afbc95",
+      "version": "1.11.0",
+      "source_revision": "2cc3a6afbc9572332779e564dab20f33fe1db288",
+      "framework": {
+        "core_runtime": ">=1.51.0",
+        "source_revision": "049a2ba3dc7d35cbec5c95eb495fab71eddac6f2",
+        "pair": "ui-b654460cad2a"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "8c07ad494018f151ce320d9309d311cb2ad5ba01ab7b2f187e91b82fc29f72f3",
+      "archive_sha256": "21f070c084df01d471db98ae8c2e0bc5a6824cd4885439842040973bb5ef703e",
+      "published_on": "2026-11-22",
+      "range": {
+        "sha256": "5917e433b18b2f94f2e5d12ff13080d42acf0db16442efe62d45ccb29f823cca",
+        "interface_sha256": "85c29253a44d86249e6a750d4f460c155647ae51fb240edec134d502c54a01e6"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-974a2524bd40",
+      "version": "1.17.0",
+      "source_revision": "974a2524bd407a670469560431097bb86700a758",
+      "framework": {
+        "core_runtime": ">=1.67.0",
+        "source_revision": "e59dbad1c10848ec4f2663f52c04aa14b7be39f6",
+        "pair": "ui-b4f79e1c58b7"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "d4f34785cfc4b1115e761048f6fda000f49cb3bf157d4d38b5f1812a8fe59884",
+      "archive_sha256": "53bd4d3c75857376d821063cbe8b788a1b81678f3f286f4f3716327a8a38ac77",
+      "published_on": "2026-11-23",
+      "range": {
+        "sha256": "4300bc3839983361e29c71fc0b52e2bab4facf3bcb5f652f84e0ed5b6f55d726",
+        "interface_sha256": "00bdbf526b4fdf05b0a813add8794e3ef6b168dbdc52d849ddc6a86e456874b6"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-390e92b1d643",
+      "version": "1.18.0",
+      "source_revision": "390e92b1d643fb7c8e1b3d0cb112a9479fa1660d",
+      "framework": {
+        "core_runtime": ">=1.67.0",
+        "source_revision": "e59dbad1c10848ec4f2663f52c04aa14b7be39f6",
+        "pair": "ui-b4f79e1c58b7"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "8a4607ae76ea163734b51358d275c4d914ca8cb0484e132b17053b5b2cf042ce",
+      "archive_sha256": "d7d4616f5a59794ce143669188e0a4b3e93a18a45903a07b421a397ac17cf48d",
+      "published_on": "2026-11-24",
+      "range": {
+        "sha256": "54084f311933bf10de870633df79b97a3c129aee33955292cd9daeac94f86006",
+        "interface_sha256": "00bdbf526b4fdf05b0a813add8794e3ef6b168dbdc52d849ddc6a86e456874b6"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-f5d10cd517d2",
+      "version": "1.19.0",
+      "source_revision": "f5d10cd517d2bc42cede640665397687732957b3",
+      "framework": {
+        "core_runtime": ">=1.68.0",
+        "source_revision": "96234dd717fb11084d2cc0ae7897961f28228a41",
+        "pair": "ui-3963bfe39302"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "b039d7e2e2dd0a9fe8a8160d4a72d303f59d1cc59b514c0098112d6eec729722",
+      "archive_sha256": "9494d2ed7a12794d9ce970809f7a13394db2e8f03817fac657580bff1dd03aa3",
+      "published_on": "2026-11-25",
+      "range": {
+        "sha256": "042153416b7f622ee32b8ccecfabe1202bbcbf47a16070506666b29e0e074a9e",
+        "interface_sha256": "516cb9d404e9fe70307a256acad796418736f6245be3e31549c2b7224a16bfc9"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-4bbad6d3dc5a",
+      "version": "1.19.1",
+      "source_revision": "4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132",
+      "framework": {
+        "core_runtime": ">=1.69.0",
+        "source_revision": "5e30b946fd0e620a4d00ab771af143dc286be1b8",
+        "pair": "ui-73df5d1b4d4c"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "cd9db60bd0daed9ca6c2f9f5960cdb9c0bb033b7e0dc88fd8a039154c6b94e24",
+      "archive_sha256": "1a1fc0fd30cdf40fa89d0bee9355414bec23ed5062410a0ed9b1204a014a7fd7",
+      "published_on": "2026-11-26",
+      "range": {
+        "sha256": "453db0990d4670d8b96e77de8718752a7a5cf7cd2c3e69193e6a4efbfc5f5118",
+        "interface_sha256": "ffd499d584bd3a82003e281342d2e310cf3ae637921588c68058152cf6440b37"
+      }
+    }
+  ]
+}

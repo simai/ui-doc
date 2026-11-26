@@ -167,5 +167,5 @@ picker.addEventListener('sf-profile-picker-select', (event) => openProfile(event
 
 ## См. также
 
-- [Представление свойств](/ru/pro/admin/property-view/)
-- [Меню администратора](/ru/pro/admin/admin-menu/)
+- [Представление свойств](/ru/sets/view/properties/)
+- [Меню администратора](/ru/sets/admin/admin-menu/)

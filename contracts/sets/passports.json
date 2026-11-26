@@ -1,0 +1,262 @@
+{
+  "schema": "ui-doc.sets-passports.v1",
+  "index_sha256": "456e8492fcb1a53198bec4ea96502af3c7fb930f63073ecfe0b03a45f5f99f11",
+  "sets": {
+    "admin": {
+      "release": "admin-45b580402884",
+      "version": "1.2.2",
+      "source_revision": "45b580402884bd9d7e067d95629303b8df2a2f8a",
+      "pair": "ui-73df5d1b4d4c",
+      "core_runtime": ">=1.67.0",
+      "requires_sets": [],
+      "published_on": "2026-11-25",
+      "components": [
+        {
+          "element": "sf-admin-menu",
+          "status": "released",
+          "version": "1.17.2"
+        },
+        {
+          "element": "sf-admin-shell",
+          "status": "preview",
+          "version": "1.0.1"
+        },
+        {
+          "element": "sf-admin-notifications",
+          "status": "preview",
+          "version": "1.0.0"
+        },
+        {
+          "element": "sf-admin-activity",
+          "status": "preview",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    "chart": {
+      "release": "chart-105ea59b8819",
+      "version": "1.3.0",
+      "source_revision": "105ea59b88198faef2054c3f6e0a07b71458877a",
+      "pair": "ui-078a4b4c6f6e",
+      "core_runtime": ">=1.38.0",
+      "requires_sets": [],
+      "published_on": "2026-11-22",
+      "components": [
+        {
+          "element": "sf-chart-bar",
+          "status": "preview",
+          "version": "0.6.0"
+        },
+        {
+          "element": "sf-chart-box",
+          "status": "preview",
+          "version": "0.2.0"
+        },
+        {
+          "element": "sf-chart-candlestick",
+          "status": "preview",
+          "version": "0.1.1"
+        },
+        {
+          "element": "sf-chart-funnel",
+          "status": "preview",
+          "version": "0.1.1"
+        },
+        {
+          "element": "sf-chart-gauge",
+          "status": "preview",
+          "version": "0.1.1"
+        },
+        {
+          "element": "sf-chart-heatmap",
+          "status": "preview",
+          "version": "0.1.2"
+        },
+        {
+          "element": "sf-chart-line",
+          "status": "preview",
+          "version": "0.5.0"
+        },
+        {
+          "element": "sf-chart-map",
+          "status": "preview",
+          "version": "0.1.1"
+        },
+        {
+          "element": "sf-chart-metric",
+          "status": "preview",
+          "version": "1.0.0"
+        },
+        {
+          "element": "sf-chart-parts",
+          "status": "preview",
+          "version": "0.4.0"
+        },
+        {
+          "element": "sf-chart-pie",
+          "status": "preview",
+          "version": "0.4.0"
+        },
+        {
+          "element": "sf-chart-radar",
+          "status": "preview",
+          "version": "0.2.0"
+        },
+        {
+          "element": "sf-chart-sankey",
+          "status": "preview",
+          "version": "0.1.1"
+        },
+        {
+          "element": "sf-chart-scatter",
+          "status": "preview",
+          "version": "0.2.0"
+        },
+        {
+          "element": "sf-chart-sparkline",
+          "status": "preview",
+          "version": "0.2.1"
+        },
+        {
+          "element": "sf-chart-sunburst",
+          "status": "preview",
+          "version": "0.1.1"
+        },
+        {
+          "element": "sf-chart-timeline",
+          "status": "preview",
+          "version": "0.1.1"
+        },
+        {
+          "element": "sf-chart-treemap",
+          "status": "preview",
+          "version": "0.1.1"
+        },
+        {
+          "element": "sf-chart-waterfall",
+          "status": "preview",
+          "version": "0.2.0"
+        }
+      ]
+    },
+    "chat": {
+      "release": "chat-55344d6f995a",
+      "version": "1.1.1",
+      "source_revision": "55344d6f995ae5b07f74cea008a55e04f5952b62",
+      "pair": "ui-73df5d1b4d4c",
+      "core_runtime": ">=1.58.0",
+      "requires_sets": [
+        {
+          "id": "view",
+          "range": ">=1.3.0 <2.0.0"
+        }
+      ],
+      "published_on": "2026-11-26",
+      "components": [
+        {
+          "element": "sf-chat-window",
+          "status": "released",
+          "version": "1.14.5"
+        },
+        {
+          "element": "sf-chat-message",
+          "status": "released",
+          "version": "1.8.1"
+        },
+        {
+          "element": "sf-chat-composer",
+          "status": "released",
+          "version": "1.3.0"
+        },
+        {
+          "element": "sf-chat-interlocutor",
+          "status": "released",
+          "version": "1.0.9"
+        },
+        {
+          "element": "sf-chat-threads",
+          "status": "released",
+          "version": "2.0.5"
+        }
+      ]
+    },
+    "editor": {
+      "release": "editor-57f16aec0183",
+      "version": "1.5.2",
+      "source_revision": "57f16aec0183562700b70328dea21104400f02aa",
+      "pair": "ui-73df5d1b4d4c",
+      "core_runtime": ">=1.43.0",
+      "requires_sets": [],
+      "published_on": "2026-11-26",
+      "components": [
+        {
+          "element": "sf-editor",
+          "status": "released",
+          "version": "1.5.2"
+        }
+      ]
+    },
+    "effects": {
+      "release": "effects-ad9823f83a56",
+      "version": "1.0.0",
+      "source_revision": "ad9823f83a565ce879c2180c9f917238825c05cb",
+      "pair": "ui-eea8c0a97cc7",
+      "core_runtime": ">=1.25.0",
+      "requires_sets": [],
+      "published_on": "2026-11-03",
+      "components": [
+        {
+          "element": "sf-effect",
+          "status": "preview",
+          "version": null
+        }
+      ]
+    },
+    "view": {
+      "release": "view-4bbad6d3dc5a",
+      "version": "1.19.1",
+      "source_revision": "4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132",
+      "pair": "ui-73df5d1b4d4c",
+      "core_runtime": ">=1.69.0",
+      "requires_sets": [],
+      "published_on": "2026-11-26",
+      "components": [
+        {
+          "element": "sf-view",
+          "status": "released",
+          "version": "1.40.1"
+        },
+        {
+          "element": "sf-view-table",
+          "status": "released",
+          "version": "1.39.1"
+        },
+        {
+          "element": "sf-view-properties",
+          "status": "released",
+          "version": "1.32.1"
+        },
+        {
+          "element": "sf-view-flow",
+          "status": "preview",
+          "version": "1.3.0"
+        },
+        {
+          "element": "sf-view-board",
+          "status": "preview",
+          "version": "1.5.1"
+        },
+        {
+          "element": "sf-view-cards",
+          "status": "preview",
+          "version": "1.5.3"
+        },
+        {
+          "element": "sf-view-calendar",
+          "status": "preview",
+          "version": "1.3.2"
+        }
+      ]
+    }
+  }
+}

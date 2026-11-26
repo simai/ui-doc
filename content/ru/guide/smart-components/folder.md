@@ -30,7 +30,7 @@ flowchart TB
 ui-admin и ui-chat. SIMAI Framework выходит под лицензией Apache-2.0.
 
 - Компоненты SIMAI делают в SIMAI Framework и в его
-  [наборах компонентов](/ru/guide/sets/) (view, chat, mail, editor, effects,
+  [наборах компонентов](/ru/sets/) (view, chat, mail, editor, effects,
   chart, pro). Имена `sf-` дают только они.
 - Продукт и эталонное приложение своих наборов компонентов не делают. Если
   нужного компонента нет, его делают в наборе, а базовый — в SIMAI Framework.

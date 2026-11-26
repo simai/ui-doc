@@ -58,7 +58,8 @@
             "@docs:property-types:check",
             "@docs:usage:check",
             "@php scripts/audit-smart-lessons.php",
-            "@php scripts/test-recipe-edition.php"
+            "@php scripts/test-recipe-edition.php",
+            "@docs:sets:check"
         ],
         "docs:example-contrast:check": "node scripts/audit-example-contrast.mjs",
         "docs:illustrations:build": [
@@ -105,7 +106,9 @@
         "docs:property-types:build": "node scripts/build-property-types-reference.mjs",
         "docs:property-types:check": "node scripts/build-property-types-reference.mjs --check",
         "docs:usage:check": "node scripts/build-unit-usage.mjs --check",
-        "docs:standards:check": "node scripts/sync-framework-standards.mjs --check"
+        "docs:standards:check": "node scripts/sync-framework-standards.mjs --check",
+        "docs:sets:build": "node scripts/build-sets-catalogue.mjs",
+        "docs:sets:check": "node scripts/build-sets-catalogue.mjs --check"
     },
     "config": {
         "allow-plugins": false,

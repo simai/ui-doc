@@ -22,7 +22,7 @@ description: "Как отметить несколько строк и сдел�
 :::example {id="recipes/bulk-actions/overview" label="Новости" preview=sandbox log="sf-view-table-select sf-confirm-answer sf-modal-closed" log_console=true log_open=false}
 :::
 
-Таблица — компонент [Представление данных](/ru/pro/admin/table/) набора Pro.
+Таблица — компонент [Представление данных](/ru/sets/view/table/) набора Pro.
 Строку «Выбрано N» собирает страница по событию выбора.
 
 ## Когда брать
@@ -72,10 +72,10 @@ description: "Как отметить несколько строк и сдел�
 
 | Часть | Компонент | Как задано |
 |:---|:---|:---|
-| Флажок строки и «выбрать все» в шапке | [Представление данных](/ru/pro/admin/table/) | выбор встроен; событие `sf-view-table-select` с `ids` |
+| Флажок строки и «выбрать все» в шапке | [Представление данных](/ru/sets/view/table/) | выбор встроен; событие `sf-view-table-select` с `ids` |
 | Строка «Выбрано N» на месте панели | страница | по `sf-view-table-select`: число, «Снять выбор», действия через 8 |
 | Действия выбора — кнопки с рамкой; опасное последним | [Кнопка](/ru/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"`; «Удалить» — `status="danger"` |
-| У строки до трёх значков, остальное в «⋯» | [Представление данных](/ru/pro/admin/table/) | `quick-actions`, `row-actions-visible="always"` |
+| У строки до трёх значков, остальное в «⋯» | [Представление данных](/ru/sets/view/table/) | `quick-actions`, `row-actions-visible="always"` |
 | Вопрос: залитая «Удалить», тихая «Отмена», фокус на «Отмене» | [Окно](/ru/smart/overlays/modal/) и [Подтверждение](/ru/smart/actions/confirm/) | `sf-modal size="question" initial-focus="safe"`, внутри `sf-confirm status="danger" destructive appearance="window"` |
 | После — «Удалено N» с «Отменить» | [`SF.notify`](/ru/guide/functions/actions/notify/) | `action: {label: 'Отменить'}` |
 
@@ -141,4 +141,4 @@ description: "Как отметить несколько строк и сдел�
 - [Панель над списком](/ru/recipes/find/list-toolbar/)
 - [Удаление](/ru/recipes/remove/delete/)
 - [Какое сообщение выбрать](/ru/recipes/notify/which-message/)
-- [Представление данных](/ru/pro/admin/table/), [Подтверждение](/ru/smart/actions/confirm/)
+- [Представление данных](/ru/sets/view/table/), [Подтверждение](/ru/smart/actions/confirm/)

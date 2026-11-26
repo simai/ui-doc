@@ -1907,7 +1907,7 @@
       ]
     },
     {
-      "place": "content/ru/guide/sets/names.md",
+      "place": "content/ru/sets/names.md",
       "units": [
         {
           "id": "smart.button",
@@ -3657,7 +3657,7 @@
       ]
     },
     {
-      "place": "content/ru/pro/admin/admin-menu.md",
+      "place": "content/ru/sets/admin/admin-menu.md",
       "units": [
         {
           "id": "port.simai.admin-navigation-port",
@@ -3674,7 +3674,7 @@
       ]
     },
     {
-      "place": "content/ru/pro/admin/property-view.md",
+      "place": "content/ru/sets/view/properties.md",
       "units": [
         {
           "id": "port.simai.property-view-port",
@@ -3703,7 +3703,7 @@
       ]
     },
     {
-      "place": "content/ru/pro/admin/table.md",
+      "place": "content/ru/sets/view/table.md",
       "units": [
         {
           "id": "port.simai.dataview-port",
@@ -3738,7 +3738,7 @@
       ]
     },
     {
-      "place": "content/ru/pro/chat/chat-interlocutor.md",
+      "place": "content/ru/sets/chat/chat-interlocutor.md",
       "units": [
         {
           "id": "smart.menu-context",
@@ -3749,7 +3749,7 @@
       ]
     },
     {
-      "place": "content/ru/pro/chat/chat-message.md",
+      "place": "content/ru/sets/chat/chat-message.md",
       "units": [
         {
           "id": "smart.avatar",
@@ -3772,7 +3772,7 @@
       ]
     },
     {
-      "place": "content/ru/pro/chat/chat-threads.md",
+      "place": "content/ru/sets/chat/chat-threads.md",
       "units": [
         {
           "id": "smart.avatar",
@@ -3795,7 +3795,7 @@
       ]
     },
     {
-      "place": "content/ru/pro/chat/chat-window.md",
+      "place": "content/ru/sets/chat/chat-window.md",
       "units": [
         {
           "id": "port.simai.chat-port",
@@ -3852,7 +3852,7 @@
       ]
     },
     {
-      "place": "content/ru/pro/editor/editor.md",
+      "place": "content/ru/sets/editor/editor.md",
       "units": [
         {
           "id": "smart.button-icon",

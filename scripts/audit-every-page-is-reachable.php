@@ -43,9 +43,9 @@ foreach ($header['header_navigation']['items'] ?? [] as $item) {
 }
 
 // The home page is the other entry: a section it links into is reachable
-// from every page through the brand link. Component sets leave the header
-// (owner, 2026-11-06): their cards on the home page lead into the Pro tree
-// until each set has its own site.
+// from every page through the brand link. The component sets have their own
+// header entry (owner, 2026-11-26); the earlier Pro package is reached from
+// the home page.
 $home = (string) file_get_contents($content . '/index.md');
 if (preg_match_all('#\]\(/ru/([a-z0-9-]+)/#', $home, $homeLinks)) {
     foreach (array_unique($homeLinks[1]) as $linked) {

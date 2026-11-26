@@ -232,23 +232,10 @@
     }
   },
   "pro": {
-    "admin": {
-      "title": "Админка",
-      "items": [
-        "admin-menu",
-        "property-view",
-        "table"
-      ]
-    },
     "chat": {
       "title": "Чат",
       "items": [
-        "chat-window",
-        "chat-threads",
-        "message-log",
-        "chat-composer",
-        "chat-message",
-        "chat-interlocutor"
+        "message-log"
       ]
     },
     "mail": {
@@ -264,9 +251,7 @@
     "editor": {
       "title": "Редактор страниц",
       "items": [
-        "editor",
-        "editor-content",
-        "blocks"
+        "editor-content"
       ]
     }
   }

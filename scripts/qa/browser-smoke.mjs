@@ -48,7 +48,7 @@ export const SMOKE_PAGES = [
   '/ru/components/navigation/menu/',
   '/ru/smart/overlays/drawer/',
   '/ru/smart/overlays/modal/',
-  '/ru/pro/admin/table/',
+  '/ru/sets/view/table/',
   '/ru/utilities/',
   '/ru/utilities/tables/',
   // English shows the Russian original with a notice until a translation is

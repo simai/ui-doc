@@ -83,8 +83,9 @@ const walk = (dir) => {
     else if (entry.name.endsWith('.md')) pages.set(entry.name.slice(0, -3), full);
   }
 };
-// Smart pages: the Framework's catalogue and the Pro section.
+// Smart pages: the Framework's catalogue, the component sets and the Pro section.
 walk(path.join(projectRoot, 'content/ru/smart'));
+walk(path.join(projectRoot, 'content/ru/sets'));
 walk(path.join(projectRoot, 'content/ru/pro'));
 
 // A folder renamed by a tag rename keeps the page written under its old name;

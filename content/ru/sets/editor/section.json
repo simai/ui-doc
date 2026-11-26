@@ -1,0 +1,5 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Редактор страниц",
+  "navigation": {"order": 80}
+}

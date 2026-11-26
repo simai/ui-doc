@@ -113,4 +113,4 @@ profile: reference
 
 - **[Основа Admin Menu](/ru/components/internal/admin-menu/)** — низкоуровневый
   визуальный контракт для разработчиков Framework. Пользовательский сценарий
-  документирован только как [Меню администратора](/ru/pro/admin/admin-menu/).
+  документирован только как [Меню администратора](/ru/sets/admin/admin-menu/).

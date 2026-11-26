@@ -34,6 +34,11 @@
         "href": "/ru/smart/"
       },
       {
+        "id": "sets",
+        "label": "Наборы",
+        "href": "/ru/sets/"
+      },
+      {
         "id": "recipes",
         "label": "Рецепты",
         "href": "/ru/recipes/"

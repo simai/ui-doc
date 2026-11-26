@@ -129,7 +129,7 @@
       ]
     },
     {
-      "path": "content/ru/pro/editor/blocks.md",
+      "path": "content/ru/sets/editor/blocks.md",
       "snippets": [
         "kits/block/check.mjs",
         "BLOCK_CHECK_PASS"

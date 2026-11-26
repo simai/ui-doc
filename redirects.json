@@ -1928,7 +1928,7 @@
     },
     {
       "from": "ru/smart-components/complex/admin-menu",
-      "to": "ru/pro/admin/admin-menu"
+      "to": "ru/sets/admin/admin-menu"
     },
     {
       "from": "ru/smart-components/connection",
@@ -1972,7 +1972,7 @@
     },
     {
       "from": "ru/smart-components/reference/admin-menu",
-      "to": "ru/pro/admin/admin-menu"
+      "to": "ru/sets/admin/admin-menu"
     },
     {
       "from": "ru/smart-components/reference/alert",
@@ -2136,7 +2136,7 @@
     },
     {
       "from": "ru/smart-components/reference/table",
-      "to": "ru/pro/admin/table"
+      "to": "ru/sets/view/table"
     },
     {
       "from": "ru/smart-components/reference/tabs",
@@ -3512,15 +3512,15 @@
     },
     {
       "from": "ru/smart-components/composite/admin-menu",
-      "to": "ru/pro/admin/admin-menu"
+      "to": "ru/sets/admin/admin-menu"
     },
     {
       "from": "ru/smart-components/composite/property-view",
-      "to": "ru/pro/admin/property-view"
+      "to": "ru/sets/view/properties"
     },
     {
       "from": "ru/smart-components/content/table",
-      "to": "ru/pro/admin/table"
+      "to": "ru/sets/view/table"
     },
     {
       "from": "ru/smart-components/composite/change-confirm",
@@ -3528,11 +3528,11 @@
     },
     {
       "from": "ru/smart-components/composite/chat-window",
-      "to": "ru/pro/chat/chat-window"
+      "to": "ru/sets/chat/chat-window"
     },
     {
       "from": "ru/smart-components/composite/thread-list",
-      "to": "ru/pro/chat/chat-threads"
+      "to": "ru/sets/chat/chat-threads"
     },
     {
       "from": "ru/smart-components/composite/message-log",
@@ -3540,15 +3540,15 @@
     },
     {
       "from": "ru/smart-components/composite/chat-composer",
-      "to": "ru/pro/chat/chat-composer"
+      "to": "ru/sets/chat/chat-composer"
     },
     {
       "from": "ru/smart-components/composite/chat-message",
-      "to": "ru/pro/chat/chat-message"
+      "to": "ru/sets/chat/chat-message"
     },
     {
       "from": "ru/smart-components/composite/chat-interlocutor",
-      "to": "ru/pro/chat/chat-interlocutor"
+      "to": "ru/sets/chat/chat-interlocutor"
     },
     {
       "from": "ru/smart-components/composite/mail-letters",
@@ -3896,7 +3896,7 @@
     },
     {
       "from": "ru/pro/chat/thread-list",
-      "to": "ru/pro/chat/chat-threads"
+      "to": "ru/sets/chat/chat-threads"
     },
     {
       "from": "ru/pro/editor/content-editor",
@@ -4961,6 +4961,70 @@
     {
       "from": "ru/guide/practical",
       "to": "ru/guide/standards/ai"
+    },
+    {
+      "from": "ru/guide/sets/connect",
+      "to": "ru/sets/connect"
+    },
+    {
+      "from": "ru/guide/sets/licence",
+      "to": "ru/sets/licence"
+    },
+    {
+      "from": "ru/guide/sets/names",
+      "to": "ru/sets/names"
+    },
+    {
+      "from": "ru/guide/sets/versions",
+      "to": "ru/sets/versions"
+    },
+    {
+      "from": "ru/guide/sets",
+      "to": "ru/sets"
+    },
+    {
+      "from": "ru/pro/admin/admin-menu",
+      "to": "ru/sets/admin/admin-menu"
+    },
+    {
+      "from": "ru/pro/admin/table",
+      "to": "ru/sets/view/table"
+    },
+    {
+      "from": "ru/pro/admin/property-view",
+      "to": "ru/sets/view/properties"
+    },
+    {
+      "from": "ru/pro/admin",
+      "to": "ru/sets/admin"
+    },
+    {
+      "from": "ru/pro/editor/editor",
+      "to": "ru/sets/editor/editor"
+    },
+    {
+      "from": "ru/pro/editor/blocks",
+      "to": "ru/sets/editor/blocks"
+    },
+    {
+      "from": "ru/pro/chat/chat-window",
+      "to": "ru/sets/chat/chat-window"
+    },
+    {
+      "from": "ru/pro/chat/chat-threads",
+      "to": "ru/sets/chat/chat-threads"
+    },
+    {
+      "from": "ru/pro/chat/chat-composer",
+      "to": "ru/sets/chat/chat-composer"
+    },
+    {
+      "from": "ru/pro/chat/chat-message",
+      "to": "ru/sets/chat/chat-message"
+    },
+    {
+      "from": "ru/pro/chat/chat-interlocutor",
+      "to": "ru/sets/chat/chat-interlocutor"
     }
   ]
 }

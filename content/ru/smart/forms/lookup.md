@@ -226,7 +226,7 @@ tags.addEventListener('create', (event) => {
   отправляются.
 
 Это то же значение, что у поля-справочника в
-[карточке свойств](/ru/pro/admin/property-view/).
+[карточке свойств](/ru/sets/view/properties/).
 
 | Событие | Когда приходит |
 |:---|:---|

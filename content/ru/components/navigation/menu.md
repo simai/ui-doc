@@ -155,7 +155,7 @@ profile: reference
 остаются в имени ссылки. Счётчик переходит на иконку и встаёт в её верхний
 угол так же, как [бейдж на якоре](/ru/components/feedback/badges/#бейдж-на-якоре)
 шага `1`, с кольцом. Ветки в рейке не раскрываются. Компактная панель
-[Меню администратора](/ru/pro/admin/admin-menu/) так же переносит
+[Меню администратора](/ru/sets/admin/admin-menu/) так же переносит
 счётчик пункта на его иконку.
 
 :::example {id="components/menu/compact" label="Счётчики и рейка"}
@@ -343,4 +343,4 @@ profile: reference
 - [Контекстное меню](/ru/components/navigation/context-menu/)
 - [Хлебные крошки](/ru/components/navigation/breadcrumbs/)
 - [Меню — смарт-компонент](/ru/smart/navigation/menu/)
-- [Меню администратора — смарт-компонент](/ru/pro/admin/admin-menu/)
+- [Меню администратора — смарт-компонент](/ru/sets/admin/admin-menu/)
