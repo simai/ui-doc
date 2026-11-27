@@ -5,7 +5,7 @@ description: "Показывает серверную коллекцию таб�
 
 # Таблица
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.40.1]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.39.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.40.0]{variant=outline scheme=on-surface size=1/2}
 
 Представление данных показывает записи из базы таблицей: товары, заказы,
 пользователи. Над таблицей — поиск и фильтры, в строках — выбор и действия,
@@ -798,7 +798,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## Справочник API
 
-Раздел собран из манифеста компонентов пакета `view` выпуска `view-4bbad6d3dc5a` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонентов пакета `view` выпуска `view-7ea7e90364f7` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -808,7 +808,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 |:---|:---|
 | Тег | `<sf-view>` |
 | Назначение | Представление данных под управлением элемента: панель инструментов, содержимое и пагинация вокруг отдельного порта данных. |
-| Контракт | `smart.view`, версия `1.40.1` |
+| Контракт | `smart.view`, версия `1.41.0` |
 | Поставка | пакет `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
@@ -934,8 +934,8 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 #### Источник
 
-- `simai/ui-view@4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132:package/src/smart/view`
-- `simai/ui-view@4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132:package/src/smart/view/rule.js#name=cl-view`
+- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view`
+- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view/rule.js#name=cl-view`
 
 ### `<sf-view-table>`
 
@@ -943,7 +943,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 |:---|:---|
 | Тег | `<sf-view-table>` |
 | Назначение | Полное представление коллекции с серверными данными: поиск, фильтры, настройки таблицы, действия над строками и массовые действия, пагинация. |
-| Контракт | `smart.view-table`, версия `1.39.1` |
+| Контракт | `smart.view-table`, версия `1.40.0` |
 | Поставка | пакет `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
@@ -1120,8 +1120,8 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 #### Источник
 
-- `simai/ui-view@4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132:package/src/smart/view-table`
-- `simai/ui-view@4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132:package/src/smart/view-table/rule.js#name=cl-view-table`
+- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view-table`
+- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view-table/rule.js#name=cl-view-table`
 
 ## См. также
 

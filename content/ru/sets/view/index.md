@@ -45,7 +45,7 @@ Framework: [Список](/ru/smart/content/list/) и
 
 Сведения собраны из каталога выпусков `@simai-studio/sets` и паспорта набора.
 
-- Версия: **1.19.1**, выпуск `view-4bbad6d3dc5a` от 26.11.2026, собран над SIMAI Framework `ui-73df5d1b4d4c` (ядро `>=1.69.0`)
-- Компоненты: `sf-view` 1.40.1, `sf-view-table` 1.39.1, `sf-view-properties` 1.32.1, `sf-view-flow` 1.3.0 (предварительный), `sf-view-board` 1.5.1 (предварительный), `sf-view-cards` 1.5.3 (предварительный), `sf-view-calendar` 1.3.2 (предварительный)
+- Версия: **1.20.0**, выпуск `view-7ea7e90364f7` от 27.11.2026, собран над SIMAI Framework `ui-73df5d1b4d4c` (ядро `>=1.69.0`)
+- Компоненты: `sf-view` 1.41.0, `sf-view-table` 1.40.0, `sf-view-properties` 1.33.0, `sf-view-flow` 1.3.1 (предварительный), `sf-view-board` 1.5.1 (предварительный), `sf-view-cards` 1.5.3 (предварительный), `sf-view-calendar` 1.3.2 (предварительный)
 - Пакет npm: `@simai-studio/view`, на странице — `data-sf-sets="view"`
 - Лицензия: Pro — бесплатно для малого бизнеса и некоммерческого использования, остальным — коммерческая лицензия SIMAI

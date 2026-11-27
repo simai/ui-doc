@@ -87,7 +87,7 @@ query.context  // {timeZone: 'Europe/Moscow', weekStart: 1, locale: 'ru'}
 
 ## Справочник API
 
-Раздел собран из манифеста компонента пакета `view` выпуска `view-4bbad6d3dc5a` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонента пакета `view` выпуска `view-7ea7e90364f7` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -158,5 +158,5 @@ query.context  // {timeZone: 'Europe/Moscow', weekStart: 1, locale: 'ru'}
 
 ### Источник
 
-- `simai/ui-view@4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132:package/src/smart/view-calendar`
-- `simai/ui-view@4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view-calendar`
+- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`

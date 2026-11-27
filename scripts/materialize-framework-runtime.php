@@ -78,17 +78,17 @@ const PACKAGES = [
         'version' => '1.2.2',
         'receipt_sha256' => 'fb2cb05c4b05db4ab9974950d51163766153ae832ab48252848f3e4aa3bebaaa',
     ],
-    // SIMAI View 1.19.1, release view-4bbad6d3dc5a: sf-view, sf-view-table,
+    // SIMAI View 1.20.0, release view-7ea7e90364f7: sf-view, sf-view-table,
     // sf-view-properties, sf-view-flow, sf-view-board, sf-view-cards,
     // sf-view-calendar.
     'view' => [
         'repository' => 'simai/ui-view',
-        'revision' => '4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132',
+        'revision' => '7ea7e90364f7118815054ed12373623336501ef1',
         'path' => 'package',
-        'archive_sha256' => '1a1fc0fd30cdf40fa89d0bee9355414bec23ed5062410a0ed9b1204a014a7fd7',
-        'builder' => '524bf464a36aaac1029161c650218b3e43e88a1f',
-        'version' => '1.19.1',
-        'receipt_sha256' => 'cd9db60bd0daed9ca6c2f9f5960cdb9c0bb033b7e0dc88fd8a039154c6b94e24',
+        'archive_sha256' => '96f4cb66dd46f0e6b4ce670dea6a6a505497c4035d3d169ac626fc92ed63cea7',
+        'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
+        'version' => '1.20.0',
+        'receipt_sha256' => '0e9db91f124912e4bf2b46d526ffb0750e8ad57d5b1aeb5353b204d92a67e943',
     ],
     // SIMAI Chat 1.1.1, release chat-55344d6f995a (requires view): sf-chat-*.
     'chat' => [

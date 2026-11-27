@@ -953,6 +953,25 @@
         "sha256": "453db0990d4670d8b96e77de8718752a7a5cf7cd2c3e69193e6a4efbfc5f5118",
         "interface_sha256": "ffd499d584bd3a82003e281342d2e310cf3ae637921588c68058152cf6440b37"
       }
+    },
+    {
+      "set": "view",
+      "release": "view-7ea7e90364f7",
+      "version": "1.20.0",
+      "source_revision": "7ea7e90364f7118815054ed12373623336501ef1",
+      "framework": {
+        "core_runtime": ">=1.69.0",
+        "source_revision": "5e30b946fd0e620a4d00ab771af143dc286be1b8",
+        "pair": "ui-73df5d1b4d4c"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "0e9db91f124912e4bf2b46d526ffb0750e8ad57d5b1aeb5353b204d92a67e943",
+      "archive_sha256": "96f4cb66dd46f0e6b4ce670dea6a6a505497c4035d3d169ac626fc92ed63cea7",
+      "published_on": "2026-11-27",
+      "range": {
+        "sha256": "d49549e20f116fd97ccdf7f3cdd1ab4faa9c4ba9ad75077ad3c1d5db52a714f3",
+        "interface_sha256": "ffd499d584bd3a82003e281342d2e310cf3ae637921588c68058152cf6440b37"
+      }
     }
   ]
 }
