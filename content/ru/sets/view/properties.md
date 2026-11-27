@@ -5,7 +5,7 @@ description: "Показывает и правит поля одного объ�
 
 # Карточка записи
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.31.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.32.1]{variant=outline scheme=on-surface size=1/2}
 
 Представление свойств — карточка одного объекта: заказа, товара, профиля,
 настроек сайта. Поля сгруппированы в области, области — в разделы; человек
@@ -15,10 +15,8 @@ description: "Показывает и правит поля одного объ�
 
 **Компонент набора `view`.** Входит в набор [SIMAI View](/ru/sets/view/)
 (`simai/ui-view`, npm `@simai-studio/view`), а не в выпуск SIMAI Framework; лицензия —
-[Pro](/ru/sets/licence/). Пример и справочник на этой странице работают на
-копии компонента из пакета `pro` (`simai/ui-pro`), который подключает этот
-сайт; версия на значке — версия этой копии. Версии компонентов в выпуске
-набора — в разделе [Представления данных](/ru/sets/view/#выпуск-набора).
+[Pro](/ru/sets/licence/). Версии компонентов в выпуске набора — в разделе
+[Представления данных](/ru/sets/view/#выпуск-набора).
 
 ## Пример
 
@@ -27,15 +25,12 @@ description: "Показывает и правит поля одного объ�
 
 ## Применение
 
-### Подключение пакета
+### Подключение набора
 
 Из набора `view` элемент подключает одна строка на скрипте ядра,
-`data-sf-sets="view"` (см. [Подключение набора](/ru/sets/connect/)). Копия из
-пакета `pro` загружается, только если пакет объявлен до подключения Core:
-`window.SF_BOOT_CONFIG = {packages: {pro: {base: '/assets/pro/<коммит пакета>/smart'}}}`.
-Сборка пакета публикуется выпуском репозитория `simai/ui-pro`
-(см. [Готовая сборка пакета `pro`](/ru/guide/introduction/structure/#готовая-сборка-пакета-pro)). Подробнее — в разделе
-[Подключение смарт-компонентов](/ru/guide/smart-components/page/#подключение-к-странице).
+`data-sf-sets="view"` (см. [Подключение набора](/ru/sets/connect/)).
+Проекты, которые закрепили прежний пакет `pro`, подключают его копию, как
+описано на странице [Pro](/ru/pro/).
 
 ### Запись и порт свойств
 
@@ -479,7 +474,7 @@ view: {
 
 ## Справочник API
 
-Раздел собран из манифеста компонента пакета `pro` выпуска `pro-cfaab360bb39` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонента пакета `view` выпуска `view-4bbad6d3dc5a` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -487,8 +482,8 @@ view: {
 |:---|:---|
 | Тег | `<sf-view-properties>` |
 | Назначение | Поля одного объекта по разделам, группам и полям; каждое поле рисует набор рендереров своего типа, данные идут через отдельный порт приложения. Группа редактируется и сохраняется одной ревизией по кнопке, а значение ссылочного поля выбирается из кандидатов элемента постранично. Парный компонент к представлению данных: то показывает набор записей, этот — один объект. |
-| Контракт | `smart.view-properties`, версия `1.31.3` |
-| Поставка | пакет `pro` (`SF_BOOT_CONFIG.packages.pro`) |
+| Контракт | `smart.view-properties`, версия `1.32.1` |
+| Поставка | пакет `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
 | Заготовка до прихода кода | сервер пишет `data-sf-skeleton="record"`; пока ждёт данные, рисует свой скелетон ([Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода)) |
@@ -540,10 +535,9 @@ view: {
 - `open-full-label` — `string`. Название кнопки «Открыть на всю страницу» для экранного диктора; кнопка видна, только если приложение передало адрес.
 - `panel` — `boolean`, по умолчанию `false`. Отображается в немодальной панели рядом со списком, из которого открыт объект, а не в рабочей области. Панель немодальная намеренно: список остаётся видимым и доступным.
 - `panel-label` — `string`, по умолчанию пусто. Название записи в шапке панели и доступное имя панели. Одного доступного имени недостаточно: панель без видимого заголовка не сообщает, какая запись открыта, а в стеке панелей это пользователю нужнее всего. Полная шапка с коллекцией и звездой — отдельный шаг.
-- `panel-size` — `string`, по умолчанию `1`, значения: `1/2`, `1`, `2`, `full`. Ширина панели по собственной шкале панели.
+- `panel-size` — `string`, по умолчанию `2`, значения: `1/2`, `1`, `2`, `full`. Ширина панели: `1/2`, `1` и `2` — ступени меры текста 44, 52 и 64: панель 352, 416 и 512 px при обычной плотности, её содержимое внутри полей панели — 320, 384 и 480; шире на колонку разделов, где разделы стоят слева; `full` — весь экран; у карточки записи по умолчанию 64.
 - `size` — `string`, по умолчанию `1`, значения: `1`, `1/2`. Размер: текст, подписи полей, заголовки и кнопки. `1/2` совпадает с таблицей размера `1/2`.
 - `mode` — `string`, по умолчанию `auto`, значения: `view`, `auto`, `edit`, `create`. Для чего поставлена поверхность. view: показать объект без правки, подвала, удаления и расстановки, что бы человеку ни было разрешено. auto: показать и предложить то, что этому человеку можно (record.edit, действия жизненного цикла, слои, доступные для записи). edit: все группы открыты сразу, одно record.save. create: пустой объект коллекции, прочитанный через record.load в режиме create, все поля открыты, одно record.create.
-- `panel-width` — `string`, по умолчанию пусто. Точная ширина панели — для потребителя, макету которого не подходит шаг шкалы. Пустое значение оставляет управление `panel-size`; заданная здесь длина имеет приоритет. Панель в стопке сужается от этой ширины, а не от шкалы.
 - `personal-layer-text` — `string`. Слой, который видит только этот пользователь. Он стоит в списке именованных представлений рядом с «Обычный» и «Экспертный», поэтому его название отвечает на тот же вопрос, что и остальные.
 - `rare-text` — `string`. Отмечает рядом с именем запись, которую коллекция объявляет редкой.
 - `record-id` — `string`, по умолчанию пусто. Какой объект читать. При изменении значения данные перечитываются через порт; от предыдущего объекта компонент ничего не сохраняет.
@@ -557,7 +551,7 @@ view: {
 - `save-text` — `string`. Подпись действия, которое сохраняет открытую группу. Одно нажатие — одна ревизия.
 - `section-icon-text` — `string`. Называет выбор символа раздела во время компоновки представления.
 - `section-icons` — `string`, по умолчанию пусто. Иконки, которыми можно пометить раздел, — имена через пробел или запятую, например `star flag`. Пусто — сто двадцать самых нужных иконок; свой список заменяет их, а не дополняет.
-- `sections-as` — `string`, по умолчанию `list`, значения: `list`, `tabs`. Как отображаются разделы: списком рядом с группами — для экрана настроек с большим числом разделов, или рядом вкладок над ними — для записи с несколькими разделами. Сами разделы одинаковы в обоих вариантах.
+- `sections-as` — `string`, по умолчанию `list`, значения: `list`, `tabs`. Как читаются разделы: списком рядом с группами (разделы слева) — удобно, когда их много, или строкой вкладок над ними — когда их мало. По умолчанию зависит от места (с версии 1.22.0): список в боковой панели (`panel`), вкладки на странице; записанное значение всегда важнее. Боковая панель со списком шире на колонку разделов, так что поля сохраняют ширину `panel-size`; раскладка там идёт столбиком, панель размера `full` сохраняет колонку, телефон показывает список строк.
 - `sections-label` — `string`. Доступное имя списка разделов. По умолчанию — слово на языке страницы; атрибут его переопределяет.
 - `shared-layer-text` — `string`. Слой, который видят все. Если человек не может его менять, слой показан недоступным с причиной от приложения, а не спрятан.
 - `show-rare` — `boolean`, по умолчанию `false`. Показывает разделы, группы и поля, которые приложение пометило как редкие. Это решение представления: оно ничего не записывает и не меняет значений.
@@ -575,13 +569,16 @@ view: {
 - `last-shared-view-text` — `string`. Почему нельзя удалить последний общий вид: без него человеку без своих видов не на что опереться. Показывается на недоступной кнопке.
 - `full` — `boolean`, по умолчанию `false`. Запись как страница: панель рисуется на месте, а не поверх страницы (component.json settings.full).
 - `open` — `boolean`, по умолчанию `true`. Панель видна, пока она открыта и не скрыта; `open=false` или `hidden` закрывает её выезжающую панель и снимает её со стопки, и так же возвращает обратно (component.json settings.open, simai/ui-pro#4).
+- `edit` — `string`, по умолчанию `group+quick`, значения: `group`, `group+quick`, `none`. Как правится запись: `group` — по группе за раз, со своей кнопкой «Сохранить»; `group+quick` (по умолчанию, где запись можно править) — плюс короткое поле (один выбор, дата, время, да или нет, человек, число; поле может сказать это о себе само через `quick`) в окне у его значения, как ячейка таблицы, сохраняется как `group.save` с одним этим значением, той же ревизией и подтверждением; `none` — только чтение. «Изменить всё» в «⋯» открывает все группы сразу.
+- `history` — `string`, по умолчанию `auto`, значения: `auto`, `off`. История изменений записи: `auto` — предлагается, где хост отвечает на `record.history` (возможность `record-history`): «⋯ → История изменений» открывает её уровнем той же панели, полный экран с 80rem держит её в своей колонке; `off` — не предлагается никогда.
+- `modal` — `string`, по умолчанию `auto`, значения: `auto`, `true`. Где стоит панель: `auto` — с 64rem колонкой рядом со списком (`sf-drawer` в доке; страница отмечает список `data-sf-drawer-dock-host`), список остаётся рабочим, а другая запись открывается в той же панели; уже — и на телефоне — поверх затемнения. `true` — всегда поверх затемнения. Панель на весь экран всегда поверх страницы.
 - `aria-label` — `string`, по умолчанию пусто.
 
 ### Свойства в документе макета
 
 Узел типа `smart.view-properties` в [документе макета](/ru/guide/layouts/building/smart-component/) (`simai.composition.document.v1`) принимает:
 
-- свойства: `template`, `add-field-text`, `add-group-text`, `add-section-text`, `back-label`, `cancel-configuring-text`, `cancel-name-text`, `cancel-text`, `changed-text`, `close-label`, `collection`, `collection-icon`, `collection-label`, `configure-hint-narrow-text`, `configure-hint-text`, `configure-text`, `conflict-text`, `copy-link-label`, `delete-text`, `done-configuring-text`, `edit-text`, `empty-record-text`, `empty-text`, `errors-text`, `favourite`, `favourite-label`, `field-label-text`, `field-settings-text`, `hidden-text`, `hide-rare-text`, `hint-text`, `in-this-group-text`, `inherited-text`, `link-copied-label`, `menu-label`, `move-down-text`, `move-up-text`, `new-group-title`, `new-section-title`, `no-match-text`, `open-full-label`, `panel`, `panel-label`, `panel-size`, `size`, `mode`, `panel-width`, `personal-layer-text`, `rare-text`, `record-id`, `remove-field-text`, `remove-group-text`, `remove-section-text`, `rename-text`, `reset-view-ask-text`, `reset-view-text`, `save-name-text`, `save-text`, `section-icon-text`, `section-icons`, `sections-as`, `sections-label`, `shared-layer-text`, `show-rare`, `show-rare-text`, `shown-text`, `unplaced-hint-text`, `unplaced-title`, `variant-text`, `view-conflict-text`, `view-denied-text`, `width-text`, `view-profile-label`, `add-view-text`, `new-view-text`, `delete-view-text`, `last-shared-view-text`, `full`, `open`, `aria-label`.
+- свойства: `template`, `add-field-text`, `add-group-text`, `add-section-text`, `back-label`, `cancel-configuring-text`, `cancel-name-text`, `cancel-text`, `changed-text`, `close-label`, `collection`, `collection-icon`, `collection-label`, `configure-hint-narrow-text`, `configure-hint-text`, `configure-text`, `conflict-text`, `copy-link-label`, `delete-text`, `done-configuring-text`, `edit-text`, `empty-record-text`, `empty-text`, `errors-text`, `favourite`, `favourite-label`, `field-label-text`, `field-settings-text`, `hidden-text`, `hide-rare-text`, `hint-text`, `in-this-group-text`, `inherited-text`, `link-copied-label`, `menu-label`, `move-down-text`, `move-up-text`, `new-group-title`, `new-section-title`, `no-match-text`, `open-full-label`, `panel`, `panel-label`, `panel-size`, `size`, `mode`, `panel-width`, `personal-layer-text`, `rare-text`, `record-id`, `remove-field-text`, `remove-group-text`, `remove-section-text`, `rename-text`, `reset-view-ask-text`, `reset-view-text`, `save-name-text`, `save-text`, `section-icon-text`, `section-icons`, `sections-as`, `sections-label`, `shared-layer-text`, `show-rare`, `show-rare-text`, `shown-text`, `unplaced-hint-text`, `unplaced-title`, `variant-text`, `view-conflict-text`, `view-denied-text`, `width-text`, `view-profile-label`, `add-view-text`, `new-view-text`, `delete-view-text`, `last-shared-view-text`, `full`, `open`, `edit`, `history`, `modal`, `aria-label`.
 
 Значения свойств те же, что у одноимённых атрибутов, и того же типа, что в списке атрибутов: строковое значение пишется строкой (`"size": "1"`, а не `1` — число отклоняется с диагностикой `schema_enum` или `schema_type`), логическое — `true` или `false`.
 
@@ -598,6 +595,9 @@ view: {
 - `openFullPage()` — возвращает `object`. Сообщает, что этот объект следует открыть на отдельной странице.
 - `confirmSave()` — возвращает `object`. Повторить сохранение, которое приложение попросило подтвердить, с выданным им отпечатком (порт 1.14.0).
 - `cancelConfirmation()` — возвращает `object`. Вернуться к правке из подтверждения, которое запросило приложение. Ничего не отправляет и сохраняет все введённые значения.
+- `openHistory()` — возвращает `object`. Открывает историю записи уровнем панели; отказ `unavailable`, если хост не отвечает на `record.history`.
+- `editField(args: object)` — возвращает `object`. Правка одного поля: короткое поле открывает своё окно у значения, любое другое — свою группу с фокусом на нём.
+- `step(args: object)` — возвращает `object`. Просит следующую или предыдущую запись вида (`sf-view-properties-step`); при несохранённых вводах карточка сначала спрашивает.
 - `setHostPort(host: object)` — возвращает `object`. Подключает адаптер приложения, предоставляющий `raise(intent, payload, {signal})`, `version` и `capabilities`.
 - `changeField(field: object, value: any)` — возвращает `object`. Фиксирует изменение поля; `undefined` отменяет изменение, и сохранение ничего не передаёт для этого поля. Вызывается шаблоном редактирования; приложению он не нужен.
 - `getFieldOptionsPage(field: object)` — возвращает `object` | `null`. Страница вариантов, которую приложение последней вернуло для одного поля.
@@ -613,17 +613,20 @@ view: {
 
 Все события приходят на сам элемент и всплывают. Что означает глагол в имени события, говорит общий словарь: [Имена и общие слова](/ru/guide/smart-components/names/). Общие события базового элемента перечислены в главе [Модель компонента → Базовый интерфейс](/ru/guide/smart-components/model/#базовый-интерфейс).
 
-- `sf-view-properties-close` — `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array }`. Панель просит закрыть её (своей кнопкой закрытия, Esc, нажатием на затемнённую страницу или «Отмена») и сообщает, сколько полей будет потеряно: изменённых и не сохранённых или введённых, но ещё не ставших значением.
+- `sf-view-properties-close` — `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. Панель просит закрыться (своей кнопкой закрытия, Esc, нажатием на притушенную страницу или «Отмена») и называет, сколько полей пропадёт: изменённых и не сохранённых или введённых и ещё не ставших значением. С версии 1.18.0 при несохранённых вводах карточка сначала спрашивает человека; `asked` равно `true`, когда человек уже выбрал «Закрыть без сохранения», и хост не спрашивает снова.
 - `sf-view-properties-open-full` — `detail`: `{ id: any, address: string, record_id: any }`. Пользователь запросил этот объект на полной странице по адресу, который передал приложение.
 - `sf-view-properties-saved` — `detail`: `{ id: any, revision?: string }`. Факт после применённого сохранения (`group.save` или `record.save`): `{id, revision}`.
 - `sf-view-properties-failed` — `detail`: `{ reason: string, message?: string }`. Факт после записи, которую не удалось прочитать, `{reason, message}`: код приложения (record-unknown для устаревшей ссылки) и его фраза.
-- `sf-view-properties-open` — `detail`: `{ field: string, value: object, answer: string }`. Просят открыть связанную запись: `{field, value, answer}`.
-- `sf-view-properties-delete` — `detail`: `{ collection: string, revision: string, answer: string, record_id: any }`. Просили удалить запись, и приложение ответило: `{record_id, collection, revision, answer}`.
+- `sf-view-properties-open` — `detail`: `{ field: string, value: object, answer: string }`. Попросили открыть связанную запись, словарь §5 `open`: `{field, value, answer}`. Прежнее `sf-property-view-open-record` приходит один раз до 2027-01-01 (aliases.json).
+- `sf-view-properties-delete` — `detail`: `{ collection: string, revision: string, answer: string, record_id: any }`. Удаление записи запросили и получили ответ, словарь §5 `delete`: `{record_id, collection, revision, answer}`. Прежнее `sf-property-view-delete-record` приходит один раз до 2027-01-01 (aliases.json).
 - `sf-view-properties-created` — `detail`: `{ collection: string|null, record_id: any }`. Форма создания создала объект; приложение может перейти к его собственному месту. Компонент показывает новый объект в режиме auto.
 - `sf-view-properties-cancel` — `detail`: `{ mode: "auto" | "edit" | "create", scope?: any, section?: string, group?: string }`. Правка отменена; введённое человеком отбрасывается. Форма, открытая целиком (`edit`, `create`), не передаёт `scope`, и приложение решает, к чему это ведёт (панель закрывается); отмена одной группы передаёт `scope` `group` с её разделом и группой, чтобы приложение, которое следит за несохранённой работой, узнало, что записи отброшены.
 - `sf-view-properties-state` — `detail`: `{ state: string, message: string }`.
 - `sf-view-properties-address-copy` — ничего не передаёт. Адрес окна скопирован, или браузер отказал в доступе к буферу обмена.
 - `sf-view-properties-favourite` — `detail`: `{ collection: string|null, favourite: boolean, record_id: any }`. Нажата звезда. Передаёт запись, коллекцию и запрошенное состояние; компонент ничего не меняет, пока приложение не установит favourite обратно.
+- `sf-view-properties-step` — `detail`: `{ direction: "next" | "previous", record_id: any, next_record_id: any }`. Alt+↓ / Alt+↑ (или `step()`) просит следующую или предыдущую запись того вида, из которого открыта панель. Хост, который объявляет `record-neighbours`, называет соседа по своему текущему виду (`record.neighbours {record_id, collection}` с ответом `{listed, previous: {record_id}, next: {record_id}}`): событие несёт его как `next_record_id`, и карточка открывает его, если страница не отменила событие. Иначе соседа открывает страница (`recordBeside` у `sf-view`) в той же панели по его `record-id`. При несохранённых вводах карточка сначала спрашивает.
+- `sf-view-properties-history` — `detail`: `{ record_id: any }`. Открыли уровень истории; карточка читает её через порт (`record.history`), событие только сообщает странице.
+- `sf-view-properties-structure` — `detail`: `{ collection: string|null, section: string|null, group: string|null }`. «Новое поле…» в режиме расстановки: добавить поле — это структура, а не вид, и открывает редактор полей владельца данных. Карточка называет коллекцию и место; редактор открывает хост.
 - `sf-host-port-request` — `detail`: `{ component?: object, context?: object }`. Запрашивает у страницы порт приложения — один раз за подключение и только пока у элемента его нет. Общее соглашение для всех компонентов, принимающих `setHostPort`. Ответ — вызов `setHostPort` на цели события, сразу или позже.
 
 ### Доступность
@@ -641,8 +644,8 @@ view: {
 
 ### Источник
 
-- `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/view-properties`
-- `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/view-properties/rule.js#name=cl-view-properties`
+- `simai/ui-view@4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132:package/src/smart/view-properties`
+- `simai/ui-view@4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132:package/src/smart/view-properties/rule.js#name=cl-view-properties`
 
 ## См. также
 

@@ -12,14 +12,9 @@ declare(strict_types=1);
  * package lives in its product's own UI repository and is built by ui-builder
  * over a pinned ui-source revision (`sf-build package`); the build writes a
  * package receipt (`simai.framework.product-package-receipt` version 1) that
- * names the free release the package must be served beside. The SIMAI Pro
- * package `pro` (simai/ui-pro, folder `components`; PolyForm Small Business 1.0.0
- * or PolyForm Noncommercial 1.0.0, or SIMAI Commercial) carries
- * the admin and conversation components (`sf-table`, `sf-data-view`,
- * `sf-property-view`, `sf-admin-menu`, `sf-thread-list`, `sf-message-log`,
- * `sf-change-confirm`); the site
- * serves it as the Loader package `pro` (the Loader still answers `larena` as
- * its alias for a transition).
+ * names the free release the package must be served beside. The site serves
+ * the component sets (admin, view, chat, editor, mail), each a package with its
+ * passport set.json beside smart/; the earlier pro bundle is not served.
  *
  * Docara keeps its Framework projection inside the Composer package. This
  * project command replaces only that ignored installed projection from
@@ -29,12 +24,13 @@ declare(strict_types=1);
  * never the files.
  *
  *   php scripts/materialize-framework-runtime.php /absolute/ui \
- *       --receipt=/absolute/pro-package/package-receipt.json [--package=/absolute/docara-package]
+ *       --receipt=/absolute/view/package-receipt.json ... [--package=/absolute/docara-package]
  *   php scripts/materialize-framework-runtime.php /absolute/ui --without-packages [--package=...]
  *
  * A receipt is written by `sf-build package --out <dir>` beside the package
  * output and its archive; it must name a package declared in PACKAGES below,
- * at the pinned source revision and with the pinned archive digest.
+ * at the pinned source revision and with the pinned archive and receipt
+ * digests: the receipt the release published (npm dist/package-receipt.json).
  * `--without-packages` materializes the free release alone (the package pages
  * then cannot load their components); it exists for bundling the free release
  * into a Docara checkout, which never carries package bytes.
@@ -45,6 +41,10 @@ const UI_RUNTIME_REVISION = '73df5d1b4d4c82d674dfa2c7fb4e41f49a6b47eb';
 const SOURCE_REVISION = '5e30b946fd0e620a4d00ab771af143dc286be1b8';
 const BUILDER_REVISION = '524bf464a36aaac1029161c650218b3e43e88a1f';
 const RELEASE_LOCK = 'contracts/releases/ui-73df5d1b4d4c.lock.json';
+// The ui-builder CI checks out for the documentation's tools (reconcile of
+// the usage record); the packages are not rebuilt in CI, each set's receipt
+// names the builder that built it.
+const TOOLS_BUILDER_REVISION = '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05';
 // The release on npm, the form the guide's CDN snippets use
 // (https://cdn.jsdelivr.net/npm/<package>@<version>/distr/...). The version is
 // derived from the release commit, never chosen: 5.<yyyymmdd>.<hhmm> of its
@@ -53,40 +53,73 @@ const RELEASE_LOCK = 'contracts/releases/ui-73df5d1b4d4c.lock.json';
 // version against UI_RUNTIME_REVISION and moves the snippets with it.
 const NPM_PACKAGE = '@simai-studio/ui';
 const NPM_VERSION = '5.20261125.1855';
-// Product component packages, each taken by its package receipt. The build is
-// reproducible, so the archive digest names the exact bytes. A package names
-// the ui-builder commit that built it: it may be newer than the one the
-// Framework release was built with (BUILDER_REVISION), and CI rebuilds the
-// package with this one. The revision is the package lock's source revision
-// (the package receipt's package_source.revision): the last commit that touched the
-// package folder, not the repository's head.
+// Product component packages, each taken by its package receipt. Since
+// 2026-11-27 (owner decision) the site serves the component sets, each at the
+// release the compatibility index @simai-studio/sets names, and no longer the
+// pro bundle: pro copied the View, Chat and Mail components, and a page
+// declares pro or the sets it bundles, never both. A set's identity is its
+// release: the source revision, the archive digest, the ui-builder commit its
+// receipt names, the npm version that carries the release output
+// (@simai-studio/<name>@<version>, dist/ = the output and its receipt) and the
+// receipt's own digest (the index's receipt_sha256). CI takes the output from
+// npm (two of the sets live in private repositories) and checks the receipt
+// digest; a local build from the pinned sources gives the same archive (see
+// the repin evidence). The revision is the set's source revision (the package
+// receipt's package_source.revision).
 const PACKAGES = [
-    'pro' => [
-        'repository' => 'simai/ui-pro',
-        'revision' => 'cfaab360bb397013e3eadec139b60b9d9b9f14e4',
-        'path' => 'components',
-        'archive_sha256' => 'f7a75b0ce411f6868052898de1549f07399475e2340dc1cc5e5ec5941a857b5e',
-        'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
-    ],
-    // The Admin set (simai/ui-admin, release admin-45b580402884, 1.2.2): the
-    // administration components sf-admin-menu, sf-admin-shell,
-    // sf-admin-notifications and sf-admin-activity left Pro for it. A set is a
-    // package with its passport (set.json) beside smart/.
+    // SIMAI Admin 1.2.2, release admin-45b580402884: sf-admin-menu,
+    // sf-admin-shell, sf-admin-notifications, sf-admin-activity.
     'admin' => [
         'repository' => 'simai/ui-admin',
         'revision' => '45b580402884bd9d7e067d95629303b8df2a2f8a',
         'path' => 'package',
         'archive_sha256' => 'f9cafa030d548df97daedf4ed1aab52caddc50455c26d4113c82f94fb74add70',
-        'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
+        'builder' => '524bf464a36aaac1029161c650218b3e43e88a1f',
+        'version' => '1.2.2',
+        'receipt_sha256' => 'fb2cb05c4b05db4ab9974950d51163766153ae832ab48252848f3e4aa3bebaaa',
     ],
-    // The Editor set (simai/ui-editor, release editor-57f16aec0183, 1.5.2): the
-    // page editor sf-editor left Pro for it.
+    // SIMAI View 1.19.1, release view-4bbad6d3dc5a: sf-view, sf-view-table,
+    // sf-view-properties, sf-view-flow, sf-view-board, sf-view-cards,
+    // sf-view-calendar.
+    'view' => [
+        'repository' => 'simai/ui-view',
+        'revision' => '4bbad6d3dc5a26f9c4ee933a2452dc02ea0b5132',
+        'path' => 'package',
+        'archive_sha256' => '1a1fc0fd30cdf40fa89d0bee9355414bec23ed5062410a0ed9b1204a014a7fd7',
+        'builder' => '524bf464a36aaac1029161c650218b3e43e88a1f',
+        'version' => '1.19.1',
+        'receipt_sha256' => 'cd9db60bd0daed9ca6c2f9f5960cdb9c0bb033b7e0dc88fd8a039154c6b94e24',
+    ],
+    // SIMAI Chat 1.1.1, release chat-55344d6f995a (requires view): sf-chat-*.
+    'chat' => [
+        'repository' => 'simai/ui-chat',
+        'revision' => '55344d6f995ae5b07f74cea008a55e04f5952b62',
+        'path' => 'package',
+        'archive_sha256' => '68c72d98c324f39478fd78d1c754e5c72bc08ff7a3dcb3bdce8a5a14c99be9ab',
+        'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
+        'version' => '1.1.1',
+        'receipt_sha256' => 'e3200569727e11a7210e381c418293418671a0533000d5512487043f680b4256',
+    ],
+    // SIMAI Editor 1.6.0, release editor-3b5dc0c1b939: sf-editor.
     'editor' => [
         'repository' => 'simai/ui-editor',
-        'revision' => '57f16aec0183562700b70328dea21104400f02aa',
+        'revision' => '3b5dc0c1b939de6fc78eb74f1fbcb53180f53259',
         'path' => 'package',
-        'archive_sha256' => '5a35cef807fbffe07f1ad2de0f1e828e485533db7ed541e28934b152a1f6a027',
+        'archive_sha256' => 'ba47a00f5ac49592ac7f0d2f796eeae15ca62a1f019760264cd762bf5e513807',
         'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
+        'version' => '1.6.0',
+        'receipt_sha256' => '8d83002bf5a7a77abd9fff8649ad901ba602e16602c6ec51a3c1eaa6ac450b7c',
+    ],
+    // SIMAI Mail 1.0.1, release mail-ae5bd9b2546a (never 1.0.0, whose receipt
+    // names a local path): sf-mail-*.
+    'mail' => [
+        'repository' => 'simai/ui-mail',
+        'revision' => 'ae5bd9b2546a4c22db65cf8dad2eb8db8b5d28fc',
+        'path' => 'package',
+        'archive_sha256' => 'a42260eb307d141ad129a49a8392fecc2bccd7c3c9aea4d05e56ac9888b65456',
+        'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
+        'version' => '1.0.1',
+        'receipt_sha256' => '13a19baaed0670edaaf91d9c8651721c8cad9f94c3380d8029ff832f885124ac',
     ],
 ];
 
@@ -232,7 +265,10 @@ foreach ($receiptPaths as $receiptPath) {
     if ($pinned === null || isset($receipts[$name])) {
         throw new RuntimeException('FRAMEWORK_PACKAGE_NOT_PINNED: ' . (string) $name);
     }
-    if ($actualPackage !== $pinned) {
+    $pinnedIdentity = array_intersect_key($pinned, $actualPackage);
+    if ($actualPackage !== $pinnedIdentity
+        || hash_file('sha256', $receiptPath) !== $pinned['receipt_sha256']
+    ) {
         throw new RuntimeException('FRAMEWORK_PACKAGE_RECEIPT_MISMATCH: ' . $name);
     }
     if (($receipt['framework']['release'] ?? null) !== $docaraPair

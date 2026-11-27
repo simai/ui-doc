@@ -3552,23 +3552,23 @@
     },
     {
       "from": "ru/smart-components/composite/mail-letters",
-      "to": "ru/pro/mail/mail-letters"
+      "to": "ru/sets/mail/mail-letters"
     },
     {
       "from": "ru/smart-components/composite/mail-library",
-      "to": "ru/pro/mail/mail-library"
+      "to": "ru/sets/mail/mail-library"
     },
     {
       "from": "ru/smart-components/composite/mail-structure",
-      "to": "ru/pro/mail/mail-structure"
+      "to": "ru/sets/mail/mail-structure"
     },
     {
       "from": "ru/smart-components/composite/mail-canvas",
-      "to": "ru/pro/mail/mail-canvas"
+      "to": "ru/sets/mail/mail-canvas"
     },
     {
       "from": "ru/smart-components/composite/mail-inspector",
-      "to": "ru/pro/mail/mail-inspector"
+      "to": "ru/sets/mail/mail-inspector"
     },
     {
       "from": "ru/smart-components/composite/content-editor",
@@ -5025,6 +5025,30 @@
     {
       "from": "ru/pro/chat/chat-interlocutor",
       "to": "ru/sets/chat/chat-interlocutor"
+    },
+    {
+      "from": "ru/pro/mail/mail-letters",
+      "to": "ru/sets/mail/mail-letters"
+    },
+    {
+      "from": "ru/pro/mail/mail-library",
+      "to": "ru/sets/mail/mail-library"
+    },
+    {
+      "from": "ru/pro/mail/mail-structure",
+      "to": "ru/sets/mail/mail-structure"
+    },
+    {
+      "from": "ru/pro/mail/mail-canvas",
+      "to": "ru/sets/mail/mail-canvas"
+    },
+    {
+      "from": "ru/pro/mail/mail-inspector",
+      "to": "ru/sets/mail/mail-inspector"
+    },
+    {
+      "from": "ru/pro/mail",
+      "to": "ru/sets/mail"
     }
   ]
 }

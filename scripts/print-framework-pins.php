@@ -29,26 +29,30 @@ foreach (['UI_METADATA_REVISION', 'UI_RUNTIME_REVISION', 'SOURCE_REVISION', 'BUI
     $pins[$name] = $match[1];
 }
 
-// The product packages the site serves, in the order PACKAGES declares them.
-// Each prints <NAME>_REPOSITORY, _REVISION, _PATH, _ARCHIVE_SHA256, _BUILDER
-// and _CHECKOUT (pro -> PRO_*, admin -> ADMIN_*), and PACKAGE_NAMES lists the
-// names. CI clones one ui-builder, so every package names the same builder;
-// a package built with another one fails here, not in a wrong build.
-$package = "/'(?<name>[a-z0-9-]+)' => \[\s*'repository' => '(?<repository>[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+)',"
-    . "\s*'revision' => '(?<revision>[0-9a-f]{40})',\s*'path' => '(?<path>[A-Za-z0-9._\/-]+)',"
-    . "\s*'archive_sha256' => '(?<archive>[0-9a-f]{64})',\s*'builder' => '(?<builder>[0-9a-f]{40})',\s*\]/";
-$declared = preg_match_all("/^    '[a-z0-9-]+' => \[\s*'repository' =>/m", $text);
-if (preg_match_all($package, $text, $matches, PREG_SET_ORDER) < 1 || count($matches) !== $declared
-    || $matches[0]['name'] !== 'pro'
-) {
-    fwrite(STDERR, "pin unreadable: PACKAGES must declare the pro package first, each entry in the pinned form\n");
+// The component sets the site serves, in the order PACKAGES declares them.
+// Each prints <NAME>_REPOSITORY, _REVISION, _PATH, _ARCHIVE_SHA256, _BUILDER,
+// _VERSION, _NPM (the npm package that carries the release output),
+// _RECEIPT_SHA256 and _CHECKOUT (view -> VIEW_*), and PACKAGE_NAMES lists the
+// names. CI takes each set's output from npm and checks its receipt digest.
+$package = "/'(?<name>[a-z0-9-]+)' => \\[\\s*'repository' => '(?<repository>[A-Za-z0-9._-]+\\/[A-Za-z0-9._-]+)',"
+    . "\\s*'revision' => '(?<revision>[0-9a-f]{40})',\\s*'path' => '(?<path>[A-Za-z0-9._\\/-]+)',"
+    . "\\s*'archive_sha256' => '(?<archive>[0-9a-f]{64})',\\s*'builder' => '(?<builder>[0-9a-f]{40})',"
+    . "\\s*'version' => '(?<version>\\d+\\.\\d+\\.\\d+)',\\s*'receipt_sha256' => '(?<receipt>[0-9a-f]{64})',\\s*\\]/";
+$declared = preg_match_all("/^    '[a-z0-9-]+' => \\[\\s*'repository' =>/m", $text);
+if (preg_match_all($package, $text, $matches, PREG_SET_ORDER) < 1 || count($matches) !== $declared) {
+    fwrite(STDERR, "pin unreadable: PACKAGES must declare each set in the pinned form\n");
     exit(1);
 }
+if (preg_match("/^const TOOLS_BUILDER_REVISION = '([0-9a-f]{40})';$/m", $text, $tools) !== 1) {
+    fwrite(STDERR, "pin unreadable: TOOLS_BUILDER_REVISION\n");
+    exit(1);
+}
+$pins['TOOLS_BUILDER_REVISION'] = $tools[1];
 $names = [];
 foreach ($matches as $match) {
     $prefix = strtoupper(str_replace('-', '_', $match['name']));
-    if (in_array($match['name'], $names, true) || $match['builder'] !== $matches[0]['builder']) {
-        fwrite(STDERR, "pin unreadable: package {$match['name']} is declared twice or names another builder\n");
+    if (in_array($match['name'], $names, true)) {
+        fwrite(STDERR, "pin unreadable: package {$match['name']} is declared twice\n");
         exit(1);
     }
     $names[] = $match['name'];
@@ -57,9 +61,11 @@ foreach ($matches as $match) {
     $pins[$prefix . '_PATH'] = $match['path'];
     $pins[$prefix . '_ARCHIVE_SHA256'] = $match['archive'];
     $pins[$prefix . '_BUILDER'] = $match['builder'];
-    // The folder CI clones the package repository into, beside this checkout:
-    // the repository's own name (simai/ui-admin -> ui-admin), the layout the
-    // scripts default to.
+    $pins[$prefix . '_VERSION'] = $match['version'];
+    $pins[$prefix . '_NPM'] = '@simai-studio/' . $match['name'];
+    $pins[$prefix . '_RECEIPT_SHA256'] = $match['receipt'];
+    // The folder beside this checkout the repository's name gives
+    // (simai/ui-view -> ui-view), where a local checkout of the source sits.
     $pins[$prefix . '_CHECKOUT'] = explode('/', $match['repository'])[1];
 }
 $pins['PACKAGE_NAMES'] = implode(' ', $names);

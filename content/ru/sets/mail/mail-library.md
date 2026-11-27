@@ -12,9 +12,10 @@ description: "Блоки, которые можно добавить в пись
 и подвала. Строка сообщает, что выбрал человек, а куда вставить блок, решает
 приложение: сама библиотека `<sf-mail-library>` письмо не меняет.
 
-**Компонент Pro.** Входит в [SIMAI Pro](/ru/pro/), а не в выпуск SIMAI
-Framework: поставляется пакетом `pro` из репозитория `simai/ui-pro`.
-Лицензия и подключение — на странице [Pro](/ru/pro/#лицензия).
+**Компонент набора `mail`.** Входит в набор [SIMAI Mail](/ru/sets/mail/)
+(`simai/ui-mail`, npm `@simai-studio/mail`), а не в выпуск SIMAI Framework;
+лицензия — [Pro](/ru/sets/licence/). Версии компонентов в выпуске набора — в
+разделе [Письма](/ru/sets/mail/#выпуск-набора).
 
 ## Пример
 
@@ -150,8 +151,8 @@ library.addEventListener('sf-mail-library-replace', (event) => {
 | | |
 |:---|:---|
 | Тег | `<sf-mail-library>`, контракт `smart.mail-library` версии `1.0.8` |
-| Поставка | пакет `pro` (`SF_BOOT_CONFIG.packages.pro`) |
+| Поставка | пакет `mail` (`SF_BOOT_CONFIG.packages.mail`) |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; работает только с приложением, подключённым через порт. |
 | Доступность | Читается как группа; название компонент ставит сам; с клавиатуры: `Tab`, `Enter`, `Пробел`. |
-| Источник | `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/mail-library` |
-| Правило классов | `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/mail-library/rule.js#name=cl-mail-library` |
+| Источник | `simai/ui-mail@ae5bd9b2546a4c22db65cf8dad2eb8db8b5d28fc:package/src/smart/mail-library` |
+| Правило классов | `simai/ui-mail@ae5bd9b2546a4c22db65cf8dad2eb8db8b5d28fc:package/src/smart/mail-library/rule.js#name=cl-mail-library` |

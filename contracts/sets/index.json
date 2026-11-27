@@ -59,6 +59,17 @@
       "docs": "https://effects.simai.io/"
     },
     {
+      "id": "mail",
+      "title": "SIMAI Mail",
+      "repository": "simai/ui-mail",
+      "npm": "@simai-studio/mail",
+      "licence": {
+        "class": "simai-pro",
+        "spdx": "PolyForm-Small-Business-1.0.0 OR PolyForm-Noncommercial-1.0.0 OR LicenseRef-SIMAI-Commercial"
+      },
+      "docs": ""
+    },
+    {
       "id": "view",
       "title": "SIMAI View",
       "repository": "simai/ui-view",
@@ -489,6 +500,25 @@
       }
     },
     {
+      "set": "editor",
+      "release": "editor-3b5dc0c1b939",
+      "version": "1.6.0",
+      "source_revision": "3b5dc0c1b939de6fc78eb74f1fbcb53180f53259",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "5e30b946fd0e620a4d00ab771af143dc286be1b8",
+        "pair": "ui-73df5d1b4d4c"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "8d83002bf5a7a77abd9fff8649ad901ba602e16602c6ec51a3c1eaa6ac450b7c",
+      "archive_sha256": "ba47a00f5ac49592ac7f0d2f796eeae15ca62a1f019760264cd762bf5e513807",
+      "published_on": "2026-11-27",
+      "range": {
+        "sha256": "8899d94a8df984ad5b4a708b2eaa5cd7c26ad691f46d719b8183a8560a29fd00",
+        "interface_sha256": "440f89ce3873a184ef68e27343a2835b1b449285ff79f3fdf6e923d1d431987d"
+      }
+    },
+    {
       "set": "effects",
       "release": "effects-ad9823f83a56",
       "version": "1.0.0",
@@ -502,6 +532,25 @@
       "receipt_sha256": "4662d93c88b267aa64c757ee1167e85dbd074c6efb60a6aaaa631d892e322fc1",
       "archive_sha256": "f5abbd8b546820cbcf4e123408f6e688e3bc918ee5b5eb32ea6947c99851a55a",
       "published_on": "2026-11-03"
+    },
+    {
+      "set": "mail",
+      "release": "mail-ae5bd9b2546a",
+      "version": "1.0.1",
+      "source_revision": "ae5bd9b2546a4c22db65cf8dad2eb8db8b5d28fc",
+      "framework": {
+        "core_runtime": ">=1.69.0",
+        "source_revision": "5e30b946fd0e620a4d00ab771af143dc286be1b8",
+        "pair": "ui-73df5d1b4d4c"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "13a19baaed0670edaaf91d9c8651721c8cad9f94c3380d8029ff832f885124ac",
+      "archive_sha256": "a42260eb307d141ad129a49a8392fecc2bccd7c3c9aea4d05e56ac9888b65456",
+      "published_on": "2026-11-27",
+      "range": {
+        "sha256": "67d01e17b1127c2253e9e2722a6d90fcab0d1cb2e73a0162c6307e6575b5586d",
+        "interface_sha256": "83091ed355f0fb7c79b4ef6e1f116d948a90061a4cff55c563be12bbb0c9b70d"
+      }
     },
     {
       "set": "view",

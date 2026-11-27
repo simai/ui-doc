@@ -5,7 +5,7 @@ description: "Кнопка с именем текущего собеседник
 
 # Выбор собеседника
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.13]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
 
 `<sf-chat-interlocutor>` показывает, с кем разговор, и даёт выбрать другого
 собеседника. Список собеседников — серверный: элемент только показывает его и
@@ -15,9 +15,9 @@ description: "Кнопка с именем текущего собеседник
 **Компонент набора `chat`.** Входит в набор [SIMAI Chat](/ru/sets/chat/)
 (`simai/ui-chat`, npm `@simai-studio/chat`), а не в выпуск SIMAI Framework; лицензия —
 [Pro](/ru/sets/licence/). Пример и справочник на этой странице работают на
-копии компонента из пакета `pro` (`simai/ui-pro`), который подключает этот
-сайт; версия на значке — версия этой копии. Версии компонентов в выпуске
-набора — в разделе [Чат](/ru/sets/chat/#выпуск-набора).
+выпуске набора, который подключает этот сайт; версия на значке — версия
+компонента в нём. Версии всех компонентов набора — в разделе
+[Чат](/ru/sets/chat/#выпуск-набора).
 
 ## Пример
 
@@ -103,7 +103,7 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ## Справочник API
 
-Раздел собран из манифеста компонента пакета `pro` выпуска `pro-cfaab360bb39` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонента пакета `chat` выпуска `chat-55344d6f995a` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -111,8 +111,8 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 |:---|:---|
 | Тег | `<sf-chat-interlocutor>` |
 | Назначение | С кем разговор: собеседники сервера в контекстном меню SIMAI Framework, текущий отмечен, а выбор другого сообщается приложению, чтобы оно начало новый разговор. Один собеседник — это имя, а не выбор. |
-| Контракт | `smart.chat-interlocutor`, версия `1.0.13` |
-| Поставка | пакет `pro` (`SF_BOOT_CONFIG.packages.pro`) |
+| Контракт | `smart.chat-interlocutor`, версия `1.0.9` |
+| Поставка | пакет `chat` (`SF_BOOT_CONFIG.packages.chat`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
 
@@ -150,8 +150,8 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ### Источник
 
-- `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/chat-interlocutor`
-- `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
+- `simai/ui-chat@55344d6f995ae5b07f74cea008a55e04f5952b62:package/src/smart/chat-interlocutor`
+- `simai/ui-chat@55344d6f995ae5b07f74cea008a55e04f5952b62:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
 
 ## См. также
 

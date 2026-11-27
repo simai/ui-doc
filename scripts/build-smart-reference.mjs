@@ -109,13 +109,27 @@ for (const folder of listTree(uiRepo, uiCommit, 'distr/smart')) {
     delivery: `выпуск Framework \`${pair}\``,
   });
 }
+// A component set is read from its release output when it is laid
+// (SIMAI_SET_OUTPUTS/<name> or ../sets/<name>: set.json and smart/, the npm
+// package's dist, as CI lays it), else from its source repository: the
+// release output carries each component's smart.manifest.json as its source
+// has it, and two sets live in private repositories CI does not clone.
+const setOutputs = process.env.SIMAI_SET_OUTPUTS || resolve(root, '..', 'sets');
 for (const [name, projection] of Object.entries(lock.package_projections ?? {})) {
   const source = projection.receipt.package_source;
-  const repoName = source.repository.split('/')[1];
-  const repo = repository(`SIMAI_PACKAGE_REPO_${name.toUpperCase().replace(/[^A-Z0-9]/gu, '_')}`, repoName);
   const base = `${source.path ? `${source.path}/` : ''}src/smart`;
-  for (const folder of listTree(repo, source.revision, base)) {
-    const text = show(repo, source.revision, `${base}/${folder}/smart.manifest.json`);
+  const output = join(setOutputs, name);
+  const laid = existsSync(join(output, 'smart')) && existsSync(join(output, 'package-receipt.json'))
+    && readJson(join(output, 'package-receipt.json')).package_source?.revision === source.revision;
+  const repo = laid ? null : repository(`SIMAI_PACKAGE_REPO_${name.toUpperCase().replace(/[^A-Z0-9]/gu, '_')}`, source.repository.split('/')[1]);
+  const folders = laid
+    ? readdirSync(join(output, 'smart'), {withFileTypes: true}).filter((entry) => entry.isDirectory()).map((entry) => entry.name).sort()
+    : listTree(repo, source.revision, base);
+  for (const folder of folders) {
+    const manifestPath = join(output, 'smart', folder, 'smart.manifest.json');
+    const text = laid
+      ? (existsSync(manifestPath) ? readFileSync(manifestPath, 'utf8') : null)
+      : show(repo, source.revision, `${base}/${folder}/smart.manifest.json`);
     if (!text) continue;
     const citation = `${source.repository}@${source.revision}:${base}/${folder}`;
     components.set(folder, {

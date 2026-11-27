@@ -114,11 +114,11 @@ $translateFile=static function(string $path,string $content) use ($translate,$tr
 // The home page showcase (examples/home/showcase): tabs of the admin, the chat
 // and the editor. The admin is the page above in a frame; the chat and the
 // editor come from the same product package and are made when their tab opens.
-// The administration components (sf-admin-menu) come from the Admin set, the
-// rest from Pro: the page declares both, a set by its base alone (the
-// Loader's set form), as the documentation pages do.
+// The components come from the component sets the site serves (admin, view,
+// chat, editor, mail): the page declares every set the lock projects, each by
+// its base alone (the Loader's set form), as the documentation pages do.
 $packageBoot=[];
-foreach (['pro','admin'] as $packageName) {
+foreach (array_keys($lock['package_projections'] ?? []) as $packageName) {
     $mount=$lock['package_projections'][$packageName]['mount'] ?? null;
     if (!is_string($mount) || preg_match('~\A_docara/framework-packages/'.$packageName.'/[0-9a-f]{40}\z~', $mount) !== 1) throw new RuntimeException('Admin demonstration: package '.$packageName.' mount missing from the lock');
     $packageBoot[$packageName]=isset($lock['package_projections'][$packageName]['files']['set.json']) ? $base.$mount.'/smart' : ['base'=>$base.$mount.'/smart'];

@@ -190,11 +190,15 @@ $current = [
     'ui_record' => $pinned("/const UI_METADATA_REVISION = '([0-9a-f]{40})'/"),
     'source' => $pinned("/const SOURCE_REVISION = '([0-9a-f]{40})'/"),
     'builder' => $pinned("/const BUILDER_REVISION = '([0-9a-f]{40})'/"),
-    'pro' => $pinned("/'pro' => \[\s*'repository' => '[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+',\s*'revision' => '([0-9a-f]{40})'/"),
-    // The ui-builder commit that built the pro package (its receipt): it may
-    // be newer than the one the Framework release was built with.
-    'pro_builder' => $pinned("/'pro' => \[[^\]]*?'builder' => '([0-9a-f]{40})'/s"),
 ];
+// The last pro bundle (pro-cfaab360bb39) stays the guide's pro value: since
+// 2026-11-27 the site serves the component sets, not pro, and the guide keeps
+// naming that release for projects pinned to pro until 2027-03-01. Its values
+// move only while PACKAGES still pins pro.
+if (preg_match("/'pro' => \[\s*'repository' =>/", $pin) === 1) {
+    $current['pro'] = $pinned("/'pro' => \[\s*'repository' => '[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+',\s*'revision' => '([0-9a-f]{40})'/");
+    $current['pro_builder'] = $pinned("/'pro' => \[[^\]]*?'builder' => '([0-9a-f]{40})'/s");
+}
 $current['release'] = 'ui-' . substr($current['ui_runtime'], 0, 12);
 // The npm version the CDN snippets name. It is derived from the release
 // commit (5.<yyyymmdd>.<hhmm> of its UTC commit time, the last part without
@@ -276,7 +280,7 @@ if ($replacements !== []) {
 if ($replacements !== [] || array_diff_key($current, $recorded['values']) !== []) {
     $changed[] = 'config/guide-release-values.json';
     if (! $checkOnly) {
-        $recorded['values'] = $current;
+        $recorded['values'] = array_merge($recorded['values'], $current);
         file_put_contents($valuesPath, json_encode($recorded, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n", LOCK_EX);
     }
 }

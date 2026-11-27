@@ -72,12 +72,13 @@ Russian).
 
 :::features
 - **[Editor — editor](/ru/sets/editor/)** The one page block editor. Pro.
+- **[Mail — mail](/ru/sets/mail/)** Letter list, blocks, structure, canvas and properties panel. Pro.
 - **[Charts — chart](/ru/sets/chart/)** Charts and diagrams. Pro.
 - **[Effects — effects](/ru/sets/effects/)** Animated backgrounds. Free · site [effects.simai.io](https://effects.simai.io/).
 :::
 
-Components outside every set come with the earlier package `pro`, see the
-[Pro](/ru/pro/) section.
+The earlier package `pro` stays for projects pinned to its release until
+2027-03-01, see the [Pro](/ru/pro/) section.
 
 ---
 

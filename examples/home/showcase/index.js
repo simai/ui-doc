@@ -11,7 +11,9 @@ const open = {
     await import('./chat.js');
   },
   async editor(panel) {
-    panel.innerHTML = '<div class="showcase__frame showcase__frame--scroll"><sf-editor-content id="showcase-editor"></sf-editor-content></div>';
+    // sf-editor of the Editor set takes the structured-content Document the
+    // retired sf-editor-content edited.
+    panel.innerHTML = '<div class="showcase__frame showcase__frame--scroll"><sf-editor id="showcase-editor"></sf-editor></div>';
     await import('./editor.js');
   },
 };

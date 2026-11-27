@@ -599,15 +599,6 @@ id?}` значит «перестать ждать», а `wait` принимае
 | событие `change` | `sf-dropdown:change` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-field-reset` | `sf-field:reset` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 
-#### `<sf-editor-content>`
-
-| Имя | Прежнее имя | Состояние | Убирается после |
-|:---|:---|:---|:---|
-| событие `sf-editor-content-select` | `sf-content-editor-select` | работает как псевдоним | — |
-| событие `sf-editor-content-leave` | `sf-content-editor-leave` | работает как псевдоним | — |
-| событие `sf-editor-content-params` | `sf-content-editor-params` | работает как псевдоним | — |
-| событие `sf-editor-content-file` | `sf-content-editor-file` | работает как псевдоним | — |
-
 #### `<sf-editor-inline>`
 
 | Имя | Прежнее имя | Состояние | Убирается после |
@@ -1221,7 +1212,8 @@ id?}` значит «перестать ждать», а `wait` принимае
 | событие `sf-view-state` | `sf-data-view-state` | работает как псевдоним | — |
 | событие `sf-view-tree` | `sf-data-view-tree` | работает как псевдоним | — |
 | событие `sf-view-files-drop` | `sf-data-view-files-drop` | работает как псевдоним | — |
-| событие `sf-view-saved-view-intent` | `sf-data-view-saved-view-intent` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
+| событие `sf-view-save` | `sf-data-view-saved-view-intent` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
+| событие `sf-view-save` | `sf-view-saved-view-intent` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | событие `sf-view-list-open` | `sf-data-view-list-open` | работает как псевдоним | — |
 
 #### `<sf-view-properties>`
@@ -1242,6 +1234,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 | событие `sf-view-properties-address-copy` | `sf-property-view-address-copy` | работает как псевдоним | — |
 | событие `sf-view-properties-favourite` | `sf-property-view-favourite` | работает как псевдоним | — |
 | — | `unplaced-hint-text` | снято: ничего не делает, отмечается в `SF.deprecations` | — |
+| — | `panel-width` | прежнее: читается для совместимости, отмечается в `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-view-table>`
 

@@ -32,6 +32,12 @@
       "section": "/ru/sets/effects/",
       "site_live": true
     },
+    "mail": {
+      "name": "Письма",
+      "purpose": "Части редактора писем: список писем `sf-mail-letters`, библиотека блоков `sf-mail-library`, структура письма `sf-mail-structure`, холст письма `sf-mail-canvas` и панель свойств `sf-mail-inspector`. Письма, блоки и сохранение даёт приложение.",
+      "section": "/ru/sets/mail/",
+      "site_live": false
+    },
     "view": {
       "name": "Представления данных",
       "purpose": "Записи приложения в разных видах: представление `sf-view` над портом данных, таблица `sf-view-table` (поиск, фильтры, сортировка, страницы, колонки, действия строк), карточка записи `sf-view-properties`, поток `sf-view-flow`, доска `sf-view-board`, карточки `sf-view-cards` и календарь `sf-view-calendar`.",

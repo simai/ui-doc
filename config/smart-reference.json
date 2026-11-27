@@ -10,7 +10,6 @@
     "chat-threads": "sets/chat/chat-threads.md",
     "confirm": "smart/actions/confirm.md",
     "confirm-change": "smart/actions/confirm-change.md",
-    "editor-content": "pro/editor/editor-content.md",
     "editor-inline": "smart/editor/inline-editor.md",
     "editor-overlay": "smart/editor/composition-overlay.md",
     "file-download": "smart/actions/download-file.md",
@@ -35,14 +34,19 @@
     "list": "smart/content/list.md",
     "list-feed": "smart/content/list-feed.md",
     "tree-item": "smart/navigation/tree.md",
-    "wizard-step": "smart/composite/wizard.md"
+    "wizard-step": "smart/composite/wizard.md",
+    "view-board": "sets/view/board.md",
+    "view-cards": "sets/view/cards.md",
+    "view-calendar": "sets/view/calendar.md"
   },
   "skip": {
     "message-log": "Dated alias of sf-list-feed until 2027-01-01: the page is a short note that points to the feed (D10, register RG-S2-52); the name table lives in the «Прежние имена» guide.",
     "theme-generator": "Leaving until 2027-01-01 (C84): sf-input-color variant=\"brand\" and variant=\"theme\" replace it; its page folded into smart/forms/color.md (DEV decision 2026-11-15), the old address redirects there. Its former names stay in the «Прежние имена» guide.",
     "admin-activity": "A component of the Admin set (simai/ui-admin, package admin) that the docs do not show: the admin shell and its parts are documented with the set in simai/ui-admin; this site documents sf-admin-menu, whose page and examples it keeps.",
     "admin-notifications": "A component of the Admin set (simai/ui-admin, package admin) that the docs do not show: the admin shell and its parts are documented with the set in simai/ui-admin; this site documents sf-admin-menu, whose page and examples it keeps.",
-    "admin-shell": "A component of the Admin set (simai/ui-admin, package admin) that the docs do not show: the admin shell and its parts are documented with the set in simai/ui-admin; this site documents sf-admin-menu, whose page and examples it keeps."
+    "admin-shell": "A component of the Admin set (simai/ui-admin, package admin) that the docs do not show: the admin shell and its parts are documented with the set in simai/ui-admin; this site documents sf-admin-menu, whose page and examples it keeps.",
+    "view-flow": "A preview component of the View set (simai/ui-view, package view): the assistant's record block inside a message feed; the View section of this site covers the list layouts (table, record card, board, cards, calendar), and sf-view-flow is documented with the set in simai/ui-view.",
+    "editor-content": "Retired into sf-editor of the Editor set (decision 2026-11-03): the site no longer serves pro, which shipped it, and its page is a short note that points to sf-editor."
   },
   "suppress": {
     "popover": {

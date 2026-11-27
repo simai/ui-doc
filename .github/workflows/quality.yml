@@ -16,9 +16,14 @@ permissions:
 # commit is the whole change CI needs.
 #
 # The checks read git objects of the sibling repositories at those pins, beside
-# this checkout: ../ui, ../ui-source, ../ui-builder and each package repository
-# (../ui-pro, ../ui-admin, ../ui-editor: <NAME>_CHECKOUT), the layout the scripts default to. actions/checkout cannot write outside the workspace,
-# so they are plain full clones.
+# this checkout: ../ui, ../ui-source and ../ui-builder, the layout the scripts
+# default to. actions/checkout cannot write outside the workspace, so they are
+# plain full clones. The component sets (admin, view, chat, editor, mail) are
+# taken as released: each set's npm package at the pinned version carries the
+# release output and its receipt (dist/), laid in ../sets/<name>; the receipt's
+# digest must be the pinned one (the index's receipt_sha256) and Docara checks
+# every file against it. Two sets live in private repositories, so CI never
+# clones a set's source.
 #
 # On main (a push or a manual run, never a pull request) the verified site is
 # then built once more for GitHub Pages, https://ui.simai.io/ (the custom
@@ -73,72 +78,54 @@ jobs:
           clone simai/ui ui "$UI_METADATA_REVISION"
           git -C "$parent/ui" cat-file -e "$UI_RUNTIME_REVISION^{commit}"
           clone simai/ui-source ui-source "$SOURCE_REVISION"
-          clone simai/ui-builder ui-builder "$PRO_BUILDER"
-          # Each package repository, fully, at its package lock's revision.
-          # A package is built over the ui-source revision its own
-          # <path>/framework.lock.json names; when that is not the release's
-          # source, it gets a checkout of its own.
-          for name in $PACKAGE_NAMES; do
-            prefix="$(echo "$name" | tr 'a-z-' 'A-Z_')"
-            repository="$(printenv "${prefix}_REPOSITORY")"
-            checkout="$(printenv "${prefix}_CHECKOUT")"
-            clone "$repository" "$checkout" "$(printenv "${prefix}_REVISION")"
-            package_source="$(node -p 'require(process.argv[1]).source.revision' "$parent/$checkout/$(printenv "${prefix}_PATH")/framework.lock.json")"
-            if [ "$package_source" = "$SOURCE_REVISION" ]; then
-              package_source_root="$parent/ui-source"
-            else
-              [ -d "$parent/ui-source-$package_source" ] || clone simai/ui-source "ui-source-$package_source" "$package_source"
-              package_source_root="$parent/ui-source-$package_source"
-            fi
-            echo "${prefix}_SOURCE_ROOT=$package_source_root" >> "$GITHUB_ENV"
-          done
+          clone simai/ui-builder ui-builder "$TOOLS_BUILDER_REVISION"
           {
             echo "FRAMEWORK_PARENT=$parent"
             echo "DOCARA_SIMAI_UI_ROOT=$parent/ui"
           } >> "$GITHUB_ENV"
       - name: Install ui-builder
         run: yarn --cwd "$FRAMEWORK_PARENT/ui-builder" install --frozen-lockfile --non-interactive --silent
-      - name: Build the product packages at their pins
+      - name: Take the component sets at their pins
         run: |
           set -euo pipefail
-          # The waves are built under RUNNER_TEMP, a path without symlinks: the
-          # builder matches the shared runtime modules by path, and a symlinked
-          # temporary directory (macOS /var) bundles them instead.
-          # `sf-build package` builds two waves, compares them and lays the
-          # output with its receipt and archive in --out (a set with its
-          # passport set.json beside smart/, ui-builder 58fc730). Docara reads
-          # the archive beside the receipt.
-          cd "$RUNNER_TEMP"
+          # Each set as released: npm @simai-studio/<name>@<version>, whose
+          # dist/ is the release output (set.json, smart/) and its receipt.
+          sets="$FRAMEWORK_PARENT/sets"
+          mkdir -p "$sets" "$RUNNER_TEMP/npm"
           receipts=""
+          roots=""
           for name in $PACKAGE_NAMES; do
             prefix="$(echo "$name" | tr 'a-z-' 'A-Z_')"
-            out="$RUNNER_TEMP/packages/$name"
-            node "$FRAMEWORK_PARENT/ui-builder/bin/sf-build.js" package \
-              --name "$name" \
-              --package-root "$FRAMEWORK_PARENT/$(printenv "${prefix}_CHECKOUT")/$(printenv "${prefix}_PATH")" \
-              --package-revision "$(printenv "${prefix}_REVISION")" \
-              --package-repository "$(printenv "${prefix}_REPOSITORY")" \
-              --ui-source "$(printenv "${prefix}_SOURCE_ROOT")" \
-              --ui "$DOCARA_SIMAI_UI_ROOT" \
-              --workspace "$RUNNER_TEMP/waves/$name" \
-              --out "$out" --replace-out
-            actual="$(node -p 'require(process.argv[1]).output.archive_sha256' "$out/package-receipt.json")"
-            if [ "$actual" != "$(printenv "${prefix}_ARCHIVE_SHA256")" ]; then
-              echo "::error::$name archive $actual is not the pinned $(printenv "${prefix}_ARCHIVE_SHA256")"
+            spec="$(printenv "${prefix}_NPM")@$(printenv "${prefix}_VERSION")"
+            for attempt in 1 2 3; do
+              tarball="$(cd "$RUNNER_TEMP/npm" && npm pack "$spec" --silent)" && break
+              [ "$attempt" -lt 3 ] || exit 1
+              sleep 10
+            done
+            mkdir -p "$RUNNER_TEMP/npm/$name"
+            tar -xzf "$RUNNER_TEMP/npm/$tarball" -C "$RUNNER_TEMP/npm/$name"
+            rm -rf "$sets/$name"
+            cp -R "$RUNNER_TEMP/npm/$name/package/dist" "$sets/$name"
+            receipt="$sets/$name/package-receipt.json"
+            actual="$(sha256sum "$receipt" | cut -d ' ' -f 1)"
+            if [ "$actual" != "$(printenv "${prefix}_RECEIPT_SHA256")" ]; then
+              echo "::error::$spec receipt $actual is not the pinned $(printenv "${prefix}_RECEIPT_SHA256")"
               exit 1
             fi
-            receipts="$receipts --receipt=$out/package-receipt.json"
+            archive="$(node -p 'require(process.argv[1]).output.archive_sha256' "$receipt")"
+            if [ "$archive" != "$(printenv "${prefix}_ARCHIVE_SHA256")" ]; then
+              echo "::error::$spec archive $archive is not the pinned $(printenv "${prefix}_ARCHIVE_SHA256")"
+              exit 1
+            fi
+            echo "$spec receipt $actual -> $sets/$name"
+            receipts="$receipts --receipt=$receipt"
+            roots="$roots:$sets/$name"
           done
-          echo "PACKAGE_RECEIPTS=${receipts# }" >> "$GITHUB_ENV"
-      # A digest that differs from the pin leaves the built packages for a diff
-      # against a local build of the same pins.
-      - name: Keep the product packages for comparison
-        if: failure()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
-        with:
-          name: product-packages
-          path: ${{ runner.temp }}/packages
-          retention-days: 7
+          {
+            echo "PACKAGE_RECEIPTS=${receipts# }"
+            echo "SIMAI_SET_OUTPUTS=$sets"
+            echo "SIMAI_UI_PACKAGE_ROOTS=${roots#:}"
+          } >> "$GITHUB_ENV"
       # composer.lock pins the exact published Docara release revision so the
       # documentation build remains reproducible.
       - run: composer validate --no-check-publish

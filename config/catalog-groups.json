@@ -238,16 +238,6 @@
         "message-log"
       ]
     },
-    "mail": {
-      "title": "Письма",
-      "items": [
-        "mail-letters",
-        "mail-library",
-        "mail-structure",
-        "mail-canvas",
-        "mail-inspector"
-      ]
-    },
     "editor": {
       "title": "Редактор страниц",
       "items": [

@@ -38,8 +38,9 @@ const values = (name) => args.flatMap((arg, index) => (arg === name ? [args[inde
 
 const lock = JSON.parse(readFileSync(join(root, 'simai-framework.lock.json'), 'utf8'));
 const pair = lock.runtime.pair_id;
-const packageRevision = (lock.package_projections?.pro ?? lock.package_projections?.larena)?.source?.revision
-  ?? /'revision' => '([0-9a-f]{40})'/u.exec(readFileSync(join(root, 'scripts/materialize-framework-runtime.php'), 'utf8'))?.[1];
+// The pro bundle's inventory, while the site served pro; the component sets
+// (since 2026-11-27) publish no unit inventory, so their units are not read.
+const packageRevision = (lock.package_projections?.pro ?? lock.package_projections?.larena)?.receipt?.package_source?.revision ?? null;
 const packageId = packageRevision ? `pro-${packageRevision.slice(0, 12)}` : null;
 
 const say = (report) => {

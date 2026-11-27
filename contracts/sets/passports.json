@@ -1,6 +1,6 @@
 {
   "schema": "ui-doc.sets-passports.v1",
-  "index_sha256": "456e8492fcb1a53198bec4ea96502af3c7fb930f63073ecfe0b03a45f5f99f11",
+  "index_sha256": "db01cbee89d80b777db26921761ced994bd0df36710077d8210162bf9731fe66",
   "sets": {
     "admin": {
       "release": "admin-45b580402884",
@@ -181,18 +181,18 @@
       ]
     },
     "editor": {
-      "release": "editor-57f16aec0183",
-      "version": "1.5.2",
-      "source_revision": "57f16aec0183562700b70328dea21104400f02aa",
+      "release": "editor-3b5dc0c1b939",
+      "version": "1.6.0",
+      "source_revision": "3b5dc0c1b939de6fc78eb74f1fbcb53180f53259",
       "pair": "ui-73df5d1b4d4c",
       "core_runtime": ">=1.43.0",
       "requires_sets": [],
-      "published_on": "2026-11-26",
+      "published_on": "2026-11-27",
       "components": [
         {
           "element": "sf-editor",
           "status": "released",
-          "version": "1.5.2"
+          "version": "1.6.0"
         }
       ]
     },
@@ -209,6 +209,42 @@
           "element": "sf-effect",
           "status": "preview",
           "version": null
+        }
+      ]
+    },
+    "mail": {
+      "release": "mail-ae5bd9b2546a",
+      "version": "1.0.1",
+      "source_revision": "ae5bd9b2546a4c22db65cf8dad2eb8db8b5d28fc",
+      "pair": "ui-73df5d1b4d4c",
+      "core_runtime": ">=1.69.0",
+      "requires_sets": [],
+      "published_on": "2026-11-27",
+      "components": [
+        {
+          "element": "sf-mail-library",
+          "status": "released",
+          "version": "1.0.8"
+        },
+        {
+          "element": "sf-mail-letters",
+          "status": "released",
+          "version": "1.1.3"
+        },
+        {
+          "element": "sf-mail-structure",
+          "status": "released",
+          "version": "1.1.2"
+        },
+        {
+          "element": "sf-mail-canvas",
+          "status": "released",
+          "version": "1.1.9"
+        },
+        {
+          "element": "sf-mail-inspector",
+          "status": "released",
+          "version": "1.1.5"
         }
       ]
     },

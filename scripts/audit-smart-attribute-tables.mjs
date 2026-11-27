@@ -32,10 +32,12 @@ const packageRoots = [
   ...(process.env.SIMAI_UI_PACKAGE_ROOTS || '').split(':').filter(Boolean),
 ];
 if (packageRoots.length === 0) {
-  // The package sources beside this checkout, as CI clones them: Pro, the
-  // Admin set (sf-admin-menu left Pro for it) and the Editor set (sf-editor).
-  for (const candidate of ['../ui-pro/components', '../ui-admin/package', '../ui-editor/package']) {
-    const beside = found(path.resolve(projectRoot, candidate), 'src/smart');
+  // The component sets the site serves, as CI lays their release outputs:
+  // SIMAI_SET_OUTPUTS/<name> or ../sets/<name>, each holding smart/.
+  const outputs = process.env.SIMAI_SET_OUTPUTS || path.resolve(projectRoot, '../sets');
+  const lock = JSON.parse(fs.readFileSync(path.join(projectRoot, 'simai-framework.lock.json'), 'utf8'));
+  for (const name of Object.keys(lock.package_projections ?? {})) {
+    const beside = found(path.join(outputs, name), 'smart');
     if (beside) packageRoots.push(beside);
   }
 }

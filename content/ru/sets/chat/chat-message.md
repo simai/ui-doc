@@ -5,7 +5,7 @@ description: "Одно сообщение чата: ответ помощник�
 
 # Сообщение чата
 
-:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.9.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
 
 `<sf-chat-message>` рисует одно сообщение чата: ответ помощника с разметкой,
 источниками, отметкой проверки и оценкой, вопрос человека с файлами, а по
@@ -16,9 +16,9 @@ description: "Одно сообщение чата: ответ помощник�
 **Компонент набора `chat`.** Входит в набор [SIMAI Chat](/ru/sets/chat/)
 (`simai/ui-chat`, npm `@simai-studio/chat`), а не в выпуск SIMAI Framework; лицензия —
 [Pro](/ru/sets/licence/). Пример и справочник на этой странице работают на
-копии компонента из пакета `pro` (`simai/ui-pro`), который подключает этот
-сайт; версия на значке — версия этой копии. Версии компонентов в выпуске
-набора — в разделе [Чат](/ru/sets/chat/#выпуск-набора).
+выпуске набора, который подключает этот сайт; версия на значке — версия
+компонента в нём. Версии всех компонентов набора — в разделе
+[Чат](/ru/sets/chat/#выпуск-набора).
 
 ## Пример
 
@@ -156,7 +156,7 @@ log.renderMessage = (message, {view}) => {
 
 ## Справочник API
 
-Раздел собран из манифеста компонента пакета `pro` выпуска `pro-cfaab360bb39` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонента пакета `chat` выпуска `chat-55344d6f995a` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -164,8 +164,8 @@ log.renderMessage = (message, {view}) => {
 |:---|:---|
 | Тег | `<sf-chat-message>` |
 | Назначение | Одно сообщение чата: ответ помощника с разметкой, источниками, отметкой проверки, заметками, предложением изменения, оценкой и уточнением задачи — или его ожидание; вопрос человека с файлами; а по шаблону `person` — сообщение разговора людей. Сообщение сообщает, что сделал человек; что это значит, решает приложение. |
-| Контракт | `smart.chat-message`, версия `1.9.4` |
-| Поставка | пакет `pro` (`SF_BOOT_CONFIG.packages.pro`) |
+| Контракт | `smart.chat-message`, версия `1.8.1` |
+| Поставка | пакет `chat` (`SF_BOOT_CONFIG.packages.chat`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
 
@@ -218,8 +218,8 @@ log.renderMessage = (message, {view}) => {
 
 ### Источник
 
-- `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/chat-message`
-- `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/chat-message/rule.js#name=cl-chat-message`
+- `simai/ui-chat@55344d6f995ae5b07f74cea008a55e04f5952b62:package/src/smart/chat-message`
+- `simai/ui-chat@55344d6f995ae5b07f74cea008a55e04f5952b62:package/src/smart/chat-message/rule.js#name=cl-chat-message`
 
 ## См. также
 

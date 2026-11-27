@@ -5,7 +5,7 @@ description: "Поле вопроса и файлов чата: Enter отпра
 
 # Поле чата
 
-:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
 
 `<sf-chat-composer>` — поле вопроса и файлов чата: текст растёт до восьми
 строк, Enter отправляет, Shift+Enter переносит строку. Файлы поле только
@@ -15,9 +15,9 @@ description: "Поле вопроса и файлов чата: Enter отпра
 **Компонент набора `chat`.** Входит в набор [SIMAI Chat](/ru/sets/chat/)
 (`simai/ui-chat`, npm `@simai-studio/chat`), а не в выпуск SIMAI Framework; лицензия —
 [Pro](/ru/sets/licence/). Пример и справочник на этой странице работают на
-копии компонента из пакета `pro` (`simai/ui-pro`), который подключает этот
-сайт; версия на значке — версия этой копии. Версии компонентов в выпуске
-набора — в разделе [Чат](/ru/sets/chat/#выпуск-набора).
+выпуске набора, который подключает этот сайт; версия на значке — версия
+компонента в нём. Версии всех компонентов набора — в разделе
+[Чат](/ru/sets/chat/#выпуск-набора).
 
 ## Пример
 
@@ -126,7 +126,7 @@ composer.files = [{id: 'att_1', name: 'Договор.pdf', bytes: 48213}];
 
 ## Справочник API
 
-Раздел собран из манифеста компонента пакета `pro` выпуска `pro-cfaab360bb39` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонента пакета `chat` выпуска `chat-55344d6f995a` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -134,8 +134,8 @@ composer.files = [{id: 'att_1', name: 'Договор.pdf', bytes: 48213}];
 |:---|:---|
 | Тег | `<sf-chat-composer>` |
 | Назначение | Место, где пишут вопрос и добавляют файлы: Enter отправляет, Shift+Enter переносит строку, набор через IME никогда не прерывается, кнопка отправки на время ожидания ответа становится «остановить ожидание», а файлы только сообщаются — загружает их приложение; их плашки приходят обратно через `files`. |
-| Контракт | `smart.chat-composer`, версия `1.4.1` |
-| Поставка | пакет `pro` (`SF_BOOT_CONFIG.packages.pro`) |
+| Контракт | `smart.chat-composer`, версия `1.3.0` |
+| Поставка | пакет `chat` (`SF_BOOT_CONFIG.packages.chat`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
 
@@ -171,6 +171,7 @@ composer.files = [{id: 'att_1', name: 'Договор.pdf', bytes: 48213}];
 - `sf-chat-composer-stop` — ничего не передаёт. Нажали «Остановить ожидание».
 - `sf-chat-composer-attach` — `detail`: `{ files: array, rejected: array }`. Файлы предложены кнопкой, перетаскиванием или вставкой; отклонённые — по типу, размеру или числу, каждый со своей причиной.
 - `sf-chat-composer-detach` — `detail`: `{ id: any, name?: string }`. Нажали «Убрать файл» на чипе.
+- `sf-chat-composer-retry` — `detail`: `{ id: any, name?: string }`. На чипе, который не загрузился, нажали «Повторить»: хост отправляет файл снова (`id` — `id` чипа, иначе его `localId`).
 
 ### Доступность
 
@@ -187,8 +188,8 @@ composer.files = [{id: 'att_1', name: 'Договор.pdf', bytes: 48213}];
 
 ### Источник
 
-- `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/chat-composer`
-- `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/chat-composer/rule.js#name=cl-chat-composer`
+- `simai/ui-chat@55344d6f995ae5b07f74cea008a55e04f5952b62:package/src/smart/chat-composer`
+- `simai/ui-chat@55344d6f995ae5b07f74cea008a55e04f5952b62:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
 
 ## См. также
 

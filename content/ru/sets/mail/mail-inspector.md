@@ -14,9 +14,10 @@ description: "Заголовок с действиями, путь, вкладк
 проверяет: приложение передаёт всё на языке человека — значение, ошибку, подсказку
 и заполнитель каждого поля, — слушает, что человек сделал, и передаёт форму обратно.
 
-**Компонент Pro.** Входит в [SIMAI Pro](/ru/pro/), а не в выпуск SIMAI
-Framework: поставляется пакетом `pro` из репозитория `simai/ui-pro`.
-Лицензия и подключение — на странице [Pro](/ru/pro/#лицензия).
+**Компонент набора `mail`.** Входит в набор [SIMAI Mail](/ru/sets/mail/)
+(`simai/ui-mail`, npm `@simai-studio/mail`), а не в выпуск SIMAI Framework;
+лицензия — [Pro](/ru/sets/licence/). Версии компонентов в выпуске набора — в
+разделе [Письма](/ru/sets/mail/#выпуск-набора).
 
 ## Пример
 
@@ -251,8 +252,8 @@ panel.sections = [
 | | |
 |:---|:---|
 | Тег | `<sf-mail-inspector>`, контракт `smart.mail-inspector` версии `1.1.5` |
-| Поставка | пакет `pro` (`SF_BOOT_CONFIG.packages.pro`) |
+| Поставка | пакет `mail` (`SF_BOOT_CONFIG.packages.mail`) |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; работает только с приложением, подключённым через порт. |
 | Доступность | Роль `form`; название компонент ставит сам; с клавиатуры: `Tab`, `Esc`, `Enter`, `Пробел`, `Alt+ArrowUp`, `Alt+ArrowDown`, `Shift+F10`. |
-| Источник | `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/mail-inspector` |
-| Правило классов | `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/mail-inspector/rule.js#name=cl-mail-inspector` |
+| Источник | `simai/ui-mail@ae5bd9b2546a4c22db65cf8dad2eb8db8b5d28fc:package/src/smart/mail-inspector` |
+| Правило классов | `simai/ui-mail@ae5bd9b2546a4c22db65cf8dad2eb8db8b5d28fc:package/src/smart/mail-inspector/rule.js#name=cl-mail-inspector` |

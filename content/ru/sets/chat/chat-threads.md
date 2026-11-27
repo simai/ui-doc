@@ -5,7 +5,7 @@ description: "Разговоры человека, новые сверху: гр
 
 # Список разговоров
 
-:badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.11]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
 
 `<sf-chat-threads>` — разговоры человека, новые сверху: с ассистентом или
 между людьми. Он группирует их по дню последнего изменения, отмечает
@@ -16,9 +16,9 @@ description: "Разговоры человека, новые сверху: гр
 **Компонент набора `chat`.** Входит в набор [SIMAI Chat](/ru/sets/chat/)
 (`simai/ui-chat`, npm `@simai-studio/chat`), а не в выпуск SIMAI Framework; лицензия —
 [Pro](/ru/sets/licence/). Пример и справочник на этой странице работают на
-копии компонента из пакета `pro` (`simai/ui-pro`), который подключает этот
-сайт; версия на значке — версия этой копии. Версии компонентов в выпуске
-набора — в разделе [Чат](/ru/sets/chat/#выпуск-набора).
+выпуске набора, который подключает этот сайт; версия на значке — версия
+компонента в нём. Версии всех компонентов набора — в разделе
+[Чат](/ru/sets/chat/#выпуск-набора).
 
 ## Пример
 
@@ -130,7 +130,7 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ## Справочник API
 
-Раздел собран из манифеста компонента пакета `pro` выпуска `pro-cfaab360bb39` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонента пакета `chat` выпуска `chat-55344d6f995a` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -138,8 +138,8 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 |:---|:---|
 | Тег | `<sf-chat-threads>` |
 | Назначение | Разговоры человека, новые сверху: по дням, открытый отмечен, переименование на месте, архив и действия через меню Framework, одна остановка Tab, следующая страница — по достижении конца. |
-| Контракт | `smart.chat-threads`, версия `2.0.11` |
-| Поставка | пакет `pro` (`SF_BOOT_CONFIG.packages.pro`) |
+| Контракт | `smart.chat-threads`, версия `2.0.5` |
+| Поставка | пакет `chat` (`SF_BOOT_CONFIG.packages.chat`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
 | Заготовка до прихода кода | сервер пишет `data-sf-skeleton="rows"`; пока ждёт данные, рисует свой скелетон ([Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода)) |
@@ -203,5 +203,5 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ### Источник
 
-- `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/chat-threads`
-- `simai/ui-pro@cfaab360bb397013e3eadec139b60b9d9b9f14e4:components/src/smart/chat-threads/rule.js#name=cl-chat-threads`
+- `simai/ui-chat@55344d6f995ae5b07f74cea008a55e04f5952b62:package/src/smart/chat-threads`
+- `simai/ui-chat@55344d6f995ae5b07f74cea008a55e04f5952b62:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`
