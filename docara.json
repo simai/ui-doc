@@ -50,8 +50,8 @@
   "documentation_version": "current",
   "redirects_file": "redirects.json",
   "effects": {
-    "catalogue": "https://cdn.jsdelivr.net/gh/simai/ui-effects@80cb82db6c734dca61dccd63d7e0310a6c8fed1c/",
-    "index_sha256": "c686b8b17ebc3499a729680ad007380c86184c6b08af69473bf6d340774a7bb5"
+    "catalogue": "https://cdn.jsdelivr.net/gh/simai/ui-effects@28946ccfb0a8363de288b148f5dcc5afd8443b98/",
+    "index_sha256": "2c418f950b624870ec3cff79f8d5ac564fd9c8e75e86f4033f5f8949ba403e59"
   },
   "page_transforms": [
     {

@@ -1,0 +1,35 @@
+{
+  "schema": "ui-doc.registry-graph-config",
+  "schema_version": 1,
+  "$comment": "Read by scripts/build-registry-graph.mjs. Which node types of the pair's dependency graph become which star family, which relation kinds are links, and the pages of the parts no catalogue rule finds. Every page is a path under content/ru without the language and with a trailing slash.",
+  "families": {
+    "smart": "smart",
+    "component": "component",
+    "utility": "utility",
+    "core": "core",
+    "tokens": "core",
+    "icons": "core",
+    "module": "core"
+  },
+  "skip_types": {
+    "plugin": "Example plugins of the source tree (plugin1, plugin2, plugin3): no part a page uses, no docs page."
+  },
+  "link_kinds": ["uses", "relation", "loads", "depends"],
+  "pages": {
+    "core.runtime": "guide/connection/loader/",
+    "core.styles": "guide/colour/cascade-layers/",
+    "tokens.border": "guide/size-and-type/borders-and-radii/",
+    "tokens.breakpoint": "guide/functions/screen/breakpoints/",
+    "tokens.colour": "guide/colour/colour-roles/",
+    "tokens.elevation": "guide/colour/elevation/",
+    "tokens.motion": "guide/size-and-type/motion/",
+    "tokens.opacity": "guide/colour/transparency/",
+    "tokens.radius": "guide/size-and-type/borders-and-radii/",
+    "tokens.size": "guide/size-and-type/size-ladder/",
+    "tokens.space": "guide/size-and-type/spacing/",
+    "tokens.typography": "guide/size-and-type/typography/",
+    "icons.material-symbols": "components/content/icons/",
+    "module.component-shared": "guide/components/what-is/",
+    "component.group-heading": "smart/content/list/"
+  }
+}

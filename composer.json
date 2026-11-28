@@ -59,7 +59,8 @@
             "@docs:usage:check",
             "@php scripts/audit-smart-lessons.php",
             "@php scripts/test-recipe-edition.php",
-            "@docs:sets:check"
+            "@docs:sets:check",
+            "@docs:registry-graph:check"
         ],
         "docs:example-contrast:check": "node scripts/audit-example-contrast.mjs",
         "docs:illustrations:build": [
@@ -108,7 +109,9 @@
         "docs:usage:check": "node scripts/build-unit-usage.mjs --check",
         "docs:standards:check": "node scripts/sync-framework-standards.mjs --check",
         "docs:sets:build": "node scripts/build-sets-catalogue.mjs",
-        "docs:sets:check": "node scripts/build-sets-catalogue.mjs --check"
+        "docs:sets:check": "node scripts/build-sets-catalogue.mjs --check",
+        "docs:registry-graph:build": "node scripts/build-registry-graph.mjs",
+        "docs:registry-graph:check": "node scripts/build-registry-graph.mjs --check"
     },
     "config": {
         "allow-plugins": false,
