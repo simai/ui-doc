@@ -84,6 +84,23 @@ description: "Переключает язык сайта: одна кнопка 
 :::example {id="smart-components/language/looks" label="Меню, меню с поиском и полоса" preview=inline}
 :::
 
+### Кнопка меню
+
+`trigger` • по умолчанию `code` • [справочник](#атрибуты)
+
+У меню (`mode="auto"`, `"menu"` и `"search"`) три кнопки, меню у всех одно и то же:
+
+- `code` (по умолчанию) — знак перевода, код текущего языка и стрелка:
+  «文A RU ▾». Текущий язык виден сразу;
+- `icon` — только знак перевода «文A»: квадратная кнопка-значок, самая
+  узкая. Текущий язык называет подсказка «Язык: Русский». Для тесной шапки,
+  где каждый пиксель отдан разделам;
+- `name` — знак и имя текущего языка на нём самом («Русский») в виде ссылки,
+  шириной с имя. Для подвала и других мест, где язык читают словом.
+
+:::example {id="smart-components/language/triggers" label="Код, значок и имя" preview=sandbox log="change" log_console=true log_open=false}
+:::
+
 ### Коды в полосе
 
 `labels` • по умолчанию `name` • [справочник](#атрибуты)
@@ -249,6 +266,27 @@ picker.addEventListener('change', (event) => {
   <sf-segmented slot="tools" appearance="track" theme-switch size="1/2"></sf-segmented>
 </sf-header-site>
 ```
+
+### В меню настроек
+
+Если в шапке тесно, язык уходит строкой в меню настроек рядом с темой и
+размером текста: [Настройки](/ru/smart/navigation/settings/) с видом
+`look="drill"` показывают под словом «Язык» текущий язык, нажатие открывает
+список языков на месте. Выбор приходит событием `sf-settings-changed`
+с `id: "language"`, и сайт сам открывает страницу на этом языке. Языки в
+списке названы на самих себе, как в меню `sf-language`.
+
+:::example {id="smart-components/language/settings-menu" label="Язык в меню настроек" preview=sandbox log="sf-settings-changed" log_console=true log_open=false}
+:::
+
+### В подвале
+
+В подвале язык стоит рядом с другими ссылками: `trigger="name"` показывает
+имя текущего языка ссылкой в цвете и размере своего места, `size="1/2"` —
+по мелкому тексту подвала. Меню то же, что у кнопки в шапке.
+
+:::example {id="smart-components/language/footer" label="Язык в подвале" preview=sandbox log="change" log_console=true log_open=false}
+:::
 
 ### Язык с письмом справа налево
 
