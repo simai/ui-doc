@@ -5,7 +5,7 @@ description: "sf-view-board набора view: записи колонками �
 
 # Доска
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
 
 `<sf-view-board>` раскладывает записи по колонкам: колонки — значения одного
 поля (состояние заказа, выбор, ответственный, да или нет), карточки — записи.
@@ -120,7 +120,7 @@ Escape снимает отметку. На экране уже 600 px колон
 
 ## Справочник API
 
-Раздел собран из манифеста компонента пакета `view` выпуска `view-7ea7e90364f7` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонента пакета `view` выпуска `view-576ff3348e33` над выпуском Framework `ui-da57c86bfa12` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -128,7 +128,7 @@ Escape снимает отметку. На экране уже 600 px колон
 |:---|:---|
 | Тег | `<sf-view-board>` |
 | Назначение | Доска набора `view`: колонки по одному полю, карточки с полями (до четырёх) в месте «Кратко», перенос — изменение этого поля, которое принимает хост. `<sf-view layout="board">` рисует её по окну колонок. |
-| Контракт | `smart.view-board`, версия `1.5.1` |
+| Контракт | `smart.view-board`, версия `1.5.2` |
 | Поставка | пакет `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
@@ -182,5 +182,5 @@ Escape снимает отметку. На экране уже 600 px колон
 
 ### Источник
 
-- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view-board`
-- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view-board/rule.js#name=cl-view-board`
+- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board`
+- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board/rule.js#name=cl-view-board`

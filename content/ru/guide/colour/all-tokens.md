@@ -334,17 +334,17 @@ description: "Полный список переменных, которые о�
 | `--sf-heading--space-top` | `var(--sf-content--space-section)` |
 | `--sf-heading--weight` | `var(--sf-weight--bold)` |
 | `--sf-heading-1--height` | `var(--sf-title--height-6)` |
-| `--sf-heading-1--size` | `var(--sf-text--size-6)` · `var(--sf-c8)` |
+| `--sf-heading-1--size` | `var(--sf-text--size-6)` · `var(--sf-c8)` · `var(--sf-c2)` |
 | `--sf-heading-2--height` | `var(--sf-title--height-5)` |
-| `--sf-heading-2--size` | `var(--sf-text--size-5)` · `var(--sf-c6)` |
+| `--sf-heading-2--size` | `var(--sf-text--size-5)` · `var(--sf-c6)` · `var(--sf-c1)` |
 | `--sf-heading-3--height` | `var(--sf-title--height-4)` · `var(--sf-title--height-3)` |
-| `--sf-heading-3--size` | `var(--sf-text--size-3)` · `var(--sf-c2)` |
+| `--sf-heading-3--size` | `var(--sf-text--size-3)` · `var(--sf-c2)` · `var(--sf-b8)` |
 | `--sf-heading-4--height` | `var(--sf-title--height-2)` |
-| `--sf-heading-4--size` | `var(--sf-text--size-2)` · `var(--sf-c0)` |
+| `--sf-heading-4--size` | `var(--sf-text--size-2)` · `var(--sf-c0)` · `var(--sf-b6)` |
 | `--sf-heading-5--height` | `var(--sf-title--height-1)` |
-| `--sf-heading-5--size` | `var(--sf-text--size-1)` · `var(--sf-b6)` |
+| `--sf-heading-5--size` | `var(--sf-text--size-1)` · `var(--sf-b6)` · `var(--sf-b4)` |
 | `--sf-heading-6--height` | `var(--sf-title--height-1)` |
-| `--sf-heading-6--size` | `var(--sf-text--size-1)` · `var(--sf-b6)` |
+| `--sf-heading-6--size` | `var(--sf-text--size-1)` · `var(--sf-b6)` · `var(--sf-b4)` |
 | `--sf-label-large--height` | `var(--sf-c0)` |
 | `--sf-label-large--size` | `var(--sf-b4)` |
 | `--sf-label-medium--height` | `var(--sf-text--height-1\/3)` |
@@ -817,7 +817,7 @@ description: "Полный список переменных, которые о�
 | `--sf-language--line` | `var(--sf-text-height-1)` · `var(--sf-text-height-1\/3)` · `var(--sf-text-height-1\/2)` · `var(--sf-text-height-2)` · `var(--sf-text-height-3)` |
 | `--sf-language--space-x` | `var(--sf-button-padding-inline, var(--sf-ui-1--space-x))` · `var(--sf-button-padding-inline, var(--sf-ui-1\/3--space-x))` · `var(--sf-button-padding-inline, var(--sf-ui-1\/2--space-x))` · `var(--sf-button-padding-inline, var(--sf-ui-2--space-x))` · `var(--sf-button-padding-inline, var(--sf-ui-3--space-x))` |
 | `--sf-language--text-x` | `var(--sf-ui-1--text-space-x)` · `var(--sf-ui-1\/3--text-space-x)` · `var(--sf-ui-1\/2--text-space-x)` · `var(--sf-ui-2--text-space-x)` · `var(--sf-ui-3--text-space-x)` |
-| `--sf-language--trigger` | `calc(2 * var(--sf-language--space-x) + 2 * var(--sf-language--text-x) + 3 * var(--sf-language--line))` · `var(--sf-language--box)` · `auto` |
+| `--sf-language--trigger` | `calc(2 * var(--sf-language--space-x) + 2 * var(--sf-language--text-x) + 3 * var(--sf-language--line))` · `var(--sf-language--box)` · `calc(2 * var(--sf-language--space-x) + 2 * var(--sf-language--text-x) + 2 * var(--sf-language--line))` · `auto` |
 | `--sf-layer--base` | `var(--sf-z-index-0)` |
 | `--sf-layer--message` | `var(--sf-z-index-layer)` |
 | `--sf-layer--popover` | `var(--sf-z-index-9)` |
@@ -958,6 +958,7 @@ description: "Полный список переменных, которые о�
 | `--sf-slider--box-bar` | `0px` · `calc(var(--sf-space-1) + var(--sf-ui-1\/3--control-height))` · `calc(var(--sf-space-1) + var(--sf-ui-1--control-height))` |
 | `--sf-slider--box-thumbs` | `0px` · `calc(var(--sf-space-1) + var(--sf-d2))` |
 | `--sf-slider--peek` | `1.15` · `2.2` |
+| `--sf-tabs--box-row` | `var(--sf-ui-1--control-height)` · `var(--sf-ui-1\/2--control-height)` · `var(--sf-ui-2--control-height)` |
 | `--sf-tag--box-control` | `var(--sf-ui-1\/2--control-height)` · `var(--sf-ui-1\/3--control-height)` · `var(--sf-ui-1--control-height)` · `var(--sf-ui-2--control-height)` · `var(--sf-ui-3--control-height)` · `var(--sf-text-height-1\/2)` · `var(--sf-text-height-1)` · `var(--sf-text-height-2)` · `var(--sf-c2)` |
 | `--sf-tag--box-cross` | `var(--sf-micro--cross-1\/2)` · `var(--sf-micro--cross-1\/3)` · `var(--sf-micro--cross-1)` · `var(--sf-micro--cross-2)` · `var(--sf-micro--cross-3)` |
 | `--sf-tag--box-cross-gap` | `var(--sf-tag--box-gap)` · `max(calc(var(--sf-px) * 0), calc((var(--sf-c2) - var(--sf-tag--box-cross)) / 2))` |

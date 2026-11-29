@@ -32,12 +32,14 @@ foreach (['UI_METADATA_REVISION', 'UI_RUNTIME_REVISION', 'SOURCE_REVISION', 'BUI
 // The component sets the site serves, in the order PACKAGES declares them.
 // Each prints <NAME>_REPOSITORY, _REVISION, _PATH, _ARCHIVE_SHA256, _BUILDER,
 // _VERSION, _NPM (the npm package that carries the release output),
-// _RECEIPT_SHA256 and _CHECKOUT (view -> VIEW_*), and PACKAGE_NAMES lists the
+// _RECEIPT_SHA256, _FRAMEWORK_RELEASE and _FRAMEWORK_SOURCE (the pair the
+// release was built for) and _CHECKOUT (view -> VIEW_*), and PACKAGE_NAMES lists the
 // names. CI takes each set's output from npm and checks its receipt digest.
 $package = "/'(?<name>[a-z0-9-]+)' => \\[\\s*'repository' => '(?<repository>[A-Za-z0-9._-]+\\/[A-Za-z0-9._-]+)',"
     . "\\s*'revision' => '(?<revision>[0-9a-f]{40})',\\s*'path' => '(?<path>[A-Za-z0-9._\\/-]+)',"
     . "\\s*'archive_sha256' => '(?<archive>[0-9a-f]{64})',\\s*'builder' => '(?<builder>[0-9a-f]{40})',"
-    . "\\s*'version' => '(?<version>\\d+\\.\\d+\\.\\d+)',\\s*'receipt_sha256' => '(?<receipt>[0-9a-f]{64})',\\s*\\]/";
+    . "\\s*'version' => '(?<version>\\d+\\.\\d+\\.\\d+)',\\s*'receipt_sha256' => '(?<receipt>[0-9a-f]{64})',"
+    . "\\s*'framework_release' => '(?<release>ui-[0-9a-f]{12})',\\s*'framework_source' => '(?<source>[0-9a-f]{40})',\\s*\\]/";
 $declared = preg_match_all("/^    '[a-z0-9-]+' => \\[\\s*'repository' =>/m", $text);
 if (preg_match_all($package, $text, $matches, PREG_SET_ORDER) < 1 || count($matches) !== $declared) {
     fwrite(STDERR, "pin unreadable: PACKAGES must declare each set in the pinned form\n");
@@ -64,6 +66,8 @@ foreach ($matches as $match) {
     $pins[$prefix . '_VERSION'] = $match['version'];
     $pins[$prefix . '_NPM'] = '@simai-studio/' . $match['name'];
     $pins[$prefix . '_RECEIPT_SHA256'] = $match['receipt'];
+    $pins[$prefix . '_FRAMEWORK_RELEASE'] = $match['release'];
+    $pins[$prefix . '_FRAMEWORK_SOURCE'] = $match['source'];
     // The folder beside this checkout the repository's name gives
     // (simai/ui-view -> ui-view), where a local checkout of the source sits.
     $pins[$prefix . '_CHECKOUT'] = explode('/', $match['repository'])[1];

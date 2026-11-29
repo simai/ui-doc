@@ -70,8 +70,8 @@ JavaScript и TypeScript, CSS и SCSS, Markdown, JSON. Инструмент и �
 на который проект переходит: `git checkout <build_inputs.source.commit>`. Более
 новый журнал может назвать каноническое имя, которого в целевом выпуске ещё
 нет, и `--apply` записал бы в проект имя, которое этот выпуск не знает. Для
-выпуска `ui-73df5d1b4d4c` это ревизия
-`5e30b946fd0e620a4d00ab771af143dc286be1b8`.
+выпуска `ui-da57c86bfa12` это ревизия
+`a3c7589a8d328ec67a2e7293aa83067c07e32c4a`.
 
 Инструменту нужен только Node.js: зависимостей у него нет, устанавливать
 ничего не нужно.
@@ -281,7 +281,7 @@ node scripts/sf-upgrade.mjs ../my-product --journal ./journal.json   # друг�
 
 ## Новые имена тегов
 
-С выпуска `ui-73df5d1b4d4c` (`@simai-studio/ui` 5.20261125.1855) часть
+С выпуска `ui-da57c86bfa12` (`@simai-studio/ui` 5.20261128.1600) часть
 смарт-компонентов называется по-новому: сначала семейство, затем уточнение
 (`sf-input-date`, а не `sf-datepicker`). Прежний тег работает до 2027-01-01:
 Loader определяет его как псевдоним нового, поэтому страницы на прежних
@@ -627,6 +627,7 @@ Framework (см. [Подтверждение изменения](/ru/smart/actio
 | `--sf-text--measure-narrow` | `--sf-measure-52` | 2027-01-01 | `token-c396-text-measure` |
 | `--sf-progress-ring--value` | `--sf-progress-ring-value` | 2027-01-01 | `token-progress-ring-value-public` |
 | `the brand to navigation space is the row's --sf-site-header-gap` | `--sf-site-header-brand-gap (default: the row's gap)` | 2027-01-01 | `token-header-site-brand-gap` |
+| `the text only by size` | `--sf-progress-scale-font-size, --sf-progress-scale-line-height` | 2027-01-01 | `token-progress-scale-text` |
 
 ## Прежние имена классов
 

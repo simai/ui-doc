@@ -328,12 +328,12 @@ contents.addEventListener('sf-contents-change', ({detail}) => {
 | | |
 |:---|:---|
 | Тег | `<sf-contents>`, контракт `smart.contents` версии `1.9.0` |
-| Поставка | выпуск Framework `ui-73df5d1b4d4c` |
+| Поставка | выпуск Framework `ui-da57c86bfa12` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Пока грузится код, на месте компонента видна заготовка «блок» (сервер пишет `data-sf-skeleton="block"`). Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как навигация; название компонент ставит сам; с клавиатуры: `Tab` по порядку проходит ссылки разделов; `Enter` на ссылке прокручивает к разделу и ставит туда фокус; Enter или Space на кнопке шторки открывает список; Escape закрывает его и возвращает фокус на кнопку. |
-| Источник | `simai/ui@73df5d1b4d4c82d674dfa2c7fb4e41f49a6b47eb:distr/smart/contents` |
-| Правило классов | `simai/ui@73df5d1b4d4c82d674dfa2c7fb4e41f49a6b47eb:distr/rule/rule.json#name=cl-contents` |
+| Источник | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/contents` |
+| Правило классов | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-contents` |
 
 ## См. также
 

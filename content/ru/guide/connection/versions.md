@@ -15,15 +15,15 @@ Framework, а для каждого подключённого пакета пр
 выпуск и коммит, см. [Пакет npm](/ru/guide/connection/delivery/#пакет-npm)) или по полному коммиту,
 из которого взята своя копия, — и сразу записывают его в файл блокировки;
 номер из `VERSION` выпуск не определяет. Пример показывает
-минимальное содержание для выпуска `ui-73df5d1b4d4c` с пакетом продукта
+минимальное содержание для выпуска `ui-da57c86bfa12` с пакетом продукта
 `pro`, собранным для этого выпуска:
 
 ```json
 {
   "framework": {
-    "release": "ui-73df5d1b4d4c",
-    "commit": "73df5d1b4d4c82d674dfa2c7fb4e41f49a6b47eb",
-    "npm": "@simai-studio/ui@5.20261125.1855",
+    "release": "ui-da57c86bfa12",
+    "commit": "da57c86bfa12fe4449c50b5a412028220d5beb3b",
+    "npm": "@simai-studio/ui@5.20261128.1600",
     "distr_archive_sha256": "<runtime_sources.core.archive_sha256 из записи о выпуске>",
     "distr_tree": "<runtime_sources.core.runtime_tree из записи о выпуске>"
   },
@@ -31,7 +31,7 @@ Framework, а для каждого подключённого пакета пр
     "pro": {
       "receipt": "<путь к квитанции пакета>",
       "source_revision": "cfaab360bb397013e3eadec139b60b9d9b9f14e4",
-      "framework": "ui-73df5d1b4d4c",
+      "framework": "ui-da57c86bfa12",
       "manifest_sha256": "<output.manifest_sha256 из квитанции>"
     }
   }

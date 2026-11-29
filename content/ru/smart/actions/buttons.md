@@ -593,13 +593,13 @@ menuButton.expanded = true; // aria-expanded="true" на кнопке внутр
 | | |
 |:---|:---|
 | Тег | `<sf-button>`, контракт `smart.button` версии `1.18.2` |
-| Поставка | выпуск Framework `ui-73df5d1b4d4c` |
+| Поставка | выпуск Framework `ui-da57c86bfa12` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как кнопка; желательна подпись или `aria-label`; с клавиатуры: `Tab`, `Enter`, `Пробел`, `↓`, `↑`, `Esc`. |
 | [Документ макета](/ru/guide/layouts/building/smart-component/#декларативный-контракт) | узел `smart.button`; свойства — атрибуты из таблицы выше, кроме `root-class`, `root-style`, `cycle`, `menu` |
-| Источник | `simai/ui@73df5d1b4d4c82d674dfa2c7fb4e41f49a6b47eb:distr/smart/button` |
-| Правило классов | `simai/ui@73df5d1b4d4c82d674dfa2c7fb4e41f49a6b47eb:distr/rule/rule.json#name=cl-button` |
+| Источник | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button` |
+| Правило классов | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button` |
 
 ### Для разработчика
 

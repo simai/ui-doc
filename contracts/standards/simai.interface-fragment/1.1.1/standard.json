@@ -2,7 +2,7 @@
   "format": "standard-contract",
   "formatVersion": "1.0",
   "id": "simai.interface-fragment",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "title": "SIMAI Interface Fragment",
   "appliesTo": [
     "simai.framework.composite-component"
@@ -149,10 +149,10 @@
   "uses": [
     {
       "id": "simai.framework.interface-fragment-descriptor",
-      "version": "1.3.0",
-      "path": "../../pinned/interface-fragment-1.3.0.schema.json",
-      "sha256": "3a47b8db1b65addb7ce1d5af27cf4a57bb19269db99c343fb42b879251a62d8a",
-      "description": "The form of a fragment descriptor: element, regions, port, outputs and inputs with value types (either form of a name), operation, url_state, budget and, optional since 1.3.0, refresh (mode, contract, reads, parts)."
+      "version": "1.4.0",
+      "path": "../../pinned/interface-fragment-1.4.0.schema.json",
+      "sha256": "95a0ac3639e39db213bf98add58da6f3f32eb116333bd5a9f6926044e2f65b0b",
+      "description": "The form of a fragment descriptor: element, regions, port, outputs and inputs with value types (either form of a name), operation, url_state, budget and, optional since 1.3.0, refresh (mode, contract, reads, parts); since 1.4.0 the value type parameters-changed in the closed vocabulary."
     }
   ],
   "specification": {
@@ -175,9 +175,10 @@
         "SF.Composition.checkFragmentDescriptor against the pinned descriptor schema",
         "the routing contract 1.1.0 corpus src/core/contracts/composition-routing-v1/fixtures/value-type-names.json",
         "SF.FragmentRefresh (src/core/js/fragment-refresh.js): readBlock, keyMap, ownedChange, headerProblems and dataAnswerProblems, held by tests/fragment-refresh.contract.test.mjs; the browser probe tests/browser/fragment-refresh.browser.mjs on real blocks",
-        "checkRefreshPage in src/core/js/composition/fragments.mjs, the package gate of a page's refreshable blocks"
+        "checkRefreshPage in src/core/js/composition/fragments.mjs, the package gate of a page's refreshable blocks",
+        "the closed value type parameters-changed in src/core/js/composition/routing.mjs: 1 to 16 unique query keys and a path of this site, refused otherwise (tests/interface-fragment.contract.test.mjs)"
       ],
-      "reissue": "Issued as 1.1.0 on 2026-11-25 (group build 19) for block refresh: Larena handoff ho-34086ca2988b, proposal ui-control control/research/2026-11-23-block-refresh-contract, agreed by Larena on 2026-11-23 (msg-f2802b4d31584589bba3, room decision dec-b7452769b3b9) with these answers: the header X-SIMAI-Fragment beside the mode and contract headers (the mode header is required because a product may rewrite Accept), no-access kept as a state a block answers, no timer refresh in contract 1, and a product's own history entries carry their own marker and are left alone. Two requirements are added (refreshable-block, block-refresh); fragment-is-a-composite gains the server-block clause, five-states says who answers no-access, shareable-state-in-the-address says what a key owned twice does, and region-navigation gains the history markers. The descriptor schema 1.3.0, pinned as the frozen copy pinned/interface-fragment-1.3.0.schema.json, adds the optional refresh object. Additive: a fragment that does not refresh is valid unchanged. 1.0.3 keeps its bytes in history. Before: Re-issued as 1.0.3 on 2026-11-23 because the standard it extends by digest, simai.composite-host-port, was re-issued as 1.0.5 to pin the port declaration form 1.3.0. Requirements are unchanged; the bytes of 1.0.0 to 1.0.2 stay in history. Before: Re-issued as 1.0.2 because value types are named without a version (owner decision 2026-10-19, change journal record value-types-without-version): the descriptor schema 1.2.0, pinned as a frozen copy, takes a value type by its bare name or by the older label with the version, and closed-value-types names the types without it. Before: 1.0.1, re-issued because the standard it extends, simai.composite-host-port, became 1.0.4 for the Recipe contract 1.1.0 (2026-10-19). The other requirements are unchanged since 1.0.0; the bytes of 1.0.0 and 1.0.1 stay in history."
+      "reissue": "Re-issued as 1.1.1 on 2026-11-27 (group build 20, the gb19-refresh open item): the value a block publishes when its keys change, parameters-changed ({keys, url}), joins the closed value types (VALUE_TYPES, the port registry composition-ports.v1.json, the port-manifest schema and the descriptor schema 1.4.0, pinned as pinned/interface-fragment-1.4.0.schema.json), so a composition page with declared routes can name it. No requirement text changed; the bytes of 1.1.0 stay in history. Before: Issued as 1.1.0 on 2026-11-25 (group build 19) for block refresh: Larena handoff ho-34086ca2988b, proposal ui-control control/research/2026-11-23-block-refresh-contract, agreed by Larena on 2026-11-23 (msg-f2802b4d31584589bba3, room decision dec-b7452769b3b9) with these answers: the header X-SIMAI-Fragment beside the mode and contract headers (the mode header is required because a product may rewrite Accept), no-access kept as a state a block answers, no timer refresh in contract 1, and a product's own history entries carry their own marker and are left alone. Two requirements are added (refreshable-block, block-refresh); fragment-is-a-composite gains the server-block clause, five-states says who answers no-access, shareable-state-in-the-address says what a key owned twice does, and region-navigation gains the history markers. The descriptor schema 1.3.0, pinned as the frozen copy pinned/interface-fragment-1.3.0.schema.json, adds the optional refresh object. Additive: a fragment that does not refresh is valid unchanged. 1.0.3 keeps its bytes in history. Before: Re-issued as 1.0.3 on 2026-11-23 because the standard it extends by digest, simai.composite-host-port, was re-issued as 1.0.5 to pin the port declaration form 1.3.0. Requirements are unchanged; the bytes of 1.0.0 to 1.0.2 stay in history. Before: Re-issued as 1.0.2 because value types are named without a version (owner decision 2026-10-19, change journal record value-types-without-version): the descriptor schema 1.2.0, pinned as a frozen copy, takes a value type by its bare name or by the older label with the version, and closed-value-types names the types without it. Before: 1.0.1, re-issued because the standard it extends, simai.composite-host-port, became 1.0.4 for the Recipe contract 1.1.0 (2026-10-19). The other requirements are unchanged since 1.0.0; the bytes of 1.0.0 and 1.0.1 stay in history."
     }
   }
 }

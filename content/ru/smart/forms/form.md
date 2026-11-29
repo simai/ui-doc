@@ -262,12 +262,12 @@ form.addEventListener('sf-form-submit', async (event) => {
 | | |
 |:---|:---|
 | Тег | `<sf-form>`, контракт `smart.form` версии `1.16.0` |
-| Поставка | выпуск Framework `ui-73df5d1b4d4c` |
+| Поставка | выпуск Framework `ui-da57c86bfa12` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Роль `form`; желательна подпись или `aria-label`; с клавиатуры: Tab идёт по полям по порядку, затем «Сохранить» и «Отмена» (в просмотре — «Изменить»); Enter в однострочном поле отправляет форму; После отправки с двумя ошибками и больше фокус на сводке; Tab доходит до её ссылок, Enter на ссылке переводит фокус в поле. |
-| Источник | `simai/ui@73df5d1b4d4c82d674dfa2c7fb4e41f49a6b47eb:distr/smart/form` |
-| Правило классов | `simai/ui@73df5d1b4d4c82d674dfa2c7fb4e41f49a6b47eb:distr/rule/rule.json#name=cl-form` |
+| Источник | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/form` |
+| Правило классов | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-form` |
 
 ## См. также
 

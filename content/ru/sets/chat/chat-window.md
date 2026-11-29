@@ -5,7 +5,7 @@ description: "Окно чата целиком на порте хоста: сп�
 
 # Окно чата
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.14.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.14.6]{variant=outline scheme=on-surface size=1/2}
 
 `<sf-chat-window>` — окно чата целиком: список разговоров, открытый разговор,
 поле ввода, выбор собеседника и «Мои файлы». Окно собрано из частей —
@@ -246,7 +246,7 @@ Escape закрывает его и возвращает фокус на ком�
 
 ## Справочник API
 
-Раздел собран из манифеста компонента пакета `chat` выпуска `chat-55344d6f995a` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонента пакета `chat` выпуска `chat-781e310b0302` над выпуском Framework `ui-da57c86bfa12` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -254,7 +254,7 @@ Escape закрывает его и возвращает фокус на ком�
 |:---|:---|
 | Тег | `<sf-chat-window>` |
 | Назначение | Окно чата целиком на порту приложения `simai.chat-port` 1.0.0: разговоры (архив, постраничная загрузка, поиск, закрепление), открытый разговор с сообщениями, предложениями, оценками и описаниями задач, поле ввода с файлами и вопросами в очереди, пока ждётся ответ, поиск по разговору, собеседник и «Мои файлы». С сервером не говорит: данные даёт приложение, оно же отвечает на каждое намерение — через порт или действие `settle`. |
-| Контракт | `smart.chat-window`, версия `1.14.5` |
+| Контракт | `smart.chat-window`, версия `1.14.6` |
 | Поставка | пакет `chat` (`SF_BOOT_CONFIG.packages.chat`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
@@ -358,8 +358,8 @@ Escape закрывает его и возвращает фокус на ком�
 
 ### Источник
 
-- `simai/ui-chat@55344d6f995ae5b07f74cea008a55e04f5952b62:package/src/smart/chat-window`
-- `simai/ui-chat@55344d6f995ae5b07f74cea008a55e04f5952b62:package/src/smart/chat-window/rule.js#name=cl-chat-window`
+- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window`
+- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window/rule.js#name=cl-chat-window`
 
 ## См. также
 

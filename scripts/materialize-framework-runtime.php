@@ -36,11 +36,11 @@ declare(strict_types=1);
  * into a Docara checkout, which never carries package bytes.
  */
 
-const UI_METADATA_REVISION = 'b209ab955296b2476480e4d1ab82db164dfca6ad';
-const UI_RUNTIME_REVISION = '73df5d1b4d4c82d674dfa2c7fb4e41f49a6b47eb';
-const SOURCE_REVISION = '5e30b946fd0e620a4d00ab771af143dc286be1b8';
-const BUILDER_REVISION = '524bf464a36aaac1029161c650218b3e43e88a1f';
-const RELEASE_LOCK = 'contracts/releases/ui-73df5d1b4d4c.lock.json';
+const UI_METADATA_REVISION = 'cd0a3bce4da73a3abcaa319add5a94bb8c5c3e11';
+const UI_RUNTIME_REVISION = 'da57c86bfa12fe4449c50b5a412028220d5beb3b';
+const SOURCE_REVISION = 'a3c7589a8d328ec67a2e7293aa83067c07e32c4a';
+const BUILDER_REVISION = '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05';
+const RELEASE_LOCK = 'contracts/releases/ui-da57c86bfa12.lock.json';
 // The ui-builder CI checks out for the documentation's tools (reconcile of
 // the usage record); the packages are not rebuilt in CI, each set's receipt
 // names the builder that built it.
@@ -52,7 +52,7 @@ const TOOLS_BUILDER_REVISION = '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05';
 // the commit. scripts/sync-framework-documentation-versions.php checks the
 // version against UI_RUNTIME_REVISION and moves the snippets with it.
 const NPM_PACKAGE = '@simai-studio/ui';
-const NPM_VERSION = '5.20261125.1855';
+const NPM_VERSION = '5.20261128.1600';
 // Product component packages, each taken by its package receipt. Since
 // 2026-11-27 (owner decision) the site serves the component sets, each at the
 // release the compatibility index @simai-studio/sets names, and no longer the
@@ -61,65 +61,89 @@ const NPM_VERSION = '5.20261125.1855';
 // release: the source revision, the archive digest, the ui-builder commit its
 // receipt names, the npm version that carries the release output
 // (@simai-studio/<name>@<version>, dist/ = the output and its receipt) and the
-// receipt's own digest (the index's receipt_sha256). CI takes the output from
+// receipt's own digest (the index's receipt_sha256), and the pair the release
+// was built for (`framework_release`, `framework_source`: the receipt's
+// framework.release and framework.source.revision). CI takes the output from
 // npm (two of the sets live in private repositories) and checks the receipt
 // digest; a local build from the pinned sources gives the same archive (see
 // the repin evidence). The revision is the set's source revision (the package
 // receipt's package_source.revision).
+//
+// A set release names the one pair it was built over (its own
+// package/framework.lock.json), and the sets index says which Framework it
+// runs over: `framework.core_runtime`, the range the SIMAI Framework Loader
+// resolves data-sf-sets by. A set built for an earlier pair is served beside
+// the pinned pair when its index row admits the pinned pair's core.runtime
+// (read from the pair's unit inventory) and every set it requires is served
+// in a version its range admits; the pair release's own port gate checks the
+// same consumers. The receipt is not rewritten: the lock's projection keeps the
+// receipt's framework source, and its `requires` names the pair the site
+// serves it beside, the pair Docara lays it with.
+const SETS_INDEX = 'contracts/sets/index.json';
 const PACKAGES = [
-    // SIMAI Admin 1.2.2, release admin-45b580402884: sf-admin-menu,
+    // SIMAI Admin 1.2.3, release admin-dfdf718c8ae4: sf-admin-menu,
     // sf-admin-shell, sf-admin-notifications, sf-admin-activity.
     'admin' => [
         'repository' => 'simai/ui-admin',
-        'revision' => '45b580402884bd9d7e067d95629303b8df2a2f8a',
+        'revision' => 'dfdf718c8ae48bb95fbfb9483422225d7bedd0b1',
         'path' => 'package',
-        'archive_sha256' => 'f9cafa030d548df97daedf4ed1aab52caddc50455c26d4113c82f94fb74add70',
-        'builder' => '524bf464a36aaac1029161c650218b3e43e88a1f',
-        'version' => '1.2.2',
-        'receipt_sha256' => 'fb2cb05c4b05db4ab9974950d51163766153ae832ab48252848f3e4aa3bebaaa',
+        'archive_sha256' => 'f9da7f0fd02b5c4c9c0993ad402182fc06ec0b4e19982552bc4dce1e57853aac',
+        'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
+        'version' => '1.2.3',
+        'receipt_sha256' => '0a7f8ff1e144dc755ac20dfb171e3085c679c1f45edf537166d3a5b164640255',
+        'framework_release' => 'ui-4f5678e8c0ed',
+        'framework_source' => '1b1b9ea7561030d59727d588da0990e5f5fb51e3',
     ],
-    // SIMAI View 1.20.0, release view-7ea7e90364f7: sf-view, sf-view-table,
+    // SIMAI View 1.20.1, release view-576ff3348e33: sf-view, sf-view-table,
     // sf-view-properties, sf-view-flow, sf-view-board, sf-view-cards,
     // sf-view-calendar.
     'view' => [
         'repository' => 'simai/ui-view',
-        'revision' => '7ea7e90364f7118815054ed12373623336501ef1',
+        'revision' => '576ff3348e33e51861daa7d073d9f3bc42d10f19',
         'path' => 'package',
-        'archive_sha256' => '96f4cb66dd46f0e6b4ce670dea6a6a505497c4035d3d169ac626fc92ed63cea7',
+        'archive_sha256' => '42e6813d62c8cc2158b435f775b6ee074adced9b8a4b0a544e5ff8c9a0921228',
         'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
-        'version' => '1.20.0',
-        'receipt_sha256' => '0e9db91f124912e4bf2b46d526ffb0750e8ad57d5b1aeb5353b204d92a67e943',
+        'version' => '1.20.1',
+        'receipt_sha256' => 'b444614b1c213775046c225547c41872bcf9cf04e3dd10e98a3817b4f1417656',
+        'framework_release' => 'ui-4f5678e8c0ed',
+        'framework_source' => '1b1b9ea7561030d59727d588da0990e5f5fb51e3',
     ],
-    // SIMAI Chat 1.1.1, release chat-55344d6f995a (requires view): sf-chat-*.
+    // SIMAI Chat 1.1.2, release chat-781e310b0302 (requires view): sf-chat-*.
     'chat' => [
         'repository' => 'simai/ui-chat',
-        'revision' => '55344d6f995ae5b07f74cea008a55e04f5952b62',
+        'revision' => '781e310b0302b8ed7d459b5afc17e95be9c29276',
         'path' => 'package',
-        'archive_sha256' => '68c72d98c324f39478fd78d1c754e5c72bc08ff7a3dcb3bdce8a5a14c99be9ab',
+        'archive_sha256' => '87d874dc976e6d16e104c4af9c3cce586439d36300be1d5c0050f66d75e6a6d1',
         'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
-        'version' => '1.1.1',
-        'receipt_sha256' => 'e3200569727e11a7210e381c418293418671a0533000d5512487043f680b4256',
+        'version' => '1.1.2',
+        'receipt_sha256' => '7472ab5d64bfef52d6204efd5f0044ff5c882b6f557708c5c452ac778778b19d',
+        'framework_release' => 'ui-4f5678e8c0ed',
+        'framework_source' => '1b1b9ea7561030d59727d588da0990e5f5fb51e3',
     ],
-    // SIMAI Editor 1.6.0, release editor-3b5dc0c1b939: sf-editor.
+    // SIMAI Editor 1.6.3, release editor-bf638d73f3ea: sf-editor.
     'editor' => [
         'repository' => 'simai/ui-editor',
-        'revision' => '3b5dc0c1b939de6fc78eb74f1fbcb53180f53259',
+        'revision' => 'bf638d73f3ea21e8d3977c8b48e93547bfd282b9',
         'path' => 'package',
-        'archive_sha256' => 'ba47a00f5ac49592ac7f0d2f796eeae15ca62a1f019760264cd762bf5e513807',
+        'archive_sha256' => 'c5ff122de6436afdf4dd9afd9fcc496be25370db86d318f828926bd6dc91e3c6',
         'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
-        'version' => '1.6.0',
-        'receipt_sha256' => '8d83002bf5a7a77abd9fff8649ad901ba602e16602c6ec51a3c1eaa6ac450b7c',
+        'version' => '1.6.3',
+        'receipt_sha256' => 'd4f8534ea74822a0b1ac266f3e083b48d18bae9f48c7a9f82ffa161b5ffc7544',
+        'framework_release' => 'ui-4f5678e8c0ed',
+        'framework_source' => '1b1b9ea7561030d59727d588da0990e5f5fb51e3',
     ],
-    // SIMAI Mail 1.0.1, release mail-ae5bd9b2546a (never 1.0.0, whose receipt
+    // SIMAI Mail 1.0.2, release mail-2cc3c5454ba2 (never 1.0.0, whose receipt
     // names a local path): sf-mail-*.
     'mail' => [
         'repository' => 'simai/ui-mail',
-        'revision' => 'ae5bd9b2546a4c22db65cf8dad2eb8db8b5d28fc',
+        'revision' => '2cc3c5454ba2af6c0604aff9d0d92797ba6a6bec',
         'path' => 'package',
-        'archive_sha256' => 'a42260eb307d141ad129a49a8392fecc2bccd7c3c9aea4d05e56ac9888b65456',
+        'archive_sha256' => 'd5bc3d49cb0dfb4aac301d5be42ad7cd70f2d816ff73906ef39abebed01297dd',
         'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
-        'version' => '1.0.1',
-        'receipt_sha256' => '13a19baaed0670edaaf91d9c8651721c8cad9f94c3380d8029ff832f885124ac',
+        'version' => '1.0.2',
+        'receipt_sha256' => '4fd4e6e2db7248ffad8ed5ba522d5abeb48e884e56a67753065658e2bb5938a8',
+        'framework_release' => 'ui-4f5678e8c0ed',
+        'framework_source' => '1b1b9ea7561030d59727d588da0990e5f5fb51e3',
     ],
 ];
 
@@ -247,6 +271,63 @@ if (($registry['compatibility']['id'] ?? null) !== $expected['compatibility_id']
 }
 $docaraPair = $expected['compatibility_id'];
 
+// The pair's core.runtime, for the sets index ranges below.
+$inventory = json_decode(
+    $git($uiRoot, ['show', UI_METADATA_REVISION . ':' . ($release['unit_inventory']['path'] ?? '')]),
+    true,
+    512,
+    JSON_THROW_ON_ERROR,
+);
+$coreRuntime = null;
+foreach ($inventory['units'] ?? [] as $unit) {
+    if (($unit['id'] ?? null) === 'core.runtime') {
+        $coreRuntime = (string) $unit['version'];
+    }
+}
+if ($coreRuntime === null || preg_match('/\A\d+\.\d+\.\d+\z/D', $coreRuntime) !== 1) {
+    throw new RuntimeException('FRAMEWORK_CORE_RUNTIME_UNKNOWN');
+}
+// A range of the sets index: space-separated comparators (>=1.69.0 <2.0.0).
+$runtimeAdmits = static function (string $range, string $version): bool {
+    $comparators = preg_split('/\s+/', trim($range)) ?: [];
+    if ($comparators === [] || $comparators === ['']) {
+        return false;
+    }
+    foreach ($comparators as $comparator) {
+        if (preg_match('/\A(>=|<=|>|<|=)?(\d+\.\d+\.\d+)\z/D', $comparator, $match) !== 1) {
+            return false;
+        }
+        $order = version_compare($version, $match[2]);
+        $holds = match ($match[1] === '' ? '=' : $match[1]) {
+            '>=' => $order >= 0,
+            '<=' => $order <= 0,
+            '>' => $order > 0,
+            '<' => $order < 0,
+            '=' => $order === 0,
+        };
+        if (! $holds) {
+            return false;
+        }
+    }
+
+    return true;
+};
+// The index row of a pinned set release, by its receipt digest.
+$setsIndex = json_decode((string) file_get_contents($projectRoot . '/' . SETS_INDEX), true, 512, JSON_THROW_ON_ERROR);
+$setRelease = static function (string $name, array $pinned) use ($setsIndex): array {
+    foreach ($setsIndex['releases'] ?? [] as $row) {
+        if (($row['set'] ?? null) === $name && ($row['version'] ?? null) === $pinned['version']
+            && ($row['source_revision'] ?? null) === $pinned['revision']
+            && ($row['receipt_sha256'] ?? null) === $pinned['receipt_sha256']
+            && ($row['archive_sha256'] ?? null) === $pinned['archive_sha256']
+            && ($row['framework']['pair'] ?? null) === $pinned['framework_release']
+        ) {
+            return $row;
+        }
+    }
+    throw new RuntimeException('FRAMEWORK_PACKAGE_NOT_INDEXED: ' . $name . ' ' . $pinned['version']);
+};
+
 // Each receipt has to be the package this site pins, built from the pinned
 // source revision into the pinned archive, beside this release. Docara checks
 // the package files against the receipt when it lays them.
@@ -271,11 +352,26 @@ foreach ($receiptPaths as $receiptPath) {
     ) {
         throw new RuntimeException('FRAMEWORK_PACKAGE_RECEIPT_MISMATCH: ' . $name);
     }
-    if (($receipt['framework']['release'] ?? null) !== $docaraPair
-        || ($receipt['framework']['source']['revision'] ?? null) !== SOURCE_REVISION
+    if (($receipt['framework']['release'] ?? null) !== $pinned['framework_release']
+        || ($receipt['framework']['source']['revision'] ?? null) !== $pinned['framework_source']
     ) {
         throw new RuntimeException('FRAMEWORK_PACKAGE_RELEASE_MISMATCH: ' . $name . ' is built for '
             . (string) ($receipt['framework']['release'] ?? 'no release'));
+    }
+    if ($pinned['framework_release'] !== $docaraPair) {
+        $row = $setRelease($name, $pinned);
+        if (! $runtimeAdmits($row['framework']['core_runtime'] ?? '', $coreRuntime)) {
+            throw new RuntimeException('FRAMEWORK_PACKAGE_RUNTIME_NOT_ADMITTED: ' . $name . ' '
+                . $pinned['version'] . ' runs over core.runtime ' . (string) ($row['framework']['core_runtime'] ?? 'nothing')
+                . ', the pair ' . $docaraPair . ' carries ' . $coreRuntime);
+        }
+        foreach ($row['requires_sets'] ?? [] as $required) {
+            $servedVersion = PACKAGES[$required['id'] ?? '']['version'] ?? null;
+            if ($servedVersion === null || ! $runtimeAdmits((string) ($required['range'] ?? ''), $servedVersion)) {
+                throw new RuntimeException('FRAMEWORK_PACKAGE_REQUIRED_SET_NOT_SERVED: ' . $name . ' requires '
+                    . (string) ($required['id'] ?? '') . ' ' . (string) ($required['range'] ?? ''));
+            }
+        }
     }
     $receipts[$name] = $receiptPath;
 }
@@ -523,11 +619,37 @@ copy($packageLockPath, $projectLockPath);
 // from there into the built site.
 $packageReceipts = [];
 foreach ($receipts as $name => $receiptPath) {
-    $packageReceipts[$name] = $runPhp([
-        $packageRoot . '/scripts/sync-framework-package-runtime.php',
-        '--receipt', $receiptPath,
-        '--lock', $projectLockPath,
-    ]);
+    $from = dirname($receiptPath);
+    $syncReceipt = $receiptPath;
+    if (PACKAGES[$name]['framework_release'] !== $docaraPair) {
+        // Docara lays a package beside the lock's pair only. Its projection
+        // reads from the receipt the package identity, the output's archive and
+        // file hashes and the framework source, never the release: a copy that
+        // names the served pair gives the projection this release would have
+        // beside it. The copy lives in a temporary folder and is removed.
+        $receipt = json_decode((string) file_get_contents($receiptPath), true, 512, JSON_THROW_ON_ERROR);
+        $receipt['framework']['release'] = $docaraPair;
+        $syncDirectory = sys_get_temp_dir() . '/ui-doc-package-' . $name . '-' . bin2hex(random_bytes(6));
+        if (! mkdir($syncDirectory, 0700)) {
+            throw new RuntimeException('FRAMEWORK_PACKAGE_SYNC_DIRECTORY_FAILED: ' . $name);
+        }
+        $syncReceipt = $syncDirectory . '/package-receipt.json';
+        $writeJson($syncReceipt, $receipt);
+    }
+    try {
+        $packageReceipts[$name] = $runPhp([
+            $packageRoot . '/scripts/sync-framework-package-runtime.php',
+            '--receipt', $syncReceipt,
+            '--from', $from,
+            '--lock', $projectLockPath,
+        ]);
+    } finally {
+        if ($syncReceipt !== $receiptPath) {
+            unlink($syncReceipt);
+            rmdir(dirname($syncReceipt));
+        }
+    }
+    $packageReceipts[$name]['built_for'] = PACKAGES[$name]['framework_release'];
 }
 
 fwrite(STDOUT, json_encode([

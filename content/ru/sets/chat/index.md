@@ -30,8 +30,8 @@ description: "Набор chat: окно чата, сообщение, поле �
 
 Сведения собраны из каталога выпусков `@simai-studio/sets` и паспорта набора.
 
-- Версия: **1.1.1**, выпуск `chat-55344d6f995a` от 26.11.2026, собран над SIMAI Framework `ui-73df5d1b4d4c` (ядро `>=1.58.0`)
-- Компоненты: `sf-chat-window` 1.14.5, `sf-chat-message` 1.8.1, `sf-chat-composer` 1.3.0, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- Версия: **1.1.2**, выпуск `chat-781e310b0302` от 27.11.2026, собран над SIMAI Framework `ui-4f5678e8c0ed` (ядро `>=1.58.0`)
+- Компоненты: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - Пакет npm: `@simai-studio/chat`, на странице — `data-sf-sets="chat"`
 - Лицензия: Pro — бесплатно для малого бизнеса и некоммерческого использования, остальным — коммерческая лицензия SIMAI
 - Нужен набор: `view` `>=1.3.0 <2.0.0`

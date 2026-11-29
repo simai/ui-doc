@@ -1,7 +1,7 @@
-:::hero {layout=split padding=2xl media=none effect="assembly" effect_theme=auto effect_settings='{"intensity": 55, "shapes": "interface", "interactive": false}'}
-# An interface from ready parts
+:::hero {layout=stage effect=registry-graph effect_theme=dark effect_settings='{"source": "registry-graph", "hrefPattern": "{path}"}' effect_data="data/registry-graph.json"}
+# Your universe of possibilities
 
-Components and Smart Components from a CDN — no npm, no build step.
+Ready parts of SIMAI Framework — from tokens to Smart Components. Straight from a CDN, no npm, no build step.
 
 [Start in 5 minutes](/ru/guide/introduction/quick-start/)
 
@@ -33,9 +33,9 @@ Framework is open under Apache-2.0.
 3. Open the page — the loader fetches what the page uses.
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261125.1855/distr/core/css/core.min.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261125.1855/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261125.1855/distr/core/js/core.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.min.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.min.js"></script>
 
 <sf-button text="Save"></sf-button>
 ```
@@ -82,7 +82,7 @@ The earlier package `pro` stays for projects pinned to its release until
 
 ---
 
-**SIMAI Framework** · release `ui-73df5d1b4d4c` ·
+**SIMAI Framework** · release `ui-da57c86bfa12` ·
 [GitHub](https://github.com/simai/ui-source) ·
 [Report a problem](https://github.com/simai/ui-source/issues) ·
 [Versions](/ru/guide/connection/versions/) ·

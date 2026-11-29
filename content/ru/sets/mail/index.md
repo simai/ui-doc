@@ -30,7 +30,7 @@ description: "Набор mail: части редактора писем — сп
 
 Сведения собраны из каталога выпусков `@simai-studio/sets` и паспорта набора.
 
-- Версия: **1.0.1**, выпуск `mail-ae5bd9b2546a` от 27.11.2026, собран над SIMAI Framework `ui-73df5d1b4d4c` (ядро `>=1.69.0`)
-- Компоненты: `sf-mail-library` 1.0.8, `sf-mail-letters` 1.1.3, `sf-mail-structure` 1.1.2, `sf-mail-canvas` 1.1.9, `sf-mail-inspector` 1.1.5
+- Версия: **1.0.2**, выпуск `mail-2cc3c5454ba2` от 27.11.2026, собран над SIMAI Framework `ui-4f5678e8c0ed` (ядро `>=1.69.0`)
+- Компоненты: `sf-mail-library` 1.0.8, `sf-mail-letters` 1.1.3, `sf-mail-structure` 1.1.2, `sf-mail-canvas` 1.1.10, `sf-mail-inspector` 1.1.5
 - Пакет npm: `@simai-studio/mail`, на странице — `data-sf-sets="mail"`
 - Лицензия: Pro — бесплатно для малого бизнеса и некоммерческого использования, остальным — коммерческая лицензия SIMAI

@@ -5,7 +5,7 @@ description: "Готовое письмо в рамке, которая ниче
 
 # Холст письма
 
-:badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
 
 Холст показывает письмо в редакторе писем таким, каким его получат: готовое
 письмо в рамке, которая ничего не запускает, переключатель ширины над ним,
@@ -235,9 +235,9 @@ Tab не входят. Клавиши дерева и панели — у `sf-ed
 
 | | |
 |:---|:---|
-| Тег | `<sf-mail-canvas>`, контракт `smart.mail-canvas` версии `1.1.9` |
+| Тег | `<sf-mail-canvas>`, контракт `smart.mail-canvas` версии `1.1.10` |
 | Поставка | пакет `mail` (`SF_BOOT_CONFIG.packages.mail`) |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; работает только с приложением, подключённым через порт. |
 | Доступность | Читается как область страницы; название компонент ставит сам; с клавиатуры: `Tab`, `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `Esc`. |
-| Источник | `simai/ui-mail@ae5bd9b2546a4c22db65cf8dad2eb8db8b5d28fc:package/src/smart/mail-canvas` |
-| Правило классов | `simai/ui-mail@ae5bd9b2546a4c22db65cf8dad2eb8db8b5d28fc:package/src/smart/mail-canvas/rule.js#name=cl-mail-canvas` |
+| Источник | `simai/ui-mail@2cc3c5454ba2af6c0604aff9d0d92797ba6a6bec:package/src/smart/mail-canvas` |
+| Правило классов | `simai/ui-mail@2cc3c5454ba2af6c0604aff9d0d92797ba6a6bec:package/src/smart/mail-canvas/rule.js#name=cl-mail-canvas` |

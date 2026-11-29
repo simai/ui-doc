@@ -10,7 +10,7 @@ description: "SF.FragmentRefresh обновляет один блок стран
 нажимает такую ссылку, достаточно перерисовать один блок, а не всю страницу.
 Это делает `SF.FragmentRefresh` из ядра Framework по стандарту
 [«Фрагмент интерфейса»](/ru/guide/layouts/building/interface-fragments/)
-(`simai.interface-fragment` 1.1.0, контракт 1).
+(`simai.interface-fragment` 1.1.1, контракт 1).
 
 Блок объявляется разметкой; своего кода для блока продукт не пишет. Ссылки и
 формы блока остаются обычными `<a href>` и `<form method="get">`: без

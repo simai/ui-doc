@@ -1,7 +1,7 @@
-:::hero {layout=split padding=2xl media=none effect="assembly" effect_theme=auto effect_settings='{"intensity": 55, "shapes": "interface", "interactive": false}'}
-# Интерфейс из готовых деталей
+:::hero {layout=stage effect=registry-graph effect_theme=dark effect_settings='{"source": "registry-graph", "hrefPattern": "{path}"}' effect_data="data/registry-graph.json"}
+# Вселенная ваших возможностей
 
-Компоненты и смарт-компоненты с CDN — без npm и сборки.
+Готовые части SIMAI Framework — от токенов до смарт-компонентов. Подключаются с CDN, без npm и сборки.
 
 [Начать за 5 минут](/ru/guide/introduction/quick-start/)
 
@@ -28,9 +28,9 @@ SIMAI Framework открыт под Apache-2.0.
 3. Откройте страницу — загрузчик сам подгрузит то, что на ней есть.
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261125.1855/distr/core/css/core.min.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261125.1855/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261125.1855/distr/core/js/core.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.min.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.min.js"></script>
 
 <sf-button text="Сохранить"></sf-button>
 ```
@@ -76,7 +76,7 @@ SIMAI Framework открыт под Apache-2.0.
 
 ---
 
-**SIMAI Framework** · выпуск `ui-73df5d1b4d4c` ·
+**SIMAI Framework** · выпуск `ui-da57c86bfa12` ·
 [GitHub](https://github.com/simai/ui-source) ·
 [Сообщить о проблеме](https://github.com/simai/ui-source/issues) ·
 [Версии](/ru/guide/connection/versions/) ·

@@ -5,7 +5,7 @@ description: "Кратко сообщает результат действия 
 
 # Всплывающие сообщения
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.4.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.4.10]{variant=outline scheme=on-surface size=1/2}
 
 Всплывающее сообщение — короткий отклик на действие человека: «Изменения
 сохранены», «Файл удалён — Вернуть». Оно появляется в углу экрана и само
@@ -206,13 +206,13 @@ Toast отвечает за одно сообщение. Позицию на э�
 
 | | |
 |:---|:---|
-| Тег | `<sf-toast>`, контракт `smart.toast` версии `1.4.9` |
-| Поставка | выпуск Framework `ui-73df5d1b4d4c` |
+| Тег | `<sf-toast>`, контракт `smart.toast` версии `1.4.10` |
+| Поставка | выпуск Framework `ui-da57c86bfa12` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как строка состояния; название компонент ставит сам; с клавиатуры: `Tab`. |
-| Источник | `simai/ui@73df5d1b4d4c82d674dfa2c7fb4e41f49a6b47eb:distr/smart/toast` |
-| Правило классов | `simai/ui@73df5d1b4d4c82d674dfa2c7fb4e41f49a6b47eb:distr/rule/rule.json#name=cl-toast` |
+| Источник | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/toast` |
+| Правило классов | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-toast` |
 
 ## См. также
 

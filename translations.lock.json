@@ -1050,11 +1050,11 @@
             "locale": "en",
             "review": "ai_verified",
             "source_path": "content/ru/index.md",
-            "source_sha256": "ef104959d026931b69c1a97401ec9176d0796fd323cbf8a8cb3bebb3ec18636c",
-            "source_structure_sha256": "6ebc350a1a5e9087b91664fc1760ac0ccd6c1af81c118e336a11521681a4884d",
+            "source_sha256": "e3fc37c96a8deab68f7a747cd2bb549cb6fe423dcc54d009653371784741d982",
+            "source_structure_sha256": "317ca3101fd48ed553f2df1aaab0889d113ba038dc853a53362dad836bc96ef8",
             "target_path": "content/en/index.md",
-            "target_sha256": "8ecc0398db2a17ef131f525111e2563d846b06930f392e39ff1d343d516f91de",
-            "target_structure_sha256": "6ebc350a1a5e9087b91664fc1760ac0ccd6c1af81c118e336a11521681a4884d"
+            "target_sha256": "b7d6bfd01cd5a366ec6f4f87105ffea019a2f4b363fd06d99e7076afee68db40",
+            "target_structure_sha256": "317ca3101fd48ed553f2df1aaab0889d113ba038dc853a53362dad836bc96ef8"
         }
     ],
     "exclusions": [],

@@ -178,6 +178,25 @@
       }
     },
     {
+      "set": "admin",
+      "release": "admin-dfdf718c8ae4",
+      "version": "1.2.3",
+      "source_revision": "dfdf718c8ae48bb95fbfb9483422225d7bedd0b1",
+      "framework": {
+        "core_runtime": ">=1.67.0",
+        "source_revision": "1b1b9ea7561030d59727d588da0990e5f5fb51e3",
+        "pair": "ui-4f5678e8c0ed"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "0a7f8ff1e144dc755ac20dfb171e3085c679c1f45edf537166d3a5b164640255",
+      "archive_sha256": "f9da7f0fd02b5c4c9c0993ad402182fc06ec0b4e19982552bc4dce1e57853aac",
+      "published_on": "2026-11-27",
+      "range": {
+        "sha256": "236f45985e76e968334e8b5abc404cfa13faddf4107badfe5e2d365ffd483c6d",
+        "interface_sha256": "dbd82dad8deb5f6c1bdf83393369550457c55fb3d31ebf295aa9e2cab645414f"
+      }
+    },
+    {
       "set": "chart",
       "release": "chart-01992b554963",
       "version": "1.0.0",
@@ -371,6 +390,30 @@
       }
     },
     {
+      "set": "chat",
+      "release": "chat-781e310b0302",
+      "version": "1.1.2",
+      "source_revision": "781e310b0302b8ed7d459b5afc17e95be9c29276",
+      "framework": {
+        "core_runtime": ">=1.58.0",
+        "source_revision": "1b1b9ea7561030d59727d588da0990e5f5fb51e3",
+        "pair": "ui-4f5678e8c0ed"
+      },
+      "requires_sets": [
+        {
+          "id": "view",
+          "range": ">=1.3.0 <2.0.0"
+        }
+      ],
+      "receipt_sha256": "7472ab5d64bfef52d6204efd5f0044ff5c882b6f557708c5c452ac778778b19d",
+      "archive_sha256": "87d874dc976e6d16e104c4af9c3cce586439d36300be1d5c0050f66d75e6a6d1",
+      "published_on": "2026-11-27",
+      "range": {
+        "sha256": "1ded2c26b70933ccca7d70ead7474a09b19a8242eb7082e1a3b31b08aa567a35",
+        "interface_sha256": "e5325c4c928b815c876a6f66dca42afd4e17ca0b5c2660fc8d93e9c13f43dc2a"
+      }
+    },
+    {
       "set": "editor",
       "release": "editor-8057e7b4beb2",
       "version": "1.0.0",
@@ -519,6 +562,63 @@
       }
     },
     {
+      "set": "editor",
+      "release": "editor-d263e994c3ff",
+      "version": "1.6.1",
+      "source_revision": "d263e994c3ff294a916a6299b90414c5d08d1e35",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "1b1b9ea7561030d59727d588da0990e5f5fb51e3",
+        "pair": "ui-4f5678e8c0ed"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "2088afee5a0e00594020ca6af9ab9927508f54424496dccba77c63d11d3f128d",
+      "archive_sha256": "4f55ed9a83c92dccf2645fbb8c936e0f6d5992a62c8664b336a9b5a9fd7dc118",
+      "published_on": "2026-11-27",
+      "range": {
+        "sha256": "b8d650f89b9e0c5ad6c9b15b036a6db63179461ff8469672dc15f26a624c4d5c",
+        "interface_sha256": "fce0aa51573bb2b6094bbd9bdc654481b2a5de671fc229b197a36899809fee54"
+      }
+    },
+    {
+      "set": "editor",
+      "release": "editor-52109ce5017f",
+      "version": "1.6.2",
+      "source_revision": "52109ce5017fff8399de9902fb215e2cfc1cc8db",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "1b1b9ea7561030d59727d588da0990e5f5fb51e3",
+        "pair": "ui-4f5678e8c0ed"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "f6ac4a013d5bdf58572147d01dd866820dc7bf2281be23cac98acfe5becd39dd",
+      "archive_sha256": "51954258f3d98d645b640c2abf9b8ba13f9764f3cea533e1725bf0231144ffe2",
+      "published_on": "2026-11-27",
+      "range": {
+        "sha256": "173d9872ad390f963ffe1119b606e39bca774470ec19d22459acd416a74c6ec7",
+        "interface_sha256": "4f96d2fea61fe7af933deae33db888edb3410052d0019e6732159aa951720b58"
+      }
+    },
+    {
+      "set": "editor",
+      "release": "editor-bf638d73f3ea",
+      "version": "1.6.3",
+      "source_revision": "bf638d73f3ea21e8d3977c8b48e93547bfd282b9",
+      "framework": {
+        "core_runtime": ">=1.43.0",
+        "source_revision": "1b1b9ea7561030d59727d588da0990e5f5fb51e3",
+        "pair": "ui-4f5678e8c0ed"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "d4f8534ea74822a0b1ac266f3e083b48d18bae9f48c7a9f82ffa161b5ffc7544",
+      "archive_sha256": "c5ff122de6436afdf4dd9afd9fcc496be25370db86d318f828926bd6dc91e3c6",
+      "published_on": "2026-11-28",
+      "range": {
+        "sha256": "0a4f1f67b02fffd39436196dd7bfba61016baf9fc490bdb50d98678fc94957b6",
+        "interface_sha256": "4f96d2fea61fe7af933deae33db888edb3410052d0019e6732159aa951720b58"
+      }
+    },
+    {
       "set": "effects",
       "release": "effects-ad9823f83a56",
       "version": "1.0.0",
@@ -549,6 +649,25 @@
       "published_on": "2026-11-27",
       "range": {
         "sha256": "67d01e17b1127c2253e9e2722a6d90fcab0d1cb2e73a0162c6307e6575b5586d",
+        "interface_sha256": "83091ed355f0fb7c79b4ef6e1f116d948a90061a4cff55c563be12bbb0c9b70d"
+      }
+    },
+    {
+      "set": "mail",
+      "release": "mail-2cc3c5454ba2",
+      "version": "1.0.2",
+      "source_revision": "2cc3c5454ba2af6c0604aff9d0d92797ba6a6bec",
+      "framework": {
+        "core_runtime": ">=1.69.0",
+        "source_revision": "1b1b9ea7561030d59727d588da0990e5f5fb51e3",
+        "pair": "ui-4f5678e8c0ed"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "4fd4e6e2db7248ffad8ed5ba522d5abeb48e884e56a67753065658e2bb5938a8",
+      "archive_sha256": "d5bc3d49cb0dfb4aac301d5be42ad7cd70f2d816ff73906ef39abebed01297dd",
+      "published_on": "2026-11-27",
+      "range": {
+        "sha256": "92ed6010608c55e49a72f0b3b61c3edd1a62c88e15793e7be94e6a8fb5bcb0ff",
         "interface_sha256": "83091ed355f0fb7c79b4ef6e1f116d948a90061a4cff55c563be12bbb0c9b70d"
       }
     },
@@ -970,6 +1089,25 @@
       "published_on": "2026-11-27",
       "range": {
         "sha256": "d49549e20f116fd97ccdf7f3cdd1ab4faa9c4ba9ad75077ad3c1d5db52a714f3",
+        "interface_sha256": "ffd499d584bd3a82003e281342d2e310cf3ae637921588c68058152cf6440b37"
+      }
+    },
+    {
+      "set": "view",
+      "release": "view-576ff3348e33",
+      "version": "1.20.1",
+      "source_revision": "576ff3348e33e51861daa7d073d9f3bc42d10f19",
+      "framework": {
+        "core_runtime": ">=1.69.0",
+        "source_revision": "1b1b9ea7561030d59727d588da0990e5f5fb51e3",
+        "pair": "ui-4f5678e8c0ed"
+      },
+      "requires_sets": [],
+      "receipt_sha256": "b444614b1c213775046c225547c41872bcf9cf04e3dd10e98a3817b4f1417656",
+      "archive_sha256": "42e6813d62c8cc2158b435f775b6ee074adced9b8a4b0a544e5ff8c9a0921228",
+      "published_on": "2026-11-28",
+      "range": {
+        "sha256": "dfa57db59609c3e2ca92f0c8c544e707ff5bb513b8507bd9f685ca01f2ffba2a",
         "interface_sha256": "ffd499d584bd3a82003e281342d2e310cf3ae637921588c68058152cf6440b37"
       }
     }

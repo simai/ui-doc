@@ -5,7 +5,7 @@ description: "sf-view-calendar набора view: записи на днях и�
 
 # Календарь
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
 
 `<sf-view-calendar>` показывает записи на днях их даты: месяц из шести
 недель, неделю или день по часам, список по дням. Запись переносят на
@@ -87,7 +87,7 @@ query.context  // {timeZone: 'Europe/Moscow', weekStart: 1, locale: 'ru'}
 
 ## Справочник API
 
-Раздел собран из манифеста компонента пакета `view` выпуска `view-7ea7e90364f7` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонента пакета `view` выпуска `view-576ff3348e33` над выпуском Framework `ui-da57c86bfa12` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -95,7 +95,7 @@ query.context  // {timeZone: 'Europe/Moscow', weekStart: 1, locale: 'ru'}
 |:---|:---|
 | Тег | `<sf-view-calendar>` |
 | Назначение | Календарь набора `view`: месяц, неделя, день и список; записи на днях их поля даты, перенос или растягивание — изменение полей дат, которое принимает хост. `<sf-view layout="calendar">` рисует его по окну дней. |
-| Контракт | `smart.view-calendar`, версия `1.3.2` |
+| Контракт | `smart.view-calendar`, версия `1.3.3` |
 | Поставка | пакет `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
@@ -158,5 +158,5 @@ query.context  // {timeZone: 'Europe/Moscow', weekStart: 1, locale: 'ru'}
 
 ### Источник
 
-- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view-calendar`
-- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar`
+- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`

@@ -5,7 +5,7 @@ description: "sf-view-cards набора view: записи сеткой кар�
 
 # Карточки
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
 
 `<sf-view-cards>` показывает записи сеткой: у каждой карточки — обложка
 (картинка из поля-файла), название и до четырёх полей. Колонок столько,
@@ -86,7 +86,7 @@ description: "sf-view-cards набора view: записи сеткой кар�
 
 ## Справочник API
 
-Раздел собран из манифеста компонента пакета `view` выпуска `view-7ea7e90364f7` над выпуском Framework `ui-73df5d1b4d4c` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонента пакета `view` выпуска `view-576ff3348e33` над выпуском Framework `ui-da57c86bfa12` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -94,7 +94,7 @@ description: "sf-view-cards набора view: записи сеткой кар�
 |:---|:---|
 | Тег | `<sf-view-cards>` |
 | Назначение | Карточки набора `view`: записи карточками в сетке, колонки которой следуют её ширине, обложка, которую рисует сама раскладка, название и поля (до четырёх) в месте «Кратко»; «Показать ещё» добавляет следующую страницу. `<sf-view layout="cards">` рисует их там, где автор их включил. |
-| Контракт | `smart.view-cards`, версия `1.5.3` |
+| Контракт | `smart.view-cards`, версия `1.5.4` |
 | Поставка | пакет `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
@@ -150,5 +150,5 @@ description: "sf-view-cards набора view: записи сеткой кар�
 
 ### Источник
 
-- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view-cards`
-- `simai/ui-view@7ea7e90364f7118815054ed12373623336501ef1:package/src/smart/view-cards/rule.js#name=cl-view-cards`
+- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards`
+- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards/rule.js#name=cl-view-cards`

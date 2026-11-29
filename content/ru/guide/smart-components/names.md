@@ -343,7 +343,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 ### Прежние имена по компонентам
 
-Раздел собран из манифестов выпуска `ui-73df5d1b4d4c` и пакетов и обновляется вместе с ними. Старое имя работает до даты в последнем столбце и отмечается в `SF.deprecations`; в новой разметке пишите имя из первого столбца.
+Раздел собран из манифестов выпуска `ui-da57c86bfa12` и пакетов и обновляется вместе с ними. Старое имя работает до даты в последнем столбце и отмечается в `SF.deprecations`; в новой разметке пишите имя из первого столбца.
 
 #### `<sf-accordion>`
 
@@ -741,6 +741,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
+| `collapse <step> fit: from the step up the bar fits its row in the C372 order` | `collapse <step>: the nav's sf-menu moves sections into «Ещё» by itself, the tools stay whole` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | событие `sf-header-site-open` | `sf-site-header-open` | работает как псевдоним | — |
 | событие `sf-header-site-opened` | `sf-site-header-opened` | работает как псевдоним | — |
 | событие `sf-header-site-close` | `sf-site-header-close` | работает как псевдоним | — |
@@ -855,6 +856,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
 | `labels="code"` | `compact` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
+| `shrink="code": code and arrow while data-shrunk` | `the code trigger never shrinks` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-list>`
 

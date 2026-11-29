@@ -32,6 +32,11 @@
       "page": "/ru/guide/functions/text/page-text/",
       "label": "Слово компонента"
     },
+    "SF.newTabLink": {
+      "text": "Знак и слова у ссылки в новую вкладку; расставить их снова.",
+      "page": "/ru/components/navigation/link/#новая-вкладка",
+      "label": "Ссылка"
+    },
     "SF.sanitizeHtml": {
       "text": "Очищает HTML из чужого источника перед вставкой на страницу.",
       "page": "/ru/guide/functions/text/sanitize-html/",
