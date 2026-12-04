@@ -133,7 +133,8 @@
       {
         "key": "priority",
         "label": "Приоритет",
-        "property_type": "integer",
+        "property_type": "number",
+        "decimals": 0,
         "width": "half"
       },
       {
@@ -184,7 +185,7 @@
         "label": "Обложка",
         "property_type": "file",
         "width": "half",
-        "variant": "image-card"
+        "template": "image_card"
       },
       {
         "key": "attachments",

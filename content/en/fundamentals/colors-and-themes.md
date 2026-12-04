@@ -5,7 +5,7 @@ description: "Colors"
 
 # Colors
 
-Since version 5.3, SIMAI Framework uses a token-based color system with roles. This simplifies choosing colors in the
+SIMAI Framework uses a token-based color system with roles. This simplifies choosing colors in the
 interface and reduces mistakes during implementation.
 
 Key concepts:

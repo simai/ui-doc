@@ -7,14 +7,14 @@ description: "Окно чата целиком на порте хоста: сп�
 
 :badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-window>` — окно чата целиком: список разговоров, открытый разговор,
-поле ввода, выбор собеседника и «Мои файлы». Окно собрано из частей —
-[Список разговоров](/ru/sets/chat/chat-threads/),
-[Лента](/ru/smart/content/list-feed/),
-[Поле чата](/ru/sets/chat/chat-composer/),
-[Выбор собеседника](/ru/sets/chat/chat-interlocutor/) и
-[Сообщение чата](/ru/sets/chat/chat-message/), — и загрузчик
-приносит их сам.
+Окно чата — чат целиком: список разговоров, открытый разговор, поле ввода,
+выбор собеседника и «Мои файлы». Окно собрано из частей — [Список
+разговоров](/ru/sets/chat/chat-threads/),
+[Лента](/ru/smart/content/list-feed/), [Поле
+чата](/ru/sets/chat/chat-composer/), [Выбор
+собеседника](/ru/sets/chat/chat-interlocutor/) и [Сообщение
+чата](/ru/sets/chat/chat-message/), — и загрузчик приносит их сам. Берите его,
+когда нужен готовый чат, а не своя раскладка.
 
 Окно в сеть не ходит: данные даёт хост, он же отвечает на намерения окна.
 Права, деньги, память и доставка остаются у хоста. Окно держит у себя только
