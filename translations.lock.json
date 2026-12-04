@@ -1050,10 +1050,10 @@
             "locale": "en",
             "review": "ai_verified",
             "source_path": "content/ru/index.md",
-            "source_sha256": "e3fc37c96a8deab68f7a747cd2bb549cb6fe423dcc54d009653371784741d982",
+            "source_sha256": "a20058198926b62c631d96354278833552ac574520d1e734cff6d4ab6ca3b1ea",
             "source_structure_sha256": "317ca3101fd48ed553f2df1aaab0889d113ba038dc853a53362dad836bc96ef8",
             "target_path": "content/en/index.md",
-            "target_sha256": "b7d6bfd01cd5a366ec6f4f87105ffea019a2f4b363fd06d99e7076afee68db40",
+            "target_sha256": "cea07b108564bf3c50f77086718a328ab92114d538775bceb3f45614ac2dad45",
             "target_structure_sha256": "317ca3101fd48ed553f2df1aaab0889d113ba038dc853a53362dad836bc96ef8"
         }
     ],

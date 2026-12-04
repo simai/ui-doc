@@ -5,7 +5,7 @@ description: "Даёт найти и выбрать людей или объек
 
 # Выбор из поиска
 
-:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.2]{variant=outline scheme=on-surface size=1/2}
 
 Выбор из поиска даёт выбрать людей или объекты по имени: человек набирает
 имя, видит строки с аватаром, именем и подписью и выбирает одно значение или
@@ -327,13 +327,13 @@ members.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| Тег | `<sf-input-lookup>`, контракт `smart.input-lookup` версии `1.19.0` |
-| Поставка | выпуск Framework `ui-da57c86bfa12` |
+| Тег | `<sf-input-lookup>`, контракт `smart.input-lookup` версии `1.19.2` |
+| Поставка | выпуск Framework `ui-22467e65a6a9` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Пока грузится код, на месте компонента видна заготовка «блок» (сервер пишет `data-sf-skeleton="block"`). Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как поле со списком; нужна подпись или `aria-label`; с клавиатуры: набор текста ищет, `↓` открывает список и идёт вниз, `↑` — вверх, `Home` и `End` — к началу и концу открытого списка; `Enter` выбирает строку, а в поле с одним значением ещё и закрывает список; `Esc` закрывает список, второй `Esc` очищает запрос; `Backspace` в пустом поле поиска убирает последнюю плашку; `Tab` проходит по кнопкам удаления плашек и уходит из поля. |
-| Источник | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-lookup` |
-| Правило классов | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-lookup` |
+| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-lookup` |
+| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-lookup` |
 
 ## См. также
 

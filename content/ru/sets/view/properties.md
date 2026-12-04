@@ -5,7 +5,7 @@ description: "Показывает и правит поля одного объ�
 
 # Карточка записи
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
 
 Представление свойств — карточка одного объекта: заказа, товара, профиля,
 настроек сайта. Поля сгруппированы в области, области — в разделы; человек
@@ -474,7 +474,7 @@ view: {
 
 ## Справочник API
 
-Раздел собран из манифеста компонента пакета `view` выпуска `view-576ff3348e33` над выпуском Framework `ui-da57c86bfa12` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
+Раздел собран из манифеста компонента пакета `view` выпуска `view-b3726e054f88` над выпуском Framework `ui-22467e65a6a9` и обновляется вместе с выпуском. Чтобы исправить описание, исправьте манифест.
 
 Каждому атрибуту соответствует свойство элемента с тем же именем в camelCase: `search-placeholder` — `searchPlaceholder`. Свойство атрибута `template` называется `templateName`.
 
@@ -482,7 +482,7 @@ view: {
 |:---|:---|
 | Тег | `<sf-view-properties>` |
 | Назначение | Поля одного объекта по разделам, группам и полям; каждое поле рисует набор рендереров своего типа, данные идут через отдельный порт приложения. Группа редактируется и сохраняется одной ревизией по кнопке, а значение ссылочного поля выбирается из кандидатов элемента постранично. Парный компонент к представлению данных: то показывает набор записей, этот — один объект. |
-| Контракт | `smart.view-properties`, версия `1.33.1` |
+| Контракт | `smart.view-properties`, версия `1.33.2` |
 | Поставка | пакет `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Жизненный цикл](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | экспериментальный: API может меняться между выпусками |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | `host-required` |
@@ -644,8 +644,8 @@ view: {
 
 ### Источник
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties/rule.js#name=cl-view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties/rule.js#name=cl-view-properties`
 
 ## См. также
 

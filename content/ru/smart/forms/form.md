@@ -5,7 +5,7 @@ description: "Форма из описаний полей: подписи, об�
 
 # Форма
 
-:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.16.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
 
 Форма собирается из описаний полей: страница говорит, какие поля и какие
 значения, а форма рисует подпись, «*», «?», подсказку и ошибку у каждого
@@ -261,13 +261,13 @@ form.addEventListener('sf-form-submit', async (event) => {
 
 | | |
 |:---|:---|
-| Тег | `<sf-form>`, контракт `smart.form` версии `1.16.0` |
-| Поставка | выпуск Framework `ui-da57c86bfa12` |
+| Тег | `<sf-form>`, контракт `smart.form` версии `1.17.0` |
+| Поставка | выпуск Framework `ui-22467e65a6a9` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Роль `form`; желательна подпись или `aria-label`; с клавиатуры: Tab идёт по полям по порядку, затем «Сохранить» и «Отмена» (в просмотре — «Изменить»); Enter в однострочном поле отправляет форму; После отправки с двумя ошибками и больше фокус на сводке; Tab доходит до её ссылок, Enter на ссылке переводит фокус в поле. |
-| Источник | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/form` |
-| Правило классов | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-form` |
+| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/form` |
+| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-form` |
 
 ## См. также
 

@@ -5,7 +5,7 @@ description: "Процесс из нескольких шагов, которы�
 
 # Мастер
 
-:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
 
 Мастер — процесс из нескольких шагов, который человек проходит один раз, а
 продукт между шагами делает работу: первая настройка сервера, установщик,
@@ -329,12 +329,12 @@ wizard.addEventListener('sf-wizard-submit', async (event) => {
 | | |
 |:---|:---|
 | Тег | `<sf-wizard>`, контракт `smart.wizard` версии `1.5.5` |
-| Поставка | выпуск Framework `ui-da57c86bfa12` |
+| Поставка | выпуск Framework `ui-22467e65a6a9` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Пока грузится код, на месте компонента видна заготовка «блок» (сервер пишет `data-sf-skeleton="block"`). Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как область страницы; название компонент ставит сам; с клавиатуры: Tab доходит до «Продолжить позже», доступных шагов хода, полей шага, затем до «Назад», «Пропустить» и главной кнопки; Enter в поле шага отправляет шаг, как главная кнопка; Escape выходит из окна (места `modal` и `drawer`) так же, как его ×: «продолжить позже» — черновик сохраняется, ничего не спрашивается; `close` с `{reason: escape}`. |
-| Источник | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/wizard` |
-| Правило классов | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-wizard` |
+| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard` |
+| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard` |
 
 ### `<sf-wizard-step>`
 
@@ -375,13 +375,13 @@ wizard.addEventListener('sf-wizard-submit', async (event) => {
 
 | | |
 |:---|:---|
-| Тег | `<sf-wizard-step>`, контракт `smart.wizard-step` версии `1.0.8` |
-| Поставка | выпуск Framework `ui-da57c86bfa12` |
+| Тег | `<sf-wizard-step>`, контракт `smart.wizard-step` версии `1.0.9` |
+| Поставка | выпуск Framework `ui-22467e65a6a9` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Пока грузится код, на месте компонента видна заготовка «блок» (сервер пишет `data-sf-skeleton="block"`). Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Своей роли для экранного диктора нет; название компонент ставит сам; с клавиатуры: `Tab`. |
-| Источник | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/wizard-step` |
-| Правило классов | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-wizard-step` |
+| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard-step` |
+| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard-step` |
 
 ## См. также
 

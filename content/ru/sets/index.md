@@ -57,8 +57,8 @@ Loader загружает только те компоненты набора, �
 
 Оболочка административного интерфейса: меню администратора `sf-admin-menu` (разделы сайта по порту навигации, поиск, меню объекта, режим правки и настройки), рамка страницы `sf-admin-shell`, список уведомлений `sf-admin-notifications` и индикатор фоновых задач `sf-admin-activity`.
 
-- Версия: **1.2.3**, выпуск `admin-dfdf718c8ae4` от 27.11.2026, собран над SIMAI Framework `ui-4f5678e8c0ed` (ядро `>=1.67.0`)
-- Компоненты: `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1 (предварительный), `sf-admin-notifications` 1.0.0 (предварительный), `sf-admin-activity` 1.0.0 (предварительный)
+- Версия: **1.3.0**, выпуск `admin-5e9efe2d552a` от 30.11.2026, собран над SIMAI Framework `ui-23a7f858ed53` (ядро `>=1.67.0`)
+- Компоненты: `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0 (предварительный), `sf-admin-notifications` 1.0.0 (предварительный), `sf-admin-activity` 1.0.0 (предварительный)
 - Пакет npm: `@simai-studio/admin`, на странице — `data-sf-sets="admin"`
 - Лицензия: Pro — бесплатно для малого бизнеса и некоммерческого использования, остальным — коммерческая лицензия SIMAI
 - [Раздел набора](/ru/sets/admin/) · [Сайт набора admin.simai.io](https://admin.simai.io/)
@@ -81,8 +81,8 @@ Loader загружает только те компоненты набора, �
 
 Разговоры на странице: окно чата `sf-chat-window` (список разговоров, разговор, поле ввода, люди), сообщение `sf-chat-message`, поле ввода `sf-chat-composer`, выбор собеседника `sf-chat-interlocutor` и список разговоров `sf-chat-threads`.
 
-- Версия: **1.1.2**, выпуск `chat-781e310b0302` от 27.11.2026, собран над SIMAI Framework `ui-4f5678e8c0ed` (ядро `>=1.58.0`)
-- Компоненты: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- Версия: **1.2.0**, выпуск `chat-1b76c55e12c8` от 01.12.2026, собран над SIMAI Framework `ui-4f5678e8c0ed` (ядро `>=1.58.0`)
+- Компоненты: `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - Пакет npm: `@simai-studio/chat`, на странице — `data-sf-sets="chat"`
 - Лицензия: Pro — бесплатно для малого бизнеса и некоммерческого использования, остальным — коммерческая лицензия SIMAI
 - Нужен набор: `view` `>=1.3.0 <2.0.0`
@@ -130,8 +130,8 @@ Loader загружает только те компоненты набора, �
 
 Записи приложения в разных видах: представление `sf-view` над портом данных, таблица `sf-view-table` (поиск, фильтры, сортировка, страницы, колонки, действия строк), карточка записи `sf-view-properties`, поток `sf-view-flow`, доска `sf-view-board`, карточки `sf-view-cards` и календарь `sf-view-calendar`.
 
-- Версия: **1.20.1**, выпуск `view-576ff3348e33` от 28.11.2026, собран над SIMAI Framework `ui-4f5678e8c0ed` (ядро `>=1.69.0`)
-- Компоненты: `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2 (предварительный), `sf-view-board` 1.5.2 (предварительный), `sf-view-cards` 1.5.4 (предварительный), `sf-view-calendar` 1.3.3 (предварительный)
+- Версия: **1.21.0**, выпуск `view-b3726e054f88` от 30.11.2026, собран над SIMAI Framework `ui-23a7f858ed53` (ядро `>=1.69.0`)
+- Компоненты: `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2 (предварительный), `sf-view-board` 1.5.2 (предварительный), `sf-view-cards` 1.5.4 (предварительный), `sf-view-calendar` 1.3.3 (предварительный)
 - Пакет npm: `@simai-studio/view`, на странице — `data-sf-sets="view"`
 - Лицензия: Pro — бесплатно для малого бизнеса и некоммерческого использования, остальным — коммерческая лицензия SIMAI
 - [Раздел набора](/ru/sets/view/)

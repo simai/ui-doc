@@ -2,14 +2,14 @@
     "schema": "ui-doc.guide-release-values.v1",
     "why": "The release values the guide's pages name in its examples and tables, as last written. scripts/sync-framework-documentation-versions.php replaces each with the pinned value from scripts/materialize-framework-runtime.php and records the new set here; --check fails while a page still names an old one. `keep` lists the exact spans that name a past release on purpose; the sync leaves them as written.",
     "values": {
-        "ui_runtime": "da57c86bfa12fe4449c50b5a412028220d5beb3b",
-        "ui_record": "cd0a3bce4da73a3abcaa319add5a94bb8c5c3e11",
-        "source": "a3c7589a8d328ec67a2e7293aa83067c07e32c4a",
+        "ui_runtime": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
+        "ui_record": "8bceaf3ebea5a82395242fffb14067a875cfcc43",
+        "source": "4b03a636dfc51e23d0976e230eca0d18730b031c",
         "builder": "58fc73027f3b40a9f6fcc82f67e89542e4f1fb05",
         "pro": "cfaab360bb397013e3eadec139b60b9d9b9f14e4",
         "pro_builder": "58fc73027f3b40a9f6fcc82f67e89542e4f1fb05",
-        "release": "ui-da57c86bfa12",
-        "npm_version": "5.20261128.1600"
+        "release": "ui-22467e65a6a9",
+        "npm_version": "5.20261203.445"
     },
     "keep": [
         {

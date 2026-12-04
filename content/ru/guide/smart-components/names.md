@@ -343,7 +343,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 ### Прежние имена по компонентам
 
-Раздел собран из манифестов выпуска `ui-da57c86bfa12` и пакетов и обновляется вместе с ними. Старое имя работает до даты в последнем столбце и отмечается в `SF.deprecations`; в новой разметке пишите имя из первого столбца.
+Раздел собран из манифестов выпуска `ui-22467e65a6a9` и пакетов и обновляется вместе с ними. Старое имя работает до даты в последнем столбце и отмечается в `SF.deprecations`; в новой разметке пишите имя из первого столбца.
 
 #### `<sf-accordion>`
 
@@ -552,6 +552,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 | `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | `status` | `destructive` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
+| `state="+ waiting (with waiting-text)"` | `state="open \| pending \| accepted \| declined \| expired"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-confirm-change>`
 
@@ -559,6 +560,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 |:---|:---|:---|:---|
 | `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `state="+ waiting (with waiting-text)"` | `state="open \| pending \| accepted \| declined \| expired"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | событие `sf-confirm-change-answer` | `sf-change-confirm-accept` | работает как псевдоним | — |
 | событие `sf-confirm-change-answer` | `sf-change-confirm-decline` | работает как псевдоним | — |
 | событие `sf-confirm-change-expired` | `sf-change-confirm-expire` | работает как псевдоним | — |
@@ -904,6 +906,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
+| `appearance="first-level="rail""` | `appearance="rail"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | событие `sf-menu-navigate` | `sf-menu:navigate` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-menu-toggle` | `sf-menu:toggle` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 

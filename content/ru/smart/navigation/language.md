@@ -5,7 +5,7 @@ description: "Переключает язык сайта: одна кнопка 
 
 # Выбор языка
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
 
 Выбор языка — переключатель языка сайта. В шапке это одна кнопка со значком и
 кодом текущего языка — «RU ▾»; она открывает меню языков, а от восьми языков
@@ -366,13 +366,13 @@ picker.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| Тег | `<sf-language>`, контракт `smart.language` версии `1.8.1` |
-| Поставка | выпуск Framework `ui-da57c86bfa12` |
+| Тег | `<sf-language>`, контракт `smart.language` версии `1.9.0` |
+| Поставка | выпуск Framework `ui-22467e65a6a9` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Пока грузится код, на месте компонента видна заготовка «блок» (сервер пишет `data-sf-skeleton="block"`). Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как группа переключателей; название компонент ставит сам; с клавиатуры: В строке (mode="inline"): Tab доходит до выбранного языка; стрелки, Home и End переводят фокус между языками и ничего не выбирают; Enter или Space выбирают; Меню (auto с двух языков): Tab доходит до кнопки «RU ▾»; Enter или Space открывают меню; стрелки двигают, буква прыгает, Enter выбирает; Escape закрывает и возвращает фокус на кнопку; Поиск: поле получает фокус при открытии меню; стрелка вниз переводит к строкам. Меню открывается так, чтобы выбранный язык был виден; без поиска фокус получает выбранная строка. В шторке на телефоне (с числа языков search-from) поле фокус не получает — его получает выбранная строка. |
-| Источник | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/language` |
-| Правило классов | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-language` |
+| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
+| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
 
 ## См. также
 

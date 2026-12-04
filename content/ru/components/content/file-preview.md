@@ -6,7 +6,7 @@ profile: reference
 
 # Предпросмотр файла
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
 
 Предпросмотр показывает выбранный или прикреплённый файл одной строкой:
 иконку типа или миниатюру, имя, размер и действия с файлом. Берите его для
@@ -139,7 +139,7 @@ profile: reference
 | Что | Классы |
 |:---|:---|
 | Блок | `sf-file-preview` |
-| Части | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
+| Части | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-list`, `sf-file-preview-list-add`, `sf-file-preview-list-hint`, `sf-file-preview-list-input`, `sf-file-preview-list-message`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
 | Модификаторы | `sf-file-preview--chip`, `sf-file-preview--compact`, `sf-file-preview--error`, `sf-file-preview--surface`, `sf-file-preview--tile` |
 
 Классы и переменные собраны из CSS выпуска и обновляются вместе с ним.
@@ -182,6 +182,9 @@ profile: reference
 | `--sf-file-preview-holder--color` | не задана; задают модификаторы, например `.sf-file-preview .sf-file-preview-holder`: `var(--sf-file-preview-holder-color, var(--sf-on-surface-variant))` | `color` |
 | `--sf-file-preview-holder--radius` | не задана; задают модификаторы, например `.sf-file-preview .sf-file-preview-holder`: `var(--sf-radius--ui)` | `border-radius` |
 | `--sf-file-preview-holder--size` | не задана; задают модификаторы, например `.sf-file-preview .sf-file-preview-holder`: `var(--sf-file-preview-holder-size, var(--sf-ui-2--control-height))` | `width`, `inline-size`, `height`, `block-size` |
+| `--sf-file-preview-list--inset` | не задана; задают модификаторы, например `.sf-file-preview-list`: `calc((var(--sf-file-preview-list--rung) - var(--sf-file-preview-list--tile)) / 2)` | `--sf-file-preview--gap`, `--sf-file-preview--padding`, `gap`, `padding-left`, `padding-right`, `padding-inline` |
+| `--sf-file-preview-list--rung` | не задана; задают модификаторы, например `.sf-file-preview-list`: `var(--sf-ui-3--control-height)` | `--sf-file-preview-list--inset`, `height`, `block-size`, `min-height`, `min-block-size` |
+| `--sf-file-preview-list--tile` | не задана; задают модификаторы, например `.sf-file-preview-list`: `var(--sf-ui-1--control-height)` | `--sf-file-preview-list--inset`, `--sf-file-preview-holder--size`, `margin-inline-start` |
 | `--sf-file-preview-name--color` | не задана; задают модификаторы, например `.sf-file-preview .sf-file-preview-name`: `var(--sf-on-surface)` | `color` |
 | `--sf-file-preview-name--font-family` | не задана; задают модификаторы, например `.sf-file-preview .sf-file-preview-name`: `var(--sf-text--family)` | `font-family` |
 | `--sf-file-preview-name--font-size` | не задана; задают модификаторы, например `.sf-file-preview .sf-file-preview-name`: `var(--sf-text-size-1)` | `font-size` |

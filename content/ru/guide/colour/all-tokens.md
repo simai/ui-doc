@@ -730,6 +730,9 @@ description: "Полный список переменных, которые о�
 | `--sf-avatar--box-line` | `var(--sf-text-height-1)` · `var(--sf-text-height-1\/4)` · `var(--sf-text-height-1\/3)` · `var(--sf-text-height-1\/2)` · `var(--sf-text-height-2)` · `var(--sf-text-height-3)` |
 | `--sf-avatar--card-heading` | `0` · `1` |
 | `--sf-avatar--card-row` | `0` · `1` |
+| `--sf-bar--gap` | `var(--sf-bar-gap, var(--sf-space-1\/3))` |
+| `--sf-bar--inset` | `var(--sf-bar-inset, var(--sf-space-1))` |
+| `--sf-bar--line` | `var(--sf-line--border, var(--sf-px))` |
 | `--sf-button-icon--box-line` | `var(--sf-text-height-1)` · `var(--sf-text-height-1\/3)` · `var(--sf-text-height-1\/2)` · `var(--sf-text-height-2)` · `var(--sf-text-height-3)` |
 | `--sf-button-icon--box-step` | `var(--sf-ui-1--space-y-tightness-default)` · `var(--sf-ui-1\/3--space-y-tightness-default)` · `var(--sf-ui-1\/2--space-y-tightness-default)` · `var(--sf-ui-2--space-y-tightness-default)` · `var(--sf-ui-3--space-y-tightness-default)` · `var(--sf-ui-1--space-y-tightness-low)` · `var(--sf-ui-2--space-y-tightness-low)` · `var(--sf-ui-3--space-y-tightness-low)` · `var(--sf-ui-1--space-y-tightness-high)` · `var(--sf-ui-2--space-y-tightness-high)` · `var(--sf-ui-3--space-y-tightness-high)` · `var(--sf-ui-1--space-y-tightness-highest)` · `var(--sf-ui-2--space-y-tightness-highest)` · `var(--sf-ui-3--space-y-tightness-highest)` |
 | `--sf-color--alfa` | `1` |

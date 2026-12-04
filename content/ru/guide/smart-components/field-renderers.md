@@ -314,8 +314,10 @@ lit. `null` значит «показать значение как есть». 
 | `retryFieldUpload(field, index)` | повтор загрузки файла |
 
 Фильтр работает с другим хостом — с состоянием окна фильтра таблицы:
-`getFilterControlValue(key)` и `patchTempFilterValue(key, {value, operator})`
-для значения, `getFilterOperatorLabel(operator)` для слова оператора,
+`getFilterControlValue(key)` и `patchTempFilterValue(key, {value, values, operator, currency})`
+для значения (`values` — список вставленных значений условия `in`, `currency` —
+валюта у денег в нескольких валютах; операторы пишутся в snake_case:
+`not_empty`, `last_days`, `next_days`), `getFilterOperatorLabel(operator)` для слова оператора,
 `getVisibleFilterOptions(field)` и `renderFilterOption(field, option)` для
 списка вариантов, `getFilterOptionSearch(key)` и
 `patchTempFilterOptionSearch(key, search)` для поиска по вариантам,

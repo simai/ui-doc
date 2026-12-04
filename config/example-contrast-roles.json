@@ -1,6 +1,6 @@
 {
   "schema": "ui-doc.example-contrast-roles.v1",
-  "runtime_revision": "da57c86bfa12fe4449c50b5a412028220d5beb3b",
+  "runtime_revision": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
   "note": "Written by scripts/audit-example-contrast.mjs --refresh-roles from the pinned SIMAI Framework distribution (core.css and utility.full.css), in .theme-light and .theme-dark. Refresh with every repin.",
   "themes": {
     "light": {

@@ -36,11 +36,11 @@ declare(strict_types=1);
  * into a Docara checkout, which never carries package bytes.
  */
 
-const UI_METADATA_REVISION = 'cd0a3bce4da73a3abcaa319add5a94bb8c5c3e11';
-const UI_RUNTIME_REVISION = 'da57c86bfa12fe4449c50b5a412028220d5beb3b';
-const SOURCE_REVISION = 'a3c7589a8d328ec67a2e7293aa83067c07e32c4a';
+const UI_METADATA_REVISION = '8bceaf3ebea5a82395242fffb14067a875cfcc43';
+const UI_RUNTIME_REVISION = '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04';
+const SOURCE_REVISION = '4b03a636dfc51e23d0976e230eca0d18730b031c';
 const BUILDER_REVISION = '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05';
-const RELEASE_LOCK = 'contracts/releases/ui-da57c86bfa12.lock.json';
+const RELEASE_LOCK = 'contracts/releases/ui-22467e65a6a9.lock.json';
 // The ui-builder CI checks out for the documentation's tools (reconcile of
 // the usage record); the packages are not rebuilt in CI, each set's receipt
 // names the builder that built it.
@@ -52,7 +52,7 @@ const TOOLS_BUILDER_REVISION = '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05';
 // the commit. scripts/sync-framework-documentation-versions.php checks the
 // version against UI_RUNTIME_REVISION and moves the snippets with it.
 const NPM_PACKAGE = '@simai-studio/ui';
-const NPM_VERSION = '5.20261128.1600';
+const NPM_VERSION = '5.20261203.445';
 // Product component packages, each taken by its package receipt. Since
 // 2026-11-27 (owner decision) the site serves the component sets, each at the
 // release the compatibility index @simai-studio/sets names, and no longer the
@@ -81,42 +81,42 @@ const NPM_VERSION = '5.20261128.1600';
 // serves it beside, the pair Docara lays it with.
 const SETS_INDEX = 'contracts/sets/index.json';
 const PACKAGES = [
-    // SIMAI Admin 1.2.3, release admin-dfdf718c8ae4: sf-admin-menu,
+    // SIMAI Admin 1.3.0, release admin-5e9efe2d552a: sf-admin-menu,
     // sf-admin-shell, sf-admin-notifications, sf-admin-activity.
     'admin' => [
         'repository' => 'simai/ui-admin',
-        'revision' => 'dfdf718c8ae48bb95fbfb9483422225d7bedd0b1',
+        'revision' => '5e9efe2d552a3e0ffd692814881143fc8066a95b',
         'path' => 'package',
-        'archive_sha256' => 'f9da7f0fd02b5c4c9c0993ad402182fc06ec0b4e19982552bc4dce1e57853aac',
+        'archive_sha256' => 'd760ca87447cbf76e4ca509dada456dad54029ea3477bdb5fb72c4415f4bd05b',
         'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
-        'version' => '1.2.3',
-        'receipt_sha256' => '0a7f8ff1e144dc755ac20dfb171e3085c679c1f45edf537166d3a5b164640255',
-        'framework_release' => 'ui-4f5678e8c0ed',
-        'framework_source' => '1b1b9ea7561030d59727d588da0990e5f5fb51e3',
+        'version' => '1.3.0',
+        'receipt_sha256' => '184556ae2f0a338bc022002fb57aef2733b07e6982f6203bdfc15f5e373f60d3',
+        'framework_release' => 'ui-23a7f858ed53',
+        'framework_source' => '397ac67a77a76cb9da97fbc444803bfc740e0599',
     ],
-    // SIMAI View 1.20.1, release view-576ff3348e33: sf-view, sf-view-table,
+    // SIMAI View 1.21.0, release view-b3726e054f88: sf-view, sf-view-table,
     // sf-view-properties, sf-view-flow, sf-view-board, sf-view-cards,
     // sf-view-calendar.
     'view' => [
         'repository' => 'simai/ui-view',
-        'revision' => '576ff3348e33e51861daa7d073d9f3bc42d10f19',
+        'revision' => 'b3726e054f88bcd01e33a4d5a9306b6e7b476f6c',
         'path' => 'package',
-        'archive_sha256' => '42e6813d62c8cc2158b435f775b6ee074adced9b8a4b0a544e5ff8c9a0921228',
+        'archive_sha256' => '090735bab260e419057f84a854b70ffaeae801f8dc7920f129bf6cec412cc65a',
         'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
-        'version' => '1.20.1',
-        'receipt_sha256' => 'b444614b1c213775046c225547c41872bcf9cf04e3dd10e98a3817b4f1417656',
-        'framework_release' => 'ui-4f5678e8c0ed',
-        'framework_source' => '1b1b9ea7561030d59727d588da0990e5f5fb51e3',
+        'version' => '1.21.0',
+        'receipt_sha256' => '5a75441d73167759ae14df5fbbade1cd07e9baa3edd5c18159ac9a45afb4ed22',
+        'framework_release' => 'ui-23a7f858ed53',
+        'framework_source' => '397ac67a77a76cb9da97fbc444803bfc740e0599',
     ],
-    // SIMAI Chat 1.1.2, release chat-781e310b0302 (requires view): sf-chat-*.
+    // SIMAI Chat 1.2.0, release chat-1b76c55e12c8 (requires view): sf-chat-*.
     'chat' => [
         'repository' => 'simai/ui-chat',
-        'revision' => '781e310b0302b8ed7d459b5afc17e95be9c29276',
+        'revision' => '1b76c55e12c8a2d6804f580896e53319c7b86b0b',
         'path' => 'package',
-        'archive_sha256' => '87d874dc976e6d16e104c4af9c3cce586439d36300be1d5c0050f66d75e6a6d1',
+        'archive_sha256' => 'de04df7b8a5861cdad4fce8161fbadfca06a49c7dec1d04cbca85950867661e0',
         'builder' => '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05',
-        'version' => '1.1.2',
-        'receipt_sha256' => '7472ab5d64bfef52d6204efd5f0044ff5c882b6f557708c5c452ac778778b19d',
+        'version' => '1.2.0',
+        'receipt_sha256' => 'fd512163c954fc4cdcf05fe11b520cc94b51d868f79510bf594e17c51bcb5c3e',
         'framework_release' => 'ui-4f5678e8c0ed',
         'framework_source' => '1b1b9ea7561030d59727d588da0990e5f5fb51e3',
     ],

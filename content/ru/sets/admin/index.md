@@ -29,8 +29,8 @@ description: "Набор admin: меню администратора, рамк�
 
 Сведения собраны из каталога выпусков `@simai-studio/sets` и паспорта набора.
 
-- Версия: **1.2.3**, выпуск `admin-dfdf718c8ae4` от 27.11.2026, собран над SIMAI Framework `ui-4f5678e8c0ed` (ядро `>=1.67.0`)
-- Компоненты: `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1 (предварительный), `sf-admin-notifications` 1.0.0 (предварительный), `sf-admin-activity` 1.0.0 (предварительный)
+- Версия: **1.3.0**, выпуск `admin-5e9efe2d552a` от 30.11.2026, собран над SIMAI Framework `ui-23a7f858ed53` (ядро `>=1.67.0`)
+- Компоненты: `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0 (предварительный), `sf-admin-notifications` 1.0.0 (предварительный), `sf-admin-activity` 1.0.0 (предварительный)
 - Пакет npm: `@simai-studio/admin`, на странице — `data-sf-sets="admin"`
 - Лицензия: Pro — бесплатно для малого бизнеса и некоммерческого использования, остальным — коммерческая лицензия SIMAI
 - [Сайт набора admin.simai.io](https://admin.simai.io/)

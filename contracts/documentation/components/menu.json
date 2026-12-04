@@ -3,17 +3,17 @@
   "component": "menu",
   "page": "content/ru/components/navigation/menu.md",
   "reviewed": {
-    "source_revision": "a3c7589a8d328ec67a2e7293aa83067c07e32c4a",
-    "core_revision": "da57c86bfa12fe4449c50b5a412028220d5beb3b",
+    "source_revision": "4b03a636dfc51e23d0976e230eca0d18730b031c",
+    "core_revision": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
     "source_files": {
-      "src/component/menu/js/_menu.js": "0c366df3fcd9abd4fb7061cf03c4a12c26f9f303a61ec0f67b683086abe0d62f",
-      "src/component/menu/scss/_css__menu.scss": "20aeb7d108d4621a614c5b77720b8b013de9e296dc7493b67dfb1805ed7dc7b0",
-      "src/component/menu/scss/_css__menu_compact.scss": "8a7dbcaac751175df1581785a84a7ab71c7451259086b84400492ad59799f4a8",
+      "src/component/menu/js/_menu.js": "40c0d8e9b0f32e99758745f38c9869b1f62b2383f8d88f122663f30c78b345d8",
+      "src/component/menu/scss/_css__menu.scss": "62ccfca5fd4a65ab2c2f5ce9125ce565f6fd2ec3b42d0bcebf8f5f5a8cb72421",
+      "src/component/menu/scss/_css__menu_compact.scss": "6338057244c3ae5fc6fc11f23a508e477fe0dcfebd3436d24ecbe9a9157c8fd3",
       "src/component/menu/docs/docs.md": "c5f77bb9b804e11db3a416ca6ae1d093218cc2c1ae1696b818290e5de75967f6"
     },
     "generated_files": {
       "distr/component/menu/css/menu.css": "7cc6554f5248e23b7aa53ba559d084cfbf1b9cdbd6b06e067d2c57a3989c0c5b",
-      "distr/component/menu/js/menu.js": "05a7c63b1eeca736a8ee5a08ca82c7bdcb361d7b93807a443b640910dd9d3f81"
+      "distr/component/menu/js/menu.js": "c4ef5a7c98a1d21c94f02c730710546ef889748e4d93fd46f2fd3e2f35889637"
     }
   },
   "source_files": [

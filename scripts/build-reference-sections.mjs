@@ -58,7 +58,7 @@ const releaseLock = JSON.parse(show(`contracts/releases/${pair}.lock.json`)
 const sourceRepo = process.env.SIMAI_UI_SOURCE_REPO || resolve(root, '../ui-source');
 let journal = {records: []};
 try {
-  journal = JSON.parse(execFileSync('git', ['-C', sourceRepo, 'show', `${releaseLock.build_inputs.source.commit}:contracts/changes/journal.json`], {encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore']}));
+  journal = JSON.parse(execFileSync('git', ['-C', sourceRepo, 'show', `${releaseLock.build_inputs.source.commit}:contracts/changes/journal.json`], {encoding: 'utf8', maxBuffer: 64 << 20, stdio: ['ignore', 'pipe', 'ignore']}));
 } catch {
   if (checkOnly) {
     console.log(JSON.stringify({schema: 'ui-doc.reference_sections.v1', status: 'skipped_no_sources'}, null, 2));
