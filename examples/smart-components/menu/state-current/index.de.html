@@ -1,0 +1,18 @@
+<div class="max-w-f8">
+  <sf-menu label="Abschnitt" appearance="navigation" current="laptops" items='[
+    {"id":"phones","label":"Telefone","href":"#phones"},
+    {"id":"laptops","label":"Notebooks","href":"#laptops"},
+    {"id":"tablets","label":"Tablets","href":"#tablets"}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // Das Beispiel setzt den aktuellen Eintrag beim Anklicken wie die Seite selbst.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

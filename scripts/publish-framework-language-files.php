@@ -1,19 +1,12 @@
 #!/usr/bin/env php
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/framework-language-file.php';
 
-// Since pair ui-1ed6b6c9a040 (owner decision C282) the SIMAI Framework
-// components carry English only; a Russian page gets its words from the
-// language file core/lang/ru.js or, without it, core fetches the family parts
-// core/lang/ru/<family>.json from the runtime folder. Docara publishes only the
-// runtime files its page plans name, and no plan names the language files, so
-// every Russian page asked for its parts and got 404 (English words, a console
-// error per part). Until Docara plans the language files itself, this step
-// copies distr/core/lang of the pinned distribution into the published runtime
-// folder and puts the language file in front of the Framework scripts of every
-// page in another language than English. It is a Docara page transform
-// (docara.json page_transforms): Docara then plans each changed page again from
-// its final HTML and writes the performance receipt from it.
+// Publish the pinned language packs and their family JSON files. Components
+// ship English labels in their bundles. Docara plans whole language files on
+// supported pages; this transform fills gaps, including regional language tags.
+// The shell forwards the page's Framework scripts into sandboxed examples.
 
 chdir(dirname(__DIR__));
 $root = getcwd();
@@ -90,13 +83,23 @@ foreach ($html as $file) {
     }
 }
 sort($paths, SORT_STRING);
+$index = json_decode($files['index.json'], true, 512, JSON_THROW_ON_ERROR);
 foreach ($paths as $path) {
     $document = (string) file_get_contents($path);
-    if (preg_match('~<html\b[^>]*\blang="([a-z]{2,3})(?:-[A-Za-z0-9-]+)?"~', $document, $language) !== 1 || $language[1] === 'en') {
+    if (preg_match('~<html\b[^>]*\blang="([a-z]{2,3}(?:-[a-z0-9]{1,8})*)"~i', $document, $language) !== 1 || $language[1] === 'en') {
         continue;
     }
-    $code = $language[1];
-    if (!isset($files[$code . '.js']) || str_contains($document, 'data-docara-framework-asset="simai.framework.language.' . $code . '"')) {
+    $languageFile = ui_doc_framework_language_file($language[1], $index);
+    if ($languageFile === null || !isset($files[$languageFile])) {
+        continue;
+    }
+    $code = basename($languageFile, '.js');
+    // Recent Docara releases also plan this asset. Match its source, since
+    // the engine uses language.js and the site transform uses language.<code>.
+    $planned = '~<script\b(?=[^>]*\bdata-docara-framework-asset="[^"]*")'
+        . '[^>]*\bsrc="[^"]*/runtime/' . $commit . '/distr/core/lang/'
+        . preg_quote($languageFile, '~') . '(?:\?[^"]*)?"~';
+    if (preg_match($planned, $document) === 1) {
         continue;
     }
     $pattern = '~<script defer src="([^"]*/runtime/' . $commit . '/distr/)[^"?]*(\?sf_v=[^"]*)?" data-docara-framework-asset="[^"]*"></script>~';

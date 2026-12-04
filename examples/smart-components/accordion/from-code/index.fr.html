@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="accordion-open-price" text="Ouvrir « Prix »" appearance="outline"></sf-button>
+    <sf-button id="accordion-toggle-stock" text="Basculer la section « Stock »" appearance="outline"></sf-button>
+  </div>
+  <sf-accordion id="accordion-from-code" items='[
+    {"id":"main","title":"Général","content":"Nom, description et rubrique du catalogue.","open":true},
+    {"id":"price","title":"Tarifs","content":"Prix de base, remise et devise."},
+    {"id":"stock","title":"Entrepôt","content":"Stock, réservations et lieu de stockage."}
+  ]'></sf-accordion>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="accordion-from-code-state" role="status">Adresse de la section: #main</p>
+</div>

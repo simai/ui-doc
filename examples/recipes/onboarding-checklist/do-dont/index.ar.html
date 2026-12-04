@@ -1,0 +1,17 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — مهام بأي ترتيب: قائمة بعلامات إنجاز و «N من M»</span></figcaption>
+      <div class="flex flex-1 flex-col gap-1 p-2">
+        <sf-progress-bar value="33" label="الخطوات الأولى" value-text="1 من 3 مهام"></sf-progress-bar>
+        <sf-list data-demo="do" label="مهام البدء"></sf-list>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — يوحي التسلسل الإجباري خطأً بأن ربط النطاق يتطلب إضافة الشعار أولًا</span></figcaption>
+      <div class="flex flex-1 flex-col p-2">
+        <sf-steps current="2" aria-label="الخطوات الأولى" items='[{"label":"التصميم البصري"},{"label":"الشعار"},{"label":"النطاق"}]'></sf-steps>
+      </div>
+    </figure>
+  </div>
+</div>

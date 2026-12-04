@@ -1,0 +1,19 @@
+<sf-tabs id="project-tabs" aria-label="Secciones dinámicas"></sf-tabs>
+<script>
+(() => {
+  const tabs = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-tabs').then(async () => {
+    await tabs.updateComplete;
+    tabs.setData({data: {
+      tabs: [
+        { label: 'Resumen', component: { type: 'sf-button', props: { text: 'Resumen' } } },
+        { label: 'Historial' },
+      ],
+      panels: [
+        { text: 'Los datos se han cargado con setData().' },
+        { text: 'Una pestaña estándar puede aparecer junto a una vista personalizada.' },
+      ],
+    }});
+  });
+})();
+</script>

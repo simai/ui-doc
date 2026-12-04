@@ -1,0 +1,24 @@
+<div class="look" data-sf-density="compact">
+  <div class="flex flex-col gap-1 min-w-0">
+    <sf-input-color id="brand" variant="brand" label="브랜드 색상" name="brand" value="#0b57d0" swatches="#0b57d0|파란색 SIMAI, #e8a33d|로고, #1a7f37|초록색" target="#sample" clearable></sf-input-color>
+    <div class="flex flex-col gap-1/4">
+      <span id="theme-label" class="text-1/2 color-on-surface-variant">사이트 테마</span>
+      <sf-segmented id="site-theme" aria-labelledby="theme-label" name="theme" value="system" items='[{"value":"light","label":"라이트"},{"value":"dark","label":"다크"},{"value":"system","label":"시스템 설정 사용"}]'></sf-segmented>
+    </div>
+    <sf-alert id="save-error" status="error" heading="디자인을 저장하지 못했습니다" supporting-text="서버가 응답하지 않습니다. 기존 색상이 계속 표시됩니다. ‘저장’을 다시 누르세요." hidden></sf-alert>
+    <div class="flex flex-wrap items-cross-center gap-1/3">
+      <sf-button id="save" text="저장"></sf-button>
+      <sf-button id="reset" text="색상 복원 SIMAI" appearance="ghost" scheme="on-surface"></sf-button>
+    </div>
+    <p id="look-status" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+    <sf-switch id="look-fail" label="서버 오류 시뮬레이션"></sf-switch>
+  </div>
+  <div class="sample" id="sample" aria-label="사이트 미리보기">
+    <div class="sample-head"><span class="sf-icon" aria-hidden="true">water_pump</span><b>아쿠아부르</b><span class="m-inline-start-auto">카탈로그 · 배송 · 연락처</span></div>
+    <div class="sample-cover"><p class="m-0 text-2 weight-medium">가정 및 전원주택용 펌프</p><p class="m-0">내일 배송하고 하루 안에 설치합니다</p></div>
+    <div class="sample-body">
+      <div class="sample-card"><b>아쿠아부르-40</b><span>12,490 RUB</span><sf-button size="1/2" text="장바구니에 담기"></sf-button></div>
+      <div class="sample-card"><b>아쿠아부르-25</b><span>8,990 RUB</span><sf-button size="1/2" text="장바구니에 담기"></sf-button></div>
+    </div>
+  </div>
+</div>

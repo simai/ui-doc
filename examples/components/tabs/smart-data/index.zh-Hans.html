@@ -1,0 +1,19 @@
+<sf-tabs id="project-tabs" aria-label="动态分区"></sf-tabs>
+<script>
+(() => {
+  const tabs = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-tabs').then(async () => {
+    await tabs.updateComplete;
+    tabs.setData({data: {
+      tabs: [
+        { label: '概览', component: { type: 'sf-button', props: { text: '概览' } } },
+        { label: '历史记录' },
+      ],
+      panels: [
+        { text: '数据通过 setData() 传入。' },
+        { text: '普通标签页可与自定义视图并列显示。' },
+      ],
+    }});
+  });
+})();
+</script>

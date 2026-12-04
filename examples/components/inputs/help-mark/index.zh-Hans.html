@@ -1,0 +1,19 @@
+<div class="sf-input sf-input--size-1 sf-input--bordered flex flex-col">
+  <span class="sf-input-label flex items-cross-center gap-1">
+    <label class="sf-input-text" for="inputs-help-mark-code">模块标识</label>
+    <sf-help-mark label="关于模块标识" heading="模块标识" size="1/3"
+                  text="模块的唯一标识，使用拉丁字母，例如 simai.billing。"></sf-help-mark>
+  </span>
+  <span class="sf-input-field items-cross-center transition flex">
+    <input id="inputs-help-mark-code" name="code" required pattern="[a-z0-9.]+" placeholder="simai.billing">
+  </span>
+  <span class="sf-input-hint-text-wrap">小写拉丁字母、数字和点号</span>
+</div>
+<script>
+(() => {
+  const field = document.currentScript.previousElementSibling;
+  const bind = () => SF.Input.setState(field, {});
+  if (window.SF?.Input?.setState) bind();
+  else window.addEventListener('sf-loader-ready', bind, {once: true});
+})();
+</script>

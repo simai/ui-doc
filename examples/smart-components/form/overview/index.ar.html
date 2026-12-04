@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-2">
+  <sf-form id="form-button" label="زر البريد الإلكتروني">
+    <script type="application/json" data-sf-settings>
+      {"groups": [{"key": "content", "label": "المحتوى"}, {"key": "look", "label": "المظهر"}],
+       "fields": [
+         {"key": "text", "label": "نص", "propertyType": "string", "required": true, "group": "content", "hint": "حتى الآن 30 الأحرف"},
+         {"key": "url", "label": "رابط الرابط", "propertyType": "string", "required": true, "group": "content"},
+         {"key": "tone", "label": "نغمة", "propertyType": "choice", "width": "medium", "group": "look",
+          "options": [{"value": "accent", "label": "اللكنة"}, {"value": "quiet", "label": "Subtle واصفا"}]},
+         {"key": "radius", "label": "نصف قطر الزاوية, px", "propertyType": "number", "decimals": 0, "width": "short", "min": 0, "max": 24,
+          "help": "أزرار مملوءة فقط", "group": "look"}],
+       "value": {"text": "اعرف المزيد", "url": "https://simai.io", "tone": "accent", "radius": 8}}
+    </script>
+  </sf-form>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="form-button-saved" role="status"></p>
+</div>

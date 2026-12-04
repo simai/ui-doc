@@ -1,0 +1,39 @@
+/* Das Beispiel scrollt im eigenen Container. Das Inhaltsverzeichnis folgt diesem Container. Das aside erstreckt sich über die Artikelhöhe, damit die Navigation haften kann. */
+.contents-demo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 13rem;
+  gap: 1.5rem;
+  block-size: 20rem;
+  overflow: auto;
+  padding: 0 1rem;
+  border: 1px solid var(--sf-outline-variant);
+  border-radius: var(--sf-radius--ui);
+}
+.contents-demo--stack {
+  display: block;
+}
+.contents-demo--rail {
+  grid-template-columns: minmax(0, 1fr) 2.5rem;
+}
+.contents-demo-article h2,
+.contents-demo-article h3 {
+  margin-block: 1rem 0.5rem;
+}
+.contents-demo-article p {
+  margin-block: 0 0.5rem;
+}
+
+/* Auf dem Smartphone braucht der Artikel die ganze Breite. Die Spalte steht dann über ihm. */
+@media (max-width: 40rem) {
+  .contents-demo:not(.contents-demo--stack):not(.contents-demo--rail) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contents-demo:not(.contents-demo--stack):not(.contents-demo--rail) > aside {
+    order: -1;
+  }
+}
+
+/* Schmale Leiste: Nicht passende Anker wandern in das Menü „Mehr (n)“. */
+.contents-demo--narrow {
+  max-inline-size: 22rem;
+}

@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-input-choice layout="list" label="Consegna" name="delivery-invalid" required invalid error-message="Scegli un metodo di consegna.">
+      <script type="application/json" data-sf-settings>{"items": [{"value": "courier", "label": "Tramite corriere", "caption": "Consegneremo nella fascia oraria scelta", "price": "350 €", "term": "2–3 giorni"}, {"value": "pickup", "label": "Luogo di estradizione", "caption": "Più 2 000 Posti per paese", "price": "150 €", "term": "1–2 giorni", "badge": "Guadagni"}, {"value": "post", "label": "Posta", "caption": "In qualsiasi ufficio.", "price": "250 €", "term": "5–7 giorni"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">invalid</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-input-choice label="Piano" name="plan-disabled" value="start" disabled>
+      <script type="application/json" data-sf-settings>{"items": [{"value": "start", "label": "Partenza", "caption": "Sito vetrina e un redattore", "price": "0 €", "term": "al mese"}, {"value": "business", "label": "Affari", "caption": "Catalogo, ordini e cinque redattori", "price": "1 900 €", "term": "al mese", "badge": "Piu’ spesso."}, {"value": "pro", "label": "Pro", "caption": "Più siti e accesso tramite API", "price": "4 900 €", "term": "al mese"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">disabled</span>
+  </div>
+</div>

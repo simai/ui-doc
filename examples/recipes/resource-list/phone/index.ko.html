@@ -1,0 +1,8 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-header-page heading="사이트" count="9">
+    <sf-button-icon slot="actions" icon="add" aria-label="사이트 만들기"></sf-button-icon>
+  </sf-header-page>
+  <sf-input input-type="search" icon-start="search" placeholder="이름 또는 도메인" aria-label="사이트 검색"></sf-input>
+  <sf-segmented full-width aria-label="표시할 사이트" value="all" items='[{"value":"all","label":"전체","count":9},{"value":"problems","label":"문제가 있는 사이트","count":4}]'></sf-segmented>
+  <sf-list id="phone-sites" label="사이트"></sf-list>
+</div>

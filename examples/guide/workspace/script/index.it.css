@@ -1,0 +1,7 @@
+/* L’altezza dell’area di lavoro determina lo spazio disponibile per l’elenco, la conversazione e il pannello. */
+.page-workspace-frame {
+  block-size: var(--sf-g0);
+  border: var(--sf-px) solid var(--sf-outline-variant);
+  border-radius: var(--sf-radius--ui);
+  overflow: hidden;
+}

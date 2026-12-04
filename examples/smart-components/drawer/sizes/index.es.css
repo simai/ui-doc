@@ -1,0 +1,4 @@
+/* Los paneles se abren dentro de esta área (data-sf-overlay-container), debajo de sus botones, por lo que un panel abierto nunca cubre el siguiente botón. */
+.page-panel-area {
+  min-block-size: 24rem;
+}

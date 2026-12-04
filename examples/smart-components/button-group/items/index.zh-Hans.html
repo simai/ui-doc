@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="flex flex-wrap content-main-center gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="报表时段" value="week" items="day::日|week::周|month::月"></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">简写格式</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="视图" value="list" items='[{"value":"list","label":"列表","icon":"list"},{"value":"grid","label":"网格","icon":"grid_view"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">JSON 数组</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="语言" value="zh-hans" items='[{"value":"zh-hans","label":"简体中文"},{"value":"de","label":"Deutsch","lang":"de"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">lang</span>
+    </div>
+  </div>
+</div>

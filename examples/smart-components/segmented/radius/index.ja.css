@@ -1,0 +1,4 @@
+/* パディングの半径とセグメントの半径；ドロップシャドウはその値に余白を加えたものになります. */
+.segmented-soft-corners {
+  --sf-button-group-radius: 0.75rem;
+}

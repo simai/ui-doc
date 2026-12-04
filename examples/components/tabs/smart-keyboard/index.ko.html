@@ -1,0 +1,14 @@
+<div class="grid gap-4">
+  <sf-tabs aria-label="프로젝트 자료" items="개요|사용 불가::disabled|이력">
+    <p slot="panel-0">프로젝트에 대한 기본 정보. 화살표 또는 마우스로 탭을 변경하세요..</p>
+    <p slot="panel-2">프로젝트 변경 이력.</p>
+  </sf-tabs>
+  <sf-tabs variant="icons" aria-label="자료 제시" items="개요::icon=home|이력::icon=history">
+    <p slot="panel-0">재료 검토.</p>
+    <p slot="panel-1">재료의 역사.</p>
+  </sf-tabs>
+  <sf-tabs type="vertical" aria-label="프로젝트의 매개변수" items="데이터|접근 권한">
+    <p slot="panel-0">프로젝트의 주요 정보.</p>
+    <p slot="panel-1">프로젝트 접근 권한 설정.</p>
+  </sf-tabs>
+</div>

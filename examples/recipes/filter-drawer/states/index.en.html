@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3 items-cross-center"><sf-button appearance="tonal" scheme="primary" icon-start="filter_list" text="Filters · 2"></sf-button><sf-tag text="Paid" closable></sf-tag><sf-tag text="Courier" closable></sf-tag><sf-button appearance="ghost" scheme="on-surface" text="Reset"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Filter active: show the number of conditions and their labels</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="No orders" text="No orders match these filters. Remove a condition."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="Clear filters"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">No results: clear filters</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="Show orders" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Reset"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Applying: the button is busy</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="Show 12 orders"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Reset"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Result count on the button</span>
+    </div>
+  </div>
+</div>

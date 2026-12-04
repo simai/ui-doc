@@ -1,0 +1,5 @@
+/* Das Fenster überlagert nur den angegebenen Block: param.container.
+   Die Blockhöhe reserviert im Beispiel Platz für das geöffnete Fenster. */
+#modal-unsaved-box {
+  min-block-size: var(--sf-g2);
+}

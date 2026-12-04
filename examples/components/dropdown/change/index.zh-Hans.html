@@ -1,0 +1,18 @@
+<div class="flex flex-col gap-2">
+  <div class="sf-dropdown sf-dropdown--size-1 sf-dropdown--outlined sf-dropdown--text flex flex-col max-w-sm" value="hangzhou">
+    <span class="sf-dropdown-label"><span class="sf-dropdown-text">城市</span></span>
+    <div class="sf-dropdown-field cursor-pointer items-cross-center transition flex relative">
+      <input class="sf-dropdown-hidden-input" type="hidden" name="city">
+      <input type="text" placeholder="选择城市">
+      <button type="button" class="sf-icon-button sf-icon-button--icon sf-icon-button--ghost sf-icon-button--size-1 absolute" aria-label="打开城市列表"><i class="sf-icon" aria-hidden="true">keyboard_arrow_down</i></button>
+    </div>
+    <div class="sf-list flex flex-col">
+      <div class="sf-list-container-wrap"><div class="sf-list-container flex flex-col">
+        <div class="sf-list-item sf-list-item--text sf-list-item--size-1 cursor-pointer selected" role="option" tabindex="-1" data-value="hangzhou"><div class="sf-list-item-wrap flex flex-1"><div class="sf-list-item-container">杭州</div></div></div>
+        <div class="sf-list-item sf-list-item--text sf-list-item--size-1 cursor-pointer" role="option" tabindex="-1" data-value="beijing"><div class="sf-list-item-wrap flex flex-1"><div class="sf-list-item-container">北京</div></div></div>
+        <div class="sf-list-item sf-list-item--text sf-list-item--size-1 cursor-pointer" role="option" tabindex="-1" data-value="changsha"><div class="sf-list-item-wrap flex flex-1"><div class="sf-list-item-container">长沙</div></div></div>
+      </div></div>
+    </div>
+  </div>
+  <p class="m-0" id="dropdown-change" role="status">杭州：明日送达</p>
+</div>

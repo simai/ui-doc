@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <div class="flex"><sf-segmented id="start-state" size="1/2" aria-label="显示状态" value="some"
+    items='[{"value":"none","label":"开始"},{"value":"some","label":"已完成 3/5"},{"value":"all","label":"全部完成"}]'></sf-segmented></div>
+  <section id="start-card" class="sf-card max-w-g8 flex flex-col gap-1" aria-labelledby="start-title">
+    <div class="flex content-main-between items-cross-baseline gap-1">
+      <h3 id="start-title" class="m-0 text-1 weight-medium" tabindex="-1">入门任务</h3>
+      <span id="start-count" class="text-1/2 color-on-surface-variant" aria-hidden="true">已完成 3/5</span>
+    </div>
+    <p id="start-lead" class="m-0 text-1/2 color-on-surface-variant">完成这五项任务后网站即可上线，顺序不限。</p>
+    <sf-progress-bar id="start-bar" value="60" label="入门任务" value-text="已完成 3/5 项任务"></sf-progress-bar>
+    <sf-list id="start-list" label="入门任务列表"></sf-list>
+    <div class="flex content-main-end"><sf-button id="start-hide" appearance="ghost" scheme="on-surface" text="隐藏列表"></sf-button></div>
+  </section>
+  <p id="start-hidden" class="m-0 text-1/2 color-on-surface-variant" tabindex="-1" hidden>列表已隐藏。可从“帮助 → 入门任务”重新打开。</p>
+  <p id="start-live" class="sr-only" role="status"></p>
+</div>

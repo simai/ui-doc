@@ -1,0 +1,4 @@
+/* Das Panel bleibt innerhalb des Beispielcontainers. */
+[data-sf-overlay-container] {
+  min-block-size: 24rem;
+}

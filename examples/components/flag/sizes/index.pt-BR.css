@@ -1,0 +1,3 @@
+.flag-demo-size-1-3 { --sf-flag-size: var(--sf-text-height-1\/3); }
+.flag-demo-size-1 { --sf-flag-size: var(--sf-text-height-1); }
+.flag-demo-size-2 { --sf-flag-size: var(--sf-text-height-2); }

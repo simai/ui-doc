@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-input-choice layout="list" label="Livraison" name="delivery-invalid" required invalid error-message="Choisissez un mode de livraison.">
+      <script type="application/json" data-sf-settings>{"items": [{"value": "courier", "label": "Par coursier", "caption": "Livraison sur le créneau de votre choix", "price": "350 RUB", "term": "2–3 jours"}, {"value": "pickup", "label": "Point relais", "caption": "Plus de 2 000 points relais dans le pays", "price": "150 RUB", "term": "1–2 jours", "badge": "Économique"}, {"value": "post", "label": "Par la poste", "caption": "Dans le bureau de poste de votre choix", "price": "250 RUB", "term": "5–7 jours"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">invalid</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-input-choice label="Forfait" name="plan-disabled" value="start" disabled>
+      <script type="application/json" data-sf-settings>{"items": [{"value": "start", "label": "Essentiel", "caption": "Site vitrine et accès pour un rédacteur", "price": "0 RUB", "term": "par mois"}, {"value": "business", "label": "Entreprise", "caption": "Catalogue, commandes et accès pour cinq rédacteurs", "price": "1 900 RUB", "term": "par mois", "badge": "Le plus choisi"}, {"value": "pro", "label": "Pro", "caption": "Plusieurs sites et accès par API", "price": "4 900 RUB", "term": "par mois"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">disabled</span>
+  </div>
+</div>

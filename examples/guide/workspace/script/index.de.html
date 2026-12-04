@@ -1,0 +1,23 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="workspace-list" text="Liste" appearance="outline"></sf-button>
+    <sf-button id="workspace-main" text="Gespräch" appearance="outline"></sf-button>
+    <sf-button id="workspace-panel" text="Bedienfeld" appearance="outline"></sf-button>
+  </div>
+  <div class="page-workspace-frame">
+    <div class="sf-workspace" id="workspace-script" data-sf-workspace-view="main">
+      <section class="sf-workspace-list p-2" aria-label="Gespräche">
+        <p><a href="#" aria-current="true">Veröffentlichung der Dokumentation</a></p>
+        <p><a href="#">Urlaub und Terminverschiebung</a></p>
+      </section>
+      <section class="sf-workspace-main p-2" aria-label="Gespräch">
+        <button class="sf-workspace-back" type="button">Zurück zur Gesprächsliste</button>
+        <p>Geöffnetes Gespräch. Über die Schaltflächen oberhalb des Arbeitsbereichs steuern Sie Ansicht und Bedienfeld per Skript. Bei geringer Breite ist nur eine Ansicht sichtbar.</p>
+      </section>
+      <aside class="sf-workspace-panel p-2" aria-label="Quellen">
+        <p>Hier erscheinen Quellen oder die Teilnehmenden des Gesprächs.</p>
+      </aside>
+    </div>
+  </div>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="workspace-state" role="status"></p>
+</div>

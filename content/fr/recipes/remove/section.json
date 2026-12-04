@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Supprimer et annuler",
+  "navigation": {
+    "order": 40
+  }
+}

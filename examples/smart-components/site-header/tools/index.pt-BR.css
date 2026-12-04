@@ -1,0 +1,4 @@
+/* A janela de busca abre dentro desse bloco (data-sf-overlay-container). */
+[data-solution-header] {
+  min-block-size: 24rem;
+}

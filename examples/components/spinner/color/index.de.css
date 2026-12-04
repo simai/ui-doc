@@ -1,0 +1,4 @@
+/* Die Farbe des Spinner: öffentliche Variable auf ihm oder an seinem Vorfahren. */
+.spinner-error-ink {
+  --sf-loader--color: var(--sf-error);
+}

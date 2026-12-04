@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "콘텐츠와 미디어",
+  "navigation": {
+    "order": 50
+  }
+}

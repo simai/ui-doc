@@ -1,0 +1,12 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-3">
+  <sf-dropdown name="place" label="場所" placeholder="場所を選択してください" search-placeholder="探す">
+    <sf-list-item value="office" kind="icon" icon="apartment" text="オフィス"></sf-list-item>
+    <sf-list-item value="home" kind="icon" icon="home" text="ホーム"></sf-list-item>
+    <sf-list-item value="travel" kind="icon" icon="flight" text="出張" disabled></sf-list-item>
+  </sf-dropdown>
+  <sf-dropdown name="labels" label="タグ" placeholder="タグを選択してください" search-placeholder="探す" multiple>
+    <sf-list-item value="bug" kind="color" color-class="bg-error" text="エラー"></sf-list-item>
+    <sf-list-item value="feature" kind="color" color-class="bg-primary" text="改善" selected></sf-list-item>
+    <sf-list-item value="docs" kind="color" color-class="bg-tertiary" text="ドキュメント"></sf-list-item>
+  </sf-dropdown>
+</div>

@@ -1,0 +1,81 @@
+{
+  "schema": "simai.composition.document",
+  "schema_version": 1,
+  "id": "dashboard",
+  "profile": "ui-layout",
+  "locale": "ko",
+  "root": {
+    "id": "page",
+    "type": "layout.page",
+    "slots": {
+      "default": [
+        {
+          "id": "summary",
+          "type": "layout.section",
+          "slots": {
+            "default": [
+              {
+                "id": "summary-title",
+                "type": "content.heading",
+                "data": {
+                  "level": 2,
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "개요"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "orders",
+                "type": "content.paragraph",
+                "data": {
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "주문 12건. 이 예제는 고정된 데이터를 사용합니다."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "activity",
+          "type": "layout.section",
+          "slots": {
+            "default": [
+              {
+                "id": "activity-title",
+                "type": "content.heading",
+                "data": {
+                  "level": 2,
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "최근 활동"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "activity-text",
+                "type": "content.paragraph",
+                "data": {
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "새 주문이 접수되었습니다. 데이터는 프로젝트에서 제공합니다."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

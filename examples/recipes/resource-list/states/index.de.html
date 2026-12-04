@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="Noch keine Websites" text="Erstellen Sie eine Website. Anschließend erscheint sie in dieser Liste."><sf-button slot="actions" icon-start="add" text="Website erstellen"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Ohne Datensätze bietet der leere Zustand die Aktion zum Erstellen an.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="Keine Treffer" text="Keine Websites für „Blog 2023“ gefunden."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="Alle anzeigen"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Bei null Treffern erscheinen die Suchanfrage und die Aktion „Alle anzeigen“.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="Laden">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Beim Laden reservieren Platzhalter den Raum für die Listeneinträge.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Die Liste konnte nicht geladen werden" supporting-text="Der Server antwortet nicht. Versuchen Sie es erneut." action-text="Erneut versuchen" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Die Fehlermeldung erklärt das Problem und bietet „Erneut versuchen“ an.</span>
+    </div>
+  </div>
+</div>

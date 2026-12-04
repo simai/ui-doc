@@ -1,0 +1,37 @@
+<div id="filters-root" data-sf-overlay-container data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="Pedidos" count="8"></sf-header-page>
+    <div class="flex flex-wrap gap-2 items-cross-center">
+      <sf-input root-class="flex-1 min-w-0" input-type="search" icon-start="search" placeholder="Número o cliente" aria-label="Buscar pedidos"></sf-input>
+      <sf-button appearance="outline" scheme="on-surface" icon-start="filter_list" text="Filtros" data-drawer="toggle" aria-controls="orders-filters"></sf-button>
+    </div>
+    <div id="filters-applied" class="flex flex-wrap gap-1 items-cross-center" aria-label="Filtros seleccionados" role="group"></div>
+    <sf-list id="orders" label="Pedidos">
+      <sf-empty-state slot="empty" id="orders-empty" kind="nothing-found" size="1/2" text="Ningún pedido coincide con estos filtros."></sf-empty-state>
+    </sf-list>
+  </div>
+  <sf-drawer id="orders-filters" modal="false" placement="inline-end" size="1/2" heading="Filtros">
+    <form id="filters-form" class="flex flex-col gap-3">
+      <fieldset class="border-0 p-0 m-0 flex flex-col gap-1">
+        <legend class="p-0 m-bottom-1 weight-medium">Estado</legend>
+        <sf-checkbox name="status" value="new" label="Nuevo"></sf-checkbox>
+        <sf-checkbox name="status" value="paid" label="Pagado"></sf-checkbox>
+        <sf-checkbox name="status" value="sent" label="Enviado"></sf-checkbox>
+        <sf-checkbox name="status" value="cancelled" label="Cancelado"></sf-checkbox>
+      </fieldset>
+      <fieldset class="border-0 p-0 m-0 flex flex-col gap-1">
+        <legend class="p-0 m-bottom-1 weight-medium">Entrega</legend>
+        <sf-radio name="delivery" value="any" label="Cualquiera" checked></sf-radio>
+        <sf-radio name="delivery" value="courier" label="Mensajería"></sf-radio>
+        <sf-radio name="delivery" value="pickup" label="Recogida en tienda"></sf-radio>
+      </fieldset>
+      <div class="measure-narrow">
+        <sf-slider-range id="filters-price" label="Precio (€)" min="0" max="200" step="5" value="0,200" field lower-label="Precio mínimo" upper-label="Precio máximo" name="price"></sf-slider-range>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <sf-button id="filters-apply" text="Mostrar pedidos"></sf-button>
+        <sf-button id="filters-clear" appearance="ghost" scheme="on-surface" text="Restablecer"></sf-button>
+      </div>
+    </form>
+  </sf-drawer>
+</div>

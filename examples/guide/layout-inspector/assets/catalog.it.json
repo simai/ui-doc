@@ -1,0 +1,37 @@
+{
+  "schema": "simai.composition.document",
+  "schema_version": 1,
+  "id": "catalog-page",
+  "profile": "ui-layout",
+  "locale": "it",
+  "root": {
+    "id": "page",
+    "type": "layout.page",
+    "slots": {
+      "default": [
+        {
+          "id": "catalog",
+          "type": "layout.section",
+          "presentation": {"preset": "surface", "modifiers": ["contained"]},
+          "bindings": [{"owner": "project/catalog", "ref": "products", "target": "items", "revision": "42"}],
+          "slots": {
+            "default": [
+              {"id": "title", "type": "content.heading", "data": {"level": 1, "content": [{"type": "text", "value": "Catalogo prodotti"}]}},
+              {"id": "lead", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "Il framework genera il layout. Il progetto recupera i prodotti e verifica i permessi."}]}},
+              {
+                "id": "columns",
+                "type": "layout.columns",
+                "props": {"columns": 2},
+                "presentation": {"modifiers": ["responsive"]},
+                "slots": {"columns": [
+                  {"id": "filters", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "Filtri"}]}},
+                  {"id": "products", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "Schede prodotto"}]}}
+                ]}
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

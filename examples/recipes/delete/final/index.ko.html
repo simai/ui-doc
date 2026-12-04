@@ -1,0 +1,23 @@
+<div id="final-root" data-sf-overlay-container data-sf-density="compact">
+  <div class="flex flex-col gap-2 items-cross-start">
+    <section class="sf-card w-full max-w-h0" aria-labelledby="final-heading">
+      <h2 id="final-heading" class="m-0 text-1 weight-medium">사이트 삭제</h2>
+      <p class="m-0 color-on-surface-variant">삭제할 사이트: shop-example 모든 파일, 데이터베이스 및 백업 포함.</p>
+      <div><sf-button status="danger" appearance="outline" icon-start="delete" text="사이트 삭제" data-sf-modal-open="final-modal"></sf-button></div>
+    </section>
+    <p id="final-result" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+  </div>
+  <sf-modal modal-id="final-modal" heading="사이트 삭제 shop-example?" show-footer="false" width="var(--sf-g4)">
+    <form slot="content" data-final-form class="flex flex-col" novalidate>
+      <div class="bg-surface-container radius-surface p-1 flex flex-col gap-1/2">
+        <p class="m-0">삭제할 사이트, 3 개 데이터베이스, 1,2 GB의 파일 및 14 개 백업. 방문자에게는 오류가 표시됩니다 404.</p>
+        <p class="m-0 weight-medium">복구할 수 없습니다.</p>
+      </div>
+      <div class="m-top-2"><sf-input name="confirm" label="확인하려면 다음 내용을 입력하세요 shop-example" autocomplete="off" error-message="입력 shop-example — 입력하면 삭제를 확인합니다"></sf-input></div>
+      <div class="m-top-3 flex flex-wrap gap-2">
+        <sf-button native-type="submit" status="danger" text="사이트 삭제"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="취소" data-sf-modal-close="final-modal"></sf-button>
+      </div>
+    </form>
+  </sf-modal>
+</div>

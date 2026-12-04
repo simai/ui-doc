@@ -1,0 +1,13 @@
+<div class="flex radius-2 border border-outline-variant overflow-hidden" style="block-size: 14rem">
+  <nav class="flex flex-col gap-1 p-2 bg-surface-container flex-none" style="inline-size: var(--demo-menu-width, 14rem)" aria-label="セクション">
+    <span class="text-1/2 color-on-surface-variant">セクション</span>
+    <a class="sf-link" href="#resizer-orders">注文</a>
+    <a class="sf-link" href="#resizer-clients">顧客</a>
+    <a class="sf-link" href="#resizer-catalog">商品・サービス一覧</a>
+    <sf-resizer id="resizer-overview" min="10rem" max="22rem" property="--demo-menu-width" label="メニュー幅"></sf-resizer>
+  </nav>
+  <main class="flex-1 p-3 flex flex-col gap-1">
+    <span class="text-1">メニューの端をドラッグするか、端にフォーカスして矢印キーで幅を調整します。ダブルクリックで元の幅に戻ります。</span>
+    <output class="text-1/2 color-on-surface-variant" id="resizer-log" aria-live="polite"></output>
+  </main>
+</div>

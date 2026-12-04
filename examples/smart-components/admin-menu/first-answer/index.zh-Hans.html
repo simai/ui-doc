@@ -1,0 +1,38 @@
+<div class="page-menu">
+  <sf-admin-menu aria-label="菜单">
+    <script type="application/json" data-sf-settings>
+      {"first-answer": {
+        "revision": "1",
+        "current": "sites",
+        "items": [
+          {"key": "sites", "kind": "page", "level": "site", "label": "网站", "icon": "language", "href": "#/sites"},
+          {"key": "server", "kind": "root", "level": "site", "label": "服务器", "icon": "dns", "children": [
+            {"key": "server.services", "kind": "page", "level": "site", "label": "服务", "icon": "settings_applications", "href": "#/server/services"}
+          ]}
+        ],
+        "context": {
+          "title": "example.com",
+          "subtitle": "PHP 8.3",
+          "status": {"text": "运行中", "status": "success"},
+          "back": {"label": "所有网站", "href": "#/sites"},
+          "groups": [
+            {"label": null, "items": [
+              {"key": "site.overview", "label": "概览", "href": "#/sites/example", "icon": "dashboard"},
+              {"key": "site.files", "label": "文件", "href": "#/sites/example/files", "icon": "folder"},
+              {"key": "site.backups", "label": "备份", "href": "#/sites/example/backups", "icon": "backup", "badge": {"text": "1", "status": "error"}}
+            ]},
+            {"label": "高级", "items": [
+              {"key": "site.php", "label": "PHP 和 Web 服务器", "href": "#/sites/example/php", "icon": "code"}
+            ]}
+          ],
+          "current": "site.overview"
+        },
+        "person": {"name": "林晓", "language": "zh-hans", "languages": [{"code": "zh-hans", "native": "简体中文", "english": "Simplified Chinese"}]}
+      }}
+    </script>
+  </sf-admin-menu>
+  <div class="page-content">
+    <p class="page-title">example.com</p>
+    <p class="m-0 color-on-surface-variant">服务器将初始响应嵌入页面，菜单直接根据响应渲染，无需占位内容或导航端口。</p>
+  </div>
+</div>

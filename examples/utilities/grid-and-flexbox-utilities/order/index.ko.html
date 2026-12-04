@@ -1,0 +1,22 @@
+<div class="flex flex-col gap-3 color-on-surface">
+  <div class="flex flex-col gap-1">
+    <code class="text-1/2 color-on-surface-variant">마크업 순서: 1, 2, 3, 4, 5</code>
+    <div class="flex flex-wrap gap-1 p-1 border border-dashed border-outline radius-ui">
+      <span class="order-3 p-1 bg-primary-container color-on-primary-container radius-ui">1 · order-3</span>
+      <span class="order-1 p-1 bg-tertiary-container color-on-tertiary-container radius-ui">2 · order-1</span>
+      <span class="order-last p-1 bg-secondary-container color-on-secondary-container radius-ui">3 · order-last</span>
+      <span class="order-2 p-1 bg-primary-container color-on-primary-container radius-ui">4 · order-2</span>
+      <span class="order-first p-1 bg-error-container color-on-error-container radius-ui">5 · order-first</span>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <code class="text-1/2 color-on-surface-variant">order-none 요소에 적용 3, 나머지는 클래스 없음</code>
+    <div class="flex flex-wrap gap-1 p-1 border border-dashed border-outline radius-ui">
+      <span class="p-1 bg-primary-container color-on-primary-container radius-ui">1</span>
+      <span class="p-1 bg-tertiary-container color-on-tertiary-container radius-ui">2</span>
+      <span class="order-none p-1 bg-secondary-container color-on-secondary-container radius-ui">3 · order-none</span>
+      <span class="p-1 bg-primary-container color-on-primary-container radius-ui">4</span>
+      <span class="p-1 bg-tertiary-container color-on-tertiary-container radius-ui">5</span>
+    </div>
+  </div>
+</div>

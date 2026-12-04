@@ -1,0 +1,11 @@
+{
+  "site": "SIMAI Framework",
+  "locale": "en",
+  "branch": "codex/framework-docs-locales-v1",
+  "revision": "bd4a0e6d9edf24948d98e9e26886e4932d379f4c",
+  "scope": "All paired Markdown sources, including inline code and comments. External examples, sidecars, localized UI, and built HTML require separate checks.",
+  "source_pages": 663,
+  "paired_pages": 663,
+  "missing_pages": [],
+  "pages_with_cyrillic": []
+}

@@ -1,0 +1,22 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container" data-sf-drawer-dock-host>
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-blocks">
+        <span class="sf-button-text-container">Blocks</span>
+      </button>
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-properties">
+        <span class="sf-button-text-container">Properties</span>
+      </button>
+    </div>
+    <h3 class="m-0">Page in the editor</h3>
+    <p class="m-0">Open both panels. On a wide screen, the page shifts so it remains fully visible. On a narrow screen, the panel overlays it.</p>
+    <p class="m-0">There is no backdrop or focus trap. You can continue using the page while the panels are open.</p>
+    <p class="m-0">Open the example full screen to see the page shift.</p>
+  </div>
+  <sf-drawer id="drawer-example-blocks" docked placement="inline-start" size="1/2" heading="Blocks">
+    <p class="m-0">Block library.</p>
+  </sf-drawer>
+  <sf-drawer id="drawer-example-properties" docked placement="inline-end" size="1/2" heading="Properties">
+    <p class="m-0">Selected block properties.</p>
+  </sf-drawer>
+</div>

@@ -1,0 +1,8 @@
+<form id="order" class="flex flex-col gap-2" novalidate>
+  <sf-input-choice id="delivery" name="delivery" label="Entrega" layout="list" value="pickup" hint="Os prazos de entrega começam quando o pagamento é liberado." items='[{"value":"courier","label":"Entrega por transportadora","caption":"Escolha uma janela de entrega. Ligaremos uma hora à frente","price":"R$ 350,00","term":"2–3 dias"},{"value":"pickup","label":"Ponto de retirada","caption":"Mais de 2.000 locais, mantidos por 7 dias","price":"R$ 150,00","term":"1–2 dias","badge":"Melhor custo-benefício"},{"value":"self","label":"captador armazém","caption":"Rua Skladochnaya, Brasília, 1, das 9 às 20","price":"Livre","term":"Hoje"},{"value":"post","label":"Post russo","caption":"Temporariamente indisponível para bombas com peso superior a 20 kg","disabled":true}]'></sf-input-choice>
+  <sf-input-choice id="payment" name="payment" label="Pagamento" layout="list" required items='[{"value":"card","label":"Pagar online com cartão","caption":"Elo, Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"Sistema de Pagamentos Mais Rápido","caption":"Digitalize um código QR com o seu aplicativo bancário","icon":"qr_code_2"},{"value":"cash","label":"Pagar na entrega","caption":"Pagar o correio com cartão ou dinheiro","icon":"payments"}]'></sf-input-choice>
+  <div class="flex flex-wrap items-cross-center gap-1/3">
+    <sf-button text="Colocar ordem" native-type="submit" form="order"></sf-button>
+    <span id="order-total" class="m-inline-start-auto weight-medium">Total R$ 12.640,00</span>
+  </div>
+</form>

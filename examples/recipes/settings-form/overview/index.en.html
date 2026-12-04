@@ -1,0 +1,43 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="Site settings">
+      <sf-breadcrumbs slot="path" aria-label="Breadcrumbs" items='[{"label":"Sites","href":"#sites"},{"label":"North Wind Store","href":"#site"},{"label":"Settings"}]'></sf-breadcrumbs>
+    </sf-header-page>
+    <form id="settings-form" class="flex flex-col gap-3 max-w-h0" novalidate>
+      <section class="sf-card" aria-labelledby="settings-main">
+        <h2 id="settings-main" class="m-0 text-1 weight-medium">General</h2>
+        <sf-input id="settings-name" name="name" label="Site name" required default-value="North Wind Store" error-message="Enter a name for the browser tab and search results"></sf-input>
+        <sf-input name="domain" label="Address" input-type="url" default-value="https://north-wind.example" hint="Visitors use this address to open the site"></sf-input>
+        <sf-input-textarea name="description" label="Description" rows="3" hint="Two or three sentences for search engines"></sf-input-textarea>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-access">
+        <h2 id="settings-access" class="m-0 text-1 weight-medium">Access</h2>
+        <fieldset class="border-0 p-0 m-0 flex flex-col gap-2">
+          <legend class="p-0 m-bottom-1 text-1/2 color-on-surface-variant">Site visibility</legend>
+          <sf-radio name="access" value="all" label="All visitors" checked></sf-radio>
+          <sf-radio name="access" value="link" label="Anyone with the link" description="The site stays out of search results"></sf-radio>
+          <sf-radio name="access" value="none" label="No one" description="Visitors see a “Site under maintenance” page"></sf-radio>
+        </fieldset>
+        <sf-checkbox name="index" label="Show in search engines" checked></sf-checkbox>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-address">
+        <h2 id="settings-address" class="m-0 text-1 weight-medium">Mailing address</h2>
+        <sf-input name="street" label="Street address" default-value="12 Garden Street"></sf-input>
+        <div class="flex flex-wrap gap-1">
+          <div class="flex-auto w-f6"><sf-input name="city" label="City" default-value="Portland"></sf-input></div>
+          <div class="w-e6"><sf-input name="postcode" label="Postal code" inputmode="numeric" default-value="97205"></sf-input></div>
+        </div>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-notify">
+        <h2 id="settings-notify" class="m-0 text-1 weight-medium">Notifications</h2>
+        <sf-checkbox name="notify-down" label="Site not responding" description="Email and chat message" checked></sf-checkbox>
+        <sf-checkbox name="notify-ssl" label="Certificate expiring soon" description="14 days before expiration"></sf-checkbox>
+      </section>
+      <div class="flex flex-wrap gap-2">
+        <sf-button native-type="submit" text="Save"></sf-button>
+        <sf-button native-type="reset" appearance="ghost" scheme="on-surface" text="Cancel"></sf-button>
+      </div>
+    </form>
+  </div>
+  <div id="settings-toasts" class="fixed block-end-b6 inline-end-b6 z-9 flex flex-col gap-2" role="status"></div>
+</div>

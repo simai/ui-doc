@@ -1,0 +1,2 @@
+const SHOP = [{id: 'catalog', label: 'Catalogo', href: '#catalog'}, {id: 'delivery', label: 'Consegna', href: '#delivery'}, {id: 'service', label: 'Servizio', href: '#service'}, {id: 'about', label: 'Chi siamo', href: '#about'}, {id: 'contacts', label: 'Contatto', href: '#contacts'}];
+customElements.whenDefined('sf-menu').then(() => document.querySelectorAll('sf-menu[data-menu="shop"]').forEach((m) => m.setAttribute('items', JSON.stringify(SHOP))));

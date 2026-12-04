@@ -1,0 +1,15 @@
+<div class="flex flex-col gap-2">
+  <sf-slider-range
+    id="price-range"
+    min="0"
+    max="50000"
+    step="500"
+    value="5000,20000"
+    margin="1000"
+    value-display="tooltip"
+    suffix=" 円"
+    lower-label="価格は"
+    upper-label="価格は〜">
+  </sf-slider-range>
+  <output id="price-range-output" class="color-on-surface-variant" aria-live="polite">価格: 5000–20,000 円</output>
+</div>

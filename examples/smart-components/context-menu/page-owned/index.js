@@ -17,8 +17,9 @@ document.querySelectorAll('[data-context-menu-demo="page-owned"]').forEach((demo
     layer.hidden = false;
     opener.setAttribute('aria-expanded', 'true');
     result.textContent = 'Меню открыто.';
+    await customElements.whenDefined('sf-menu-context');
     await menu.whenRendered();
-    menu.focus();
+    if (!layer.hidden) menu.focus();
   });
   layer.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') hide('Меню скрыто клавишей Escape.');

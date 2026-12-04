@@ -3,11 +3,11 @@ Promise.all(['sf-input-choice', 'sf-button'].map((t) => customElements.whenDefin
   const form = document.getElementById('order');
   const payment = document.getElementById('payment');
   const total = document.getElementById('order-total');
-  document.getElementById('delivery').addEventListener('sf-input-choice-change', (event) => {
+  document.getElementById('delivery').addEventListener('change', (event) => {
     total.textContent = `Итого ${(12490 + (PRICE[event.detail.value] ?? 0)).toLocaleString('ru-RU')} ₽`;
   });
-  payment.addEventListener('sf-input-choice-change', () => payment.removeAttribute('invalid'));
-  form.addEventListener('submit', (event) => {
+  payment.addEventListener('change', () => payment.removeAttribute('invalid'));
+  const submitOrder = (event) => {
     event.preventDefault();
     if (!payment.value) {
       payment.setAttribute('error-message', 'Выберите способ оплаты.');
@@ -17,5 +17,7 @@ Promise.all(['sf-input-choice', 'sf-button'].map((t) => customElements.whenDefin
       return;
     }
     docara.example.log('submit', Object.fromEntries(new FormData(form)));
-  });
+  };
+  form.addEventListener('submit', submitOrder);
+  form.querySelector('[native-type="submit"]').addEventListener('click', submitOrder);
 });

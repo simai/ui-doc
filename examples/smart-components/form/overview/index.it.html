@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-2">
+  <sf-form id="form-button" label="Pulsante del messaggio">
+    <script type="application/json" data-sf-settings>
+      {"groups": [{"key": "content", "label": "Contenuto"}, {"key": "look", "label": "Aspetto"}],
+       "fields": [
+         {"key": "text", "label": "Testo", "propertyType": "string", "required": true, "group": "content", "hint": "Massimo 30 caratteri"},
+         {"key": "url", "label": "Collegamento", "propertyType": "string", "required": true, "group": "content"},
+         {"key": "tone", "label": "Tonalità", "propertyType": "choice", "width": "medium", "group": "look",
+          "options": [{"value": "accent", "label": "Accento"}, {"value": "quiet", "label": "Discreto"}]},
+         {"key": "radius", "label": "Arrotondamento, px", "propertyType": "number", "decimals": 0, "width": "short", "min": 0, "max": 24,
+          "help": "Solo per il pulsante con riempimento", "group": "look"}],
+       "value": {"text": "Scopri di più", "url": "https://simai.io", "tone": "accent", "radius": 8}}
+    </script>
+  </sf-form>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="form-button-saved" role="status"></p>
+</div>

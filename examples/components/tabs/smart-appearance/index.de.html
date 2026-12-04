@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-tabs aria-label="Dokumente" items="Alle|Entwürfe|Archiv">
+        <p slot="panel-0">Alle Dokumente.</p>
+        <p slot="panel-1">Nur Entwürfe.</p>
+        <p slot="panel-2">Archivierte Dokumente.</p>
+      </sf-tabs>
+      <span class="text-1/2 color-on-surface-variant">Unterstreichung, Standard</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-tabs type="pills" aria-label="Berichtszeitraum" items="Woche|Monat|Jahr">
+        <p slot="panel-0">Daten für die Woche.</p>
+        <p slot="panel-1">Daten für den Monat.</p>
+        <p slot="panel-2">Daten für das Jahr.</p>
+      </sf-tabs>
+      <span class="text-1/2 color-on-surface-variant">type="pills"</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/4" aria-busy="true"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton kind="rounded" height="b6" width="100%"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Loading: options depend on the address. Reserve the same space as the rows</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="Delivery to Anadyr is unavailable" supporting-text="Collect your order in another city or contact us to arrange a carrier."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">No options: explain why and offer a next step</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Payment" layout="list" required invalid error-message="Choose a payment method." items='[{"value":"card","label":"Pay by card online","caption":"Mir, Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"Faster Payments System","caption":"Scan a QR code with your banking app","icon":"qr_code_2"}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Error: a required group has no selection. The error replaces the hint</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Shipping" layout="list" value="courier" items='[{"value":"courier","label":"Courier","caption":"Choose a delivery window. We’ll call an hour ahead","price":"350 RUB","term":"2–3 days"},{"value":"post","label":"Russian Post","caption":"Temporarily unavailable for pumps weighing more than 20 kg","disabled":true}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Unavailable option: muted styling with the reason in the description</figcaption>
+  </figure>
+</div>

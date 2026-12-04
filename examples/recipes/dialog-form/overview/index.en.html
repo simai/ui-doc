@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-1">
+  <div class="flex flex-wrap items-cross-center gap-1">
+    <sf-button id="page-open" icon-start="add" text="New page"></sf-button>
+    <sf-switch id="page-fail" label="Simulate server error"></sf-switch>
+  </div>
+  <p id="page-result" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+</div>
+<sf-modal id="page-dialog" heading="New page" initial-focus="first" close-on-overlay="false">
+  <form slot="content" id="page-form" class="flex flex-col gap-1" novalidate>
+    <div id="page-summary" tabindex="-1" hidden>
+      <sf-alert id="page-summary-alert" status="error" heading="Fix 2 fields">
+        <div slot="supporting-text">
+          <ul class="m-0 p-inline-start-1">
+            <li><a href="#page-title">Name — enter a page name</a></li>
+            <li><a href="#page-slug">URL — use only Latin letters, numbers and hyphens</a></li>
+          </ul>
+        </div>
+      </sf-alert>
+    </div>
+    <sf-alert id="page-error" status="error" heading="Couldn’t create the page" supporting-text="The server didn’t respond. Your entries are still here. Select Create page to try again." hidden></sf-alert>
+    <sf-input id="page-title" name="title" label="Title" required placeholder="For example, Garden pumps"></sf-input>
+    <sf-input id="page-slug" name="slug" label="Address" hint="Preview: shop.example.ru/catalog/address" placeholder="garden-pumps"></sf-input>
+    <sf-dropdown name="parent" label="Section" search="false" options='[{"label":"Catalog","value":"catalog","selected":true},{"label":"Catalog › Pumps","value":"pumps"},{"label":"Catalog › Filters","value":"filters"},{"label":"About us","value":"about"}]'></sf-dropdown>
+    <sf-checkbox name="menu" value="1" label="Show in site menu"></sf-checkbox>
+  </form>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button id="page-save" text="Create page" native-type="submit" form="page-form"></sf-button>
+    <sf-button id="page-cancel" text="Cancel" appearance="ghost" scheme="on-surface"></sf-button>
+  </div>
+</sf-modal>
+<sf-modal id="page-question" heading="Close without saving?" size="question" initial-focus="safe">
+  <p slot="content" class="m-0">The new page name and URL will be lost.</p>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button id="page-drop" text="Discard changes" status="danger"></sf-button>
+    <sf-button id="page-keep" text="Keep editing" appearance="ghost" scheme="on-surface" data-sf-safe></sf-button>
+  </div>
+</sf-modal>

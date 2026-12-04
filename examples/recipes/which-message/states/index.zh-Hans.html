@@ -1,0 +1,28 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="暂无新通知" text="网站和服务器事件将显示在这里。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">空状态：无事发生时不显示消息，通知中心显示空状态</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="保存"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">等待中：按钮显示进度，无需另弹“正在保存”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="订单加载失败" supporting-text="服务器未响应，页面数据更新于 14:20。" action-text="重试" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">页面错误：在页内提示中提供“重试”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="邮件发送失败" supporting-text="lin@ 不是完整的电子邮件地址。" action-text="修改" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">操作失败：提示保留到用户手动关闭</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="记录已保存" action-text="撤销" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">操作成功：提示在 5 秒后自动消失</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button id="many" appearance="outline" scheme="on-surface" text="连续触发五次反馈"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">多条消息：最多显示四条，相同消息合并计数</span>
+    </div>
+  </div>
+</div>

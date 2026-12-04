@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-2">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Correcto</b>: una fila reúne partes de la misma respuesta y el ancho se adapta a ella</span></figcaption>
+      <div class="flex-1 p-2 flex flex-col gap-1">
+        <div class="flex flex-wrap gap-1">
+          <div class="flex-auto w-e8"><sf-input name="widths-right-city" label="Ciudad" default-value="Madrid"></sf-input></div>
+          <div class="w-e6"><sf-input name="widths-right-index" label="Código postal" inputmode="numeric" default-value="28013"></sf-input></div>
+        </div>
+        <div class="w-f6 max-w-full"><sf-input name="widths-right-phone" label="Teléfono" input-type="tel" default-value="+34 600 123 456"></sf-input></div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Incorrecto</b>: la fila mezcla preguntas distintas, todas con el mismo ancho</span></figcaption>
+      <div class="flex-1 p-2 flex flex-col gap-1">
+        <div class="grid grid-col-1 cq-sm:grid-col-2 gap-1">
+          <sf-input name="widths-wrong-city" label="Ciudad" default-value="Madrid"></sf-input>
+          <sf-input name="widths-wrong-phone" label="Teléfono" input-type="tel" default-value="+34 600 123 456"></sf-input>
+        </div>
+        <sf-input name="widths-wrong-index" label="Código postal" inputmode="numeric" default-value="28013"></sf-input>
+      </div>
+    </figure>
+  </div>
+</div>

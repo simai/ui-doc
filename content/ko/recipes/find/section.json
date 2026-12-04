@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "검색 및 선택",
+  "navigation": {
+    "order": 20
+  }
+}

@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Keine Benachrichtigungen" text="Hier erscheinen Bestellungen, Antworten und Erinnerungen."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Keine Benachrichtigungen</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="Keine ungelesenen Benachrichtigungen" text="Alle Benachrichtigungen sind gelesen."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="Alle anzeigen"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Sind alle gelesen, lässt sich die vollständige Liste wieder öffnen.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex"><sf-button-icon icon="notifications" appearance="ghost" scheme="on-surface" badge-count="3" badge-label="3 ungelesen" aria-label="Benachrichtigungen"></sf-button-icon></div>
+      <span class="text-1/2 color-on-surface-variant">Die Glocke zeigt die Zahl der ungelesenen Einträge.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="Laden">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Beim Laden reservieren Platzhalter den Platz für die Zeilen.</span>
+    </div>
+  </div>
+</div>

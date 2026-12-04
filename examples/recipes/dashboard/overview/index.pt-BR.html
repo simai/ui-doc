@@ -1,0 +1,29 @@
+<div id="overview-root" data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="Visão geral">
+      <sf-breadcrumbs slot="path" aria-label="Trilha de navegação" items='[{"label":"Loja Vento Norte"}]'></sf-breadcrumbs>
+    </sf-header-page>
+    <sf-list-attention id="overview-attention" label="Precisa de atenção">
+      <script type="application/json" data-sf-settings>{"items": [
+        {"id": "backup", "status": "error", "title": "Falha no backup", "text": "Hoje, 04:00 · espaço em disco insuficiente", "action": {"label": "Ver backups", "href": "#backups"}},
+        {"id": "cert", "status": "warning", "title": "Certificado expira em 5 dias", "action": {"label": "Renovar", "event": "renew"}}
+      ]}</script>
+    </sf-list-attention>
+    <div class="sf-tile-metric-grid">
+      <sf-tile-metric label="Visitantes" value="12480" previous="11020" format="integer" period-text="em relação à semana passada" href="#visitors"></sf-tile-metric>
+      <sf-tile-metric label="Pedidos" value="214" previous="236" format="integer" period-text="em relação à semana passada" href="#orders"></sf-tile-metric>
+      <sf-tile-metric label="Receita" value="1284000" previous="1190000" format="currency-BRL" period-text="em relação à semana passada" href="#revenue"></sf-tile-metric>
+      <sf-tile-metric label="Disco" value="91" max="100" format="integer" unit="GB" limit-text="91 GB de 100 GB" warning-at="80" error-at="95" hint="Não há espaço suficiente para backups" href="#disk"></sf-tile-metric>
+    </div>
+    <section class="sf-card" aria-labelledby="overview-events">
+      <h2 id="overview-events" class="m-0 text-1 weight-medium">Atividade recente</h2>
+      <sf-list-timeline size="1/2" density="compact" now="2026-11-10T12:00:00+03:00" group="none" label="Atividade recente">
+        <script type="application/json" data-sf-settings>{"items": [
+          {"id": "e1", "time": "2026-11-10T11:42:00+03:00", "title": "Novo pedido 1042", "text": "R$ 3.490,00"},
+          {"id": "e2", "time": "2026-11-10T10:05:00+03:00", "status": "success", "title": "Produto publicado “Viajando caneca”"},
+          {"id": "e3", "time": "2026-11-10T04:00:00+03:00", "status": "error", "title": "Falha no backup"}
+        ]}</script>
+      </sf-list-timeline>
+    </section>
+  </div>
+</div>

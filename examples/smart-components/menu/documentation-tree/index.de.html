@@ -1,0 +1,25 @@
+<div class="max-w-f8">
+  <sf-menu label="Dokumentation" appearance="documentation-tree" items='[
+  {"id":"home","label":"Startseite","href":"#home","icon":"home"},
+  {"id":"catalog","label":"Katalog","icon":"category","open":true,"children":[
+    {"id":"phones","label":"Telefone","href":"#phones","current":true},
+    {"id":"laptops","label":"Notebooks","href":"#laptops","badge":"12"}
+  ]},
+  {"id":"about","label":"Über uns","icon":"info","children":[
+    {"id":"team","label":"Team","href":"#team"},
+    {"id":"jobs","label":"Karriere","href":"#jobs"}
+  ]},
+  {"id":"archive","label":"Archiv","href":"#archive","icon":"inventory_2","disabled":true}
+]'></sf-menu>
+</div>
+<script>
+(() => {
+  // Das Beispiel setzt den aktuellen Eintrag beim Anklicken wie die Seite selbst.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

@@ -15,7 +15,7 @@ description: "Выбрать один или несколько варианто
 пересчитается. Нажмите «Оформить заказ», не выбрав оплату: группа
 покажет ошибку, и фокус встанет в неё.
 
-:::example {id="recipes/choice-cards/overview" label="Доставка и оплата" preview=sandbox log="sf-input-choice-change" log_console=true log_open=false}
+:::example {id="recipes/choice-cards/overview" label="Доставка и оплата" preview=sandbox log="change" log_console=true log_open=false}
 :::
 
 ## Когда брать
@@ -36,7 +36,7 @@ description: "Выбрать один или несколько варианто
 Тариф выбирают плитками: цена внизу, за линией. Шаблон сайта — по
 картинке.
 
-:::example {id="recipes/choice-cards/variants" label="Тариф и шаблон" preview=sandbox log="sf-input-choice-change" log_console=true log_open=false}
+:::example {id="recipes/choice-cards/variants" label="Тариф и шаблон" preview=sandbox log="change" log_console=true log_open=false}
 :::
 
 ### Много вариантов
@@ -44,7 +44,7 @@ description: "Выбрать один или несколько варианто
 Модули при установке Larena: вариантов девять, видны первые шесть и
 «Показать все 9». Отмеченный модуль из скрытых виден всегда.
 
-:::example {id="recipes/choice-cards/variants-2" label="Модули" preview=sandbox log="sf-input-choice-change" log_console=true log_open=false}
+:::example {id="recipes/choice-cards/variants-2" label="Модули" preview=sandbox log="change" log_console=true log_open=false}
 :::
 
 ## Состояния

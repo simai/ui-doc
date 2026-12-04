@@ -1,0 +1,22 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-3 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Importation du catalogue" cancelable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "Lecture du fichier", "state": "done", "duration": 3000}, {"id": "rows", "title": "Importation des produits", "state": "running"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">cancelable — pendant l’exécution</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Importation du catalogue" retryable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "Lecture du fichier", "state": "failed", "duration": 3000, "text": "Fichier endommagé"}, {"id": "rows", "title": "Importation des produits", "state": "skipped"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">retryable — après un échec</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Importation du catalogue" hideable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "Lecture du fichier", "state": "done", "duration": 3000}, {"id": "rows", "title": "Importation des produits", "state": "done", "duration": 41000}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">hideable — une fois terminé</span>
+    </div>
+  </div>
+</div>

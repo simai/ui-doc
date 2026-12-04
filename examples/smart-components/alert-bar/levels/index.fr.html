@@ -1,0 +1,17 @@
+<div class="flex flex-col gap-3">
+  <sf-alert-bar label="Erreur">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "disk", "level": "error", "text": "Disque occupé à 98%: les sites ne pourront bientôt plus enregistrer les fichiers et les bases de données.", "source": "Serveur", "action": {"label": "Libérer de l’espace", "href": "#disk"}}]}
+    </script>
+  </sf-alert-bar>
+  <sf-alert-bar label="Avertissement">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "backup", "level": "warning", "text": "La dernière sauvegarde du site a échoué.", "source": "Boutique en ligne", "action": {"label": "Voir les sauvegardes", "href": "#backups"}, "acknowledge": {"label": "Marquer comme lu"}}]}
+    </script>
+  </sf-alert-bar>
+  <sf-alert-bar label="Information">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "update", "level": "info", "text": "La version 0.3.1 du panneau est disponible.", "source": "Mise à jour", "action": {"label": "Consulter", "href": "#update"}}]}
+    </script>
+  </sf-alert-bar>
+</div>

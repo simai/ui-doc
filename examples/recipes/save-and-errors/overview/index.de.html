@@ -1,0 +1,31 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="answer" size="1/2" aria-label="Simulierte Serverantwort" value="ok"
+    items='[{"value":"ok","label":"Gespeichert"},{"value":"errors","label":"3 Fehler"},{"value":"conflict","label":"Gleichzeitige Änderung"},{"value":"offline","label":"Keine Verbindung"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g6">
+    <div class="flex flex-wrap items-cross-baseline gap-1/2">
+      <h3 class="m-0 text-2 weight-medium">Herbstaktion</h3>
+      <span class="text-1/2 color-on-surface-variant">Meldungen · Entwurf · heute um 14:05 Uhr geändert</span>
+    </div>
+    <div id="summary"></div>
+    <sf-tabs id="record-tabs" aria-label="Datensatzabschnitte" items='[{"id":"main","label":"Allgemein"},{"id":"seo","label":"Suche"},{"id":"access","label":"Zugriff"}]'>
+      <div slot="panel-0" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-title" name="title" label="Titel" required default-value="Herbstaktion"></sf-input>
+        <sf-input id="f-slug" name="slug" label="Seitenadresse" required default-value="herbstaktion" hint="Lateinische Buchstaben, Ziffern und Bindestriche." text-end=".html"></sf-input>
+      </div>
+      <div slot="panel-1" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-seo-title" name="seo-title" label="Titel für die Suche" default-value="Herbstaktion" hint="Höchstens 70 Zeichen."></sf-input>
+        <sf-input id="f-seo-desc" name="seo-desc" label="Beschreibung für die Suche" required hint="Ein oder zwei Sätze mit höchstens 160 Zeichen."></sf-input>
+      </div>
+      <div slot="panel-2" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-group" name="group" label="Sichtbar für" default-value="Alle Besucher"></sf-input>
+      </div>
+    </sf-tabs>
+    <div class="flex flex-col gap-1/2 m-top-2">
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button id="save" text="Speichern"></sf-button>
+        <sf-button id="cancel" appearance="ghost" scheme="on-surface" text="Abbrechen"></sf-button>
+      </div>
+      <p id="dirty" class="m-0 text-1/2 color-on-surface-variant" hidden>Ungespeicherte Änderungen</p>
+    </div>
+  </div>
+</div>

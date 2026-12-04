@@ -1,0 +1,4 @@
+/* La fenêtre de recherche reste dans le conteneur de cet exemple. */
+[data-sf-overlay-container] {
+  min-block-size: 28rem;
+}

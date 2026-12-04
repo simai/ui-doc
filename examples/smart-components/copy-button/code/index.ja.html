@@ -1,0 +1,10 @@
+<div class="flex flex-col gap-2">
+  <div class="flex items-cross-center gap-1">
+    <span class="flex-1 weight-medium">ビルド</span>
+    <sf-button-copy target="#copy-button-build" text="コピー" label="ビルドコマンドをコピー" appearance="outline"></sf-button-copy>
+  </div>
+  <pre class="m-0"><code id="copy-button-build" data-lang="bash" data-lines data-chrome="none">cd my-site
+npm i @simai-studio/ui
+npm run build</code></pre>
+  <p class="m-0 text-1/2 color-on-surface-variant">バッファー中: <span data-buffer>まだ何もありません — 「コピー」をクリックしてください»</span></p>
+</div>

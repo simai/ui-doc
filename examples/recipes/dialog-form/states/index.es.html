@@ -1,0 +1,66 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Nueva página" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="Nombre" required placeholder="Por ejemplo, Bombas de agua para el jardín"></sf-input>
+        <sf-input label="Dirección" hint="Resultado: tienda.example/catalog/dirección"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Crear página"></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Al abrir: foco en el primer campo y botón principal activo</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Propiedades de la sección" show-close="false">
+      <div slot="content" class="flex flex-col gap-1" aria-busy="true">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8" width="100%"></sf-skeleton>
+        <sf-skeleton kind="text" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8" width="100%"></sf-skeleton>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Guardar" disabled></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Carga: se reserva el espacio de los campos y el botón espera</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Nueva página" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-alert status="error" heading="Corrige 2 campos"><div slot="supporting-text"><ul class="m-0 p-inline-start-1"><li>Nombre: introduce el nombre de la página</li><li>Dirección: solo letras latinas, números y guiones</li></ul></div></sf-alert>
+        <sf-input label="Nombre" required invalid error-message="Introduce el nombre de la página"></sf-input>
+        <sf-input label="Dirección" default-value="bombas jardín" invalid error-message="Solo letras latinas, números y guiones"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Crear página"></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">A partir de dos errores: resumen sobre los campos con enlaces</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Nueva página" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="Nombre" default-value="Bombas de agua para el jardín" readonly></sf-input>
+        <sf-input label="Dirección" default-value="bombas-para-el-jardin" readonly></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Crear página" loading></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface" disabled></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Guardado en curso: indicador en el botón y campos de solo lectura</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Nueva página" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-alert status="error" heading="No se ha podido crear la página" supporting-text="El servidor no ha respondido. Los datos siguen en el diálogo. Vuelve a pulsar «Crear página»."></sf-alert>
+        <sf-input label="Nombre" default-value="Bombas de agua para el jardín"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Crear página"></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Error del servidor: el diálogo conserva los datos</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Propiedades del producto" show-close="false" height="22rem">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="Nombre" default-value="Bomba sumergible Aquabur-40"></sf-input>
+        <sf-input label="Referencia" default-value="AQ-40-2026"></sf-input>
+        <sf-input label="Precio" default-value="124,90" text-end="€" inputmode="decimal"></sf-input>
+        <sf-input label="Existencias" default-value="18" text-end="uds."></sf-input>
+        <sf-input label="Peso" default-value="7,4" text-end="kg"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Guardar"></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface"></sf-button><sf-button class="m-inline-start-auto" text="Eliminar producto" appearance="outline" status="danger"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Muchos campos: el contenido se desplaza y la cabecera y el pie quedan fijos</figcaption>
+  </figure>
+</div>

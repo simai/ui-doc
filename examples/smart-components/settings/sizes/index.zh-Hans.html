@@ -1,0 +1,38 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <sf-settings look="rows" size="1/2" label="表格视图">
+        <script type="application/json" data-sf-settings>
+          {"items": [
+            {"type": "group", "text": "表格视图", "items": [
+              {"id": "density", "type": "choice", "text": "密度", "value": "normal", "options": [{"id": "compact", "text": "紧凑"}, {"id": "normal", "text": "标准"}]},
+              {"id": "align", "type": "choice", "text": "对齐", "value": "start", "options": [{"id": "start", "text": "左对齐", "icon": "format_align_left"}, {"id": "center", "text": "居中", "icon": "format_align_center"}, {"id": "end", "text": "右对齐", "icon": "format_align_right"}]},
+              {"id": "wrap", "type": "switch", "text": "自动换行", "value": false},
+              {"id": "stripes", "type": "switch", "text": "隔行底色", "value": true}
+            ]},
+            {"type": "separator"},
+            {"id": "scale", "type": "range", "text": "缩放", "value": 100, "min": 80, "max": 140, "step": 10, "unit": "%"}
+          ]}
+        </script>
+      </sf-settings>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">1/2</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <sf-settings look="rows" size="1" label="表格视图">
+        <script type="application/json" data-sf-settings>
+          {"items": [
+            {"type": "group", "text": "表格视图", "items": [
+              {"id": "density", "type": "choice", "text": "密度", "value": "normal", "options": [{"id": "compact", "text": "紧凑"}, {"id": "normal", "text": "标准"}]},
+              {"id": "align", "type": "choice", "text": "对齐", "value": "start", "options": [{"id": "start", "text": "左对齐", "icon": "format_align_left"}, {"id": "center", "text": "居中", "icon": "format_align_center"}, {"id": "end", "text": "右对齐", "icon": "format_align_right"}]},
+              {"id": "wrap", "type": "switch", "text": "自动换行", "value": false},
+              {"id": "stripes", "type": "switch", "text": "隔行底色", "value": true}
+            ]},
+            {"type": "separator"},
+            {"id": "scale", "type": "range", "text": "缩放", "value": 100, "min": 80, "max": 140, "step": 10, "unit": "%"}
+          ]}
+        </script>
+      </sf-settings>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">1</span>
+    </div>
+  </div>
+</div>

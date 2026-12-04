@@ -1,0 +1,14 @@
+<div class="grid grid-col-1 gap-3">
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="マスクなし" iso2="JP" value="+81 9012345678"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">なし use-mask</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="国マスク" iso2="JP" value="+81 9012345678" use-mask="true"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">use-mask="true"</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="全体のテンプレート" iso2="JP" value="+81 9012345678" use-mask="true" fixed-mask mask-pattern="+00 00-0000-0000"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">fixed-mask mask-pattern="+00 00-0000-0000"</code>
+  </div>
+</div>

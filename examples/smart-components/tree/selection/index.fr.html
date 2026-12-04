@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-2" data-tree-selection-demo>
+  <sf-tree aria-label="Dossier de destination" selection="one">
+    <sf-tree-item label="Boîte de réception" value="inbox" selected></sf-tree-item>
+    <sf-tree-item label="Projets" value="projects" open open-label="Déplier" close-label="Replier">
+      <sf-tree-item label="Site de l’entreprise" value="site"></sf-tree-item>
+      <sf-tree-item label="Application mobile" value="app"></sf-tree-item>
+    </sf-tree-item>
+    <sf-tree-item label="Archives" value="archive"></sf-tree-item>
+  </sf-tree>
+  <p class="m-0" role="status" data-tree-selection-result>Dossier sélectionné : boîte de réception</p>
+</div>

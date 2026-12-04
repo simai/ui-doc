@@ -1,0 +1,4 @@
+/* Corner radius for the pill and segment. The track adds its own padding to this radius. */
+.segmented-soft-corners {
+  --sf-button-group-radius: 0.75rem;
+}

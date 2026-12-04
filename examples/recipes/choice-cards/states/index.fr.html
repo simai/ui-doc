@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/4" aria-busy="true"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton kind="rounded" height="b6" width="100%"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Chargement : les options dépendent de l’adresse ; un squelette réserve la place des lignes</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="Livraison indisponible à cette destination" supporting-text="Choisissez un point relais dans une autre ville ou contactez-nous pour trouver un transporteur."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">Aucune option : expliquez la raison et la prochaine action</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Paiement" layout="list" required invalid error-message="Choisissez un mode de paiement." items='[{"value":"card","label":"Carte en ligne","caption":"Carte Bancaire, Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"Virement instantané","caption":"Avec le QR-code de l’application bancaire","icon":"qr_code_2"}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Erreur : aucun choix dans un groupe obligatoire ; l’erreur remplace l’indication</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Livraison" layout="list" value="courier" items='[{"value":"courier","label":"Par transporteur","caption":"Nous viendrons à un moment pratique, et nous appellerons une heure avant.","price":"3,50 €","term":"2–3 jours"},{"value":"post","label":"La Poste","caption":"Actuellement indisponible pour les pompes de plus de poids. 20 kg","disabled":true}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Option indisponible : atténuez-la et indiquez pourquoi sous le libellé</figcaption>
+  </figure>
+</div>

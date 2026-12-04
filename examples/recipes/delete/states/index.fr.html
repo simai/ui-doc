@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="neutral" icon="delete" title="Filtre  lames de brouillon de la brousse enlevée" action-text="Rétablir" action="undo" closable="false"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">La sienne et la restauration: tout de suite, avec le retour »</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex gap-1/3"><sf-button status="danger" text="Supprimer" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Annuler" disabled></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Suppression : le bouton est occupé</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Impossible de supprimer" supporting-text="Un autre membre a le fichier ouvert. Essayez encore plus tard." action-text="Réessayer" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Défaut: expliquer pourquoi et que faire ensuite</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Le panier est vide." text="Les fichiers supprimés sont conservés ici pour 30 jours."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Après suppression : expliquer l’espace vide</span>
+    </div>
+  </div>
+</div>

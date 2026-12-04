@@ -1,0 +1,4 @@
+/* 입력란 아래 열리는 목록의 공간을 확보합니다. */
+.country-code-open-room {
+  min-block-size: 18rem;
+}

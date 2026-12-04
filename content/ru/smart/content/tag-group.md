@@ -56,7 +56,7 @@ group.addEventListener('sf-tag-close', (event) => event.target.remove());
 Между тегами 4 px по горизонтали и по вертикали. «+N» открывает панель со
 скрытыми тегами; их крестики и флажки работают так же, как в строке.
 
-:::example {id="smart-components/tag-group/layout" label="Одна строка и перенос" preview=inline}
+:::example {id="smart-components/tag-group/layout" label="Одна строка и перенос"}
 :::
 
 ### Выбор фильтров

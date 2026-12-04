@@ -1,0 +1,35 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload size="1/2" link-text="Choisissez des fichiers" text="ou déposez-les ici" formats="PDF ou JPG, jusqu’à 20 Mo"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Vide : affiche la zone de dépôt et les formats acceptés</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload id="state-unknown" size="1/2" link-text="Choisissez des fichiers"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Progression inconnue : animez la barre sans afficher de pourcentage</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload id="state-error" size="1/2" link-text="Choisissez des fichiers"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Erreur : indiquez la cause sur sa propre ligne et proposez « Réessayer »</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run id="state-many" look="notice" label="Télécharger une photo" unit="Fichiers" cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Nombreux fichiers : regroupez le lot dans un panneau d’angle — « N Sortie de M », temps restant et annulation</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run id="state-partial" look="notice" label="Télécharger une photo" unit="Fichiers" retryable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Échec partiel : conservez le bilan jusqu’à sa fermeture et proposez « Réessayer »</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2">
+        <sf-progress-ring size="1/3" value="64" label="Contrat de livraison-2026.pdf" value-text="64 %"></sf-progress-ring>
+        <span class="min-w-0">Contrat de livraison-2026.pdf <span class="color-on-surface-variant">· 1,4 Sortie de 2,2 Mo</span></span>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Pièce jointe dans une conversation : placez l’anneau de progression près du nom du fichier</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload size="1/2" disabled link-text="Choisissez des fichiers" supporting-text="Seuls les éditeurs de section peuvent ajouter des fichiers."></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Pas de permission : désactivez la zone de dépôt et expliquez pourquoi</span>
+    </div>
+  </div>
+</div>

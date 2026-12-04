@@ -1,0 +1,4 @@
+/* Le panneau s’ouvre à l’intérieur du bloc data-sf-overlay-container. Prévoyez suffisamment de hauteur pour tous les groupes, y compris les champs de prix, au-dessus des actions fixes. */
+#filters-root {
+  min-block-size: var(--sf-h2);
+}

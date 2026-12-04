@@ -1,0 +1,23 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="workspace-list" text="القائمة" appearance="outline"></sf-button>
+    <sf-button id="workspace-main" text="المحادثة" appearance="outline"></sf-button>
+    <sf-button id="workspace-panel" text="اللوحة" appearance="outline"></sf-button>
+  </div>
+  <div class="page-workspace-frame">
+    <div class="sf-workspace" id="workspace-script" data-sf-workspace-view="main">
+      <section class="sf-workspace-list p-2" aria-label="Conversations">
+        <p><a href="#" aria-current="true">إصدار التوثيق</a></p>
+        <p><a href="#">الإجازات وتعديل المواعيد</a></p>
+      </section>
+      <section class="sf-workspace-main p-2" aria-label="Conversation">
+        <button class="sf-workspace-back" type="button">العودة إلى المحادثات</button>
+        <p>هذه المحادثة مفتوحة. تغيّر الأزرار أعلى مساحة العمل العرض واللوحة عن طريق الشيفرة. عند تقليل العرض تظهر شاشة واحدة فقط.</p>
+      </section>
+      <aside class="sf-workspace-panel p-2" aria-label="Sources">
+        <p>اللوحة: المصدر أو المشاركون.</p>
+      </aside>
+    </div>
+  </div>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="workspace-state" role="status"></p>
+</div>

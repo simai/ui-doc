@@ -1,0 +1,17 @@
+<form id="textarea-support" class="flex flex-col gap-3 max-w-h0" novalidate>
+  <p class="m-0 weight-medium">Contacto con soporte</p>
+  <sf-input name="subject" label="Tema" placeholder="Por ejemplo, no llega el correo de acceso" required></sf-input>
+  <sf-input-textarea
+    name="details"
+    label="¿Qué pasó?"
+    placeholder="¿Qué estabas haciendo, qué esperabas ver y qué ocurrió?"
+    hint="De 20 hasta 1000 caracteres"
+    minlength="20"
+    maxlength="1000"
+    rows="4"
+    required>
+  </sf-input-textarea>
+  <div class="flex gap-2">
+    <sf-button text="Enviar" data-example-send></sf-button>
+  </div>
+</form>

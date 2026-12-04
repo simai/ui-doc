@@ -1,0 +1,4 @@
+/* 为字段下方的展开列表预留空间。 */
+.country-code-open-room {
+  min-block-size: 18rem;
+}

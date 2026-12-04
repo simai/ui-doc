@@ -1,0 +1,37 @@
+{
+  "schema": "simai.composition.document",
+  "schema_version": 1,
+  "id": "catalog-page",
+  "profile": "ui-layout",
+  "locale": "de",
+  "root": {
+    "id": "page",
+    "type": "layout.page",
+    "slots": {
+      "default": [
+        {
+          "id": "catalog",
+          "type": "layout.section",
+          "presentation": {"preset": "surface", "modifiers": ["contained"]},
+          "bindings": [{"owner": "project/catalog", "ref": "products", "target": "items", "revision": "42"}],
+          "slots": {
+            "default": [
+              {"id": "title", "type": "content.heading", "data": {"level": 1, "content": [{"type": "text", "value": "Produktkatalog"}]}},
+              {"id": "lead", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "Das Framework rendert das Layout. Das Projekt lädt die Produkte und prüft die Berechtigungen."}]}},
+              {
+                "id": "columns",
+                "type": "layout.columns",
+                "props": {"columns": 2},
+                "presentation": {"modifiers": ["responsive"]},
+                "slots": {"columns": [
+                  {"id": "filters", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "Filter"}]}},
+                  {"id": "products", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "Produktkarten"}]}}
+                ]}
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

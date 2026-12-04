@@ -1,0 +1,10 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-3 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>推荐</b>：在一个字段内选择起止日期</span></figcaption>
+    <div class="flex-1 p-2"><sf-input-date range label="日期范围" start-value="2026-11-08" end-value="2026-11-14" locale="zh-CN"></sf-input-date></div>
+  </figure>
+  <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>反例</b>：报表使用两个字段容易误将结束日期设在开始日期之前</span></figcaption>
+    <div class="flex-1 grid grid-col-2 gap-1 p-2"><sf-input-date label="开始日期" value="2026-11-14" locale="zh-CN"></sf-input-date><sf-input-date label="结束日期" value="2026-11-08" locale="zh-CN"></sf-input-date></div>
+  </figure>
+</div>

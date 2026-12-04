@@ -1,0 +1,23 @@
+<sf-wizard id="wizard-site" heading="新しいサイト">
+  <sf-wizard-step name="name" label="名前" type="form"
+    description="サイトはパネルおよびページのヘッダーでこの名前で表示されます。">
+    <form>
+      <sf-input name="title" label="サイト名" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="template" label="テンプレート" type="info">
+    <p class="m-0">「オンラインショップ」テンプレートでは、カタログ、カート、決済が設定済みです。</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="check" label="確認" type="review"
+    description="結果を確認し、適用してください。">
+    <ul class="sf-wizard-plan">
+      <li><span><b>名前</b> — 最初のステップから</span>
+        <sf-button appearance="ghost" size="1/2" text="変更する" data-wizard-step="name"></sf-button></li>
+      <li><span><b>テンプレート</b> — «ショップ»</span>
+        <sf-button appearance="ghost" size="1/2" text="変更する" data-wizard-step="template"></sf-button></li>
+    </ul>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="完了" type="result">
+    <p class="m-0">サイトが作成されました。</p>
+  </sf-wizard-step>
+</sf-wizard>

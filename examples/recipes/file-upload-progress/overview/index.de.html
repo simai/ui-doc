@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="upload-state" size="1/2" aria-label="Uploadzustand" value="run"
+    items='[{"value":"empty","label":"Leer"},{"value":"run","label":"Läuft"},{"value":"error","label":"Fehler"},{"value":"many","label":"48 Fotos"},{"value":"done","label":"Fertig"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g8">
+    <h3 class="m-0 text-1 weight-medium">Dokumente zum Beitrag „Herbstangebote“</h3>
+    <sf-file-upload id="upload" multiple max-size="20971520" link-text="Dateien auswählen" text="oder hierher ziehen"
+      formats="PDF, DOCX, XLSX, JPG oder PNG, bis 20 MB" accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png"></sf-file-upload>
+  </div>
+  <div id="corner" class="upload-corner" hidden>
+    <sf-progress-run id="batch" look="notice" label="Fotos werden in „Galerie / Herbst 2026“ hochgeladen" unit="Dateien" cancelable minimizable></sf-progress-run>
+  </div>
+</div>

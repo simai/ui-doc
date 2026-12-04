@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented lang="ja" id="upload-state" size="1/2" aria-label="何が起こるか" value="run"
+    items='[{"value":"empty","label":"空の状態"},{"value":"run","label":"来る"},{"value":"error","label":"エラー"},{"value":"many","label":"48 写真"},{"value":"done","label":"完了"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g8">
+    <h3 class="m-0 text-1 weight-medium">ニュース > 秋の売り上げ」</h3>
+    <sf-file-upload lang="ja" id="upload" multiple max-size="20971520" link-text="ファイルを選択してください" text="または、ここにドラッグしておきましょう"
+      formats="PDF, DOCX, XLSX, JPG または PNG, まで 20 MB" accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png"></sf-file-upload>
+  </div>
+  <div id="corner" class="upload-corner" hidden>
+    <sf-progress-run lang="ja" id="batch" look="notice" label="写真を「ギャラリー」にアップロード / 秋 2026」" unit="ファイル" cancelable minimizable></sf-progress-run>
+  </div>
+</div>

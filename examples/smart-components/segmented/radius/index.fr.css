@@ -1,0 +1,4 @@
+/* Rayon du fond et du segment. La piste y ajoute sa propre marge intérieure. */
+.segmented-soft-corners {
+  --sf-button-group-radius: 0.75rem;
+}

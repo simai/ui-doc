@@ -1,0 +1,25 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="4" width="12rem"></sf-skeleton>
+      <sf-list-timeline loading label="기록"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">다운로드 : 단계 및 역사의 위치에있는 골격</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading="주문을 충전할 수 없었다." text="연락처를 확인하고 반복하십시오.."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">오류 충전</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-empty" label="기록" empty-text="아무 일도 일어나지 않을 때까지"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">빈 : 아직 역사가 없습니다.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-many" now="2026-11-14T15:00:00+03:00" collapse="3" has-more label="기록"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">항목이 많으면 연속된 수정 기록은 접고 나머지는 요청할 때 표시합니다</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="주문은 다른 번호로 발송됩니다." text="주문할 때 사용한 전화번호로 로그인하세요."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">접근이 없음</span>
+    </div>
+  </div>
+</div>

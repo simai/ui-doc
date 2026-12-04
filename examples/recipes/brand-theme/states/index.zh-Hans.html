@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="品牌色" value="" swatches="#0b57d0|SIMAI 蓝, #e8a33d|标志色, #1a7f37|绿色" target="#sample-empty" clearable></sf-input-color>
+    <div class="sample" id="sample-empty"><div class="sample-head"><b>清泉</b></div><div class="sample-cover">家用与庭院水泵</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">未选择颜色：使用 SIMAI 默认色</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="品牌色" value="#f2c94c" swatches="#0b57d0|SIMAI 蓝, #e8a33d|标志色, #1a7f37|绿色" target="#sample-light" clearable></sf-input-color>
+    <div class="sample" id="sample-light"><div class="sample-head"><b>清泉</b></div><div class="sample-cover">家用与庭院水泵</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">浅色：页头使用深色文字，字段下方说明选色注意事项</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="品牌色" value="#1a7f37" target="#sample-dark" clearable></sf-input-color>
+    <div class="sample theme-dark bg-surface-page color-on-surface" id="sample-dark"><div class="sample-head"><b>清泉</b></div><div class="sample-cover">家用与庭院水泵</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">深色主题：品牌色不变，预览切换到深色</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/2" aria-busy="true"><sf-skeleton size="1/2" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8"></sf-skeleton><sf-skeleton kind="rounded" height="b4"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">加载中：字段和预览保留原有空间</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="error" heading="外观未保存" supporting-text="服务器未响应。网站仍使用原来的颜色，请再次点击“保存”。"></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">保存失败：保留所选值，网站外观不变</figcaption>
+  </figure>
+</div>

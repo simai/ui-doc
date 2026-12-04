@@ -1,0 +1,28 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Aucune nouvelle notification" text="L’activité du site et du serveur apparaîtra ici."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Vide : omettre les avis lorsqu’il n’y a rien à signaler; afficher un état vide dans le centre de notification</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="Enregistrer"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Enregistrement en cours : indiquez l’attente sur le bouton, sans notification « Enregistrement…»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Impossible de charger les commandes" supporting-text="Le serveur n’a pas répondu. Cette page montre les données à partir de 14:20." action-text="Réessayer" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Erreur de page : notification avec « Réessayer »</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="La lettre n’a pas été envoyée." supporting-text="Adresse ivanova@ ne ressemble pas à une adresse électronique." action-text="Corriger" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Action échouée : le message reste jusqu’à ce que la décision soit rejetée</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="La sauvegarde a été effectuée." action-text="Annuler" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Succès : le message se termine après 5 secondes</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button id="many" appearance="outline" scheme="on-surface" text="Cinq réponses consécutives"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Réponses multiples : afficher quatre messages et compter les répétitions au lieu de les dupliquer</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,27 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card" aria-busy="true" aria-label="Chargement des détails">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton>
+        <sf-skeleton kind="text" count="4"></sf-skeleton>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Chargement : le squelette occupe la place de la rubrique</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description empty-text="Non spécifié.">
+        <script type="application/json" data-sf-settings>{"items": [{"label": "Adresse", "value": "vent-du-nord.example"}, {"label": "Responsable", "value": ""}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">Valeur vide : préférez « Non renseigné » à un tiret</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description>
+        <script type="application/json" data-sf-settings>{"items": [{"label": "Certificat", "value": "Expiré 2 novembre", "status": "error", "hint": "Le site s’ouvre avec un avertissement"}, {"label": "Sauvegarde", "value": "Non créé aujourd’hui", "status": "warning"}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">Question : indiquez l’état et une explication dans la ligne</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="Vous n’avez pas accès à ce site" text="Demandez au propriétaire du site de vous ajouter à l’équipe."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Accès refusé : expliquer la prochaine étape</span>
+    </div>
+  </div>
+</div>

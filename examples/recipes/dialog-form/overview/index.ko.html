@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-1">
+  <div class="flex flex-wrap items-cross-center gap-1">
+    <sf-button id="page-open" icon-start="add" text="새 페이지"></sf-button>
+    <sf-switch id="page-fail" label="서버 오류 시뮬레이션"></sf-switch>
+  </div>
+  <p id="page-result" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+</div>
+<sf-modal id="page-dialog" heading="새 페이지" initial-focus="first" close-on-overlay="false">
+  <form slot="content" id="page-form" class="flex flex-col gap-1" novalidate>
+    <div id="page-summary" tabindex="-1" hidden>
+      <sf-alert id="page-summary-alert" status="error" heading="수정할 항목: 2개 필드">
+        <div slot="supporting-text">
+          <ul class="m-0 p-inline-start-1">
+            <li><a href="#page-title">이름 — 페이지 이름을 입력하세요</a></li>
+            <li><a href="#page-slug">주소 — 영문자, 숫자, 하이픈만 입력하세요</a></li>
+          </ul>
+        </div>
+      </sf-alert>
+    </div>
+    <sf-alert id="page-error" status="error" heading="페이지를 만들지 못했습니다" supporting-text="서버가 응답하지 않습니다. 입력한 내용은 그대로 있습니다. ‘페이지 만들기’를 다시 누르세요." hidden></sf-alert>
+    <sf-input id="page-title" name="title" label="이름" required placeholder="예: 전원주택용 펌프"></sf-input>
+    <sf-input id="page-slug" name="slug" label="주소" hint="미리보기: shop.example.ru/catalog/주소" placeholder="nasosy-dlya-dachi"></sf-input>
+    <sf-dropdown name="parent" label="섹션" search="false" options='[{"label":"카탈로그","value":"catalog","selected":true},{"label":"카탈로그 › 펌프","value":"pumps"},{"label":"카탈로그 › 필터","value":"filters"},{"label":"회사 소개","value":"about"}]'></sf-dropdown>
+    <sf-checkbox name="menu" value="1" label="사이트 메뉴에 표시"></sf-checkbox>
+  </form>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button id="page-save" text="페이지 만들기" native-type="submit" form="page-form"></sf-button>
+    <sf-button id="page-cancel" text="취소" appearance="ghost" scheme="on-surface"></sf-button>
+  </div>
+</sf-modal>
+<sf-modal id="page-question" heading="저장하지 않고 닫기?" size="question" initial-focus="safe">
+  <p slot="content" class="m-0">새 페이지의 이름과 주소가 사라집니다.</p>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button id="page-drop" text="저장하지 않기" status="danger"></sf-button>
+    <sf-button id="page-keep" text="편집 계속" appearance="ghost" scheme="on-surface" data-sf-safe></sf-button>
+  </div>
+</sf-modal>

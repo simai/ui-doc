@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="upload-state" size="1/2" aria-label="Cosa sta succedendo" value="run"
+    items='[{"value":"empty","label":"Vuoto"},{"value":"run","label":"In corso"},{"value":"error","label":"Errore"},{"value":"many","label":"48 foto"},{"value":"done","label":"Fatto"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g8">
+    <h3 class="m-0 text-1 weight-medium">Documenti per «Vendita a terra»</h3>
+    <sf-file-upload id="upload" multiple max-size="20971520" link-text="Scegli file" text="o lasciarli qui"
+      formats="PDF, DOCX, XLSX, JPG o PNG, fino a 20 MB" accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png"></sf-file-upload>
+  </div>
+  <div id="corner" class="upload-corner" hidden>
+    <sf-progress-run id="batch" look="notice" label="Caricare le foto su «Gallery / Fall 2026»" unit="file" cancelable minimizable></sf-progress-run>
+  </div>
+</div>

@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-3">
+  <sf-header-site id="shop-header" size="1/2" collapse="always">
+    <a slot="brand" href="#home"><span class="weight-medium">Stoviglie di quartiere</span></a>
+    <sf-menu orientation="horizontal" appearance="navigation" label="Sezioni" items='[{"id":"catalog","label":"Catalogo","href":"#catalog","current":true},{"id":"delivery","label":"Consegna","href":"#delivery"},{"id":"contacts","label":"Contatti","href":"#contacts"}]'></sf-menu>
+    <sf-button-icon slot="tools" appearance="ghost" scheme="on-surface" icon="shopping_cart" aria-label="Carrello"></sf-button-icon>
+  </sf-header-site>
+  <div class="flex items-cross-center gap-2">
+    <sf-button appearance="outline" size="1/2" icon-start="menu" text="Catalogo e consegna" data-header-site="toggle" aria-controls="shop-header"></sf-button>
+    <span class="text-1/2 color-on-surface-variant">Il pulsante della pagina apre il pannello dell’intestazione</span>
+  </div>
+</div>

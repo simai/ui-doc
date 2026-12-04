@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="flex flex-wrap content-main-center gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" aria-label="فترة، سنة معوق" value="w" items='[{"value":"d","label":"يوم"},{"value":"w","label":"الأسبوع"},{"value":"y","label":"السنة","disabled":true}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">خيار واحد</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" disabled aria-label="فترة, مجموعة المعوقين" value="w" items='[{"value":"d","label":"يوم"},{"value":"w","label":"الأسبوع"},{"value":"m","label":"الشهر"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">المجموعة بأكملها</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" aria-label="فترة الأسبوع ، تحميل الأسبوع" value="d" items="d::يوم|w::الأسبوع::loading|m::الشهر"></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">تحميل</span>
+    </div>
+  </div>
+</div>

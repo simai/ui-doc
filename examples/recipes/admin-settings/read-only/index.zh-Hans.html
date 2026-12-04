@@ -1,0 +1,15 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "rights", "level": "info", "text": "只读：只有网站管理员可以修改网站设置。", "source": "权限", "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-form label="邮箱" labels="start" readonly readonly-reason="只有网站管理员可以修改网站设置。">
+    <script type="application/json" data-sf-settings>
+      {"fields": [
+         {"key": "from", "label": "发件人地址", "propertyType": "email", "width": "medium"},
+         {"key": "signature", "label": "邮件签名", "propertyType": "text"}],
+       "value": {"from": "noreply@shop.example.com", "signature": "SIMAI 团队"}}
+    </script>
+  </sf-form>
+</div>

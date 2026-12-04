@@ -1,0 +1,4 @@
+/* La liste se déploie sous le bouton icône. Le cadre de l’exemple lui réserve la place nécessaire. */
+.sf-dropdown-example-stage {
+  min-block-size: 26rem;
+}

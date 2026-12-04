@@ -1,0 +1,25 @@
+<div class="max-w-f8">
+  <sf-menu label="カビネット" appearance="navigation">
+    <ul>
+      <li><a href="#orders">注文</a></li>
+      <li><a href="#profile">プロフィール</a>
+        <ul>
+          <li><a href="#contacts" aria-current="page">連絡先</a></li>
+          <li><a href="#security">セキュリティ</a></li>
+        </ul>
+      </li>
+      <li><a href="#help">サポート</a></li>
+    </ul>
+  </sf-menu>
+</div>
+<script>
+(() => {
+  // 例はサイトの動作を彷彿させます。プレスが現在のページを移動させます。
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

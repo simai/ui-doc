@@ -1,0 +1,4 @@
+/* Prévoyez de la place sous la liste pour la notification affichée dans un coin de ce cadre. */
+#own-root {
+  min-block-size: var(--sf-f8);
+}

@@ -1,0 +1,4 @@
+/* Le composant ouvre la liste sous le champ. Cet espace lui est réservé. */
+.country-code-open-room {
+  min-block-size: 18rem;
+}

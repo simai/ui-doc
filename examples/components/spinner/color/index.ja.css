@@ -1,0 +1,4 @@
+/* スピナー本体または祖先要素の公開変数で色を変更します。 */
+.spinner-error-ink {
+  --sf-loader--color: var(--sf-error);
+}

@@ -219,6 +219,7 @@
   };
 
   var LABEL = {
+    display: 'режим отображения',
     flexDirection: 'направление',
     flexWrap: 'перенос',
     alignItems: 'выравнивание поперёк',

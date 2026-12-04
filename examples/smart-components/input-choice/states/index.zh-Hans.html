@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-input-choice layout="list" label="配送" name="delivery-invalid" required invalid error-message="请选择配送方式。">
+      <script type="application/json" data-sf-settings>{"items": [{"value": "courier", "label": "快递配送", "caption": "可在所选时段送达", "price": "35 元", "term": "2–3 天"}, {"value": "pickup", "label": "自提点", "caption": "全国超过 2,000 个网点", "price": "15 元", "term": "1–2 天", "badge": "优惠"}, {"value": "post", "label": "邮寄", "caption": "送达任一网点", "price": "25 元", "term": "5–7 天"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">invalid</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-input-choice label="套餐" name="plan-disabled" value="start" disabled>
+      <script type="application/json" data-sf-settings>{"items": [{"value": "start", "label": "入门版", "caption": "企业展示网站及一个编辑账号", "price": "0 元", "term": "每月"}, {"value": "business", "label": "商业版", "caption": "商品目录、订单和五个编辑账号", "price": "190 元", "term": "每月", "badge": "热门选择"}, {"value": "pro", "label": "专业版", "caption": "多个站点及 API 访问权限", "price": "490 元", "term": "每月"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">disabled</span>
+  </div>
+</div>

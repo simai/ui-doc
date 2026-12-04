@@ -1,0 +1,39 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="패널 업데이트" hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "backup", "title": "백업", "state": "done", "duration": 42000},
+            {"id": "update", "title": "패널 업데이트", "state": "done", "duration": 3723000},
+            {"id": "check", "title": "검사", "state": "skipped"}
+          ], "result-text": "패널을 업데이트했습니다"}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">완료</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="‘우리 동네 그릇가게’ 사이트 만들기" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "dns", "title": "사이트 주소", "state": "done", "duration": 1200},
+            {"id": "files", "title": "사이트 파일", "state": "failed", "duration": 64000, "text": "디스크 공간이 부족합니다"},
+            {"id": "db", "title": "데이터베이스", "state": "skipped"}
+          ], "result-text": "디스크 공간이 부족합니다. 공간을 확보하세요: 2 GB. 확보한 뒤 다시 시도하세요."}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">실패</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="카탈로그 가져오기" run-state="cancelled" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "read", "title": "파일 읽기", "state": "done", "duration": 3000},
+            {"id": "rows", "title": "상품 업로드", "state": "waiting"}
+          ]}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">run-state="cancelled"</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-2 items-cross-start">
+  <sf-popover id="popover-focus-field" label="搜索任务" placement="bottom-start">
+    <sf-button slot="trigger" appearance="outline" scheme="on-surface" icon-start="search" text="查找任务"></sf-button>
+    <div slot="content" class="flex flex-col gap-1 p-2">
+      <label class="sf-input sf-input--size-1 sf-input--bordered flex flex-col"><span class="sf-input-label flex"><span class="sf-input-text">输入任务标题中的词</span></span><span class="sf-input-field items-cross-center transition flex"><input type="search" name="query"></span></label>
+    </div>
+  </sf-popover>
+  <ul class="flex flex-col gap-1/2 m-0 p-inline-start-3" id="popover-focus-list">
+    <li>准备供应商合同</li>
+    <li>审批首页设计稿</li>
+    <li>迁移订单归档</li>
+    <li>更新价目表</li>
+  </ul>
+</div>

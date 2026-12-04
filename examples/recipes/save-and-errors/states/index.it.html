@@ -1,0 +1,36 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Apertura del record: i segnaposto occupano i campi</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="Salva"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Annulla"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Salvataggio: il pulsante occupato impedisce una seconda presentazione</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="URL della pagina" invalid error-message="Utilizzare le lettere A–Z, numeri e trattini." default-value="caduta vendita"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">Un errore: focalizzare il campo direttamente senza mostrare un riepilogo</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Non salvato: 12 errori" supporting-text="Controllare le schede Generale, Ricerca e Accesso per gli errori." action-text="Vai al primo errore" action="first"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Errori multipli: mostra un riepilogo e un link al primo</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Anna Conti ha modificato questo record alle 14:32" supporting-text="Le modifiche sono ancora nella forma e non sono state salvate." action-text="Visualizza la sua versione" action="theirs" secondary-action-text="Salva la mia versione" secondary-action="mine"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Modifica in conflitto: offrire due azioni</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="Non salvato: nessuna connessione" supporting-text="Le modifiche sono ancora nel modulo." action-text="Riprova" action="retry" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Offline: il toast rimane fino a quando non viene licenziato e il modulo mantiene le modifiche</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Solo un editor di sezione può modificare questo record" supporting-text="Puoi leggere i campi ma non puoi cambiarli."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Accesso in sola lettura: mostra un campo di avviso e di sola lettura</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="Salvato" action-text="Annulla" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Salvato: il messaggio si chiude dopo 5 secondi</span>
+    </div>
+  </div>
+</div>

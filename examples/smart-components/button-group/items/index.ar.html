@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="flex flex-wrap content-main-center gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="الفترة المشمولة بالتقرير" value="week" items="day::يوم|week::الأسبوع|month::الشهر"></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">الاختزال</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="عرض" value="list" items='[{"value":"list","label":"قائمة","icon":"list"},{"value":"grid","label":"البلاط","icon":"grid_view"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">صفيف JSON</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="اللغة" value="ru" items='[{"value":"ru","label":"الروسية"},{"value":"de","label":"Deutsch","lang":"de"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">lang</span>
+    </div>
+  </div>
+</div>

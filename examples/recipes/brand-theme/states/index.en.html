@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Brand color" value="" swatches="#0b57d0|Blue SIMAI, #e8a33d|Logo, #1a7f37|Green" target="#sample-empty" clearable></sf-input-color>
+    <div class="sample" id="sample-empty"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Home and garden pumps</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">No color selected. Using SIMAI</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Brand color" value="#f2c94c" swatches="#0b57d0|Blue SIMAI, #e8a33d|Logo, #1a7f37|Green" target="#sample-light" clearable></sf-input-color>
+    <div class="sample" id="sample-light"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Home and garden pumps</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Light color: the header uses dark text and the note below the field explains the color choice</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Brand color" value="#1a7f37" target="#sample-dark" clearable></sf-input-color>
+    <div class="sample theme-dark bg-surface-page color-on-surface" id="sample-dark"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Home and garden pumps</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Dark site theme: the preview shows the same color in dark mode</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/2" aria-busy="true"><sf-skeleton size="1/2" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8"></sf-skeleton><sf-skeleton kind="rounded" height="b4"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Loading: the field and preview keep their space</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="error" heading="Appearance changes weren’t saved" supporting-text="The server didn’t respond. Your site is still using its previous colors. Select Save to try again."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">Save error: the selection is preserved and the live site is unchanged</figcaption>
+  </figure>
+</div>

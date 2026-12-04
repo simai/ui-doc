@@ -1,0 +1,8 @@
+<form id="choice-form" class="flex flex-col gap-4">
+  <sf-input-choice layout="list" label="Entrega" name="delivery" required items='[{"value": "courier", "label": "Por entregador", "caption": "Entregamos no período de sua preferência", "price": "R$ 350", "term": "2 a 3 dias"}, {"value": "pickup", "label": "Ponto de retirada", "caption": "Mais de 2.000 pontos em todo o país", "price": "R$ 150", "term": "1 a 2 dias"}]'></sf-input-choice>
+  <sf-input-choice label="Onde salvar os backups" name="targets" multiple value="local" items='[{"value": "local", "label": "Neste servidor", "caption": "Rápido, mas o backup se perde se o servidor for perdido"}, {"value": "s3", "label": "Armazenamento S3", "caption": "Separado do servidor"}]'></sf-input-choice>
+  <div class="flex gap-2">
+    <sf-button native-type="submit" text="Enviar"></sf-button>
+    <sf-button native-type="reset" appearance="outline" scheme="on-surface" text="Redefinir"></sf-button>
+  </div>
+</form>

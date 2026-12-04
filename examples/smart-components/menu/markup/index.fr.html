@@ -1,0 +1,25 @@
+<div class="max-w-f8">
+  <sf-menu label="Mon espace" appearance="navigation">
+    <ul>
+      <li><a href="#orders">Commandes</a></li>
+      <li><a href="#profile">Profil</a>
+        <ul>
+          <li><a href="#contacts" aria-current="page">Contacts</a></li>
+          <li><a href="#security">Sécurité</a></li>
+        </ul>
+      </li>
+      <li><a href="#help">Aide</a></li>
+    </ul>
+  </sf-menu>
+</div>
+<script>
+(() => {
+  // Comme sur le site, un clic change la page active.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

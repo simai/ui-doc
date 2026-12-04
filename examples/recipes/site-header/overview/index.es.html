@@ -1,0 +1,16 @@
+<sf-switch id="search-fail" label="Búsqueda no disponible"></sf-switch>
+<div class="m-top-1 radius-surface border border-outline-variant overflow-hidden">
+  <sf-header-site menu-placement="inline-end">
+    <a slot="brand" class="brand" href="#home"><span class="sf-icon" aria-hidden="true">water_pump</span>Aquabur</a>
+    <sf-menu id="shop-menu" label="Secciones de la tienda" orientation="horizontal" appearance="navigation" collapse="none" current="catalog"></sf-menu>
+    <span slot="tools" class="flex items-cross-center gap-1/3">
+      <sf-button-icon id="search-open" icon="search" appearance="ghost" scheme="on-surface" aria-label="Buscar"></sf-button-icon>
+      <span class="hidden sm:inline-flex"><sf-language languages="es en" mode="menu" label="Idioma del sitio" apply="none"></sf-language></span>
+      <sf-button-icon theme-cycle appearance="ghost" scheme="on-surface"></sf-button-icon>
+      <sf-button-icon icon="shopping_cart" appearance="ghost" scheme="on-surface" aria-label="Carrito" badge-count="2" badge-label="productos en el carrito"></sf-button-icon>
+    </span>
+    <div slot="actions" class="sm:hidden"><sf-language languages="es en" mode="menu" label="Idioma del sitio" apply="none"></sf-language></div>
+  </sf-header-site>
+  <p class="m-0 p-2 text-1/2 color-on-surface-variant">Catálogo · 1 240 productos</p>
+</div>
+<sf-search id="shop-search" label="Buscar en la tienda" placeholder="Buscar una bomba, un filtro o un artículo"></sf-search>

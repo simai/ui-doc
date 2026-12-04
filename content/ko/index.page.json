@@ -1,0 +1,19 @@
+{
+  "schema": "docara.page.v1",
+  "title": "SIMAI Framework",
+  "description": "SIMAI Framework의 유틸리티와 컴포넌트, 스마트 컴포넌트를 CDN에서 불러오세요. npm이나 번들러 없이 CSS 파일 하나와 스크립트 하나로 시작할 수 있습니다.",
+  "preset": "landing",
+  "layout": {
+    "container": {
+      "max": 7
+    }
+  },
+  "navigation": {
+    "hidden": true,
+    "order": 0
+  },
+  "search": {
+    "enabled": true,
+    "indexed": true
+  }
+}

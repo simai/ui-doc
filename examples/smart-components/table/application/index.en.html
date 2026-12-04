@@ -1,0 +1,15 @@
+<div class="flex flex-col gap-2" data-application-demo>
+  <div class="sf-button-group" role="group" aria-label="Application response" data-scenarios>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2 active" data-scenario="normal" aria-pressed="true"><span class="sf-button-text-container">Data</span></button>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="refused" aria-pressed="false"><span class="sf-button-text-container">Access denied</span></button>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="unavailable" aria-pressed="false"><span class="sf-button-text-container">Server error</span></button>
+  </div>
+  <sf-view
+    id="projects-application-view"
+    aria-label="Projects"
+    preferences-key="docs.application-projects">
+    <sf-view-table slot="content" aria-label="Projects" layout="auto" search-placeholder="Find a project"></sf-view-table>
+    <sf-pagination slot="pagination" page-sizes="5,10,25" top="false"></sf-pagination>
+  </sf-view>
+  <p class="m-0 color-on-surface-variant" role="status" data-application-log></p>
+</div>

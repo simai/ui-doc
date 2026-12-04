@@ -1,0 +1,118 @@
+<div class="flex flex-col gap-4 query-container">
+  <div class="p-1 bg-surface-container border-bottom-1 border-outline-variant">
+    <sf-display-settings label="Versión para personas con baja visión"></sf-display-settings>
+  </div>
+
+  <sf-header-site>
+    <a slot="brand" href="#library-top"><span class="weight-medium">Biblioteca en Sadovaya</span></a>
+    <nav aria-label="Secciones del sitio">
+      <a href="#library-news">Noticias</a>
+      <a href="#library-events">Eventos</a>
+      <a href="#library-hours">Horarios de atención</a>
+      <a href="#library-form">Registro</a>
+    </nav>
+  </sf-header-site>
+
+  <sf-breadcrumbs id="library-top" aria-label="Ruta de la página" items='[{"label":"Inicio","href":"#library-top"},{"label":"Lectores","href":"#library-news"},{"label":"Programa de primavera"}]'></sf-breadcrumbs>
+
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-center">
+    <div class="flex flex-col gap-2 min-w-0">
+      <h2 class="text-5 m-0">Programa de primavera de la biblioteca</h2>
+      <p class="text-2 m-0 color-on-surface-variant">Lecturas, clubes y talleres para adultos y niños. Entrada libre, para talleres: por registro.</p>
+      <div class="flex flex-wrap gap-1 items-center">
+        <sf-button appearance="default" scheme="primary" text="Registrarse" icon-start="edit_calendar"></sf-button>
+        <sf-button appearance="outline" text="Todos los eventos"></sf-button>
+        <sf-button appearance="ghost" text="Descargar el cartel" icon-start="download"></sf-button>
+        <sf-button-icon icon="share" aria-label="Compartir"></sf-button-icon>
+        <sf-button appearance="default" scheme="primary" text="Sin lugares disponibles" disabled></sf-button>
+      </div>
+    </div>
+    <img class="w-full h-auto radius-surface" width="320" height="180" alt="Salón de lectura: estantes con libros y lámpara" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f3c86b'/%3E%3Crect y='120' width='320' height='60' fill='%238a5a2b'/%3E%3Crect x='20' y='20' width='60' height='100' fill='%232e6bd6'/%3E%3Crect x='90' y='20' width='60' height='100' fill='%23d63c5a'/%3E%3Crect x='160' y='20' width='60' height='100' fill='%232e9e6b'/%3E%3Crect x='230' y='20' width='70' height='100' fill='%237a4bd6'/%3E%3Ccircle cx='260' cy='150' r='14' fill='%23fff3c4'/%3E%3C/svg%3E">
+  </div>
+
+  <sf-alert status="info" heading="S 1 de marzo el salón de lectura permanecerá abierto hasta 21:00" supporting-text="Los viernes — hasta 19:00, el último jueves del mes, día sanitario."></sf-alert>
+
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2 min-w-0" id="library-news">
+      <h3 class="text-3 m-0">El club «Leemos en voz alta» está reuniendo la segunda grupo</h3>
+      <p class="m-0 text-1/2 color-on-surface-variant">12 marzo · 3 minutos de lectura</p>
+      <p class="m-0">Las reuniones se realizan los sábados en 12:00 en el salón pequeño; los libros de temporada se eligen juntos. Programación — en el apartado <a href="#library-events">«Eventos»</a>.</p>
+      <ul class="m-0">
+        <li>hasta 12 personas por grupo;</li>
+        <li>los libros se entregan por todo el temporada;</li>
+        <li>para niños a partir de 10 años — con padres.</li>
+      </ul>
+      <blockquote class="m-0 p-1 bg-surface-container border-inline-start-4 border-primary">«Biblioteca — lugar donde se protege la silencio juntos». <span class="color-on-surface-variant">— de la reviews del libro</span></blockquote>
+      <div class="flex flex-wrap gap-1">
+        <sf-badge appearance="tonal" scheme="primary" text="Club"></sf-badge>
+        <sf-badge appearance="tonal" scheme="tertiary" text="Nueva llegada"></sf-badge>
+        <sf-badge appearance="tonal" status="success" text="Lugares disponibles"></sf-badge>
+        <sf-badge appearance="tonal" status="warning" text="Restan 3"></sf-badge>
+        <sf-badge appearance="tonal" status="error" text="Anulado"></sf-badge>
+        <sf-tag kind="default" text="Clásico"></sf-tag>
+      </div>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-alert status="success" heading="Solicitud aceptada" supporting-text="El correo de confirmación llegará en una hora."></sf-alert>
+      <sf-alert status="warning" heading="Devuelve los libros antes de 30 marzo" supporting-text="Después del plazo se aplicará una multa 5 RUB al día."></sf-alert>
+      <sf-alert status="error" heading="Maestra 15 de marzo fue anulado" supporting-text="Le informaremos por correo."></sf-alert>
+      <div class="flex flex-wrap gap-2 items-center">
+        <sf-icon icon="menu_book" label="Libros" size="2"></sf-icon>
+        <sf-icon icon="event" label="Programación" size="2"></sf-icon>
+        <sf-icon icon="accessible" label="Entorno accesible" size="2"></sf-icon>
+        <sf-icon icon="favorite" filled label="Favoritos" size="2"></sf-icon>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid grid-col-1 cq-sm:grid-col-2 gap-2" id="library-events">
+    <article class="sf-card">
+      <img class="w-full h-auto radius-surface" width="320" height="180" alt="Portadas de libros en la estantería" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23cfe3ff'/%3E%3Crect x='30' y='30' width='40' height='130' fill='%23d63c5a'/%3E%3Crect x='75' y='45' width='40' height='115' fill='%23f3a33b'/%3E%3Crect x='120' y='25' width='40' height='135' fill='%232e9e6b'/%3E%3Crect x='165' y='55' width='40' height='105' fill='%237a4bd6'/%3E%3Crect x='210' y='35' width='40' height='125' fill='%232e6bd6'/%3E%3C/svg%3E">
+      <h4><a href="#library-event-maps">Lección «Cómo leer mapas antiguos»»</a></h4>
+      <p class="color-on-surface-variant">14 marzo, 18:30, gran salón.</p>
+    </article>
+    <article class="sf-card">
+      <img class="w-full h-auto radius-surface" width="320" height="180" alt="Tablero de ajedrez" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23e8e2d4'/%3E%3Cg fill='%23333'%3E%3Crect x='80' y='20' width='35' height='35'/%3E%3Crect x='150' y='20' width='35' height='35'/%3E%3Crect x='115' y='55' width='35' height='35'/%3E%3Crect x='185' y='55' width='35' height='35'/%3E%3Crect x='80' y='90' width='35' height='35'/%3E%3Crect x='150' y='90' width='35' height='35'/%3E%3Crect x='115' y='125' width='35' height='35'/%3E%3Crect x='185' y='125' width='35' height='35'/%3E%3C/g%3E%3C/svg%3E">
+      <h4><a href="#library-event-chess">Club de ajedrez</a></h4>
+      <p class="color-on-surface-variant">Cada martes, 17:00, Salón pequeño.</p>
+    </article>
+  </div>
+
+  <div class="overflow-x-auto" id="library-hours">
+    <table class="border-collapse w-full">
+      <thead>
+        <tr><th scope="col" class="p-1 text-start color-on-surface-variant">Departamento</th><th scope="col" class="p-1 text-start color-on-surface-variant">Dias laborables</th><th scope="col" class="p-1 text-start color-on-surface-variant">Sábado</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="p-1">Abono</td><td class="p-1">10:00–20:00</td><td class="p-1">11:00–17:00</td></tr>
+        <tr><td class="p-1">Zona de lectura</td><td class="p-1">10:00–21:00</td><td class="p-1">11:00–18:00</td></tr>
+        <tr><td class="p-1">Archivo</td><td class="p-1">Por reserva</td><td class="p-1">Cerrado</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <form class="grid grid-col-1 cq-md:grid-col-2 gap-2" id="library-form" onsubmit="return false">
+    <sf-input label="Nombre y apellido" value="María Ivánova"></sf-input>
+    <sf-input label="Teléfono" placeholder="+34 600 000 000"></sf-input>
+    <sf-input label="Correo" input-type="email" value="maria@" invalid error-message="Introduce la dirección completa, por ejemplo maria@example.com"></sf-input>
+    <sf-dropdown label="Maestra" placeholder="Selecciona un taller">
+      <sf-list-item value="comics" text="Cómic para niños"></sf-list-item>
+      <sf-list-item value="maps" text="Mapas antiguos"></sf-list-item>
+    </sf-dropdown>
+    <div class="flex flex-col gap-1">
+      <sf-checkbox label="Acepto los reglamentos de la biblioteca" checked></sf-checkbox>
+      <sf-switch label="Recordar por día" checked></sf-switch>
+    </div>
+    <div class="flex flex-col gap-1" role="radiogroup" aria-label="Tiempo">
+      <sf-radio name="library-time" value="am" label="Mañana, 11:00" checked></sf-radio>
+      <sf-radio name="library-time" value="pm" label="Tarde, 18:00"></sf-radio>
+    </div>
+  </form>
+
+  <pre class="m-0 p-1 bg-surface-container radius-surface overflow-x-auto text-1/2"><code>&lt;script src="https://library.example/afisha.js"&gt;&lt;/script&gt;</code></pre>
+
+  <footer class="p-2 bg-surface-container color-on-surface-variant">
+    <p class="m-0">Biblioteca en Sadovaya · ul. Sadovaya, 12 · <a href="#library-phone">+34 910 000 000</a></p>
+    <p class="m-0 text-1/2" id="display-settings-said" role="status"></p>
+  </footer>
+</div>

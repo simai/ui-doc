@@ -1,0 +1,35 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload size="1/2" link-text="Selecionar arquivos" text="ou deixá-los aqui" formats="JPG ou PDF, até 20 MB"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Vazio: mostrar a zona de drop e formatos aceitos</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload id="state-unknown" size="1/2" link-text="Selecionar arquivos"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Progresso desconhecido: animar a barra sem uma porcentagem</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload id="state-error" size="1/2" link-text="Selecionar arquivos"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Erro: mostrar a razão em sua própria linha e oferecer Retry</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run id="state-many" look="notice" label="Upload de fotos" unit="arquivos" cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Muitos arquivos: mova o lote para o canto — “N de M”, restante, cancelar</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run id="state-partial" look="notice" label="Upload de fotos" unit="arquivos" retryable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Completado com erros: mantenha o resultado até ser descartado e ofereça Retry</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2">
+        <sf-progress-ring size="1/3" value="64" label="Upload supply-agreement-2026.pdf" value-text="64%"></sf-progress-ring>
+        <span class="min-w-0">supply-agreement-2026.pdf <span class="color-on-surface-variant">· de 2.2 MB</span></span>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Anexo do Chat: mostrar um anel de progresso ao lado do nome do arquivo</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload size="1/2" disabled link-text="Selecionar arquivos" supporting-text="Somente editores de seção podem adicionar arquivos."></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Não: desabilite a zona de drop e explique por que</span>
+    </div>
+  </div>
+</div>

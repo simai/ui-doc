@@ -1,0 +1,4 @@
+/* 例は独自のウィンドウを保持しています。このブロック（data-sf-overlay-container）内に開き、そのみを覆します。 */
+[data-sf-overlay-container] {
+  min-block-size: 28rem;
+}

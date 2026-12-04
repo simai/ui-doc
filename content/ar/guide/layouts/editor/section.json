@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "محرّر الصفحات",
+  "navigation": {
+    "order": 400
+  }
+}

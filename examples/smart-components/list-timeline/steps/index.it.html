@@ -1,0 +1,14 @@
+<div class="query-container"><div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-list-timeline now="2026-10-27T12:00:00+03:00" group="none" label="Ordine 4815">
+      <script type="application/json" data-sf-settings>{"items": [{"id": "paid", "state": "done", "time": "2026-10-25T10:12:00+03:00", "title": "Pagato"}, {"id": "packed", "state": "done", "time": "2026-10-26T15:40:00+03:00", "title": "Preparato in magazzino"}, {"id": "road", "state": "current", "time": "2026-10-27T09:05:00+03:00", "title": "In viaggio", "text": "Consegna del corriere entro le 18:00"}, {"id": "given", "state": "upcoming", "title": "Consegnato"}]}</script>
+    </sf-list-timeline>
+    <span class="text-1/2 color-on-surface-variant">Punti: concluso, corrente, successivo</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-list-timeline now="2026-10-27T12:00:00+03:00" group="none" label="Migrazione del sito">
+      <script type="application/json" data-sf-settings>{"items": [{"id": "copy", "state": "done", "icon": "content_copy", "time": "2026-10-27T08:00:00+03:00", "title": "Copia dei file"}, {"id": "db", "state": "current", "status": "warning", "icon": "database", "time": "2026-10-27T11:20:00+03:00", "title": "Migrazione del database", "text": "Più lenta del solito"}, {"id": "dns", "state": "upcoming", "icon": "dns", "title": "Cambio di indirizzo"}]}</script>
+    </sf-list-timeline>
+    <span class="text-1/2 color-on-surface-variant">Icone e stato warning per la fase corrente</span>
+  </div>
+</div></div>

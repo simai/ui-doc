@@ -1,0 +1,48 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Documentation",
+  "preset": "docs",
+  "layout": {
+    "container": {
+      "max": 7
+    }
+  },
+  "navigation": {
+    "scope": "section"
+  },
+  "header_navigation": {
+    "enabled": true,
+    "items": [
+      {
+        "id": "guide",
+        "label": "Guide",
+        "href": "/fr/guide/"
+      },
+      {
+        "id": "utilities",
+        "label": "Utilitaires (en anglais)",
+        "href": "/en/utilities/"
+      },
+      {
+        "id": "components",
+        "label": "Composants (en anglais)",
+        "href": "/en/components/"
+      },
+      {
+        "id": "smart-components",
+        "label": "Composants intelligents (en anglais)",
+        "href": "/en/smart/"
+      },
+      {
+        "id": "sets",
+        "label": "Ensembles (en anglais)",
+        "href": "/en/sets/"
+      },
+      {
+        "id": "recipes",
+        "label": "Recettes (en anglais)",
+        "href": "/en/recipes/"
+      }
+    ]
+  }
+}

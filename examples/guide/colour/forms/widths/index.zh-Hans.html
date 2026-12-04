@@ -1,0 +1,20 @@
+<div class="query-container">
+  <form class="flex flex-col gap-3 max-w-h0" onsubmit="return false">
+    <section class="flex flex-col gap-1" aria-labelledby="form-widths-who">
+      <h3 id="form-widths-who" class="m-0 text-1 weight-medium">收件人</h3>
+      <div class="grid grid-col-1 cq-sm:grid-col-2 gap-1">
+        <sf-input name="surname" label="姓氏" default-value="林"></sf-input>
+        <sf-input name="name" label="名字" default-value="小雨"></sf-input>
+      </div>
+      <div class="w-f6"><sf-input name="phone" label="电话" input-type="tel" default-value="+86 138 0000 0000"></sf-input></div>
+    </section>
+    <section class="flex flex-col gap-1" aria-labelledby="form-widths-where">
+      <h3 id="form-widths-where" class="m-0 text-1 weight-medium">地址</h3>
+      <sf-input name="street" label="街道、门牌号、房间号" default-value="示例路 12 号 5 室"></sf-input>
+      <div class="flex flex-wrap gap-1">
+        <div class="flex-auto w-f6"><sf-input name="city" label="城市" default-value="杭州"></sf-input></div>
+        <div class="w-e6"><sf-input name="postcode" label="邮政编码" inputmode="numeric" default-value="310000"></sf-input></div>
+      </div>
+    </section>
+  </form>
+</div>

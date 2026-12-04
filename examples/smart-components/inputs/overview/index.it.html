@@ -1,0 +1,12 @@
+<form id="inputs-signup" class="query-container flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface-area color-on-surface" novalidate>
+  <p class="m-0 weight-medium">Richiesta di un sito web</p>
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3 items-cross-start">
+    <sf-input name="name" label="Nome e cognome" autocomplete="name" required></sf-input>
+    <sf-input name="email" label="E-mail di lavoro" input-type="email" autocomplete="email" placeholder="nome@example.it" required></sf-input>
+    <sf-input name="phone" label="Telefono" input-type="tel" inputmode="tel" autocomplete="tel" placeholder="+39 000 000 0000" hint="Invieremo un promemoria un’ora prima" mask mask-pattern="+{39} 000 000 0000"></sf-input>
+    <sf-input name="company" label="Società" autocomplete="organization" hint="Facoltativo"></sf-input>
+  </div>
+  <div class="flex gap-2">
+    <sf-button text="Prenota un appuntamento" data-example-send></sf-button>
+  </div>
+</form>

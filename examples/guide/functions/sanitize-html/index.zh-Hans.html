@@ -1,0 +1,5 @@
+<div class="flex flex-col gap-3">
+  <label class="sf-textarea sf-textarea--size-1 sf-textarea--bordered flex flex-col"><span class="sf-textarea-label flex"><span class="sf-textarea-text">服务器返回的 HTML</span></span><textarea id="sanitize-source" class="transition" name="html" rows="4"><p onclick="alert(1)">订单 <b>#2041</b> <a href="https://simai.io/">已下单</a>.</p><script>alert(2)</script><img src="x" onerror="alert(3)" alt=""><a href="javascript:alert(4)">取消</a></textarea></label>
+  <div class="flex"><sf-button id="sanitize-run" text="清理并插入" appearance="outline"></sf-button></div>
+  <div id="sanitize-output" class="p-3 radius-3 bg-surface-container" aria-live="polite"></div>
+</div>

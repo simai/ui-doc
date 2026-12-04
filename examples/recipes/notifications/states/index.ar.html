@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="لا توجد إشعارات" text="ستظهر هنا الطلبات والردود والتذكيرات."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">لا توجد إشعارات</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="لا توجد إشعارات غير مقروءة" text="جميع الإشعارات مقروءة."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="عرض الكل"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">لا توجد إشعارات غير مقروءة: أتح عرض الجميع</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex"><sf-button-icon icon="notifications" appearance="ghost" scheme="on-surface" badge-count="3" badge-label="3 غير مقروءة" aria-label="الإشعارات"></sf-button-icon></div>
+      <span class="text-1/2 color-on-surface-variant">عند وجود إشعارات غير مقروءة اعرض عددها على الجرس</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="جارٍ التحميل">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">التحميل: هياكل مؤقتة للصفوف</span>
+    </div>
+  </div>
+</div>

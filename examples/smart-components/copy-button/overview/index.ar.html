@@ -1,0 +1,29 @@
+<style>
+  .copy-rows { display: grid; grid-template-columns: fit-content(40%) minmax(0, 1fr); align-items: center; gap: var(--sf-space-1) var(--sf-space-3); margin: 0; }
+  .copy-rows dd { display: flex; align-items: center; gap: var(--sf-space-1); min-inline-size: 0; margin: 0; }
+  .copy-rows code { min-inline-size: 0; white-space: normal; overflow-wrap: anywhere; }
+  @media (max-width: 32rem) {
+    .copy-rows { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+    .copy-rows dd + dt { margin-block-start: var(--sf-space-2); }
+  }
+</style>
+<div class="flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface-area color-on-surface">
+  <p class="m-0 weight-medium">ربط المشروع</p>
+  <dl class="copy-rows">
+    <dt class="text-1/2 color-on-surface-variant">المعرّف</dt>
+    <dd>
+      <code class="text-1/2" id="copy-button-id">fhmm3nb668n747qpocad</code>
+      <sf-button-copy size="1/2" target="#copy-button-id" label="نسخ المعرّف"></sf-button-copy>
+    </dd>
+    <dt class="text-1/2 color-on-surface-variant">التثبيت</dt>
+    <dd>
+      <code class="text-1/2" id="copy-button-command">npm install @simai-studio/ui</code>
+      <sf-button-copy size="1/2" target="#copy-button-command" label="نسخ الأمر"></sf-button-copy>
+    </dd>
+    <dt class="text-1/2 color-on-surface-variant">الوثائق</dt>
+    <dd>
+      <code class="text-1/2" id="copy-button-link">https://ui.simai.io/ar/smart/actions/copy-button/</code>
+      <sf-button-copy size="1/2" target="#copy-button-link" icon="link" label="انسخ الرابط" success-text="نسخ الرابط"></sf-button-copy>
+    </dd>
+  </dl>
+</div>

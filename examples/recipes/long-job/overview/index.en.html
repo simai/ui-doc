@@ -1,0 +1,13 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="job-state" size="1/2" aria-label="What’s happening" value="running"
+    items='[{"value":"running","label":"In progress"},{"value":"unknown","label":"Total size unknown"},{"value":"partial","label":"With errors"},{"value":"failed","label":"Failed"},{"value":"done","label":"Done"}]'></sf-segmented></div>
+  <div id="job-place" class="max-w-g8">
+    <sf-progress-run id="job" label="Import products from “Price list_November.xlsx”" caption="Electronics catalog · started at 14:02"
+      unit="item|items|items" cancelable pausable minimizable retryable hideable></sf-progress-run>
+  </div>
+  <p id="job-hidden" class="m-0 text-1/2 color-on-surface-variant" hidden>Card hidden. You can still find the job in the import log.</p>
+  <p id="job-live" class="sr-only" role="status"></p>
+  <div id="job-corner" class="job-corner" hidden>
+    <sf-progress-run id="job-notice" look="notice" label="Product import" unit="item|items|items" cancelable></sf-progress-run>
+  </div>
+</div>

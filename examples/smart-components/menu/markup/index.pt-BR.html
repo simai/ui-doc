@@ -1,0 +1,25 @@
+<div class="max-w-f8">
+  <sf-menu label="Dashboard" appearance="navigation">
+    <ul>
+      <li><a href="#orders">Pedidos</a></li>
+      <li><a href="#profile">Perfil</a>
+        <ul>
+          <li><a href="#contacts" aria-current="page">Contatos</a></li>
+          <li><a href="#security">Segurança</a></li>
+        </ul>
+      </li>
+      <li><a href="#help">Ajuda</a></li>
+    </ul>
+  </sf-menu>
+</div>
+<script>
+(() => {
+  // O exemplo comporta-se como um site: um clique move a página atual.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

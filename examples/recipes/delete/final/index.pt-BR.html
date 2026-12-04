@@ -1,0 +1,23 @@
+<div id="final-root" data-sf-overlay-container data-sf-density="compact">
+  <div class="flex flex-col gap-2 items-cross-start">
+    <section class="sf-card w-full max-w-h0" aria-labelledby="final-heading">
+      <h2 id="final-heading" class="m-0 text-1 weight-medium">Excluir site</h2>
+      <p class="m-0 color-on-surface-variant">Exclui o exemplo de loja do site, juntamente com todos os seus arquivos, bancos de dados e backups.</p>
+      <div><sf-button status="danger" appearance="outline" icon-start="delete" text="Excluir site" data-sf-modal-open="final-modal"></sf-button></div>
+    </section>
+    <p id="final-result" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+  </div>
+  <sf-modal modal-id="final-modal" heading="Apagar o exemplo de loja?" show-footer="false" width="var(--sf-g4)">
+    <form slot="content" data-final-form class="flex flex-col" novalidate>
+      <div class="bg-surface-container radius-surface p-1 flex flex-col gap-1/2">
+        <p class="m-0">Isto irá apagar o site, 3 bases de dados, 1,2 GB de arquivos e 14 cópias de segurança. Os visitantes irão ver um erro 404.</p>
+        <p class="m-0 weight-medium">Isso não pode ser desfeito.</p>
+      </div>
+      <div class="m-top-2"><sf-input name="confirm" label="Para confirmar, digite shop-exemplo" autocomplete="off" error-message="Entre shop-exemplo para confirmar a exclusão"></sf-input></div>
+      <div class="m-top-3 flex flex-wrap gap-2">
+        <sf-button native-type="submit" status="danger" text="Excluir site"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="Cancelar" data-sf-modal-close="final-modal"></sf-button>
+      </div>
+    </form>
+  </sf-modal>
+</div>

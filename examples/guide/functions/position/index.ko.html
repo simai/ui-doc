@@ -1,0 +1,13 @@
+<style>
+  .position-scroller { block-size: var(--sf-f6); overflow: auto; }
+  .position-track { block-size: var(--sf-g4); }
+</style>
+<div class="flex flex-col gap-2">
+  <p class="m-0 text-1/2 color-on-surface-variant">프레임 안을 위아래로 스크롤하세요. 패널이 버튼을 따라가며 아래쪽 공간이 부족하면 위로 열리고 오른쪽 가장자리에서는 안쪽으로 이동합니다.</p>
+  <div class="position-scroller radius-surface border border-outline-variant bg-surface-container">
+    <div class="position-track flex flex-col content-main-center items-cross-end p-3">
+      <sf-button id="position-anchor" text="기준 버튼" appearance="outline"></sf-button>
+    </div>
+  </div>
+  <div id="position-panel" class="p-1 radius-1 bg-surface-popup shadow-overlay text-1/2">패널 위치: <b data-side>아래쪽</b></div>
+</div>

@@ -1,0 +1,38 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap items-cross-center gap-1">
+        <div class="flex items-cross-center gap-1/3"><span class="weight-medium">選ばれた 3</span><sf-button lang="ja" appearance="ghost" scheme="on-surface" text="選択を解除する"></sf-button></div>
+        <div class="flex flex-wrap gap-1/3">
+          <sf-button lang="ja" appearance="outline" scheme="on-surface" text="公開する"></sf-button>
+          <sf-button lang="ja" appearance="outline" scheme="on-surface" status="danger" icon-start="delete" text="削除"></sf-button>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">選ばれた N: パネルの位置にライン、危険 - 最後の、フレーム</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-confirm lang="ja" status="danger" destructive appearance="card" size="1/2" question="削除 3 件のニュース?" consequence="サイトから消え去り、検索から戻ることができます。 30 箱から日々." accept-text="削除 3 件のニュース" decline-text="キャンセル"></sf-confirm>
+      <span class="text-1/2 color-on-surface-variant">問題:何が取り除か、何が取り戻すか。</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast lang="ja" status="neutral" icon="delete" heading="遠く 3 件のニュース" action-text="キャンセルする" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">削除後: 「キャンセル」</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast lang="ja" status="warning" heading="遠く 2 から 3" supporting-text="「休日作業のスケジュール」は主に固定されます - 固定を削除します." action-text="開く" action="open" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">部分は消えていない:何となぜ</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2 p-1/2 radius-surface border border-outline-variant">
+        <sf-checkbox lang="ja" aria-label="手紙「口座」を選択 № 118 11月の」"></sf-checkbox>
+        <span class="grow min-w-0">アンナ・コトワ - 口座 № 118 11月の</span>
+        <div class="flex gap-1/3">
+          <sf-button-icon lang="ja" icon="archive" appearance="ghost" scheme="on-surface" aria-label="アーカイブに移動"></sf-button-icon>
+          <sf-button-icon lang="ja" icon="mark_email_unread" appearance="ghost" scheme="on-surface" aria-label="未読の記録"></sf-button-icon>
+          <sf-button-icon lang="ja" icon="more_horiz" appearance="ghost" scheme="on-surface" aria-label="さらに操作"></sf-button-icon>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">手紙の順番:最大3つの文字と、 「⋯」; 手紙の削除 - で 「⋯」, 質問なし</span>
+    </div>
+  </div>
+</div>

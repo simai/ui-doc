@@ -1,0 +1,33 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar id="admin-settings-bar" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "publish", "level": "info", "text": "Only administrators can see these two changes. Visitors will see them after publication.", "source": "Site settings", "action": {"label": "Preview", "href": "#publish"}, "acknowledge": {"label": "Publish"}, "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-header-page heading="General">
+    <sf-breadcrumbs slot="path" current="none" items='[{"label":"simai.ru","href":"#site"},{"label":"Site settings","href":"#settings"}]'></sf-breadcrumbs>
+  </sf-header-page>
+  <p class="m-0 text-1/2 color-on-surface-variant">Changes apply to <b>simai.ru</b>. Unmarked values come from “All sites”.</p>
+  <sf-form id="admin-settings-form" label="General" labels="start" footer="sticky" guard>
+    <script type="application/json" data-sf-settings>
+      {"origin": {"own": "Override for simai.ru", "above": "for all sites"},
+       "fields": [
+         {"key": "name", "label": "Site name", "propertyType": "string", "required": true, "width": "medium", "hint": "Shown on the browser tab and in email messages."},
+         {"key": "from", "label": "Sender address", "propertyType": "email", "required": true, "width": "medium"},
+         {"key": "tz", "label": "Time zone", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "msk", "label": "Moscow, UTC+3"}, {"value": "ekb", "label": "Yekaterinburg, UTC+5"}, {"value": "nsk", "label": "Novosibirsk, UTC+7"}],
+          "origin": {"value": "msk"}},
+         {"key": "lang", "label": "Site language", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "ru", "label": "Russian"}, {"value": "en", "label": "English"}],
+          "origin": {"locked": true, "reason": "Locked under “All sites”. Only the installation administrator can change this setting."}},
+         {"key": "maint", "label": "Maintenance mode", "propertyType": "boolean", "hint": "Visitors see a maintenance notice. Administrators can still use the site."}],
+       "value": {"name": "SIMAI", "from": "noreply@simai.ru", "tz": "ekb", "lang": "ru", "maint": false}}
+    </script>
+  </sf-form>
+  <sf-modal id="admin-settings-publish" heading="Publish changes?">
+    <div slot="content">
+      <sf-confirm-change id="admin-settings-change" heading="What visitors will see" change-id="publish" accept-text="Publish" decline-text="Not now"
+        changes='[{"label":"Site name","before":"SIMAI","after":"SIMAI Group"},{"label":"Time zone","before":"Moscow, UTC+3","after":"Yekaterinburg, UTC+5"}]'></sf-confirm-change>
+    </div>
+  </sf-modal>
+</div>

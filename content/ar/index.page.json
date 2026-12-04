@@ -1,0 +1,19 @@
+{
+  "schema": "docara.page.v1",
+  "title": "SIMAI Framework",
+  "description": "حمّل أدوات SIMAI Framework ومكوّناته ومكوّناته الذكية من شبكة CDN باستخدام ملف أنماط وبرنامج نصي واحد، من دون npm أو أداة تجميع.",
+  "preset": "landing",
+  "layout": {
+    "container": {
+      "max": 7
+    }
+  },
+  "navigation": {
+    "hidden": true,
+    "order": 0
+  },
+  "search": {
+    "enabled": true,
+    "indexed": true
+  }
+}

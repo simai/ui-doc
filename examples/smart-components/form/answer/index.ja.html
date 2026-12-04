@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container max-w-measure-52">
+  <p class="m-0 text-1/2 color-on-surface-variant">サポートボットからのメッセージ</p>
+  <p class="m-0">お問い合わせ担当者の回答を評価してください。</p>
+  <sf-form id="form-survey" label="回答の評価" apply="answer" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"fields": [
+        {"key": "score", "label": "評価", "propertyType": "choice", "required": true,
+         "options": [{"value": "5", "label": "とても良い"}, {"value": "4", "label": "良い"}, {"value": "2", "label": "悪い"}]},
+        {"key": "comment", "label": "コメント", "propertyType": "string"}]}
+    </script>
+  </sf-form>
+</div>

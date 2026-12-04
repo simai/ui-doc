@@ -1,0 +1,23 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="workspace-list" text="列表" appearance="outline"></sf-button>
+    <sf-button id="workspace-main" text="会话" appearance="outline"></sf-button>
+    <sf-button id="workspace-panel" text="侧栏" appearance="outline"></sf-button>
+  </div>
+  <div class="page-workspace-frame">
+    <div class="sf-workspace" id="workspace-script" data-sf-workspace-view="main">
+      <section class="sf-workspace-list p-2" aria-label="会话列表">
+        <p><a href="#" aria-current="true">文档发布</a></p>
+        <p><a href="#">休假与改期</a></p>
+      </section>
+      <section class="sf-workspace-main p-2" aria-label="会话">
+        <button class="sf-workspace-back" type="button">返回会话列表</button>
+        <p>当前会话已打开。工作区上方的按钮通过脚本切换视图和侧栏；宽度较小时一次仅显示一个屏幕。</p>
+      </section>
+      <aside class="sf-workspace-panel p-2" aria-label="来源">
+        <p>侧栏：来源或参与者。</p>
+      </aside>
+    </div>
+  </div>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="workspace-state" role="status"></p>
+</div>

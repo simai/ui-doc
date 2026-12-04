@@ -1,0 +1,13 @@
+<style>
+  .position-scroller { block-size: var(--sf-f6); overflow: auto; }
+  .position-track { block-size: var(--sf-g4); }
+</style>
+<div class="flex flex-col gap-2">
+  <p class="m-0 text-1/2 color-on-surface-variant">Scroll the frame down and up. The panel stays anchored to the button, flips above it near the bottom, and shifts inward near the right edge.</p>
+  <div class="position-scroller radius-surface border border-outline-variant bg-surface-container">
+    <div class="position-track flex flex-col content-main-center items-cross-end p-3">
+      <sf-button id="position-anchor" text="Anchor" appearance="outline"></sf-button>
+    </div>
+  </div>
+  <div id="position-panel" class="p-1 radius-1 bg-surface-popup shadow-overlay text-1/2">Panel: <b data-side>below</b></div>
+</div>

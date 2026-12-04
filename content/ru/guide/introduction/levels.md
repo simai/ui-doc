@@ -47,7 +47,7 @@ Framework устроен как лестница уровней. Каждый с
 `<html>` (по умолчанию — по системной настройке).
 
 Стили Framework разложены по каскадным слоям в фиксированном порядке:
-`sf.reset`, `sf.tokens`, `sf.base`, `sf.utilities`, `sf.components`,
+`sf.reset`, `sf.tokens`, `sf.base`, `sf.paint`, `sf.utilities`, `sf.components`,
 `sf.overrides`, `sf.states`. Порядок слоёв, а не случайная специфичность
 селекторов, решает, какое правило сильнее. Подробно о токенах, цвете, темах и
 слоях — в разделе [Токены, цвет и темы](/ru/guide/colour/) (см. [Дизайн-токены](/ru/guide/colour/design-tokens/), [Каскадные слои](/ru/guide/colour/cascade-layers/) и [Темы](/ru/guide/colour/themes/#темы)); как менять дизайн — в [Как менять дизайн](/ru/guide/colour/themes/#как-менять-дизайн); о размерах

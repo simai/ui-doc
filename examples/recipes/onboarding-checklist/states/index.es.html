@@ -1,0 +1,43 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="Primeros pasos, carga">
+        <h4 class="m-0 text-1 weight-medium">Primeros pasos</h4>
+        <sf-progress-bar value="0" label="Primeros pasos"></sf-progress-bar>
+        <sf-list data-state="loading" label="Tareas iniciales" loading></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Cargando: filas-marcadores de posición y barra vacía</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="Primeros pasos, inicio">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">Primeros pasos</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">0 de 3</span></div>
+        <sf-progress-bar value="0" label="Primeros pasos" value-text="0 de 3 tareas"></sf-progress-bar>
+        <sf-list data-state="none" label="Tareas iniciales"></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Inicio: 0 de 3, barra vacía</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="Primeros pasos, todo listo">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">Primeros pasos</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">3 de 3</span></div>
+        <p class="m-0 text-1/2 color-on-surface-variant">Todo listo. El sitio está en funcionamiento.</p>
+        <sf-progress-bar value="100" status="success" label="Primeros pasos" value-text="3 de 3 tareas"></sf-progress-bar>
+        <div class="flex content-main-end"><sf-button appearance="ghost" scheme="on-surface" text="Ocultar lista"></sf-button></div>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Todo listo: éxito expresado con palabras y «Ocultar». La lista se oculta en la siguiente visita</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading-level="4" icon="language" heading="El dominio aún no está conectado" text="Conecta tu dominio para que el sitio se pueda abrir desde esa dirección.">
+        <sf-button slot="actions" icon-start="add" text="Conectar el dominio"></sf-button>
+      </sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">La tarea abre una sección vacía: primera visita y una acción</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading-level="4" heading="No se ha podido cargar la lista de tareas" text="Actualiza la página o pulsa «Reintentar»."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Error al cargar la lista: «Reintentar»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading-level="4" text="Las marcas se conservan. La lista se actualizará al recuperar la conexión."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Sin conexión: marcas conservadas y reintento automático</span>
+    </div>
+  </div>
+</div>

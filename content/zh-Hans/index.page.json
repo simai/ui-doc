@@ -1,0 +1,17 @@
+{
+  "schema": "docara.page.v1",
+  "title": "SIMAI Framework",
+  "description": "通过 CDN 引入 SIMAI Framework 的工具类、组件和智能组件。只需一个 CSS 文件和一个脚本，无需 npm 或打包工具。",
+  "preset": "landing",
+  "layout": {
+    "container": {"max": 7}
+  },
+  "navigation": {
+    "hidden": true,
+    "order": 0
+  },
+  "search": {
+    "enabled": true,
+    "indexed": true
+  }
+}

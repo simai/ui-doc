@@ -1,0 +1,12 @@
+<form id="inputs-signup" class="query-container flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface-area color-on-surface" novalidate>
+  <p class="m-0 weight-medium">Inscription au webinaire</p>
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3 items-cross-start">
+    <sf-input name="name" label="Nom et prénom" autocomplete="name" required></sf-input>
+    <sf-input name="email" label="E-mail professionnel" input-type="email" autocomplete="email" placeholder="nom@entreprise.example" required></sf-input>
+    <sf-input name="phone" label="Téléphone" input-type="tel" inputmode="tel" autocomplete="tel" placeholder="+33 0 00 00 00 00" hint="Nous vous enverrons un rappel une heure avant" mask mask-pattern="+{33} 0 00 00 00 00"></sf-input>
+    <sf-input name="company" label="Entreprise" autocomplete="organization" hint="Facultatif"></sf-input>
+  </div>
+  <div class="flex gap-2">
+    <sf-button text="S’inscrire" data-example-send></sf-button>
+  </div>
+</form>

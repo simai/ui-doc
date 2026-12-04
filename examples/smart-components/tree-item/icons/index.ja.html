@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-cross-start">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="アイコンのないセクション">
+            <sf-tree-item label="ガイド" icon="false" open open-label="展開する" close-label="折りたたむ">
+              <sf-tree-item label="インストール" icon="false"></sf-tree-item>
+            </sf-tree-item>
+          </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">icon="false"</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="自らのアイコンを持つセクション">
+            <sf-tree-item label="ガイド" open-icon="menu_book" closed-icon="book" open open-label="展開する" close-label="折りたたむ">
+              <sf-tree-item label="インストール" kind="file"></sf-tree-item>
+            </sf-tree-item>
+          </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">open-icon="menu_book" closed-icon="book"</span>
+    </div>
+  </div>
+</div>

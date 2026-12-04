@@ -1,0 +1,10 @@
+<div class="flex flex-col items-cross-center gap-2">
+  <sf-settings look="drill" label="알림">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"id": "digest", "type": "choice", "text": "프로젝트 작업에 대한 업데이트를 얼마나 자주 보내는 것이 좋을까요?", "icon": "mail", "value": "week", "options": [{"id": "day", "text": "매일 아침, 업무 시작되기 전"}, {"id": "week", "text": "매주 월요일 아침에, 모든 과제를 함께."}]},
+        {"id": "mentions", "type": "switch", "text": "댓글에서 제 이름이 언급될 때 알림을 보내주세요.", "icon": "alternate_email", "value": true}
+      ]}
+    </script>
+  </sf-settings>
+</div>

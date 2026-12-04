@@ -1,0 +1,29 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="no-data" size="1/2" heading="カートは空です" text="カタログをご覧ください。新しいウーロン茶が入荷しました."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">空の状態：カートは空です</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton lang="ja" kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">読み込み中：配送料の計算中は、配送方法の位置にスケルトンを表示</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-alert lang="ja" status="warning" heading="この住所には宅配できません" supporting-text="店舗受け取りと郵送をご利用いただけます."></sf-alert>
+      <sf-input-choice lang="ja" id="state-blocked" layout="list" label="配達方法"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">配送対象外：選択できない理由を上部に表示</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice lang="ja" id="state-invalid" layout="list" label="支払い方法" invalid error-message="支払い方法を選択してください."></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">入力エラー：配送方法が選択されていません</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice lang="ja" id="state-many" layout="list" label="配達方法"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">候補多数：六つの配送方法を行で比較</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert lang="ja" status="success" heading="注文 № 48 215 を受け付けました" supporting-text="詳細をメールでお送りしました。配達の一時間前にお電話します."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">注文を受け付けました</span>
+    </div>
+  </div>
+</div>

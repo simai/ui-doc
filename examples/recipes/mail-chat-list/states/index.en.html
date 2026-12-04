@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list label="Inbox" loading></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">First paint: skeleton rows match the size of the data</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="empty-list" label="Inbox" empty-text="Your inbox is empty"></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Empty: one line explaining there are no messages</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-empty-state kind="error" size="1/2" heading="Couldn’t load messages" text="The mail server didn’t respond. Your messages are safe."></sf-empty-state></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Error: explain the cause and what happened to the messages</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="many-list" label="Chats" group-by="day" no-wrap has-more></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Many messages: pinned first, with Waiting and Show more</figcaption>
+  </figure>
+</div>

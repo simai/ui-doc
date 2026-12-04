@@ -1,0 +1,14 @@
+<div class="grid gap-4">
+  <sf-tabs aria-label="项目资料" items="概览|不可用::disabled|历史记录">
+    <p slot="panel-0">项目基本信息。使用方向键或鼠标切换标签页。</p>
+    <p slot="panel-2">项目变更记录。</p>
+  </sf-tabs>
+  <sf-tabs variant="icons" aria-label="资料视图" items="概览::icon=home|历史记录::icon=history">
+    <p slot="panel-0">资料概览。</p>
+    <p slot="panel-1">资料历史记录。</p>
+  </sf-tabs>
+  <sf-tabs type="vertical" aria-label="项目参数" items="数据|访问权限">
+    <p slot="panel-0">项目基本数据。</p>
+    <p slot="panel-1">项目访问权限设置。</p>
+  </sf-tabs>
+</div>

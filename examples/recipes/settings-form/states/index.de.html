@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="Name der Website" required invalid default-value="" error-message="Geben Sie einen Namen ein. Er erscheint in der Browser-Registerkarte und in der Suche."></sf-input>
+      <span class="text-1/2 color-on-surface-variant">Der Fehler am Feld erklärt die nötige Korrektur.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="Speichern" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Abbrechen" disabled></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Während des Speicherns löst erneutes Drücken keine weitere Anfrage aus.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="Einstellungen gespeichert" supporting-text="Besucher sehen die Änderungen sofort."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Nach dem Speichern erscheint eine kurze Bestätigung.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Nicht gespeichert" supporting-text="Der Server antwortet nicht. Ihre Änderungen bleiben im Formular." action-text="Erneut versuchen" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Bei einem Speicherfehler bleiben die Eingaben erhalten.</span>
+    </div>
+  </div>
+</div>

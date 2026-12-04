@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "진행 상태와 대기",
+  "navigation": {
+    "order": 10
+  }
+}

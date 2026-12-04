@@ -1,0 +1,16 @@
+<script src="../overview/assets/words.es.js"></script>
+<div class="flex flex-col gap-2" data-application-demo>
+  <div class="sf-button-group" role="group" aria-label="Respuesta de la aplicación" data-scenarios>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2 active" data-scenario="normal" aria-pressed="true"><span class="sf-button-text-container">Datos</span></button>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="refused" aria-pressed="false"><span class="sf-button-text-container">Sin acceso</span></button>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="unavailable" aria-pressed="false"><span class="sf-button-text-container">Error del servidor</span></button>
+  </div>
+  <sf-view lang="es"
+    id="projects-application-view"
+    aria-label="Proyectos"
+    preferences-key="docs.application-projects">
+    <sf-view-table lang="es" slot="content" aria-label="Proyectos" layout="auto" search-placeholder="Buscar un proyecto"></sf-view-table>
+    <sf-pagination lang="es" slot="pagination" page-sizes="5,10,25" top="false"></sf-pagination>
+  </sf-view>
+  <p class="m-0 color-on-surface-variant" role="status" data-application-log></p>
+</div>

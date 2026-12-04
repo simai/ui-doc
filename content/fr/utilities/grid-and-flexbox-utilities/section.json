@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Alignement des grilles et des conteneurs flexibles",
+  "navigation": {
+    "order": 80
+  }
+}

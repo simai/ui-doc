@@ -1,0 +1,38 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">設定の流れ</span>
+    <div class="flex flex-col gap-2 p-3 radius-surface border border-outline-variant">
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>サイト</span><span class="text-1/2 color-on-surface-variant">3 から 5</span></div>
+        <sf-progress-bar lang="ja" inline meter value="60" warning-at="80" error-at="95" label="サイト" value-text="60 %, 3 から 5 サイト"></sf-progress-bar>
+      </div>
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>場所</span><span class="text-1/2 color-on-surface-variant">7,4 から 10 GB</span></div>
+        <sf-progress-bar lang="ja" inline meter value="74" warning-at="80" error-at="95" label="場所" value-text="74 %, 7,4 から 10 GB"></sf-progress-bar>
+      </div>
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>ユーザー</span><span class="text-1/2 color-on-surface-variant">19 から 20 · 残り1箇所</span></div>
+        <sf-progress-bar lang="ja" inline meter value="95" warning-at="80" error-at="95" label="ユーザー" value-text="95 %, 19 から 20 ユーザー"></sf-progress-bar>
+      </div>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">メニュー 人間</span>
+    <div role="list" class="max-w-g4 radius-surface border border-outline-variant">
+      <sf-list-item lang="ja" kind="icon" icon="cloud" text="プラン「ビジネス」" supporting="残り 2,6 GB"><span slot="trailing"><sf-progress-bar lang="ja" inline meter value="74" warning-at="80" error-at="95" label="ビジネス「忙しい」" value-text="74 %, 残り 2,6 GB"></sf-progress-bar></span></sf-list-item>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">サイト表</span>
+    <div class="overflow-x-auto">
+      <table class="table m-bottom-0">
+        <thead><tr><th>サイト</th><th>場所</th><th>トラフィック</th></tr></thead>
+        <tbody>
+          <tr><td>shop.example.ru</td><td><sf-progress-bar lang="ja" inline meter value="62" warning-at="80" error-at="95" label="shop.example.ru, 場所" value-text="62 %, 3,1 から 5 GB"></sf-progress-bar></td><td><sf-progress-bar lang="ja" inline meter value="40" warning-at="80" error-at="95" label="shop.example.ru, トラフィック" value-text="40 %, 40 から 100 GB"></sf-progress-bar></td></tr>
+          <tr><td>blog.example.ru</td><td><sf-progress-bar lang="ja" inline meter value="86" warning-at="80" error-at="95" label="blog.example.ru, 場所" value-text="86 %, 4,3 から 5 GB"></sf-progress-bar></td><td><sf-progress-bar lang="ja" inline meter value="7" warning-at="80" error-at="95" label="blog.example.ru, トラフィック" value-text="7 %, 7 から 100 GB"></sf-progress-bar></td></tr>
+          <tr><td>docs.example.ru</td><td><sf-progress-bar lang="ja" inline meter value="98" warning-at="80" error-at="95" label="docs.example.ru, 場所" value-text="98 %, 4,9 から 5 GB"></sf-progress-bar></td><td><sf-progress-bar lang="ja" inline meter value="55" warning-at="80" error-at="95" label="docs.example.ru, トラフィック" value-text="55 %, 55 から 100 GB"></sf-progress-bar></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

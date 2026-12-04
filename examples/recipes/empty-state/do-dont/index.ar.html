@@ -1,0 +1,38 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — إجراء واحد لإنشاء أول عنصر</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state kind="no-data" size="1/2" heading-level="4" heading="لا توجد منتجات بعد" text="أضف المنتج الأول.">
+          <sf-button slot="actions" icon-start="add" text="إضافة منتج"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — ثلاثة أزرار متساوية تجعل نقطة البداية غير واضحة</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state kind="no-data" size="1/2" heading-level="4" heading="لا توجد منتجات بعد" text="أضف المنتج الأول.">
+          <sf-button slot="actions" icon-start="add" text="إضافة"></sf-button>
+          <sf-button slot="actions" icon-start="upload" text="استيراد"></sf-button>
+          <sf-button slot="actions" icon-start="help" text="مساعدة"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — عند غياب النتائج بسبب مرشّح، اشرح السبب وأتح إعادة ضبطه</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state kind="nothing-found" size="1/2" heading-level="4" text="لا توجد منتجات تطابق المرشّح «غير متوفر».">
+          <sf-button slot="actions" appearance="outline" scheme="on-surface" text="إعادة ضبط عوامل التصفية"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — عبارة «لا توجد منتجات» مع مرشّح نشط توحي بأن المنتجات حُذفت</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state kind="no-data" size="1/2" heading-level="4" heading="لا توجد منتجات بعد" text="أضف المنتج الأول.">
+          <sf-button slot="actions" icon-start="add" text="إضافة منتج"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+  </div>
+</div>

@@ -1,0 +1,20 @@
+const sfReady = () => (window.SF?.ready ? Promise.resolve(window.SF.ready) : new Promise((resolve) => window.addEventListener('sf-loader-init', () => resolve(window.SF), {once: true})));
+
+const start = async () => {
+  const SF = await sfReady();
+  await SF.whenDefined(['form']);
+  // 조건으로 숨긴 필드는 제출하지 않습니다.
+  document.querySelector('#form-delivery').addEventListener('sf-form-submit', (event) => {
+    console.log('보내기:', event.detail.value);
+  });
+};
+
+start();
+
+// 예제 프레임에서는 폼 전송이 차단될 수 있어 버튼 클릭에서 submit을 대신 전달합니다. 실제 사이트에는 이 처리가 필요 없습니다.
+document.addEventListener('click', (event) => {
+  const button = event.target.closest?.('sf-form [type="submit"]');
+  if (!button) return;
+  event.preventDefault();
+  button.form?.dispatchEvent(new Event('submit', {cancelable: true, bubbles: true}));
+}, true);

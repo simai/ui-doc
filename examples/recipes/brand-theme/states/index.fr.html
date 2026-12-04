@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Couleur de la marque" value="" swatches="#0b57d0|Bleu SIMAI, #e8a33d|Logo, #1a7f37|Vert" target="#sample-empty" clearable></sf-input-color>
+    <div class="sample" id="sample-empty"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Pompes pour la maison et le jardin</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Aucune couleur sélectionnée : la couleur active est SIMAI</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Couleur de la marque" value="#f2c94c" swatches="#0b57d0|Bleu SIMAI, #e8a33d|Logo, #1a7f37|Vert" target="#sample-light" clearable></sf-input-color>
+    <div class="sample" id="sample-light"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Pompes pour la maison et le jardin</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Couleur claire : l’en-tête utilise du texte foncé, une indication sous le champ explique le choix</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Couleur de la marque" value="#1a7f37" target="#sample-dark" clearable></sf-input-color>
+    <div class="sample theme-dark bg-surface-page color-on-surface" id="sample-dark"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Pompes pour la maison et le jardin</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Thème sombre : la même couleur dans un aperçu sombre</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/2" aria-busy="true"><sf-skeleton size="1/2" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8"></sf-skeleton><sf-skeleton kind="rounded" height="b4"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Chargement : le champ et l’aperçu gardent leur place</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="error" heading="Apparence non enregistrée" supporting-text="Le serveur n’a pas répondu. Le site conserve ses couleurs précédentes. Sélectionnez de nouveau « Enregistrer »."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">Échec de l’enregistrement : la sélection est conservée et le site garde son apparence</figcaption>
+  </figure>
+</div>

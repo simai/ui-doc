@@ -1,0 +1,23 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="workspace-list" text="一覧" appearance="outline"></sf-button>
+    <sf-button id="workspace-main" text="会話" appearance="outline"></sf-button>
+    <sf-button id="workspace-panel" text="パネル" appearance="outline"></sf-button>
+  </div>
+  <div class="page-workspace-frame">
+    <div class="sf-workspace" id="workspace-script" data-sf-workspace-view="main">
+      <section class="sf-workspace-list p-2" aria-label="会話一覧">
+        <p><a href="#" aria-current="true">ドキュメントのリリース</a></p>
+        <p><a href="#">休暇と日程変更</a></p>
+      </section>
+      <section class="sf-workspace-main p-2" aria-label="会話">
+        <button class="sf-workspace-back" type="button">会話一覧に戻る</button>
+        <p>会話を表示しています。ワークスペースの上のボタンを押すと、スクリプトでビューとパネルを切り替えられます。幅が狭いときは一画面だけを表示します。</p>
+      </section>
+      <aside class="sf-workspace-panel p-2" aria-label="情報源">
+        <p>パネルには情報源や参加者を表示します。</p>
+      </aside>
+    </div>
+  </div>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="workspace-state" role="status"></p>
+</div>

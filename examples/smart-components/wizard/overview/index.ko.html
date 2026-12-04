@@ -1,0 +1,23 @@
+<sf-wizard id="wizard-site" heading="새로운 웹사이트">
+  <sf-wizard-step name="name" label="이름" type="form"
+    description="이 사이트는 관리 패널과 페이지 제목에 표시될 이름으로 설정됩니다..">
+    <form>
+      <sf-input name="title" label="사이트 이름" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="template" label="템플릿" type="info">
+    <p class="m-0">템플릿 ’상점’: 카탈로그, 장바구니 및 결제가 설정되었습니다..</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="check" label="검사" type="review"
+    description="확인해 보고 적용해 보세요..">
+    <ul class="sf-wizard-plan">
+      <li><span><b>이름</b> — 첫 번째 단계에서</span>
+        <sf-button appearance="ghost" size="1/2" text="수정" data-wizard-step="name"></sf-button></li>
+      <li><span><b>템플릿</b> — 상점</span>
+        <sf-button appearance="ghost" size="1/2" text="수정" data-wizard-step="template"></sf-button></li>
+    </ul>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="완료" type="result">
+    <p class="m-0">사이트를 만들었습니다.</p>
+  </sf-wizard-step>
+</sf-wizard>

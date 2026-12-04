@@ -1,0 +1,10 @@
+<div class="flex flex-col items-cross-center gap-2">
+  <sf-settings look="drill" label="Notifications">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"id": "digest", "type": "choice", "text": "How often should we send a project task summary?", "icon": "mail", "value": "week", "options": [{"id": "day", "text": "Every morning before work"}, {"id": "week", "text": "Every Monday morning, with all tasks"}]},
+        {"id": "mentions", "type": "switch", "text": "Notify me when someone mentions me in a task comment", "icon": "alternate_email", "value": true}
+      ]}
+    </script>
+  </sf-settings>
+</div>

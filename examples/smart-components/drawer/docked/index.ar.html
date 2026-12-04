@@ -1,0 +1,22 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container" data-sf-drawer-dock-host>
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-blocks">
+        <span class="sf-button-text-container">كتل كتل</span>
+      </button>
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-properties">
+        <span class="sf-button-text-container">الخصائص</span>
+      </button>
+    </div>
+    <h3 class="m-0">صفحة في المحرر</h3>
+    <p class="m-0">افتح كلا اللوحين. على شاشة عريضة ، تتحول الصفحة بحيث تظل مرئية بالكامل. على شاشة ضيقة ، تراكب اللوحة.</p>
+    <p class="m-0">لا يوجد فخ خلفية أو التركيز. يمكنك الاستمرار في استخدام الصفحة أثناء فتح اللوحات.</p>
+    <p class="m-0">افتح المثال ملء الشاشة لرؤية تحول الصفحة.</p>
+  </div>
+  <sf-drawer id="drawer-example-blocks" docked placement="inline-start" size="1/2" heading="كتل كتل">
+    <p class="m-0">مكتبة بلوك.</p>
+  </sf-drawer>
+  <sf-drawer id="drawer-example-properties" docked placement="inline-end" size="1/2" heading="الخصائص">
+    <p class="m-0">خصائص كتلة مختارة.</p>
+  </sf-drawer>
+</div>

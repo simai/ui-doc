@@ -1,0 +1,48 @@
+{
+  "schema": "docara.section.v1",
+  "title": "التوثيق",
+  "preset": "docs",
+  "layout": {
+    "container": {
+      "max": 7
+    }
+  },
+  "navigation": {
+    "scope": "section"
+  },
+  "header_navigation": {
+    "enabled": true,
+    "items": [
+      {
+        "id": "guide",
+        "label": "الدليل",
+        "href": "/ar/guide/"
+      },
+      {
+        "id": "utilities",
+        "label": "الأدوات (بالإنجليزية)",
+        "href": "/en/utilities/"
+      },
+      {
+        "id": "components",
+        "label": "المكوّنات (بالإنجليزية)",
+        "href": "/en/components/"
+      },
+      {
+        "id": "smart-components",
+        "label": "المكوّنات الذكية (بالإنجليزية)",
+        "href": "/en/smart/"
+      },
+      {
+        "id": "sets",
+        "label": "المجموعات (بالإنجليزية)",
+        "href": "/en/sets/"
+      },
+      {
+        "id": "recipes",
+        "label": "وصفات تطبيقية (بالإنجليزية)",
+        "href": "/en/recipes/"
+      }
+    ]
+  }
+}

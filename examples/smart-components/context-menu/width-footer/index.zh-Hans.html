@@ -1,0 +1,15 @@
+<div class="flex flex-wrap items-cross-start gap-4" data-context-menu-demo="width-footer">
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-menu-anchor="site" style="inline-size: 16rem"><i class="sf-icon" aria-hidden="true">language</i><span class="sf-button-text-container">网上商店</span></button>
+  <sf-menu-context popup width="trigger" aria-label="网站" data-menu="site"></sf-menu-context>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-menu-anchor="filter"><i class="sf-icon" aria-hidden="true">filter_list</i><span class="sf-button-text-container">筛选</span></button>
+  <sf-menu-context popup size="1/2" width="16rem" aria-label="筛选订单" data-menu="filter">
+    <div slot="content" class="sf-context-menu-body">
+      <label class="flex items-cross-center gap-2 p-2"><input type="checkbox" checked> 新订单</label>
+      <label class="flex items-cross-center gap-2 p-2"><input type="checkbox" checked> 处理中</label>
+      <label class="flex items-cross-center gap-2 p-2"><input type="checkbox"> 已送达</label>
+      <label class="flex items-cross-center gap-2 p-2"><input type="checkbox"> 已取消</label>
+    </div>
+    <sf-button slot="footer" size="1/2" appearance="outline" scheme="on-surface" text="重置" data-menu-close></sf-button>
+    <sf-button slot="footer" size="1/2" text="应用" data-menu-close></sf-button>
+  </sf-menu-context>
+</div>

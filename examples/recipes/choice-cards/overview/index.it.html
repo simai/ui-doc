@@ -1,0 +1,8 @@
+<form id="order" class="flex flex-col gap-2" novalidate>
+  <sf-input-choice id="delivery" name="delivery" label="Spedizione" layout="list" value="pickup" hint="I tempi di consegna iniziano quando il pagamento viene confermato." items='[{"value":"courier","label":"Corriere","caption":"Scegli una finestra di consegna. Ti chiameremo un’ora prima","price":"3,50 €","term":"2–3 giorni"},{"value":"pickup","label":"Punto di ritiro","caption":"Oltre 2.000 sedi, tenute per 7 giorni","price":"1,50 €","term":"1–2 giorni","badge":"Miglior rapporto qualità/prezzo"},{"value":"self","label":"Ritiro magazzino","caption":"Skladochnaya Street, Mosca, 1, da 9 a 20","price":"Gratuito","term":"oggi"},{"value":"post","label":"Poste Italiane","caption":"Temporaneamente non disponibile per pompe di peso superiore a 20 kg","disabled":true}]'></sf-input-choice>
+  <sf-input-choice id="payment" name="payment" label="Pagamento" layout="list" required items='[{"value":"card","label":"Paga con carta online","caption":"Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"Bonifico istantaneo","caption":"Scansiona un codice QR con la tua app bancaria","icon":"qr_code_2"},{"value":"cash","label":"Pagare alla consegna","caption":"Paga il corriere con carta o contanti","icon":"payments"}]'></sf-input-choice>
+  <div class="flex flex-wrap items-cross-center gap-1/3">
+    <sf-button text="Conferma ordine" native-type="submit" form="order"></sf-button>
+    <span id="order-total" class="m-inline-start-auto weight-medium">Totale 126,40 €</span>
+  </div>
+</form>

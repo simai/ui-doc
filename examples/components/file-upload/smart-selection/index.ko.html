@@ -1,0 +1,12 @@
+<div class="grid grid-col-1 gap-2">
+  <sf-file-upload link-text="문서 선택" text="여기에 끌어다 놓으세요" accept=".pdf,.doc,.docx" multiple aria-label="문서 선택"></sf-file-upload>
+  <output class="color-on-surface-variant" aria-live="polite">선택한 파일 없음</output>
+</div>
+<script>
+  customElements.whenDefined('sf-file-upload').then(() => {
+    const upload = document.querySelector('sf-file-upload');
+    upload.addEventListener('sf-file-upload:select', (event) => {
+      document.querySelector('output').value = `선택된 파일 수: ${event.detail.files.length}`;
+    });
+  });
+</script>

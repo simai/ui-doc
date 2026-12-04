@@ -1,0 +1,48 @@
+{
+  "schema": "docara.section.v1",
+  "title": "文档",
+  "preset": "docs",
+  "layout": {
+    "container": {
+      "max": 7
+    }
+  },
+  "navigation": {
+    "scope": "section"
+  },
+  "header_navigation": {
+    "enabled": true,
+    "items": [
+      {
+        "id": "guide",
+        "label": "指南",
+        "href": "/zh-hans/guide/"
+      },
+      {
+        "id": "utilities",
+        "label": "工具类",
+        "href": "/zh-hans/utilities/"
+      },
+      {
+        "id": "components",
+        "label": "组件",
+        "href": "/zh-hans/components/"
+      },
+      {
+        "id": "smart-components",
+        "label": "智能组件",
+        "href": "/zh-hans/smart/"
+      },
+      {
+        "id": "sets",
+        "label": "组件集",
+        "href": "/zh-hans/sets/"
+      },
+      {
+        "id": "recipes",
+        "label": "实用示例",
+        "href": "/zh-hans/recipes/"
+      }
+    ]
+  }
+}

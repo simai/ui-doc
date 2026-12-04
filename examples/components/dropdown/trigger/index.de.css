@@ -1,0 +1,5 @@
+/* Die Liste öffnet sich unter der Symbolschaltfläche. Die Vorschau reserviert dafür Platz.
+   inside the example frame. */
+.sf-dropdown-example-stage {
+  min-block-size: 26rem;
+}

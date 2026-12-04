@@ -1,0 +1,558 @@
+{
+  "recipe": {
+    "schema": "simai.composition.recipe.v1",
+    "id": "demo.header-switch",
+    "profile": "ui-layout",
+    "locale": "it",
+    "inputs": {
+      "headerMode": {
+        "kind": "setting",
+        "schema": {
+          "type": "string",
+          "enum": [
+            "compact",
+            "expanded"
+          ]
+        },
+        "default": {
+          "literal": "compact"
+        },
+        "expectedOrigin": {
+          "owner": "larena/setting",
+          "ref": "header.mode",
+          "revision": "7"
+        }
+      },
+      "body": {
+        "kind": "content",
+        "schema": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "const": "text"
+              },
+              "value": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "expectedOrigin": {
+          "owner": "larena/content",
+          "ref": "article.demo",
+          "revision": "108"
+        }
+      }
+    },
+    "root": {
+      "id": "page",
+      "ref": {
+        "kind": "template",
+        "owner": "example/library",
+        "ref": "article",
+        "policy": "pinned",
+        "revision": "r1"
+      },
+      "slots": {
+        "header": [
+          {
+            "id": "header-choice",
+            "select": {
+              "value": {
+                "input": "headerMode"
+              },
+              "cases": {
+                "compact": {
+                  "id": "chosen-header",
+                  "ref": {
+                    "kind": "fragment",
+                    "owner": "example/library",
+                    "ref": "header.compact",
+                    "policy": "pinned",
+                    "revision": "r1"
+                  }
+                },
+                "expanded": {
+                  "id": "chosen-header",
+                  "ref": {
+                    "kind": "fragment",
+                    "owner": "example/library",
+                    "ref": "header.expanded",
+                    "policy": "pinned",
+                    "revision": "r1"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "main": [
+          {
+            "id": "body",
+            "node": {
+              "type": "content.paragraph",
+              "data": {
+                "content": {
+                  "input": "body"
+                }
+              },
+              "bindings": [
+                {
+                  "input": "body",
+                  "target": "content"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "sources": {
+    "article": {
+      "schema": "simai.composition.recipe-manifest.v1",
+      "id": "article",
+      "parameters": {},
+      "slots": {
+        "header": {
+          "min": 1,
+          "max": 1,
+          "types": [
+            "layout.section"
+          ]
+        },
+        "main": {
+          "min": 1,
+          "max": 1,
+          "types": [
+            "content.paragraph"
+          ]
+        }
+      },
+      "body": {
+        "id": "shell",
+        "node": {
+          "type": "layout.page",
+          "slots": {
+            "default": [
+              {
+                "id": "header-point",
+                "insertSlot": "header"
+              },
+              {
+                "id": "main-point",
+                "insertSlot": "main"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "header.compact": {
+      "id": "header",
+      "node": {
+        "type": "layout.section",
+        "slots": {
+          "default": [
+            {
+              "id": "title",
+              "node": {
+                "type": "content.heading",
+                "data": {
+                  "level": {
+                    "literal": 2
+                  },
+                  "content": {
+                    "literal": [
+                      {
+                        "type": "text",
+                        "value": "Intestazione compatta"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "header.expanded": {
+      "id": "header",
+      "node": {
+        "type": "layout.section",
+        "slots": {
+          "default": [
+            {
+              "id": "title",
+              "node": {
+                "type": "content.heading",
+                "data": {
+                  "level": {
+                    "literal": 2
+                  },
+                  "content": {
+                    "literal": [
+                      {
+                        "type": "text",
+                        "value": "Intestazione estesa"
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "id": "description",
+              "node": {
+                "type": "content.paragraph",
+                "data": {
+                  "content": {
+                    "literal": [
+                      {
+                        "type": "text",
+                        "value": "Riga aggiuntiva dell’intestazione"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "trustedContext": {
+    "scope": "example-site-17"
+  },
+  "inputs": {
+    "compact": {
+      "schema": "simai.composition.inputs.v1",
+      "scope": "example-site-17",
+      "values": {
+        "headerMode": {
+          "kind": "setting",
+          "value": "compact",
+          "valueDigest": "sha256:886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "origin": {
+            "scope": "example-site-17",
+            "owner": "larena/setting",
+            "ref": "header.mode",
+            "revision": "7"
+          }
+        },
+        "body": {
+          "kind": "content",
+          "value": [
+            {
+              "type": "text",
+              "value": "Il testo dell’articolo rimane invariato."
+            }
+          ],
+          "valueDigest": "sha256:29d858538883ef18256a33225e0b6cf9d13645cc7edd159cc9ddc6f545396f60",
+          "origin": {
+            "scope": "example-site-17",
+            "owner": "larena/content",
+            "ref": "article.demo",
+            "revision": "108"
+          }
+        }
+      }
+    },
+    "expanded": {
+      "schema": "simai.composition.inputs.v1",
+      "scope": "example-site-17",
+      "values": {
+        "headerMode": {
+          "kind": "setting",
+          "value": "expanded",
+          "valueDigest": "sha256:c60ad395f956f970f43b45b950c381db8108ca2064e11748e72262d8c2ab46b0",
+          "origin": {
+            "scope": "example-site-17",
+            "owner": "larena/setting",
+            "ref": "header.mode",
+            "revision": "7"
+          }
+        },
+        "body": {
+          "kind": "content",
+          "value": [
+            {
+              "type": "text",
+              "value": "Il testo dell’articolo rimane invariato."
+            }
+          ],
+          "valueDigest": "sha256:29d858538883ef18256a33225e0b6cf9d13645cc7edd159cc9ddc6f545396f60",
+          "origin": {
+            "scope": "example-site-17",
+            "owner": "larena/content",
+            "ref": "article.demo",
+            "revision": "108"
+          }
+        }
+      }
+    }
+  },
+  "expected": {
+    "compact": {
+      "document": {
+        "schema": "simai.composition.document.v1",
+        "id": "demo.header-switch",
+        "profile": "ui-layout",
+        "locale": "it",
+        "root": {
+          "id": "n-c7bdd9e8d8e172a3dc74e09a170e2bac47b6ca7e6076c91906d4ba60d7d10ac0",
+          "type": "layout.page",
+          "slots": {
+            "default": [
+              {
+                "id": "n-8ee461456ca68aa3aea9874926906236827cf7a06bab84c4512e48f891629c40",
+                "type": "layout.section",
+                "slots": {
+                  "default": [
+                    {
+                      "id": "n-795bbfeb120c9f7846042727e28b6b2798c695b77d9e4c5f2feee329743eb3a9",
+                      "type": "content.heading",
+                      "data": {
+                        "level": 2,
+                        "content": [
+                          {
+                            "type": "text",
+                            "value": "Intestazione compatta"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n-764f5357dde943884297f2ce493402933acb53fbdbb0e7d9717f885ca9368770",
+                "type": "content.paragraph",
+                "data": {
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "Il testo dell’articolo rimane invariato."
+                    }
+                  ]
+                },
+                "bindings": [
+                  {
+                    "owner": "larena/content",
+                    "ref": "article.demo",
+                    "target": "content",
+                    "revision": "108"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "dependencyReceipt": {
+        "schema": "simai.composition.dependencies.v1",
+        "scope": "example-site-17",
+        "recipeDigest": "sha256:748ace9750690158a39877c794bfe32d0cb12ad70796f259c683cdd3c9af59e2",
+        "documentDigest": "sha256:76b1a374348c3b65588293927f07153ca5c74a02b4a7602fc94c013c4886a361",
+        "references": [
+          {
+            "kind": "template",
+            "owner": "example/library",
+            "ref": "article",
+            "revision": "r1",
+            "digest": "sha256:fb78019b90f2c64d36e660ab37e917e821677812933d01d3e2d930c891251d09",
+            "scope": "example-site-17"
+          },
+          {
+            "kind": "fragment",
+            "owner": "example/library",
+            "ref": "header.compact",
+            "revision": "r1",
+            "digest": "sha256:f3ac0e67b30e626d00fbeff64d4ca65395b2c5cea23ac64e1f63af9c86ef209b",
+            "scope": "example-site-17"
+          }
+        ],
+        "inputs": [
+          {
+            "name": "headerMode",
+            "kind": "setting",
+            "valueDigest": "sha256:886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+            "origin": {
+              "scope": "example-site-17",
+              "owner": "larena/setting",
+              "ref": "header.mode",
+              "revision": "7"
+            },
+            "resolution": "provided"
+          },
+          {
+            "name": "body",
+            "kind": "content",
+            "valueDigest": "sha256:29d858538883ef18256a33225e0b6cf9d13645cc7edd159cc9ddc6f545396f60",
+            "origin": {
+              "scope": "example-site-17",
+              "owner": "larena/content",
+              "ref": "article.demo",
+              "revision": "108"
+            },
+            "resolution": "provided"
+          }
+        ],
+        "logicalPointers": [],
+        "executionContract": {
+          "contractDigest": "sha256:894de36b030bebdcc539c3616f29f0ca97d20f5aed07b9cd07d0d5448eda1cc2",
+          "registryDigest": "sha256:34784472b97fd1adf254248d80ef3500d5815107459d0b11cb4d7a99783e3c5b",
+          "rendererDigest": "sha256:b658c13171be6f0089170bcc4b2e6ce586c4c7b3b1693b3588ce68ef947687de",
+          "canonicalization": "simai.recipe.canonical-json.v1"
+        }
+      },
+      "expectedExternalReads": [
+        "template:article@r1",
+        "input:headerMode",
+        "fragment:header.compact@r1",
+        "input:body"
+      ]
+    },
+    "expanded": {
+      "document": {
+        "schema": "simai.composition.document.v1",
+        "id": "demo.header-switch",
+        "profile": "ui-layout",
+        "locale": "it",
+        "root": {
+          "id": "n-c7bdd9e8d8e172a3dc74e09a170e2bac47b6ca7e6076c91906d4ba60d7d10ac0",
+          "type": "layout.page",
+          "slots": {
+            "default": [
+              {
+                "id": "n-600afd2afb695d8efeae6c54d19cd42d330baa033415d6349a026680b8595b69",
+                "type": "layout.section",
+                "slots": {
+                  "default": [
+                    {
+                      "id": "n-22689da65720608f104d71536fa6ef6227efc2ceb383c725bf1b6850ed4570de",
+                      "type": "content.heading",
+                      "data": {
+                        "level": 2,
+                        "content": [
+                          {
+                            "type": "text",
+                            "value": "Intestazione estesa"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "n-ddbdd5886447ae48ae59b1c1ce9604d6f7a67053d3677552a7e648767247a78d",
+                      "type": "content.paragraph",
+                      "data": {
+                        "content": [
+                          {
+                            "type": "text",
+                            "value": "Riga aggiuntiva dell’intestazione"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "n-764f5357dde943884297f2ce493402933acb53fbdbb0e7d9717f885ca9368770",
+                "type": "content.paragraph",
+                "data": {
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "Il testo dell’articolo rimane invariato."
+                    }
+                  ]
+                },
+                "bindings": [
+                  {
+                    "owner": "larena/content",
+                    "ref": "article.demo",
+                    "target": "content",
+                    "revision": "108"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "dependencyReceipt": {
+        "schema": "simai.composition.dependencies.v1",
+        "scope": "example-site-17",
+        "recipeDigest": "sha256:748ace9750690158a39877c794bfe32d0cb12ad70796f259c683cdd3c9af59e2",
+        "documentDigest": "sha256:df3fffc07b3a83ac738e7924baf10374df39751d38b6aaf261cce68baf9936ec",
+        "references": [
+          {
+            "kind": "template",
+            "owner": "example/library",
+            "ref": "article",
+            "revision": "r1",
+            "digest": "sha256:fb78019b90f2c64d36e660ab37e917e821677812933d01d3e2d930c891251d09",
+            "scope": "example-site-17"
+          },
+          {
+            "kind": "fragment",
+            "owner": "example/library",
+            "ref": "header.expanded",
+            "revision": "r1",
+            "digest": "sha256:ff19f5106257a30c4bc9e128d2a6087972d05a30a0a973c8141e2e44f0e3d8ab",
+            "scope": "example-site-17"
+          }
+        ],
+        "inputs": [
+          {
+            "name": "headerMode",
+            "kind": "setting",
+            "valueDigest": "sha256:c60ad395f956f970f43b45b950c381db8108ca2064e11748e72262d8c2ab46b0",
+            "origin": {
+              "scope": "example-site-17",
+              "owner": "larena/setting",
+              "ref": "header.mode",
+              "revision": "7"
+            },
+            "resolution": "provided"
+          },
+          {
+            "name": "body",
+            "kind": "content",
+            "valueDigest": "sha256:29d858538883ef18256a33225e0b6cf9d13645cc7edd159cc9ddc6f545396f60",
+            "origin": {
+              "scope": "example-site-17",
+              "owner": "larena/content",
+              "ref": "article.demo",
+              "revision": "108"
+            },
+            "resolution": "provided"
+          }
+        ],
+        "logicalPointers": [],
+        "executionContract": {
+          "contractDigest": "sha256:894de36b030bebdcc539c3616f29f0ca97d20f5aed07b9cd07d0d5448eda1cc2",
+          "registryDigest": "sha256:34784472b97fd1adf254248d80ef3500d5815107459d0b11cb4d7a99783e3c5b",
+          "rendererDigest": "sha256:b658c13171be6f0089170bcc4b2e6ce586c4c7b3b1693b3588ce68ef947687de",
+          "canonicalization": "simai.recipe.canonical-json.v1"
+        }
+      },
+      "expectedExternalReads": [
+        "template:article@r1",
+        "input:headerMode",
+        "fragment:header.expanded@r1",
+        "input:body"
+      ]
+    }
+  }
+}

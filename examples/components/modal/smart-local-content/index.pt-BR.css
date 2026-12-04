@@ -1,0 +1,5 @@
+/* Exemplo mantém a janela: ela se abre dentro desse bloco
+   (data-sf-overlay-container) e fecha apenas esse. */
+[data-sf-overlay-container] {
+  min-block-size: 20rem;
+}

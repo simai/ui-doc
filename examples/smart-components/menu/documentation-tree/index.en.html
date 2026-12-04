@@ -1,0 +1,25 @@
+<div class="max-w-f8">
+  <sf-menu label="Documentation" appearance="documentation-tree" items='[
+  {"id":"home","label":"Home","href":"#home","icon":"home"},
+  {"id":"catalog","label":"Catalog","icon":"category","open":true,"children":[
+    {"id":"phones","label":"Phones","href":"#phones","current":true},
+    {"id":"laptops","label":"Laptops","href":"#laptops","badge":"12"}
+  ]},
+  {"id":"about","label":"About us","icon":"info","children":[
+    {"id":"team","label":"Team","href":"#team"},
+    {"id":"jobs","label":"Careers","href":"#jobs"}
+  ]},
+  {"id":"archive","label":"Archive","href":"#archive","icon":"inventory_2","disabled":true}
+]'></sf-menu>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>
