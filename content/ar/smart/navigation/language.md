@@ -5,7 +5,7 @@ description: "اعرض رمز اللغة الحالية وزرًّا يفتح ق
 
 # محدّد اللغة
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
 
 يتيح محدد اللغة للزوار تبديل لغة الموقع. في رأس، زر واحد مع رمز والرمز الحالي ("EN  — ") يفتح قائمة. يظهر البحث في ثماني لغات. في صفحة الإعدادات، أظهر اللغات المضمنة. في نموذج، استخدم حقلًا. تتضمن المواضع الشائعة رؤوس المواقع وإعدادات الملف الشخصي.
 
@@ -282,13 +282,13 @@ picker.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| الوسم | `<sf-language>`، عقد `smart.language` الإصدار `1.8.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| الوسم | `<sf-language>`، عقد `smart.language` الإصدار `1.9.0` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الخادم بمساحة مع هيكل عظمي كتلة (`data-sf-skeleton="block"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | مجموعة راديو مضمنة. في وضع مضمنة، يصل اللسان إلى التحديد والسهام والتركيز على التحرك الرئيسي / النهائي، ويختار Enter أو Space. في وضع القائمة يصل اللسان إلى الزناد. الدخول أو فتح الفضاء، تتحرك الأسهم، كتابة القفزات إلى اللغة، حدد Enter، ويعيد Escape التركيز إلى المشغل. يتم الاحتفاظ بالصف المحدد مرئيًا ويتلقى التركيز دون البحث. مع البحث، يتلقى الحقل التركيز ويصل لأسفل الصفوف. ورقة الهاتف القابلة للبحث تركز في البداية |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/language` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-language` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
 
 ## انظر أيضًا
 

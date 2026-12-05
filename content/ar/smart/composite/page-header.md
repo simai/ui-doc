@@ -176,12 +176,12 @@ description: "أضف عنوان الصفحة ومسار التنقّل وزرّ 
 | | |
 |:---|:---|
 | الوسم | `<sf-header-page>`، عقد `smart.header-page` الإصدار `1.12.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | مكون التجربة. وقد تم توثيقه واختباره في السيناريو الخاص به. لم يتم اختباره بعد في المنتجات وقد يتغير في الإصدارات المستقبلية. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بالمساحة أثناء تحميل رمز المكون (يكتب الخادم `data-sf-skeleton="block"`). انظر [المربع قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | يوفر المكون اسمه الخاص وليس له دور مخصص لقارئ الشاشة. استخدم `Tab` للوصول إلى النجم والإجراءات، و `Enter` أو `Space` لتبديل النجم. |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/header-page` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-header-page` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
 
 ## انظر أيضًا
 

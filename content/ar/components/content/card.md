@@ -6,7 +6,7 @@ profile: reference
 
 # البطاقة
 
-:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
 
 محتوى مجموعات البطاقات مثل العنوان والفقرة والقائمة والعمل على سطح منفصل مع حدود رقيقة وزوايا مدورة. استخدمه لتمييز مجموعة عن الصفحة المحيطة، على سبيل المثال منتج كتالوج أو خطة تسعير أو عنصر تغذية. لا يحتوي المكوّن على JavaScript من تلقاء نفسه.
 

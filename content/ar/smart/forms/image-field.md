@@ -5,7 +5,7 @@ description: "اختر صورة واحدة واعرض معاينتها واسم�
 
 # حقل الصورة
 
-:badge[sf-input-image]{variant=outline scheme=on-surface size=1/2} :badge[1.10.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-image]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
 
 استخدم حقل صورة لشعار واحد أو غطاء أو صورة منتج أو صورة موظف. يعرض صورة مصغرة أو اسم ملف أو حجم أو زر استبدال وإزالة، ويقبل الملفات التي تم إسقاطها أو لصقها في الحقل. يمكن للمستخدمين اقتصاص الصورة المعروضة وتعيين نقطة محورية وتوفير وصف. بالنسبة للملفات المتعددة، استخدم [رفع الملفات](/ar/smart/forms/file-upload/).
 
@@ -241,13 +241,13 @@ logo.addEventListener('sf-input-image-attach', async (event) => {
 
 |  |  |
 |:--- |:--- |
-| الوسم | `<sf-input-image>`، عقد `smart.input-image` الإصدار `1.10.7` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| الوسم | `<sf-input-image>`، عقد `smart.input-image` الإصدار `1.10.8` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بمساحة المكون أثناء تحميل الكود. يكتب الخادم `data-sf-skeleton="block"`. انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمجموعة. تقديم تسمية أو `aria-label`. دعم لوحة المفاتيح: `Tab` و `Enter` و `Space`. |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-image` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-image` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-image` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-image` |
 
 ## انظر أيضًا
 

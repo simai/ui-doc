@@ -6,7 +6,7 @@ profile: reference
 
 # النافذة الحوارية
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.11.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.11.4]{variant=outline scheme=on-surface size=1/2}
 
 يعرض مربع حوار مشروط مهمة واحدة محدودة، مثل تأكيد إجراء أو ملء نموذج قصير أو عرض التفاصيل. أثناء فتحه، تكون الصفحة الأساسية غير متوفرة ويظل التركيز في مربع الحوار. إغلاقه يعيد التركيز إلى الموقع السابق. يوفر التطبيق البيانات ويحدد ما تفعله الإجراءات. استخدم صفحة منفصلة لسير عمل طويل ومستقل.
 
@@ -264,13 +264,13 @@ modal.open();
 
 | | |
 |:---|:---|
-| الوسم | `<sf-modal>`، عقد `smart.modal` الإصدار `1.11.2` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| الوسم | `<sf-modal>`، عقد `smart.modal` الإصدار `1.11.4` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كحوار. قدم تسمية أو `aria-label`. تشمل عناصر التحكم في لوحة المفاتيح `Tab` و `Shift+Tab` و `Esc`. |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/modal` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-modal` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/modal` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-modal` |
 
 ## انظر أيضًا
 

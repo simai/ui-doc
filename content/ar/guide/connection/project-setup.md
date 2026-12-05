@@ -72,14 +72,14 @@ distr/
 
 **تُحمّل أجزاء النواة من المصدر الذي حُمّل منه `core.js`.** الملف `core.js` صغير ويجلب القواعد والمحمّل والأساس المشترك للمكوّنات الذكية من مجلده وبالصيغة نفسها: يجلب `core.min.js` الملفات المصغّرة و`core.js` الملفات المقروءة. أما وحدات الأدوات والمكوّنات فيجلبها المحمّل من `sfPath`. إذا أشار `core.js` و`sfPath` إلى توزيعتين مختلفتين اختلط إصداران في الصفحة نفسها. وجّه العنوانين دائمًا إلى المجلد `distr/` نفسه.
 
-**استخدم معرّف الإصدار وسمًا للتخزين المؤقت عند الاستضافة الذاتية.** يقبل `cacheVersion` و`pluginListVersion` أي سلسلتين غير فارغتين، ويقارنهما المحمّل حرفيًا بالقيم المخزّنة في `localStorage` (انظر [التخزين المؤقت وإصدارات عناوين الملفات](/ar/guide/connection/loader/#التخزين-المؤقت-وإصدارات-عناوين-الملفات)). اضبطهما في النسخة الذاتية على معرّف الإصدار، مثل `ui-da57c86bfa12`. وغيّرهما عند الترقية لكي يمحو المحمّل قوائم الوحدات المخزّنة ويضيف إلى العناوين قيمة جديدة للوسيط `sf_v`.
+**استخدم معرّف الإصدار وسمًا للتخزين المؤقت عند الاستضافة الذاتية.** يقبل `cacheVersion` و`pluginListVersion` أي سلسلتين غير فارغتين، ويقارنهما المحمّل حرفيًا بالقيم المخزّنة في `localStorage` (انظر [التخزين المؤقت وإصدارات عناوين الملفات](/ar/guide/connection/loader/#التخزين-المؤقت-وإصدارات-عناوين-الملفات)). اضبطهما في النسخة الذاتية على معرّف الإصدار، مثل `ui-22467e65a6a9`. وغيّرهما عند الترقية لكي يمحو المحمّل قوائم الوحدات المخزّنة ويضيف إلى العناوين قيمة جديدة للوسيط `sf_v`.
 
 ```html
 <script>
   window.sfPath = '/assets/simai-framework/ui/distr/';
   window.SF_BOOT_CONFIG = {
-    cacheVersion: 'ui-da57c86bfa12',
-    pluginListVersion: 'ui-da57c86bfa12',
+    cacheVersion: 'ui-22467e65a6a9',
+    pluginListVersion: 'ui-22467e65a6a9',
   };
 </script>
 ```
@@ -109,11 +109,11 @@ SIMAI Framework: window.sfPath is not set and Core could not tell where it was l
 
 ```bash
 git clone https://github.com/simai/ui.git simai-ui
-git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | shasum -a 256
-# يساوي runtime_sources.core.archive_sha256 في السجل simai-ui/contracts/releases/ui-da57c86bfa12.lock.json
+git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
+# يساوي runtime_sources.core.archive_sha256 في السجل simai-ui/contracts/releases/ui-22467e65a6a9.lock.json
 # والحقل runtime.ui.sha256 في /ai/framework-lock.json لهذا الموقع
 mkdir -p public/assets/simai-framework/ui
-git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | tar -x -C public/assets/simai-framework/ui
+git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | tar -x -C public/assets/simai-framework/ui
 ```
 
 يظهر المجلد في المسار `public/assets/simai-framework/ui/distr/`.
@@ -121,12 +121,12 @@ git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b di
 عند الربط عبر CDN تجلب الصفحة الملفات من حزمة npm ‏`@simai-studio/ui`. ضمّن نسخة الحزمة في العناوين الثلاثة:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
 ```
 
-‏`5.20261128.1600` هي نسخة الحزمة الموافقة للإصدار `ui-da57c86bfa12`. لمعرفة نسخة إصدار آخر وطريقة اشتقاقها من إيداعه، راجع [حزمة npm](/ar/guide/connection/delivery/#حزمة-npm). وتقدّم unpkg الحزمة نفسها بعناوين على هيئة `https://unpkg.com/@simai-studio/ui@5.20261128.1600/distr/`. تجد صفحة كاملة قابلة للاستخدام في [مثال البدء السريع بالنواة](/ar/guide/introduction/quick-start/#أنشئ-صفحة-باستخدام-core).
+‏`5.20261203.445` هي نسخة الحزمة الموافقة للإصدار `ui-22467e65a6a9`. لمعرفة نسخة إصدار آخر وطريقة اشتقاقها من إيداعه، راجع [حزمة npm](/ar/guide/connection/delivery/#حزمة-npm). وتقدّم unpkg الحزمة نفسها بعناوين على هيئة `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/`. تجد صفحة كاملة قابلة للاستخدام في [مثال البدء السريع بالنواة](/ar/guide/introduction/quick-start/#أنشئ-صفحة-باستخدام-core).
 
 تضم حزمة npm النسخ المصغّرة فقط من وحدات الأدوات والمكوّنات العادية والذكية، ولا تحتوي على نسخ `.gz`. يمكنك تحميل النواة من CDN بأي من صيغتيها. يعمل التصحيح (`?sf-debug`، ‏`data-sf-debug`، ‏`minified: false`) عند تحميل الحزمة، لكن الوحدات تظل مصغّرة لأن المحمّل يستخدم الملف المصغّر عند غياب المقروء. تتوفر الوحدات المقروءة في النسخة ذاتية الاستضافة (انظر [الملفات المصغّرة](/ar/guide/connection/loader/#الملفات-المصغّرة)). وتأتي حزمة المنتج مع توزيعة المنتج ويُصرّح بها كحزمة (انظر [حزم المكوّنات](/ar/guide/connection/loader/#حزم-المكوّنات)).
 

@@ -7,7 +7,7 @@ description: "يعرض الزرّ اسم المحاوَر الحالي ويفت�
 
 :badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
 
-يعرض `<sf-chat-interlocutor>` اسم الطرف الذي تتحدّث معه ويتيح اختيار طرف آخر. يوفّر الخادم قائمة المحاوَرين، ويعرضها العنصر ويُبلغ التطبيق بالاختيار. ترتبط كل محادثة بمحاوَر واحد، لذلك يطلب العنصر من التطبيق المضيف بدء محادثة جديدة عند اختيار محاوَر آخر.
+يعرض محدِّد الطرف الآخر اسم الطرف الحالي ويتيح اختيار طرف آخر. يقدّم التطبيق القائمة، ويبلّغه المكوّن بالاختيار. ترتبط كل محادثة بطرف واحد. عند اختيار طرف آخر، يطلب المكوّن من التطبيق بدء محادثة جديدة. ضع المحدِّد أعلى موجز الرسائل عندما يكون الاختيار بين عدة أطراف ممكنًا.
 
 **مكوّن من مجموعة `chat`.** يصدر ضمن [SIMAI Chat](/ar/sets/chat/) (المستودع `simai/ui-chat`، وحزمة npm هي `@simai-studio/chat`) بترخيص [Pro](/ar/sets/licence/). تعتمد الأمثلة والمرجع على إصدار المجموعة الذي يحمّله هذا الموقع. تعرض الشارة إصدار المكوّن ضمن تلك المجموعة. راجع [إصدار المجموعة](/ar/sets/chat/#إصدار-المجموعة) لمعرفة إصدارات جميع مكوّناتها.
 
@@ -78,7 +78,7 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ## مرجع API
 
-يُستخرج هذا القسم من ملف تعريف المكوّن في إصدار `chat-781e310b0302` من حزمة `chat`، المبني على إصدار Framework `ui-da57c86bfa12`. يُحدَّث المرجع مع الإصدار. لتصحيح وصف، عدّل ملف التعريف.
+يُستخرج هذا القسم من ملف تعريف المكوّن في إصدار `chat-1b76c55e12c8` من حزمة `chat`، المبني على إصدار Framework `ui-22467e65a6a9`. يُحدَّث المرجع مع الإصدار. لتصحيح وصف، عدّل ملف التعريف.
 
 لكل سمة خاصية مقابلة بصيغة camelCase. مثلًا، تقابل `search-placeholder` الخاصية `searchPlaceholder`. وتُسمّى الخاصية المقابلة للسمة `template` باسم `templateName`.
 
@@ -125,8 +125,8 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ### المصدر
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
 
 ## انظر أيضًا
 

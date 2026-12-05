@@ -7,7 +7,7 @@ description: "يعرض sf-view-calendar سجلات مجموعة view حسب تا
 
 :badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
 
-يعرض `<sf-view-calendar>` السجلات في الأيام الموافقة لتواريخها. يمكن عرض الشهر كاملًا في ستة أسابيع، أو عرض أيام الأسبوع أو اليوم الواحد مقسّمة بالساعات، أو عرض قائمة مرتّبة حسب اليوم. انقل السجل إلى يوم أو وقت آخر، أو اسحب حافته لتغيير مدته. يدعم التقويم الفأرة واللمس ولوحة المفاتيح، ويعرض الموضع الجديد فورًا. يحفظ التطبيق التغيير أو يرفضه ويبيّن السبب.
+يعرض التقويم السجلات حسب تواريخها في شبكة شهرية من ستة أسابيع، أو عرض أسبوعي أو يومي بحسب الساعات، أو قائمة مرتّبة حسب اليوم. استخدم الفأرة أو اللمس أو لوحة المفاتيح لنقل سجل إلى يوم أو وقت آخر أو لتعديل مدّته من الحافة. يعرض التقويم الموضع الجديد فورًا. يحفظ التطبيق التعديل أو يوضّح سبب رفضه. استخدم التقويم عندما يكون التاريخ أساس ترتيب السجلات.
 
 **مكوّن تجريبي من مجموعة `view`.** يأتي ضمن [SIMAI View](/ar/sets/view/) (`simai/ui-view` وحزمة npm ‏`@simai-studio/view`) بترخيص [Pro](/ar/sets/licence/). تجد رقم إصدار المكوّن في قسم [إصدار المجموعة](/ar/sets/view/#إصدار-المجموعة).
 
@@ -64,7 +64,7 @@ query.context  // {timeZone: 'Asia/Riyadh', weekStart: 0, locale: 'ar-SA'}
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `view`، الإصدار `view-576ff3348e33` المبني على إصدار Framework ‏`ui-da57c86bfa12`، ويُحدّث مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `view`، الإصدار `view-b3726e054f88` المبني على إصدار Framework ‏`ui-22467e65a6a9`، ويُحدّث مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة في العنصر بالاسم نفسه بصيغة camelCase. تقابل السمة `search-placeholder` الخاصية `searchPlaceholder`. اسم خاصية السمة `template` هو `templateName`.
 
@@ -135,5 +135,5 @@ query.context  // {timeZone: 'Asia/Riyadh', weekStart: 0, locale: 'ar-SA'}
 
 ### المصدر
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`

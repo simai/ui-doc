@@ -78,12 +78,12 @@ description: "تعرّف على كيفية تحويل الشيفرة المصد�
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "a3c7589a8d328ec67a2e7293aa83067c07e32c4a"
+      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
     }
   }
   ```
 
-  استخدم قيمة `schema` المبينة أعلاه حرفيًا. اضبط `source.repository` على `simai/ui-source`، واضبط `source.revision` على معرّف الإيداع الكامل للمصدر الذي بُني منه إصدار الإطار. تجد المعرّف في `build_inputs.source.commit` في [سجلّ الإصدار](/ar/guide/connection/delivery/#الإصدار-وسجلّه). يستخدم المثال مراجعة المصدر للإصدار `ui-da57c86bfa12`. وإذا أدرجت الحقل الاختياري `package` فيجب أن يطابق اسم الحزمة في البناء. لا تقرأ الأداة حقولًا أخرى.
+  استخدم قيمة `schema` المبينة أعلاه حرفيًا. اضبط `source.repository` على `simai/ui-source`، واضبط `source.revision` على معرّف الإيداع الكامل للمصدر الذي بُني منه إصدار الإطار. تجد المعرّف في `build_inputs.source.commit` في [سجلّ الإصدار](/ar/guide/connection/delivery/#الإصدار-وسجلّه). يستخدم المثال مراجعة المصدر للإصدار `ui-22467e65a6a9`. وإذا أدرجت الحقل الاختياري `package` فيجب أن يطابق اسم الحزمة في البناء. لا تقرأ الأداة حقولًا أخرى.
 - **قاعدة المكوّن.** عرّف قاعدة واحدة فقط باسم `cl-<folder>` في `src/smart/<folder>/rule.js`. استخدم بيانات عادية من دون تعبيرات نمطية أو دوال أو حقل `package`:
 
   ```js
@@ -329,7 +329,7 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 في غياب `gh` يمكنك تنزيل الملفات نفسها من `https://github.com/simai/ui-pro/releases/download/<release>/<file>`. تحقّق من البصمة قبل فكّ الأرشيف. يتضمّن الأرشيف مجلد `smart/`؛ صرّح بعنوانه باستخدام `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<package-commit>/smart'}`. إذا اختلفت البصمة، توقّف قبل فكّ الأرشيف.
 
-يمكن إعادة إنتاج البناء باستخدام `sf-build package` في الظروف نفسها. يجب أن يطابق الأرشيف الملف المنشور بايتًا ببايت وأن تتطابق بصمتا SHA-256. تحتاج إلى مراجعات محدّدة من ثلاثة مستودعات عامة: `simai/ui-builder` (انظر [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) للإعداد والاستخدام) و`simai/ui-source` بالمراجعة الواردة في ملف `components/framework.lock.json` للحزمة (`a3c7589a8d328ec67a2e7293aa83067c07e32c4a` لهذا الإصدار) و`simai/ui-pro` لمصدر الحزمة. يعيد المثال إنتاج الإصدار `ui-da57c86bfa12`. استبدل `<ui-builder>` و`<ui-source>` و`<ui>` بمسارات نسخ العمل. تستخدم نسخة `<ui>` الفرع `main` الحالي.
+يمكن إعادة إنتاج البناء باستخدام `sf-build package` في الظروف نفسها. يجب أن يطابق الأرشيف الملف المنشور بايتًا ببايت وأن تتطابق بصمتا SHA-256. تحتاج إلى مراجعات محدّدة من ثلاثة مستودعات عامة: `simai/ui-builder` (انظر [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) للإعداد والاستخدام) و`simai/ui-source` بالمراجعة الواردة في ملف `components/framework.lock.json` للحزمة (`4b03a636dfc51e23d0976e230eca0d18730b031c` لهذا الإصدار) و`simai/ui-pro` لمصدر الحزمة. يعيد المثال إنتاج الإصدار `ui-22467e65a6a9`. استبدل `<ui-builder>` و`<ui-source>` و`<ui>` بمسارات نسخ العمل. تستخدم نسخة `<ui>` الفرع `main` الحالي.
 
 1. **ابنِ الحزمة.** استخدم مجلد `components` في `simai/ui-pro`. يحدّد حقل `package_source.revision` في الإيصال آخر إيداع غيّر ذلك المجلد لهذا البناء. راجع [الإصدار وسجلّه](/ar/guide/connection/delivery/#الإصدار-وسجلّه).
 
@@ -345,7 +345,7 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **تحقّق من الإيصال.** ينبغي أن يعيد الأمر رمز الخروج `0` والقيمة `status: "PASS"`. في `build/pro/package-receipt.json` تحقّق من أن `framework.release` يساوي `ui-da57c86bfa12`، وأن `package_source.revision` يطابق إيداع الخطوة الأولى، وأن `package_reference.status` يساوي `agrees`.
+2. **تحقّق من الإيصال.** ينبغي أن يعيد الأمر رمز الخروج `0` والقيمة `status: "PASS"`. في `build/pro/package-receipt.json` تحقّق من أن `framework.release` يساوي `ui-22467e65a6a9`، وأن `package_source.revision` يطابق إيداع الخطوة الأولى، وأن `package_reference.status` يساوي `agrees`.
 3. **حمّل الحزمة.** ضع `build/pro/smart` تحت مسار عام يتضمّن إيداع الحزمة، مثل `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`. صرّح بالمسار قبل تحميل `core.js`:
 
    ```js

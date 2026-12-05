@@ -6,7 +6,7 @@ profile: reference
 
 # أزرار الأيقونات
 
-:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.21.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.0]{variant=outline scheme=on-surface size=1/2}
 
 يقوم زر الأيقونة بتشغيل إجراء بدون تسمية مرئية، مثل تحرير أو حذف أو فتح الإعدادات. استخدمه حيث تكون المساحة محدودة والرمز مألوف. إذا كان الإجراء غامضًا، فاستخدم [زر](/ar/components/actions/buttons/) مع تسمية نصية.
 

@@ -11,7 +11,7 @@ description: "أنشئ صفحتك الأولى من دون تثبيت حزم أ�
 
 يوضّح هذا المثال المصغّر كيفية استخدام أنماط Core ورموز التصميم والأدوات ومكوّن مبني على أصناف CSS.
 
-أنشئ مجلدًا فارغًا واحفظ الملف التالي باسم `index.html`. تقدّم شبكة CDN ملفات الإطار من حزمة npm المسماة `@simai-studio/ui`. تثبّت الروابط الثلاثة نسخة الحزمة `5.20261128.1600` الموافقة للإصدار `ui-da57c86bfa12`. لاختيار إصدار آخر غيّر النسخة في الروابط الثلاثة. راجع [تثبيت إصدار محدّد](/ar/guide/connection/versions/).
+أنشئ مجلدًا فارغًا واحفظ الملف التالي باسم `index.html`. تقدّم شبكة CDN ملفات الإطار من حزمة npm المسماة `@simai-studio/ui`. تثبّت الروابط الثلاثة نسخة الحزمة `5.20261203.445` الموافقة للإصدار `ui-22467e65a6a9`. لاختيار إصدار آخر غيّر النسخة في الروابط الثلاثة. راجع [تثبيت إصدار محدّد](/ar/guide/connection/versions/).
 
 ```html
 <!doctype html>
@@ -21,7 +21,7 @@ description: "أنشئ صفحتك الأولى من دون تثبيت حزم أ�
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>صفحتي الأولى باستخدام SIMAI Framework</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +37,8 @@ description: "أنشئ صفحتك الأولى من دون تثبيت حزم أ�
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

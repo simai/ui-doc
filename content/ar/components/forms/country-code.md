@@ -6,7 +6,7 @@ profile: reference
 
 # رمز الاتصال الدولي
 
-:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
 
 يقبل حقل رمز الاتصال بالبلد رقم هاتف برمز الاتصال الدولي الخاص به. يحدد العلم البلد، وتتيح القائمة للمستخدم تغييره، ويقوم قناع اختياري بتنسيق الرقم لذلك البلد. إذا كان النموذج يقبل أرقامًا من بلد معروف واحد فقط، فإن [حقل نص](/ar/components/forms/inputs/) المقنع يكفي.
 

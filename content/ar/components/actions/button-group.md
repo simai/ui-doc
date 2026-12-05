@@ -6,7 +6,7 @@ profile: reference
 
 # مجموعة الأزرار
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
 
 مجموعة زر ينضم أزرار ذات الصلة في التحكم المدمجة. دمج الحدود المجاورة والزوايا الخارجية الاحتفاظ نصف قطر الزر. استخدامه للإجراءات ذات الصلة على نفس الكائن. لتحديد قيمة واحدة من عدة، استخدم [عنصر التحكم الذكي المجزأ](/ar/smart/actions/segmented/)، الذي يدعم أزرار أو مسار راحة مع مؤشر التحديد.
 
@@ -113,7 +113,7 @@ whenLoader(() => SF.Loader.ready('ButtonGroup', () => {
 |:---|:---|:---|
 | `--sf-button-group-background-color` | ملء بقية المسار المجزأة. | `var(--sf-surface-container)`، يختلف حسب النمط |
 | `--sf-button-group-padding` | الحشو حول المسار المجزأ والتباعد بين الأجزاء. يحافظ على زوايا مؤشر الاختيار متحدة المركز. | `var(--sf-a4)`، يختلف حسب النمط والحجم |
-| `--sf-button-group-radius` | نصف قطر الزاوية للجزء ومؤشر حجم الزر أسفل التحديد. يضيف المسار حشوته إلى هذا نصف القطر للحفاظ على الزوايا متحدة المركز. السمة `radius` الصريحة لها الأسبقية. | `var(--sf-button-radius, var(--sf-radius--ui))`، يختلف حسب النمط والحجم |
+| `--sf-button-group-radius` | نصف قطر زوايا المسار. يستخدم افتراضيًا نصف قطر النظام نفسه المستخدم في الأزرار المجاورة. يُطرح الحشو الداخلي من نصف القطر لحساب نصف قطر زوايا المقطع ومؤشر التحديد، بحد أدنى قدره `a2` كي تظل الانحناءات متحدة المركز. إذا عُيّنت السمة `radius`، تكون لها الأولوية. | `var(--sf-button-radius, var(--sf-radius--ui))`، يختلف حسب النمط والحجم |
 | `--sf-button-group-color` | يستريح التسمية ولون رمز من شريحة غير محددة. تحوم، الضغط، وحالات المعوقين الاحتفاظ الألوان الخاصة بهم. | `var(--sf-on-surface-container-variant)`، يختلف حسب النمط |
 | `--sf-button-group-plate-background-color` | ملء المؤشر تحت الجزء المحدد. تحتفظ الدولة المعوقين ملء الخاصة بها. | `var(--sf-place--plate, light-dark(var(--sf-surface-raised), var(--sf-surface-container-active)))`، يختلف حسب النمط والمخطط |
 | `--sf-button-group-plate-color` | التسمية، رمز، والعد اللون على مؤشر الجزء المحدد. | `var(--sf-place--on-plate, var(--sf-on-surface))`، يختلف حسب النمط والمخطط |
@@ -132,12 +132,13 @@ whenLoader(() => SF.Loader.ready('ButtonGroup', () => {
 | المتغيّر | افتراضي | الضوابط. |
 |:---|:---|:---|
 | `--sf-button-group--count-gap` | غير محدد. مجموعة من قبل المعدلات مثل `.sf-button-group.sf-button-group--segmented`: `var(--sf-ui-1--text-space-x)` | `margin-inline-start` |
-| `--sf-button-group--padding` | غير محدد. مجموعة من قبل المعدلات مثل `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))` | `--sf-button-group--radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
+| `--sf-button-group--padding` | لا توجد قيمة افتراضية. يحدّدها الصنف المعدِّل، مثل `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))` | `--sf-button-group--plate-inner-radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
 | `--sf-button-group--plate-fill` | غير محدد. مجموعة من قبل المعدلات مثل `.sf-button-group--segmented.sf-button-group--primary`: `var(--sf-button-group-plate-background-color, var(--sf-primary))` | `--sf-button--background-color`, `background-color` |
-| `--sf-button-group--plate-radius` | غير محدد. مجموعة من قبل المعدلات مثل `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))` | `--sf-button-group--radius`, `border-radius` |
+| `--sf-button-group--plate-inner-radius` | لا توجد قيمة افتراضية. يحدّدها الصنف المعدِّل، مثل `.sf-button-group.sf-button-group--segmented`: `max(var(--sf-a2), calc(var(--sf-button-group--plate-radius) - var(--sf-button-group--padding)))` | `border-radius` |
+| `--sf-button-group--plate-radius` | لا توجد قيمة افتراضية. يحدّدها الصنف المعدِّل، مثل `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))` | `--sf-button-group--radius`, `--sf-button-group--plate-inner-radius` |
 | `--sf-button-group--plate-shadow` | غير محدد. مجموعة من قبل المعدلات مثل `.sf-button-group--segmented.sf-button-group--primary`: `none` | `--sf-button--box-shadow`, `box-shadow` |
 | `--sf-button-group--plate-variant` | غير محدد. مجموعة من قبل المعدلات مثل `.sf-button-group--segmented.sf-button-group--plate-raised`: `var(--sf-on-surface-raised-variant)` | `--sf-on-surface-variant` |
-| `--sf-button-group--radius` | غير محدد. مجموعة من قبل المعدلات مثل `.sf-button-group.sf-button-group--segmented`: `calc(var(--sf-button-group--plate-radius) + var(--sf-button-group--padding))` | `border-radius` |
+| `--sf-button-group--radius` | لا توجد قيمة افتراضية. يحدّدها الصنف المعدِّل، مثل `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group--plate-radius)` | `border-radius` |
 | `--sf-button-group--segment-padding-block` | غير محدد. مجموعة من قبل المعدلات مثل `.sf-button-group--segmented > .sf-button-group-segment`: `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-top) - var(--sf-button-group--padding)))` | `padding-top`, `padding-bottom`, `padding-block`, `padding-left`, `padding-right`, `padding-inline` |
 | `--sf-button-group--segment-padding-inline-end` | غير محدد. مجموعة من قبل المعدلات مثل `.sf-button-group--segmented > .sf-button-group-segment`: `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-end) - var(--sf-button-group--padding)))` | `padding-inline-end` |
 | `--sf-button-group--segment-padding-inline-start` | غير محدد. مجموعة من قبل المعدلات مثل `.sf-button-group--segmented > .sf-button-group-segment`: `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-start) - var(--sf-button-group--padding)))` | `padding-inline-start` |

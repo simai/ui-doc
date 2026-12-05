@@ -6,7 +6,7 @@ profile: reference
 
 # الأزرار
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.23.0]{variant=outline scheme=on-surface size=1/2}
 
 يقوم الزر بتشغيل إجراء على الصفحة الحالية، مثل حفظ التغييرات أو إرسال نموذج أو تأكيد تحديد. للتنقل، استخدم رابطًا. بالنسبة للإجراءات التي لا تحتوي على علامة مرئية، استخدم [زر أيقونة](/ar/components/actions/icon-buttons/).
 

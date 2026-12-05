@@ -5,9 +5,11 @@ description: "يعرض مجموعة سجلات من الخادم في جدول �
 
 # الجدول
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.41.1]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.40.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
 
-يعرض مكوّن عرض البيانات السجلات في جدول، مثل المنتجات والطلبات والمستخدمين. توجد أدوات البحث والتصفية فوق الجدول، والتحديد والإجراءات في الصفوف، والتنقل بين الصفحات أسفله. ويمكن للمستخدم تخصيص الأعمدة. يلائم الجدول قوائم الإدارة التي تضم سجلات كثيرة تحتاج إلى المقارنة بحسب الأعمدة. يتولى التطبيق إدارة البيانات والأذونات وتنفيذ الإجراءات. يعرض `<sf-view-table>` ما يتلقاه من بيانات، ويبلّغ التطبيق بمقاصد المستخدم عبر الأحداث. يضم `<sf-view>` الجدول ويربطه بالتطبيق عبر منفذ المضيف. كلا العنصرين من مجموعة `view`.
+استخدم عرض البيانات عند مقارنة عدد كبير من السجلات في جدول إداري. يظهر البحث وعوامل التصفية أعلى الجدول، والاختيار والإجراءات في الصفوف، وأدوات التنقّل بين الصفحات أسفله. يمكن للمستخدم تخصيص الأعمدة. يدير التطبيق البيانات والصلاحيات والإجراءات. ويعرض الجدول البيانات التي يتلقّاها ويبلّغ التطبيق بطلبات المستخدم.
+
+يعرض `<sf-view-table>` الجدول، ويحيط به `<sf-view>` ويربطه بالتطبيق عبر منفذ المضيف. كلاهما جزء من مجموعة `view`.
 
 **مكوّن مجموعة `view`.** يُوزّع ضمن [SIMAI View](/ar/sets/view/) (`simai/ui-view`، وحزمة npm هي `@simai-studio/view`) بترخيص [Pro](/ar/sets/licence/)، وهو مستقل عن إصدار SIMAI Framework. تجد إصدارات مكوّنات المجموعة في قسم [إصدار المجموعة](/ar/sets/view/#إصدار-المجموعة).
 
@@ -382,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## مرجع API
 
-جُمّع المرجع من بيانات مكوّنات حزمة `view` في الإصدار `view-576ff3348e33` فوق إصدار Framework `ui-da57c86bfa12`. ويتحدث مع الإصدار. لتصحيح الوصف، عدّل البيان.
+جُمّع المرجع من بيانات مكوّنات حزمة `view` في الإصدار `view-b3726e054f88` فوق إصدار Framework `ui-22467e65a6a9`. ويتحدث مع الإصدار. لتصحيح الوصف، عدّل البيان.
 
 تقابل كل سمة خاصية في العنصر بالاسم نفسه بصيغة camelCase: `search-placeholder` تقابل `searchPlaceholder`. اسم خاصية السمة `template` هو `templateName`.
 
@@ -392,7 +394,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 |:---|:---|
 | الوسم | `<sf-view>` |
 | الغرض | عرض بيانات يديره العنصر، مع شريط أدوات ومحتوى وتنقل بين الصفحات حول منفذ بيانات مستقل. |
-| العقد | `smart.view`, الإصدار `1.41.1` |
+| العقد | `smart.view`, الإصدار `1.42.0` |
 | التوزيع | حزمة `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [دورة الحياة](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي، فقد تتغير واجهة API بين الإصدارات |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | `host-required` |
@@ -518,8 +520,8 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 #### المصدر
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view/rule.js#name=cl-view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view/rule.js#name=cl-view`
 
 ### `<sf-view-table>`
 
@@ -527,7 +529,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 |:---|:---|
 | الوسم | `<sf-view-table>` |
 | الغرض | عرض متكامل لمجموعة بيانات من الخادم، مع البحث والتصفية وإعدادات الجدول وإجراءات الصفوف والإجراءات الجماعية والتنقل بين الصفحات. |
-| العقد | `smart.view-table`, الإصدار `1.40.1` |
+| العقد | `smart.view-table`, الإصدار `1.41.0` |
 | التوزيع | حزمة `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [دورة الحياة](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي، فقد تتغير واجهة API بين الإصدارات |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | `host-required` |
@@ -571,7 +573,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 - `column-search-empty-text` — `string`. يظهر بدل قائمة إعدادات الأعمدة عندما لا يجد البحث أي حقل.
 - `vertical-scroll` — `string`, القيمة الافتراضية `self`, القيم: `self`, `page`. يختار التمرير داخل الجدول أو على مستوى الصفحة. وهو سلسلة نصية بإحدى القيمتين.
 - `filter-apply-text` — `string`. تسمية زر التطبيق في نافذة التصفية. عند وجود تعديلات مسوّدة يُلحق بالتسمية عدد الشروط المتأثرة بالضغط. إعداد سابق للجدول تتولاه الحاويات `sf-view` و`sf-pagination` و`sf-bulk-actions`. يعمل بالسلوك السابق حتى 2027-01-01. ويسجل الجدول المستقل استخدامه مرةً في `SF.deprecations`.
-- `layout` — `string`, القيمة الافتراضية `auto`, القيم: `auto`, `table`, `list`. يضبط العرض كجدول أو قائمة سجلات مضغوطة أو `auto` (الافتراضي بدءًا من 1.19.0). يعرض `auto` جدولًا حتى يقل عرض الحاوية عن `list-below` بالبكسل، ثم يعرض قائمة. تُبقي `table` العرض جدولًا مهما ضاق، وتتيح التمرير الأفقي في الحاوية الضيقة مع تثبيت العمود الأول. عند `layout-switch` تكون الأولوية لاختيار المستخدم.
+- `layout` — `string`, القيمة الافتراضية `auto`, القيم: `auto`, `table`, `list`. يضبط العرض كجدول أو قائمة سجلات مضغوطة أو `auto` (الافتراضي). يعرض `auto` جدولًا حتى يقل عرض الحاوية عن `list-below` بالبكسل، ثم يعرض قائمة. تُبقي `table` العرض جدولًا مهما ضاق، وتتيح التمرير الأفقي في الحاوية الضيقة مع تثبيت العمود الأول. عند `layout-switch` تكون الأولوية لاختيار المستخدم.
 - `layout-switch` — `boolean`, القيمة الافتراضية `false`. مفتاح بين القائمة والجدول، من `sf-segmented` بأيقونتين في شريط الأدوات قبل «إنشاء». يُحفظ اختيار المستخدم مع إعدادات الجدول (`preferences-key` أو `table-settings-key` أو `remember-widths`، وإلا فعلى مستوى الصفحة) ومع إعدادات طريقة العرض المحفوظة. عند تفعيله تُقرأ `layout="table"` كـ `auto`. إذا قل العرض عن `list-below` تظهر القائمة وحدها ويختفي المفتاح. إعداد سابق للجدول تتولاه الحاويات `sf-view` و`sf-pagination` و`sf-bulk-actions`. يعمل بالسلوك السابق حتى 2027-01-01. ويسجل الجدول المستقل استخدامه مرةً في `SF.deprecations`.
 - `list-below` — `number`, القيمة الافتراضية `600`. عرض الحاوية بالبكسل الذي عند النزول دونه يتحول `auto` إلى القائمة المضغوطة.
 - `list-fields` — `number`, القيمة الافتراضية `3`. عدد الحقول الظاهرة أسفل العنوان في القائمة المضغوطة. تُختار حسب أولوية الأعمدة.
@@ -704,8 +706,8 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 #### المصدر
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table/rule.js#name=cl-view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table/rule.js#name=cl-view-table`
 
 ## انظر أيضًا
 

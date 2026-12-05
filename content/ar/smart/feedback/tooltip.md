@@ -5,7 +5,7 @@ description: "اعرض سطح تلميح قصير يحتوي على نصّ وش�
 
 # التلميح
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
 
 تعرض تلميحة الأدوات نصًا موجزًا بجانب عنصر، مثل قيمة إبهام شريط التمرير أو شرحًا لرقم أو اختصار لوحة مفاتيح. مالكها، على سبيل المثال [نطاق المنزلق](/ar/smart/forms/range-slider/)، يكتشف تحوم، ويضع السطح، ويعرضه.
 
@@ -98,13 +98,13 @@ description: "اعرض سطح تلميح قصير يحتوي على نصّ وش�
 
 | | |
 |:---|:---|
-| الوسم | `<sf-tooltip>`، عقد `smart.tooltip` الإصدار `1.5.5` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| الوسم | `<sf-tooltip>`، عقد `smart.tooltip` الإصدار `1.5.6` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | يتم تحريرها واستخدامها في المنتجات. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كتلميح أداة مع اسم المقدمة من المكون. لوحة المفاتيح: `Esc` يغلق تلميح أداة مفتوحة ويترك التركيز في المكان. |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tooltip` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tooltip` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
 
 ## انظر أيضًا
 

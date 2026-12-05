@@ -5,9 +5,9 @@ description: "نافذة محادثة كاملة تعمل عبر منفذ الم
 
 # نافذة المحادثة
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.14.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
 
-يعرض `<sf-chat-window>` قائمة المحادثات والمحادثة المفتوحة وحقل الكتابة واختيار المحاور وقسم «ملفاتي». يجلب المحمّل المكوّنات تلقائيًا: [قائمة المحادثات](/ar/sets/chat/chat-threads/)، و[الموجز](/ar/smart/content/list-feed/)، و[حقل المحادثة](/ar/sets/chat/chat-composer/)، و[اختيار المحاور](/ar/sets/chat/chat-interlocutor/)، و[رسالة المحادثة](/ar/sets/chat/chat-message/).
+تضمّ نافذة المحادثة قائمة المحادثات والمحادثة المفتوحة وحقل الكتابة ومحدِّد الطرف الآخر و«ملفاتي». يجلب المحمّل مكوّناتها تلقائيًا: [قائمة المحادثات](/ar/sets/chat/chat-threads/)، و[الموجز](/ar/smart/content/list-feed/)، و[حقل المحادثة](/ar/sets/chat/chat-composer/)، و[محدِّد الطرف الآخر](/ar/sets/chat/chat-interlocutor/)، و[رسالة المحادثة](/ar/sets/chat/chat-message/). استخدم النافذة عندما تحتاج إلى واجهة محادثة متكاملة.
 
 يمرّر المضيف البيانات إلى النافذة ويستجيب للإجراءات ويتولّى الاتصال بالشبكة والصلاحيات والتكاليف والذاكرة وتسليم الرسائل. تحتفظ النافذة بحالة الصفحة، مثل مسودة كل محادثة والردود التي أُعيد طلبها وموضع التركيز.
 
@@ -130,7 +130,7 @@ chat.addEventListener('sf-chat-window-open', (event) => {
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-781e310b0302` المبني على Framework ‏`ui-da57c86bfa12`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-1b76c55e12c8` المبني على Framework ‏`ui-22467e65a6a9`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة بالاسم نفسه بصيغة camelCase. تقابل `search-placeholder` الخاصية `searchPlaceholder`. تقابل السمة `template` الخاصية `templateName`.
 
@@ -138,7 +138,7 @@ chat.addEventListener('sf-chat-window-open', (event) => {
 |:---|:---|
 | الوسم | `<sf-chat-window>` |
 | الوظيفة | نافذة كاملة عبر `simai.chat-port` 1.0.0. تعرض المحادثات والأرشيف والبحث والتثبيت والصفحات، والرسائل والاقتراحات والتقييم وتوضيح المهمة، وحقل المرفقات وقائمة انتظار الأسئلة والبحث داخل المحادثة والمحاور و«ملفاتي». يتولّى التطبيق الشبكة والبيانات والاستجابة لكل إجراء عبر المنفذ أو `settle`. |
-| العقد | `smart.chat-window`، الإصدار `1.14.6` |
+| العقد | `smart.chat-window`، الإصدار `1.15.0` |
 | التوزيع | حزمة `chat` (`SF_BOOT_CONFIG.packages.chat`) |
 | [دورة الحياة](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. قد تتغيّر واجهة API بين الإصدارات. |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | `host-required` |
@@ -247,8 +247,8 @@ chat.addEventListener('sf-chat-window-open', (event) => {
 
 ### المصدر
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window/rule.js#name=cl-chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window/rule.js#name=cl-chat-window`
 
 ## انظر أيضًا
 

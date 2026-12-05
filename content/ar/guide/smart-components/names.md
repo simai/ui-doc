@@ -231,7 +231,7 @@ description: "Smart أسماء علامات المكوّنات والعائلا�
 
 ### الأسماء السابقة حسب العنصر
 
-الجداول أدناه تأتي من بيانات الإصدار `ui-da57c86bfa12` وحزمها ويتم تحديثها مع تلك البيانات. العمود الأخير يعطي تاريخ قطع للاسم السابق، حيثما تم تحديده. يصف عمود الحالة التوافق والإبلاغ عن الاستنكار. استخدم العمود الأول في الترميز الجديد.
+الجداول أدناه تأتي من بيانات الإصدار `ui-22467e65a6a9` وحزمها ويتم تحديثها مع تلك البيانات. العمود الأخير يعطي تاريخ قطع للاسم السابق، حيثما تم تحديده. يصف عمود الحالة التوافق والإبلاغ عن الاستنكار. استخدم العمود الأول في الترميز الجديد.
 
 #### `<sf-accordion>`
 
@@ -440,6 +440,7 @@ description: "Smart أسماء علامات المكوّنات والعائلا�
 | `status="error"` | `status="danger"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status` | `destructive` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
+| إضافة `state="waiting"` والسمة `waiting-text` | الحالات القائمة: `open`, `pending`, `accepted`, `declined`, `expired` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-confirm-change>`
 
@@ -447,6 +448,7 @@ description: "Smart أسماء علامات المكوّنات والعائلا�
 |:---|:---|:---|:---|
 | `status="error"` | `status="danger"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| إضافة `state="waiting"` والسمة `waiting-text` | الحالات القائمة: `open`, `pending`, `accepted`, `declined`, `expired` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | الحدث `sf-confirm-change-answer` | `sf-change-confirm-accept` | مدعمة كاسم مستعار | — |
 | الحدث `sf-confirm-change-answer` | `sf-change-confirm-decline` | مدعمة كاسم مستعار | — |
 | الحدث `sf-confirm-change-expired` | `sf-change-confirm-expire` | مدعمة كاسم مستعار | — |
@@ -792,6 +794,7 @@ description: "Smart أسماء علامات المكوّنات والعائلا�
 | الاسم | الاسم السابق | الحالة | احذف بعد |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
+| `first-level="rail"` | `appearance="rail"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | الحدث `sf-menu-navigate` | `sf-menu:navigate` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | الحدث `sf-menu-toggle` | `sf-menu:toggle` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 

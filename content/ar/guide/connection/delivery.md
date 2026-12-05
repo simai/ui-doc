@@ -25,17 +25,17 @@ description: "تُطوَّر مصادر الإطار في مستودع واحد 
 
 الإصدار إيداع بناء واحد في `ui`. ويتكوّن معرّفه من أول 12 محرفًا من معرّف ذلك الإيداع:
 
-|البند|القيمة للإصدار `ui-da57c86bfa12`|
+|البند|القيمة للإصدار `ui-22467e65a6a9`|
 |:---|:---|
-|معرّف الإصدار| `ui-da57c86bfa12` |
-|إيداع `ui` الكامل (للنسخة الذاتية وتثبيت الإصدار في المشروع)| `da57c86bfa12fe4449c50b5a412028220d5beb3b` |
-|نسخة حزمة npm ‏`@simai-studio/ui` (لعنوان CDN)| `5.20261128.1600` |
-|إيداع المصدر `ui-source` (الحقل `framework.lock.json` في الحزمة)| `a3c7589a8d328ec67a2e7293aa83067c07e32c4a` |
+|معرّف الإصدار| `ui-22467e65a6a9` |
+|إيداع `ui` الكامل (للنسخة الذاتية وتثبيت الإصدار في المشروع)| `22467e65a6a9c6995d5157fc0ae0c2a9856d2d04` |
+|نسخة حزمة npm ‏`@simai-studio/ui` (لعنوان CDN)| `5.20261203.445` |
+|إيداع المصدر `ui-source` (الحقل `framework.lock.json` في الحزمة)| `4b03a636dfc51e23d0976e230eca0d18730b031c` |
 |إيداع أداة البناء `ui-builder`| `58fc73027f3b40a9f6fcc82f67e89542e4f1fb05` |
-|سجل الإصدار|‏`contracts/releases/ui-da57c86bfa12.lock.json` في المستودع `ui`، أُضيف في الإيداع `cd0a3bce4da73a3abcaa319add5a94bb8c5c3e11`|
+|سجل الإصدار|‏`contracts/releases/ui-22467e65a6a9.lock.json` في المستودع `ui`، أُضيف في الإيداع `8bceaf3ebea5a82395242fffb14067a875cfcc43`|
 |حزمة المنتج `pro` المبنية لهذا الإصدار|المصدر `simai/ui-pro`، والإيداع `cfaab360bb397013e3eadec139b60b9d9b9f14e4` (انظر [حزم مكوّنات المنتجات](/ar/guide/introduction/structure/#حزم-مكوّنات-المنتجات))|
 
-**لا تُوسم الإصدارات بوسوم Git.** تكون قيمة `tag` في سجل الإصدار هي `null`، لذلك لا يوجد عنوان على هيئة `simai/ui@ui-da57c86bfa12`. للحصول على نسخة ذاتية الاستضافة استخدم معرّف الإيداع الكامل؛ أما عند استخدام CDN فاستخدم نسخة حزمة npm الموافقة للإصدار (انظر [حزمة npm](#حزمة-npm)).
+**لا تُوسم الإصدارات بوسوم Git.** تكون قيمة `tag` في سجل الإصدار هي `null`، لذلك لا يوجد عنوان على هيئة `simai/ui@ui-22467e65a6a9`. للحصول على نسخة ذاتية الاستضافة استخدم معرّف الإيداع الكامل؛ أما عند استخدام CDN فاستخدم نسخة حزمة npm الموافقة للإصدار (انظر [حزمة npm](#حزمة-npm)).
 
 يحتفظ `ui/contracts/releases/` **بسجل للإصدار** في `ui-<المراجعة>.lock.json` وفق المخطط `contracts/schema/framework-release-lock.v2.schema.json`. يورد السجل مراجعة الإصدار وآخر إيداع كتب كل جزء من التوزيعة (`distr` و`distr/smart`) ومراجع المصدر وأداة البناء وبصمات الأرشيفات. قارن ملفات الخادم بهذه القيم للتحقق من أنها تنتمي إلى الإصدار الذي اجتاز الاختبارات.
 
@@ -63,9 +63,9 @@ git log --diff-filter=A --format='%cs %s' -- 'contracts/releases/ui-*.lock.json'
 **الحصول على ملفات الإصدار.** استخرج المجلد `distr/` من المستودع `simai/ui` عند إيداع الإصدار الكامل وتحقّق من مطابقته لسجل الإصدار:
 
 ```bash
-git archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | shasum -a 256
+git archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
 # يساوي runtime_sources.core.archive_sha256
-git rev-parse da57c86bfa12fe4449c50b5a412028220d5beb3b:distr
+git rev-parse 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr
 # يساوي runtime_sources.core.runtime_tree
 ```
 
@@ -77,18 +77,18 @@ git rev-parse da57c86bfa12fe4449c50b5a412028220d5beb3b:distr
 
 يُنشر كل إصدار في حزمة npm ‏[`@simai-studio/ui`](https://www.npmjs.com/package/@simai-studio/ui). تُستخدم هذه الحزمة للتحميل من CDN؛ إذ يقدّم كل من jsDelivr وunpkg أي ملف من الحزمة عبر عنوان يتضمن نسختها.
 
-| CDN |عنوان المجلد `distr/` للإصدار `ui-da57c86bfa12`|
+| CDN |عنوان المجلد `distr/` للإصدار `ui-22467e65a6a9`|
 |:---|:---|
-| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/` |
-| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261128.1600/distr/` |
+| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/` |
+| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` |
 
 اجعل عنوان المجلد قيمة `window.sfPath`. وستجد ملف أنماط النواة وبرنامجها النصي فيه على المسارين `core/css/core.css` و`core/js/core.js` (انظر [ترتيب التحميل](/ar/guide/connection/project-setup/#ترتيب-التحميل)).
 
 **نسخة الحزمة.** تُشتق من تاريخ إيداع الإصدار ووقته بالتوقيت العالمي UTC وفق الصيغة `5.<السنة><الشهر><اليوم>.<الساعة><الدقيقة>`. تُحذف الأصفار البادئة في الجزء الأخير، فينتج عن الساعة 09:05 ‏`905`، وعن 15:59 ‏`1559`. يعيّن الإيداع الإصدار، بينما تحدد النسخة عنوانه في npm. يبيّن الحقل `simai` في ملف الحزمة `package.json` الإصدار الموافق:
 
 ```bash
-npm view @simai-studio/ui@5.20261128.1600 simai
-# { release: 'ui-da57c86bfa12', commit: 'da57c86bfa12fe4449c50b5a412028220d5beb3b' }
+npm view @simai-studio/ui@5.20261203.445 simai
+# { release: 'ui-22467e65a6a9', commit: '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04' }
 ```
 
 **محتويات الحزمة.** تضم المجلد `distr/` من الإصدار مع اختلافين عن المستودع `ui`. تُضمَّن النواة (`distr/core/`) بنسختيها المقروءة والمصغّرة، أما وحدات الأدوات والمكوّنات العادية والذكية فتتوافر بصيغها المصغّرة فقط (`<الاسم>.min.css`، ‏`<الاسم>.min.js`). ولا توجد نسخ `.gz`. يستخدم المحمّل الوحدات المصغّرة افتراضيًا، ويستخدمها أيضًا في وضع التصحيح عند غياب النسخة المقروءة. تجد الوحدات المقروءة في التوزيعة الكاملة من مستودع `ui` (انظر [الملفات المصغّرة](/ar/guide/connection/loader/#الملفات-المصغّرة)). وبجانب `distr/` يوجد الملف `package-manifest.json`، وهو يحدّد الإصدار والإيداع والنسخة وبصمة SHA-256 لكل ملف بصيغة `sha256-…` المقبولة في السمة `integrity`.

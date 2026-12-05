@@ -5,7 +5,7 @@ description: "أرشد المستخدم خلال مهمة متعددة الخط�
 
 # معالج الخطوات
 
-:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
 
 استخدم معالجًا لمهمة لمرة واحدة حيث يعمل التطبيق بين الخطوات، مثل إعداد الخادم الأولي أو التثبيت أو استيراد CSV أو إضافة حزمة أو إنشاء موقع. يعرض إطار `sf-wizard` التقدم وعنوان الخطوة الحالية ووصفها وجسمها وصف واحد من الأزرار. يحتوي كل طفل `sf-wizard-step` على جسم خطوة: حقول نموذج Framework أو صورة أو حالة أو قائمة تغييرات مقترحة.
 
@@ -245,12 +245,12 @@ wizard.addEventListener('sf-wizard-submit', async (event) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-wizard>`، عقد `smart.wizard` الإصدار `1.5.5` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | مكون التجربة. موثقة ومختبرة في سيناريو خاص بها. لم يتم اختبارها بعد في المنتجات وقد تتغير في الإصدارات المستقبلية. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بمساحة بينما يتم تحميل الكود (يكتب الخادم `data-sf-skeleton="block"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمنطقة صفحة مسمى. علامة التبويب يتحرك من خلال متابعة في وقت لاحق، الخطوات المتاحة، والحقول، والعودة، تخطي، والعمل الأساسي. أدخل في حقل يقدم الخطوة. الهروب في مشروط أو درج يحفظ مشروع ويغلق دون دفع، ينبعث منها وثيقة مع الهروب سبب. |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/wizard` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-wizard` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard` |
 
 ### `<sf-wizard-step>`
 
@@ -291,13 +291,13 @@ wizard.addEventListener('sf-wizard-submit', async (event) => {
 
 | | |
 |:---|:---|
-| الوسم | `<sf-wizard-step>`، عقد `smart.wizard-step` الإصدار `1.0.8` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| الوسم | `<sf-wizard-step>`، عقد `smart.wizard-step` الإصدار `1.0.9` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | مكون التجربة. موثقة ومختبرة في سيناريو خاص بها. لم يتم اختبارها بعد في المنتجات وقد تتغير في الإصدارات المستقبلية. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بمساحة بينما يتم تحميل الكود (يكتب الخادم `data-sf-skeleton="block"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | يوفر المكون اسمه الخاص وليس له دور مخصص لقارئ الشاشة. التحكم في لوحة المفاتيح: علامة التبويب. |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/wizard-step` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-wizard-step` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard-step` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard-step` |
 
 ## انظر أيضًا
 

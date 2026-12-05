@@ -165,12 +165,12 @@ facts.addEventListener('sf-list-description-navigate', (event) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-list-description>`، عقد `smart.list-description`، الإصدار `1.4.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمجموعة. تقديم تسمية أو `aria-label`. علامة التبويب يتبع ترتيب القراءة من خلال إجراءات القسم، علامات المساعدة، وصلات القيمة، أزرار النسخ، إجراءات البند، و، مع `overflow="truncate"`، القيم المجزأة. أدخل يتبع الرابط، نسخ، أو تشغيل الإجراء. |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list-description` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list-description` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-description` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-description` |
 
 ## انظر أيضًا
 

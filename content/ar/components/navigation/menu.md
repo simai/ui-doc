@@ -6,7 +6,7 @@ profile: reference
 
 # القائمة
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
 
 تؤدي القائمة إلى أقسام موقع أو منطقة معينة أو حساب مستخدم. يمكنها توسيع مجموعات الأقسام المتداخلة. يدعم نفس المكوّن شريطًا جانبيًا رأسيًا ورأسًا أفقيًا وشجرة مستندات. استخدم [قائمة السياق](/ar/components/navigation/context-menu/) للإجراءات على كائن محدد. يبني [قائمة المكوّنات الذكية](/ar/smart/navigation/menu/) القوائم من البيانات ويتتبع الصفحة الحالية والحالات الفرعية. يتخطى البرنامج النصي المستند إلى فئته الترميز الذي تم إنشاؤه بواسطة المكوّن الذكي.
 

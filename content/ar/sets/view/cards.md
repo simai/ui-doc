@@ -7,7 +7,7 @@ description: "يعرض sf-view-cards سجلات مجموعة view في شبكة 
 
 :badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
 
-يعرض `<sf-view-cards>` السجلات في شبكة. لكل بطاقة غلاف (صورة من حقل ملفات) وعنوان وما يصل إلى أربعة حقول. يعتمد عدد الأعمدة على العرض المتاح. عند الضغط على «عرض المزيد» أسفل الشبكة، يرسل التطبيق الدفعة التالية من السجلات وتضيفها الشبكة إلى نهايتها.
+يرتّب عرض البطاقات السجلات في شبكة يتكيّف عدد أعمدتها مع المساحة المتاحة. تعرض كل بطاقة صورة غلاف من حقل ملف وعنوانًا وما يصل إلى أربعة حقول. يطلب زر «عرض المزيد» دفعةً أخرى من التطبيق ويضيفها إلى نهاية الشبكة. استخدم البطاقات إذا كانت الصور تساعد في تمييز السجلات، مثل المنتجات أو الصور أو المستندات ذات الأغلفة.
 
 **مكوّن من مجموعة `view`، بإصدار تجريبي.** يأتي ضمن [SIMAI View](/ar/sets/view/) (`simai/ui-view`، وحزمة npm ‏`@simai-studio/view`) بترخيص [Pro](/ar/sets/licence/). تجد إصدار المكوّن المضمّن في الحزمة في قسم [إصدار المجموعة](/ar/sets/view/#إصدار-المجموعة).
 
@@ -71,7 +71,7 @@ description: "يعرض sf-view-cards سجلات مجموعة view في شبكة 
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `view`، الإصدار `view-576ff3348e33` المبني على إصدار Framework ‏`ui-da57c86bfa12`، ويُحدّث مع كل إصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `view`، الإصدار `view-b3726e054f88` المبني على إصدار Framework ‏`ui-22467e65a6a9`، ويُحدّث مع كل إصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة في العنصر بالاسم نفسه بصيغة camelCase. فمثلًا، تقابل `search-placeholder` الخاصية `searchPlaceholder`. اسم خاصية السمة `template` هو `templateName`.
 
@@ -135,5 +135,5 @@ description: "يعرض sf-view-cards سجلات مجموعة view في شبكة 
 
 ### المصدر
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards/rule.js#name=cl-view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards/rule.js#name=cl-view-cards`

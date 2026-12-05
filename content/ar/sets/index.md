@@ -43,8 +43,8 @@ description: "تجمع كل مجموعة مكوّنات ذكية جاهزة لم
 
 واجهة الإدارة بما فيها قائمة المسؤول `sf-admin-menu` لأقسام الموقع عبر منفذ التنقّل والبحث وقائمة الكائن ووضع التحرير والإعدادات، وإطار الصفحة `sf-admin-shell` وقائمة الإشعارات `sf-admin-notifications` ومؤشّر المهام الخلفية `sf-admin-activity`.
 
-- الإصدار: **1.2.3**، معرّف الإصدار `admin-dfdf718c8ae4` بتاريخ 2026-11-27، بُني باستخدام SIMAI Framework `ui-4f5678e8c0ed` (النواة `>=1.67.0`)
-- المكوّنات: `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1 (تمهيدي), `sf-admin-notifications` 1.0.0 (تمهيدي), `sf-admin-activity` 1.0.0 (تمهيدي)
+- الإصدار: **1.3.0**، معرّف الإصدار `admin-5e9efe2d552a` بتاريخ 2026-11-30، بُني باستخدام SIMAI Framework `ui-23a7f858ed53` (النواة `>=1.67.0`)
+- المكوّنات: `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0 (تمهيدي), `sf-admin-notifications` 1.0.0 (تمهيدي), `sf-admin-activity` 1.0.0 (تمهيدي)
 - حزمة npm: `@simai-studio/admin`، وفي الصفحة `data-sf-sets="admin"`
 - الترخيص: Pro، مجانًا للشركات الصغيرة والاستخدام غير التجاري. تتطلّب الاستخدامات الأخرى ترخيصًا تجاريًا من SIMAI.
 - [دليل المجموعة](/ar/sets/admin/) · [موقع المجموعة admin.simai.io](https://admin.simai.io/)
@@ -67,8 +67,8 @@ description: "تجمع كل مجموعة مكوّنات ذكية جاهزة لم
 
 نافذة الدردشة `sf-chat-window` تجمع قائمة المحادثات والمحادثة الحالية وحقل الإدخال والمشاركين. وتشمل المجموعة الرسالة `sf-chat-message` ومحرّر الرسالة `sf-chat-composer` وأداة اختيار المحاوَر `sf-chat-interlocutor` وقائمة المحادثات `sf-chat-threads`.
 
-- الإصدار: **1.1.2**، معرّف الإصدار `chat-781e310b0302` بتاريخ 2026-11-27، بُني باستخدام SIMAI Framework `ui-4f5678e8c0ed` (النواة `>=1.58.0`)
-- المكوّنات: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- الإصدار: **1.2.0**، معرّف الإصدار `chat-1b76c55e12c8` بتاريخ 2026-12-01، بُني باستخدام SIMAI Framework `ui-4f5678e8c0ed` (النواة `>=1.58.0`)
+- المكوّنات: `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - حزمة npm: `@simai-studio/chat`، وفي الصفحة `data-sf-sets="chat"`
 - الترخيص: Pro، مجانًا للشركات الصغيرة والاستخدام غير التجاري. تتطلّب الاستخدامات الأخرى ترخيصًا تجاريًا من SIMAI.
 - المجموعة المطلوبة: `view` `>=1.3.0 <2.0.0`
@@ -116,8 +116,8 @@ description: "تجمع كل مجموعة مكوّنات ذكية جاهزة لم
 
 يعرض `sf-view` سجلات التطبيق عبر منفذ بيانات. يدعم الجدول `sf-view-table` البحث والتصفية والفرز والترقيم والأعمدة وإجراءات الصفوف. وتتوفّر بطاقة خصائص السجلّ `sf-view-properties` والتدفّق `sf-view-flow` واللوحة `sf-view-board` والبطاقات `sf-view-cards` والتقويم `sf-view-calendar`.
 
-- الإصدار: **1.20.1**، معرّف الإصدار `view-576ff3348e33` بتاريخ 2026-11-28، بُني باستخدام SIMAI Framework `ui-4f5678e8c0ed` (النواة `>=1.69.0`)
-- المكوّنات: `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2 (تمهيدي), `sf-view-board` 1.5.2 (تمهيدي), `sf-view-cards` 1.5.4 (تمهيدي), `sf-view-calendar` 1.3.3 (تمهيدي)
+- الإصدار: **1.21.0**، معرّف الإصدار `view-b3726e054f88` بتاريخ 2026-11-30، بُني باستخدام SIMAI Framework `ui-23a7f858ed53` (النواة `>=1.69.0`)
+- المكوّنات: `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2 (تمهيدي), `sf-view-board` 1.5.2 (تمهيدي), `sf-view-cards` 1.5.4 (تمهيدي), `sf-view-calendar` 1.3.3 (تمهيدي)
 - حزمة npm: `@simai-studio/view`، وفي الصفحة `data-sf-sets="view"`
 - الترخيص: Pro، مجانًا للشركات الصغيرة والاستخدام غير التجاري. تتطلّب الاستخدامات الأخرى ترخيصًا تجاريًا من SIMAI.
 - [دليل المجموعة](/ar/sets/view/)

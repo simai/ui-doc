@@ -276,12 +276,12 @@ search.addEventListener('sf-search-navigate', (event) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-search>`، عقد `smart.search` الإصدار `1.13.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | مكون التجربة. موثقة ومختبرة في سيناريو خاص بها. لم يتم اختبارها بعد في المنتجات وقد تتغير في الإصدارات المستقبلية. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمربع حوار. المكون يورد اسمه الخاص. استخدم `Ctrl/Cmd+K` أو `/` خارج حقل نص لفتحه. استخدم  —  و  —  لتحديد نتيجة وأدخل لفتحها. يقوم Esc بمسح الاستعلام أو إغلاق مربع حوار فارغ ويعيد التركيز. |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/search` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-search` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
 
 ## انظر أيضًا
 

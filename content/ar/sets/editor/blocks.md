@@ -18,7 +18,7 @@ description: "استخدم قالب حزمة تأليف الكتل ومولّد�
 
 ستجد في مجلد [`kits/block/`](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block) في مستودع SIMAI Framework قالب البداية والمولّد وأداة التحقق التي تشغّلها على كتلتك. يشير الرابط إلى مصدر الإصدار `ui-1ed6b6c9a040` المعتمد في هذا التوثيق. تقع الأدوات خارج مجلد المصدر `src/`، وتبقى خارج حزمة التوزيع ولا تغيّر إصدارات الوحدات.
 
-أنشئت الكتلتان `sample.quote` و`sample.cards` بالكامل بهذه الأدوات. تعرض الأولى اقتباسًا واسم صاحبه، وتبيّن الثانية كيفية بناء كتلة لها بيانات وموضع في الكتالوج وخيارات ومعاملات تخطيط وفتحة مسمّاة وربط بالمضيف. مصدرهما في `src/core/kits/block/`. ويأتي المثالان كاملين في حزمة `@simai-studio/ui` تحت `distr/core/kits/block/sample-quote/` و`distr/core/kits/block/sample-cards/`. يمكن للمضيف تحميلهما من CDN، مثل `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/kits/block/sample-quote/type.json`.
+أنشئت الكتلتان `sample.quote` و`sample.cards` بالكامل بهذه الأدوات. تعرض الأولى اقتباسًا واسم صاحبه، وتبيّن الثانية كيفية بناء كتلة لها بيانات وموضع في الكتالوج وخيارات ومعاملات تخطيط وفتحة مسمّاة وربط بالمضيف. مصدرهما في `src/core/kits/block/`. ويأتي المثالان كاملين في حزمة `@simai-studio/ui` تحت `distr/core/kits/block/sample-quote/` و`distr/core/kits/block/sample-cards/`. يمكن للمضيف تحميلهما من CDN، مثل `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
 
 ## البدء السريع
 

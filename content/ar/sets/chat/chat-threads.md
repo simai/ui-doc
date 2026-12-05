@@ -7,7 +7,7 @@ description: "يعرض المكوّن أحدث المحادثات أولًا، �
 
 :badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
 
-يعرض `<sf-chat-threads>` محادثات المستخدم مع المساعد أو المشاركين الآخرين، بدءًا بالأحدث. يجمّعها حسب يوم آخر تحديث، ويميّز المحادثة المفتوحة ويتيح إعادة التسمية في موضعها والأرشفة. يطلب الصفحة التالية عندما تظهر نهاية القائمة. يتولّى التطبيق جلب المحادثات وتمريرها إلى المكوّن.
+تعرض القائمة محادثات المستخدم مع المساعدين أو مع أشخاص آخرين، بدءًا من الأحدث. وتجمّعها حسب تاريخ آخر تعديل، وتحدّد المحادثة المفتوحة، وتتيح إعادة تسمية المحادثة أو أرشفتها من القائمة مباشرة. وعندما تظهر نهاية القائمة تطلب الصفحة التالية. يزوّد التطبيق القائمة بالمحادثات. ضعها في العمود الجانبي لواجهة المحادثة.
 
 **مكوّن من مجموعة `chat`.** يأتي ضمن [SIMAI Chat](/ar/sets/chat/) (`simai/ui-chat` وحزمة npm ‏`@simai-studio/chat`) بترخيص [Pro](/ar/sets/licence/). تستخدم أمثلة الصفحة ومرجعها الإصدار المثبّت في الموقع. تشير الشارة إلى إصدار المكوّن ضمن الحزمة. راجع [إصدار المجموعة](/ar/sets/chat/#إصدار-المجموعة) لبقية الإصدارات.
 
@@ -96,7 +96,7 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-781e310b0302` المبني على Framework ‏`ui-da57c86bfa12`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-1b76c55e12c8` المبني على Framework ‏`ui-22467e65a6a9`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة بالاسم نفسه بصيغة camelCase. تقابل `search-placeholder` الخاصية `searchPlaceholder`. تقابل السمة `template` الخاصية `templateName`.
 
@@ -169,5 +169,5 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ### المصدر
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`

@@ -11,16 +11,16 @@ description: "أضف السمة data-sf-sets إلى وسم برنامج النو
 
 ## التحميل بسطر واحد
 
-يحمّل المثال مجموعة المؤثرات مع SIMAI Framework `5.20261128.1600` ويعرض مؤثرًا واحدًا في الصفحة:
+يحمّل المثال مجموعة المؤثرات مع SIMAI Framework `5.20261203.445` ويعرض مؤثرًا واحدًا في الصفحة:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.min.css">
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.min.js" data-sf-sets="effects"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js" data-sf-sets="effects"></script>
 
 <sf-effect effect="aurora-curtain" speed="200"></sf-effect>
 ```
 
-استبدل `5.20261128.1600` بإصدار `@simai-studio/ui` المثبّت في مشروعك، على أن يكون `5.20261103.2154` أو أحدث (راجع [الإصدارات](/ar/guide/connection/versions/)). يبحث Loader في فهرس الإصدارات المشترك عن أحدث إصدار للمجموعة يتوافق مع إصدار إطار العمل. في هذا المثال يختار الإصدار 1.0.0 من `effects` ويحمّله من jsDelivr.
+استبدل `5.20261203.445` بإصدار `@simai-studio/ui` المثبّت في مشروعك، على أن يكون `5.20261103.2154` أو أحدث (راجع [الإصدارات](/ar/guide/connection/versions/)). يبحث Loader في فهرس الإصدارات المشترك عن أحدث إصدار للمجموعة يتوافق مع إصدار إطار العمل. في هذا المثال يختار الإصدار 1.0.0 من `effects` ويحمّله من jsDelivr.
 
 ## تثبيت إصدار المجموعة
 

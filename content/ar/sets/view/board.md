@@ -7,7 +7,7 @@ description: "يعرض sf-view-board السجلات في أعمدة بحسب ق�
 
 :badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
 
-يوزّع `<sf-view-board>` السجلات على أعمدة. يمثّل كل عمود قيمة من حقل واحد، مثل حالة الطلب أو أحد الخيارات أو المسؤول أو «نعم» أو «لا»، وتمثّل كل بطاقة سجلًا. عند نقل بطاقة إلى عمود آخر، يحفظ التطبيق القيمة الجديدة للحقل. يعرض رأس كل عمود اسمه وعدد سجلاته ومجاميعها المالية. يظهر هذا العرض في الواجهة باسم «كانبان».
+توزّع اللوحة السجلات على أعمدة وفق قيمة حقل واحد، مثل حالة الطلب أو الخيار أو المسؤول أو قيمة نعم/لا. تمثّل كل بطاقة سجلًا. عند نقل البطاقة إلى عمود آخر يحفظ التطبيق قيمة الحقل الجديدة. تعرض ترويسة العمود اسمه وعدد السجلات والإجماليات المالية. تُسمّى هذه الواجهة «كانبان». استخدمها عندما تمرّ السجلات بمراحل متعددة.
 
 **مكوّن تجريبي من مجموعة `view`.** يأتي ضمن [SIMAI View](/ar/sets/view/) (`simai/ui-view` وحزمة npm ‏`@simai-studio/view`) بترخيص [Pro](/ar/sets/licence/). تجد رقم الإصدار في قسم [إصدار المجموعة](/ar/sets/view/#إصدار-المجموعة).
 
@@ -94,7 +94,7 @@ board.addEventListener('sf-view-board-move', async (event) => {
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `view`، الإصدار `view-576ff3348e33` المبني على إصدار Framework ‏`ui-da57c86bfa12`، ويُحدّث مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `view`، الإصدار `view-b3726e054f88` المبني على إصدار Framework ‏`ui-22467e65a6a9`، ويُحدّث مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة في العنصر بالاسم نفسه بصيغة camelCase. تقابل السمة `search-placeholder` الخاصية `searchPlaceholder`. اسم خاصية السمة `template` هو `templateName`.
 
@@ -156,5 +156,5 @@ board.addEventListener('sf-view-board-move', async (event) => {
 
 ### المصدر
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board/rule.js#name=cl-view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board/rule.js#name=cl-view-board`

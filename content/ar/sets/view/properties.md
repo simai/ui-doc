@@ -5,7 +5,7 @@ description: "تعرض حقول سجلّ واحد وتتيح تحريرها ضم
 
 # بطاقة السجلّ
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
 
 تعرض بطاقة السجلّ خصائص كائن واحد، مثل طلب أو منتج أو ملف شخصي أو إعدادات موقع.
 تنتظم الحقول في مناطق، وتنتظم المناطق في أقسام. يقرأ المستخدم البطاقة ويحرّر
@@ -452,7 +452,7 @@ view: {
 
 ## مرجع API
 
-يأتي هذا القسم من بيان المكوّن في إصدار حزمة `view` رقم `view-576ff3348e33`، فوق إصدار Framework رقم `ui-da57c86bfa12`، ويُحدّث مع الإصدار. لتصحيح وصف هنا، عدّل البيان.
+يأتي هذا القسم من بيان المكوّن في إصدار حزمة `view` رقم `view-b3726e054f88`، فوق إصدار Framework رقم `ui-22467e65a6a9`، ويُحدّث مع الإصدار. لتصحيح وصف هنا، عدّل البيان.
 
 لكل سمة خاصية على العنصر بالاسم نفسه بصيغة camelCase، مثل `search-placeholder` و`searchPlaceholder`. اسم خاصية السمة `template` هو `templateName`.
 
@@ -460,7 +460,7 @@ view: {
 |:---|:---|
 | الوسم | `<sf-view-properties>` |
 | الغرض | عرض حقول كائن واحد ضمن أقسام ومجموعات وحقول. يرسم كل حقل عارض من مجموعته بحسب النوع، وتأتي البيانات عبر واجهة مستقلة للتطبيق. تُحرّر المجموعة وتُحفظ بضغطة واحدة في مراجعة واحدة. تأتي الخيارات المرجعية في صفحات. تقابل هذه البطاقة عرض البيانات الذي يعرض مجموعة من السجلات. |
-| العقد | `smart.view-properties`، الإصدار `1.33.1` |
+| العقد | `smart.view-properties`، الإصدار `1.33.2` |
 | الحزمة | حزمة `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [دورة الحياة](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. قد تتغيّر واجهة API بين الإصدارات. |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | `host-required` |
@@ -529,7 +529,7 @@ view: {
 - `save-text` — `string`. تسمية إجراء حفظ المجموعة المفتوحة. ينشئ كلّ حفظ مراجعة واحدة.
 - `section-icon-text` — `string`. اسم عنصر اختيار أيقونة القسم أثناء الترتيب.
 - `section-icons` — `string`، فارغ افتراضيًا. أسماء الأيقونات المتاحة للأقسام، مفصولة بمسافة أو فاصلة، مثل `star flag`. عند تركها فارغة تُستخدم 120 أيقونة منتقاة. تحلّ القائمة المخصّصة محلّها.
-- `sections-as` — `string`، الافتراضي `list`، والقيم `list` و`tabs`. يعرض `list` الأقسام في قائمة بجانب المجموعات، بينما يعرض `tabs` صفًا فوقها. منذ الإصدار 1.22.0 يتبع الاختيار الافتراضي موضع المكوّن، فيستخدم قائمة في `panel` وعلامات تبويب على الصفحة. للقيمة الصريحة الأولوية. في اللوحة الجانبية مع القائمة، يضيف عمود الأقسام عرضًا إلى اللوحة وتحتفظ الحقول بعرض `panel-size`. يظهر تخطيط الحقول عموديًا، ويحافظ مقاس `full` على عمود الأقسام، ويعرض الهاتف قائمة من الصفوف.
+- `sections-as` — `string`، الافتراضي `list`، والقيم `list` و`tabs`. يعرض `list` الأقسام في قائمة بجانب المجموعات، بينما يعرض `tabs` صفًا فوقها. يتبع الاختيار الافتراضي موضع المكوّن، فيستخدم قائمة في `panel` وعلامات تبويب على الصفحة. للقيمة الصريحة الأولوية. في اللوحة الجانبية مع القائمة، يضيف عمود الأقسام عرضًا إلى اللوحة وتحتفظ الحقول بعرض `panel-size`. يظهر تخطيط الحقول عموديًا، ويحافظ مقاس `full` على عمود الأقسام، ويعرض الهاتف قائمة من الصفوف.
 - `sections-label` — `string`. الاسم الميسّر لقائمة الأقسام. عند غيابه يستخدم المكوّن لغة الصفحة.
 - `shared-layer-text` — `string`. تسمية الطبقة التي يراها الجميع. يظهر سبب التعطيل الذي يرسله التطبيق لمن لا يملك صلاحية تحريرها.
 - `show-rare` — `boolean`، الافتراضي `false`. يظهر الأقسام والمجموعات والحقول التي وسمها التطبيق بأنها قليلة الاستخدام، دون كتابة البيانات أو تغيير القيم.
@@ -596,7 +596,7 @@ view: {
 الأفعال في أسماء الأحداث، و[نموذج المكوّن ← الواجهة الأساسية](/ar/guide/smart-components/model/#واجهة-قاعدة)
 للأحداث المشتركة للعنصر الأساسي.
 
-- `sf-view-properties-close` — `detail` يساوي `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. تطلب اللوحة إغلاقها بزر الإغلاق أو Esc أو الضغط على الصفحة المعتمة أو «إلغاء»، وتبيّن الحقول التي ستفقد تعديلاتها أو مدخلاتها غير المكتملة. منذ الإصدار 1.18.0، تطلب البطاقة التأكيد أولًا عند وجود مدخلات غير محفوظة. إذا اختار المستخدم «إغلاق دون حفظ»، تكون `asked` مساوية لـ`true` ويستطيع المضيف إغلاقها دون سؤال آخر.
+- `sf-view-properties-close` — `detail` يساوي `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. تطلب اللوحة إغلاقها بزر الإغلاق أو Esc أو الضغط على الصفحة المعتمة أو «إلغاء»، وتبيّن الحقول التي ستفقد تعديلاتها أو مدخلاتها غير المكتملة. تطلب البطاقة التأكيد أولًا عند وجود مدخلات غير محفوظة. إذا اختار المستخدم «إغلاق دون حفظ»، تكون `asked` مساوية لـ`true` ويستطيع المضيف إغلاقها دون سؤال آخر.
 - `sf-view-properties-open-full` — `detail` يساوي `{ id: any, address: string, record_id: any }`. طلب المستخدم فتح الكائن في صفحة مستقلة بالعنوان الذي وفّره التطبيق.
 - `sf-view-properties-saved` — `detail` يساوي `{ id: any, revision?: string }`. تأكيد تنفيذ `group.save` أو `record.save`، وفيه `{id, revision}`.
 - `sf-view-properties-failed` — `detail` يساوي `{ reason: string, message?: string }`. يفيد تعذّر قراءة السجلّ ويتضمّن رمز التطبيق ورسالته في `{reason, message}`. مثال على الرمز `record-unknown` للرابط الذي لم يعد صالحًا.
@@ -627,8 +627,8 @@ view: {
 
 ### المصدر
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties/rule.js#name=cl-view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties/rule.js#name=cl-view-properties`
 
 ## انظر أيضًا
 

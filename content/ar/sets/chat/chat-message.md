@@ -7,7 +7,7 @@ description: "عرض رسالة واحدة: ردّ المساعد مع التن�
 
 :badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
 
-يعرض `<sf-chat-message>` رسالة واحدة. قد تكون ردّ المساعد مع التنسيق والمصادر والتحقّق والتقييم، أو سؤالًا مع مرفقات، أو رسالة بين المشاركين باستخدام قالب `person`. يصدر المكوّن حدثًا عند كل إجراء، ويتولّى المضيف تفسيره والتواصل مع الخادم.
+يعرض مكوّن الرسالة ردًا من المساعد يتضمّن التنسيق والمصادر وعلامة التحقّق والتقييم، أو سؤالًا فيه مرفقات. ويعرض قالب `person` رسالة بين شخصين. يبلّغ المكوّن التطبيق بكل إجراء يتّخذه المستخدم، ويتولّى التطبيق المعالجة والإرسال. استخدمه عند تركيب موجز الرسائل.
 
 **مكوّن من مجموعة `chat`.** يأتي ضمن [SIMAI Chat](/ar/sets/chat/) (`simai/ui-chat` وحزمة npm ‏`@simai-studio/chat`) بترخيص [Pro](/ar/sets/licence/). تستخدم أمثلة الصفحة ومرجعها إصدار الحزمة المثبّت في الموقع. تشير الشارة إلى إصدار المكوّن. راجع [إصدار المجموعة](/ar/sets/chat/#إصدار-المجموعة) لبقية الإصدارات.
 
@@ -114,7 +114,7 @@ log.renderMessage = (message, {view}) => {
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-781e310b0302` المبني على Framework ‏`ui-da57c86bfa12`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-1b76c55e12c8` المبني على Framework ‏`ui-22467e65a6a9`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة بالاسم نفسه بصيغة camelCase. تقابل `search-placeholder` الخاصية `searchPlaceholder`. تقابل السمة `template` الخاصية `templateName`.
 
@@ -176,8 +176,8 @@ log.renderMessage = (message, {view}) => {
 
 ### المصدر
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message/rule.js#name=cl-chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message/rule.js#name=cl-chat-message`
 
 ## انظر أيضًا
 

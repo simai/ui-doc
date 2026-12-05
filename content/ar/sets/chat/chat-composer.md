@@ -7,7 +7,7 @@ description: "حقل كتابة الرسالة وإرفاق الملفات. يد
 
 :badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
 
-يتيح `<sf-chat-composer>` كتابة الرسالة وإرفاق الملفات. يتّسع الحقل إلى ثمانية أسطر. يرسل Enter الرسالة، ويضيف Shift+Enter سطرًا. يفحص الحقل الملفات ويبلغ المضيف بها. يتولّى المضيف رفعها وإعادة شاراتها في `files`، ويقرّر الخادم قبول الملف.
+يتيح حقل المحادثة كتابة سؤال وإرفاق ملفات. يتمدّد حقل النص إلى ثمانية أسطر. اضغط Enter للإرسال أو Shift+Enter لإدراج سطر جديد. يتحقّق المكوّن من الملفات ويبلّغ التطبيق بما اختاره المستخدم. يتولّى التطبيق رفعها ويقرّر أيّها يقبل. استخدم الحقل عند تركيب واجهة المحادثة من مكوّنات منفصلة. نافذة المحادثة تتضمّنه بالفعل.
 
 **مكوّن من مجموعة `chat`.** يأتي ضمن [SIMAI Chat](/ar/sets/chat/) (`simai/ui-chat` وحزمة npm ‏`@simai-studio/chat`) بترخيص [Pro](/ar/sets/licence/). تستخدم أمثلة الصفحة ومرجعها إصدار الحزمة المثبّت في الموقع. يشير الرقم في الشارة إلى إصدار المكوّن ضمن الحزمة. راجع [إصدار المجموعة](/ar/sets/chat/#إصدار-المجموعة) لبقية الإصدارات.
 
@@ -95,7 +95,7 @@ composer.files = [{id: 'att_1', name: 'العقد.pdf', bytes: 48213}];
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-781e310b0302` المبني على Framework ‏`ui-da57c86bfa12`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-1b76c55e12c8` المبني على Framework ‏`ui-22467e65a6a9`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة بالاسم نفسه بصيغة camelCase. تقابل `search-placeholder` الخاصية `searchPlaceholder`. تقابل السمة `template` الخاصية `templateName`.
 
@@ -157,8 +157,8 @@ composer.files = [{id: 'att_1', name: 'العقد.pdf', bytes: 48213}];
 
 ### المصدر
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
 
 ## انظر أيضًا
 

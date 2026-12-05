@@ -5,9 +5,9 @@ description: "التنقّل في لوحة الإدارة بناءً على اس
 
 # قائمة المسؤول
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
 
-يعرض `<sf-admin-menu>` التنقّل في لوحة الإدارة بناءً على استجابة التطبيق. يتضمّن شريط الأقسام وعمود القسم المفتوح والبحث والمفضّلة والإشعارات والملف الشخصي. يحدّد التطبيق المحتوى والصلاحيات عبر منفذ `simai.admin-navigation-port`، فتطلب القائمة البيانات وتعرضها. يعرض [رأس الصفحة](/ar/smart/composite/page-header/) عنوانها وعدد سجلاتها وإجراءاتها.
+تنظّم قائمة الإدارة التنقّل في الواجهة عبر شريط الأقسام وعمود للقسم المفتوح. وتضمّ البحث والمفضّلة والإشعارات والملف الشخصي. يحدّد التطبيق ما يظهر وما يُسمح به من إجراءات. تطلب القائمة المعلومات وتعرضها. استخدمها في واجهة إدارة أو في أي تطبيق بقائمة جانبية. يعرض [رأس الصفحة](/ar/smart/composite/page-header/) العنوان وعدد السجلات وإجراءات الصفحة.
 
 **مكوّن من مجموعة `admin`.** يأتي ضمن [مجموعة الإدارة](/ar/sets/admin/) من مستودع `simai/ui-admin` بترخيص [Pro](/ar/sets/licence/). تجد التوثيق الكامل للمجموعة، بما فيه إطار اللوحة والإشعارات، في [موقع المجموعة (بالروسية)](https://admin.simai.io/ru/components/admin-menu/).
 
@@ -102,7 +102,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `admin`، الإصدار `admin-dfdf718c8ae4` المبني على Framework ‏`ui-da57c86bfa12`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `admin`، الإصدار `admin-5e9efe2d552a` المبني على Framework ‏`ui-22467e65a6a9`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة بالاسم نفسه بصيغة camelCase. تقابل `search-placeholder` الخاصية `searchPlaceholder`. تقابل السمة `template` الخاصية `templateName`.
 
@@ -110,7 +110,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 |:---|:---|
 | الوسم | `<sf-admin-menu>` |
 | الوظيفة | التنقّل في لوحة الإدارة عبر منفذ التطبيق، مع شريط الأيقونات وعمود الأقسام والبحث والمفضّلة والإشعارات والتخصيص. |
-| العقد | `smart.admin-menu`، الإصدار `1.17.2` |
+| العقد | `smart.admin-menu`، الإصدار `1.18.0` |
 | التوزيع | حزمة `admin` (`SF_BOOT_CONFIG.packages.admin`) |
 | [دورة الحياة](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. قد تتغيّر واجهة API بين الإصدارات. |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | `host-required` |
@@ -124,7 +124,12 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 - `search-shortcut` من النوع `string`. القيمة الافتراضية `mod+k`. يفتح البحث من أي موضع في الصفحة. تعطّله القيمة الفارغة.
 - `current` من النوع `string` وفارغة افتراضيًا. مفتاح صفّ الصفحة المفتوحة. عند إغفاله يُستخدم صفّ العنوان الحالي.
 - `expected-columns` من النوع `integer`. القيمة الافتراضية `2`، والخيارات 1 و2. تحدّد أعمدة الهيكل المؤقت على الشاشة الواسعة، عمودًا في صفحة بلا قسم مفتوح أو عمودين عند فتح قسم. تحافظ القيمة الصحيحة على العرض بعد الاستجابة. لا تضع حدًّا للأعمدة.
-- `open` من النوع `boolean`. القيمة الافتراضية `false`. تضبطه الصفحة التي تعرض زرّ فتح القائمة. على الشاشة الضيّقة تُطوى القائمة مع `false` (`data-open`). إذا لم تضبطه الصفحة فلا يتغيّر السلوك.
+- `open` — من النوع `boolean`، والقيمة الافتراضية `false`. تضبط الصفحة القيمة عند استخدام زرّها الخاص لفتح القائمة. على الهاتف تبقى القائمة مخفيّة ما دامت القيمة `false` (`data-open`). عند حذف السمة خارج `sf-admin-shell`، تعرض القائمة زر «القائمة» ولوحة منزلقة. داخل `sf-admin-shell` يفتحها زرّ الشريط العلوي.
+- `first-level` — من النوع `string`، والقيمة الافتراضية `overlay`، والقيم المتاحة `expanded` و`overlay` و`rail`. على الحاسوب يعرض `overlay` شريط أيقونات. عند بقاء المؤشّر فوق الشريط مدة 300 مللي ثانية أو انتقال التركيز إليه، يتمدّد المستوى الأول فوق المحتوى. ويُغلق بعد 150 مللي ثانية من مغادرة المؤشّر. يعرض `expanded` الأسماء والأيقونات ضمن تدفّق الصفحة. ويعرض `rail` الأيقونات فقط ويُظهر الاسم والعدد في تلميح. يسود تفضيل «عرض القائمة» في الملف الشخصي، ويُخزَّن لكل مستخدم في `SF.Preferences` تحت `sf-admin-menu/main`، في الحقل `firstLevel`. على الجهاز اللوحي ومع `adapt="auto"`، يتحوّل `expanded` إلى `overlay` (R10). وعلى الهاتف تُستخدم لوحة منزلقة دائمًا (R11). ومع الإدخال باللمس يتصرّف `overlay` مثل `rail` (R14). تنعكس النتيجة في `data-first-level` بقيمة `expanded` أو `overlay` أو `rail` أو `drawer`، وفي `data-resolved`.
+- `panels` — من النوع `string`، والقيمة الافتراضية `two`، والقيم المتاحة `one` و`two`. يعرض `two` المستوى الأول بجانب عمود القسم. ويعرض `one` المستويين في لوحة واحدة. تحدّد `branches` كيفية فتح الصفوف الرئيسية. ويصبح زر إخفاء العمود زر تثبيت يبدّل بين العرض الموسَّع والمطويّ. يُحفَظ الاختيار لكل مستخدم تحت `sf-admin-menu/main` في الحقل `collapsed`. تنعكس القيمة في `data-panels`.
+- `branches` — من النوع `string`، والقيمة الافتراضية `inline`، والقيم المتاحة `inline` و`flyout` و`drill`. تحدّد كيفية فتح الصفوف الرئيسية عند استخدام لوحة واحدة. يفتحها `inline` في موضعها. ويفتح `flyout` لوحة إلى جانب الصف الرئيسي في وضع شريط الأيقونات (R7)، في حين يفتحها `expanded` و`overlay` في موضعها (R8). وينتقل `drill` إلى داخل الصف الرئيسي ويوفّر صف «رجوع». وعلى الهاتف يتحوّل `flyout` إلى `drill` (R12). وعند استخدام لوحتين تُتجاهل السمة. تنعكس القيمة في `data-branches`.
+- `side` — من النوع `string`، والقيمة الافتراضية `start`، والقيم المتاحة `start` و`end`. تحدّد الحافة المنطقية للصفحة التي تُوضَع القائمة عندها، وتنعكس بحسب اتجاه الكتابة من اليمين إلى اليسار. تُفتح اللوحات المتراكبة والمنبثقة باتجاه داخل الصفحة، وتنزلق لوحة الهاتف من تلك الحافة. مع `side="end"` يضع `sf-admin-shell` القائمة في نهاية صفّه. تنعكس القيمة في `data-side`.
+- `adapt` — من النوع `string`، والقيمة الافتراضية `auto`، والقيم المتاحة `auto` و`none`. مع `auto` يتحوّل `expanded` إلى `overlay` على الأجهزة اللوحية بين 44rem و72rem لتوفير مساحة للمحتوى (R10). ومع `none` يبقى الوضع المحدّد حتى عرض الهاتف. وعلى الهاتف تُستخدم اللوحة المنزلقة في الحالتين.
 - `aria-label` من النوع `string`. القيمة الافتراضية `Admin menu`، ويجب ألا يقلّ الطول عن حرف واحد.
 - `first-answer` من النوع `object`. استجابة `navigation.load` الأولى التي يضمّنها الخادم في JSON داخل `data-sf-settings`. تُعرض القائمة منها فورًا ثم يجيب المنفذ.
 
@@ -132,7 +137,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 تقبل العقدة `smart.admin-menu` في [مستند التخطيط](/ar/guide/layouts/building/smart-component/) من نوع `simai.composition.document.v1` ما يلي:
 
-- الخصائص `template` و`search-shortcut` و`current` و`expected-columns` و`open` و`aria-label`.
+- الخصائص `template` و`search-shortcut` و`current` و`expected-columns` و`open` و`first-level` و`panels` و`branches` و`side` و`adapt` و`aria-label`.
 
 تتّبع القيم أنواع السمات التي تحمل الأسماء نفسها. اكتب النص كسلسلة، مثل `"size": "1"`. قد يُرفض الرقم `1` بالتشخيص `schema_enum` أو `schema_type`. اكتب القيمة المنطقية `true` أو `false`.
 
@@ -155,7 +160,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 - `sf-admin-menu-navigate` يحمل `{ id: any, key: string, href: string|null, region?: boolean }` بعد تطبيق `item.open`. يتولّى التطبيق التنقّل عبر موجّهه. عند استدعاء `preventDefault` تبقى الشاشة والصف والتركيز على حالها ولا يُفتح رابط قائمة الكائن. إذا وافق التطبيق لاحقًا ينفّذ التنقّل ويضبط `current`. دون إلغاء يصبح الصفّ هو الحالي.
 - `sf-admin-menu-refresh` يحمل `{ kind: string, intent: string, payload: object, reason?: string|null, site?: any }` عند طلب `navigation.load` أو `notifications.load`.
 - `sf-admin-menu-open` يحمل `{ kind: string, intent: string, payload: object, id: any, href?: string|null, group?: string|null }` عند طلب `item.open` أو `site.switch` أو `view.profile` أو `search.choose`.
-- `sf-admin-menu-toggle` يحمل `{ kind: string, intent: string, payload: object, id: any, on: boolean }` عند طلب `favourite.toggle`.
+- `sf-admin-menu-toggle` — `detail`: `{ kind: string, intent: string, payload: object, id: any, on: boolean, layer?: "overlay" | "drawer" | "flyout" | "inline", open?: boolean, source?: "user" | "method" | "adapt" }`. يطلب `favourite.toggle` مع `kind: "favourite"`. وعند فتح طبقة أو إغلاقها، يبلّغ بقيمة `kind: "layer"` ونوع الطبقة (`layer`) وحالتها (`open`) ومصدر الإجراء (`source`) ومعرّف الصف الرئيسي للوحة المنبثقة أو الفرع المفتوح في موضعه (`id`). وفي حالتي التراكب واللوحة المنزلقة تكون قيمة `id` هي `null`.
 - `sf-admin-menu-save` يحمل `{ kind: string, intent: string, payload: object, values?: object, id?: any, revision?: number|null }` عند طلب حفظ تفضيل أو `view.save`.
 - `sf-admin-menu-create` يحمل `{ kind: string, intent: string, payload: object }` عند طلب `view.create`.
 - `sf-admin-menu-rename` يحمل `{ kind: string, intent: string, payload: object, id: any, title: string }` عند طلب `view.rename`.
@@ -163,6 +168,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 - `sf-admin-menu-read` يحمل `{ kind: string, intent: string, payload: object, ids: array }` عند طلب `notifications.read`. تحتوي `ids` على مفاتيح المقروءة، أو تبقى فارغة للجميع. صيغة `payload` للمنفذ هي `{keys, all}`.
 - `sf-admin-menu-sign-out` يحمل `{ kind: string, intent: string, payload: object }` عند طلب `session.sign-out`.
 - `sf-admin-menu-column-change` يحمل `{ open: boolean }` عند إظهار عمود الأقسام أو إخفائه بواسطة المستخدم أو الصفحة. تُحفَظ الحالة في `SF.Preferences` تحت `sf-admin-menu/main` و`second`.
+- `sf-admin-menu-layout` — `detail`: `{ firstLevel: "expanded" | "overlay" | "rail" | "drawer", branches: "inline" | "flyout" | "drill" | "column", panels: "one" | "two", side: "start" | "end", collapsed: boolean, resolved: array, source: "user" | "adapt" | "method" }`. تغيّر التخطيط الذي تعرضه القائمة. يحتوي `resolved` على معرّفات القواعد التي غيّرت القيم المحدّدة. يكون `source` هو `user` عند استخدام «عرض القائمة» في الملف الشخصي أو Cmd/Ctrl+B أو زر التثبيت، و`adapt` عند تغيّر فئة العرض أو وسيلة الإدخال، و`method` عندما تغيّر الصفحة اللوحة المنزلقة باستخدام `open`. لا يقع الحدث عند العرض الأول.
 - `sf-host-port-request` يحمل `{ component: object, context: object }` لطلب منفذ التطبيق من الصفحة عند التوصيل. إذا أعادت `simai.admin-navigation-port` تظهر القائمة. إذا لم تُجب يبقى الهيكل المؤقت حتى التوصيل. تستطيع الصفحة أيضًا تمرير المنفذ عبر `connectPort({port})`. يُرسَل هذا الحدث حتى 2026-12-01.
 
 ### إمكانية الوصول
@@ -180,8 +186,8 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 ### المصدر
 
-- `simai/ui-admin@dfdf718c8ae48bb95fbfb9483422225d7bedd0b1:package/src/smart/admin-menu`
-- `simai/ui-admin@dfdf718c8ae48bb95fbfb9483422225d7bedd0b1:package/src/smart/admin-menu/rule.js#name=cl-admin-menu`
+- `simai/ui-admin@5e9efe2d552a3e0ffd692814881143fc8066a95b:package/src/smart/admin-menu`
+- `simai/ui-admin@5e9efe2d552a3e0ffd692814881143fc8066a95b:package/src/smart/admin-menu/rule.js#name=cl-admin-menu`
 
 ## انظر أيضًا
 

@@ -236,12 +236,12 @@ list.addEventListener('sf-list-open', (event) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-list>`، عقد `smart.list`، الإصدار `1.26.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. قد يتغيّر في الإصدارات اللاحقة ويتطلّب تطبيقًا متّصلًا عبر منفذ. |
 | قبل تحميل الشيفرة | أثناء تحميل الشفرة، يشغل الهيكل العظمي الكتلي مساحة المكون. يحدد الخادم `data-sf-skeleton="block"`. انظر [تخطيط قبل تحميل التعليمات البرمجية](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | تم الإعلان عن المكون كقائمة. يحدد المكون اسمه الخاص. لوحة المفاتيح: `Tab` و `↑` و `↓` و `Home` و `End` و `Enter` و `F2` و `Shift+F10` ومفتاح قائمة السياق. |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
 
 ## انظر أيضًا
 

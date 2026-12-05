@@ -27,8 +27,8 @@ description: "توفّر مجموعة chat نافذة دردشة ورسائل و
 
 تأتي هذه البيانات من فهرس الإصدارات `@simai-studio/sets` وملف تعريف المجموعة.
 
-- الإصدار: **1.1.2**، معرّف الإصدار `chat-781e310b0302` بتاريخ 2026-11-27، بُني باستخدام SIMAI Framework `ui-4f5678e8c0ed` (النواة `>=1.58.0`)
-- المكوّنات: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- الإصدار: **1.2.0**، معرّف الإصدار `chat-1b76c55e12c8` بتاريخ 2026-12-01، بُني باستخدام SIMAI Framework `ui-4f5678e8c0ed` (النواة `>=1.58.0`)
+- المكوّنات: `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - حزمة npm: `@simai-studio/chat`، وفي الصفحة `data-sf-sets="chat"`
 - الترخيص: Pro، مجانًا للشركات الصغيرة والاستخدام غير التجاري. تتطلّب الاستخدامات الأخرى ترخيصًا تجاريًا من SIMAI.
 - المجموعة المطلوبة: `view` `>=1.3.0 <2.0.0`

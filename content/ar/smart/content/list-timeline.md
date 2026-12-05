@@ -205,12 +205,12 @@ timeline.addEventListener('sf-list-timeline-load-more', async (event) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-list-timeline>`، عقد `smart.list-timeline`، الإصدار `1.6.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | تم الإعلان عنها كقائمة. قم بتقديم ملصق أو `aria-label`. يتبع `Tab` العناوين المرتبطة، كل `sf-time` مع تلميح أداة، صفوف "N أكثر"، وزر "عرض المزيد" بالترتيب. يتبع `Enter` رابطًا. `Enter` أو `Space` ينشط زرًا. يخفي `Escape` تلميح الوقت. |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list-timeline` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list-timeline` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-timeline` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-timeline` |
 
 ## انظر أيضًا
 

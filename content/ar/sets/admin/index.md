@@ -23,8 +23,8 @@ description: "توفّر مجموعة admin قائمة الإدارة وإطار
 
 تأتي هذه البيانات من فهرس الإصدارات `@simai-studio/sets` وملف تعريف المجموعة.
 
-- الإصدار: **1.2.3**، معرّف الإصدار `admin-dfdf718c8ae4` بتاريخ 2026-11-27، بُني باستخدام SIMAI Framework `ui-4f5678e8c0ed` (النواة `>=1.67.0`)
-- المكوّنات: `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1 (تمهيدي), `sf-admin-notifications` 1.0.0 (تمهيدي), `sf-admin-activity` 1.0.0 (تمهيدي)
+- الإصدار: **1.3.0**، معرّف الإصدار `admin-5e9efe2d552a` بتاريخ 2026-11-30، بُني باستخدام SIMAI Framework `ui-23a7f858ed53` (النواة `>=1.67.0`)
+- المكوّنات: `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0 (تمهيدي), `sf-admin-notifications` 1.0.0 (تمهيدي), `sf-admin-activity` 1.0.0 (تمهيدي)
 - حزمة npm: `@simai-studio/admin`، وفي الصفحة `data-sf-sets="admin"`
 - الترخيص: Pro، مجانًا للشركات الصغيرة والاستخدام غير التجاري. تتطلّب الاستخدامات الأخرى ترخيصًا تجاريًا من SIMAI.
 - [موقع المجموعة admin.simai.io](https://admin.simai.io/)

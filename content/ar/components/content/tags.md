@@ -6,7 +6,7 @@ profile: reference
 
 # الوسوم
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
 
 العلامة هي تسمية مدمجة لصنف أو قيمة محددة أو مرشح أو حالة. استخدم زرًا لعلامة قابلة للتحديد، وأعط قيمة قابلة للإزالة زر إزالة منفصل. بالنسبة إلى عدد أو حالة في زاوية عنصر آخر، استخدم [شارة](/ar/components/feedback/badges/).
 

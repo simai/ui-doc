@@ -5,7 +5,7 @@ description: "اعرض الملف المختار أو المرفق في صفّ �
 
 # معاينة الملف
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
 
 تعرض معاينة الملف ملفًا تم تحديده أو إرفاقه بالفعل. يعرض رمزًا أو صورة مصغرة، واسم وحجم، وتنزيل الأزرار وإزالتها. استخدم [تحميل الملف](/ar/smart/forms/file-upload/) لاختيار الملفات وتحميلها.
 
@@ -187,13 +187,13 @@ file.onDownload((event) => {
 
 | | |
 |:---|:---|
-| الوسم | `<sf-file-preview>`، عقد `smart.file-preview`، الإصدار `1.5.6` |
-| التوزيعة | إصدار SIMAI Framework `ui-da57c86bfa12` |
+| الوسم | `<sf-file-preview>`، عقد `smart.file-preview`، الإصدار `1.6.1` |
+| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | أثناء تحميل الشفرة، يشغل الهيكل العظمي الكتلي مساحة المكون. يحدد الخادم `data-sf-skeleton="block"`. انظر [تخطيط قبل تحميل التعليمات البرمجية](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمجموعة. تقديم تسمية أو `aria-label`. لوحة المفاتيح: `Tab`، `Enter`، `Space`. |
-| المصدر | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/file-preview` |
-| قاعدة الصنف | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-file-preview` |
+| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-preview` |
+| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-preview` |
 
 ## انظر أيضًا
 

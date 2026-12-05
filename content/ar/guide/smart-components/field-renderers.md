@@ -198,7 +198,7 @@ SF.render(set.renderEditField(field, {set: true}, host), document.querySelector(
 | `startFieldUpload(field, items)`, `getFieldUploads(field)` | تحميلات التعامل. تتطلب منطقة التحميل كلا الطريقتين. |
 | `retryFieldUpload(field, index)` | جاري إعادة تحميل ملف. |
 
-تستخدم المرشحات مضيفًا مختلفًا يدير حالة حوار مرشح الجدول. استخدم `getFilterControlValue(key)` و `patchTempFilterValue(key, {value, operator})` للقيم، و `getFilterOperatorLabel(operator)` لعلامات المشغل. استخدم `getVisibleFilterOptions(field)` و `renderFilterOption(field, option)` لقائمة الخيارات، و `getFilterOptionSearch(key)` و `patchTempFilterOptionSearch(key, search)` لعمليات البحث عن الخيارات، و `getEndpointFilterPage(field)` و `loadEndpointFilterPage(field, cursor, search)` للخيارات المدعومة من الخادم. يحدد `host.size` خطوة حجم عناصر التحكم في التصفية.
+يدير مضيف المرشّح حالة مربع حوار التصفية في الجدول. استخدم `getFilterControlValue(key)` و`patchTempFilterValue(key, {value, values, operator, currency})` لقراءة القيمة وتحديثها. تحتوي القائمة `values` على القيم الملصقة في شرط `in`. في حقول المبالغ التي تدعم عدة عملات، يحدد `currency` العملة. تتبع معرّفات المعاملات نمط `snake_case`، مثل `not_empty` و`last_days` و`next_days`. استخدم `getFilterOperatorLabel(operator)` للحصول على تسمية المعامل، و`getVisibleFilterOptions(field)` و`renderFilterOption(field, option)` لقائمة الخيارات، و`getFilterOptionSearch(key)` و`patchTempFilterOptionSearch(key, search)` للبحث في الخيارات، و`getEndpointFilterPage(field)` و`loadEndpointFilterPage(field, cursor, search)` لجلب الخيارات من الخادم. يحدّد `host.size` درجة حجم عناصر تحكم المرشّح.
 
 ## استدعاء العارضين
 

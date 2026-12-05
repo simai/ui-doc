@@ -13,7 +13,7 @@ description: "فهرس window.SF: الدوال والكائنات العامة �
 
 ## الأسماء حسب طبقة الإطار
 
-يستند هذا القسم إلى عقد الإصدار `ui-da57c86bfa12` (`core/contracts/public-js-api.json`) ويُحدَّث معه.
+يستند هذا القسم إلى عقد الإصدار `ui-22467e65a6a9` (`core/contracts/public-js-api.json`) ويُحدَّث معه.
 
 ### النواة
 
