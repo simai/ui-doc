@@ -5,7 +5,7 @@ description: "上下限の決まった目盛りの上でハンドルを動かし
 
 # 範囲スライダー
 
-:badge[sf-slider-range]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider-range]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
 
 価格、音量、距離などを、一つまたは二つのハンドルをドラッグしておおよそ設定します。正確な数値も指定できるようにするには、[入力欄](/ja/smart/forms/inputs/)を隣に置いてください。
 
@@ -226,13 +226,13 @@ price.setValue([10000, 30000]);
 
 | | |
 |:---|:---|
-| タグ | `<sf-slider-range>`、契約 `smart.slider-range`、バージョン `1.8.0` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-slider-range>`、契約 `smart.slider-range`、バージョン `1.8.1` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると、読み込み中にブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ラベルのあるスライダーとして読み上げます。Tab、上下左右の矢印、PageUp、PageDown、Home、End で操作できます。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/slider-range` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-slider-range` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/slider-range` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-slider-range` |
 
 ## 関連項目
 

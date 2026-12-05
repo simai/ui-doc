@@ -5,7 +5,7 @@ description: "スイッチ、選択肢、スライダーをまとめ、ボタン
 
 # 設定パネル
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
 
 閲覧テーマ、文字サイズ、表の密度、チャットの通知音など、その場で切り替える設定をまとめます。各設定はデータとして値を持ち、ページがその値をテーマや表示密度に反映します。コマンドの中に一つ二つの設定を置く場合は[コンテキストメニュー](/ja/smart/navigation/context-menu/)の設定行を使えます。
 
@@ -247,7 +247,7 @@ applyTheme(settings.values.theme);
 | `pin-label` | 文字列 | — | — | 未固定行の固定ボタンのヒントと読み上げ名の接頭辞。 |
 | `unpin-label` | 文字列 | — | — | 固定済み行の固定解除ボタンの文言。 |
 | `move-label` | 文字列 | — | — | 並べ替えのキー操作を説明するテキスト。既定は Alt と上下矢印で移動する案内です。 |
-| `items` | リスト | `[]` | — | JSON ブロックまたはプロパティで設定を渡します。switch は真偽値、choice は options の id、range は数値、color は 10 色の標準パレット名または hex を値とします。color は options・custom・カスタム色選択、range は min・max・step・unit をサポートします。heading、separator、group で区切れます。各項目の icon、caption、disabled と各選択肢の disabled を指定でき、旧 tile は無視します。panel の fields は id、text、checked、pinned、disabled を持つ options を受け取り、sortable でハンドル・Alt+矢印、pinnable で固定します。値は順序付き [{id, checked, pinned}]。choice も並べ替え・固定に対応し、選択値は ID のまま、順序は arrange と arranged の [{id, pinned}] で通知します。選択肢単位の sortable:false・pinnable:false は位置と操作分の幅を保ちます。devices は項目・子・選択肢の対象端末を絞り、値は保持します。fields の phoneSwitch:true は [{id, checked, pinned, phone}] を返します。phoneSwitch:false の選択肢はスイッチの幅だけを確保します。 |
+| `items` | リスト | `[]` | — | JSON ブロックまたはプロパティで設定を渡します。switch は真偽値、`range` は数値、`color` は 10 色の標準パレット名または hex を値とします。`choice` の値は `options` 内の `id` です。各選択肢には `id`、`text`、任意の `icon` と `swatch` を指定できます。`swatch` は CSS の色または `{light, dark}` の組です。有効な色は、表示形式を問わず選択肢名の前に丸い色見本として表示され、アイコンより優先されます。無効な色は表示されません。`color` は options・custom・カスタム色選択、range は min・max・step・unit をサポートします。heading、separator、group で区切れます。各項目の icon、caption、disabled と各選択肢の disabled を指定でき、旧 tile は無視します。panel の fields は id、text、checked、pinned、disabled を持つ options を受け取り、sortable でハンドル・Alt+矢印、pinnable で固定します。値は順序付き [{id, checked, pinned}]。choice も並べ替え・固定に対応し、選択値は ID のまま、順序は arrange と arranged の [{id, pinned}] で通知します。選択肢単位の sortable:false・pinnable:false は位置と操作分の幅を保ちます。devices は項目・子・選択肢の対象端末を絞り、値は保持します。fields の phoneSwitch:true は [{id, checked, pinned, phone}] を返します。phoneSwitch:false の選択肢はスイッチの幅だけを確保します。 |
 
 #### 全コンポーネント共通
 
@@ -290,13 +290,13 @@ applyTheme(settings.values.theme);
 
 | | |
 |:---|:---|
-| タグ | `<sf-settings>`、契約 `smart.settings`、バージョン `1.12.1` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-settings>`、契約 `smart.settings`、バージョン `1.13.4` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが data-sf-skeleton="block" を出力し、コードの読み込み中に領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きメニューです。矢印と Home・End で移動、Enter・スペースで操作、右で入り左・Esc で戻り、最上位の Esc で閉じてトリガーに戻ります。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/settings` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-settings` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
 
 ## 関連項目
 

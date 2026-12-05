@@ -5,7 +5,7 @@ description: "変更前と変更後を示し、承認または却下の回答を
 
 # 変更の確認
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.10.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
 
 準備済みの変更を確認するためのカードです。項目ごとに現在の値と変更後の値を並べ、承認は塗りつぶしの主ボタン、却下は控えめなボタンで示します。その下に回答期限を表示し、回答後は結果だけが残ります。アシスタントの提案、共同作業者の修正、インポート内容の保存前確認などに使えます。ボタンを押すとイベントが発生し、実際に変更を適用するのはアプリケーションです。
 
@@ -90,13 +90,14 @@ card.addEventListener('sf-confirm-change-answer', async (event) => {
 |:---|:---|:---|:---|:---|
 | `heading` | 文字列 | 空 | — | 何を変更するかを示す見出し。省略時は既定の見出しになります。 |
 | `heading-level` | 文字列 | `3` | `2`、`3`、`4`、`5`、`6` | ページ内の見出しレベル。 |
-| `state` | 文字列 | `open` | `open`、`pending`、`accepted`、`declined`、`expired` | open は回答受付中、pending は回答送信中、それ以外は結果を表示します。カード上で却下するとカードを隠し（`hidden`）、元のトリガーへフォーカスリングを戻します。戻せない場合は近くのフォーカス可能な要素か次の要素へ移動します。アプリケーションから直接 declined を指定した場合は表示されたままです。 |
+| `state` | 文字列 | `open` | `open`、`pending`、`waiting`、`accepted`、`declined`、`expired` | `open` は回答受付中です。ボタンの操作で `pending` になり、回答を送信します。`waiting` は送信済みの回答が別の人の確認を待っている状態です。回答ボタンが非表示になり、時計アイコンの下に `waiting-text` が表示されます。アプリケーションが `waiting` を設定し、`accepted`、`declined`、`expired` のいずれかへ進めます。これら三つの状態には結果だけが表示されます。この画面で拒否するとコンポーネントは非表示（`hidden`）になり、フォーカスリングとともに呼び出し元の操作要素に戻ります。戻せない場合は近くのフォーカス可能な要素かページ上の次の要素に移ります。この画面で回答せずにアプリケーションが直接 `declined` を設定した場合は表示されたままです。 |
 | `expires-at` | 文字列 | 空 | — | ISO 8601 の回答期限。期限前は sf-time が期限を表示し、ツールチップには正確な日時とタイムゾーンが表示されます。期限を過ぎた開いたカードは期限切れとして扱い、`sf-confirm-change-expired` を通知します。 |
 | `change-id` | 文字列 | 空 | — | すべてのイベントで返す変更識別子。 |
 | `disabled` | 真偽値 | 無効 | — | 確定操作を無効にして表示します。却下、Escape、ウィンドウを閉じる操作は利用でき、いつでも離脱できます。 |
 | `status` | 文字列 | 空 | 空、`danger` | 承認が何を意味するかを示します。danger は削除などの不可逆な操作を赤い主ボタンで示し、既定では primary 色の主ボタンになります。却下ボタンはどちらも控えめな表示です。 |
 | `accept-text` | 文字列 | — | — | 承認ボタンのラベル。空ならページの言語の既定ラベル。 |
 | `decline-text` | 文字列 | — | — | 却下ボタンのラベル。空ならページの言語の既定ラベル。 |
+| `waiting-text` | 文字列 | — | — | `waiting` のとき、変更内容に対する別の人の確認を待っていることを伝えるテキストです。空の場合はページの言語で「確認待ち」を表示します。 |
 | `changes` | オブジェクト配列 | `[]` | — | マークアップからは JSON で渡します。スクリプトから設定したプロパティが優先されます。 |
 
 #### 全コンポーネント共通
@@ -131,10 +132,10 @@ card.addEventListener('sf-confirm-change-answer', async (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-confirm-change>`、契約 `smart.confirm-change`、バージョン `1.10.7` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-confirm-change>`、契約 `smart.confirm-change`、バージョン `1.11.0` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。ポートを通じてアプリケーションと接続すると動作します。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前が自動設定されたページの領域として読み上げられます。Tab、Enter、スペースキーで操作できます。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm-change` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm-change` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |

@@ -11,16 +11,16 @@ SIMAI Framework の Core を読み込む script タグに `data-sf-sets` 属性�
 
 ## 一行での組み込み
 
-例は、SIMAI Framework `5.20261128.1600` のリリースに効果セットを結び、ページに 1 つの効果を置く。
+例は、SIMAI Framework `5.20261203.445` のリリースに効果セットを結び、ページに 1 つの効果を置く。
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.min.css">
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.min.js" data-sf-sets="effects"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js" data-sf-sets="effects"></script>
 
 <sf-effect effect="aurora-curtain" speed="200"></sf-effect>
 ```
 
-このプロジェクトでは、`5.20261128.1600` の箇所には、`@simai-studio/ui` パッケージのバージョンが指定されており、このプロジェクトによって固定されています ([バージョン](/ja/guide/connection/versions/) 参照): `5.20261103.2154` 以降。このパッケージは、すべてのエピソードの共通カタログから選択されます。Loader は、この SIMAI Framework に合う最も新しいパッケージを選択します。例えば、Loader は `effects` のパッケージ 1.0.0 をカタログから探し、jsDelivr からダウンロードします。
+このプロジェクトでは、`5.20261203.445` の箇所には、`@simai-studio/ui` パッケージのバージョンが指定されており、このプロジェクトによって固定されています ([バージョン](/ja/guide/connection/versions/) 参照): `5.20261103.2154` 以降。このパッケージは、すべてのエピソードの共通カタログから選択されます。Loader は、この SIMAI Framework に合う最も新しいパッケージを選択します。例えば、Loader は `effects` のパッケージ 1.0.0 をカタログから探し、jsDelivr からダウンロードします。
 
 ## セットのバージョンを固定する
 

@@ -293,12 +293,12 @@ profile: reference
 | | |
 |:---|:---|
 | タグ | `<sf-drawer>`、契約 `smart.drawer`、バージョン `1.22.2` |
-| 提供バージョン | Framework リリース `ui-da57c86bfa12` |
+| 提供バージョン | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | プレビュー: 今後のバージョンで変更される可能性があります。製品で使用されています。 |
 | コードの読み込み前 | 読み込み前のプレースホルダーはありません。詳しくは[読み込み前の領域の確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ダイアログウィンドウとして読み込まれます；サブミットが必要ですまたは `aria-label`；キーボードから： `Tab`, `Shift+Tab`, `Esc`. |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/drawer` |
-| クラスの定義 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-drawer` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/drawer` |
+| クラスの定義 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-drawer` |
 
 ## 関連項目
 

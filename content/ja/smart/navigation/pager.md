@@ -202,12 +202,12 @@ label はナビゲーション領域の名前で、既定では前後のペー�
 | | |
 |:---|:---|
 | タグ | `<sf-pager>`、契約 `smart.pager`、バージョン `1.4.7` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると、読み込み中にブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きのナビゲーションとして読み上げます。Tab で各リンクとボタンに移動し、リンクは Enter、ボタンは Enter またはスペースで実行します。keys があれば左右矢印で前後のレコードへ移れます。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/pager` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-pager` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pager` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pager` |
 
 ## 関連項目
 

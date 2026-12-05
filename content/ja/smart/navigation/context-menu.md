@@ -5,7 +5,7 @@ description: "ページ、ファイル、表の行などの対象に使える操
 
 # コンテキストメニュー
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
 
 ページ、表の行、ファイル、プロフィールなどの対象に使える操作をまとめます。項目をデータで渡し openFor を呼ぶと、ボタンのそばで開閉とキーボード操作を管理します。フォームの値を選択するには[ドロップダウン](/ja/smart/navigation/dropdown/)、設定専用の画面には[設定パネル](/ja/smart/navigation/settings/)を使います。
 
@@ -334,13 +334,13 @@ translate アイコンのボタンで開き、各言語名をその言語で記�
 
 | | |
 |:---|:---|
-| タグ | `<sf-menu-context>`、契約 `smart.menu-context`、バージョン `1.28.0` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-menu-context>`、契約 `smart.menu-context`、バージョン `1.28.2` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きメニュー。矢印、Home・End、Enter、スペース、Esc、Tab、先頭文字で操作します。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/menu-context` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-menu-context` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
 
 ## 関連項目
 

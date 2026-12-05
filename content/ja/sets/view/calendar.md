@@ -7,7 +7,7 @@ description: "view セットの sf-view-calendar はレコードを日付ごと�
 
 :badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-calendar>`は、その日付の日記を表示する:月から6週間、週または日時、日記の日記. 記録は別の日または時間に移行され、端を伸ばす - マウス、指またはキー; カレンダーはすぐに新しい場所を表示し、アプリケーションはそれを保存または拒否し、理由を説明します。
+カレンダーには、レコードが日付ごとに表示されます。6週間の月間グリッド、時間帯別の週間・日間ビュー、日ごとの一覧を選べます。マウス、タッチ、キーボードでレコードを別の日付や時刻に移動したり、端から期間を調整したりできます。カレンダーは変更直後の状態を表示します。アプリケーションが変更を保存するか、拒否した理由を示します。日付が整理の基準となるレコードに使用してください。
 
 **`view` セットのプレビュー版コンポーネントです。** [SIMAI View](/ja/sets/view/)（リポジトリ `simai/ui-view`、npm `@simai-studio/view`）に含まれます。ライセンスは [Pro](/ja/sets/licence/) です。各リリースのコンポーネントバージョンは [データビュー](/ja/sets/view/#セットのリリース) を参照してください。
 
@@ -64,7 +64,7 @@ query.context  // {timeZone: 'Europe/Moscow', weekStart: 1, locale: 'ru'}
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-576ff3348e33` フレームワークの発行について `ui-da57c86bfa12` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 
@@ -135,5 +135,5 @@ query.context  // {timeZone: 'Europe/Moscow', weekStart: 1, locale: 'ru'}
 
 ### ソース
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`

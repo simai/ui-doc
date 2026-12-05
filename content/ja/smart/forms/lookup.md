@@ -5,7 +5,7 @@ description: "名前で人や項目を検索して選択します。候補はサ
 
 # 検索して選択
 
-:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.2]{variant=outline scheme=on-surface size=1/2}
 
 名前を入力して人や項目を探し、アバター・名前・補足を見ながら一つまたは複数を選べます。選択済みのチップは個別に削除できます。検索はサイト側が処理するため、長い候補一覧にも使えます。
 
@@ -268,13 +268,13 @@ members.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-input-lookup>`、契約 `smart.input-lookup`、バージョン `1.19.0` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-input-lookup>`、契約 `smart.input-lookup`、バージョン `1.19.2` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると読み込み中の領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前を付けたコンボボックスです。Tab、矢印、Home、End、Enter、Escape、Backspace、Delete で候補とチップを操作します。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-lookup` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-lookup` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-lookup` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-lookup` |
 
 ## 関連項目
 

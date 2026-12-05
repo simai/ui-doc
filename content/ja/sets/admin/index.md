@@ -23,8 +23,8 @@ description: "admin セットは SIMAI Framework に管理メニュー、ペー�
 
 出版物のカタログから収集された情報 `@simai-studio/sets` パスポートのセット。
 
-- バージョン **1.2.3**。リリース `admin-dfdf718c8ae4`（2026年11月27日）、SIMAI Framework `ui-4f5678e8c0ed`（Core `>=1.67.0`）上でビルド。
-- コンポーネント：`sf-admin-menu` 1.17.2、`sf-admin-shell` 1.0.1（プレビュー）、`sf-admin-notifications` 1.0.0（プレビュー）、`sf-admin-activity` 1.0.0（プレビュー）
+- バージョン **1.3.0**。リリース `admin-5e9efe2d552a`（2026年11月30日）、SIMAI Framework `ui-23a7f858ed53`（Core `>=1.67.0`）上でビルド。
+- コンポーネント：`sf-admin-menu` 1.18.0、`sf-admin-shell` 1.1.0（プレビュー）、`sf-admin-notifications` 1.0.0（プレビュー）、`sf-admin-activity` 1.0.0（プレビュー）
 - npm パッケージ：`@simai-studio/admin`。ページ上の指定：`data-sf-sets="admin"`
 - Pro ライセンス：小規模事業者と非商用利用は無料です。それ以外は SIMAI の商用ライセンスが必要です。
 - [セットのサイト admin.simai.io](https://admin.simai.io/)

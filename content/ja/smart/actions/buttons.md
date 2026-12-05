@@ -5,7 +5,7 @@ description: "名前付きのボタンで操作を実行します。アイコン
 
 # ボタン
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
 
 保存、送信、ダイアログを開くなどの操作を実行します。表示形式、色、サイズ、アイコン、読み込み中の表示を属性で指定できます。
 
@@ -510,14 +510,14 @@ menuButton.expanded = true; // aria-expanded="true" 内部ボタンに設定
 
 | | |
 |:---|:---|
-| タグ | `<sf-button>`、契約 `smart.button`、バージョン `1.18.2` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-button>`、契約 `smart.button`、バージョン `1.18.3` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ボタンとして読み上げます。ラベルまたは aria-label を指定し、Tab、Enter、スペース、上下矢印、Esc で操作できます。 |
 | [レイアウトの定義](/ja/guide/layouts/building/smart-component/#宣言的契約) | smart.button ノード。root-class、root-style、cycle、menu 以外の上記属性を指定できます。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
 
 ### 開発時の注意点
 

@@ -5,7 +5,7 @@ description: "フィールド定義からフォームを作り、ラベル、必
 
 # フォーム
 
-:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.16.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
 
 フォームに項目と値を渡すと、ラベル、必須の印、ヘルプ、ヒントやエラーを各項目のそばに表示します。グループ、レイアウト、エラーの一覧、操作ボタンもフォームが管理します。入力欄にはレコードカード、表、フィルターと共通の SIMAI Framework フィールドを使います。レコードの編集、設定ページ、ブロック設定、問い合わせに適しています。設定メニューの行は[設定](/ja/smart/navigation/settings/)、各フィールドを手動で組み合わせる場合は[フォームフィールド](/ja/guide/components/form-fields/)を参照してください。
 
@@ -203,13 +203,13 @@ apply="instant" ではボタンを表示せず、変更をその都度適用し�
 
 | | |
 |:---|:---|
-| タグ | `<sf-form>`、契約 `smart.form`、バージョン `1.16.0` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-form>`、契約 `smart.form`、バージョン `1.17.0` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きの form ランドマークです。Tab は各欄と操作、閲覧中は編集ボタンへ移ります。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/form` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-form` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/form` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-form` |
 
 ## 関連項目
 

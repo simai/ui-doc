@@ -5,9 +5,9 @@ description: "ホストのポートを通じて、会話一覧、現在の会話
 
 # チャットウィンドウ
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.14.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-window>` チャットウィンドウ全体:会話リスト、オープン会話、入力フィールド、会話者の選択と「私のファイル」。 [会話一覧](/ja/sets/chat/chat-threads/), [テープ](/ja/smart/content/list-feed/), [メッセージ入力欄](/ja/sets/chat/chat-composer/), [会話相手の選択](/ja/sets/chat/chat-interlocutor/) で、 [チャットメッセージ](/ja/sets/chat/chat-message/)充電器は自分で運ぶ。
+チャットウィンドウには、会話一覧、開いている会話、入力欄、相手の選択欄、「マイファイル」が含まれます。ローダーは必要な部品を自動で読み込みます。[会話一覧](/ja/sets/chat/chat-threads/)、[フィード](/ja/smart/content/list-feed/)、[チャット入力欄](/ja/sets/chat/chat-composer/)、[相手の選択欄](/ja/sets/chat/chat-interlocutor/)、[チャットメッセージ](/ja/sets/chat/chat-message/)が読み込まれます。ひととおりの機能を備えたチャットが必要なときに使用してください。
 
 ウィンドウはネットワークに接続できません。データはホストが提供し、ホストがウィンドウからの指示に応答します。権限、資金、メモリ、および配信はすべてホストに保持されます。ウィンドウは、1つのページで表示される情報のみを保持します。会話での入力されたテキスト、以前に再度質問された失敗した回答、フォーカスの移動など。
 
@@ -128,7 +128,7 @@ SIMAI Framework: ウィンドウ - ワークスペース `.sf-workspace` コア�
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-781e310b0302` フレームワークの発行について `ui-da57c86bfa12` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-1b76c55e12c8` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 
@@ -136,7 +136,7 @@ SIMAI Framework: ウィンドウ - ワークスペース `.sf-workspace` コア�
 |:---|:---|
 | タグ | `<sf-chat-window>` |
 | 名称 | チャットウィンドウは完全にアプリケーションポート `simai.chat-port` 1.0.0:会話(アーカイブ、後継ダウンロード、検索、固定)、メッセージ、提案、評価、タスクの説明、ファイルと質問の入力フィールドは、回答を待つ間に順番に、会話の検索、対話者、および「私のファイル」です。サーバーは言わない:データはアプリケーションを与える、それはそれぞれの意図に答える - ポートまたはアクション `settle`を通じて。 |
-| 契約 | `smart.chat-window`、バージョン `1.14.6` |
+| 契約 | `smart.chat-window`、バージョン `1.15.0` |
 | 供給 | パッケージ `chat`(`SF_BOOT_CONFIG.packages.chat`) |
 | [生命サイクル](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 実験:APIはリリース間で変更する可能性があります |
 | [準備](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | `host-required` |
@@ -240,8 +240,8 @@ SIMAI Framework: ウィンドウ - ワークスペース `.sf-workspace` コア�
 
 ### ソース
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window/rule.js#name=cl-chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window/rule.js#name=cl-chat-window`
 
 ## 関連項目
 

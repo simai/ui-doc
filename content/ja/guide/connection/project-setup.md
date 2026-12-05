@@ -72,14 +72,14 @@ Core は起動時に設定を読み取るため、`core.js` の前に設定を�
 
 **Core の構成ファイルは `core.js` と同じ場所から読み込まれます。** `core.js` 自体は小さく、ルール、Loader、スマートコンポーネントの共通基盤を自分と同じディレクトリから取得します。`core.min.js` は圧縮版を、`core.js` は可読版を取得します。ユーティリティとコンポーネントのモジュールは Loader が `sfPath` から読み込みます。`core.js` と `sfPath` が異なる配布物を指すと、ページに 2 種類の Framework が混在します。両方の URL が必ず同じ `distr/` ディレクトリを指すようにしてください。
 
-**自前で配信する場合は、キャッシュ識別子にリリース ID を使います。** `cacheVersion` と `pluginListVersion` には任意の空でない文字列を使用できます。Loader は値を変換せずに `localStorage` に保存した値と比較します（[キャッシュと URL のバージョン](/ja/guide/connection/loader/#キャッシュと-url-のバージョン)）。自前の配布物では、両方に同じリリース ID（例 `ui-da57c86bfa12`）を指定します。リリースの切り替えと同時にこれらを更新すると、Loader が保存済みのモジュール一覧を消去し、モジュールの URL に新しい `sf_v` パラメーターを付けます。
+**自前で配信する場合は、キャッシュ識別子にリリース ID を使います。** `cacheVersion` と `pluginListVersion` には任意の空でない文字列を使用できます。Loader は値を変換せずに `localStorage` に保存した値と比較します（[キャッシュと URL のバージョン](/ja/guide/connection/loader/#キャッシュと-url-のバージョン)）。自前の配布物では、両方に同じリリース ID（例 `ui-22467e65a6a9`）を指定します。リリースの切り替えと同時にこれらを更新すると、Loader が保存済みのモジュール一覧を消去し、モジュールの URL に新しい `sf_v` パラメーターを付けます。
 
 ```html
 <script>
   window.sfPath = '/assets/simai-framework/ui/distr/';
   window.SF_BOOT_CONFIG = {
-    cacheVersion: 'ui-da57c86bfa12',
-    pluginListVersion: 'ui-da57c86bfa12',
+    cacheVersion: 'ui-22467e65a6a9',
+    pluginListVersion: 'ui-22467e65a6a9',
   };
 </script>
 ```
@@ -109,11 +109,11 @@ SIMAI Framework: window.sfPath is not set and Core could not tell where it was l
 
 ```bash
 git clone https://github.com/simai/ui.git simai-ui
-git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | shasum -a 256
-# 照合する値: runtime_sources.core.archive_sha256 リリース記録: simai-ui/contracts/releases/ui-da57c86bfa12.lock.json
+git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
+# 照合する値: runtime_sources.core.archive_sha256 リリース記録: simai-ui/contracts/releases/ui-22467e65a6a9.lock.json
 # もう一つの照合先: runtime.ui.sha256 ファイル: /ai/framework-lock.json （このサイト）
 mkdir -p public/assets/simai-framework/ui
-git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | tar -x -C public/assets/simai-framework/ui
+git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | tar -x -C public/assets/simai-framework/ui
 ```
 
 `public/assets/simai-framework/ui/distr/` にディレクトリが作成されます。
@@ -121,12 +121,12 @@ git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b di
 CDN を使う場合、ページは npm パッケージ `@simai-studio/ui` のファイルを読み込みます。3 つの URL すべてに同じパッケージバージョンを指定します。
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
 ```
 
-`5.20261128.1600` — リリース `ui-da57c86bfa12` 用のパッケージバージョン。別のリリースのバージョンおよびそのリリースコミットから導かれるルールについては、[npm パッケージ](/ja/guide/connection/delivery/#npm-パッケージ)を参照。同じパッケージは unpkg で提供されます：アドレスの形式 `https://unpkg.com/@simai-studio/ui@5.20261128.1600/distr/` は同様に動作します。完成したページは、スムーズなスタートで確認できます（詳細は[Core を使ったページ](/ja/guide/introduction/quick-start/#core-を使ったページ)を参照）。
+`5.20261203.445` — リリース `ui-22467e65a6a9` 用のパッケージバージョン。別のリリースのバージョンおよびそのリリースコミットから導かれるルールについては、[npm パッケージ](/ja/guide/connection/delivery/#npm-パッケージ)を参照。同じパッケージは unpkg で提供されます：アドレスの形式 `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` は同様に動作します。完成したページは、スムーズなスタートで確認できます（詳細は[Core を使ったページ](/ja/guide/introduction/quick-start/#core-を使ったページ)を参照）。
 
 NPMパッケージ内のユーティリティ・コンポーネント・スマートコンポーネントモジュールには、圧縮された形式のみが存在し、コピー `.gz`は存在しない。そのため、CDNから核心部を任意の形で読み込むことができる。デバッグモード（`?sf-debug`、`data-sf-debug`、`minified: false`）はパッケージのアドレスから動作するが、モジュールは圧縮された状態で残る：ローダーは読みやすいファイルが存在しないため、圧縮されたファイルを使用する。読みやすいモジュールは、配布物のコピー（参照[圧縮ファイル](/ja/guide/connection/loader/#圧縮ファイル)）にのみ存在する。製品パッケージは製品配布時に提供され、パッケージとして宣言される（参照[コンポーネントパッケージ](/ja/guide/connection/loader/#コンポーネントパッケージ)）。
 

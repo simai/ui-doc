@@ -27,8 +27,8 @@ description: "chat セットは SIMAI Framework と view セットにチャッ�
 
 出版物のカタログから収集された情報 `@simai-studio/sets` パスポートのセット。
 
-- バージョン **1.1.2**。リリース `chat-781e310b0302`（2026年11月27日）、SIMAI Framework `ui-4f5678e8c0ed`（Core `>=1.58.0`）上でビルド。
-- コンポーネント：`sf-chat-window` 1.14.6、`sf-chat-message` 1.8.2、`sf-chat-composer` 1.3.1、`sf-chat-interlocutor` 1.0.9、`sf-chat-threads` 2.0.5
+- バージョン **1.2.0**。リリース `chat-1b76c55e12c8`（2026年12月1日）、SIMAI Framework `ui-4f5678e8c0ed`（Core `>=1.58.0`）上でビルド。
+- コンポーネント：`sf-chat-window` 1.15.0、`sf-chat-message` 1.8.2、`sf-chat-composer` 1.3.1、`sf-chat-interlocutor` 1.0.9、`sf-chat-threads` 2.0.5
 - npm パッケージ：`@simai-studio/chat`。ページ上の指定：`data-sf-sets="chat"`
 - Pro ライセンス：小規模事業者と非商用利用は無料です。それ以外は SIMAI の商用ライセンスが必要です。
 - 依存先セット：`view` `>=1.3.0 <2.0.0`

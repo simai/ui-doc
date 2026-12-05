@@ -7,7 +7,7 @@ description: "view セットの sf-view-board はフィールド値別にレコ�
 
 :badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-board>` データを列ごとに整理します。各列は、あるフィールドの値を表します（例：注文の状態、選択内容、担当者、はい/否）。カードは、個々の記録を表します。カードを別の列に移動することは、そのフィールドの値を変更することを意味します。変更はアプリケーションに保存されます。各列のヘッダーには、列名、記録数、および金額が表示されます。この表示方法をインターフェースでは「カンバン」と呼びます。
+ボードでは、注文状況、選択肢、担当者、はい・いいえなど、ある1つのフィールドの値ごとにレコードを列に分けます。1枚のカードが1件のレコードに対応します。カードを別の列に移すと、アプリケーションが変更後の値を保存します。列の見出しには名前、レコード件数、金額の合計が表示されます。画面上では「かんばん」と呼ばれます。レコードが複数の段階を経る場合に使います。
 
 **`view` セットのプレビュー版コンポーネントです。** [SIMAI View](/ja/sets/view/)（リポジトリ `simai/ui-view`、npm `@simai-studio/view`）に含まれます。ライセンスは [Pro](/ja/sets/licence/) です。各リリースのコンポーネントバージョンは [データビュー](/ja/sets/view/#セットのリリース) を参照してください。
 
@@ -94,7 +94,7 @@ board.addEventListener('sf-view-board-move', async (event) => {
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-576ff3348e33` フレームワークの発行について `ui-da57c86bfa12` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 
@@ -156,5 +156,5 @@ board.addEventListener('sf-view-board-move', async (event) => {
 
 ### ソース
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board/rule.js#name=cl-view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board/rule.js#name=cl-view-board`

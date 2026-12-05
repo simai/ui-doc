@@ -5,7 +5,7 @@ description: "日付、期間、日時、時刻を選択します。ポップア
 
 # 日付選択
 
-:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
 
 日付、期間、日時または時刻を選択し、月・年単位で移動できます。日付を手入力するよりカレンダーで探しやすい場合に適しています。直接入力が主なら[テキストフィールド](/ja/smart/forms/inputs/)も使えます。
 
@@ -348,13 +348,13 @@ period.value = ['2026-10-01', '2026-10-31'];
 
 | | |
 |:---|:---|
-| タグ | `<sf-input-date>`、契約 `smart.input-date`、バージョン `1.18.1` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-input-date>`、契約 `smart.input-date`、バージョン `1.18.2` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験提供。製品で利用されています。今後のリリースで変更される場合があります。 |
 | コードの読み込み前 | サーバーが data-sf-skeleton="block" を出力し、読み込み中に領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ダイアログとして読み上げます。label または aria-label を指定し、Tab・Shift+Tab、Enter、スペース、Esc、矢印、Home・End、PageUp・PageDown で操作できます。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-date` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-date` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-date` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-date` |
 
 ## 関連項目
 

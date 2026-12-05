@@ -5,7 +5,7 @@ description: "名前、メールアドレス、パスワード、電話番号、
 
 # テキストフィールド
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
 
 氏名、メールアドレス、パスワード、電話番号、URL、検索語などを 1 行で入力します。ラベル、ヒント、エラー表示を備え、通常のフォームフィールドと同じように送信できます。
 
@@ -317,13 +317,13 @@ focus() は入力欄にフォーカスし、getInputElement() で内部の input
 
 | | |
 |:---|:---|
-| タグ | `<sf-input>`、契約 `smart.input`、バージョン `1.17.0` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-input>`、契約 `smart.input`、バージョン `1.17.1` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが data-sf-skeleton="block" を出力し、コードの読み込み中に領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | テキスト入力欄として読み上げます。label または aria-label を指定し、Tab と通常のテキスト編集キーで操作します。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input` |
 
 ## 関連項目
 

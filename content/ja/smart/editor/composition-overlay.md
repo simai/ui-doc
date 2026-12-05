@@ -184,12 +184,12 @@ overlay.addEventListener('sf-editor-overlay-apply', (event) => {
 | | |
 |:---|:---|
 | タグ | `<sf-editor-overlay>`、契約 `smart.editor-overlay`、バージョン `1.12.12` |
-| 提供バージョン | Framework リリース `ui-da57c86bfa12` |
+| 提供バージョン | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。今後のリリースで仕様が変わる場合があります。Studio で動作確認済みです。製品への組み込みは未検証です。 |
 | コードの読み込み前 | 読み込み前のプレースホルダーはありません。詳しくは[読み込み前の領域の確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 木の構造で読み込まれます；署名の付加が推奨されますまたは `aria-label`；キーボードから： `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `スペース`, `Esc`. |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/editor-overlay` |
-| クラスの定義 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-editor-overlay` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-overlay` |
+| クラスの定義 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-overlay` |
 
 ## 関連項目
 

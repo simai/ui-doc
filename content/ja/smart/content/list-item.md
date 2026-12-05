@@ -169,12 +169,12 @@ description: "ドロップダウンの選択肢や汎用のリスト行を表示
 | | |
 |:---|:---|
 | タグ | `<sf-list-item>`、契約 `smart.list-item`、バージョン `1.7.1` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。製品で使用されていますが、今後のリリースで変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="line"` を出力し、コード読み込み中は 1 行分のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 独自の読み上げロールはありません。ラベルまたは `aria-label` が必要です。上下左右の矢印キー、`Home`、`End`、`Enter`、スペースキー、`Escape` が使えます。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list-item` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list-item` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
 
 ## 関連項目
 

@@ -5,7 +5,7 @@ description: "レポートの期間、一覧の表示、フィルター、テー
 
 # セグメント切り替え
 
-:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.6]{variant=outline scheme=on-surface size=1/2}
 
 レポート期間、一覧の形式、フィルター、テーマなどから一つを選び、その場で反映します。既定はトラック上の選択項目にプレートを置く形式です。連結ボタンでは選択項目の背景を塗ります。選択、キーボード、イベント、フォームの扱いは共通です。
 
@@ -389,13 +389,13 @@ name を指定すると、選択した値をフォームと一緒に送信しま
 
 | | |
 |:---|:---|
-| タグ | `<sf-segmented>`、契約 `smart.segmented`、バージョン `1.8.4` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-segmented>`、契約 `smart.segmented`、バージョン `1.8.6` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。Studio で使用しています。他の製品ではこれから検証するため、今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前の付いたラジオグループです。Tab、左右・上下の矢印、Home、End で操作します。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/segmented` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-segmented` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
 
 ### 開発者向けの補足
 

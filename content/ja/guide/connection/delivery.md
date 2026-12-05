@@ -25,17 +25,17 @@ Framework のソースは `ui-source` リポジトリに集約されています
 
 各リリースは `ui` のビルドコミット一つに対応します。リリース ID にはこのコミットの先頭 12 文字を使います。
 
-|対象|リリース `ui-da57c86bfa12` での値|
+|対象|リリース `ui-22467e65a6a9` での値|
 |:---|:---|
-|リリース識別子| `ui-da57c86bfa12` |
-|完全なコミット `ui`（自社配布版、プロジェクトの確定）| `da57c86bfa12fe4449c50b5a412028220d5beb3b` |
-|npm パッケージのバージョン `@simai-studio/ui`(CDN アドレス)| `5.20261128.1600` |
-|ソースコードのコミット `ui-source`（`framework.lock.json`パッケージ）| `a3c7589a8d328ec67a2e7293aa83067c07e32c4a` |
+|リリース識別子| `ui-22467e65a6a9` |
+|完全なコミット `ui`（自社配布版、プロジェクトの確定）| `22467e65a6a9c6995d5157fc0ae0c2a9856d2d04` |
+|npm パッケージのバージョン `@simai-studio/ui`(CDN アドレス)| `5.20261203.445` |
+|ソースコードのコミット `ui-source`（`framework.lock.json`パッケージ）| `4b03a636dfc51e23d0976e230eca0d18730b031c` |
 |コレクションスキャンナーのコミット `ui-builder`| `58fc73027f3b40a9f6fcc82f67e89542e4f1fb05` |
-|リリース記録|`contracts/releases/ui-da57c86bfa12.lock.json`リポジトリ`ui`に、コミット`cd0a3bce4da73a3abcaa319add5a94bb8c5c3e11`で追加されました|
+|リリース記録|`contracts/releases/ui-22467e65a6a9.lock.json`リポジトリ`ui`に、コミット`8bceaf3ebea5a82395242fffb14067a875cfcc43`で追加されました|
 |このリリース用に作成された製品パッケージ `pro`|ソース — `simai/ui-pro`、コミット `cfaab360bb397013e3eadec139b60b9d9b9f14e4`（参照：[製品のコンポーネントパッケージ](/ja/guide/introduction/structure/#製品のコンポーネントパッケージ)）|
 
-**リリース ID は Git タグではありません。** リリースにはタグがないため（リリース記録の `tag` は `null`）、`simai/ui@ui-da57c86bfa12` 形式の URL は存在しません。自前で配信する場合は完全なコミット ID、CDN の場合はそのリリースの npm パッケージのバージョンを指定してください（[npm パッケージ](#npm-パッケージ)）。
+**リリース ID は Git タグではありません。** リリースにはタグがないため（リリース記録の `tag` は `null`）、`simai/ui@ui-22467e65a6a9` 形式の URL は存在しません。自前で配信する場合は完全なコミット ID、CDN の場合はそのリリースの npm パッケージのバージョンを指定してください（[npm パッケージ](#npm-パッケージ)）。
 
 各リリースごとに`ui/contracts/releases/`に**リリース記録**`ui-<revision>.lock.json`（スケマ`contracts/schema/framework-release-lock.v2.schema.json`）が存在する。その記録には、リリースのリビジョン、各配布物の最終記録を担当したコミット（`distr`および`distr/smart`）、リリースに使用されたソースコードおよびビルドツールのリビジョン、およびアーカイブのハッシュ値が記載される。この記録により、サーバー上のファイルが実際に検証されたリリースであることが証明できる。
 
@@ -63,9 +63,9 @@ git log --diff-filter=A --format='%cs %s' -- 'contracts/releases/ui-*.lock.json'
 **リリースファイルの取得方法**。`distr/`ディレクトリは、リリースの完全なコミットからリポジトリ`simai/ui`から取得され、リリース記録と照合されます。
 
 ```bash
-git archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | shasum -a 256
+git archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
 # 照合する値: runtime_sources.core.archive_sha256
-git rev-parse da57c86bfa12fe4449c50b5a412028220d5beb3b:distr
+git rev-parse 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr
 # 照合する値: runtime_sources.core.runtime_tree
 ```
 
@@ -77,18 +77,18 @@ git rev-parse da57c86bfa12fe4449c50b5a412028220d5beb3b:distr
 
 各リリースは npm パッケージ [`@simai-studio/ui`](https://www.npmjs.com/package/@simai-studio/ui) として公開されます。CDN 経由で使う場合は、jsDelivr または unpkg の URL にバージョンを指定すると、そのパッケージ内の任意のファイルを取得できます。
 
-| CDN |リリース `ui-da57c86bfa12` の `distr/` ディレクトリの URL|
+| CDN |リリース `ui-22467e65a6a9` の `distr/` ディレクトリの URL|
 |:---|:---|
-| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/` |
-| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261128.1600/distr/` |
+| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/` |
+| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` |
 
 `window.sfPath` にディレクトリの URL を指定します。その中に Core のスタイルシート `core/css/core.css` とスクリプト `core/js/core.js` があります（[読み込み順序](/ja/guide/connection/project-setup/#読み込み順序)）。
 
 **パッケージのバージョン。** バージョンはリリースコミットの UTC 日時から `5.<YYYY><MM><DD>.<HH><mm>` の形式で決まります。末尾の要素の先頭にゼロは付きません。09:05 UTC のコミットなら `905`、15:59 UTC なら `1559` です。リリースを特定するのはコミットで、バージョンは npm 上の参照先です。対応するリリースは、パッケージの `package.json` の `simai` フィールドで確認できます。
 
 ```bash
-npm view @simai-studio/ui@5.20261128.1600 simai
-# { release: 'ui-da57c86bfa12', commit: 'da57c86bfa12fe4449c50b5a412028220d5beb3b' }
+npm view @simai-studio/ui@5.20261203.445 simai
+# { release: 'ui-22467e65a6a9', commit: '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04' }
 ```
 
 **パッケージの内容。** リリースの `distr/` を含みますが、`ui` リポジトリとは二つの違いがあります。Core（`distr/core/`）には可読版と圧縮版の両方がありますが、ユーティリティ、通常のコンポーネント、スマートコンポーネントのモジュールには圧縮版（`<name>.min.css`、`<name>.min.js`）だけが含まれます。また、`.gz` のコピーは含まれません。Loader は既定で圧縮版を読み込み、デバッグ時も可読版がないモジュールは圧縮版を使うため、ページの動作は同じです。デバッグ用の可読版が必要な場合は `ui` リポジトリの完全な配布物を使います（[圧縮ファイル](/ja/guide/connection/loader/#圧縮ファイル)）。`distr/` と同じ場所にある `package-manifest.json` にはリリース、コミット、バージョンのほか、パッケージ内の各ファイルの SHA-256 が `integrity` 属性で使用できる `sha256-…` 形式で記載されています。

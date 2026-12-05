@@ -206,12 +206,12 @@ code.addEventListener('sf-input-code-completed', async (event) => {
 | | |
 |:---|:---|
 | タグ | `<sf-input-code>`、契約 `smart.input-code`、バージョン `1.9.5` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。Studio で動作します。製品での検証はこれからで、今後変更される場合があります。 |
 | コードの読み込み前 | コードの読み込み中は、サーバーが `data-sf-skeleton="block"` を出力してブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | グループとして読み上げられます。ラベルまたは `aria-label` を付けます。`Tab`、`Backspace`、`Delete`、左右矢印キー、`Home`、`End` で操作します。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-code` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-code` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-code` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-code` |
 
 ## 関連項目
 

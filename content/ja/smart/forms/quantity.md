@@ -5,7 +5,7 @@ description: "範囲と刻み幅を指定し、数値を直接入力するか、
 
 # 数量入力
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
 
 カートの商品数、利用人数、1 ページの表示件数など、少しずつ増減する数値に使います。数値を直接入力したり、「−」「＋」で指定の範囲内を移動したりできます。
 
@@ -235,13 +235,13 @@ setValue()、clear()、stepUp()、stepDown() はイベントを送らず値を�
 
 | | |
 |:---|:---|
-| タグ | `<sf-input-quantity>`、契約 `smart.input-quantity`、バージョン `1.13.0` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-input-quantity>`、契約 `smart.input-quantity`、バージョン `1.13.1` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。Studio で使用しています。他の製品での検証はこれからで、今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると、読み込み中にブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ラベルまたは aria-label を持つ数値入力です。Tab、上下矢印、PageUp、PageDown、Home、End、Enter、Escape で操作します。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-quantity` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-quantity` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## 関連項目
 

@@ -6,7 +6,7 @@ profile: reference
 
 # ファイルプレビュー
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
 
 プレビューでは、選択またはアップロードされたファイルを1行で表示します：ファイルの種類アイコンまたはサムネイル、ファイル名、サイズ、およびファイルに関する操作。フォームの送信前に選択されたファイルや添付ファイルの一覧表示に使用します。アップロード中の進捗や再送は、[ファイルのアップロード](/ja/components/forms/file-upload/)で表示されます。
 
@@ -101,7 +101,7 @@ profile: reference
 | 対象 | クラス |
 |:---|:---|
 | ブロック | `sf-file-preview` |
-| 構成要素 | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
+| 構成要素 | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-list`, `sf-file-preview-list-add`, `sf-file-preview-list-hint`, `sf-file-preview-list-input`, `sf-file-preview-list-message`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
 | モディファイザー | `sf-file-preview--chip`, `sf-file-preview--compact`, `sf-file-preview--error`, `sf-file-preview--surface`, `sf-file-preview--tile` |
 
 クラスと変数はリリース版の CSS から取得し、リリースに合わせて更新しています。
@@ -144,6 +144,9 @@ profile: reference
 | `--sf-file-preview-holder--color` | 未設定。モディファイアによる設定例：`.sf-file-preview .sf-file-preview-holder`: `var(--sf-file-preview-holder-color, var(--sf-on-surface-variant))` | `color` |
 | `--sf-file-preview-holder--radius` | 未設定。モディファイアによる設定例：`.sf-file-preview .sf-file-preview-holder`: `var(--sf-radius--ui)` | `border-radius` |
 | `--sf-file-preview-holder--size` | 未設定。モディファイアによる設定例：`.sf-file-preview .sf-file-preview-holder`: `var(--sf-file-preview-holder-size, var(--sf-ui-2--control-height))` | `width`, `inline-size`, `height`, `block-size` |
+| `--sf-file-preview-list--inset` | 未設定。モディファイアによる設定例： `.sf-file-preview-list`: `calc((var(--sf-file-preview-list--rung) - var(--sf-file-preview-list--tile)) / 2)` | `--sf-file-preview--gap`, `--sf-file-preview--padding`, `gap`, `padding-left`, `padding-right`, `padding-inline` |
+| `--sf-file-preview-list--rung` | 未設定。モディファイアによる設定例： `.sf-file-preview-list`: `var(--sf-ui-3--control-height)` | `--sf-file-preview-list--inset`, `height`, `block-size`, `min-height`, `min-block-size` |
+| `--sf-file-preview-list--tile` | 未設定。モディファイアによる設定例： `.sf-file-preview-list`: `var(--sf-ui-1--control-height)` | `--sf-file-preview-list--inset`, `--sf-file-preview-holder--size`, `margin-inline-start` |
 | `--sf-file-preview-name--color` | 未設定。モディファイアによる設定例：`.sf-file-preview .sf-file-preview-name`: `var(--sf-on-surface)` | `color` |
 | `--sf-file-preview-name--font-family` | 未設定。モディファイアによる設定例：`.sf-file-preview .sf-file-preview-name`: `var(--sf-text--family)` | `font-family` |
 | `--sf-file-preview-name--font-size` | 未設定。モディファイアによる設定例：`.sf-file-preview .sf-file-preview-name`: `var(--sf-text-size-1)` | `font-size` |

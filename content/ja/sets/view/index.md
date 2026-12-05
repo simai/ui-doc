@@ -38,7 +38,7 @@ description: "view セットは共通のデータポートからアプリのレ�
 
 出版物のカタログから収集された情報 `@simai-studio/sets` パスポートのセット。
 
-- バージョン **1.20.1**。リリース `view-576ff3348e33`（2026年11月28日）、SIMAI Framework `ui-4f5678e8c0ed`（Core `>=1.69.0`）上でビルド。
-- コンポーネント：`sf-view` 1.41.1、`sf-view-table` 1.40.1、`sf-view-properties` 1.33.1、`sf-view-flow` 1.3.2（プレビュー）、`sf-view-board` 1.5.2（プレビュー）、`sf-view-cards` 1.5.4（プレビュー）、`sf-view-calendar` 1.3.3（プレビュー）
+- バージョン **1.21.0**。リリース `view-b3726e054f88`（2026年11月30日）、SIMAI Framework `ui-23a7f858ed53`（Core `>=1.69.0`）上でビルド。
+- コンポーネント：`sf-view` 1.42.0、`sf-view-table` 1.41.0、`sf-view-properties` 1.33.2、`sf-view-flow` 1.3.2（プレビュー）、`sf-view-board` 1.5.2（プレビュー）、`sf-view-cards` 1.5.4（プレビュー）、`sf-view-calendar` 1.3.3（プレビュー）
 - npm パッケージ：`@simai-studio/view`。ページ上の指定：`data-sf-sets="view"`
 - Pro ライセンス：小規模事業者と非商用利用は無料です。それ以外は SIMAI の商用ライセンスが必要です。

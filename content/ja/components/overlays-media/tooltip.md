@@ -6,7 +6,7 @@ profile: reference
 
 # ツールチップ
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.3]{variant=outline scheme=on-surface size=1/2}
 
 ヒントは、マウスのカーソルを要素に合わせたり、キーボードでフォーカスを当てる際に短い説明を表示します。操作に必要な情報をすべて含めるべきではありません。センサー画面では、長押し後にのみ表示されます。
 

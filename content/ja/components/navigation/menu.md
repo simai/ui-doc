@@ -6,7 +6,7 @@ profile: reference
 
 # メニュー
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
 
 サイトのセクション、セクション、または個人用アカウントのページに沿ってメニューを表示し、ネストされたセクションのグループを展開します。1つのコンポーネントは、サイドバーに縦に表示され、ヘッダーの1行またはドキュメントツリーとして表示されます。選択されたオブジェクトに対しては、[コンテキストメニュー](/ja/components/navigation/context-menu/)を使用します。データ、現在のページ、およびブランチの状態から構成されるメニューは、スマートコンポーネント [メニュー](/ja/smart/navigation/menu/) を使用して構築されます。そのコンポーネントが描いたマークアップは、スクリプトクラスメニューが変更しません。
 

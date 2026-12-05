@@ -5,7 +5,7 @@ description: "値や要素のテキストをコピーし、結果をチェック
 
 # コピーボタン
 
-:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.9]{variant=outline scheme=on-surface size=1/2}
 
 キー、コマンド、リンクなどの値をクリップボードにコピーします。成功するとアイコンが短時間チェックマークに変わり、スクリーンリーダーが完了を通知します。クリップボードが使えない場合は対象のテキストを選択し、利用者自身でコピーできるようにします。
 
@@ -245,13 +245,13 @@ document.addEventListener('sf-button-copy-copied', (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-button-copy>`、契約 `smart.button-copy`、バージョン `1.7.8` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-button-copy>`、契約 `smart.button-copy`、バージョン `1.7.9` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きのボタンです。Tab で移動し、Enter またはスペースでコピーします。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button-copy` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button-copy` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-copy` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-copy` |
 
 ## 関連項目
 

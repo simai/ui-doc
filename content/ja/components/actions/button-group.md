@@ -6,7 +6,7 @@ profile: reference
 
 # ボタングループ
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
 
 グループは、関連するボタンを1つのコンパクトな要素にまとめるものです。隣接する境界は融合され、外部の角はボタンの円角を維持します。1つのオブジェクトに対して類似した操作を行う場合に使用してください。複数の値の中から1つを選択するには、[スマートコンポーネント セグメントスイッチ](/ja/smart/actions/segmented/)を使用してください：ボタンまたは内蔵のトラック付きラベルで。
 
@@ -113,7 +113,7 @@ whenLoader(() => SF.Loader.ready('ButtonGroup', () => {
 |:---|:---|:---|
 | `--sf-button-group-background-color` | 穏やかな状態でのセグメント構造の歩道塗装。 | `var(--sf-surface-container)`; タイプに応じて |
 | `--sf-button-group-padding` | セグメントタイプの外側マージンはすべての方向に設定され、セグメント間の間隔を意味します。パッドのカーブは中心に保たれます。 | `var(--sf-a4)`; タイプやサイズに応じて |
-| `--sf-button-group-radius` | 選択された要素のサイズに合わせたセグメントおよびパッドのカーブ。ドローアーはそのサイズに加えてインセットを取得するため、角は常に連続します。属性 `radius` が指定されている場合は、それの方が優先されます。 | `var(--sf-button-radius, var(--sf-radius--ui))`; タイプやサイズによって異なります |
+| `--sf-button-group-radius` | トラックの角丸の半径。既定では隣接するボタンと同じシステムの半径を使います。セグメントと選択インジケーターの半径は、角が同心になるように、トラックの半径から内側の余白を引いた値です。ただし、最小値は `a2` です。`radius` 属性を指定すると、その値が優先されます。 | `var(--sf-button-radius, var(--sf-radius--ui))`; タイプやサイズによって異なります |
 | `--sf-button-group-color` | 選択されていないセグメントのサインとアイコンの色は、落ち着いた状態で表示されます。マウスオーバー、クリック、非利用状態ではその色は変更されません。 | `var(--sf-on-surface-container-variant)`; タイプに応じて |
 | `--sf-button-group-plate-background-color` | 選択されたセグメントに合わせたパラスの塗りつぶし。非表示性はそのままである。 | `var(--sf-place--plate, light-dark(var(--sf-surface-raised), var(--sf-surface-container-active)))`; サイズや構成により異なります |
 | `--sf-button-group-plate-color` | 選択されたセグメントのサイン、アイコン、および数値の色。 | `var(--sf-place--on-plate, var(--sf-on-surface))`; サイズや構成により異なる |
@@ -132,12 +132,13 @@ whenLoader(() => SF.Loader.ready('ButtonGroup', () => {
 | 変数 | 既定値 | 適用先 |
 |:---|:---|:---|
 | `--sf-button-group--count-gap` | 未設定。モディファイアによる設定例：`.sf-button-group.sf-button-group--segmented`: `var(--sf-ui-1--text-space-x)` | `margin-inline-start` |
-| `--sf-button-group--padding` | 未設定。モディファイアによる設定例：`.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))` | `--sf-button-group--radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
+| `--sf-button-group--padding` | 未設定。モディファイアによる設定例： `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))` | `--sf-button-group--plate-inner-radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
 | `--sf-button-group--plate-fill` | 未設定。モディファイアによる設定例：`.sf-button-group--segmented.sf-button-group--primary`: `var(--sf-button-group-plate-background-color, var(--sf-primary))` | `--sf-button--background-color`, `background-color` |
-| `--sf-button-group--plate-radius` | 未設定。モディファイアによる設定例：`.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))` | `--sf-button-group--radius`, `border-radius` |
+| `--sf-button-group--plate-inner-radius` | 未設定。モディファイアによる設定例： `.sf-button-group.sf-button-group--segmented`: `max(var(--sf-a2), calc(var(--sf-button-group--plate-radius) - var(--sf-button-group--padding)))` | `border-radius` |
+| `--sf-button-group--plate-radius` | 未設定。モディファイアによる設定例： `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))` | `--sf-button-group--radius`, `--sf-button-group--plate-inner-radius` |
 | `--sf-button-group--plate-shadow` | 未設定。モディファイアによる設定例：`.sf-button-group--segmented.sf-button-group--primary`: `none` | `--sf-button--box-shadow`, `box-shadow` |
 | `--sf-button-group--plate-variant` | 未設定。モディファイアによる設定例：`.sf-button-group--segmented.sf-button-group--plate-raised`: `var(--sf-on-surface-raised-variant)` | `--sf-on-surface-variant` |
-| `--sf-button-group--radius` | 未設定。モディファイアによる設定例：`.sf-button-group.sf-button-group--segmented`: `calc(var(--sf-button-group--plate-radius) + var(--sf-button-group--padding))` | `border-radius` |
+| `--sf-button-group--radius` | 未設定。モディファイアによる設定例： `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group--plate-radius)` | `border-radius` |
 | `--sf-button-group--segment-padding-block` | 未設定。モディファイアによる設定例：`.sf-button-group--segmented > .sf-button-group-segment`: `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-top) - var(--sf-button-group--padding)))` | `padding-top`, `padding-bottom`, `padding-block`, `padding-left`, `padding-right`, `padding-inline` |
 | `--sf-button-group--segment-padding-inline-end` | 未設定。モディファイアによる設定例：`.sf-button-group--segmented > .sf-button-group-segment`: `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-end) - var(--sf-button-group--padding)))` | `padding-inline-end` |
 | `--sf-button-group--segment-padding-inline-start` | 未設定。モディファイアによる設定例：`.sf-button-group--segmented > .sf-button-group-segment`: `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-start) - var(--sf-button-group--padding)))` | `padding-inline-start` |

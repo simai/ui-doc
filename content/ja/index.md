@@ -25,9 +25,9 @@ SIMAI Framework には、デザイントークンからスマートコンポー�
 3. ページを開きます。ローダーがページ内のクラスやタグを検出し、必要なモジュールを読み込みます。
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.min.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js"></script>
 
 <sf-button text="保存"></sf-button>
 ```
@@ -71,7 +71,7 @@ SIMAI Framework には、デザイントークンからスマートコンポー�
 
 ---
 
-**SIMAI Framework** · リリース `ui-da57c86bfa12` ·
+**SIMAI Framework** · リリース `ui-22467e65a6a9` ·
 [GitHub](https://github.com/simai/ui-source) ·
 [問題を報告](https://github.com/simai/ui-source/issues) ·
 [バージョン](/ja/guide/connection/versions/) ·

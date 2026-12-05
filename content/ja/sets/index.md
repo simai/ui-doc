@@ -43,8 +43,8 @@ Loader が読み込むのは、ページ内で使用するセットのコンポ�
 
 管理画面のシェルです。管理メニュー `sf-admin-menu`（ナビゲーションポート経由のサイトセクション、検索、オブジェクトメニュー、編集モード、設定）、ページフレーム `sf-admin-shell`、通知一覧 `sf-admin-notifications`、バックグラウンドタスクのインジケーター `sf-admin-activity` を提供します。
 
-- バージョン **1.2.3**。リリース `admin-dfdf718c8ae4`（2026年11月27日）、SIMAI Framework `ui-4f5678e8c0ed`（Core `>=1.67.0`）上でビルド。
-- コンポーネント：`sf-admin-menu` 1.17.2、`sf-admin-shell` 1.0.1（プレビュー）、`sf-admin-notifications` 1.0.0（プレビュー）、`sf-admin-activity` 1.0.0（プレビュー）
+- バージョン **1.3.0**。リリース `admin-5e9efe2d552a`（2026年11月30日）、SIMAI Framework `ui-23a7f858ed53`（Core `>=1.67.0`）上でビルド。
+- コンポーネント：`sf-admin-menu` 1.18.0、`sf-admin-shell` 1.1.0（プレビュー）、`sf-admin-notifications` 1.0.0（プレビュー）、`sf-admin-activity` 1.0.0（プレビュー）
 - npm パッケージ：`@simai-studio/admin`。ページ上の指定：`data-sf-sets="admin"`
 - Pro ライセンス：小規模事業者と非商用利用は無料です。それ以外は SIMAI の商用ライセンスが必要です。
 - [セットの詳細](/ja/sets/admin/) · [セットのサイト admin.simai.io](https://admin.simai.io/)
@@ -67,8 +67,8 @@ Loader が読み込むのは、ページ内で使用するセットのコンポ�
 
 ページ内の会話に使うチャットウィンドウ `sf-chat-window`（会話一覧、会話本文、入力欄、参加者）、メッセージ `sf-chat-message`、入力欄 `sf-chat-composer`、会話相手の選択 `sf-chat-interlocutor`、会話一覧 `sf-chat-threads` を提供します。
 
-- バージョン **1.1.2**。リリース `chat-781e310b0302`（2026年11月27日）、SIMAI Framework `ui-4f5678e8c0ed`（Core `>=1.58.0`）上でビルド。
-- コンポーネント：`sf-chat-window` 1.14.6、`sf-chat-message` 1.8.2、`sf-chat-composer` 1.3.1、`sf-chat-interlocutor` 1.0.9、`sf-chat-threads` 2.0.5
+- バージョン **1.2.0**。リリース `chat-1b76c55e12c8`（2026年12月1日）、SIMAI Framework `ui-4f5678e8c0ed`（Core `>=1.58.0`）上でビルド。
+- コンポーネント：`sf-chat-window` 1.15.0、`sf-chat-message` 1.8.2、`sf-chat-composer` 1.3.1、`sf-chat-interlocutor` 1.0.9、`sf-chat-threads` 2.0.5
 - npm パッケージ：`@simai-studio/chat`。ページ上の指定：`data-sf-sets="chat"`
 - Pro ライセンス：小規模事業者と非商用利用は無料です。それ以外は SIMAI の商用ライセンスが必要です。
 - 依存先セット：`view` `>=1.3.0 <2.0.0`
@@ -116,8 +116,8 @@ Loader が読み込むのは、ページ内で使用するセットのコンポ�
 
 データポートを使うビュー `sf-view`、検索・フィルター・並べ替え・ページ・列・行操作を備えたテーブル `sf-view-table`、レコード詳細 `sf-view-properties`、フィード `sf-view-flow`、ボード `sf-view-board`、カード `sf-view-cards`、カレンダー `sf-view-calendar` でアプリのレコードを表示します。
 
-- バージョン **1.20.1**。リリース `view-576ff3348e33`（2026年11月28日）、SIMAI Framework `ui-4f5678e8c0ed`（Core `>=1.69.0`）上でビルド。
-- コンポーネント：`sf-view` 1.41.1、`sf-view-table` 1.40.1、`sf-view-properties` 1.33.1、`sf-view-flow` 1.3.2（プレビュー）、`sf-view-board` 1.5.2（プレビュー）、`sf-view-cards` 1.5.4（プレビュー）、`sf-view-calendar` 1.3.3（プレビュー）
+- バージョン **1.21.0**。リリース `view-b3726e054f88`（2026年11月30日）、SIMAI Framework `ui-23a7f858ed53`（Core `>=1.69.0`）上でビルド。
+- コンポーネント：`sf-view` 1.42.0、`sf-view-table` 1.41.0、`sf-view-properties` 1.33.2、`sf-view-flow` 1.3.2（プレビュー）、`sf-view-board` 1.5.2（プレビュー）、`sf-view-cards` 1.5.4（プレビュー）、`sf-view-calendar` 1.3.3（プレビュー）
 - npm パッケージ：`@simai-studio/view`。ページ上の指定：`data-sf-sets="view"`
 - Pro ライセンス：小規模事業者と非商用利用は無料です。それ以外は SIMAI の商用ライセンスが必要です。
 - [セットの詳細](/ja/sets/view/)

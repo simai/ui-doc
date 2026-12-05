@@ -6,7 +6,7 @@ profile: reference
 
 # ボタン
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.23.0]{variant=outline scheme=on-surface size=1/2}
 
 実行ボタンは、現在のページで操作を実行します：変更を保存したり、フォームを送信したり、選択を確認します。別のページに移動する場合はリンクを使用し、ラベルのない操作は[アイコン付きのボタン](/ja/components/actions/icon-buttons/)を使用します。
 

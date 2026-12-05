@@ -7,7 +7,7 @@ description: "view セットの sf-view-cards はカバー、名前、最大四�
 
 :badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-cards>` は、グリッド形式で記録を表示します。各カードには、ファイル内の画像による表紙、タイトル、および最大4つのフィールドが含まれます。グリッドの幅に合わせて、列の数は調整されます。グリッドの下には、「もっと表示」があり、アプリケーションは次の記録のバッチを表示し、グリッドはその末尾に追加します。
+カードビューでは、利用可能な幅に合わせた列数のグリッドにレコードを並べます。各カードの内容はファイルフィールドにある表紙画像、タイトル、最大4つのフィールドです。「もっと表示」を押すと、アプリケーションから追加のレコードを取得し、末尾に追加します。商品、写真、表紙のある文書など、画像で見分けられるレコードに使用してください。
 
 **`view` セットのプレビュー版コンポーネントです。** [SIMAI View](/ja/sets/view/)（リポジトリ `simai/ui-view`、npm `@simai-studio/view`）に含まれます。ライセンスは [Pro](/ja/sets/licence/) です。各リリースのコンポーネントバージョンは [データビュー](/ja/sets/view/#セットのリリース) を参照してください。
 
@@ -71,7 +71,7 @@ description: "view セットの sf-view-cards はカバー、名前、最大四�
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-576ff3348e33` フレームワークの発行について `ui-da57c86bfa12` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 
@@ -135,5 +135,5 @@ description: "view セットの sf-view-cards はカバー、名前、最大四�
 
 ### ソース
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards/rule.js#name=cl-view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards/rule.js#name=cl-view-cards`

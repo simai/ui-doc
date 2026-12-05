@@ -5,7 +5,7 @@ description: "データやリンクのリストからサイト内ナビゲーシ
 
 # メニュー
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.16.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
 
 サイト、セクション、管理画面のナビゲーションを構成します。現在のページを示し、子セクションを開閉できます。項目はデータまたはリンクの入れ子で指定します。サイトのヘッダー、サイドバー、目次に使えます。選択した項目に対する操作には[コンテキストメニュー](/ja/smart/navigation/context-menu/)、管理アプリのナビゲーションには[管理メニュー](/ja/sets/admin/admin-menu/)を使います。
 
@@ -187,7 +187,13 @@ open(id)、close(id)、toggle(id)、isOpen(id)、closeAll() で操作します�
 | 属性 | 型 | 既定値 | 値 | 説明 |
 |:---|:---|:---|:---|:---|
 | `orientation` | 文字列 | `vertical` | `vertical`, `horizontal` | vertical は子をその場で展開する縦並び、horizontal は第 1 階層を横に並べ、Framework が子パネルを下または横に配置します。 |
-| `appearance` | 文字列 | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | default は C30 のサイトナビゲーション（縦は選択の塗り、横は 2 px の線）。documentation-tree は枠のないツリー、rail は名前を保持する第 1 階層のアイコン列、navigation はサイトヘッダー用の行または列です。framed は各行に 1 px の枠を付ける旧表示です。2027-01-01 までの移行名で、クラス sf-menu--framed は SF.deprecations の class-c238-menu-default-navigation に記録されます。compact は同日まで rail の別名で、value-menu-appearance-compact-to-rail に記録されます。 |
+| `appearance` | 文字列 | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | `default` は枠なしのサイトナビゲーションです。現在のページを縦並びでは背景色、ヘッダーの横並びでは 2 px の線で示します。`documentation-tree` は枠なしのツリーで、階層ごとに字下げします。`rail` は 2027-01-01 まで使える `first-level="rail"` の旧名です。第 1 階層のアイコンと名前のツールチップを表示し、枝はフローティングパネルで開きます。利用は `SF.deprecations` に `value-menu-appearance-rail-to-first-level` として記録されます。`navigation` はヘッダー内の各セクションを `orientation` に従って縦または横に並べます。通常は枠も背景色もなく、ポインターの下に状態レイヤーを表示し、現在のページに目印を付けます。`framed` は行ごとに 1 px の枠を付け、現在のページに目印を付けない旧既定表示です。2027-01-01 まで使用でき、生成される `sf-menu--framed` クラスは `class-c238-menu-default-navigation` として記録されます。従来の `compact` は 2027-01-01 まで `rail` の別名として使え、`value-menu-appearance-compact-to-rail` として記録されます。現在の `compact` は表示密度だけを指します。 |
+| `first-level` | 文字列 | `expanded` | `expanded`, `overlay`, `rail` | デスクトップで第 1 階層をどのように表示するかを指定します。`expanded` は名前とアイコンを通常のフロー内に表示します。`overlay` はアイコンバーを表示します。ポインターを 300 ms 置くか、キーボードでフォーカスを移すと、第 1 階層がコンテンツの上の最前面レイヤーに展開します。ポインターが離れてから 150 ms 後に閉じます。`rail` はアイコンのみを表示し、名前と件数はツールチップ、第 2 階層はフローティングパネルに表示します。タブレットでは md から xl まで `adapt="auto"` が `expanded` を `overlay` に切り替えます（R10）。スマートフォンでは、`collapse="none"` でない限り縦型メニューが「メニュー」ボタンから開くドロワーになります（R11）。タッチ画面では `overlay` が `rail` として動作します（R14）。実際の表示（`expanded`、`overlay`、`rail`、`drawer`）は `data-first-level`、適用されたルールは `data-resolved` に反映されます。 |
+| `panels` | 文字列 | `one` | `one`, `two` | `one` は第 1・第 2 階層を同じパネルに表示します。`two` は管理メニュー `sf-admin-menu` 用です。`sf-menu` では `one` として表示します（R1）。 |
+| `branches` | 文字列 | `inline` | `inline`, `flyout`, `drill` | 1 パネル構成の第 2 階層以降の開き方です。`inline` はアコーディオンのようにその場で開きます。`flyout` はルートの横にパネルを開き、細いアイコンバーでのみ使えます（R7）。`expanded` と `overlay` では `inline` になります（R8）。`drill` は枝の中へ移動し、「戻る」行を表示します。スマートフォンでは `flyout` が `drill` になります（R12）。横型メニューはこの属性を無視します（R6）。 |
+| `side` | 文字列 | `start` | `start`, `end` | 縦型メニューを置くページの論理的な端です。右から左へ書く場合は左右が反転します。オーバーレイとフローティングパネルはその端からページの内側に向かって開き、スマートフォンのドロワーはその端からスライドします。`data-side` に反映されます。横型メニューはこの属性を無視します（R6）。 |
+| `adapt` | 文字列 | `auto` | `auto`, `none` | `auto` は md から xl までのタブレットで、コンテンツの表示領域を確保するために `expanded` を `overlay` として表示します（R10）。`none` はスマートフォン向けの表示に切り替わるまで設定したモードを保ちます。スマートフォンのルール（R11）はどちらにも適用されます。 |
+| `remember` | 文字列 | 空 | — | Cmd/Ctrl+B と固定ボタンによる状態を保存する名前です。SF.Preferences のキーは `sf-menu/<remember>`、値は `{v: 1, collapsed, from}` です。初回描画前に読み込み、`from` が設定された `first-level` と異なると保存値を破棄します。空の場合もショートカットは使えますが、状態は保存しません。 |
 | `current-from-location` | 真偽値 | 偽 | — | current がなければ現在の URL に一致するリンクを選びます。ページ内リンクは該当セクションを表示中だけ選択され、履歴移動にも追従します。 |
 | `collapse` | 文字列 | `auto` | `auto`, `always`, `narrow`, `none` | auto は利用可能な幅に応じて横並びとボタンを切り替えます。always は常にボタン、narrow は md 未満で現在項目の名前とアイコンを示す選択ボタン、none は折りたたみなしです。 |
 | `overflow` | 文字列 | `collapse` | `more`, `collapse`, `none` | more は末尾の項目を「その他」にまとめます。現在の項目は幅が許す限り残り、他に何も入らないと「その他」がメニューボタンの名前を使います。既定の collapse は md 以上で「その他」、md 未満でメニューボタンになります（collapse が auto の場合）。none は横一列を維持します。隠れた項目は sf-menu-overflow が通知します。 |
@@ -224,6 +230,7 @@ open(id)、close(id)、toggle(id)、isOpen(id)、closeAll() で操作します�
 | `toggle(args: object\|string)` | オブジェクト | 開閉を切り替え、applied または拒否理由を返します。 |
 | `closeAll()` | オブジェクト | 横並びのパネルと折りたたみボタンのパネルを閉じます。縦のグループは保持します。変更時は applied、それ以外は refused と already です。 |
 | `isOpen(id: string)` | 真偽値 | 指定した枝が開いているかを返します。 |
+| `toggleCollapsed()` | オブジェクト | この要素で Cmd/Ctrl+B と同じ操作を行います。`expanded` と `rail` を切り替えたり、展開した `overlay` をフロー内に固定または解除したりします。状態は `remember` で保存します。`applied` を返します。操作を拒否した場合はスマートフォンのドロワーなら `drawer`、横型メニューなら `row`、ドキュメントツリーなら `fixed` を返します。 |
 
 ### イベント
 
@@ -232,21 +239,22 @@ open(id)、close(id)、toggle(id)、isOpen(id)、closeAll() で操作します�
 | イベント | detail | 発生時点 |
 |:---|:---|:---|
 | `sf-menu-navigate` | `{ id: any, href: string, item: object }` | 同じタブでリンクを開く直前です。別ウィンドウや別タブを開く操作では発生しません。キャンセルしてアプリ内の遷移に切り替えられます。 |
-| `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method", item: object\|null }` | 枝の開閉 1 件につき 1 回通知します。item は折りたたみボタンのパネルなら null。ポインター・キー・フォーカスによる操作の source は user、メソッド呼び出しは method です。 |
+| `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method" \| "adapt", item: object\|null, layer?: "overlay" \| "drawer" \| "flyout" \| "panel" \| "inline" }` | 枝が開閉しました。枝の `id` と `item`（折りたたみメニューのボタンで開くパネルでは `null`）、`open`、`source` を通知します。`user` はボタン操作、キー操作、ポインターの滞留や離脱、フォーカスの離脱です。`method` は `open`、`close`、`toggle`、`closeAll` に対応します。状態が変わった枝ごとに 1 回発生します。`layer` は表示されたものを示します。`overlay` と `drawer` では `id` と `item` が `null`、`flyout` ではルートの ID が設定されます。`panel` は横型メニューまたはボタンから開いたパネル、`inline` は縦型の枝または `drill` で進んだ枝です。 |
 | `sf-menu-overflow` | `{ hidden: array, fits: boolean }` | 行に収まる項目が変わったとき。hidden は「その他」に入った ID を順に格納し、すべて収まれば空です。fits が false なら 1 項目も「その他」と並べられず、sf-header-site の collapse="auto" などがヘッダーを折りたためます。 |
 | `sf-menu-search` | `{ query: string, count: number }` | 検索語を変更したとき。query は前後の空白を除いた文字列、count は一致した項目名・グループ名の数です。 |
+| `sf-menu-layout` | `{ firstLevel: "expanded" \| "overlay" \| "rail" \| "drawer", branches: "inline" \| "flyout" \| "drill" \| "column" \| "row", panels: "one" \| "two", side: "start" \| "end", collapsed: boolean, resolved: array, source: "user" \| "adapt" \| "method" }` | メニューの実際の表示が変わりました。`firstLevel`、`branches`、`panels`、`side`、`collapsed`、設定値を変更したルール ID の配列 `resolved` を通知します。`source` は Cmd/Ctrl+B または固定ボタンなら `user`、幅の段階や入力方法の変化なら `adapt`、`toggleCollapsed()` なら `method` です。初回表示では発生しません。 |
 
 ### コンポーネント情報
 
 | | |
 |:---|:---|
-| タグ | `<sf-menu>`、契約 `smart.menu`、バージョン `1.16.0` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-menu>`、契約 `smart.menu`、バージョン `1.17.2` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | 読み込み中はサーバーが data-sf-skeleton="block" を出力して領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ナビゲーションとして読み上げられます。label または aria-label を指定します。Tab、Enter、スペース、Esc で操作できます。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/menu` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-menu` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu` |
 
 ## 関連項目
 

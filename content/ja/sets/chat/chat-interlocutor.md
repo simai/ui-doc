@@ -7,7 +7,7 @@ description: "現在の会話相手の名前をボタンで表示します。メ
 
 :badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-interlocutor>`は、誰と会話し、別の会話者を選択することを示します。会話者のリストはサーバー:要素はそれを示し、選択を報告します。会話は、別の会話者に属するので、別の会話を選択する - 新しい会話の要求は、ホストが実行します。
+相手の選択欄では、会話中の相手を確認し、別の相手を選べます。候補一覧はアプリケーションが渡し、コンポーネントは選択内容を通知します。1つの会話に対応する相手は1人です。別の相手を選ぶと、アプリケーションに新しい会話の開始を求めます。複数の相手から選べるチャットでは、メッセージフィードの上に配置してください。
 
 **`chat` セットのコンポーネントです。** SIMAI Framework 本体とは別に、[SIMAI Chat](/ja/sets/chat/)（リポジトリ `simai/ui-chat`、npm `@simai-studio/chat`）で配布します。ライセンスは [Pro](/ja/sets/licence/) です。このページのデモとリファレンスはサイトが読み込むセットのリリースに対応し、バッジにはそのリリースのコンポーネントバージョンを表示します。全コンポーネントのバージョンは [チャット](/ja/sets/chat/#セットのリリース) を参照してください。
 
@@ -78,7 +78,7 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-781e310b0302` フレームワークの発行について `ui-da57c86bfa12` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-1b76c55e12c8` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 
@@ -125,8 +125,8 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ### ソース
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
 
 ## 関連項目
 

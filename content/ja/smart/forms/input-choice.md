@@ -5,7 +5,7 @@ description: "名前、説明、アイコン、バッジを備えたカードか
 
 # カードで選択
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
 
 配送方法やプランなど、説明を読みながら選ぶフォーム入力です。各カードに名前と補足、必要に応じて価格、期間、画像、バッジを表示し、一つまたは複数を選べます。
 
@@ -156,7 +156,7 @@ field.addEventListener('change', (event) => {
 | `multiple` | 真偽値 | 偽 | — | 複数選択を有効にします。無効時はラジオボタン、有効時はチェックボックスです。 |
 | `appearance` | 文字列 | `cards` | `cards`, `list` | cards は tile、list、picture のカード表示。list は通常のラジオボタン・チェックボックスのグループで、見出し、必須・ヘルプ、補足、項目、エラーを表示します。サイズ 1 の行高は通常 40 px、説明付きは 60 px です。 |
 | `layout` | 文字列 | `tile` | `tile`, `list`, `picture` | カードのレイアウトをタイル、行、画像付きタイルから選びます。 |
-| `flow` | 文字列 | `auto` | `auto`, `row`, `column` | appearance="list" で行を自動配置、横並び、縦並びのいずれにするかを指定します。 |
+| `flow` | 文字列 | `auto` | `auto`, `row`, `column` | `list` での選択肢の並び方です。カードには引き続き `layout` を使います。`auto` は選択肢が 3 件以下で、名前が 20 文字以内かつ説明がない場合に横に並べ、それ以外は縦に並べます。`row` は `--sf-space-1` の間隔で横に並べます。スマートフォンを含め、幅が足りない場合だけ折り返します。`column` は常に縦に並べます。 |
 | `columns` | 文字列 | `auto` | `auto`, `1`, `2`, `3`, `4` | tile または picture の最大列数。auto は最小幅 --sf-choice-min-inline-size（15rem）で入る数だけ表示します。数値を指定しても幅が足りなければ列を減らします。 |
 | `label` | 文字列 | 空 | — | カード上に表示するグループ名。省略時はホストの aria-label を使います。 |
 | `hint` | 文字列 | 空 | — | グループを説明する補足。 |
@@ -198,13 +198,13 @@ field.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-input-choice>`、契約 `smart.input-choice`、バージョン `1.12.1` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-input-choice>`、契約 `smart.input-choice`、バージョン `1.12.3` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ラベルまたは aria-label を持つ選択グループです。単一選択は Tab と矢印、複数選択は Tab とスペースで操作します。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-choice` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-choice` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
 
 ## 関連項目
 

@@ -5,7 +5,7 @@ description: "操作する場所で結果を説明して確認を求め、処理
 
 # 操作の確認
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.5.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
 
 ファイルの行で削除を確認したり、参加者の除外や表示のリセットを尋ねたりできます。質問と二つの回答、処理中の表示、操作結果を示します。実際の処理を実行するのはページ側です。
 
@@ -164,7 +164,7 @@ Tab で回答へ移り、Enter またはスペースで選択します。開い�
 | 属性 | 型 | 既定値 | 値 | 説明 |
 |:---|:---|:---|:---|:---|
 | `question` | 文字列 | 空 | — | 何が起きるかを一文で尋ねます。例：「報告書.pdf を削除しますか？」。省略時の読み上げ名は確認を表す既定の名前です。 |
-| `state` | 文字列 | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | open は回答待ち、pending は処理中、accepted・declined・expired は結果です。この画面でキャンセルすると領域が hidden になり、呼び出し元（なければ近くまたは次のフォーカス可能な要素）にフォーカスが戻ります。アプリ側から直接 declined を設定した場合は結果を表示したままです。 |
+| `state` | 文字列 | `open` | `open`、`pending`、`waiting`、`accepted`、`declined`、`expired` | `open` は回答受付中です。ボタンの操作で `pending` になり、回答を送信します。`waiting` は送信済みの回答が別の人の確認を待っている状態です。回答ボタンが非表示になり、時計アイコンの下に `waiting-text` が表示されます。アプリケーションが `waiting` を設定し、`accepted`、`declined`、`expired` のいずれかへ進めます。これら三つの状態には結果だけが表示されます。この画面で拒否するとコンポーネントは非表示（`hidden`）になり、フォーカスリングとともに呼び出し元の操作要素に戻ります。戻せない場合は近くのフォーカス可能な要素かページ上の次の要素に移ります。この画面で回答せずにアプリケーションが直接 `declined` を設定した場合は表示されたままです。 |
 | `expires-at` | 文字列 | 空 | — | 回答期限（ISO 8601、例：2026-12-01T18:00）。期限を過ぎると sf-confirm-expired を 1 回発行します。 |
 | `confirm-id` | 文字列 | 空 | — | アプリ側の質問 ID。行やレコードの識別子を指定でき、各イベントに含まれます。 |
 | `disabled` | 真偽値 | 偽 | — | 実行ボタンを無効にします。キャンセル、Escape、ダイアログを閉じる操作は使えるので、利用者はいつでも退出できます。 |
@@ -175,6 +175,7 @@ Tab で回答へ移り、Enter またはスペースで選択します。開い�
 | `size` | 文字列 | `1` | `1/3`, `1/2`, `1`, `2`, `3` | 両方のボタンに適用するサイズ段階。既定は入力欄と同じ 1 です。コンパクト密度では自動で 1 段階小さくなります。 |
 | `accept-text` | 文字列 | — | — | 実行ボタンの名前。省略時はページの言語で確認を表すテキストです。 |
 | `decline-text` | 文字列 | — | — | キャンセルボタンの名前。省略時はページの言語の既定値を使います。 |
+| `waiting-text` | 文字列 | — | — | `waiting` のとき、質問に対する別の人の確認を待っていることを伝えるテキストです。空の場合はページの言語で「確認待ち」を表示します。 |
 
 #### 全コンポーネント共通
 
@@ -229,13 +230,13 @@ Tab で回答へ移り、Enter またはスペースで選択します。開い�
 
 | | |
 |:---|:---|
-| タグ | `<sf-confirm>`、契約 `smart.confirm`、バージョン `1.5.7` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-confirm>`、契約 `smart.confirm`、バージョン `1.6.0` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 質問文でグループに名前を付けます。Tab で回答を移動し、Enter・スペースで回答、Escape でキャンセルします。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
 
 ## 関連項目
 

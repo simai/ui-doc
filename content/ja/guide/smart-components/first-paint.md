@@ -124,7 +124,7 @@ node scripts/snapshot-first-paint.mjs <ビルドディレクトリ> --check
 
 ### コンポーネントの形状
 
-このセクションは `ui-da57c86bfa12` およびパッケージのマニフェストから構成され、それらと共に更新されます。フォームは `presentation.skeleton.shape` で宣言され、データのロード時にスケルトンを表示します — `while_loading: template`。
+このセクションは `ui-22467e65a6a9` およびパッケージのマニフェストから構成され、それらと共に更新されます。フォームは `presentation.skeleton.shape` で宣言され、データのロード時にスケルトンを表示します — `while_loading: template`。
 
 | 形式 | コンポーネント |
 |:---|:---|

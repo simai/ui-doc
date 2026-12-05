@@ -5,7 +5,7 @@ description: "ページ上ではヘッダーおよび本文のテキストを直
 
 # インラインエディター
 
-:badge[sf-editor-inline]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor-inline]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
 
 インラインエディターではページ上の見出しと段落（`content.heading` と `content.paragraph`）を直接編集できます。content モデルで扱える太字、斜体、コード、リンク、埋め込みコンポーネント（`badge`、`kbd`、`icon`、`button`）に対応しています。リストはモデルに含まれません。編集結果は content モデルとして返ります。
 
@@ -128,13 +128,13 @@ canvas.addEventListener('sf-editor-inline-change', (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-editor-inline>`、契約 `smart.editor-inline`、バージョン `1.13.1` |
-| 提供バージョン | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-editor-inline>`、契約 `smart.editor-inline`、バージョン `1.13.2` |
+| 提供バージョン | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。今後のリリースで仕様が変わる場合があります。Studio で動作確認済みです。製品への組み込みは未検証です。 |
 | コードの読み込み前 | コードの読み込み中は、コンポーネントの場所に「ブロック」というプレビューが表示されます（サーバーは `data-sf-skeleton="block"` を出力します）。詳細は [コードまで](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保) を参照してください。 |
 | アクセシビリティ | スクリーンリーダー用のロールは存在しません。コンポーネントは自身で名前を設定します。キーボードから: `Ctrl/Cmd+B`, `Ctrl/Cmd+I`, `Ctrl/Cmd+E`, `Ctrl/Cmd+K`, `Ctrl/Cmd+Z`, `Ctrl/Cmd+Shift+Z`, `Ctrl/Cmd+Y`, `Enter`, `Shift+Enter`, `Esc`. |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/editor-inline` |
-| クラスの定義 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-editor-inline` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-inline` |
+| クラスの定義 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-inline` |
 
 ## 関連項目
 

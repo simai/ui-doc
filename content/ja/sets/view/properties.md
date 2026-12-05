@@ -5,7 +5,7 @@ description: "一つのオブジェクトのフィールドをセクションと
 
 # レコードの詳細
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
 
 オブジェクトの情報を表示する機能—、注文、商品、プロファイル、ウェブサイト設定といった、単体のオブジェクトの情報を表示します。項目は領域にグループ化され、領域はセクションに分けられます。ユーザーはカードを閲覧し、全体を修正し、アプリケーションはそれを単一の記録として保存します。この機能を単一の記録として利用してください。多数の記録は、[データの紹介](/ja/sets/view/table/) を示します。
 
@@ -296,7 +296,7 @@ view: {
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-576ff3348e33` フレームワークの発行について `ui-da57c86bfa12` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 
@@ -304,7 +304,7 @@ view: {
 |:---|:---|
 | タグ | `<sf-view-properties>` |
 | 名称 | 対象のオブジェクトの各項目を、グループと個々の項目で分類します。各項目は、自身の種類のレンダラーを使用して、アプリケーションの個別のポートを通じてデータを描画します。グループは、ボタン一つで編集および保存され、参照フィールドの値を、要素ごとに候補から選択します。データ表示のためのペアのコンポーネント：一つは複数のレコードを表示し、もう一つは単一のオブジェクトを表示します。 |
-| 契約 | `smart.view-properties`、バージョン `1.33.1` |
+| 契約 | `smart.view-properties`、バージョン `1.33.2` |
 | 供給 | パッケージ `view`(`SF_BOOT_CONFIG.packages.view`) |
 | [生命サイクル](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 実験:APIはリリース間で変更する可能性があります |
 | [準備](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | `host-required` |
@@ -373,7 +373,7 @@ view: {
 - `save-text` — `string`. 状態を維持する操作の記録。一度の操作ごとに記録が更新されます。
 - `section-icon-text` — `string`. 画面の構成時に、セグメントのシンボル選択を指定します。
 - `section-icons` – `string` は、デフォルトでは空です。セクションにマークするためのアイコンは、スペース区切りまたはカンマ区切りの名前で、例えば `star flag` のようになります。 「空」は、120個の最も重要なアイコンのリストです。このリストは、既存のアイコンのリストを置き換えるものであり、追加するものではありません。
-- `sections-as` — `string`、既定値は `list`。指定できる値は `list`、`tabs` です。セクションが多い場合はグループの左にリストを置き、少ない場合は上部にタブを並べます。1.22.0 以降の既定値は場所に依存し、サイドパネル（`panel`）はリスト、通常のページはタブです。明示した値が常に優先されます。リスト付きサイドパネルはセクション列の分だけ広くなり、フィールドは `panel-size` の幅を保ちます。内部は縦に並び、`full` サイズでも列を維持します。スマートフォンでは一覧を行として表示します。
+- `sections-as` — `string`、既定値は `list`。指定できる値は `list`、`tabs` です。セクションが多い場合はグループの左にリストを置き、少ない場合は上部にタブを並べます。既定の表示方法は配置場所によって異なり、サイドパネル（`panel`）はリスト、通常のページはタブです。明示した値が常に優先されます。リスト付きサイドパネルはセクション列の分だけ広くなり、フィールドは `panel-size` の幅を保ちます。内部は縦に並び、`full` サイズでも列を維持します。スマートフォンでは一覧を行として表示します。
 - `sections-label` — `string`. 項目リストのデフォルト表示名。通常は、ページの言語で使われる単語で設定されますが、属性で上書きできます。
 - `shared-layer-text` — `string`. あらゆる人が見える層。人がそれを変えることができない場合、それはアクセス不能な状態として提示され、隠されているわけではありません。
 - `show-rare` – `boolean`、デフォルトでは `false` と表示されます。 アプリケーションが「希少」とマークしたセクション、グループ、およびフィールドを表示する機能です。 この表示形式は、データを記録したり変更したりしません。
@@ -435,7 +435,7 @@ view: {
 
 すべての出来事は、その要素自体に現れ、表示されます。イベントの動詞がイベント名に組み込まれていることは、一般的な辞書によると [名称と一般的な言葉](/ja/guide/smart-components/names/) です。基本的な要素の一般的なイベントは、第 [コンポーネントモデル → ベースインターフェイス](/ja/guide/smart-components/model/#基本インターフェース) に記載されています。
 
-- `sf-view-properties-close` — `detail`：`{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`。閉じるボタン、Esc、背景のクリック、「キャンセル」でパネルを閉じる要求を通知します。変更後に未保存のフィールドと、入力中で値が確定していないフィールドの件数を含みます。1.18.0 以降、未保存の入力があればカードが先に確認します。利用者が「保存せずに閉じる」を選択済みなら `asked` は `true` となり、ホストは再度確認しません。
+- `sf-view-properties-close` — `detail`：`{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`。閉じるボタン、Esc、背景のクリック、「キャンセル」でパネルを閉じる要求を通知します。変更後に未保存のフィールドと、入力中で値が確定していないフィールドの件数を含みます。未保存の入力があればカードが先に確認します。利用者が「保存せずに閉じる」を選択済みなら `asked` は `true` となり、ホストは再度確認しません。
 - `sf-view-properties-open-full` — `detail`: `{ id: any, address: string, record_id: any }`。 アプリケーションが伝えたアドレスの、フルページでこのオブジェクトをユーザーがリクエストしました。
 - `sf-view-properties-saved` - `detail`: `{ id: any, revision?: string }`. 適用された保存後の事実(`group.save`または `record.save`): `{id, revision}`。
 - `sf-view-properties-failed` — `detail`：`{ reason: string, message?: string }`。レコードを読み込めなかった後に発生する通知です。`{reason, message}` にアプリのコード（古いリンクなら record-unknown）と説明文が入ります。
@@ -466,8 +466,8 @@ view: {
 
 ### ソース
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties/rule.js#name=cl-view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties/rule.js#name=cl-view-properties`
 
 ## 関連項目
 

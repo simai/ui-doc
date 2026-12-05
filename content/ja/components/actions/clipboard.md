@@ -6,7 +6,7 @@ profile: reference
 
 # クリップボードへのコピー
 
-:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
 
 任意のボタンは、準備された値または他の要素のテキスト（コマンド、キー、注文コードなど）をクリップボードにコピーできます。読者に転送されるテキストの近くに配置し、そのテキストを隠さず、手動で選択できるようにしてください。準備されたコピー用のボタン（ラベルとヒント付き）は、[コピーボタン](/ja/smart/actions/copy-button/)です。ここではそのボタンの属性を示します。
 

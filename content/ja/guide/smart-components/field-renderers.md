@@ -198,7 +198,7 @@ SF.render(set.renderEditField(field, {set: true}, host), document.querySelector(
 | `startFieldUpload(field, items)`, `getFieldUploads(field)` | ファイルの転送。両方のメソッドがなければアップロードゾーンは存在しません |
 | `retryFieldUpload(field, index)` | ファイルの再読み込み |
 
-フィルターは別のホストと動作します — テーブルフィルターのウィンドウの状態と：値に対して `getFilterControlValue(key)` および `patchTempFilterValue(key, {value, operator})`、オペレーターの単語に対して `getFilterOperatorLabel(operator)`、オプションリストに対して `getVisibleFilterOptions(field)` および `renderFilterOption(field, option)`、オプションの検索に対して `getFilterOptionSearch(key)` および `patchTempFilterOptionSearch(key, search)`、サーバーからのオプションに対して `getEndpointFilterPage(field)` および `loadEndpointFilterPage(field, cursor, search)`。 `host.size` はフィルター要素の段階を指定します。
+フィルターのホストは、テーブルのフィルターダイアログの状態を管理します。値の読み取りと更新には `getFilterControlValue(key)` と `patchTempFilterValue(key, {value, values, operator, currency})` を使います。`values` は `in` 条件に貼り付けた値の一覧です。複数の通貨に対応する金額フィールドでは、`currency` で通貨を指定します。演算子の識別子には `not_empty`、`last_days`、`next_days` のように `snake_case` を使います。`getFilterOperatorLabel(operator)` は演算子の表示名を返します。選択肢の一覧には `getVisibleFilterOptions(field)` と `renderFilterOption(field, option)`、選択肢の検索には `getFilterOptionSearch(key)` と `patchTempFilterOptionSearch(key, search)`、サーバーからの選択肢取得には `getEndpointFilterPage(field)` と `loadEndpointFilterPage(field, cursor, search)` を使います。`host.size` はフィルターコントロールのサイズ段階を指定します。
 
 ## 呼び出し方
 

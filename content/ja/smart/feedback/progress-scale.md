@@ -5,7 +5,7 @@ description: "完了割合が分かる処理を10区分の目盛りで表示し�
 
 # 進捗スケール
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
 
 既知の完了割合を10区分で表示します。`steps` を指定すると2～10区分のレベルを表示できます。プロフィールの入力状況、準備の段階、ディスク使用量など、1% 単位の精度より大まかな段階が重要な場合に使います。ダウンロードの進捗など、連続した変化を示すには[プログレスバー](/ja/smart/feedback/progress-bar/)が適しています。
 
@@ -134,13 +134,13 @@ description: "完了割合が分かる処理を10区分の目盛りで表示し�
 
 | | |
 |:---|:---|
-| タグ | `<sf-progress-scale>`、契約 `smart.progress-scale`、バージョン `1.5.0` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-progress-scale>`、契約 `smart.progress-scale`、バージョン `1.5.1` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。以降のリリースで変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 進捗インジケーターとして読み上げられるため、ラベルまたは `aria-label` が必要です。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-scale` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-scale` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-scale` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-scale` |
 
 ## 関連項目
 

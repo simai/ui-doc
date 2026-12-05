@@ -7,9 +7,9 @@ description: "テキストとレイアウトを一つの文書で編集するブ
 
 :badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-editor>` - SIMAIページのブロックの単一編集者: スケールとテキスト - 1 ドキュメントと 1 編集者. モードはありません、深さがあります: テキストの点数 - 印刷、 隣の点数 - ブロックの選択、 `Esc` - レベル上、 `Enter` - 下。
+SIMAIのページエディターでは、同じ文書でページのレイアウトとテキストを編集できます。テキストをクリックすると入力でき、その横をクリックするとブロックを選択できます。`Esc` キーで1階層上がり、`Enter` キーで1階層下がります。
 
-この要素は何も保存しません。変更を加えれば、`change`という新しいドキュメントと共に送信し、ホストは保持します。新しいページは`<sf-editor>`で作成します。レイアウト、テキスト、以前の編集者のドキュメントをまとめて開くことができます。[コンテンツ編集](/ja/pro/editor/editor-content/)。`<sf-editor>`は、[`editor`](/ja/sets/editor/)のセットを提供します。編集者のカタログ用のブロックは、[カスタムブロック](/ja/sets/editor/blocks/)のページで記述されます。
+変更のたびに、更新後の文書を含む `change` イベントが発生します。保存はアプリケーションが行います。ブロックからページを組み立て、その場でテキストを編集するときに使います。以前の[コンテンツエディター](/ja/pro/editor/editor-content/)の文書も開けます。このコンポーネントは [`editor` セット](/ja/sets/editor/)に含まれます。カタログにブロックを追加する方法は[カスタムブロック](/ja/sets/editor/blocks/)を参照してください。
 
 ## 使用例
 
@@ -130,7 +130,7 @@ editor.addEventListener('sf-editor-page-action', (event) => event.detail.action 
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `editor` 放出 `editor-bf638d73f3ea` フレームワークの発行について `ui-da57c86bfa12` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `editor` 放出 `editor-bf638d73f3ea` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

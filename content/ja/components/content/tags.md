@@ -6,7 +6,7 @@ profile: reference
 
 # タグ
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
 
 テグはカテゴリ、選択された値、フィルター、またはステータスをコンパクトに表示します。テグ自体はテキストであり、操作ではありません。ボタンを押すと実際に選択できるテグのみが変更され、削除できる値には別途削除ボタンが提供されます。数値またはステータスは、他の要素の隅に[バージョン](/ja/components/feedback/badges/)として表示されます。
 

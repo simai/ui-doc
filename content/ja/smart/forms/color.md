@@ -5,7 +5,7 @@ description: "SIMAI Framework のパレット、製品の既存色、任意の�
 
 # 色の選択
 
-:badge[sf-input-color]{variant=outline scheme=on-surface size=1/2} :badge[1.20.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-color]{variant=outline scheme=on-surface size=1/2} :badge[1.20.4]{variant=outline scheme=on-surface size=1/2}
 
 色見本とコードを表示し、押すと SIMAI Framework のカラーピッカーが開きます。名前付きのパレット、製品の既存色、最近使った色、任意の色から選べます。タグやグラフの系列の色、サイトの配色、ヘッダーや外観設定でテーマの元になるブランドカラーを選ぶ場合に使います。
 
@@ -259,13 +259,13 @@ const css = SF.ThemePalette.themeToCss(theme, ':root');
 
 | | |
 |:---|:---|
-| タグ | `<sf-input-color>`、契約 `smart.input-color`、バージョン `1.20.1` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-input-color>`、契約 `smart.input-color`、バージョン `1.20.4` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると初期領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ラベルまたは aria-label を備えたグループです。Tab、Enter、スペース、Escape で操作できます。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-color` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-color` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-color` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-color` |
 
 ## 関連項目
 

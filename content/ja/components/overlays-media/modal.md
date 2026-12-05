@@ -6,7 +6,7 @@ profile: reference
 
 # モーダルダイアログ
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
 
 モーダルウィンドウは、ユーザーをページ上の重要なタスクに導きます。アクションの確認や短いフォームの埋め込みです。ウィンドウが開いている間、そのページはアクセスできません。長時間の独立したプロセスには別ページを使用し、選択のない通知には[ポップアップメッセージ](/ja/components/feedback/toast/)を使用します。
 
@@ -147,9 +147,9 @@ const modal = new Modal({
 |:---|:---|:---|
 | `--sf-modal--body-inset` | 未設定。モディファイアによる設定例：`[data-sf-modal-surface]`: `var(--sf-focus-room)` | `--sf-modal--body-outset`, `padding`, `--sf-modal--padding-end`, `--sf-modal-surface-padding`, `--sf-modal-surface-gap`, `padding-inline`, `gap`, `padding-bottom`, `padding-block-end`, `padding-block`, `margin-bottom`, `margin-block-end` |
 | `--sf-modal--body-outset` | 未設定。モディファイアによる設定例：`[data-sf-modal-surface]`: `0` | `margin-left`, `margin-right`, `margin-inline` |
-| `--sf-modal--frame` | 未設定。モディファイアによる設定例：`.sf-modal-surface`: `var(--sf-space-2)` | `margin-top`, `margin-block`, `--sf-modal--frame-block`, `--sf-modal--frame-inline`, `--sf-modal-surface-padding`, `padding-top`, `padding-block-start`, `padding-inline`, `padding-bottom`, `padding-block-end`, `padding-block`, `padding-inline-end`, `padding-inline-start`, `--sf-modal--body-outset`, `--sf-modal--question-block`, `--sf-modal--question-inline`, `--sf-modal--padding-end`, `padding` |
-| `--sf-modal--frame-block` | 未設定。モディファイアによる設定例：`.sf-modal-surface`: `var(--sf-modal-padding-block, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))` | `--sf-modal-surface-padding`, `--sf-modal--question-block` |
-| `--sf-modal--frame-inline` | 未設定。モディファイアによる設定例：`.sf-modal-surface`: `var(--sf-modal-padding-inline, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))` | `--sf-modal-surface-padding`, `--sf-modal--body-outset`, `--sf-modal--question-inline`, `padding` |
+| `--sf-modal--frame` | 未設定。モディファイアによる設定例： `.sf-modal-surface`: `var(--sf-space-2)` | `margin-top`, `margin-block`, `--sf-bar--inset`, `margin-inline`, `margin-block-start`, `--sf-modal--frame-block`, `--sf-modal--frame-inline`, `--sf-modal-surface-padding`, `padding-top`, `padding-block-start`, `padding-inline`, `padding-bottom`, `padding-block-end`, `padding-block`, `padding-inline-end`, `padding-inline-start`, `--sf-modal--body-outset`, `--sf-modal--question-block`, `--sf-modal--question-inline`, `--sf-modal--padding-end`, `padding` |
+| `--sf-modal--frame-block` | 未設定。モディファイアによる設定例： `.sf-modal-surface`: `var(--sf-modal-padding-block, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))` | `margin-top`, `margin-block-start`, `--sf-modal-surface-padding`, `--sf-modal--question-block` |
+| `--sf-modal--frame-inline` | 未設定。モディファイアによる設定例： `.sf-modal-surface`: `var(--sf-modal-padding-inline, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))` | `--sf-bar--inset`, `margin-left`, `margin-right`, `margin-inline`, `--sf-modal-surface-padding`, `--sf-modal--body-outset`, `--sf-modal--question-inline`, `padding` |
 | `--sf-modal--padding-end` | 未設定。モディファイアによる設定例：`.sf-modal--size-question [data-sf-modal-surface]`: `max(0px, calc(var(--sf-modal--question-block) - var(--sf-modal--body-inset)))` | `padding-bottom`, `padding-block-end`, `--sf-modal-surface-padding` |
 | `--sf-modal--question-block` | 未設定。モディファイアによる設定例：`.sf-modal--size-question [data-sf-modal-surface]`: `var(--sf-modal--frame-block)` | `--sf-modal--padding-end`, `--sf-modal-surface-padding` |
 | `--sf-modal--question-inline` | 未設定。モディファイアによる設定例：`.sf-modal--size-question [data-sf-modal-surface]`: `var(--sf-modal--frame-inline)` | `--sf-modal-surface-padding` |

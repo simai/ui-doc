@@ -13,7 +13,7 @@ Framework は関数とオブジェクトを `window.SF` に公開します。こ
 
 ## レイヤー別の API
 
-この一覧はリリース契約 `ui-da57c86bfa12`（`core/contracts/public-js-api.json`）に基づき、リリースとともに更新されます。
+この一覧はリリース契約 `ui-22467e65a6a9`（`core/contracts/public-js-api.json`）に基づき、リリースとともに更新されます。
 
 ### コア
 

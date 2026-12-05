@@ -5,7 +5,7 @@ description: "サイトの表示言語を切り替えます。現在の言語コ
 
 # 言語選択
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
 
 サイトのヘッダーでは翻訳アイコンと現在の言語コード（例：JA ▾）を持つ一つのボタンから言語を選びます。8 言語以上ではメニュー内に検索欄が付きます。プロフィールの設定ページでは横並び、フォームでは選択欄として表示できます。
 
@@ -282,13 +282,13 @@ picker.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-language>`、契約 `smart.language`、バージョン `1.8.1` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-language>`、契約 `smart.language`、バージョン `1.9.0` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると初期領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 横並びは Tab、矢印、Home、End、Enter、スペースで操作します。メニューは矢印と先頭文字で移動し、Escape で呼び出し元に戻ります。検索付きは検索欄に、検索なしは選択中の項目にフォーカスします。携帯のシートではキーボードが出ないよう選択項目にフォーカスします。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/language` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-language` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
 
 ## 関連項目
 

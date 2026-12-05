@@ -7,7 +7,7 @@ description: "メールの設定とブロックを表示順に並べ、新しい
 
 :badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
 
-構造は、編集者に手紙をリストで表示します:手紙のパラメーター、手紙の順序でブロックに順序を付け、ブロックを追加する方法。 構造 `<sf-mail-structure>` は、手紙を保存し、それに何も変更しません:それは、誰かが要求したものを報告し、アプリケーションは行いを実行し、返信を送信します。
+構成パネルにはメールの設定、メール内の順番に並ぶ各ブロックの行、ブロックを追加する操作が表示されます。パネルは利用者の操作を通知します。アプリケーションがメールを更新し、変更後の行を返します。エディターの左列で、ライブラリの隣に配置してください。
 
 **`mail` セットのコンポーネントです。** SIMAI Framework 本体とは別に、[SIMAI Mail](/ja/sets/mail/)（リポジトリ `simai/ui-mail`、npm `@simai-studio/mail`）で配布します。ライセンスは [Pro](/ja/sets/licence/) です。セットのリリースに含まれるコンポーネントのバージョンは [メール](/ja/sets/mail/#セットのリリース) を参照してください。
 

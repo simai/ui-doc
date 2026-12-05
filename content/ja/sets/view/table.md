@@ -5,9 +5,11 @@ description: "サーバーのコレクションをテーブルで表示します
 
 # テーブル
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.41.1]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.40.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
 
-商品、注文、利用者など、データベースのレコードをテーブルで表示します。検索とフィルターは上部、選択と操作は各行、ページ切り替えは下部に配置し、列は利用者が設定できます。管理画面で多数のレコードを項目ごとに比較する場合に適しています。データ、権限、実際の処理はアプリが管理します。`<sf-view-table>` は受け取ったデータを表示し、利用者の要求をイベントで通知します。`<sf-view>` はテーブルを包み、ホストポート経由でアプリと接続します。どちらも `view` セットに含まれます。
+管理画面で多数のレコードを比較する場合は、テーブルビューを使用してください。上部に検索とフィルター、行に選択や操作、下部にページ切り替えが表示されます。列は利用者が調整できます。データ、権限、操作の処理はアプリケーションが管理します。テーブルは受け取ったデータを表示し、利用者の要求を通知します。
+
+`<sf-view-table>` がテーブルを表示します。`<sf-view>` はそのテーブルを包み、ホストポートでアプリケーションに接続します。どちらも `view` セットに含まれます。
 
 **`view` セットのコンポーネントです。** SIMAI Framework 本体とは別に、[SIMAI View](/ja/sets/view/)（リポジトリ `simai/ui-view`、npm `@simai-studio/view`）で配布します。ライセンスは [Pro](/ja/sets/licence/) です。セットのリリースに含まれるコンポーネントのバージョンは [データビュー](/ja/sets/view/#セットのリリース) を参照してください。
 
@@ -382,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## API リファレンス
 
-パッケージのコンポーネントマニファストから収集されたセクション `view` 放出 `view-576ff3348e33` フレームワークの発行について `ui-da57c86bfa12` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージのコンポーネントマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 
@@ -392,7 +394,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 |:---|:---|
 | タグ | `<sf-view>` |
 | 名称 | データ管理における要素による表示: ツールバー、個別のデータポートの周囲にあるコンテンツとページネーション。 |
-| 契約 | `smart.view`、バージョン `1.41.1` |
+| 契約 | `smart.view`、バージョン `1.42.0` |
 | 供給 | パッケージ `view`(`SF_BOOT_CONFIG.packages.view`) |
 | [生命サイクル](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 実験:APIはリリース間で変更する可能性があります |
 | [準備](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | `host-required` |
@@ -518,8 +520,8 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 #### ソース
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view/rule.js#name=cl-view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view/rule.js#name=cl-view`
 
 ### `<sf-view-table>`
 
@@ -527,7 +529,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 |:---|:---|
 | タグ | `<sf-view-table>` |
 | 名称 | サーバーデータを含むコレクション全体の表示：検索、フィルタ、テーブル設定、行操作、およびバッチ操作、ページング。 |
-| 契約 | `smart.view-table`、バージョン `1.40.1` |
+| 契約 | `smart.view-table`、バージョン `1.41.0` |
 | 供給 | パッケージ `view`(`SF_BOOT_CONFIG.packages.view`) |
 | [生命サイクル](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 実験:APIはリリース間で変更する可能性があります |
 | [準備](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | `host-required` |
@@ -571,7 +573,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 - `column-search-empty-text` — `string`. 検索でどのフィールドも見つからなかった場合に、列の設定リストの代わりに表示されます。
 - `vertical-scroll` – `string`、デフォルトでは `self`、値： `self`、 `page`。 テーブルが内部でスクロールするか、ページがスクロールされるか。 2つの値を持つ文字列として宣言されています。
 - `filter-apply-text` – `string`。 フィルターウィンドウ内の適用ボタンのラベル； 修正版がある間、このボタンは、クリックすることで変更される、条件の数を追加表示されます。以前のテーブル設定（期限）は、コンテナの動作— `sf-view`、 `sf-pagination`、 `sf-bulk-actions` です。2027年1月1日までは、以前と同様に動作します。自律的に動作するテーブルは、`SF.deprecations`で一度記録されます。
-- `layout` — `string`、デフォルトでは `auto`、値： `auto`、 `table`、 `list`。 データの表示形式：テーブル、コンパクトなリスト、または `auto`（デフォルトはバージョン1.19.0以降のテーブル）。 コンテナの幅が `list-below` ピクセルになるまで、テーブル形式で表示されます。その後、リスト形式になります。 `table` は、常にテーブル形式で表示します。狭い画面では、横にスクロールし、最初の列をずらして表示します。 `layout-switch` では、まず人物の選択を行います。
+- `layout` — `string`、デフォルトでは `auto`、値： `auto`、 `table`、 `list`。 データの表示形式：テーブル、コンパクトなリスト、または `auto`（既定値）。 コンテナの幅が `list-below` ピクセルになるまで、テーブル形式で表示されます。その後、リスト形式になります。 `table` は、常にテーブル形式で表示します。狭い画面では、横にスクロールし、最初の列をずらして表示します。 `layout-switch` では、まず人物の選択を行います。
 - `layout-switch` - `boolean`、標準 `false`. スイッチ「リスト / テーブル」(`sf-segmented`の2つの文字)は「作成」の前にパネルに。 選択:それはテーブルの設定(`preferences-key`、 `table-settings-key`または `remember-widths`、ページのための別の場合)と保存されたタイプの設定で保存され、それと共に `layout="table"`は `auto`として読み取られます。 下に `list-below`はリストのみであり、スイッチはありません。 以前の設定テーブルは期間:これはコンテナの作業 - `sf-view`、 `sf-pagination`、 `sf-bulk-actions`. 2027-01-01まで、それは以前のように機能します; テーブルは、その価値は、一度に記録されます `SF.deprecations`。
 - `list-below` – `number`、デフォルトでは `600` です。コンテナの幅（ピクセル単位）で、自動モードではコンパクトなリストを表示します。
 - `list-fields` – `number`、デフォルトでは `3` です。コンパクトリストの各項目が、見出しの下にいくつ表示されるか（項目は、列の優先度に従って選択されます）。
@@ -704,8 +706,8 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 #### ソース
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table/rule.js#name=cl-view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table/rule.js#name=cl-view-table`
 
 ## 関連項目
 

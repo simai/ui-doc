@@ -5,7 +5,7 @@ description: "一つのパネルでプロフィールを選択、作成、改名
 
 # プロフィールの選択
 
-:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.3]{variant=outline scheme=on-surface size=1/2}
 
 メニューのプロフィールやレコードの表示方法など、複数のプロフィールを一か所で管理できます。閉じているときは「プロフィール：標準」のような入力欄に似たボタンとして表示し、開いたパネル内で各操作を完結できます。管理メニューや Larena のプロパティ表示で使われています。
 
@@ -139,13 +139,13 @@ picker.addEventListener('sf-profile-picker-select', (event) => openProfile(event
 
 | | |
 |:---|:---|
-| タグ | `<sf-profile-picker>`、契約 `smart.profile-picker`、バージョン `1.9.1` |
-| 提供バージョン | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-profile-picker>`、契約 `smart.profile-picker`、バージョン `1.9.3` |
+| 提供バージョン | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。今後のリリースで仕様が変わる場合があります。Studio で動作確認済みです。製品への組み込みは未検証です。 |
 | コードの読み込み前 | コードの読み込み中は、コンポーネントの場所に「ブロック」というプレビューが表示されます（サーバーは `data-sf-skeleton="block"` を出力します）。詳細は [コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保) を参照してください。 |
 | アクセシビリティ | メニューとして読み上げられます。ラベルまたは `aria-label` を設定してください。キーボード操作：`↑`、`↓`、`Home`、`End`、`Enter`、`スペース`、`F2`、`Delete`、`Esc`。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/profile-picker` |
-| クラスの定義 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-profile-picker` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/profile-picker` |
+| クラスの定義 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-profile-picker` |
 
 ## 関連項目
 

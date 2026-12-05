@@ -18,7 +18,7 @@ description: "独自のノード型を作成するためのテンプレート、
 
 SIMAI Frameworkのレポジトリに、[`kits/block/`](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block)：テンプレート、導入から始めるためのもの、生成ツール、開発者が自身のブロックで実行する検証が含まれています。このドキュメントは、`ui-1ed6b6c9a040`の元のファイルにまとめられています。これらのツールは、SIMAI Frameworkの元のファイル (`src/`)の外にあり、製品には含まれず、モジュールのバージョンも変更されません。
 
-これらの、完全に組込み機能で作成されたブロックの例は、`sample.quote`（著者からの引用）と`sample.cards`（データブロック：カタログ内の位置、バリエーション、レイアウトパラメータ、命名された場所、およびホストへの関連）です。これらは`src/core/kits/block/`にあり、提供範囲に含まれています：`distr/core/kits/block/sample-quote/`と`distr/core/kits/block/sample-cards/`が、`@simai-studio/ui`のパッケージに含まれています。ホストは、例えば`https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/kits/block/sample-quote/type.json`のようなCDNからダウンロードできます。
+これらの、完全に組込み機能で作成されたブロックの例は、`sample.quote`（著者からの引用）と`sample.cards`（データブロック：カタログ内の位置、バリエーション、レイアウトパラメータ、命名された場所、およびホストへの関連）です。これらは`src/core/kits/block/`にあり、提供範囲に含まれています：`distr/core/kits/block/sample-quote/`と`distr/core/kits/block/sample-cards/`が、`@simai-studio/ui`のパッケージに含まれています。ホストは、例えば`https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`のようなCDNからダウンロードできます。
 
 ## クイックスタート
 

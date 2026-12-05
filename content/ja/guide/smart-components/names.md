@@ -233,7 +233,7 @@ description: "スマートコンポーネントとそのファミリーの命名
 
 ### コンポーネント別の旧名
 
-`ui-da57c86bfa12` およびパッケージのマニフェストから構成され、それらと共に更新されます。旧名称は最終列の日付まで有効で、 `SF.deprecations` で記載されます。新しい構成では、最初の列の名称を使用してください。
+`ui-22467e65a6a9` およびパッケージのマニフェストから構成され、それらと共に更新されます。旧名称は最終列の日付まで有効で、 `SF.deprecations` で記載されます。新しい構成では、最初の列の名称を使用してください。
 
 #### `<sf-accordion>`
 
@@ -442,6 +442,7 @@ description: "スマートコンポーネントとそのファミリーの命名
 | `status="error"` | `status="danger"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status="error"` | `status="critical"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status` | `destructive` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
+| `state="waiting"` と `waiting-text` 属性を追加 | 既存の状態：`open`, `pending`, `accepted`, `declined`, `expired` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 
 #### `<sf-confirm-change>`
 
@@ -449,6 +450,7 @@ description: "スマートコンポーネントとそのファミリーの命名
 |:---|:---|:---|:---|
 | `status="error"` | `status="danger"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status="error"` | `status="critical"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `state="waiting"` と `waiting-text` 属性を追加 | 既存の状態：`open`, `pending`, `accepted`, `declined`, `expired` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | イベント `sf-confirm-change-answer` | `sf-change-confirm-accept` | 別名として機能します | — |
 | イベント `sf-confirm-change-answer` | `sf-change-confirm-decline` | 別名として機能します | — |
 | イベント `sf-confirm-change-expired` | `sf-change-confirm-expire` | 別名として機能します | — |
@@ -794,6 +796,7 @@ description: "スマートコンポーネントとそのファミリーの命名
 | 名前 | 旧名称 | 状態 | 使用後は削除されます。 |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
+| `first-level="rail"` | `appearance="rail"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | イベント `sf-menu-navigate` | `sf-menu:navigate` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | イベント `sf-menu-toggle` | `sf-menu:toggle` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 

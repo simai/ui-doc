@@ -5,7 +5,7 @@ description: "タグを一列または折り返して表示し、フィルター
 
 # タググループ
 
-:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.2]{variant=outline scheme=on-surface size=1/2}
 
 [タグ](/ja/smart/content/tags/)をまとめて、取り外せる選択値、リスト上部のフィルター、表のセルやカード内のラベル、記事のタグなどを表示します。ページ側はタグを記述し、グループが間隔、キーボード操作、「+N」付きの1行表示、読み上げ用のリスト構造を管理します。2～5個の候補から一つを選ぶなら[セグメント切り替え](/ja/smart/actions/segmented/)が適しています。
 
@@ -125,13 +125,13 @@ Tab の停止位置は列全体で一つです。最後に操作したタグに�
 
 | | |
 |:---|:---|
-| タグ | `<sf-tag-group>`、契約 `smart.tag-group`、バージョン `1.2.1` |
-| 配布 | Framework リリース `ui-da57c86bfa12` |
+| タグ | `<sf-tag-group>`、契約 `smart.tag-group`、バージョン `1.2.2` |
+| 配布 | Framework リリース `ui-22467e65a6a9` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きのリストとして読み上げられます。Tab で列に入り、矢印と Home/End で移動します。Delete または Backspace でタグを取り外し、Enter またはスペースキーで「+N」を展開、Escape で閉じます。 |
-| ソース | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tag-group` |
-| クラス規則 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tag-group` |
+| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag-group` |
+| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag-group` |
 
 ## 関連項目
 

@@ -5,9 +5,9 @@ description: "ナビゲーションポートを介して、管理画面のセク
 
 # 管理メニュー
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-admin-menu>` アプリケーションの回答に基づいて管理者のナビゲーションを描く: セクションのレイク、オープンセクションのコラム、検索、選択された、通知の鐘とプロファイル. 何を表示し、何を許可するかは、アプリケーションがナビゲーションポート `simai.admin-navigation-port` を通じて解決します; メニューはただ尋ね、描く。 タイトル、記録の数とページの行動は [ページの帽子](/ja/smart/composite/page-header/) を表示します。
+管理メニューは、セクションのレールと、開いているセクションの列で管理画面のナビゲーションを構成します。検索、お気に入り、通知、プロフィールも含まれます。何を表示し、どの操作を許可するかはアプリケーションが決めます。メニューは必要な情報を要求して表示します。管理画面やサイドメニューを備えたアプリケーションで使用してください。[ページヘッダー](/ja/smart/composite/page-header/)にはページタイトル、レコード件数、ページの操作が表示されます。
 
 **`admin` セットのコンポーネントです。** `simai/ui-admin` リポジトリの [`admin`](/ja/sets/admin/) で配布します。SIMAI Framework 本体には含まれません。ライセンスは [Pro](/ja/sets/licence/) です。セット全体のドキュメント、管理画面のレイアウト、通知の詳細は [admin.simai.io](https://admin.simai.io/ru/components/admin-menu/) を参照してください。
 
@@ -102,7 +102,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `admin` 放出 `admin-dfdf718c8ae4` フレームワークの発行について `ui-da57c86bfa12` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `admin` 放出 `admin-5e9efe2d552a` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 
@@ -110,7 +110,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 |:---|:---|
 | タグ | `<sf-admin-menu>` |
 | 名称 | アプリケーションのナビゲーションポートを通じた管理画面のナビゲーション：アイコンの帯、セクションの列、検索、ブックマーク、通知、および設定モード。 |
-| 契約 | `smart.admin-menu`、バージョン `1.17.2` |
+| 契約 | `smart.admin-menu`、バージョン `1.18.0` |
 | 供給 | パッケージ `admin`(`SF_BOOT_CONFIG.packages.admin`) |
 | [生命サイクル](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 実験:APIはリリース間で変更する可能性があります |
 | [準備](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | `host-required` |
@@ -124,7 +124,12 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 - `search-shortcut` – `string`、デフォルトでは `mod+k`。 ページ内のどこからでも検索を開くためのキー。 キーが空の場合、機能しません。
 - `current` — `string`、デフォルトでは空。ページが存在する行は、そのキーによって決定されます。ページが開いている行は、そのアドレスによって示されます。
 - `expected-columns` - `integer`、默认 `2`、意味: 1 から 2. アプリケーションが回答するまで広い画面のメニューの列の数: `1` - 開かれたセクション(例えば、コントロールパネル)、 `2` - 開かれたページで. 正しいメニューの数は、回答後の幅を変更しません。
-- `open` – `boolean`、デフォルトでは `false`。メニューを開くボタンを持つページを記録します。狭い画面ではメニューは折りたたまれて表示されます（`data-open` で false）。記録しない場合、何も変わりません。
+- `open` — 型は `boolean`、既定値は `false`。ページ固有のボタンでメニューを開く場合は、ページが設定します。スマートフォンでは `false` の間、メニューが非表示になります（`data-open`）。`sf-admin-shell` の外で省略すると、メニュー自身が「メニュー」ボタンとドロワーを表示します。`sf-admin-shell` 内では、シェル上部のボタンがメニューを開きます。
+- `first-level` — 型は `string`、既定値は `overlay`。指定値は `expanded`、`overlay`、`rail`。デスクトップで `overlay` を使うとアイコンレールが表示されます。ポインターを300ミリ秒置くかレールにフォーカスを移すと、第1階層がコンテンツの手前に展開します。ポインターが外れて150ミリ秒後に閉じます。`expanded` は名前とアイコンを通常のフローに表示します。`rail` はアイコンのみを表示し、名前と件数はツールチップに表示します。プロフィールの「メニュー表示」での選択が優先され、`SF.Preferences` の `sf-admin-menu/main` に `firstLevel` として利用者ごとに保存されます。タブレットで `adapt="auto"` の場合、`expanded` は `overlay` になります（R10）。スマートフォンは常にドロワーを使います（R11）。タッチ入力では `overlay` が `rail` として動作します（R14）。`data-first-level`（`expanded`、`overlay`、`rail`、`drawer` のいずれか）と `data-resolved` に結果が反映されます。
+- `panels` — 型は `string`、既定値は `two`。指定値は `one` または `two`。`two` は第1階層とセクション列を並べます。`one` は第1、第2階層を同じパネルに表示します。ルート項目を開く方法は `branches` で指定します。列を隠すボタンはピン留めボタンに変わり、パネルの展開と折りたたみを切り替えます。この設定は `sf-admin-menu/main` の `collapsed` に利用者ごとに保存され、`data-panels` に反映されます。
+- `branches` — 型は `string`、既定値は `inline`。指定値は `inline`、`flyout`、`drill`。1パネルの場合にルート項目の開き方を指定します。`inline` はその場で開きます。`flyout` はアイコンレールの場合に限りルート項目の隣にパネルを開きます（R7）。`expanded` と `overlay` はその場で開きます（R8）。`drill` はルート項目の中に入り、「戻る」行で元へ戻れます。スマートフォンでは `flyout` が `drill` になります（R12）。2パネルの場合は無視されます。`data-branches` に反映されます。
+- `side` — 型は `string`、既定値は `start`。指定値は `start` または `end`。メニューを配置するページの論理的な端です。右から左に読むページでは左右が反転します。オーバーレイやフライアウトはその端から内側へ開き、スマートフォンのドロワーはその端からスライドします。`side="end"` の場合、`sf-admin-shell` は行の終端にメニューを配置します。`data-side` に反映されます。
+- `adapt` — 型は `string`、既定値は `auto`。指定値は `auto` または `none`。`auto` の場合、44remから72remまでのタブレット幅でコンテンツの領域を確保するため、`expanded` は `overlay` として表示されます（R10）。`none` の場合、スマートフォンの幅になるまで指定された表示を維持します。スマートフォンではどちらもドロワーを使います。
 - `aria-label` - `string`、前提に `Admin menu`、意味: 1 より短くありません。
 - `first-answer` - `object`. 最初の答えは、ページと共に印刷された `navigation.load`(JSON で `data-sf-settings`):メニューはすぐにそれから描かれ、準備ができず、ポートはトラックで答えます。
 
@@ -132,7 +137,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 `smart.admin-menu`のタイプのノードは [マケドの文書](/ja/guide/layouts/building/smart-component/)(`simai.composition.document.v1`)に以下を認めます。
 
-- 属性: `template`、 `search-shortcut`、 `current`、 `expected-columns`、 `open`、 `aria-label`。
+- 属性: `template`、 `search-shortcut`、 `current`、 `expected-columns`、 `open`、`first-level`、`panels`、`branches`、`side`、`adapt`、`aria-label`。
 
 属性の意味は、同じ名前の属性と同様に、属性のリストに記載されている類型:ラインの意味は行で書かれている(`"size": "1"`ではなく `1` - 数字は診断によって異なります `schema_enum`または `schema_type`)、論理的な - `true`または `false`。
 
@@ -155,7 +160,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 - `sf-admin-menu-navigate` - `detail`: `{ id: any, key: string, href: string|null, region?: boolean }`. アプリケーションは、 `item.open` が適用されました: ページは現在この行に属しています. アプリケーションは、そのルーターを通過し、回答のアドレスではなく. キャンセルすることができます: 行を離れる準備ができていないページ(保存されていない変更があります) を引き起こす `preventDefault` - 現在の行、画面と焦点は残ります、メニューはどこにも移動しません、オブジェクトのメニューのリンクは開かない; 同意した後、ページはそれ自体を通過し、ラインを `current` を呼びます。
 - `sf-admin-menu-refresh` - `detail`: `{ kind: string, intent: string, payload: object, reason?: string|null, site?: any }`. 附属書には `navigation.load`または `notifications.load`が要求されています。
 - `sf-admin-menu-open` - `detail`: `{ kind: string, intent: string, payload: object, id: any, href?: string|null, group?: string|null }`. 要求された `item.open`、 `site.switch`、 `view.profile`または `search.choose`。
-- `sf-admin-menu-toggle` — `detail`: `{ kind: string, intent: string, payload: object, id: any, on: boolean }`求める `favourite.toggle`.
+- `sf-admin-menu-toggle` — `detail`: `{ kind: string, intent: string, payload: object, id: any, on: boolean, layer?: "overlay" | "drawer" | "flyout" | "inline", open?: boolean, source?: "user" | "method" | "adapt" }`. `kind: "favourite"` で `favourite.toggle` を要求します。表示レイヤーが開閉した場合、`kind: "layer"`、レイヤーの種類（`layer`）、開閉状態（`open`）、発生元（`source`）、フライアウトやその場で開く分岐のルート項目の `id` が渡されます。オーバーレイとドロワーの `id` は `null` です。
 - `sf-admin-menu-save` - `detail`: `{ kind: string, intent: string, payload: object, values?: object, id?: any, revision?: number|null }`. 好みの保留または `view.save`を要求する。
 - `sf-admin-menu-create` — `detail`: `{ kind: string, intent: string, payload: object }`求める `view.create`.
 - `sf-admin-menu-rename` — `detail`: `{ kind: string, intent: string, payload: object, id: any, title: string }`求める `view.rename`.
@@ -163,6 +168,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 - `sf-admin-menu-read` — `detail`: `{ kind: string, intent: string, payload: object, ids: array }`求める `notifications.read`: `ids` 読書の鍵(すべてが空いている) `payload` — `{keys, all}` 港。
 - `sf-admin-menu-sign-out` — `detail`: `{ kind: string, intent: string, payload: object }`求める `session.sign-out`.
 - `sf-admin-menu-column-change` - `detail`: `{ open: boolean }`. 人が表示またはページを隠した分の列; `open`は、正確に言います. 人間のために記憶される(`SF.Preferences` `sf-admin-menu/main` `second`)。
+- `sf-admin-menu-layout` — `detail`: `{ firstLevel: "expanded" | "overlay" | "rail" | "drawer", branches: "inline" | "flyout" | "drill" | "column", panels: "one" | "two", side: "start" | "end", collapsed: boolean, resolved: array, source: "user" | "adapt" | "method" }`. 表示レイアウトが変わったことを通知します。`resolved` には設定値を変えたルールのIDが含まれます。`source` はプロフィールの「メニュー表示」、Cmd/Ctrl+B、ピン操作による変更なら `user`、表示幅や入力方法による変更なら `adapt`、ページが `open` でドロワーを変更すると `method` です。初回表示時には発生しません。
 - `sf-host-port-request` – `detail`: `{ component: object, context: object }`。 アプリケーションのポートを、ページの接続時に問い合わせる。ポート `simai.admin-navigation-port` を返答したページはメニューを表示し、何も返答しないページは、接続されるまでプレースホルダーのメニューを表示する。以前の方法：ページは `connectPort({port})` を通じてポートを送信し、2026年12月1日までは、イベントが送信される。
 
 ### アクセシビリティ
@@ -180,8 +186,8 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 ### ソース
 
-- `simai/ui-admin@dfdf718c8ae48bb95fbfb9483422225d7bedd0b1:package/src/smart/admin-menu`
-- `simai/ui-admin@dfdf718c8ae48bb95fbfb9483422225d7bedd0b1:package/src/smart/admin-menu/rule.js#name=cl-admin-menu`
+- `simai/ui-admin@5e9efe2d552a3e0ffd692814881143fc8066a95b:package/src/smart/admin-menu`
+- `simai/ui-admin@5e9efe2d552a3e0ffd692814881143fc8066a95b:package/src/smart/admin-menu/rule.js#name=cl-admin-menu`
 
 ## 関連項目
 
