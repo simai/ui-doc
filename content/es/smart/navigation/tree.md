@@ -267,12 +267,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 | | |
 |:---|:---|
 | Etiqueta | `<sf-tree>`, contrato `smart.tree` versión `2.5.0` |
-| Distribución | Versión del framework `ui-da57c86bfa12` |
+| Distribución | Versión del framework `ui-22467e65a6a9` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio con un esqueleto de menú (`data-sf-skeleton="menu"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Árbol nombrado. Proporciona una etiqueta o `aria-label`. Soporta `Tab`, `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `Space` y sugerencias de texto. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tree` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tree` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree` |
 
 ### `<sf-tree-item>`
 
@@ -339,12 +339,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 | | |
 |:---|:---|
 | Etiqueta | `<sf-tree-item>`, contrato `smart.tree-item` versión `1.3.5` |
-| Distribución | Versión del framework `ui-da57c86bfa12` |
+| Distribución | Versión del framework `ui-22467e65a6a9` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio con un esqueleto de línea (`data-sf-skeleton="line"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Elemento del árbol. Proporciona una etiqueta o `aria-label`. Soporta `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter` y `Space`. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tree-item` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tree-item` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree-item` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree-item` |
 
 ## Véase también
 

@@ -174,12 +174,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-header-site>`, contrato `smart.header-site` versión `1.17.1` |
-| Distribución | Lanzamiento de Framework `ui-da57c86bfa12` |
+| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras el código se carga, se ve el diseño de bloque en la posición del componente `data-sf-skeleton="block"`Más detalles [Caja hasta el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como el sombrero de un sitio web; el nombre del componente se coloca en el mismo; desde el teclado: `Tab` pasa el logotipo, las secciones, las referencias y las herramientas; `Enter` o `Barra espaciadora` abre el panel lateral en el botón del menú; `Esc` cierra el panel lateral y devuelve el foco al botón del menú. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/header-site` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-header-site` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
 
 ## Véase también
 

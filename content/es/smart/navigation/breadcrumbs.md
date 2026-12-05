@@ -159,12 +159,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 | | |
 |:---|:---|
 | Etiqueta | `<sf-breadcrumbs>`, contrato `smart.breadcrumbs` versión `1.2.11` |
-| Distribución | Versión del framework `ui-da57c86bfa12` |
+| Distribución | Versión del framework `ui-22467e65a6a9` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio con un esqueleto de línea (`data-sf-skeleton="line"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Punto de referencia de navegación. Proporciona un rótulo o `aria-label`. Usa `Tab` para recorrer la ruta, `Enter` en los enlaces y `Enter` o `Space` en el botón con puntos suspensivos. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/breadcrumbs` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-breadcrumbs` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/breadcrumbs` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-breadcrumbs` |
 
 ## Véase también
 

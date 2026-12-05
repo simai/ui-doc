@@ -5,7 +5,7 @@ description: "El selector muestra el código del idioma actual en un botón que 
 
 # Selector de idioma
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
 
 El selector de idioma permite a los visitantes cambiar el idioma del sitio. En el encabezado, un botón con un ícono y el código actual (“EN ▾”) abre un menú. La búsqueda aparece en ocho idiomas. En una página de configuración, muestra los idiomas en línea. En un formulario, usa un campo. Lugares comunes incluyen encabezados del sitio y ajustes de perfil.
 
@@ -282,13 +282,13 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 
 | | |
 |:---|:---|
-| Etiqueta | `<sf-language>`, contrato `smart.language` versión `1.8.1` |
-| Distribución | Versión del framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-language>`, contrato `smart.language` versión `1.9.0` |
+| Distribución | Versión del framework `ui-22467e65a6a9` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio mediante un bloque provisional (`data-sf-skeleton="block"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Grupo de opciones con nombre accesible. En modo inline, Tab lleva a la opción seleccionada; las flechas, Inicio y Fin mueven el foco, y Enter o Espacio confirman. En modo menú, Tab lleva al botón y Enter o Espacio lo abren. Las flechas recorren los idiomas, escribir salta al idioma correspondiente, Enter lo elige y Escape devuelve el foco al botón. La fila seleccionada permanece visible. Sin buscador, esa fila recibe el foco. Con buscador, el foco pasa al campo de búsqueda y Flecha abajo lleva a la lista. En el panel con buscador del teléfono, el foco inicial va a la fila seleccionada para evitar que se abra el teclado. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/language` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-language` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
 
 ## Véase también
 

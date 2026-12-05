@@ -7,7 +7,7 @@ description: "Correos del usuario en el editor: búsqueda por nombre, ordenació
 
 :badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
 
-La lista muestra los correos del usuario en el editor. Permite buscar por nombre, cambiar el orden y abrir un correo desde su fila. El menú ⋯ ofrece las opciones de copiar, cambiar el nombre y eliminar. El componente `<sf-mail-letters>` comunica la selección. La aplicación conserva los correos, los modifica y devuelve la lista.
+La lista muestra los correos del usuario. Permite buscar por nombre, cambiar el orden y abrir un correo desde su fila. El menú ⋯ ofrece las opciones de copiar, cambiar el nombre y eliminar. La lista comunica la selección. La aplicación proporciona, guarda y modifica los correos. Usa la lista en la primera página del editor de correos.
 
 **Componente del conjunto `mail`.** Se distribuye con [SIMAI Mail](/es/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) bajo la licencia [Pro](/es/sets/licence/). Consulta las versiones de los componentes en [Correo](/es/sets/mail/#versión-del-conjunto).
 

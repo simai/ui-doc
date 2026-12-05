@@ -7,7 +7,7 @@ description: "sf-view-board agrupa los registros del conjunto view en columnas s
 
 :badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-board>` distribuye los registros en columnas según el valor de un campo, como el estado de un pedido, una opción, la persona responsable o un valor de sí o no. Cada tarjeta representa un registro. Al moverla a otra columna, cambia el valor del campo y la aplicación guarda el cambio. La cabecera de cada columna muestra su nombre, el número de registros y los importes totales. Este modo se llama «Kanban» en la interfaz.
+El tablero distribuye los registros en columnas según el valor de un campo, como el estado de un pedido, una opción, la persona responsable o un valor de sí o no. Cada tarjeta representa un registro. Al moverla a otra columna, cambia el valor del campo y la aplicación guarda el cambio. La cabecera de cada columna muestra su nombre, el número de registros y los importes totales. Este modo se llama «Kanban» en la interfaz. Úsalo si los registros pasan por distintas etapas.
 
 **Componente preliminar del conjunto `view`.** Se distribuye con [SIMAI View](/es/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) bajo la licencia [Pro](/es/sets/licence/). Consulta la versión del componente en [Vistas de datos](/es/sets/view/#versión-del-conjunto).
 
@@ -94,7 +94,7 @@ El tablero tiene una sola parada de tabulación. Las flechas izquierda y derecha
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-576ff3348e33`, que usa SIMAI Framework `ui-da57c86bfa12`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 
@@ -156,5 +156,5 @@ Todos los eventos llegan al elemento mismo y luego se propagan. El verbo en el n
 
 ### Código fuente
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board/rule.js#name=cl-view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board/rule.js#name=cl-view-board`

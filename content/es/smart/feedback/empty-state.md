@@ -5,7 +5,7 @@ description: "Explica por qué una lista, un panel o una página están vacíos:
 
 # Estado vacío
 
-:badge[sf-empty-state]{variant=outline scheme=on-surface size=1/2} :badge[1.6.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-empty-state]{variant=outline scheme=on-surface size=1/2} :badge[1.6.10]{variant=outline scheme=on-surface size=1/2}
 
 El estado vacío explica por qué no hay contenido que mostrar en una lista, un panel o una página. Cada motivo tiene un icono, un título, una explicación y, si procede, una acción.
 
@@ -137,13 +137,13 @@ Los eventos se emiten desde el elemento y se propagan. Sus nombres usan los verb
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-empty-state>`, contrato `smart.empty-state`, versión `1.6.9` |
-| Distribución | Versión de SIMAI Framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-empty-state>`, contrato `smart.empty-state`, versión `1.6.10` |
+| Distribución | Versión de SIMAI Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en próximas versiones. Funciona en Studio y está pendiente de pruebas en productos. |
 | Antes de cargar el código | Durante la carga, el servidor reserva el espacio con un marcador de tipo bloque (`data-sf-skeleton="block"`). Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como una región de estado con el nombre asignado por el componente. Teclado: `Tab`, `Enter` y `Barra espaciadora`. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/empty-state` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-empty-state` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/empty-state` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-empty-state` |
 
 ## Véase también
 

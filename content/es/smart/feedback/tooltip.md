@@ -5,7 +5,7 @@ description: "Dibuja una ayuda breve con texto, descripción y flecha. El compon
 
 # Información sobre herramientas
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
 
 La información sobre herramientas muestra texto breve junto a otro elemento, como el valor de un control deslizante, la explicación de una cifra o un atajo de teclado. El componente que la utiliza, por ejemplo, el [Selector de intervalo](/es/smart/forms/range-slider/), decide cuándo mostrarla y dónde colocarla.
 
@@ -98,13 +98,13 @@ El componente solo emite los eventos comunes del elemento base, descritos en [Mo
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-tooltip>`, contrato `smart.tooltip`, versión `1.5.5` |
-| Distribución | Versión de SIMAI Framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-tooltip>`, contrato `smart.tooltip`, versión `1.5.6` |
+| Distribución | Versión de SIMAI Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Publicado y utilizado en productos. |
 | Antes de cargar el código | No reserva espacio. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como ayuda contextual con un nombre definido por el componente. `Esc` cierra la ayuda abierta y conserva el foco. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tooltip` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tooltip` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
 
 ## Véase también
 

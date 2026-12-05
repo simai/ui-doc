@@ -18,7 +18,7 @@ Un bloque utiliza los formatos que ya ofrece SIMAI Framework:
 
 El [directorio kits/block del repositorio de SIMAI Framework](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block) contiene la plantilla, el generador y la herramienta de verificación que se ejecuta sobre el bloque. El enlace apunta a la revisión `ui-1ed6b6c9a040`, usada para compilar esta documentación. Las herramientas están fuera de `src/`, no se incluyen en la distribución y no modifican las versiones de los módulos.
 
-Ejemplos de bloques creados únicamente con el conjunto son `sample.quote` (cita con autor) y `sample.cards` (bloque con datos: ubicación en el catálogo, opciones, parámetros de distribución, ubicación nombrada y enlace al host). Están ubicados en `src/core/kits/block/` y forman parte de la entrega completa: `distr/core/kits/block/sample-quote/` y `distr/core/kits/block/sample-cards/` en el paquete `@simai-studio/ui`. El host puede cargarlos desde un CDN, por ejemplo `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/kits/block/sample-quote/type.json`.
+Ejemplos de bloques creados únicamente con el conjunto son `sample.quote` (cita con autor) y `sample.cards` (bloque con datos: ubicación en el catálogo, opciones, parámetros de distribución, ubicación nombrada y enlace al host). Están ubicados en `src/core/kits/block/` y forman parte de la entrega completa: `distr/core/kits/block/sample-quote/` y `distr/core/kits/block/sample-cards/` en el paquete `@simai-studio/ui`. El host puede cargarlos desde un CDN, por ejemplo `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
 
 ## Inicio rápido
 

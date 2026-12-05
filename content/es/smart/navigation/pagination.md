@@ -240,12 +240,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 | | |
 |:---|:---|
 | Etiqueta | `<sf-pagination>`, contrato `smart.pagination` versión `1.10.3` |
-| Distribución | Versión del framework `ui-da57c86bfa12` |
+| Distribución | Versión del framework `ui-22467e65a6a9` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio mediante un bloque provisional (`data-sf-skeleton="block"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Punto de navegación. Proporciona una etiqueta o `aria-label`. Navega con `Tab`. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/pagination` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-pagination` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pagination` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pagination` |
 
 ## Véase también
 

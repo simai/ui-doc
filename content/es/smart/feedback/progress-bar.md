@@ -5,7 +5,7 @@ description: "Indica el avance de un proceso con una barra continua del 0 al 100
 
 # Barra de progreso
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.8]{variant=outline scheme=on-surface size=1/2}
 
 La barra indica cuánto se ha completado de un proceso con un total conocido, como una carga, una importación o una verificación. Si se desconoce la parte completada, utiliza un [Indicador de carga](/es/smart/feedback/spinner/). Para expresar el avance en pasos más amplios, utiliza una [Escala de progreso](/es/smart/feedback/progress-scale/).
 
@@ -161,13 +161,13 @@ El componente solo emite los eventos comunes del elemento base, descritos en [Mo
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-progress-bar>`, contrato `smart.progress-bar`, versión `1.5.7` |
-| Distribución | Versión de SIMAI Framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-progress-bar>`, contrato `smart.progress-bar`, versión `1.5.8` |
+| Distribución | Versión de SIMAI Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No reserva espacio. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como indicador de progreso. Proporciona una etiqueta o `aria-label`. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-bar` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-bar` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-bar` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-bar` |
 
 ## Véase también
 

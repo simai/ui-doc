@@ -7,7 +7,7 @@ description: "Un mensaje puede ser una respuesta del asistente con formato, fuen
 
 :badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-message>` dibuja un mensaje de chat: la respuesta del asistente con marcado, fuentes, etiqueta de verificación y evaluación, la pregunta del usuario con archivos, y según el modelo `person` — el mensaje de conversación entre personas. El mensaje no envía nada al servidor ni resuelve nada: cada acción es un evento, y su significado lo proporciona el host.
+El componente muestra un solo mensaje. Puede ser la respuesta del asistente con formato, fuentes, una marca de verificación y una valoración, o una pregunta de la persona con archivos adjuntos. La plantilla `person` permite mostrar mensajes entre personas. El componente comunica las acciones del usuario a la aplicación, que decide cómo gestionarlas y se encarga del envío. Úsalo en una lista de mensajes que construyas a medida.
 
 **Componente del conjunto `chat`.** Se distribuye con [SIMAI Chat](/es/sets/chat/) (`simai/ui-chat`, npm `@simai-studio/chat`) bajo la licencia [Pro](/es/sets/licence/). El conjunto tiene su propio ciclo de versiones. El ejemplo y la referencia corresponden a la versión del conjunto que carga este sitio. La insignia muestra la versión del componente. Consulta las versiones de todos sus componentes en [Chat](/es/sets/chat/#versión-del-conjunto).
 
@@ -114,7 +114,7 @@ Las variables abiertas se leen pero no se definen el componente: `--sf-chat-mess
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `chat` en la versión `chat-781e310b0302`, que usa SIMAI Framework `ui-da57c86bfa12`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `chat` en la versión `chat-1b76c55e12c8`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 
@@ -176,8 +176,8 @@ Todos los eventos llegan al elemento mismo y luego se propagan. El verbo en el n
 
 ### Código fuente
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message/rule.js#name=cl-chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message/rule.js#name=cl-chat-message`
 
 ## Véase también
 

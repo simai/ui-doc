@@ -6,7 +6,7 @@ profile: reference
 
 # Prefijo telefónico
 
-:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
 
 Este campo combina el número de teléfono y el prefijo internacional. La bandera identifica el país, la lista permite cambiarlo y la máscara da formato al número. Si conoces el país de antemano y solo admites números de ese país, basta con [un campo de texto](/es/components/forms/inputs/) con máscara.
 

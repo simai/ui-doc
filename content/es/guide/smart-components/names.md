@@ -231,7 +231,7 @@ El feed también dispara cada evento bajo su nombre anterior con el mismo `detai
 
 ### Nombres anteriores por componente
 
-Las tablas a continuación provienen de los manifiestos de la versión `ui-da57c86bfa12` y de sus paquetes, y han sido actualizadas con esos manifiestos. La última columna indica la fecha de corte para el nombre anterior, cuando este se especifique. La columna de estado describe el nivel de compatibilidad y el informe de desprecación. Se utiliza la primera columna en la marcaje nuevo.
+Las tablas a continuación provienen de los manifiestos de la versión `ui-22467e65a6a9` y de sus paquetes, y han sido actualizadas con esos manifiestos. La última columna indica la fecha de corte para el nombre anterior, cuando este se especifique. La columna de estado describe el nivel de compatibilidad y el informe de desprecación. Se utiliza la primera columna en la marcaje nuevo.
 
 #### `<sf-accordion>`
 
@@ -440,6 +440,7 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-da57c
 | `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status` | `destructive` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
+| Se añaden `state="waiting"` y el atributo `waiting-text` | Estados existentes: `open`, `pending`, `accepted`, `declined`, `expired` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-confirm-change>`
 
@@ -447,6 +448,7 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-da57c
 |:---|:---|:---|:---|
 | `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| Se añaden `state="waiting"` y el atributo `waiting-text` | Estados existentes: `open`, `pending`, `accepted`, `declined`, `expired` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | evento `sf-confirm-change-answer` | `sf-change-confirm-accept` | Se admite como alias | — |
 | evento `sf-confirm-change-answer` | `sf-change-confirm-decline` | Se admite como alias | — |
 | evento `sf-confirm-change-expired` | `sf-change-confirm-expire` | Se admite como alias | — |
@@ -792,6 +794,7 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-da57c
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
+| `first-level="rail"` | `appearance="rail"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | evento `sf-menu-navigate` | `sf-menu:navigate` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-menu-toggle` | `sf-menu:toggle` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 

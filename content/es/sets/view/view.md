@@ -5,7 +5,7 @@ description: "sf-view conecta los registros de la aplicación a un puerto de dat
 
 # Vista
 
-`<sf-view>` conecta la lista con la aplicación. Al buscar, filtrar, ordenar, cambiar de página o ejecutar una acción, el componente envía una intención, por ejemplo `query.change`. La aplicación consulta y almacena los datos y devuelve los registros. El componente entrega la respuesta a los controles de paginación y a la vista que muestra los registros: tabla, tablero, tarjetas o calendario.
+La vista de datos conecta una lista de registros con la aplicación. Cuando el usuario busca, filtra, ordena, cambia de página o elige una acción, la vista comunica la solicitud. La aplicación se encarga del almacenamiento y de las llamadas de red y devuelve los registros. La vista envía la respuesta a la tabla, el tablero, las tarjetas o el calendario y a los controles de paginación. Úsala para envolver cualquiera de estas formas de mostrar los registros.
 
 **Componente del conjunto `view`.** Se distribuye con [SIMAI View](/es/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) bajo la licencia [Pro](/es/sets/licence/). Este ejemplo utiliza la tabla. Consulta los demás modos en [Tablero](/es/sets/view/board/), [Tarjetas](/es/sets/view/cards/) y [Calendario](/es/sets/view/calendar/). Encontrarás las versiones de los componentes en [Vistas de datos](/es/sets/view/#versión-del-conjunto).
 

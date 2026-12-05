@@ -43,8 +43,8 @@ El catálogo recoge la versión más reciente de cada conjunto a partir del regi
 
 Estructura de una interfaz administrativa: menú `sf-admin-menu` con secciones recibidas por el puerto de navegación, búsqueda, menú de objeto, edición y ajustes, marco de página `sf-admin-shell`, lista de notificaciones `sf-admin-notifications` e indicador de tareas en segundo plano `sf-admin-activity`.
 
-- Versión: **1.2.3**, entrega `admin-dfdf718c8ae4` del 27/11/2026, compilada con SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.67.0`).
-- Componentes: `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1 (preliminar), `sf-admin-notifications` 1.0.0 (preliminar), `sf-admin-activity` 1.0.0 (preliminar).
+- Versión: **1.3.0**, entrega `admin-5e9efe2d552a` del 30/11/2026, compilada con SIMAI Framework `ui-23a7f858ed53` (núcleo `>=1.67.0`).
+- Componentes: `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0 (preliminar), `sf-admin-notifications` 1.0.0 (preliminar), `sf-admin-activity` 1.0.0 (preliminar).
 - Paquete npm: `@simai-studio/admin`. Declaración en la página: `data-sf-sets="admin"`.
 - Licencia Pro: gratuita para pequeñas empresas y para uso no comercial. Los demás usos requieren una licencia comercial de SIMAI.
 - [Documentación del conjunto](/es/sets/admin/) · [Sitio del conjunto: admin.simai.io](https://admin.simai.io/)
@@ -67,8 +67,8 @@ Gráficos de líneas, barras, sectores, calor, embudo, indicador, dispersión, c
 
 Conversaciones dentro de una página: ventana de chat `sf-chat-window` con lista de conversaciones, historial, cuadro de entrada y participantes, mensaje `sf-chat-message`, cuadro de entrada `sf-chat-composer`, selector de interlocutor `sf-chat-interlocutor` y lista de conversaciones `sf-chat-threads`.
 
-- Versión: **1.1.2**, entrega `chat-781e310b0302` del 27/11/2026, compilada con SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.58.0`).
-- Componentes: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5.
+- Versión: **1.2.0**, entrega `chat-1b76c55e12c8` del 01/12/2026, compilada con SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.58.0`).
+- Componentes: `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5.
 - Paquete npm: `@simai-studio/chat`. Declaración en la página: `data-sf-sets="chat"`.
 - Licencia Pro: gratuita para pequeñas empresas y para uso no comercial. Los demás usos requieren una licencia comercial de SIMAI.
 - Conjunto necesario: `view` `>=1.3.0 <2.0.0`.
@@ -116,8 +116,8 @@ Piezas del editor de correo: lista de mensajes `sf-mail-letters`, biblioteca de 
 
 Los registros de la aplicación se muestran mediante una vista `sf-view` conectada al puerto de datos, una tabla `sf-view-table` con búsqueda, filtros, ordenación, paginación, columnas y acciones de fila, una ficha de registro `sf-view-properties`, un flujo `sf-view-flow`, un tablero `sf-view-board`, tarjetas `sf-view-cards` y un calendario `sf-view-calendar`.
 
-- Versión: **1.20.1**, entrega `view-576ff3348e33` del 28/11/2026, compilada con SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.69.0`).
-- Componentes: `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2 (preliminar), `sf-view-board` 1.5.2 (preliminar), `sf-view-cards` 1.5.4 (preliminar), `sf-view-calendar` 1.3.3 (preliminar).
+- Versión: **1.21.0**, entrega `view-b3726e054f88` del 30/11/2026, compilada con SIMAI Framework `ui-23a7f858ed53` (núcleo `>=1.69.0`).
+- Componentes: `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2 (preliminar), `sf-view-board` 1.5.2 (preliminar), `sf-view-cards` 1.5.4 (preliminar), `sf-view-calendar` 1.3.3 (preliminar).
 - Paquete npm: `@simai-studio/view`. Declaración en la página: `data-sf-sets="view"`.
 - Licencia Pro: gratuita para pequeñas empresas y para uso no comercial. Los demás usos requieren una licencia comercial de SIMAI.
 - [Documentación del conjunto](/es/sets/view/)

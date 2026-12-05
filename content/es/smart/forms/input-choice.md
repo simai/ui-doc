@@ -5,7 +5,7 @@ description: "Permite elegir una o varias tarjetas. Cada opción incluye un tít
 
 # Selección mediante tarjetas
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
 
 Este campo permite elegir una o varias tarjetas. Cada tarjeta incluye un nombre y una explicación y puede añadir un precio por periodo, una imagen o una etiqueta breve. Úsalo para un conjunto pequeño de opciones que conviene explicar, como métodos de entrega o pago, planes, módulos o plantillas de sitio. Todas las opciones están a la vista y en móviles se disponen en columna.
 
@@ -156,7 +156,7 @@ field.addEventListener('change', (event) => {
 | `multiple` | sí/no | ninguno | — | Varias opciones: las cartas son casillas de verificación en un grupo. Sin ella se elige una opción, las tarjetas son un grupo de radio. |
 | `appearance` | cadena | `cards` | `cards`, `list` | `cards` presenta las opciones en tarjetas con la disposición `tile`, `list` o `picture` (C28). `list` (C165 (1)) muestra un grupo de casillas o interruptores. Usa la etiqueta como encabezado (texto `1` de peso medio) con los indicadores «*» y «?» y la ayuda debajo. Cada opción se representa con la misma fila CSS que sf-checkbox y sf-radio (40 en tamaño `1` o 60 con descripción). Solo el control y su texto responden al clic. El mensaje de error aparece con su icono debajo de la última fila. Se omiten el icono, la insignia, el precio, el periodo y la imagen de la opción. La gestión del valor, el formulario, el teclado y los eventos es la misma. |
 | `layout` | cadena | `tile` | `tile`, `list`, `picture` | Disposición de las tarjetas (C28). tile crea una cuadrícula con el control al final del título. El título, la descripción y el precio quedan alineados a la izquierda. El precio aparece al pie tras un separador, por ejemplo para planes o módulos. list agrupa las filas en un marco con divisores. El control aparece al principio y el precio y el periodo, en columna al final del título. Úsalo para entregas o pagos. columns no se aplica a list. picture muestra una imagen hasta los bordes de la tarjeta, la etiqueta debajo y el control al final del título. Con una anchura de campo inferior a 30rem, cada tarjeta pasa a ser una fila con la imagen al principio. |
-| `flow` | cadena | `auto` | `auto`, `row`, `column` | Disposición de las filas `list` (C165 (3)). Solo se utiliza con `list`; `layout` se reserva para las tarjetas. `auto` muestra en una fila hasta tres opciones breves con nombres de 20 caracteres o menos y sin descripción. En los demás casos se muestran en columna. `row` coloca las opciones una al lado de otra, con una separación de `--sf-space-1` y salto de línea cuando no caben. Por debajo de 24rem (nivel de contenedor g2), las coloca en columna. Así se adapta al teléfono y sigue aprovechando una media columna del formulario. `column` las apila siempre. |
+| `flow` | cadena | `auto` | `auto`, `row`, `column` | Disposición de las opciones en la variante `list`. Las tarjetas siguen usando `layout`. `auto` dispone en fila hasta tres opciones breves si sus nombres tienen 20 caracteres o menos y carecen de descripción. En los demás casos las apila. `row` coloca las opciones una junto a otra, con una separación de `--sf-space-1`. Solo pasan a otra fila si falta espacio, también en teléfonos. `column` apila siempre las opciones. |
 | `columns` | cadena | `auto` | `auto`, `1`, `2`, `3`, `4` | La cuadrícula de azulejo e imagen: auto llena el ancho con cartas no más estrechas que -- sf-choice-min-inline-size (15rem); un número es la mayoría de las columnas, menos donde una tarjeta sería más estrecha que eso, por lo que un teléfono las apila. Una lista es una columna. |
 | `label` | cadena | vacío | — | Firma el campo sobre las tarjetas; es el nombre del grupo. Sin él, el nombre sale de `aria-label`. |
 | `hint` | cadena | vacío | — | La línea debajo de las cartas; describe el grupo. |
@@ -198,13 +198,13 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-input-choice>`, contrato `smart.input-choice` versión `1.12.1` |
-| Distribución | Lanzamiento de Framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-input-choice>`, contrato `smart.input-choice` versión `1.12.3` |
+| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un grupo de interruptores; se necesita una firma o `aria-label`; desde el teclado: una opción: `Tab` indica la tarjeta seleccionada (o la primera), las flechas pasan a la tarjeta de al lado y la eligen, desde el final de la tarjeta hasta el principio; varias opciones: `Tab` pasa por cada tarjeta, `Barra espaciadora` la incluye y la apaga. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-choice` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-choice` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
 
 ## Véase también
 

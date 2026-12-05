@@ -5,7 +5,7 @@ description: "Copia un valor o el texto de un elemento, confirma el resultado co
 
 # Botón de copia
 
-:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.9]{variant=outline scheme=on-surface size=1/2}
 
 El botón de copia pone el valor de clave, orden, enlace de archivo y muestra que todo ha funcionado: el icono en un momento se convierte en una casilla, y el director de pantalla escucha "Copiado " . Donde el botón no está disponible, el botón selecciona el texto para que el hombre lo copie.
 
@@ -245,13 +245,13 @@ Variaciones públicas: el nombre es estable, el valor se pone en el elemento o e
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-button-copy>`, contrato `smart.button-copy` versión `1.7.8` |
-| Distribución | Lanzamiento de Framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-button-copy>`, contrato `smart.button-copy` versión `1.7.9` |
+| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Probable: puede cambiar en los siguientes números; trabaja en el Estudio, pero no se ha comprobado aún en los productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como botón; se desea firmar o `aria-label`; del teclado: `Tab` , `Enter` , `Barra espaciadora`. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button-copy` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button-copy` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-copy` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-copy` |
 
 ## Véase también
 

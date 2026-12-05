@@ -13,7 +13,7 @@ Los paquetes de componentes (pro, view, chat, mail, editor, effects y chart) exp
 
 ## Nombres por nivel
 
-Esta sección se basa en el contrato de la versión `ui-da57c86bfa12` (`core/contracts/public-js-api.json`) y se actualiza con la distribución.
+Esta sección se basa en el contrato de la versión `ui-22467e65a6a9` (`core/contracts/public-js-api.json`) y se actualiza con la distribución.
 
 ### Núcleo
 

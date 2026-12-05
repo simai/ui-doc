@@ -7,7 +7,7 @@ description: "sf-view-cards muestra los registros en una cuadrícula de tarjetas
 
 :badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-cards>` organiza los registros en una cuadrícula de tarjetas. Cada tarjeta muestra una portada (la imagen de un campo de archivo), un título y hasta cuatro campos. El número de columnas se ajusta al ancho disponible. Al pulsar «Mostrar más», la aplicación devuelve otro lote de registros y la cuadrícula lo añade al final.
+La vista de tarjetas organiza los registros en una cuadrícula con tantas columnas como quepan. Cada tarjeta tiene una portada procedente de un campo de archivo, un título y hasta cuatro campos. Al pulsar «Mostrar más», la aplicación devuelve otro lote de registros y la cuadrícula lo añade al final. Usa tarjetas para registros que se reconozcan por su imagen, como productos, fotos o documentos con portada.
 
 **Componente preliminar del conjunto `view`.** Se distribuye con [SIMAI View](/es/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) bajo la licencia [Pro](/es/sets/licence/). Consulta la versión del componente en [Vistas de datos](/es/sets/view/#versión-del-conjunto).
 
@@ -71,7 +71,7 @@ Las flechas recorren la cuadrícula por filas. Intro abre el registro, Espacio s
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-576ff3348e33`, que usa SIMAI Framework `ui-da57c86bfa12`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 
@@ -135,5 +135,5 @@ Todos los eventos llegan al elemento mismo y luego se propagan. El verbo en el n
 
 ### Código fuente
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards/rule.js#name=cl-view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards/rule.js#name=cl-view-cards`

@@ -5,7 +5,7 @@ description: "Inicia la acción mediante un botón compacto con una sola iconogr
 
 # Botones con icono
 
-:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
 
 El botón con icono ejecuta la acción mediante una sola icono en lugar de etiqueta: cambiar, compartir, cerrar, abrir el menú. Utilízalo en paneles de herramientas y filas de tablas, donde la etiqueta no cabría, pero el significado de la icono es claro; si dudas, utiliza [el botón con etiqueta](/es/smart/actions/buttons/).
 
@@ -351,13 +351,13 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-button-icon>`, contrato `smart.button-icon` versión `1.14.2` |
-| Distribución | Lanzamiento de Framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-button-icon>`, contrato `smart.button-icon` versión `1.14.3` |
+| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un botón; se necesita una etiqueta o `aria-label`; desde teclado: `Tab`, `Enter`, `Barra espaciadora`. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button-icon` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button-icon` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-icon` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-icon` |
 
 ### Para desarrolladores
 

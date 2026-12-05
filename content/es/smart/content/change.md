@@ -115,12 +115,12 @@ No tiene sus propios eventos. Los eventos generales del elemento básico están 
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-change>`, contrato `smart.change` versión `1.2.5` |
-| Distribución | Lanzamiento de Framework `ui-da57c86bfa12` |
+| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | El componente no añade un rol propio para el lector de pantalla. Se recomienda una etiqueta o `aria-label`. Si un valor largo está plegado, `Tab` lleva el foco a «Mostrar cambios». `Enter` o `Barra espaciadora` muestran u ocultan los valores. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/change` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-change` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/change` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-change` |
 
 ## Véase también
 

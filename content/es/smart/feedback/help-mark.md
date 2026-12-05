@@ -5,7 +5,7 @@ description: "Añade un signo de interrogación junto a una etiqueta. Al pulsarl
 
 # Icono de ayuda
 
-:badge[sf-help-mark]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-help-mark]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
 
 El icono «?» se coloca junto a una etiqueta y abre una explicación breve del campo o ajuste. Para el texto que aparece al pasar el puntero sobre un botón que solo tiene icono, utiliza las clases de [Información sobre herramientas](/es/components/overlays-media/tooltip/).
 
@@ -136,13 +136,13 @@ Los eventos se emiten desde el elemento y se propagan. Sus nombres usan los verb
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-help-mark>`, contrato `smart.help-mark`, versión `1.7.0` |
-| Distribución | Versión de SIMAI Framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-help-mark>`, contrato `smart.help-mark`, versión `1.7.1` |
+| Distribución | Versión de SIMAI Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en próximas versiones. Funciona en Studio y está pendiente de pruebas en productos. |
 | Antes de cargar el código | No reserva espacio. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como botón. Dale una etiqueta o `aria-label`. Teclado: `Enter`, `Barra espaciadora`, `Esc` y `Tab`. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/help-mark` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-help-mark` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/help-mark` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-help-mark` |
 
 ## Véase también
 

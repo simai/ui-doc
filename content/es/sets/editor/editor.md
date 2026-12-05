@@ -7,9 +7,9 @@ description: "Editor de bloques de página: el diseño y el texto forman un solo
 
 :badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-editor>` permite editar el texto y la disposición de los bloques de una página SIMAI en un mismo documento. Haz clic en el texto para escribir o en el espacio contiguo para seleccionar el bloque. Pulsa `Esc` para subir un nivel y `Enter` para bajar.
+El editor de páginas de SIMAI permite editar el texto y la disposición de los bloques en el mismo documento. Haz clic en el texto para escribir o en el espacio contiguo para seleccionar el bloque. Pulsa `Esc` para subir un nivel y `Enter` para bajar.
 
-El editor emite `change` con el documento actualizado después de cada cambio. La aplicación se encarga de guardarlo. Usa `<sf-editor>` para las páginas nuevas: admite el texto y la disposición de los bloques y también abre los documentos de texto continuo del [editor de contenido anterior](/es/pro/editor/editor-content/). Se distribuye con el [conjunto editor](/es/sets/editor/). Para añadir bloques al catálogo, consulta [Bloques propios](/es/sets/editor/blocks/).
+El editor emite `change` con el documento actualizado después de cada cambio. La aplicación se encarga de guardarlo. Úsalo para montar páginas con bloques y editar el texto en el mismo lugar. También abre los documentos de texto continuo del [editor de contenido anterior](/es/pro/editor/editor-content/). Se distribuye con el [conjunto editor](/es/sets/editor/). Para añadir bloques al catálogo, consulta [Bloques propios](/es/sets/editor/blocks/).
 
 ## Ejemplo
 
@@ -130,7 +130,7 @@ Las combinaciones utilizan la misma notación que el atributo `data-sf-shortcut`
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `editor` en la versión `editor-bf638d73f3ea`, que usa SIMAI Framework `ui-da57c86bfa12`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `editor` en la versión `editor-bf638d73f3ea`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 

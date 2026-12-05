@@ -23,8 +23,8 @@ El conjunto `view` representa las tablas y fichas de registros del panel de admi
 
 Datos del catálogo de versiones `@simai-studio/sets` y del manifiesto del conjunto.
 
-- Versión: **1.2.3**, entrega `admin-dfdf718c8ae4` del 27/11/2026, compilada con SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.67.0`).
-- Componentes: `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1 (preliminar), `sf-admin-notifications` 1.0.0 (preliminar), `sf-admin-activity` 1.0.0 (preliminar).
+- Versión: **1.3.0**, entrega `admin-5e9efe2d552a` del 30/11/2026, compilada con SIMAI Framework `ui-23a7f858ed53` (núcleo `>=1.67.0`).
+- Componentes: `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0 (preliminar), `sf-admin-notifications` 1.0.0 (preliminar), `sf-admin-activity` 1.0.0 (preliminar).
 - Paquete npm: `@simai-studio/admin`. Declaración en la página: `data-sf-sets="admin"`.
 - Licencia Pro: gratuita para pequeñas empresas y para uso no comercial. Los demás usos requieren una licencia comercial de SIMAI.
 - [Sitio del conjunto: admin.simai.io](https://admin.simai.io/)

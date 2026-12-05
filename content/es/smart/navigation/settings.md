@@ -5,7 +5,7 @@ description: "Presenta interruptores, opciones y controles deslizantes en un pan
 
 # Ajustes
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
 
 Usa un panel de ajustes dedicado para opciones que se modifican en el momento, como el tema y el tamaño del texto de un lector, la densidad de una tabla o los sonidos de un chat. Cada opción se representa con una entrada que contiene su valor. La página aplica la elección, por ejemplo, activa el tema oscuro o compacta la tabla. Si solo hay una o dos opciones junto a otros comandos, usa filas con valor en un [Menú contextual](/es/smart/navigation/context-menu/).
 
@@ -247,7 +247,7 @@ Cambia un ajuste y selecciona Redraw. Un nuevo elemento con los mismos valores p
 | `pin-label` | string | — | — | Para un botón de fijación de una fila no fijada, mostrar un tooltip y un prefijo de nombre accesible, por ejemplo “Fijar: fecha de vencimiento”. Por defecto, será el texto localizado “Fijar”. |
 | `unpin-label` | string | — | — | Acción en una fila fija. Por defecto se encuentra en “Unpin”. |
 | `move-label` | string | — | — | Instrucciones para una lista ordenable. Por defecto, muestra el texto localizado: “Usa Alt junto con Flecha Arriba y Flecha Abajo para reordenar.” |
-| `items` | array | `[]` | — | Cada ajuste tiene su propio valor. Los interruptores admiten booleanos. Una selección guarda el ID de la opción y sus opciones tienen id, text y, opcionalmente, icon. Los intervalos admiten min, max, step y unit. Los colores aceptan el nombre de un tono o #rrggbb. La paleta predeterminada tiene diez tonos; admite options y custom: false y puede abrir sf-input-color en la vista personalizada. Los encabezados tienen text, los separadores dividen filas y los grupos admiten text e items. Los ajustes aceptan icon, caption y disabled; también se pueden deshabilitar opciones. Se ignora el antiguo indicador tile. Pasa los datos como propiedad o mediante JSON generado en el servidor. En modo panel, las opciones de las listas de campos admiten id, text, checked, pinned y disabled. sortable habilita un tirador y los atajos Alt+flecha. pinnable mantiene al principio los campos fijados. El valor es una lista ordenada `[{id, checked, pinned}]`. Las opciones de una selección también se pueden ordenar y fijar, por ejemplo en las plantillas de filtros guardados. El fondo indica la selección; el tirador va al principio y la chincheta al final. El valor sigue siendo el ID elegido. Los eventos arrange y arranged comunican el orden como `[{id, pinned}]`. Con sortable: false o pinnable: false, las opciones fijas conservan su posición y reservan el espacio del tirador o de la chincheta. Los elementos, los hijos de un grupo, las opciones de campo y las de selección admiten devices: ["phone"] o ["desktop"] junto con SF.device para ocultarlos en otras disposiciones sin perder sus valores. Con phoneSwitch: true cada campo incluye además el interruptor «En el teléfono» y produce `[{id, checked, pinned, phone}]`. Una opción con phoneSwitch: false reserva el espacio sin mostrar el interruptor. |
+| `items` | array | `[]` | — | Cada ajuste tiene su propio valor. Los interruptores admiten booleanos. Una selección guarda el ID de la opción. Cada opción tiene `id`, `text` y, opcionalmente, `icon` y `swatch`. El campo `swatch` acepta un color CSS o un par `{light, dark}`. Un color válido aparece como un círculo antes del nombre en cualquier presentación y prevalece sobre el icono. Los colores no válidos se omiten. Los intervalos admiten min, max, step y unit. Los colores aceptan el nombre de un tono o #rrggbb. La paleta predeterminada tiene diez tonos; admite options y custom: false y puede abrir sf-input-color en la vista personalizada. Los encabezados tienen text, los separadores dividen filas y los grupos admiten text e items. Los ajustes aceptan icon, caption y disabled; también se pueden deshabilitar opciones. Se ignora el antiguo indicador tile. Pasa los datos como propiedad o mediante JSON generado en el servidor. En modo panel, las opciones de las listas de campos admiten id, text, checked, pinned y disabled. sortable habilita un tirador y los atajos Alt+flecha. pinnable mantiene al principio los campos fijados. El valor es una lista ordenada `[{id, checked, pinned}]`. Las opciones de una selección también se pueden ordenar y fijar, por ejemplo en las plantillas de filtros guardados. El fondo indica la selección; el tirador va al principio y la chincheta al final. El valor sigue siendo el ID elegido. Los eventos arrange y arranged comunican el orden como `[{id, pinned}]`. Con sortable: false o pinnable: false, las opciones fijas conservan su posición y reservan el espacio del tirador o de la chincheta. Los elementos, los hijos de un grupo, las opciones de campo y las de selección admiten devices: ["phone"] o ["desktop"] junto con SF.device para ocultarlos en otras disposiciones sin perder sus valores. Con phoneSwitch: true cada campo incluye además el interruptor «En el teléfono» y produce `[{id, checked, pinned, phone}]`. Una opción con phoneSwitch: false reserva el espacio sin mostrar el interruptor. |
 
 #### Común a todos los componentes
 
@@ -290,13 +290,13 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 
 | | |
 |:---|:---|
-| Etiqueta | `<sf-settings>`, contrato `smart.settings` versión `1.12.1` |
-| Distribución | Versión del framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-settings>`, contrato `smart.settings` versión `1.13.4` |
+| Distribución | Versión del framework `ui-22467e65a6a9` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio mediante un bloque provisional (`data-sf-skeleton="block"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Menú con nombre y un punto de enfoque. Las flechas, Home y End desplazan entre filas. Enter o Space alternan, seleccionan o abren una lista anidada. Derecha introduce y izquierda o Esc regresa. Izquierda y derecha ajustan los deslizadores. En la parte superior, Esc cierra el panel y restablece el foco en el control de apertura. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/settings` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-settings` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
 
 ## Véase también
 

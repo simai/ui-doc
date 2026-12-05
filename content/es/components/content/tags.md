@@ -6,7 +6,7 @@ profile: reference
 
 # Etiquetas
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
 
 Una etiqueta muestra una categoría, un filtro, un estado o un valor seleccionado. Usa un botón solo si la etiqueta permite seleccionar el valor. Si se puede quitar, añade un botón de eliminación independiente. Para mostrar un número o un estado en la esquina de otro elemento, usa una [insignia](/es/components/feedback/badges/).
 

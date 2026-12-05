@@ -293,12 +293,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres usan verbos del 
 | | |
 |:---|:---|
 | Etiqueta | `<sf-drawer>`, contrato `smart.drawer`, versión `1.22.2` |
-| Distribución | Versión del framework `ui-da57c86bfa12` |
+| Distribución | Versión del framework `ui-22467e65a6a9` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Se utiliza en productos. Puede cambiar en versiones futuras. |
 | Antes de cargar el código | Sin marcador de posición. Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como un diálogo. Proporciona una etiqueta o `aria-label`. Admite las teclas `Tab`, `Shift+Tab` y `Esc`. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/drawer` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-drawer` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/drawer` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-drawer` |
 
 ## Véase también
 

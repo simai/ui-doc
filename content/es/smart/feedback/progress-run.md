@@ -200,12 +200,12 @@ Los eventos se emiten desde el elemento y se propagan. Sus nombres usan los verb
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-progress-run>`, contrato `smart.progress-run`, versión `1.6.1` |
-| Distribución | Versión de SIMAI Framework `ui-da57c86bfa12` |
+| Distribución | Versión de SIMAI Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No reserva espacio. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Región con nombre. Tab recorre el enlace a los errores, los registros de los pasos, el botón de salida, la salida, las acciones de copiar y descargar y el resto de acciones. Entrar o Espacio activan los botones y Entrar sigue el enlace a los errores. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-run` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-run` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
 
 ## Véase también
 

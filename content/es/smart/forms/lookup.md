@@ -5,7 +5,7 @@ description: "Busca personas u objetos por nombre entre los resultados que devue
 
 # Selector con búsqueda
 
-:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.2]{variant=outline scheme=on-surface size=1/2}
 
 Este selector permite buscar personas u objetos por su nombre. Al escribir, aparecen resultados con un avatar, un nombre y una descripción. Se pueden elegir uno o varios y la selección aparece en etiquetas que se pueden quitar por separado. La búsqueda se realiza en el sitio, por lo que la lista de resultados no depende del tamaño del catálogo.
 
@@ -268,13 +268,13 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-input-lookup>`, contrato `smart.input-lookup` versión `1.19.0` |
-| Distribución | Lanzamiento de Framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-input-lookup>`, contrato `smart.input-lookup` versión `1.19.2` |
+| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente se muestra una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`). Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un campo con lista; se necesita una etiqueta o `aria-label`; por teclado: la entrada de texto busca, `↓` abre la lista y avanza hacia abajo, `↑` — hacia arriba, `Home` y `End` — al principio y al final de la lista abierta; `Enter` selecciona la fila, y en un campo con un valor también cierra la lista; `Esc` cierra la lista, el segundo `Esc` limpia la búsqueda; `Backspace` en un campo de búsqueda vacío quita la última etiqueta; `Tab` recorre los botones de eliminación de etiquetas y sale del campo. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-lookup` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-lookup` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-lookup` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-lookup` |
 
 ## Véase también
 

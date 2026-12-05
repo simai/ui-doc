@@ -7,7 +7,7 @@ description: "Vista previa del correo en un marco sin ejecución de scripts, sel
 
 :badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
 
-El lienzo muestra el correo tal como lo recibirá el destinatario. Incluye una vista aislada del mensaje, un selector de anchura y avisos si la vista está desactualizada o el correo pesa demasiado. Sobre la vista se muestran los contornos de los bloques, una barra de acciones y un árbol para navegar con el teclado (`sf-editor-overlay`). La aplicación proporciona a `<sf-mail-canvas>` el HTML ya generado y sus datos. El lienzo comunica las acciones del usuario.
+El lienzo muestra el correo tal como lo recibirá el destinatario. Incluye una vista en un marco que impide la ejecución de scripts, un selector de anchura y avisos si la vista está desactualizada o el correo pesa demasiado. Sobre la vista aparecen los contornos de los bloques, una barra de acciones y un árbol para navegar con el teclado. La aplicación proporciona el HTML ya generado y sus datos. El lienzo comunica las acciones del usuario. Colócalo en el centro del editor de correos.
 
 **Componente del conjunto `mail`.** Se distribuye con [SIMAI Mail](/es/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) bajo la licencia [Pro](/es/sets/licence/). Consulta las versiones de los componentes en [Correo](/es/sets/mail/#versión-del-conjunto).
 

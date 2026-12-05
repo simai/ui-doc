@@ -128,7 +128,7 @@ Loader conserva tres tipos de información con fines distintos.
 
 **Etiqueta de versión en las URL.** Si defines `cacheVersion` o `pluginListVersion`, Loader añade `sf_v=<versión>` a cada URL de archivo. Al cambiar la etiqueta, las direcciones cambian, de modo que el navegador y la CDN solicitan el archivo nuevo. Loader también borra la lista que había guardado.
 
-**Valor de las etiquetas.** Loader admite cualquier cadena no vacía y la compara literalmente con la guardada. Para una copia propia, asigna a ambas etiquetas el identificador de la distribución, por ejemplo `ui-da57c86bfa12`. Así solo cambiarán al actualizar la versión (consulta [Configuración global](/es/guide/connection/project-setup/#configuración-global)).
+**Valor de las etiquetas.** Loader admite cualquier cadena no vacía y la compara literalmente con la guardada. Para una copia propia, asigna a ambas etiquetas el identificador de la distribución, por ejemplo `ui-22467e65a6a9`. Así solo cambiarán al actualizar la versión (consulta [Configuración global](/es/guide/connection/project-setup/#configuración-global)).
 
 **Archivos ausentes.** Si no encuentra el JavaScript de un módulo, Loader lo registra y no repite la solicitud. Para CSS, descarta la carga incompleta y vuelve a intentarlo al recargar la página.
 

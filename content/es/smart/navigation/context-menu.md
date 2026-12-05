@@ -5,7 +5,7 @@ description: "Ofrece una lista breve de acciones sobre un elemento con la navega
 
 # Menú contextual
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
 
 El menú contextual ofrece una lista breve de acciones sobre una página, una fila de tabla, un archivo o un perfil. Sus elementos se pueden recorrer con el teclado. Pasa las entradas como datos y llama a `openFor` para abrir junto a un botón un menú que gestione sus propias interacciones. Para elegir valores de formulario, usa [Lista desplegable](/es/smart/navigation/dropdown/). Para un panel dedicado a la configuración, usa [Ajustes](/es/smart/navigation/settings/).
 
@@ -334,13 +334,13 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 
 | | |
 |:---|:---|
-| Etiqueta | `<sf-menu-context>`, contrato `smart.menu-context` versión `1.28.0` |
-| Distribución | Versión del framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-menu-context>`, contrato `smart.menu-context` versión `1.28.2` |
+| Distribución | Versión del framework `ui-22467e65a6a9` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | Sin bloque provisional. Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Menú nombrado. Proporciona una etiqueta o `aria-label`. Soporta `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Space`, `Esc`, `Tab` y typeahead. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/menu-context` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-menu-context` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
 
 ## Véase también
 

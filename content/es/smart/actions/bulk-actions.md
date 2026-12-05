@@ -5,7 +5,7 @@ description: "Barra para una lista con elementos seleccionados. Indica cuántos 
 
 # Acciones en lote
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
 
 La barra de acciones en lote aparece cuando hay elementos seleccionados. Indica cuántos hay, muestra hasta tres acciones como botones y reúne las demás en «⋯». El aspa borra la selección. La misma barra sirve para tablas, tarjetas, galerías, árboles y listas. La lista gestiona los elementos seleccionados y ejecuta la acción. La barra muestra la selección, pide confirmación antes de una acción destructiva y comunica el resultado.
 
@@ -143,9 +143,9 @@ Variables abiertas: `--sf-bulk-actions-background`, `--sf-bulk-actions-border-co
 | `count` | entero | `0` | desde 0 | ¿Cuántas filas están seleccionadas? 0 oculta la barra (su área activa permanece y dice «Selección eliminada»); el selector mantiene la aplicación y escribe este valor cada vez que cambia. |
 | `page-count` | entero | `0` | desde 0 | ¿Cuántas filas se muestran en la pantalla (filas por página)? Cuando `count` es igual a él y `total` es mayor, la barra sugiere «Seleccionar todos los N». 0 — desconocido, no hay sugerencia. |
 | `total` | número | — | desde 0 | Número de registros según filtro. No especificado o 0 — desconocido (lista con cursor), "Seleccionar todos N" no disponible. |
-| `all-selected` | sí/no | ninguno | — | Se han seleccionado todas las entradas según el filtro: el contador indica «Se han seleccionado todas las 240», la afirmación cambia a «Solo esta página (12)», la acción proviene de `scope` `all`. La barra los coloca según «Seleccionar todas las N» y los quita según «Solo esta página», al quitar la selección y cuando `count` deja de ser igual a `page-count`. |
+| `all-selected` | booleano | falso | — | Se han seleccionado todos los registros que coinciden con el filtro. El contador muestra «240 seleccionados de 240», la opción pasa a «Solo esta página (12)» y la acción se envía con `scope: all`. En la disposición `row`, «Borrar selección» desmarca todos los registros. La barra activa el estado al elegir «Seleccionar los N» y lo desactiva al elegir «Solo esta página», al borrar la selección o cuando `count` deja de coincidir con `page-count`. |
 | `count-text` | cadena | vacío | — | Su propia línea de cuenta en lugar de «Seleccionado N» («Seleccionado 3 · con anclados 48» en el árbol). Vacia — texto de la barra. |
-| `place` | cadena | `dock` | `dock`, `top`, `float`, `inline` | ¿Dónde se coloca la línea? `dock` — en el borde inferior de la lista, ocupando toda su anchura, pegada al fondo de la barra de desplazamiento; `top` — en el lugar de la barra de herramientas, en el contenedor principal; `float` — la etiqueta en el centro del borde inferior de la ventana; `inline` — una línea normal en el flujo. El elemento coloca el aplicativo: después de la lista para `dock` y `inline`, antes de ella para `top`. |
+| `place` | cadena | `dock` | `dock`, `top`, `float`, `inline`, `row` | `dock` ocupa todo el borde inferior de la lista y queda fijada abajo durante el desplazamiento. `top` sustituye la barra de herramientas en el contenedor principal. `float` queda centrada en el borde inferior de la ventana. `inline` es una fila en el flujo normal. `row` ocupa su propia fila debajo de la fila de vistas, con la misma altura y un fondo propio. El botón de cierre va al principio y las acciones siguen al contador. La opción de selección permanece visible. Al desplazar la lista, la barra queda fijada debajo de la cabecera de la aplicación y muestra el resultado en una notificación. Coloca el elemento después de la lista para `dock` e `inline`, antes de ella para `top` y bajo la fila de vistas de la cabecera o justo antes de la lista para `row`. |
 | `size` | cadena | `1` | `1/2`, `1`, `2` | Nivel de la escala para botones y contador (altura de la banda — altura de la línea de control de este nivel y `space-1/4` arriba y abajo: 42 px en `1/2`, 50 en `1`). No especificado — tamaño del elemento más cercano con tamaño alrededor (lista que coloca la banda), de lo contrario `1`. |
 | `label` | cadena | — | — | Nombre del área. Vacío — «Acciones con los seleccionados». |
 | `actions` | lista | `[]` | — | Acciones sobre los seleccionados: hasta tres botones con etiqueta y borde, según caben en el ancho (en el teléfono — un botón de icono), los demás en «⋯» (menú general de la página, `SF.menu.open`); peligrosos — siempre al final en «⋯». |
@@ -184,13 +184,13 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-bulk-actions>`, contrato `smart.bulk-actions` versión `1.3.2` |
-| Distribución | Lanzamiento de Framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-bulk-actions>`, contrato `smart.bulk-actions` versión `1.4.1` |
+| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como una región de la página; se necesita una etiqueta o `aria-label`; mediante teclado: Tab llega al elemento, a cada acción, «⋯» y al signo de cruz; Enter o espacio activa el botón; Escape en la lista o en la barra quita la selección, si el foco no está ocupado por un menú, una ventana o un campo de entrada. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/bulk-actions` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-bulk-actions` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## Véase también
 

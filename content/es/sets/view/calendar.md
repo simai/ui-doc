@@ -7,7 +7,7 @@ description: "sf-view-calendar muestra los registros por fecha en vistas de mes,
 
 :badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-calendar>` sitúa cada registro en la fecha indicada por su campo de fecha. Ofrece una vista mensual de seis semanas, una vista semanal o diaria por horas y una lista por días. Puedes mover un registro a otro día u hora o arrastrar su borde para cambiar la duración con el ratón, el dedo o el teclado. El calendario muestra el cambio de inmediato. La aplicación lo guarda o lo rechaza con una explicación.
+El calendario sitúa los registros en su fecha. Ofrece una cuadrícula mensual de seis semanas, una vista semanal o diaria por horas y una lista por días. Puedes mover un registro a otro día u hora, o cambiar su duración desde el borde con el ratón, el dedo o el teclado. El calendario muestra el cambio de inmediato. La aplicación lo guarda o explica por qué lo rechaza. Úsalo si la fecha es el criterio principal para organizar los registros.
 
 **Componente preliminar del conjunto `view`.** Se distribuye con [SIMAI View](/es/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) bajo la licencia [Pro](/es/sets/licence/). Consulta la versión del componente en [Vistas de datos](/es/sets/view/#versión-del-conjunto).
 
@@ -64,7 +64,7 @@ La cuadrícula tiene una sola parada de tabulación. Las flechas cambian de día
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-576ff3348e33`, que usa SIMAI Framework `ui-da57c86bfa12`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 
@@ -135,5 +135,5 @@ Todos los eventos llegan al elemento mismo y luego se propagan. El verbo en el n
 
 ### Código fuente
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`

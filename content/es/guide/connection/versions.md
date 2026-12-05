@@ -5,14 +5,14 @@ description: "Registra la versión de Framework, el recibo de cada paquete de pr
 
 # Versiones
 
-Guarda junto a las demás dependencias un registro con el identificador de la versión de Framework, el recibo de cada paquete de producto que utilices y las direcciones desde las que se cargan. Puedes utilizar un archivo de bloqueo como `simai-framework.lock.json` en la raíz del repositorio. Cada proyecto elige su formato, ya que Framework no lee ese archivo. Si todavía no existe, identifica la versión a partir de la dirección desde la que la página carga `distr/`. Para una CDN, consulta la versión del paquete npm en la URL (el campo `simai` indica la versión de Framework y el commit, como se explica en [Paquete npm](/es/guide/connection/delivery/#paquete-npm)). Para una copia propia, utiliza el commit completo del que procede. Registra ese dato en el archivo de bloqueo. El número de `VERSION` por sí solo no identifica la distribución. Este ejemplo muestra el contenido mínimo para `ui-da57c86bfa12` y el paquete de producto `pro` compilado para esa versión:
+Guarda junto a las demás dependencias un registro con el identificador de la versión de Framework, el recibo de cada paquete de producto que utilices y las direcciones desde las que se cargan. Puedes utilizar un archivo de bloqueo como `simai-framework.lock.json` en la raíz del repositorio. Cada proyecto elige su formato, ya que Framework no lee ese archivo. Si todavía no existe, identifica la versión a partir de la dirección desde la que la página carga `distr/`. Para una CDN, consulta la versión del paquete npm en la URL (el campo `simai` indica la versión de Framework y el commit, como se explica en [Paquete npm](/es/guide/connection/delivery/#paquete-npm)). Para una copia propia, utiliza el commit completo del que procede. Registra ese dato en el archivo de bloqueo. El número de `VERSION` por sí solo no identifica la distribución. Este ejemplo muestra el contenido mínimo para `ui-22467e65a6a9` y el paquete de producto `pro` compilado para esa versión:
 
 ```json
 {
   "framework": {
-    "release": "ui-da57c86bfa12",
-    "commit": "da57c86bfa12fe4449c50b5a412028220d5beb3b",
-    "npm": "@simai-studio/ui@5.20261128.1600",
+    "release": "ui-22467e65a6a9",
+    "commit": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
+    "npm": "@simai-studio/ui@5.20261203.445",
     "distr_archive_sha256": "<runtime_sources.core.archive_sha256 del registro de versión>",
     "distr_tree": "<runtime_sources.core.runtime_tree del registro de versión>"
   },
@@ -20,7 +20,7 @@ Guarda junto a las demás dependencias un registro con el identificador de la ve
     "pro": {
       "receipt": "<ruta al recibo del paquete>",
       "source_revision": "cfaab360bb397013e3eadec139b60b9d9b9f14e4",
-      "framework": "ui-da57c86bfa12",
+      "framework": "ui-22467e65a6a9",
       "manifest_sha256": "<output.manifest_sha256 del recibo>"
     }
   }

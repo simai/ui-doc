@@ -6,7 +6,7 @@ profile: reference
 
 # Pestañas
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
 
 Las pestañas alternan entre paneles del mismo nivel en un espacio común. Puedes proporcionar una cadena abreviada, elementos hijos en el marcado o datos estructurados. Admiten navegación con teclado y lectores de pantalla.
 
@@ -287,13 +287,13 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 
 | | |
 |:---|:---|
-| Etiqueta | `<sf-tabs>`, contrato `smart.tabs` versión `1.6.2` |
-| Distribución | Versión del framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-tabs>`, contrato `smart.tabs` versión `1.7.0` |
+| Distribución | Versión del framework `ui-22467e65a6a9` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio mediante un bloque provisional (`data-sf-skeleton="block"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Exposto como pestañas. Proporciona una etiqueta o `aria-label`. Soporta `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `Enter` y `Space`. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tabs` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tabs` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
 
 ## Véase también
 

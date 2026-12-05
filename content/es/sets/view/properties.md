@@ -5,7 +5,7 @@ description: "Consulta y edición de los campos de un objeto por secciones y zon
 
 # Ficha de registro
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
 
 La vista de propiedades presenta la ficha de un único objeto: un pedido, un producto, un perfil o la configuración de un sitio. Los campos se agrupan en áreas y estas en secciones. El usuario puede editar un área completa y la aplicación guarda sus cambios en una sola operación. Para mostrar varios registros, utiliza la [vista de datos](/es/sets/view/table/).
 
@@ -296,7 +296,7 @@ El componente obtiene las etiquetas, las indicaciones y los mensajes de estado d
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-576ff3348e33`, que usa SIMAI Framework `ui-da57c86bfa12`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 
@@ -304,7 +304,7 @@ Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search
 | :--- | :--- |
 | Etiqueta | `<sf-view-properties>` |
 | Finalidad | Presenta los campos de un único objeto, distribuidos en secciones y grupos. Cada campo utiliza el renderizador de su tipo. Los datos llegan por un puerto propio de la aplicación. Un botón guarda los cambios del grupo en una sola revisión. Los campos de referencia permiten elegir entre opciones paginadas. Esta ficha complementa la vista de datos, que presenta la colección de registros. |
-| Contrato | `smart.view-properties`, versión `1.33.1` |
+| Contrato | `smart.view-properties`, versión `1.33.2` |
 | Distribución | conjunto `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Ciclo de vida](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | experimental: la API puede cambiar entre versiones |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | `host-required` |
@@ -373,7 +373,7 @@ Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search
 - `save-text` `string`. Firmando un acto que mantiene un grupo abierto. Una vez pulsado ~ una auditoría.
 - `section-icon-text` es `string`. Se refiere a la selección del carácter de la partición en el diseño de la presentación.
 - `section-icons` es de tipo `string` y empieza vacío. Nombres de los iconos disponibles para una sección, separados por espacios o comas, por ejemplo `star flag`. Si se omite, se ofrecen 120 iconos frecuentes. Una lista propia sustituye la selección completa.
-- `sections-as` es de tipo `string` y su valor predeterminado es `list`. Admite `list` y `tabs`. Una lista a la izquierda de los grupos facilita recorrer muchas secciones. Para un número reducido se pueden usar pestañas. Desde la versión 1.22.0, el valor predeterminado depende de la ubicación: lista en un panel lateral (`panel`) y pestañas en una página. Un valor explícito tiene prioridad. El panel lateral añade el ancho de la columna de secciones y conserva `panel-size` para los campos. Su contenido se apila. Un panel de tamaño `full` mantiene la columna y en teléfonos se muestra una lista de filas.
+- `sections-as` es de tipo `string` y su valor predeterminado es `list`. Admite `list` y `tabs`. Una lista a la izquierda de los grupos facilita recorrer muchas secciones. Para un número reducido se pueden usar pestañas. El valor predeterminado depende de la ubicación: lista en un panel lateral (`panel`) y pestañas en una página. Un valor explícito tiene prioridad. El panel lateral añade el ancho de la columna de secciones y conserva `panel-size` para los campos. Su contenido se apila. Un panel de tamaño `full` mantiene la columna y en teléfonos se muestra una lista de filas.
 - `sections-label` es `string`. El nombre de la lista de secciones está disponible. Predeterminado ________________ palabra en el idioma de la página; el atributos lo redefina.
 - `shared-layer-text` `string`, la capa que ve todo. Si una persona no puede cambiarla, la capa se muestra inalcanzable con la causa de la aplicación, no oculta.
 - `show-rare` es de tipo `boolean` y su valor predeterminado es `false`. Muestra las secciones, los grupos y los campos que la aplicación marca como poco frecuentes. Solo cambia su visibilidad.
@@ -435,7 +435,7 @@ Los valores de las propiedades son los mismos que los de los atributos correspon
 
 Todos los eventos llegan al elemento mismo y luego se propagan. El verbo en el nombre del evento lo explica el diccionario general: [Nombres y palabras comunes](/es/guide/smart-components/names/). Los eventos básicos del componente se enumeran en el capítulo [Modelo de componente → Interfaz básica](/es/guide/smart-components/model/#interfaz-base).
 
-- `sf-view-properties-close` — `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. El panel solicita el cierre al pulsar el botón de cierre, Escape, el fondo atenuado o «Cancelar». Indica el número de campos modificados sin guardar o con entradas incompletas. Desde la versión 1.18.0, la ficha pide confirmación si hay cambios pendientes. Cuando el usuario ya ha elegido «Cerrar sin guardar», `asked` vale `true` y la aplicación puede omitir una segunda confirmación.
+- `sf-view-properties-close` — `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. El panel solicita el cierre al pulsar el botón de cierre, Escape, el fondo atenuado o «Cancelar». Indica el número de campos modificados sin guardar o con entradas incompletas. la ficha pide confirmación si hay cambios pendientes. Cuando el usuario ya ha elegido «Cerrar sin guardar», `asked` vale `true` y la aplicación puede omitir una segunda confirmación.
 - `sf-view-properties-open-full` `detail`: `{ id: any, address: string, record_id: any }`. El usuario pidió este objeto en una página completa a la dirección que le entregó la aplicación.
 - `sf-view-properties-saved` `detail`: `{ id: any, revision?: string }`. El hecho después de la conservación aplicada (`group.save` o `record.save`): `{id, revision}`.
 - `sf-view-properties-failed` `detail`: `{ reason: string, message?: string }`. El hecho después de una entrada que no se pudo leer, `{reason, message}`: código de aplicación (record-unknown para la referencia obsoleta) y su frase.
@@ -466,8 +466,8 @@ Todos los eventos llegan al elemento mismo y luego se propagan. El verbo en el n
 
 ### Código fuente
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties/rule.js#name=cl-view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties/rule.js#name=cl-view-properties`
 
 ## Véase también
 

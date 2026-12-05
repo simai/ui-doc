@@ -7,7 +7,7 @@ description: "Configuración del correo, filas en el orden de los bloques y opci
 
 :badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
 
-La estructura presenta el correo como una lista: primero sus opciones, después una fila por bloque en el orden del correo y, por último, un control para añadir bloques. El componente `<sf-mail-structure>` comunica las acciones solicitadas por el usuario. La aplicación conserva el correo, aplica los cambios y devuelve las filas actualizadas.
+El panel de estructura muestra las opciones del correo, una fila por bloque en el orden del mensaje y un control para añadir bloques. El panel comunica las acciones solicitadas. La aplicación modifica el correo y devuelve las filas actualizadas. Coloca el panel en la columna izquierda del editor, junto a la biblioteca.
 
 **Componente del conjunto `mail`.** Se distribuye con [SIMAI Mail](/es/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) bajo la licencia [Pro](/es/sets/licence/). Consulta las versiones de los componentes en [Correo](/es/sets/mail/#versión-del-conjunto).
 

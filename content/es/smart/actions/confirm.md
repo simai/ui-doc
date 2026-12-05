@@ -5,7 +5,7 @@ description: "La pregunta es al hombre en el lugar: ¿qué va a pasar? Dos respu
 
 # Confirmación
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.5.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
 
 La confirmación le pregunta a la persona exactamente donde trabaja: borrar el archivo de su línea, borrar al participante, recuperar el tipo de sección. Muestra lo que va a suceder, dos respuestas, espera y resultado. El acto en sí mismo cumple la página: sólo pulsa la respuesta.
 
@@ -164,7 +164,7 @@ Tab llega a las respuestas, Enter y el vacío responden, Escape está dentro de 
 | Atributo | Tipo | Valor predeterminado | Valores | Función |
 | :--- | :--- | :--- | :--- | :--- |
 | `question` | cadena | vacío | — | La pregunta es, por ejemplo, ¿qué va a pasar? ¿Qué es lo que va a pasar? ¿Qué es lo que va a pasar, como borrar el archivo Report? |
-| `state` | cadena | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | `open` htm las respuestas se proponen. `pending` ○ la respuesta en el camino (se pulsa). `accepted` , `declined` , `expired` htm sólo se muestra el resultado. Si la persona se niega aquí, la superficie se cierra (`hidden` ) y el truco del anillo vuelve al elemento que ha hecho la pregunta, de lo contrario, ~ al punto de foco más cercano o al elemento siguiente de la página; el estado `declined` que se ha fijado sin respuesta sigue siendo visible. |
+| `state` | cadena | `open` | `open`, `pending`, `waiting`, `accepted`, `declined`, `expired` | `open` ofrece las respuestas. `pending` indica que se está enviando la respuesta y se activa al pulsar un botón. `waiting` indica que se envió la respuesta y que otra persona debe confirmarla. Los botones se ocultan y `waiting-text` aparece debajo del icono de reloj. La aplicación establece `waiting` y decide cuándo pasar a `accepted`, `declined` o `expired`. Estos tres estados muestran solo el resultado. Si el usuario rechaza la solicitud aquí, se oculta el componente (`hidden`). El foco, con su indicador visible, vuelve al control que abrió la pregunta, a un elemento cercano que pueda recibir el foco o al siguiente de la página. Un estado `declined` que establece la aplicación sin una respuesta aquí sigue visible. |
 | `expires-at` | cadena | vacío | — | El plazo de respuesta en el formato ISO 8601, por ejemplo, `2026-12-01T18:00`, se considera que la pregunta está pendiente y una vez que llega el evento `sf-confirm-expired`. |
 | `confirm-id` | cadena | vacío | — | El identificador de la pregunta en su aplicación, por ejemplo, las filas o las entradas; regresa en cada evento. |
 | `disabled` | sí/no | ninguno | — | La respuesta decisiva es visible, pero no se puede pulsarla (en algún lugar ya está en marcha); el rechazo, Escape y el cierre de la ventana funcionan, así que una persona siempre puede irse. |
@@ -174,7 +174,8 @@ Tab llega a las respuestas, Enter y el vacío responden, Escape está dentro de 
 | `require` | cadena | vacío | — | Ver ventana: El nombre que una persona introduce antes de que la respuesta funcione, ○ Para confirmarlo, introduzca `<nombre>`, el nombre como código (copiado por un solo botón, se le permite insertar) y el campo. La respuesta confirmante se mantiene pegada y pulsada: si pulsa con anterioridad o si pulsa `Enter` en el campo, el foco se pondrá en el campo, y debajo de él aparecerá lo que desee introducir. |
 | `size` | cadena | `1` | `1/3`, `1/2`, `1`, `2`, `3` | El escalón de la escalera de los controles, en el que se encuentran ambas respuestas, es 1° escalón de campo y botón, a menos que la página indique otra. En la zona densa (data-sf-density = "compact") las respuestas se reducen. |
 | `accept-text` | cadena | — | — | Firma el botón de consentimiento; no hay nada que confirmar en la página. |
-| `decline-text` | cadena | — | — | Firma el botón de rechazo; está vacío en el idioma de la página. |
+| `decline-text` | cadena | — | — | Etiqueta del botón de rechazo. Si se omite, muestra «Cancelar» en el idioma de la página. |
+| `waiting-text` | cadena | — | — | Texto que se muestra mientras otra persona debe confirmar la pregunta (estado `waiting`). Si se omite, muestra «Pendiente de confirmación» en el idioma de la página. |
 
 #### Atributos comunes a todos los componentes
 
@@ -229,13 +230,13 @@ Variaciones públicas: el nombre es estable, el valor se pone en el elemento o e
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-confirm>`, contrato `smart.confirm` versión `1.5.7` |
-| Distribución | Lanzamiento de Framework `ui-da57c86bfa12` |
+| Etiqueta | `<sf-confirm>`, contrato `smart.confirm` versión `1.6.0` |
+| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Probable: puede cambiar en los siguientes números; sólo funciona con una aplicación conectada a través del puerto. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un grupo; el nombre del componente es el mismo; desde el teclado: `Tab` , `Enter` , `Barra espaciadora` , `Esc` . |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
 
 ## Véase también
 

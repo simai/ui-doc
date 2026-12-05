@@ -5,9 +5,9 @@ description: "Chat completo conectado al puerto del host: lista de conversacione
 
 # Ventana de chat
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.14.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-window>` — ventana del chat completo: lista de conversaciones, conversación abierta, campo de entrada, selección de contacto y «Mis archivos». La ventana está compuesta por partes — [Lista de conversaciones](/es/sets/chat/chat-threads/), [Línea de tiempo](/es/smart/content/list-feed/), [Campo de chat](/es/sets/chat/chat-composer/), [Selección de contacto](/es/sets/chat/chat-interlocutor/) y [Mensaje de chat](/es/sets/chat/chat-message/), — y el cargador los trae todos.
+La ventana de chat reúne la lista de conversaciones, la conversación abierta, el cuadro de entrada, el selector de interlocutor y «Mis archivos». El cargador trae sus componentes de forma automática: [Lista de conversaciones](/es/sets/chat/chat-threads/), [Lista de mensajes](/es/smart/content/list-feed/), [Cuadro de entrada](/es/sets/chat/chat-composer/), [Selector de interlocutor](/es/sets/chat/chat-interlocutor/) y [Mensaje de chat](/es/sets/chat/chat-message/). Úsala si necesitas un chat completo.
 
 La ventana recibe los datos de la aplicación y le envía las solicitudes mediante el puerto, sin hacer llamadas de red. La aplicación gestiona los permisos, los cobros, la persistencia y la entrega de mensajes. La ventana conserva el estado de la página: el borrador de cada conversación, las respuestas fallidas que ya se han vuelto a solicitar y el destino del foco.
 
@@ -128,7 +128,7 @@ Las intenciones — `member.add`, `member.remove`, `member.role`, `member.transf
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `chat` en la versión `chat-781e310b0302`, que usa SIMAI Framework `ui-da57c86bfa12`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `chat` en la versión `chat-1b76c55e12c8`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 
@@ -136,7 +136,7 @@ Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search
 | :--- | :--- |
 | Etiqueta | `<sf-chat-window>` |
 | Finalidad | La ventana del chat está completamente en el puerto de la aplicación `simai.chat-port` 1.0.0: conversaciones (archivo, carga página por página, búsqueda, fijación), conversación abierta con mensajes, sugerencias, evaluaciones y descripciones de tareas, campo de entrada con archivos y preguntas en cola, mientras espera una respuesta, búsqueda dentro de la conversación, interlocutor y «Mis archivos». No comunica con el servidor: los datos los proporciona la aplicación, ésta misma responde a cada intención — a través del puerto o la acción `settle`. |
-| Contrato | `smart.chat-window`, versión `1.14.6` |
+| Contrato | `smart.chat-window`, versión `1.15.0` |
 | Distribución | conjunto `chat` (`SF_BOOT_CONFIG.packages.chat`) |
 | [Ciclo de vida](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | experimental: la API puede cambiar entre versiones |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | `host-required` |
@@ -240,8 +240,8 @@ Todos los eventos llegan al elemento mismo y luego se propagan. El verbo en el n
 
 ### Código fuente
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window/rule.js#name=cl-chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window/rule.js#name=cl-chat-window`
 
 ## Véase también
 

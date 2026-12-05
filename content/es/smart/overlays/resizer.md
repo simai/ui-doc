@@ -215,12 +215,12 @@ La clave es `sf-resizer/<storage-key>` y la versión del formato es `v: 1`. «S�
 | | |
 |:---|:---|
 | Etiqueta | `<sf-resizer>`, contrato `smart.resizer`, versión `1.5.2` |
-| Distribución | Versión del framework `ui-da57c86bfa12` |
+| Distribución | Versión del framework `ui-22467e65a6a9` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Se utiliza en Studio. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | Sin marcador de posición. Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como un separador. Proporciona un rótulo o `aria-label`. Admite las teclas `←`, `→`, `Home`, `End`, `PageUp`, `PageDown` y `Enter`. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/resizer` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-resizer` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
 
 ## Véase también
 

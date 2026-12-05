@@ -103,12 +103,12 @@ El componente no emite eventos propios. Los eventos compartidos se describen en 
 | | |
 |:---|:---|
 | Etiqueta | `<sf-button-close>`, contrato `smart.button-close`, versión `1.4.7` |
-| Distribución | Versión de Framework `ui-da57c86bfa12` |
+| Distribución | Versión de Framework `ui-22467e65a6a9` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Los lectores de pantalla lo anuncian como botón. Proporciona una etiqueta o `aria-label`. Teclado: `Tab`, `Intro` y `Espacio`. |
-| Código fuente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button-close` |
-| Regla de clases | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button-close` |
+| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-close` |
+| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-close` |
 
 ## Véase también
 

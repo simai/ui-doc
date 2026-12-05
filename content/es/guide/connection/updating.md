@@ -39,7 +39,7 @@ Para revertir una actualización, restaura la versión completa anterior de Fram
 
 `scripts/sf-upgrade.mjs` lee el registro y busca nombres obsoletos en el código fuente del proyecto: HTML, PHP, Blade, Twig, Vue, JavaScript, TypeScript, CSS, SCSS, Markdown y JSON. La herramienta y el registro están en el repositorio público [`simai/ui-source`](https://github.com/simai/ui-source), fuera de la distribución `ui`. Para localizar la revisión de `ui-source` utilizada para compilar la versión, consulta `build_inputs.source.commit` en el [registro de versión](/es/guide/connection/delivery/#versión-y-registro-de-versión).
 
-Utiliza la herramienta y el registro de la revisión de `ui-source` correspondiente a la versión **de destino**: `git checkout <build_inputs.source.commit>`. Un registro posterior puede indicar un nombre canónico que la versión de destino todavía no reconoce. En ese caso, `--apply` introduciría un nombre incompatible. Para `ui-da57c86bfa12`, la revisión es `a3c7589a8d328ec67a2e7293aa83067c07e32c4a`.
+Utiliza la herramienta y el registro de la revisión de `ui-source` correspondiente a la versión **de destino**: `git checkout <build_inputs.source.commit>`. Un registro posterior puede indicar un nombre canónico que la versión de destino todavía no reconoce. En ese caso, `--apply` introduciría un nombre incompatible. Para `ui-22467e65a6a9`, la revisión es `4b03a636dfc51e23d0976e230eca0d18730b031c`.
 
 La herramienta solo requiere Node.js. No hace falta instalar dependencias.
 
@@ -167,7 +167,7 @@ Si `rewrite` vale `manual`, el nombre obsoleto no tiene un sustituto único que 
 
 ## Nuevos nombres de etiquetas
 
-Desde `ui-da57c86bfa12` (`@simai-studio/ui` 5.20261128.1600), algunos componentes Smart se nombran indicando primero la familia y después la variante, por ejemplo `sf-input-date` en lugar de `sf-datepicker`. Hasta el 1 de enero de 2027, Loader registra las etiquetas anteriores como alias de las nuevas para que sigan funcionando las páginas existentes. Consulta `SF.tags.list()` para ver los nombres todavía admitidos (consulta [API de JavaScript](/es/guide/connection/js-api/)). Los ejemplos de esta documentación todavía utilizan etiquetas anteriores. La referencia de cada ficha indica el nombre nuevo.
+Desde `ui-22467e65a6a9` (`@simai-studio/ui` 5.20261203.445), algunos componentes Smart se nombran indicando primero la familia y después la variante, por ejemplo `sf-input-date` en lugar de `sf-datepicker`. Hasta el 1 de enero de 2027, Loader registra las etiquetas anteriores como alias de las nuevas para que sigan funcionando las páginas existentes. Consulta `SF.tags.list()` para ver los nombres todavía admitidos (consulta [API de JavaScript](/es/guide/connection/js-api/)). Los ejemplos de esta documentación todavía utilizan etiquetas anteriores. La referencia de cada ficha indica el nombre nuevo.
 
 | Etiqueta anterior | Etiqueta nueva |
 |:---|:---|

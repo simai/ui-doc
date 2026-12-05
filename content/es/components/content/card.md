@@ -6,7 +6,7 @@ profile: reference
 
 # Tarjeta
 
-:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
 
 Una tarjeta reúne varios bloques de contenido, como un título, un párrafo, una lista o una acción, en una superficie con un borde fino y esquinas redondeadas. Úsala para distinguir un conjunto del resto de la página, por ejemplo un producto del catálogo, un plan de precios o una entrada de un canal. El componente no usa JavaScript propio.
 

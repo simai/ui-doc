@@ -6,7 +6,7 @@ profile: reference
 
 # Botones de icono
 
-:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.21.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.0]{variant=outline scheme=on-surface size=1/2}
 
 Un botón de icono ejecuta una acción sin etiqueta visible, como editar, eliminar o abrir los ajustes. Úsalo cuando el icono sea reconocible y el espacio sea limitado. Si el icono no comunica por sí solo la acción, usa un [botón con texto](/es/components/actions/buttons/).
 
