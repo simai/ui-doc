@@ -200,12 +200,12 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-progress-run>`, contract `smart.progress-run` version `1.6.1` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a named page region. Tab visits the errors link, step logs, output toggle, output, copy, download, and actions in order. Enter or Space activates a button. Enter follows the errors link. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-run` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-run` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
 
 ## See also
 

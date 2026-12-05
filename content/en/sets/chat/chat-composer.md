@@ -7,7 +7,7 @@ description: "Compose a question and attach files. Enter sends the message. A ch
 
 :badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-composer>` lets users type a question and attach files. The field grows to eight lines. Enter sends the message and Shift+Enter inserts a line break. The composer validates files and reports the selection. The host uploads them and returns chips through `files`. The server decides whether to accept each file.
+The chat composer lets users ask a question and attach files. The input grows to eight lines. Enter sends the message and Shift+Enter inserts a line break. The composer validates files and reports the selection. The application uploads them and decides which files to accept. Use this component to assemble a custom chat. The chat window already includes it.
 
 **Part of the `chat` set.** [SIMAI Chat](/en/sets/chat/) (`simai/ui-chat`, npm `@simai-studio/chat`) distributes this component separately from the SIMAI Framework release under the [Pro license](/en/sets/licence/). The example and reference use the set release loaded by this site. The badge shows the component version in that release. See [Chat](/en/sets/chat/#set-release) for all component versions.
 
@@ -95,7 +95,7 @@ Public variables: `--sf-chat-composer-background-color`, `--sf-chat-composer-bor
 
 ## API reference
 
-This reference comes from the `chat` package’s component manifest in release `chat-781e310b0302`, built against Framework release `ui-da57c86bfa12`. It updates with each release. To correct a description, edit the manifest.
+This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-22467e65a6a9`. It updates with each release. To correct a description, edit the manifest.
 
 Each attribute has a corresponding camelCase property on the element, for example `search-placeholder` becomes `searchPlaceholder`. The property for `template` is `templateName`.
 
@@ -157,8 +157,8 @@ All events fire on the element and bubble. See [Names and common terms](/en/guid
 
 ### Source
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
 
 ## See also
 

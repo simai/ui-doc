@@ -198,7 +198,7 @@ Each optional host method enables a specific capability.
 | `startFieldUpload(field, items)`, `getFieldUploads(field)` | Handle uploads. The upload zone requires both methods. |
 | `retryFieldUpload(field, index)` | Retries a file upload. |
 
-Filters use a different host that manages the table’s filter dialog state. Use `getFilterControlValue(key)` and `patchTempFilterValue(key, {value, operator})` for values, and `getFilterOperatorLabel(operator)` for operator labels. Use `getVisibleFilterOptions(field)` and `renderFilterOption(field, option)` for the option list, `getFilterOptionSearch(key)` and `patchTempFilterOptionSearch(key, search)` for option searches, and `getEndpointFilterPage(field)` and `loadEndpointFilterPage(field, cursor, search)` for server-backed options. `host.size` sets the size step of filter controls.
+Filters use a different host that manages the table’s filter dialog state. Use `getFilterControlValue(key)` and `patchTempFilterValue(key, {value, values, operator, currency})` for values. The `values` list holds values pasted into an `in` condition, and `currency` identifies the currency for multi-currency fields. Operator identifiers use snake case, such as `not_empty`, `last_days` and `next_days`. Use `getFilterOperatorLabel(operator)` for operator labels. Use `getVisibleFilterOptions(field)` and `renderFilterOption(field, option)` for the option list, `getFilterOptionSearch(key)` and `patchTempFilterOptionSearch(key, search)` for option searches, and `getEndpointFilterPage(field)` and `loadEndpointFilterPage(field, cursor, search)` for server-backed options. `host.size` sets the size step of filter controls.
 
 ## Calling the renderers
 

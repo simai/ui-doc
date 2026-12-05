@@ -96,12 +96,12 @@ The component defines no events of its own. See [Component model](/en/guide/smar
 | | |
 |:---|:---|
 | Tag | `<sf-avatar-group>`, contract `smart.avatar-group`, version `1.5.3` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product verification is pending, and future releases may change the component. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a group. The component sets its accessible name. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/avatar-group` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-avatar-group` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar-group` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar-group` |
 
 ## See also
 

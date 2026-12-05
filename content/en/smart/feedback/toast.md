@@ -156,12 +156,12 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-toast>`, contract `smart.toast` version `1.4.10` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a status region. The component supplies its name. Keyboard: `Tab`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/toast` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-toast` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/toast` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-toast` |
 
 ## See also
 

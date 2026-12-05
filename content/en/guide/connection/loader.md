@@ -128,7 +128,7 @@ Loader tracks a page's modules, version labels, and missing files separately.
 
 **URL version label.** When `cacheVersion` or `pluginListVersion` is set, Loader adds `sf_v=<version>` to each file URL. Changing the label gives the browser and CDN new cache keys. Loader also clears its saved module list.
 
-**Choosing labels.** Use a nonempty string. Loader compares it directly with the stored value. For a self-hosted copy, set both labels to the release ID, such as `ui-da57c86bfa12`, and change them when the release changes. See [Global settings](/en/guide/connection/project-setup/#global-settings).
+**Choosing labels.** Use a nonempty string. Loader compares it directly with the stored value. For a self-hosted copy, set both labels to the release ID, such as `ui-22467e65a6a9`, and change them when the release changes. See [Global settings](/en/guide/connection/project-setup/#global-settings).
 
 **Missing files.** Loader remembers a missing JavaScript module file and skips repeat requests. After a CSS load failure, it removes the incomplete stylesheet entry and retries on the next page load.
 

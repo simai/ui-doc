@@ -103,12 +103,12 @@ No component-specific events. See the [base interface](/en/guide/smart-component
 | | |
 |:---|:---|
 | Tag | `<sf-button-close>`, contract `smart.button-close` version `1.4.7` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. The component may change in future releases. Its behavior is documented and tested in its own scenario. Product integration has yet to be verified. |
 | Before the code loads | No placeholder. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a button. Provide a label or `aria-label` where possible. Keyboard controls: `Tab`, `Enter`, and `Space`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button-close` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button-close` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-close` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-close` |
 
 ## See also
 

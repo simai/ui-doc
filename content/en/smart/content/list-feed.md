@@ -167,12 +167,12 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-list-feed>`, contract `smart.list-feed`, version `1.5.5` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Requires a host application connected through a port and may change in future releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a page region. The component sets its own name. Keyboard: `Tab`, `Enter`, `Space`, `↑`, `↓`, `Home`, `End`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list-feed` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list-feed` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-feed` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-feed` |
 
 ## See also
 

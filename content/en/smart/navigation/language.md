@@ -5,7 +5,7 @@ description: "Switch site languages with a button that shows the current code an
 
 # Language selector
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
 
 The language selector lets visitors switch the site language. In a header, one button with an icon and the current code (“EN ▾”) opens a menu. Search appears at eight languages. On a settings page, show languages inline. In a form, use a field. Common placements include site headers and profile settings.
 
@@ -282,13 +282,13 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-language>`, contract `smart.language` version `1.8.1` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-language>`, contract `smart.language` version `1.9.0` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a block skeleton (`data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Named radio group. In inline mode Tab reaches the selection, arrows and Home/End move focus, and Enter or Space selects. In menu mode Tab reaches the trigger. Enter or Space opens, arrows move, typing jumps to a language, Enter selects, and Escape restores focus to the trigger. The selected row is kept visible and receives focus without search. With search, the field receives focus and Down reaches the rows. A searchable phone sheet initially focuses the selected row to keep the keyboard closed. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/language` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-language` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
 
 ## See also
 

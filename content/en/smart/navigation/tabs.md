@@ -6,7 +6,7 @@ profile: reference
 
 # Tabs
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
 
 Tabs show one of several peer panels in the same space. Supply a shorthand string, child markup, or structured data. Tabs support keyboard and screen reader navigation.
 
@@ -287,13 +287,13 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-tabs>`, contract `smart.tabs` version `1.6.2` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-tabs>`, contract `smart.tabs` version `1.7.0` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a block skeleton (`data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Exposed as tabs. Supply a label or `aria-label`. Supports `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `Enter`, and `Space`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tabs` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tabs` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
 
 ## See also
 

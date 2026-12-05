@@ -7,7 +7,7 @@ description: "Search the user’s emails by title, sort them, and open, copy, re
 
 :badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
 
-The email list shows the user’s emails in the editor. Users can search by title, choose a sort order, open an email, or choose Copy, Rename, or Delete from the row’s ⋯ menu. `<sf-mail-letters>` reports these choices through events. The application supplies, stores, and updates the emails.
+The email list shows the user’s messages in the editor. Users can search by title, choose a sort order, open an email, or choose Copy, Rename, or Delete from the row’s ⋯ menu. The component reports the user’s choice. The application supplies, stores, and updates the emails. Use the list on the first page of the email editor.
 
 **Part of the `mail` set.** This component ships separately from the SIMAI Framework release in [SIMAI Mail](/en/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) under the [Pro license](/en/sets/licence/). See the [Mail set release](/en/sets/mail/#set-release) for component versions.
 

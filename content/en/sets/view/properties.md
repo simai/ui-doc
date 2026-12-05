@@ -5,7 +5,7 @@ description: "View and edit one object’s fields by section and area, saving ea
 
 # Record card
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
 
 The property view is a card for one object, such as an order, product, profile, or site settings. Fields form areas, and areas form sections. A user reads the card and edits a whole area. The application saves the changes in one write. Use this component for a single record and a [data view](/en/sets/view/table/) for multiple records.
 
@@ -296,7 +296,7 @@ The component uses the page language for buttons, hints, and states. Override th
 
 ## API reference
 
-This reference comes from the `view` package component manifest in release `view-576ff3348e33`, built on Framework release `ui-da57c86bfa12`. It updates with the release. To correct a description, update the manifest.
+This reference comes from the `view` package component manifest in release `view-b3726e054f88`, built on Framework release `ui-22467e65a6a9`. It updates with the release. To correct a description, update the manifest.
 
 Each attribute has a corresponding camelCase element property, for example `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 
@@ -304,7 +304,7 @@ Each attribute has a corresponding camelCase element property, for example `sear
 |:---|:---|
 | Tag | `<sf-view-properties>` |
 | Purpose | Displays one object by section, group, and field. Each field uses its type’s renderers. Data comes through a dedicated application port. A group is edited and saved as one revision on demand. Reference field candidates are paginated. This component displays one object and complements the data view, which displays a collection. |
-| Contract | `smart.view-properties`, version `1.33.1` |
+| Contract | `smart.view-properties`, version `1.33.2` |
 | Distribution | `view` package (`SF_BOOT_CONFIG.packages.view`) |
 | [Lifecycle](/en/guide/smart-components/quality/#component-readiness) | Experimental. The API may change between releases. |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | `host-required` |
@@ -373,7 +373,7 @@ Each attribute has a corresponding camelCase element property, for example `sear
 - `save-text` — `string`. Label for saving the open group. One press saves one revision.
 - `section-icon-text` — `string`. Name of the section icon selector in layout mode.
 - `section-icons` — `string`. Empty by default. Available section icon names separated by spaces or commas, for example `star flag`. The default list contains 120 common icons. A custom list replaces it.
-- `sections-as` — `string`. Default: `list`. Values: `list`, `tabs`. Display sections as a list to the left of the groups for many sections, or as tabs above the fields for a few sections. Since 1.22.0 the default depends on placement: list in a side panel (`panel`), tabs on a page. An explicit setting takes precedence. The side panel adds the section column width to preserve `panel-size` for fields. Its layout stacks vertically, a size `full` panel retains the column, and phones show a list of rows.
+- `sections-as` — `string`. Default: `list`. Values: `list`, `tabs`. Display sections as a list to the left of the groups for many sections, or as tabs above the fields for a few sections. The default depends on placement: list in a side panel (`panel`), tabs on a page. An explicit setting takes precedence. The side panel adds the section column width to preserve `panel-size` for fields. Its layout stacks vertically, a size `full` panel retains the column, and phones show a list of rows.
 - `sections-label` — `string`. Accessible name of the section list. Overrides the default in the page language.
 - `shared-layer-text` — `string`. Name of the layer visible to everyone. If a user cannot edit it, display it as disabled with the application’s reason.
 - `show-rare` — `boolean`. Default: `false`. Shows sections, groups, and fields marked infrequently used by the application. This display option writes no data and leaves values unchanged.
@@ -435,7 +435,7 @@ Use the same values and types as the corresponding attributes. Supply strings as
 
 All events fire on the element and bubble. See [Names and common terms](/en/guide/smart-components/names/) for the verbs used in event names. Shared base element events are listed under [Component model → Base interface](/en/guide/smart-components/model/#base-interface).
 
-- `sf-view-properties-close` — `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. The panel requests closure via Close, Esc, the backdrop, or Cancel, reporting how many changed or incomplete field values would be lost. Since 1.18.0 the card prompts for unsaved input first. `asked` is `true` if the user has already chosen Close without saving, so the host can skip a second prompt.
+- `sf-view-properties-close` — `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. The panel requests closure via Close, Esc, the backdrop, or Cancel, reporting how many changed or incomplete field values would be lost. The card prompts for unsaved input before closing. `asked` is `true` if the user has already chosen Close without saving, so the host can skip a second prompt.
 - `sf-view-properties-open-full` — `detail`: `{ id: any, address: string, record_id: any }`. The user requested the object on a full page at the URL supplied by the application.
 - `sf-view-properties-saved` — `detail`: `{ id: any, revision?: string }`. Notification after a successful save (`group.save` or `record.save`): `{id, revision}`.
 - `sf-view-properties-failed` — `detail`: `{ reason: string, message?: string }`. Notification after a record failed to load, `{reason, message}`: the application code (record-unknown for a stale reference) and its message.
@@ -466,8 +466,8 @@ All events fire on the element and bubble. See [Names and common terms](/en/guid
 
 ### Source
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties/rule.js#name=cl-view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties/rule.js#name=cl-view-properties`
 
 ## See also
 

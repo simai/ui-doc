@@ -215,12 +215,12 @@ The key is `sf-resizer/<storage-key>`, and the format version is `v: 1`. “Yes�
 | | |
 |:---|:---|
 | Tag | `<sf-resizer>`, contract `smart.resizer` version `1.5.2` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Used in Studio. Product validation is pending, and the component may change in future releases. |
 | Before the code loads | No placeholder. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a separator. Provide a label or `aria-label`. Keyboard controls include `←`, `→`, `Home`, `End`, `PageUp`, `PageDown`, and `Enter`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/resizer` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-resizer` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
 
 ## See also
 

@@ -174,12 +174,12 @@ Events fire on the element and bubble. Names use verbs from the [shared vocabula
 | | |
 |:---|:---|
 | Tag | `<sf-header-site>`, contract `smart.header-site` version `1.17.1` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Trial component. Documented and tested in its own scenario. It has yet to be tested in products and may change in future releases. |
 | Before the code loads | A block skeleton reserves space while the code loads (the server writes `data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a site header. The component supplies its own name. Tab moves through the logo, navigation, links, and tools. Enter or Space on the menu button opens the drawer. Escape closes it and returns focus to the button. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/header-site` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-header-site` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
 
 ## See also
 

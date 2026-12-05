@@ -5,7 +5,7 @@ description: "Select one or more form values from cards with a title, descriptio
 
 # Choice cards
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
 
 Use choice cards to select one or more options. Each has a title and description, and can include a price and term, image, or short badge. Use them for a few options that need explanation, such as delivery or payment methods, plans, modules, or site templates. All choices are visible at once and stack vertically on phones.
 
@@ -156,7 +156,7 @@ field.addEventListener('change', (event) => {
 | `multiple` | boolean | false | — | Several options: the cards are checkboxes in a group. Without it one option is chosen, the cards are a radio group. |
 | `appearance` | string | `cards` | `cards`, `list` | `cards` shows cards in `tile`, `list`, or `picture` layout. `list` shows a ready-made group of checkboxes or radio buttons with a medium-weight `1` heading, required marker and help button, and a hint below it. Each option uses a class-based control row like sf-checkbox or sf-radio: 40 at size `1`, 60 with a description. Only the control and its text are clickable. An error with an icon follows the last row. Option icons, badges, prices, terms, and images are omitted. Both appearances share the same form value, keyboard support, and events. |
 | `layout` | string | `tile` | `tile`, `list`, `picture` | Card layout. tile uses a grid with the control at the end of the title row. Title, description, and price align at the left, and a divider separates the price at the bottom, useful for plans or modules. list groups rows in one frame separated by lines, with a leading control and trailing column for price and term, useful for delivery or payment choices. columns has no effect. picture fills each tile’s width with an image and places the caption and trailing control below it. Fields narrower than 30rem switch to rows with leading images. |
-| `flow` | string | `auto` | `auto`, `row`, `column` | Row layout for `list`. Applies only with `list`. Cards continue to use `layout`. `auto` places up to three short options in a row when names are at most 20 characters and have no description, otherwise in a column. `row` places them side by side with `--sf-space-1` spacing, wrapping as needed. Below 24rem of field width (g2 container step), they stack, so a phone stacks but a half-width form column can still fit a row. `column` always stacks the options. |
+| `flow` | string | `auto` | `auto`, `row`, `column` | Controls the flow of options in the `list` appearance. Cards continue to use `layout`. `auto` places up to three short options in a row when their labels are at most 20 characters and they have no description. Other options stack vertically. `row` places options side by side with `--sf-space-1` spacing and wraps only when they need more space, including on phones. `column` stacks the options vertically. |
 | `columns` | string | `auto` | `auto`, `1`, `2`, `3`, `4` | The grid of tile and picture: auto fills the width with cards no narrower than --sf-choice-min-inline-size (15rem); a number is the most columns, fewer where a card would be narrower than that, so a phone stacks them. A list is one column. |
 | `label` | string | empty | — | The visible name of the field over the cards; it names the group. Without it the host's aria-label does. |
 | `hint` | string | empty | — | The line under the cards; it describes the group. |
@@ -198,13 +198,13 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 
 |  |  |
 | :--- | :--- |
-| Tag | `<sf-input-choice>`, contract `smart.input-choice` version `1.12.1` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-input-choice>`, contract `smart.input-choice` version `1.12.3` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | No initial placeholder. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a group of choice controls. Supply a label or `aria-label`. For single selection, `Tab` focuses the selected card or the first card. Arrows move to and select adjacent cards, wrapping at the end. For multiple selection, `Tab` visits each card and `Space` toggles it. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-choice` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-choice` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
 
 ## See also
 

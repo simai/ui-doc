@@ -25,17 +25,17 @@ Smart components render with class-based component styles and depend on the base
 
 A release corresponds to one build commit in `ui`. Its identifier includes the first 12 characters of that commit:
 
-| Item | Value for release `ui-da57c86bfa12` |
+| Item | Value for release `ui-22467e65a6a9` |
 |:---|:---|
-| Release ID | `ui-da57c86bfa12` |
-| Full `ui` commit for a self-hosted distribution or project pin | `da57c86bfa12fe4449c50b5a412028220d5beb3b` |
-| Version of the `@simai-studio/ui` npm package for CDN URLs | `5.20261128.1600` |
-| `ui-source` commit for a package's `framework.lock.json` | `a3c7589a8d328ec67a2e7293aa83067c07e32c4a` |
+| Release ID | `ui-22467e65a6a9` |
+| Full `ui` commit for a self-hosted distribution or project pin | `22467e65a6a9c6995d5157fc0ae0c2a9856d2d04` |
+| Version of the `@simai-studio/ui` npm package for CDN URLs | `5.20261203.445` |
+| `ui-source` commit for a package's `framework.lock.json` | `4b03a636dfc51e23d0976e230eca0d18730b031c` |
 | `ui-builder` commit | `58fc73027f3b40a9f6fcc82f67e89542e4f1fb05` |
-| Release record | `contracts/releases/ui-da57c86bfa12.lock.json` in `ui`, added in commit `cd0a3bce4da73a3abcaa319add5a94bb8c5c3e11` |
+| Release record | `contracts/releases/ui-22467e65a6a9.lock.json` in `ui`, added in commit `8bceaf3ebea5a82395242fffb14067a875cfcc43` |
 | `pro` product package built for this release | `simai/ui-pro` at `cfaab360bb397013e3eadec139b60b9d9b9f14e4`. See [Product component packages](/en/guide/introduction/structure/#product-component-packages). |
 
-**Use the full commit for a self-hosted copy and the npm version for CDN URLs.** Releases have no Git tag: the release record sets `tag` to `null`. A reference such as `simai/ui@ui-da57c86bfa12` therefore does not exist. See [npm package](#npm-package).
+**Use the full commit for a self-hosted copy and the npm version for CDN URLs.** Releases have no Git tag: the release record sets `tag` to `null`. A reference such as `simai/ui@ui-22467e65a6a9` therefore does not exist. See [npm package](#npm-package).
 
 For each release, `ui/contracts/releases/` contains a **release record** named `ui-<revision>.lock.json`, following `contracts/schema/framework-release-lock.v2.schema.json`. It records the release revision, the last commit that wrote each part of the distribution (`distr` and `distr/smart`), the source and builder revisions, and archive checksums. Use it to verify that the files on a server match the tested release.
 
@@ -63,9 +63,9 @@ Use these fields in the record:
 **Obtain the release files.** Take `distr/` from `simai/ui` at the full release commit and verify it against the record:
 
 ```bash
-git archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | shasum -a 256
+git archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
 # matches runtime_sources.core.archive_sha256
-git rev-parse da57c86bfa12fe4449c50b5a412028220d5beb3b:distr
+git rev-parse 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr
 # matches runtime_sources.core.runtime_tree
 ```
 
@@ -77,18 +77,18 @@ The `VERSION` file helps readers navigate the changelog. Use the release ID to e
 
 Each release is published as the [`@simai-studio/ui` npm package](https://www.npmjs.com/package/@simai-studio/ui). Both jsDelivr and unpkg serve package files at versioned URLs.
 
-| CDN | `distr/` URL for release `ui-da57c86bfa12` |
+| CDN | `distr/` URL for release `ui-22467e65a6a9` |
 |:---|:---|
-| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/` |
-| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261128.1600/distr/` |
+| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/` |
+| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` |
 
 Set `window.sfPath` to the directory URL. The Core stylesheet and script are at `core/css/core.css` and `core/js/core.js` beneath it. See [Load order](/en/guide/connection/project-setup/#load-order).
 
 **Package version.** The version is derived from the release commit's UTC timestamp using `5.<year><month><day>.<hour><minute>`. The final segment has no leading zeros: 09:05 UTC produces `905` and 15:59 produces `1559`. The commit identifies the release. The version locates it in npm. The package's `package.json` maps the version to its release in the `simai` field:
 
 ```bash
-npm view @simai-studio/ui@5.20261128.1600 simai
-# { release: 'ui-da57c86bfa12', commit: 'da57c86bfa12fe4449c50b5a412028220d5beb3b' }
+npm view @simai-studio/ui@5.20261203.445 simai
+# { release: 'ui-22467e65a6a9', commit: '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04' }
 ```
 
 **Package contents.** The package includes the release's `distr/` directory with two differences from the `ui` repository. Core (`distr/core/`) includes both readable and minified files, while utility, component, and smart component modules ship only as `<name>.min.css` and `<name>.min.js`. The package also omits `.gz` copies. Loader uses minified modules by default and falls back to them in debug mode when readable modules are unavailable. For readable module files, use the full distribution from `ui`. See [Minified files](/en/guide/connection/loader/#minified-files). Beside `distr/`, `package-manifest.json` lists the release, commit, version, and SHA-256 digest of every package file in the `sha256-…` format accepted by the `integrity` attribute.

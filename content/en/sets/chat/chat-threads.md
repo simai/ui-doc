@@ -7,7 +7,7 @@ description: "List conversations newest first, group them by day, mark the open 
 
 :badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-threads>` lists a person’s conversations with assistants or people, newest first. It groups them by the date of the last change, marks the open conversation, supports inline renaming and archiving, and requests another page when the end becomes visible. The application supplies the data.
+The conversation list shows a person’s chats with assistants or other people, newest first. It groups them by the date of the last change, marks the open conversation, supports inline renaming and archiving, and requests another page when the end becomes visible. The application supplies the conversations. Use the list in the chat sidebar.
 
 **Part of the `chat` set.** [SIMAI Chat](/en/sets/chat/) (`simai/ui-chat`, npm `@simai-studio/chat`) distributes this component separately from the SIMAI Framework release under the [Pro license](/en/sets/licence/). The example and reference use the set release loaded by this site. The badge shows the component version in that release. See [Chat](/en/sets/chat/#set-release) for all component versions.
 
@@ -92,7 +92,7 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ## API reference
 
-This reference comes from the `chat` package’s component manifest in release `chat-781e310b0302`, built against Framework release `ui-da57c86bfa12`. It updates with each release. To correct a description, edit the manifest.
+This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-22467e65a6a9`. It updates with each release. To correct a description, edit the manifest.
 
 Each attribute has a corresponding camelCase property on the element, for example `search-placeholder` becomes `searchPlaceholder`. The property for `template` is `templateName`.
 
@@ -165,5 +165,5 @@ All events fire on the element and bubble. See [Names and common terms](/en/guid
 
 ### Source
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`

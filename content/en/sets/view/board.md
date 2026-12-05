@@ -7,7 +7,7 @@ description: "The view set’s sf-view-board groups records by one field. Moving
 
 :badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-board>` groups records into columns using the values of one field, such as order status, a choice, assignee, or yes/no. Each card represents a record. Moving a card to another column changes its field value, and the application saves the change. Each column header shows its name, record count, and monetary totals. The interface calls this view Kanban.
+The board groups records into columns by a field such as order status, choice, assignee, or yes/no. Each card represents a record. Moving a card to another column changes its field value, and the application saves the change. Each column header shows its name, record count, and monetary totals. The interface calls this view Kanban. Use it when records move through stages.
 
 **Preview component in the `view` set.** Included in [SIMAI View](/en/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) under the [Pro license](/en/sets/licence/). See [Data views](/en/sets/view/#set-release) for the component version in the set release.
 
@@ -94,7 +94,7 @@ The board has one Tab stop. Left and Right move between columns. Up, Down, Home,
 
 ## API reference
 
-This reference comes from the `view` package component manifest in release `view-576ff3348e33`, built on Framework release `ui-da57c86bfa12`. It updates with the release. To correct a description, update the manifest.
+This reference comes from the `view` package component manifest in release `view-b3726e054f88`, built on Framework release `ui-22467e65a6a9`. It updates with the release. To correct a description, update the manifest.
 
 Each attribute has a corresponding camelCase element property, for example `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 
@@ -156,5 +156,5 @@ All events fire on the element and bubble. See [Names and common terms](/en/guid
 
 ### Source
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board/rule.js#name=cl-view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board/rule.js#name=cl-view-board`

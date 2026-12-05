@@ -7,9 +7,9 @@ description: "Edit page blocks and text in a single document by moving between l
 
 :badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-editor>` is SIMAI’s page block editor for both layout and text. Move between levels in the same document: click text to type or click beside it to select a block. Press `Esc` to move up a level or `Enter` to move down.
+The page editor is SIMAI’s unified page block editor for layout and text. Move between levels in the same document: click text to type or click beside it to select a block. Press `Esc` to move up a level or `Enter` to move down.
 
-The element dispatches `change` with the updated document after every edit. The host handles storage. Use `<sf-editor>` for new pages. It edits layout and text and opens documents from the earlier single-flow [content editor](/en/pro/editor/editor-content/). The [`editor` set](/en/sets/editor/) supplies `<sf-editor>`. To extend its catalog, see [Custom blocks](/en/sets/editor/blocks/).
+The element dispatches `change` with the updated document after every edit. The host handles storage. Use this editor to assemble pages from blocks and edit the text in place. It edits layout and text and opens documents from the earlier single-flow [content editor](/en/pro/editor/editor-content/). The [`editor` set](/en/sets/editor/) supplies `<sf-editor>`. To extend its catalog, see [Custom blocks](/en/sets/editor/blocks/).
 
 ## Example
 
@@ -130,7 +130,7 @@ The notation matches the `data-sf-shortcut` attribute for [keyboard keys](/en/co
 
 ## API reference
 
-This reference comes from the component manifest for `editor` package release `editor-bf638d73f3ea` on Framework release `ui-da57c86bfa12`. It updates with the release. To correct a description, edit the manifest.
+This reference comes from the component manifest for `editor` package release `editor-bf638d73f3ea` on Framework release `ui-22467e65a6a9`. It updates with the release. To correct a description, edit the manifest.
 
 Each attribute has a corresponding camelCase property. For example, `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 

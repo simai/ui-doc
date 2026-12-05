@@ -6,7 +6,7 @@ profile: reference
 
 # Text fields
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.14.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
 
 A text field accepts a short value on one line, such as a name, email address, password, or search query. For line breaks, use a [text area](/en/components/forms/textarea/). For numbers adjusted in increments, use a [quantity field](/en/components/forms/quantity/).
 

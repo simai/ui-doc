@@ -5,9 +5,9 @@ description: "A complete chat window using a host port, with a conversation list
 
 # Chat window
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.14.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-window>` brings together the conversation list, open conversation, composer, chat partner selector, and My files. The Loader fetches the parts automatically: [Conversation list](/en/sets/chat/chat-threads/), [Feed](/en/smart/content/list-feed/), [Chat composer](/en/sets/chat/chat-composer/), [Chat partner selector](/en/sets/chat/chat-interlocutor/), and [Chat message](/en/sets/chat/chat-message/).
+The chat window includes the conversation list, open conversation, composer, chat partner selector, and My Files. The Loader fetches its parts automatically: [Conversation list](/en/sets/chat/chat-threads/), [Feed](/en/smart/content/list-feed/), [Chat composer](/en/sets/chat/chat-composer/), [Chat partner selector](/en/sets/chat/chat-interlocutor/), and [Chat message](/en/sets/chat/chat-message/). Use this component for a complete chat interface.
 
 The host supplies the data and responds to window intents. It handles network requests, permissions, billing, memory, and delivery. The window keeps only page-local state: drafts for each conversation, which failed reply has already been retried, and where focus should move.
 
@@ -128,7 +128,7 @@ The `member.add`, `member.remove`, `member.role`, `member.transfer`, and `member
 
 ## API reference
 
-This reference comes from the `chat` package’s component manifest in release `chat-781e310b0302`, built against Framework release `ui-da57c86bfa12`. It updates with each release. To correct a description, edit the manifest.
+This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-22467e65a6a9`. It updates with each release. To correct a description, edit the manifest.
 
 Each attribute has a corresponding camelCase property on the element, for example `search-placeholder` becomes `searchPlaceholder`. The property for `template` is `templateName`.
 
@@ -136,7 +136,7 @@ Each attribute has a corresponding camelCase property on the element, for exampl
 |:---|:---|
 | Tag | `<sf-chat-window>` |
 | Purpose | The complete chat window uses application port `simai.chat-port` 1.0.0. It provides a conversation list with archive, paging, search, and pinning, an open conversation with messages, proposals, feedback, and task descriptions, a composer with attachments and queued questions while waiting, in-conversation search, a partner selector, and My files. The application handles server communication, supplies data, and answers each intent through the port or the `settle` action. |
-| Contract | `smart.chat-window`, version `1.14.6` |
+| Contract | `smart.chat-window`, version `1.15.0` |
 | Distribution | `chat` package (`SF_BOOT_CONFIG.packages.chat`) |
 | [Lifecycle](/en/guide/smart-components/quality/#component-readiness) | Experimental. The API may change between releases. |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | `host-required` |
@@ -240,8 +240,8 @@ All events fire on the element and bubble. See [Names and common terms](/en/guid
 
 ### Source
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window/rule.js#name=cl-chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window/rule.js#name=cl-chat-window`
 
 ## See also
 

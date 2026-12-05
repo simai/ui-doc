@@ -5,9 +5,9 @@ description: "Build admin navigation from the application’s navigation port, i
 
 # Admin menu
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-admin-menu>` renders navigation from application responses: a section rail, the open section’s column, search, favorites, a notification bell, and a profile. Through `simai.admin-navigation-port`, the application determines what appears and which operations are allowed. The menu requests and displays that information. Use the [page header](/en/smart/composite/page-header/) for the page title, record count, and page actions.
+The admin menu provides navigation for an admin interface: a section rail, the open section’s column, search, favorites, a notification bell, and a profile. The application decides what to show and which operations to allow. The menu requests and renders that information. Use it in an admin interface or another application with side navigation. The [page header](/en/smart/composite/page-header/) displays the page title, record count, and page actions.
 
 **Part of the `admin` set.** The [`admin` set](/en/sets/admin/) ships from the `simai/ui-admin` repository under the [Pro license](/en/sets/licence/), separately from the SIMAI Framework release. See the [set documentation](https://admin.simai.io/ru/components/admin-menu/) for full details of the menu, admin shell, and notifications.
 
@@ -102,7 +102,7 @@ On narrow screens the menu stays collapsed until the page sets `open`, for examp
 
 ## API reference
 
-This reference is generated from the component manifest in `admin` release `admin-dfdf718c8ae4` on Framework release `ui-da57c86bfa12`. It updates with each release. To correct a description, edit the manifest.
+This reference is generated from the component manifest in `admin` release `admin-5e9efe2d552a` on Framework release `ui-22467e65a6a9`. It updates with each release. To correct a description, edit the manifest.
 
 Each attribute has a matching camelCase property. For example, `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 
@@ -110,7 +110,7 @@ Each attribute has a matching camelCase property. For example, `search-placehold
 |:---|:---|
 | Tag | `<sf-admin-menu>` |
 | Purpose | Admin navigation through the application’s navigation port: icon rail, section column, search, favorites, notifications, and customization mode. |
-| Contract | `smart.admin-menu`, version `1.17.2` |
+| Contract | `smart.admin-menu`, version `1.18.0` |
 | Distribution | `admin` package (`SF_BOOT_CONFIG.packages.admin`) |
 | [Lifecycle](/en/guide/smart-components/quality/#component-readiness) | Experimental. The API may change between releases. |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | `host-required` |
@@ -124,7 +124,12 @@ Each attribute has a matching camelCase property. For example, `search-placehold
 - `search-shortcut` — `string`, default `mod+k`. Opens search from anywhere on the page. Set an empty value to disable the shortcut.
 - `current` — `string`, empty by default. Key of the current page’s row. When empty, the menu uses the row matching the page URL.
 - `expected-columns` — `integer`, default `2`, range 1–2. Placeholder columns on wide screens before the application responds. Use `1` with no open section, as on a dashboard, and `2` with an open section. Matching the final layout keeps the menu width stable. This value does not limit the final column count.
-- `open` — `boolean`, default `false`. The page sets it when its own button opens the menu. On narrow screens, the menu stays collapsed while false (`data-open`). Omitting the attribute leaves the state unchanged.
+- `open` — `boolean`, default `false`. The page sets this when it uses its own menu button. On phones the menu stays hidden while `false` (`data-open`). When omitted outside an `sf-admin-shell`, the menu provides its own Menu button and drawer. Inside an `sf-admin-shell`, the shell’s top bar button opens it.
+- `first-level` — `string`, default `overlay`. Values: `expanded`, `overlay`, `rail`. On desktop, `overlay` shows an icon rail. Hover for 300 ms or move focus into the rail to expand the first level above the content. It closes 150 ms after the pointer leaves. `expanded` shows names and icons in the normal flow. `rail` shows only icons, with the name and count in a tooltip. A user’s Menu appearance preference takes precedence, stored under `sf-admin-menu/main` in `SF.Preferences` as `firstLevel`. On tablets with `adapt="auto"`, `expanded` resolves to `overlay` (R10). Phones use a drawer (R11). With touch input, `overlay` behaves as `rail` (R14). Reflected in `data-first-level` (`expanded`, `overlay`, `rail`, or `drawer`) and `data-resolved`.
+- `panels` — `string`, default `two`. Values: `one`, `two`. `two` displays the first level beside the section column. `one` displays both levels in one panel. The `branches` setting determines how root rows open. The column toggle becomes a pin that switches between the expanded and collapsed views. This preference is stored per user under `sf-admin-menu/main` as `collapsed`. Reflected in `data-panels`.
+- `branches` — `string`, default `inline`. Values: `inline`, `flyout`, `drill`. Applies to the one-panel layout. `inline` opens root rows in place. `flyout` opens a panel beside the root in the icon rail (R7). Expanded and overlay views open branches in place (R8). `drill` enters the selected root and provides a Back row. On phones, `flyout` resolves to `drill` (R12). Two-panel layouts ignore this setting. Reflected in `data-branches`.
+- `side` — `string`, default `start`. Values: `start`, `end`. The logical edge of the page where the menu sits, mirrored in right-to-left layouts. Overlays and flyouts open away from this edge, and phone drawers slide in from it. With `side="end"`, `sf-admin-shell` places the menu at the end of its row. Reflected in `data-side`.
+- `adapt` — `string`, default `auto`. Values: `auto`, `none`. `auto` shows `expanded` as `overlay` on tablets from 44rem to 72rem, freeing space for the content (R10). `none` keeps the configured view until phone width. Both modes use a drawer on phones.
 - `aria-label` — `string`, default `Admin menu`, minimum length 1.
 - `first-answer` — `object`. First application response to `navigation.load`, embedded in the page as JSON in `data-sf-settings`. The menu renders it immediately without a placeholder, then receives the port response.
 
@@ -132,7 +137,7 @@ Each attribute has a matching camelCase property. For example, `search-placehold
 
 A `smart.admin-menu` node in a [layout document](/en/guide/layouts/building/smart-component/) (`simai.composition.document.v1`) accepts:
 
-- Properties: `template`, `search-shortcut`, `current`, `expected-columns`, `open`, and `aria-label`.
+- Properties: `template`, `search-shortcut`, `current`, `expected-columns`, `open`, `first-level`, `panels`, `branches`, `side`, `adapt`, and `aria-label`.
 
 Use the same values and types as the corresponding attributes. Write string values as strings (for example `"size": "1"`). A number such as `1` triggers a `schema_enum` or `schema_type` diagnostic. Use `true` or `false` for booleans.
 
@@ -155,7 +160,7 @@ All events fire on the element and bubble. See [Names and shared vocabulary](/en
 - `sf-admin-menu-navigate` — `detail`: `{ id: any, key: string, href: string|null, region?: boolean }`. The application applied `item.open`, making this the page’s row. An application with its own router navigates on this event. The page can call `preventDefault` when it has unsaved changes. The current row, screen, and focus then stay in place and the object menu link does not open. If navigation is approved later, the page navigates and identifies the row through `current`. Otherwise the row becomes current when the event completes without cancellation.
 - `sf-admin-menu-refresh` — `detail`: `{ kind: string, intent: string, payload: object, reason?: string|null, site?: any }`. Requests `navigation.load` or `notifications.load` from the application.
 - `sf-admin-menu-open` — `detail`: `{ kind: string, intent: string, payload: object, id: any, href?: string|null, group?: string|null }`. Requests `item.open`, `site.switch`, `view.profile`, or `search.choose`.
-- `sf-admin-menu-toggle` — `detail`: `{ kind: string, intent: string, payload: object, id: any, on: boolean }`. Requests `favourite.toggle`.
+- `sf-admin-menu-toggle` — `detail`: `{ kind: string, intent: string, payload: object, id: any, on: boolean, layer?: "overlay" | "drawer" | "flyout" | "inline", open?: boolean, source?: "user" | "method" | "adapt" }`. Requests `favourite.toggle` with `kind: "favourite"`. When a view layer opens or closes, the event reports `kind: "layer"`, the `layer`, whether it is `open`, the `source`, and the root `id` for a flyout or inline branch. For overlays and drawers, `id` is `null`.
 - `sf-admin-menu-save` — `detail`: `{ kind: string, intent: string, payload: object, values?: object, id?: any, revision?: number|null }`. Requests a preference save or `view.save`.
 - `sf-admin-menu-create` — `detail`: `{ kind: string, intent: string, payload: object }`. Requests `view.create`.
 - `sf-admin-menu-rename` — `detail`: `{ kind: string, intent: string, payload: object, id: any, title: string }`. Requests `view.rename`.
@@ -163,6 +168,7 @@ All events fire on the element and bubble. See [Names and shared vocabulary](/en
 - `sf-admin-menu-read` — `detail`: `{ kind: string, intent: string, payload: object, ids: array }`. Requests `notifications.read`. `ids` lists the keys of read items (empty for all). `payload` contains the port’s `{keys, all}`.
 - `sf-admin-menu-sign-out` — `detail`: `{ kind: string, intent: string, payload: object }`. Requests `session.sign-out`.
 - `sf-admin-menu-column-change` — `detail`: `{ open: boolean }`. The user or page showed or hid the section column. `open` reports its visibility. The preference is saved per user (`SF.Preferences`, `sf-admin-menu/main`, `second`).
+- `sf-admin-menu-layout` — `detail`: `{ firstLevel: "expanded" | "overlay" | "rail" | "drawer", branches: "inline" | "flyout" | "drill" | "column", panels: "one" | "two", side: "start" | "end", collapsed: boolean, resolved: array, source: "user" | "adapt" | "method" }`. The menu’s rendered layout changed. `resolved` lists the IDs of the rules that changed the configured values. `source` is `user` for the profile menu’s Menu appearance control, Cmd/Ctrl+B, or the pin; `adapt` for a width or input change; and `method` when the page changes the drawer through `open`. The event is not emitted on initial render.
 - `sf-host-port-request` — `detail`: `{ component: object, context: object }`. Requests the application port from the page on connection. Supplying `simai.admin-navigation-port` displays the menu. Without a response, the placeholder remains until a port connects. The earlier integration passes the port through `connectPort({port})`. The event is emitted until 2026-12-01.
 
 ### Accessibility
@@ -180,8 +186,8 @@ All events fire on the element and bubble. See [Names and shared vocabulary](/en
 
 ### Source
 
-- `simai/ui-admin@dfdf718c8ae48bb95fbfb9483422225d7bedd0b1:package/src/smart/admin-menu`
-- `simai/ui-admin@dfdf718c8ae48bb95fbfb9483422225d7bedd0b1:package/src/smart/admin-menu/rule.js#name=cl-admin-menu`
+- `simai/ui-admin@5e9efe2d552a3e0ffd692814881143fc8066a95b:package/src/smart/admin-menu`
+- `simai/ui-admin@5e9efe2d552a3e0ffd692814881143fc8066a95b:package/src/smart/admin-menu/rule.js#name=cl-admin-menu`
 
 ## See also
 

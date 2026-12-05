@@ -27,8 +27,8 @@ The set depends on `view`. Declare both sets on the page:
 
 Release details come from the `@simai-studio/sets` release catalog and the set’s manifest.
 
-- Version: **1.1.2**, release `chat-781e310b0302`, November 27, 2026. Built on SIMAI Framework `ui-4f5678e8c0ed` (core `>=1.58.0`).
-- Components: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- Version: **1.2.0**, release `chat-1b76c55e12c8`, December 1, 2026. Built on SIMAI Framework `ui-4f5678e8c0ed` (core `>=1.58.0`).
+- Components: `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - npm package: `@simai-studio/chat`. Declare `data-sf-sets="chat"` on the page.
 - License: Pro. Free for small businesses and noncommercial use. Other users need a SIMAI commercial license.
 - Required set: `view` `>=1.3.0 <2.0.0`

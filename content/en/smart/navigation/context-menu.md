@@ -5,7 +5,7 @@ description: "Show a short list of actions for an object with standard menu keyb
 
 # Context menu
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
 
 A context menu presents a short list of actions for a page, table row, file, or profile. Users can navigate its items with the keyboard. Supply entries as data and call `openFor` to open a self-managed menu beside a button. For form values, use [Dropdown](/en/smart/navigation/dropdown/). For a dedicated settings panel, use [Settings](/en/smart/navigation/settings/).
 
@@ -334,13 +334,13 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-menu-context>`, contract `smart.menu-context` version `1.28.0` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-menu-context>`, contract `smart.menu-context` version `1.28.2` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Named menu. Supply a label or `aria-label`. Supports `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Space`, `Esc`, `Tab`, and typeahead. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/menu-context` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-menu-context` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
 
 ## See also
 

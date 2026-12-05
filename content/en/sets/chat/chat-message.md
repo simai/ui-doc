@@ -7,7 +7,7 @@ description: "A single chat message: an assistant reply with formatting, sources
 
 :badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-message>` renders a single message: an assistant reply with formatting, sources, a verification indicator, and feedback, or a user question with attachments. The `person` template displays a message in a conversation between people. The component delegates decisions and server communication to the host. Each user action emits an event for the host to handle.
+A chat message displays an assistant reply with formatting, sources, a verification indicator, and feedback, or a user question with attachments. The `person` template displays a message in a conversation between people. The component reports each user action to the application, which handles decisions and delivery. Use it in a chat feed you assemble yourself.
 
 **Part of the `chat` set.** [SIMAI Chat](/en/sets/chat/) (`simai/ui-chat`, npm `@simai-studio/chat`) distributes this component separately from the SIMAI Framework release under the [Pro license](/en/sets/licence/). The example and reference use the set release loaded by this site. The badge shows the component version in that release. See [Chat](/en/sets/chat/#set-release) for all component versions.
 
@@ -114,7 +114,7 @@ The component reads these public variables without setting them: `--sf-chat-mess
 
 ## API reference
 
-This reference comes from the `chat` package’s component manifest in release `chat-781e310b0302`, built against Framework release `ui-da57c86bfa12`. It updates with each release. To correct a description, edit the manifest.
+This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-22467e65a6a9`. It updates with each release. To correct a description, edit the manifest.
 
 Each attribute has a corresponding camelCase property on the element, for example `search-placeholder` becomes `searchPlaceholder`. The property for `template` is `templateName`.
 
@@ -176,8 +176,8 @@ All events fire on the element and bubble. See [Names and common terms](/en/guid
 
 ### Source
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message/rule.js#name=cl-chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message/rule.js#name=cl-chat-message`
 
 ## See also
 

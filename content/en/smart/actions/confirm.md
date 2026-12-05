@@ -5,7 +5,7 @@ description: "Ask for confirmation in context, explain the consequences, offer t
 
 # Confirmation
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.5.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
 
 Ask for confirmation where the user is working, for example before deleting a file in its row, removing a participant, or restoring a section’s appearance. Show what will happen, offer two answers, and indicate progress and the outcome. The page performs the action. A button click only reports the response.
 
@@ -164,7 +164,7 @@ Tab reaches the response buttons. Enter or Space activates them. Escape within a
 | Attribute | Type | Default | Values | Description |
 |:---|:---|:---|:---|:---|
 | `question` | string | empty | — | A single sentence describing the proposed action, for example “Delete Report.pdf?” Without a question, screen readers announce “Confirmation.” |
-| `state` | string | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | `open` offers the responses. `pending` indicates a response in transit and is set on activation. `accepted`, `declined`, and `expired` show only the outcome. If the user declines here, the surface collapses (`hidden`). Focus, with a visible ring, returns to the control that asked the question, a nearby focusable target, or the next element on the page. A `declined` state set by the application without a local response remains visible. |
+| `state` | string | `open` | `open`, `pending`, `waiting`, `accepted`, `declined`, `expired` | `open` offers the responses. `pending` indicates a response in transit and is set on activation. `waiting` means the submitted response awaits confirmation by another person. The response buttons are hidden and `waiting-text` appears below the clock icon. The application sets `waiting` and moves it to `accepted`, `declined`, or `expired`. The last three states show only the outcome. If the user declines here, the surface collapses (`hidden`). Focus, with a visible ring, returns to the control that asked the question, a nearby focusable target, or the next element on the page. A `declined` state set by the application without a local response remains visible. |
 | `expires-at` | string | empty | — | ISO 8601 response deadline, for example `2026-12-01T18:00`. Once it passes, the question expires and emits `sf-confirm-expired` once. |
 | `confirm-id` | string | empty | — | Application identifier for the question, such as a row or record ID. Returned in every event. |
 | `disabled` | boolean | false | — | Keeps the primary response visible but blocks activation while another submission is in progress. Decline, Escape, and closing the dialog remain available. |
@@ -175,6 +175,7 @@ Tab reaches the response buttons. Enter or Space activates them. Escape within a
 | `size` | string | `1` | `1/3`, `1/2`, `1`, `2`, `3` | Size step for both response buttons. Defaults to 1, the regular field and button size, unless the page sets another value. In a compact region (data-sf-density="compact"), responses automatically use one step smaller. |
 | `accept-text` | string | — | — | Accept button label. When empty, defaults to “Confirm” in the page language. |
 | `decline-text` | string | — | — | Decline button label. Defaults to “Cancel” in the page language. |
+| `waiting-text` | string | — | — | Status text while the question awaits confirmation by another person in the `waiting` state. When empty, defaults to “Awaiting approval” in the page language. |
 
 #### Common to all components
 
@@ -229,13 +230,13 @@ Public variable names are stable. Set their values on the element or any ancesto
 
 | | |
 |:---|:---|
-| Tag | `<sf-confirm>`, contract `smart.confirm` version `1.5.7` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-confirm>`, contract `smart.confirm` version `1.6.0` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. The component may change in future releases and requires an application connected through a port. |
 | Before the code loads | No placeholder. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a group. The component supplies its own name. Keyboard controls: `Tab`, `Enter`, `Space`, and `Esc`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
 
 ## See also
 

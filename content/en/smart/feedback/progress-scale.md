@@ -5,7 +5,7 @@ description: "Show measured progress in ten percentage segments or a level with 
 
 # Progress scale
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
 
 A progress scale uses ten segments for the completed percentage, or two to ten segments for a level when `steps` is set. Use it when large increments are easier to read, for example for profile completion, preparation stages, or storage usage. For continuous upload progress, use a [progress bar](/en/smart/feedback/progress-bar/).
 
@@ -134,13 +134,13 @@ The component has no events of its own. For inherited events, see [Base interfac
 
 | | |
 |:---|:---|
-| Tag | `<sf-progress-scale>`, contract `smart.progress-scale` version `1.5.0` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-progress-scale>`, contract `smart.progress-scale` version `1.5.1` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a progress indicator. Supply a label or `aria-label`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-scale` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-scale` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-scale` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-scale` |
 
 ## See also
 

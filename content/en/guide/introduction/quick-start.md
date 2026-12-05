@@ -11,7 +11,7 @@ You need a browser, a text editor, and a local HTTP server. Your page loads the 
 
 This minimal page uses Core styles, tokens, utilities, and a class-based component.
 
-Create an empty folder and save the following file as `index.html`. The CDN serves the framework from the `@simai-studio/ui` npm package. All three URLs pin package version `5.20261128.1600`, which corresponds to release `ui-da57c86bfa12`. To use another release, change the version in all three URLs. See [Pin a release](/en/guide/connection/versions/).
+Create an empty folder and save the following file as `index.html`. The CDN serves the framework from the `@simai-studio/ui` npm package. All three URLs pin package version `5.20261203.445`, which corresponds to release `ui-22467e65a6a9`. To use another release, change the version in all three URLs. See [Pin a release](/en/guide/connection/versions/).
 
 ```html
 <!doctype html>
@@ -21,7 +21,7 @@ Create an empty folder and save the following file as `index.html`. The CDN serv
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My first SIMAI Framework page</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +37,8 @@ Create an empty folder and save the following file as `index.html`. The CDN serv
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

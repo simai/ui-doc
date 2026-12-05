@@ -5,7 +5,7 @@ description: "Change switches, choices, and sliders in a compact settings panel 
 
 # Settings
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
 
 Use a dedicated settings panel for choices people change in place, such as a reader’s theme and text size, table density, or chat sounds. The settings are data entries that hold their own values. The page applies the result, such as a dark theme or compact table. For one or two settings mixed with commands, use value rows in a [Context menu](/en/smart/navigation/context-menu/).
 
@@ -247,7 +247,7 @@ Change a setting and select Redraw. A new element with the same declared default
 | `pin-label` | string | — | — | Tooltip and accessible name prefix for an unpinned row’s pin button, such as “Pin: Due date.” Defaults to localized “Pin.” |
 | `unpin-label` | string | — | — | Action on a pinned row. Defaults to localized “Unpin.” |
 | `move-label` | string | — | — | Instructions for a sortable list. Defaults to localized “Use Alt with Up and Down to reorder.” |
-| `items` | array | `[]` | — | Each setting has its own value. Switches have boolean values, choices have an option ID and options with id, text, and optional icon, ranges take min, max, step, and unit, and colors take a shade name or #rrggbb. Colors default to ten shades, accept optional options and custom: false, and can open sf-input-color in its custom view. Headings take text, separators divide rows, and groups take text and items. Settings support icon, caption, and disabled. Options can be disabled. The old tile flag is ignored. Supply a property or server-rendered JSON. In panel mode, fields lists take options with id, text, checked, pinned, and disabled. Sortable enables a handle and Alt+arrows. Pinnable keeps pinned fields first. The value is ordered `[{id, checked, pinned}]`. Choices can also be sortable and pinnable for saved filter templates. Fill marks the selection, with a leading handle and trailing pin. The value stays the chosen ID. Arrange and arranged report order as `[{id, pinned}]`. Set sortable: false or pinnable: false for fixed options that reserve handle or pin space and keep their position. Items, group children, field options, and choices can use devices: ["phone"] or ["desktop"] with SF.device to hide them in other layouts while retaining their values. With phoneSwitch: true, each field also has an On phone switch, yielding `[{id, checked, pinned, phone}]`. An option with phoneSwitch: false reserves its space without the switch. |
+| `items` | array | `[]` | — | Each setting has its own value. Switches have boolean values, choices have an option ID and options with `id`, `text`, optional `icon`, and optional `swatch`. A swatch is a CSS color or a `{light, dark}` pair. A valid swatch appears as a circle before the option label in every presentation and takes precedence over its icon. Invalid colors produce no swatch. For other setting types, ranges take min, max, step, and unit, and colors take a shade name or #rrggbb. Colors default to ten shades, accept optional options and custom: false, and can open sf-input-color in its custom view. Headings take text, separators divide rows, and groups take text and items. Settings support icon, caption, and disabled. Options can be disabled. The old tile flag is ignored. Supply a property or server-rendered JSON. In panel mode, fields lists take options with id, text, checked, pinned, and disabled. Sortable enables a handle and Alt+arrows. Pinnable keeps pinned fields first. The value is ordered `[{id, checked, pinned}]`. Choices can also be sortable and pinnable for saved filter templates. Fill marks the selection, with a leading handle and trailing pin. The value stays the chosen ID. Arrange and arranged report order as `[{id, pinned}]`. Set sortable: false or pinnable: false for fixed options that reserve handle or pin space and keep their position. Items, group children, field options, and choices can use devices: ["phone"] or ["desktop"] with SF.device to hide them in other layouts while retaining their values. With phoneSwitch: true, each field also has an On phone switch, yielding `[{id, checked, pinned, phone}]`. An option with phoneSwitch: false reserves its space without the switch. |
 
 #### Shared by all components
 
@@ -290,13 +290,13 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-settings>`, contract `smart.settings` version `1.12.1` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-settings>`, contract `smart.settings` version `1.13.4` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a block skeleton (`data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Named menu with one Tab stop. Arrows, Home, and End move between rows. Enter or Space toggles, selects, or opens a nested list. Right enters and Left or Esc returns. Left and Right adjust sliders. At the top, Esc closes the panel and restores focus to the trigger. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/settings` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-settings` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
 
 ## See also
 

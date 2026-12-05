@@ -5,7 +5,7 @@ description: "Edit headings and paragraphs directly on the page and receive the 
 
 # Inline editor
 
-:badge[sf-editor-inline]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor-inline]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
 
 The inline editor lets users edit heading and paragraph text (`content.heading` and `content.paragraph`) directly on the page. It supports the features in the content model: bold, italics, code, links, and inline components (`badge`, `kbd`, `icon`, and `button`). The model has no lists. Changes come back as a content model rather than HTML.
 
@@ -128,13 +128,13 @@ Events bubble from the element. Event names use verbs from the [shared vocabular
 
 | | |
 |:---|:---|
-| Tag | `<sf-editor-inline>`, contract `smart.editor-inline` version `1.13.1` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-editor-inline>`, contract `smart.editor-inline` version `1.13.2` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Works in Studio and may change in future releases. Product use has yet to be verified. |
 | Before code loads | The server sets `data-sf-skeleton="block"` to show a block skeleton while the code loads. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | The component supplies its own accessible name and has no intrinsic screen reader role. Keyboard controls: `Ctrl/Cmd+B`, `Ctrl/Cmd+I`, `Ctrl/Cmd+E`, `Ctrl/Cmd+K`, `Ctrl/Cmd+Z`, `Ctrl/Cmd+Shift+Z`, `Ctrl/Cmd+Y`, `Enter`, `Shift+Enter`, and `Esc`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/editor-inline` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-editor-inline` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-inline` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-inline` |
 
 ## See also
 

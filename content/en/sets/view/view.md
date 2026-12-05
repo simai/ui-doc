@@ -5,7 +5,7 @@ description: "The view set’s sf-view connects application records to a data po
 
 # Data view
 
-`<sf-view>` connects a list to an application. When the user searches, filters, sorts, pages, or selects an action, the component sends an intent such as `query.change`. The application owns records, handles network requests, and returns the data. The view passes the response to the table, board, cards, or calendar and the pagination row.
+The data view connects a list of records to an application. When the user searches, filters, sorts, pages, or chooses an action, the view reports the request. The application handles storage and network requests and returns the records. The view passes them to the table, board, cards, or calendar and its pagination controls. Use the data view as a wrapper for any of these displays.
 
 **Part of the `view` set.** [SIMAI View](/en/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) distributes this component separately from the SIMAI Framework release under the [Pro license](/en/sets/licence/). This page demonstrates a table. See [Board](/en/sets/view/board/), [Cards](/en/sets/view/cards/), and [Calendar](/en/sets/view/calendar/) for other modes and [Data views](/en/sets/view/#set-release) for the component versions.
 

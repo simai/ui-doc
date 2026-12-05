@@ -39,7 +39,7 @@ To roll back, restore the previous Framework release and its matching product pa
 
 The `scripts/sf-upgrade.mjs` script reads the change log and scans project source files for deprecated names. It supports HTML, PHP, Blade, Twig, Vue, JavaScript, TypeScript, CSS, SCSS, Markdown, and JSON. The public [`simai/ui-source` repository](https://github.com/simai/ui-source) contains the script and the change log. The release record identifies the `ui-source` commit used to build the `ui` distribution in `build_inputs.source.commit` (see [Release and release record](/en/guide/connection/delivery/#release-and-release-record)).
 
-Use the tool and change log from the **target release**. In `ui-source`, run `git checkout <build_inputs.source.commit>`. A newer change log may refer to a canonical name introduced after your target release. Running `--apply` with that log could write a name your chosen release does not recognize. For release `ui-da57c86bfa12`, use commit `a3c7589a8d328ec67a2e7293aa83067c07e32c4a`.
+Use the tool and change log from the **target release**. In `ui-source`, run `git checkout <build_inputs.source.commit>`. A newer change log may refer to a canonical name introduced after your target release. Running `--apply` with that log could write a name your chosen release does not recognize. For release `ui-22467e65a6a9`, use commit `4b03a636dfc51e23d0976e230eca0d18730b031c`.
 
 The tool requires only Node.js and has no dependencies to install.
 
@@ -167,7 +167,7 @@ For behavior changes (`kind` is `behaviour`) and JavaScript property renames (`k
 
 ## New tag names
 
-Starting with release `ui-da57c86bfa12` (`@simai-studio/ui` 5.20261128.1600), some smart component tags put the family first. For example, `sf-datepicker` becomes `sf-input-date`. The previous tag works until 2027-01-01 because Loader registers it as an alias for the new tag. Call `SF.tags.list()` to see the available names (see [JS API](/en/guide/connection/js-api/)). Examples in this documentation still use the previous tags. Each page lists the new tag in its reference section.
+Starting with release `ui-22467e65a6a9` (`@simai-studio/ui` 5.20261203.445), some smart component tags put the family first. For example, `sf-datepicker` becomes `sf-input-date`. The previous tag works until 2027-01-01 because Loader registers it as an alias for the new tag. Call `SF.tags.list()` to see the available names (see [JS API](/en/guide/connection/js-api/)). Examples in this documentation still use the previous tags. Each page lists the new tag in its reference section.
 
 | Previous tag | New tag |
 |:---|:---|

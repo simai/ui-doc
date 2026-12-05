@@ -5,7 +5,7 @@ description: "Select a value or two bounds by dragging a thumb along a scale wit
 
 # Range slider
 
-:badge[sf-slider-range]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider-range]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
 
 Use a range slider with one or two thumbs to adjust an approximate price, volume, or distance. For precise entry, add a [text field](/en/smart/forms/inputs/) beside it.
 
@@ -226,13 +226,13 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 
 |  |  |
 | :--- | :--- |
-| Tag | `<sf-slider-range>`, contract `smart.slider-range` version `1.8.0` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-slider-range>`, contract `smart.slider-range` version `1.8.1` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | A block skeleton reserves the component’s space while its code loads. The server writes `data-sf-skeleton="block"`. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a slider. Supply a label or `aria-label`. Keyboard support: `Tab`, `←`, `→`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, and `End`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/slider-range` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-slider-range` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/slider-range` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-slider-range` |
 
 ## See also
 

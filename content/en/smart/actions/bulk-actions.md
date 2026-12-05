@@ -5,7 +5,7 @@ description: "Display a selection count, actions, a Select all option, confirmat
 
 # Bulk actions
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
 
 The bulk action bar appears when a list has selected items. It shows “N selected,” up to three action buttons, an overflow menu (⋯) for the remaining actions, and a cross to clear the selection. Use the same bar for tables, cards, galleries, trees, and plain lists. The list owns the selection and executes actions. The bar displays the selection, asks for confirmation before destructive actions, and reports the outcome.
 
@@ -143,9 +143,9 @@ Public variables: `--sf-bulk-actions-background`, `--sf-bulk-actions-border-colo
 | `count` | integer | `0` | 0 or greater | Number of selected records. Setting 0 hides the bar but keeps its live region so it can announce “Selection cleared.” The application owns the selection and updates this value whenever it changes. |
 | `page-count` | integer | `0` | 0 or greater | Number of records visible on the current page. When `count` matches this number and `total` is larger, the bar offers “Select all N.” The default of 0 means unknown and hides the option. |
 | `total` | number | — | 0 or greater | Total matching records. An omitted value or 0 means unknown, for example in a cursor-based list, and hides “Select all N.” |
-| `all-selected` | boolean | false | — | Selects all matching records. The count becomes “All 240 selected,” the option becomes “This page only (12),” and the action’s `scope` is `all`. The bar sets the flag on “Select all N” and clears it on “This page only,” when the selection clears, or when `count` no longer equals `page-count`. |
+| `all-selected` | boolean | false | — | All matching records are selected. The counter reads “All 240 selected,” the option changes to “This page only (12),” and the action uses `scope: all`. In the `row` layout, “Clear selection” clears all selected records. The bar sets this state when the user chooses “Select all N” and clears it on “This page only,” when the selection is cleared, or when `count` no longer equals `page-count`. |
 | `count-text` | string | empty | — | Custom count text, for example “3 selected · 48 including descendants” for a tree. Leave empty for the built-in wording. |
-| `place` | string | `dock` | `dock`, `top`, `float`, `inline` | Bar placement: `dock` spans the bottom edge of the list and sticks to the bottom as it scrolls. `top` replaces the toolbar on the main container. `float` sits at the bottom center of the window. `inline` is a regular row in the flow. Place the element after the list for `dock` or `inline`, and before it for `top`. |
+| `place` | string | `dock` | `dock`, `top`, `float`, `inline`, `row` | `dock` spans the bottom edge of the list and sticks to the bottom as it scrolls. `top` replaces the toolbar on the main container. `float` sits at the bottom center of the window. `inline` is a regular row in the flow. `row` is a separate row below the views row, with the same height and its own background. The close button comes first and actions follow the counter. The selection option always stays visible. The row sticks below the fixed application header as the list scrolls, and the result appears in a notification. Place the element after the list for `dock` or `inline`, before it for `top`, and below the views row in the list header or immediately before the list for `row`. |
 | `size` | string | `1` | `1/2`, `1`, `2` | Size step for the buttons and count. The bar height equals the control height at that step plus `space-1/4` above and below: 42 px at `1/2`, 50 px at `1`. Defaults to the nearest sized ancestor (usually the list), or `1` if none exists. |
 | `label` | string | — | — | Region name. Defaults to “Actions for selected items.” |
 | `actions` | list | `[]` | — | Actions for the selected records. Up to three outlined, labeled buttons fit across the bar (one icon button on phones). Additional actions appear in the shared page menu (`SF.menu.open`). Destructive actions always appear last in the menu. |
@@ -184,13 +184,13 @@ Events fire on the element and bubble. Event names use verbs from the [shared vo
 
 | | |
 |:---|:---|
-| Tag | `<sf-bulk-actions>`, contract `smart.bulk-actions` version `1.3.2` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-bulk-actions>`, contract `smart.bulk-actions` version `1.4.1` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. The component may change in future releases. Its behavior is documented and tested in its own scenario. Product integration has yet to be verified. |
 | Before the code loads | No placeholder. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a page region. Provide a label or `aria-label`. Tab reaches the select-all option, each action, the overflow button, and the cross. Enter or Space activates a button. Escape clears the selection when focus is in the list or bar and outside a menu, dialog, or input. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/bulk-actions` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-bulk-actions` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## See also
 

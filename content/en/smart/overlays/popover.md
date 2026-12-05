@@ -5,7 +5,7 @@ description: "Open a small panel beside a button for filters, settings, or a lis
 
 # Popover
 
-:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
 
 A popover opens next to a button and can contain a filter, field settings, or a list of items to add. Press `Escape` or click outside to close it and return focus to the button. Use a [context menu](/en/smart/navigation/context-menu/) for actions on an object, a [dropdown](/en/smart/navigation/dropdown/) for choosing a form value, and a [modal dialog](/en/smart/overlays/modal/) for a task that requires the user’s full attention.
 
@@ -144,12 +144,12 @@ Events fire on the element and bubble. Event names use verbs from the [shared vo
 
 | | |
 |:---|:---|
-| Tag | `<sf-popover>`, contract `smart.popover` version `1.11.0` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-popover>`, contract `smart.popover` version `1.12.0` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product validation is pending, and the component may change in future releases. |
 | Before the code loads | No placeholder. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/popover` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-popover` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/popover` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-popover` |
 
 ## See also
 

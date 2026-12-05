@@ -18,7 +18,7 @@ Custom blocks use existing SIMAI Framework formats:
 
 The [`kits/block/` directory](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block) in the SIMAI Framework repository contains a starting template, a generator, and a checker to run against your block. The link points to the source for release `ui-1ed6b6c9a040`, used to build this documentation. These tools live outside the SIMAI Framework source directory (`src/`). They are excluded from distribution builds and do not change module versions.
 
-Two examples use only the kit: `sample.quote` (a quotation with an author) and `sample.cards` (a data-backed block with catalog placement, variants, layout parameters, a named slot, and a host binding). The examples live in `src/core/kits/block/`. The `@simai-studio/ui` package ships them in full under `distr/core/kits/block/sample-quote/` and `distr/core/kits/block/sample-cards/`. The host can load them from a CDN, for example `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/kits/block/sample-quote/type.json`.
+Two examples use only the kit: `sample.quote` (a quotation with an author) and `sample.cards` (a data-backed block with catalog placement, variants, layout parameters, a named slot, and a host binding). The examples live in `src/core/kits/block/`. The `@simai-studio/ui` package ships them in full under `distr/core/kits/block/sample-quote/` and `distr/core/kits/block/sample-cards/`. The host can load them from a CDN, for example `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
 
 ## Quick start
 

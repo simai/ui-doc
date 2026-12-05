@@ -5,7 +5,7 @@ description: "Render short tooltip text, supporting text, and an arrow for compo
 
 # Tooltip
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
 
 A tooltip shows brief text beside an element, such as a slider thumb’s value, an explanation of a number, or a keyboard shortcut. Its owner, for example a [range slider](/en/smart/forms/range-slider/), detects hover, positions the surface, and shows it.
 
@@ -98,13 +98,13 @@ The component has no events of its own. For inherited events, see [Base interfac
 
 | | |
 |:---|:---|
-| Tag | `<sf-tooltip>`, contract `smart.tooltip` version `1.5.5` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-tooltip>`, contract `smart.tooltip` version `1.5.6` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Released and used in products. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a tooltip with a name supplied by the component. Keyboard: `Esc` closes an open tooltip and leaves focus in place. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tooltip` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tooltip` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
 
 ## See also
 

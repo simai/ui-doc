@@ -7,7 +7,7 @@ description: "Display the rendered email in a frame with scripting disabled, cho
 
 :badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
 
-The canvas previews the email as recipients will see it. It shows the rendered email in a frame with scripting disabled, a width selector above it, and notices for an outdated preview or a large email. An `sf-editor-overlay` provides block outlines, a toolbar, and a keyboard-accessible tree. `<sf-mail-canvas>` has no dependency on the email model or renderer. The application supplies the rendered HTML and its metadata, and the component reports the user’s actions.
+The canvas previews the email as recipients will see it. It displays the rendered email in a frame with scripting disabled, a width selector above the frame, and notices for an outdated preview or a large email. An `sf-editor-overlay` provides block outlines, a toolbar, and a keyboard-accessible tree. The application supplies the rendered HTML and its metadata, and the canvas reports user actions. Place it at the center of the email editor.
 
 **Part of the `mail` set.** This component ships separately from the SIMAI Framework release in [SIMAI Mail](/en/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) under the [Pro license](/en/sets/licence/). See the [Mail set release](/en/sets/mail/#set-release) for component versions.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Buttons
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.23.0]{variant=outline scheme=on-surface size=1/2}
 
 A button runs an action on the current page, such as saving changes, submitting a form, or confirming a selection. For navigation, use a link. For actions without a visible label, use an [icon button](/en/components/actions/icon-buttons/).
 

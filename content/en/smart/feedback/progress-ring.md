@@ -5,7 +5,7 @@ description: "Show progress as a control-sized ring in a panel or row, or around
 
 # Progress ring
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
 
 A progress ring displays a value from 0 to 100 in the footprint of a control in a toolbar or sidebar, or around an avatar. For a long-running task in the page body, use a [progress bar](/en/smart/feedback/progress-bar/). For work with no known fraction complete, use a [spinner](/en/smart/feedback/spinner/).
 
@@ -172,13 +172,13 @@ The component has no events of its own. For inherited events, see [Base interfac
 
 | | |
 |:---|:---|
-| Tag | `<sf-progress-ring>`, contract `smart.progress-ring` version `1.8.0` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-progress-ring>`, contract `smart.progress-ring` version `1.8.1` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a meter. Supply a label or `aria-label`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-ring` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-ring` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-ring` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-ring` |
 
 ## See also
 

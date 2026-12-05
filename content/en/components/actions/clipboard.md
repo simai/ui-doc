@@ -6,7 +6,7 @@ profile: reference
 
 # Copy to clipboard
 
-:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
 
 Any button can copy a supplied value or another element’s text, such as a command, key, or order code. Place it next to the text and keep the text visible so readers can also select it manually. For a ready-made button with a label and tooltip, see [Copy button](/en/smart/actions/copy-button/). The attributes below add copying to your own button.
 

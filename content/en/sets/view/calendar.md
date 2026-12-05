@@ -7,7 +7,7 @@ description: "The view set’s sf-view-calendar displays records by date in mont
 
 :badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-calendar>` displays records on the dates they specify. Choose a six-week month grid, an hourly week or day, or a list grouped by day. Move a record to another day or time, or resize it by its edge using a mouse, touch, or the keyboard. The calendar immediately shows the new position. The application saves the change or rejects it with a reason.
+The calendar displays records by date in a six-week month grid, an hourly week or day view, or a list grouped by day. Use a mouse, touch, or the keyboard to move a record or resize it by its edge. The calendar immediately displays the new position. The application saves the change or explains why it rejected it. Use the calendar when the date is the main way to organize records.
 
 **Preview component in the `view` set.** Included in [SIMAI View](/en/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) under the [Pro license](/en/sets/licence/). See [Data views](/en/sets/view/#set-release) for the component version in the set release.
 
@@ -64,7 +64,7 @@ The grid has one Tab stop. Use arrow keys to move by day or week, Home and End f
 
 ## API reference
 
-This reference comes from the `view` package component manifest in release `view-576ff3348e33`, built on Framework release `ui-da57c86bfa12`. It updates with the release. To correct a description, update the manifest.
+This reference comes from the `view` package component manifest in release `view-b3726e054f88`, built on Framework release `ui-22467e65a6a9`. It updates with the release. To correct a description, update the manifest.
 
 Each attribute has a corresponding camelCase element property, for example `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 
@@ -135,5 +135,5 @@ All events fire on the element and bubble. See [Names and common terms](/en/guid
 
 ### Source
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`

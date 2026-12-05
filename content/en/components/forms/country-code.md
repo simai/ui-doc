@@ -6,7 +6,7 @@ profile: reference
 
 # Country calling code
 
-:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
 
 The country calling code field accepts a phone number with its international calling code. A flag identifies the country, a list lets the user change it, and an optional mask formats the number for that country. If your form accepts numbers from only one known country, a masked [text field](/en/components/forms/inputs/) is sufficient.
 

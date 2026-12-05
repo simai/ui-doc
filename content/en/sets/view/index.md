@@ -38,7 +38,7 @@ The live examples in this section use the release listed under Set release, whic
 
 Release details come from the `@simai-studio/sets` release catalog and set manifest.
 
-- Version: **1.20.1**, release `view-576ff3348e33`, November 28, 2026. Built on SIMAI Framework `ui-4f5678e8c0ed` (core `>=1.69.0`).
-- Components: `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2 (preview), `sf-view-board` 1.5.2 (preview), `sf-view-cards` 1.5.4 (preview), `sf-view-calendar` 1.3.3 (preview)
+- Version: **1.21.0**, release `view-b3726e054f88`, November 30, 2026. Built on SIMAI Framework `ui-23a7f858ed53` (core `>=1.69.0`).
+- Components: `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2 (preview), `sf-view-board` 1.5.2 (preview), `sf-view-cards` 1.5.4 (preview), `sf-view-calendar` 1.3.3 (preview)
 - npm package: `@simai-studio/view`. Declare `data-sf-sets="view"` on the page.
 - License: Pro. Free for small businesses and noncommercial use. Other users need a commercial SIMAI license.

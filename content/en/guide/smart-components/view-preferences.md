@@ -20,7 +20,7 @@ The component owns the value, a plain JSON object. It reads only the fields it r
 
 ## Value fields
 
-These fields come from `persistence.view_preference` in the manifests for release `ui-da57c86bfa12` and its packages. This reference is updated with the manifests.
+These fields come from `persistence.view_preference` in the manifests for release `ui-22467e65a6a9` and its packages. This reference is updated with the manifests.
 
 ### `<sf-resizer>`
 

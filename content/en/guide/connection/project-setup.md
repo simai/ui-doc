@@ -72,14 +72,14 @@ The following details affect where assets load from and how Loader caches them.
 
 **Core loads its own parts from the same location as `core.js`.** The small entry script loads rules, Loader, and the shared smart component base from its own directory. The minified entry loads minified parts, and the readable entry loads readable parts. Loader uses `sfPath` for utility and component modules. Point both URLs to the same `distr/` directory to avoid mixing two framework releases on one page.
 
-**For self-hosted files, use the release ID for both cache labels.** Loader accepts nonempty strings for `cacheVersion` and `pluginListVersion` and compares them directly with values in `localStorage`. Set both to the release ID, for example `ui-da57c86bfa12`. Change both when upgrading. Loader then clears its saved module lists and adds a new `sf_v` parameter to module URLs. See [Caching and URL versions](/en/guide/connection/loader/#caching-and-url-versions).
+**For self-hosted files, use the release ID for both cache labels.** Loader accepts nonempty strings for `cacheVersion` and `pluginListVersion` and compares them directly with values in `localStorage`. Set both to the release ID, for example `ui-22467e65a6a9`. Change both when upgrading. Loader then clears its saved module lists and adds a new `sf_v` parameter to module URLs. See [Caching and URL versions](/en/guide/connection/loader/#caching-and-url-versions).
 
 ```html
 <script>
   window.sfPath = '/assets/simai-framework/ui/distr/';
   window.SF_BOOT_CONFIG = {
-    cacheVersion: 'ui-da57c86bfa12',
-    pluginListVersion: 'ui-da57c86bfa12',
+    cacheVersion: 'ui-22467e65a6a9',
+    pluginListVersion: 'ui-22467e65a6a9',
   };
 </script>
 ```
@@ -109,11 +109,11 @@ Get the files from `simai/ui` at the full release commit. Before extracting the 
 
 ```bash
 git clone https://github.com/simai/ui.git simai-ui
-git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | shasum -a 256
-# matches runtime_sources.core.archive_sha256 in simai-ui/contracts/releases/ui-da57c86bfa12.lock.json
+git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
+# matches runtime_sources.core.archive_sha256 in simai-ui/contracts/releases/ui-22467e65a6a9.lock.json
 # and runtime.ui.sha256 in this site's /ai/framework-lock.json
 mkdir -p public/assets/simai-framework/ui
-git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | tar -x -C public/assets/simai-framework/ui
+git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | tar -x -C public/assets/simai-framework/ui
 ```
 
 The resulting directory is `public/assets/simai-framework/ui/distr/`.
@@ -121,12 +121,12 @@ The resulting directory is `public/assets/simai-framework/ui/distr/`.
 For CDN hosting, use the same version of `@simai-studio/ui` in all three URLs:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
 ```
 
-Version `5.20261128.1600` corresponds to release `ui-da57c86bfa12`. See [npm package](/en/guide/connection/delivery/#npm-package) for the rule that maps release commits to versions. The same package is available on unpkg at URLs such as `https://unpkg.com/@simai-studio/ui@5.20261128.1600/distr/`. The [quick start](/en/guide/introduction/quick-start/#build-a-page-with-core) includes a complete page.
+Version `5.20261203.445` corresponds to release `ui-22467e65a6a9`. See [npm package](/en/guide/connection/delivery/#npm-package) for the rule that maps release commits to versions. The same package is available on unpkg at URLs such as `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/`. The [quick start](/en/guide/introduction/quick-start/#build-a-page-with-core) includes a complete page.
 
 The npm package contains only minified utility, component, and smart component modules and omits `.gz` copies. You can load either version of Core from a CDN. Debug mode (`?sf-debug`, `data-sf-debug`, or `minified: false`) also works from the package URL. Loader falls back to the minified module if the readable version is unavailable. Use a self-hosted copy of the full distribution for [readable modules](/en/guide/connection/loader/#minified-files). Product packages ship with the product and are declared as [component packages](/en/guide/connection/loader/#component-packages).
 

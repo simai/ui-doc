@@ -5,7 +5,7 @@ description: "Choose a date, date and time, time of day, or date range in a popo
 
 # Date picker
 
-:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
 
 The date picker supports a single date, date range, date and time, or time only, with month and year navigation. Use it when users can find a date on a calendar more easily than typing it. If typing is the primary use case, a [text field](/en/smart/forms/inputs/) may suffice.
 
@@ -348,13 +348,13 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 
 |  |  |
 | :--- | :--- |
-| Tag | `<sf-input-date>`, contract `smart.input-date` version `1.18.1` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-input-date>`, contract `smart.input-date` version `1.18.2` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Used in products. Future releases may change its behavior. |
 | Before code loads | A block skeleton reserves the component’s space while its code loads. The server writes `data-sf-skeleton="block"`. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a dialog. Supply a label or `aria-label`. Keyboard support: `Tab`, `Shift+Tab`, `Enter`, `Space`, `Esc`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `PageUp`, and `PageDown`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-date` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-date` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-date` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-date` |
 
 ## See also
 

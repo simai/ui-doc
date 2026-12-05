@@ -78,12 +78,12 @@ A product package has the following structure:
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "a3c7589a8d328ec67a2e7293aa83067c07e32c4a"
+      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
     }
   }
   ```
 
-  Use the exact `schema` string shown above. Set `source.repository` to `simai/ui-source` and `source.revision` to the full source commit used to build your framework release. Find it in `build_inputs.source.commit` in the [release record](/en/guide/connection/delivery/#release-and-release-record). This example uses the source revision for `ui-da57c86bfa12`. If you include the optional `package` field, it must match the package name in the build. The builder reads no other fields.
+  Use the exact `schema` string shown above. Set `source.repository` to `simai/ui-source` and `source.revision` to the full source commit used to build your framework release. Find it in `build_inputs.source.commit` in the [release record](/en/guide/connection/delivery/#release-and-release-record). This example uses the source revision for `ui-22467e65a6a9`. If you include the optional `package` field, it must match the package name in the build. The builder reads no other fields.
 - **Component rule.** Define exactly one rule named `cl-<folder>` in `src/smart/<folder>/rule.js`. Use plain data and omit regular expressions, functions, and the `package` field:
 
   ```js
@@ -329,7 +329,7 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 Without `gh`, download the same files from `https://github.com/simai/ui-pro/releases/download/<release>/<file>`. Verify the checksum before extracting the archive. It contains a `smart/` directory. Declare its URL as `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<package-commit>/smart'}`. If the checksum differs, stop before extracting the archive.
 
-You can reproduce the build with `sf-build package` under the same conditions. The archive should match the published file byte for byte and have the same SHA-256 checksum. You need pinned revisions of three public repositories: `simai/ui-builder` (see its [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) for setup and usage), `simai/ui-source` at the revision in the package's `components/framework.lock.json` (`a3c7589a8d328ec67a2e7293aa83067c07e32c4a` for this release), and `simai/ui-pro` for the package source. The example reproduces release `ui-da57c86bfa12`. Replace `<ui-builder>`, `<ui-source>`, and `<ui>` with checkout paths. The `<ui>` checkout uses the current `main` branch.
+You can reproduce the build with `sf-build package` under the same conditions. The archive should match the published file byte for byte and have the same SHA-256 checksum. You need pinned revisions of three public repositories: `simai/ui-builder` (see its [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) for setup and usage), `simai/ui-source` at the revision in the package's `components/framework.lock.json` (`4b03a636dfc51e23d0976e230eca0d18730b031c` for this release), and `simai/ui-pro` for the package source. The example reproduces release `ui-22467e65a6a9`. Replace `<ui-builder>`, `<ui-source>`, and `<ui>` with checkout paths. The `<ui>` checkout uses the current `main` branch.
 
 1. **Build.** Use the `components` directory in `simai/ui-pro`. The receipt's `package_source.revision` identifies the last commit that changed that directory for this build. See [Release and release record](/en/guide/connection/delivery/#release-and-release-record).
 
@@ -345,7 +345,7 @@ You can reproduce the build with `sf-build package` under the same conditions. T
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **Verify the receipt.** The command should return exit code `0` and `status: "PASS"`. In `build/pro/package-receipt.json`, check that `framework.release` is `ui-da57c86bfa12`, `package_source.revision` matches the commit from step 1, and `package_reference.status` is `agrees`.
+2. **Verify the receipt.** The command should return exit code `0` and `status: "PASS"`. In `build/pro/package-receipt.json`, check that `framework.release` is `ui-22467e65a6a9`, `package_source.revision` matches the commit from step 1, and `package_reference.status` is `agrees`.
 3. **Load the package.** Place `build/pro/smart` under a public path containing the package commit, such as `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`. Declare the path before loading `core.js`:
 
    ```js

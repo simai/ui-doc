@@ -6,7 +6,7 @@ profile: reference
 
 # Card
 
-:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
 
 A card groups content such as a heading, paragraph, list, and action on a separate surface with a thin border and rounded corners. Use it to distinguish a group from the surrounding page, for example a catalog product, pricing plan, or feed item. The component has no JavaScript of its own.
 

@@ -5,7 +5,7 @@ description: "Present a proposed change with its previous and proposed values, a
 
 # Change confirmation
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.10.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
 
 A change confirmation presents a proposed change for approval. It shows the previous and proposed values, a filled Confirm button, a low-emphasis Decline button, and a response deadline. After the user responds, only the outcome remains. Use it for an assistant’s suggestion, a colleague’s edit, or an import awaiting approval. Clicking a button emits an event. The application applies the change.
 
@@ -90,13 +90,14 @@ card.addEventListener('sf-confirm-change-answer', async (event) => {
 |:---|:---|:---|:---|:---|
 | `heading` | string | empty | — | Name of the change. Without it, the card is named “What will change.” |
 | `heading-level` | string | `3` | `2`, `3`, `4`, `5`, `6` | Heading level appropriate to the card’s position on the page. |
-| `state` | string | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | `open` offers the responses. `pending` indicates a response in transit and is set on activation. `accepted`, `declined`, and `expired` show only the outcome. If the user declines here, the surface collapses (`hidden`). Focus, with a visible ring, returns to the control that asked the question, a nearby focusable target, or the next element on the page. A `declined` state set by the application without a local response remains visible. |
+| `state` | string | `open` | `open`, `pending`, `waiting`, `accepted`, `declined`, `expired` | `open` offers the responses. `pending` indicates a response in transit and is set on activation. `waiting` means the submitted response awaits confirmation by another person. The response buttons are hidden and `waiting-text` appears below the clock icon. The application sets `waiting` and moves it to `accepted`, `declined`, or `expired`. The last three states show only the outcome. If the user declines here, the surface collapses (`hidden`). Focus, with a visible ring, returns to the control that asked the question, a nearby focusable target, or the next element on the page. A `declined` state set by the application without a local response remains visible. |
 | `expires-at` | string | empty | — | ISO 8601 deadline. Until the deadline, the status line uses sf-time to show when the user can respond, for example “Confirm by 11:30 PM” or “Confirm by tomorrow, 10:00 AM.” A tooltip gives the exact time and time zone. Once the deadline passes, an open card becomes expired and emits `sf-confirm-change-expired` once. |
 | `change-id` | string | empty | — | Application identifier for the change, returned in every event. |
 | `disabled` | boolean | false | — | Keeps the primary response visible but blocks activation while another submission is in progress. Decline, Escape, and closing the dialog remain available. |
 | `status` | string | empty | empty, `danger` | Effect of accepting (C25, as in sf-confirm). For deletion or another irreversible action, `danger` displays a filled danger button. Otherwise the accept button uses the filled `primary` style (C183 (6)). Decline remains a low-emphasis action in both cases. |
 | `accept-text` | string | — | — | Accept button label. When empty, defaults to “Confirm” in the page language. |
 | `decline-text` | string | — | — | Decline button label. When empty, defaults to “Decline” in the page language. |
+| `waiting-text` | string | — | — | Status text while the change awaits confirmation by another person in the `waiting` state. When empty, defaults to “Awaiting approval” in the page language. |
 | `changes` | list of objects | `[]` | — | Values as JSON for use in markup. A property set in a script takes precedence. |
 
 #### Common to all components
@@ -131,10 +132,10 @@ Events fire on the element and bubble. Event names use verbs from the [shared vo
 
 | | |
 |:---|:---|
-| Tag | `<sf-confirm-change>`, contract `smart.confirm-change` version `1.10.7` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-confirm-change>`, contract `smart.confirm-change` version `1.11.0` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. The component may change in future releases and requires an application connected through a port. |
 | Before the code loads | No placeholder. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a page region. The component supplies its own name. Keyboard controls: `Tab`, `Enter`, and `Space`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm-change` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm-change` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |

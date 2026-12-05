@@ -13,7 +13,7 @@ Component sets (pro, view, chat, mail, editor, effects, and chart) expose their 
 
 ## API by layer
 
-This index follows `core/contracts/public-js-api.json` for release `ui-da57c86bfa12` and is updated with the release.
+This index follows `core/contracts/public-js-api.json` for release `ui-22467e65a6a9` and is updated with the release.
 
 ### Core
 

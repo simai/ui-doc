@@ -5,7 +5,7 @@ description: "Build a form from field descriptions, including labels, required f
 
 # Form
 
-:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.16.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
 
 Describe the fields and their values, and the form renders labels, required markers, help buttons, hints, errors, groups, layout, an error summary, and action buttons. It uses the shared SIMAI Framework field module used by record panels, tables, and filters. Use it for editing records, settings pages, block parameters, or site requests. For settings menu rows, see [Settings](/en/smart/navigation/settings/). To assemble a form from individual fields, see [Form fields](/en/guide/components/form-fields/).
 
@@ -203,13 +203,13 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 
 |  |  |
 | :--- | :--- |
-| Tag | `<sf-form>`, contract `smart.form` version `1.16.0` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-form>`, contract `smart.form` version `1.17.0` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | No initial placeholder. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Role `form`. Provide a label or `aria-label`. Tab visits fields in order, then Save and Cancel, or Edit in review. Enter in a single-line input submits. With two or more submission errors, focus moves to the summary. Tab visits its links and Enter on a link focuses that field. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/form` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-form` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/form` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-form` |
 
 ## See also
 

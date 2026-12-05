@@ -7,7 +7,7 @@ description: "Browse email blocks by group, filter by category, search by title 
 
 :badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
 
-The library groups the blocks available for an email by purpose. It includes category chips, search by title and description, and header and footer variants. Each row reports the user’s choice. The application decides where to insert the block and updates the email. `<sf-mail-library>` displays the choices.
+The library groups email blocks by purpose. It provides category chips, search by title and description, and header and footer variants. Each row reports the user’s choice. The application decides where to insert the block and updates the email. Place the library in the left column of the email editor.
 
 **Part of the `mail` set.** This component ships separately from the SIMAI Framework release in [SIMAI Mail](/en/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) under the [Pro license](/en/sets/licence/). See the [Mail set release](/en/sets/mail/#set-release) for component versions.
 

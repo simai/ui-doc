@@ -5,9 +5,11 @@ description: "Display a server-side collection in a table with search, filters, 
 
 # Table
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.41.1]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.40.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
 
-Use a data view to compare many records, such as products, orders, or users, in an administrative table. Search and filters sit above it, selection and actions appear in the rows, and pagination sits below. Users can customize columns. The application owns data, permissions, and action handling. The `<sf-view-table>` table displays supplied data and emits events for user intents. Its `<sf-view>` wrapper connects it to the application through a host port. Both belong to the `view` set.
+Use a data view to compare many records in an administrative table. Search and filters sit above the table, selection and actions appear in its rows, and pagination sits below. Users can customize columns. The application owns data and permissions and handles actions. The table displays the supplied data and reports user requests.
+
+The `<sf-view-table>` component renders the table. The `<sf-view>` wrapper connects it to the application through a host port. Both belong to the `view` set.
 
 **Part of the `view` set.** [SIMAI View](/en/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) distributes this component separately from the SIMAI Framework release under the [Pro license](/en/sets/licence/). See [Data views](/en/sets/view/#set-release) for component versions in the set release.
 
@@ -382,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## API reference
 
-This reference comes from the component manifests in package `view`, release `view-576ff3348e33`, built on Framework release `ui-da57c86bfa12`. It updates with the release. To correct a description, update the manifest.
+This reference comes from the component manifests in package `view`, release `view-b3726e054f88`, built on Framework release `ui-22467e65a6a9`. It updates with the release. To correct a description, update the manifest.
 
 Each attribute has a corresponding camelCase element property, for example `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 
@@ -392,7 +394,7 @@ Each attribute has a corresponding camelCase element property, for example `sear
 |:---|:---|
 | Tag | `<sf-view>` |
 | Purpose | Element-managed data view with a toolbar, content area, and pagination around a dedicated data port. |
-| Contract | `smart.view`, version `1.41.1` |
+| Contract | `smart.view`, version `1.42.0` |
 | Distribution | `view` package (`SF_BOOT_CONFIG.packages.view`) |
 | [Lifecycle](/en/guide/smart-components/quality/#component-readiness) | Experimental. The API may change between releases. |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | `host-required` |
@@ -518,8 +520,8 @@ All events fire on the element and bubble. See [Names and common terms](/en/guid
 
 #### Source
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view/rule.js#name=cl-view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view/rule.js#name=cl-view`
 
 ### `<sf-view-table>`
 
@@ -527,7 +529,7 @@ All events fire on the element and bubble. See [Names and common terms](/en/guid
 |:---|:---|
 | Tag | `<sf-view-table>` |
 | Purpose | Complete server-backed collection view with search, filters, table settings, row and bulk actions, and pagination. |
-| Contract | `smart.view-table`, version `1.40.1` |
+| Contract | `smart.view-table`, version `1.41.0` |
 | Distribution | `view` package (`SF_BOOT_CONFIG.packages.view`) |
 | [Lifecycle](/en/guide/smart-components/quality/#component-readiness) | Experimental. The API may change between releases. |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | `host-required` |
@@ -571,7 +573,7 @@ All events fire on the element and bubble. See [Names and common terms](/en/guid
 - `column-search-empty-text` — `string`. Message shown in place of the column settings list when no fields match.
 - `vertical-scroll` — `string`. Default: `self`. Values: `self`, `page`. Choose whether the table or the page scrolls vertically. Accepts one of two strings.
 - `filter-apply-text` — `string`. Filter dialog Apply label. With a draft, the label includes the number of conditions that would change. This legacy table setting belongs to the container (`sf-view`, `sf-pagination`, `sf-bulk-actions`). Supported until 2027-01-01. Standalone tables report its use once in `SF.deprecations`.
-- `layout` — `string`. Default: `auto`. Values: `auto`, `table`, `list`. Display a table, a compact list, or `auto` (default since 1.19.0), which switches from table to list below `list-below` px of container width. `table` always uses a table with horizontal scrolling and a fixed first column in narrow containers. With `layout-switch`, the user’s choice takes precedence.
+- `layout` — `string`. Default: `auto`. Values: `auto`, `table`, `list`. Display a table, a compact list, or `auto` (default), which switches from table to list below `list-below` px of container width. `table` always uses a table with horizontal scrolling and a fixed first column in narrow containers. With `layout-switch`, the user’s choice takes precedence.
 - `layout-switch` — `boolean`. Default: `false`. List/table switch (`sf-segmented` with two icons) in the toolbar before Create. The user’s choice persists in table settings (`preferences-key`, `table-settings-key`, or `remember-widths`, otherwise per page) and saved view settings. With the switch, `layout="table"` is interpreted as `auto`. Below `list-below`, the list is the only option and the switch disappears. This legacy setting belongs to the container (`sf-view`, `sf-pagination`, `sf-bulk-actions`). Supported until 2027-01-01. Standalone tables report its use once in `SF.deprecations`.
 - `list-below` — `number`. Default: `600`. Container width in pixels below which auto mode uses a compact list.
 - `list-fields` — `number`. Default: `3`. Number of fields below the title in a compact list record, selected by column priority.
@@ -704,8 +706,8 @@ The `sf-table/<preferences-key>` key shared by elements of this kind is `sf-tabl
 
 #### Source
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table/rule.js#name=cl-view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table/rule.js#name=cl-view-table`
 
 ## See also
 

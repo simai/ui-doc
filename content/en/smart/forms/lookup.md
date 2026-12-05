@@ -5,7 +5,7 @@ description: "Search for people or items by name using results supplied by the s
 
 # Lookup
 
-:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.2]{variant=outline scheme=on-surface size=1/2}
 
 A lookup lets users type a name, browse results with an avatar, name, and caption, and select one or more values. Each selected value appears as a removable chip. The site handles search, so the underlying list can be any length.
 
@@ -268,13 +268,13 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 
 |  |  |
 | :--- | :--- |
-| Tag | `<sf-input-lookup>`, contract `smart.input-lookup` version `1.19.0` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-input-lookup>`, contract `smart.input-lookup` version `1.19.2` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | A block skeleton reserves the component’s space while its code loads. The server writes `data-sf-skeleton="block"`. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a combobox. Supply a label or `aria-label`. Typing searches. `↓` opens the list and moves down, `↑` moves up, and `Home` and `End` move to the beginning and end of the open list. `Enter` selects a row and closes the list in single-selection mode. `Esc` closes the list, and a second `Esc` clears the query. `Backspace` in an empty search field removes the last chip. `Tab` moves through chip removal buttons and out of the field. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-lookup` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-lookup` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-lookup` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-lookup` |
 
 ## See also
 

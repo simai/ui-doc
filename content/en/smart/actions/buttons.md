@@ -5,7 +5,7 @@ description: "Trigger an action with a labeled button that supports icons and a 
 
 # Buttons
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
 
 A button runs an action such as saving, sending, or opening a dialog. Set its style, color, size, icons, and loading indicator with attributes. Use the smart component when a template or script creates the button and its state changes at runtime.
 
@@ -510,14 +510,14 @@ Events fire on the element and bubble. Event names use verbs from the [shared vo
 
 | | |
 |:---|:---|
-| Tag | `<sf-button>`, contract `smart.button` version `1.18.2` |
-| Distribution | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-button>`, contract `smart.button` version `1.18.3` |
+| Distribution | Framework release `ui-22467e65a6a9` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. The component may change in future releases. Its behavior is documented and tested in its own scenario. Product integration has yet to be verified. |
 | Before the code loads | No placeholder. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a button. Provide a label or `aria-label` where possible. Keyboard controls: `Tab`, `Enter`, `Space`, `↓`, `↑`, and `Esc`. |
 | [Layout document](/en/guide/layouts/building/smart-component/#declarative-contract) | `smart.button` node. Properties are the attributes listed above except `root-class`, `root-style`, `cycle`, and `menu`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button` |
-| Class rule | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
+| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
 
 ### Developer notes
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Tags
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
 
 A tag is a compact label for a category, selected value, filter, or status. Use a button for a selectable tag, and give a removable value a separate remove button. For a count or status in the corner of another element, use a [badge](/en/components/feedback/badges/).
 

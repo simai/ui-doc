@@ -231,7 +231,7 @@ The feed also dispatches each event under its previous name with the same `detai
 
 ### Previous names by component
 
-The tables below come from the manifests for release `ui-da57c86bfa12` and its packages and are updated with those manifests. The last column gives the cutoff date for the previous name, where specified. The status column describes compatibility and deprecation reporting. Use the first column in new markup.
+The tables below come from the manifests for release `ui-22467e65a6a9` and its packages and are updated with those manifests. The last column gives the cutoff date for the previous name, where specified. The status column describes compatibility and deprecation reporting. Use the first column in new markup.
 
 #### `<sf-accordion>`
 
@@ -440,6 +440,7 @@ The tables below come from the manifests for release `ui-da57c86bfa12` and its p
 | `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status` | `destructive` | Supported, logged in `SF.deprecations` | 2027-01-01 |
+| Adds `state="waiting"` and the `waiting-text` attribute | Existing states: `open`, `pending`, `accepted`, `declined`, `expired` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-confirm-change>`
 
@@ -447,6 +448,7 @@ The tables below come from the manifests for release `ui-da57c86bfa12` and its p
 |:---|:---|:---|:---|
 | `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| Adds `state="waiting"` and the `waiting-text` attribute | Existing states: `open`, `pending`, `accepted`, `declined`, `expired` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | event `sf-confirm-change-answer` | `sf-change-confirm-accept` | Supported as an alias | — |
 | event `sf-confirm-change-answer` | `sf-change-confirm-decline` | Supported as an alias | — |
 | event `sf-confirm-change-expired` | `sf-change-confirm-expire` | Supported as an alias | — |
@@ -792,6 +794,7 @@ The tables below come from the manifests for release `ui-da57c86bfa12` and its p
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
+| `first-level="rail"` | `appearance="rail"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | event `sf-menu-navigate` | `sf-menu:navigate` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-menu-toggle` | `sf-menu:toggle` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 

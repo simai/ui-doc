@@ -6,7 +6,7 @@ profile: reference
 
 # Syntax highlighting
 
-:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
 
 Syntax highlighting colors tokens in `pre code` blocks and adds a surface with a toolbar showing the language and a copy button. Use it for code examples in documentation and developer interfaces. Use a plain `code` element for a short inline identifier.
 

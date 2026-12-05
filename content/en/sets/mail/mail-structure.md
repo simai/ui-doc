@@ -7,7 +7,7 @@ description: "Show email settings, list the blocks in email order, and request a
 
 :badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
 
-The structure panel lists email settings, one row per block in email order, and an action for adding a block. `<sf-mail-structure>` reports what the user requests. The application stores and updates the email, then passes the updated rows back.
+The structure panel lists email settings, one row per block in email order, and an action for adding a block. The panel reports what the user requests. The application updates the email and returns the rows. Place the panel in the left column of the email editor next to the block library.
 
 **Part of the `mail` set.** This component ships separately from the SIMAI Framework release in [SIMAI Mail](/en/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) under the [Pro license](/en/sets/licence/). See the [Mail set release](/en/sets/mail/#set-release) for component versions.
 
