@@ -211,12 +211,12 @@ Variabili pubbliche: nome stabile, valore impostato sull'elemento stesso o su qu
 | | |
 | :--- | :--- |
 | Tag | `<sf-file-download>`, contratto `smart.file-download` versione `1.6.3` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo lo annuncia come collegamento. È consigliata un’etichetta o `aria-label`. Tasti supportati: `Tab`, `Enter`, `Spazio`. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/file-download` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-file-download` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-download` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-download` |
 
 ## Vedi anche
 

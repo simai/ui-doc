@@ -205,12 +205,12 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | | |
 |:---|:---|
 | Tag | `<sf-list-timeline>`, contratto `smart.list-timeline`, versione `1.6.0` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Elenco identificato da un’etichetta o da aria-label. Tab percorre titoli con link, sf-time con suggerimenti, comandi di espansione e «Mostra altro». Invio segue un link, Invio o la barra spaziatrice attivano i pulsanti ed Escape chiude il suggerimento dell’orario. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list-timeline` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list-timeline` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-timeline` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-timeline` |
 
 ## Vedi anche
 

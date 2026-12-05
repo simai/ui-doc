@@ -124,7 +124,7 @@ Il segnaposto è visibile e pulsa soltanto finché l’elemento non è definito 
 
 ### Forma dei componenti
 
-Questa sezione deriva dai manifest della versione `ui-da57c86bfa12` e dei pacchetti e viene aggiornata insieme a essi. La forma è dichiarata in `presentation.skeleton.shape`. Un componente che usa un proprio segnaposto durante il caricamento dei dati dichiara `while_loading: template`.
+Questa sezione deriva dai manifest della versione `ui-22467e65a6a9` e dei pacchetti e viene aggiornata insieme a essi. La forma è dichiarata in `presentation.skeleton.shape`. Un componente che usa un proprio segnaposto durante il caricamento dei dati dichiara `while_loading: template`.
 
 | Forma | Componenti |
 |:---|:---|

@@ -5,7 +5,7 @@ description: "Modifica interruttori, opzioni e cursori in un pannello compatto v
 
 # Impostazioni
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
 
 Usa il pannello delle impostazioni per preferenze che si modificano sul posto: tema e dimensione del testo di un lettore, densità di una tabella o suoni di una chat. Ogni impostazione contiene il proprio valore. La pagina applica il risultato, ad esempio cambia tema o aggiorna la tabella. Per affiancare una o due preferenze ai comandi di un oggetto usa il [menu contestuale](/it/smart/navigation/context-menu/).
 
@@ -247,7 +247,7 @@ Nella demo cambia un’impostazione e ricrea il componente. Il nuovo elemento, p
 | `pin-label` | stringa | — | — | Nome dell’azione che fissa un campo. |
 | `unpin-label` | stringa | — | — | Nome dell’azione che rimuove il fissaggio. |
 | `move-label` | stringa | — | — | Nome del controllo usato per spostare un campo. |
-| `items` | elenco | `[]` | — | Dati delle impostazioni, con ID, testo, tipo, valore, opzioni ed eventuali gruppi. In un pannello i campi possono essere ordinabili e fissabili e avere una visibilità distinta su telefono. |
+| `items` | elenco | `[]` | — | Ogni impostazione ha il proprio valore. Gli interruttori usano un valore booleano. Nelle impostazioni di tipo `choice` il valore è l’ID dell’opzione e ciascuna opzione accetta `id`, `text`, `icon` e `swatch`. `swatch` accetta un colore CSS o una coppia `{light, dark}`. Un colore valido appare come un cerchio prima dell’etichetta in qualsiasi vista e prevale sull’icona. I colori non validi vengono ignorati. Gli intervalli accettano `min`, `max`, `step` e `unit`. I colori accettano un tono della palette o `#rrggbb`, con dieci toni predefiniti, `options` opzionale e `custom: false` per omettere «Colore personalizzato», che apre `sf-input-color` nella vista personalizzata. Sono disponibili titoli, separatori e gruppi. Le impostazioni accettano `icon` e `caption`. Impostazioni e opzioni accettano `disabled`. Il vecchio flag `tile` viene ignorato. Fornisci i dati come proprietà o in un blocco JSON generato dal server. Nella vista `panel`, le opzioni dei campi accettano `id`, `text`, `checked`, `pinned` e `disabled`. Con `sortable` si possono ordinare usando la maniglia o Alt+frecce. Con `pinnable` i campi fissati appaiono in cima. Il valore è l’elenco ordinato `[{id, checked, pinned}]`. Anche le opzioni di `choice` possono essere ordinabili e fissabili, per esempio per i filtri salvati. Lo sfondo indica la selezione, la maniglia è all’inizio e il pulsante di fissaggio alla fine. Il valore rimane l’ID selezionato e gli eventi `arrange` e `arranged` comunicano l’ordine come `[{id, pinned}]`. Un’opzione con `sortable: false` o `pinnable: false` mantiene la sua posizione e riserva lo spazio del controllo corrispondente. Le impostazioni, le voci di un gruppo e le opzioni di `fields` e `choice` possono usare `devices: ["phone"]` o `["desktop"]` con SF.device. Nelle altre disposizioni vengono nascoste, conservando il valore. Con `phoneSwitch: true`, ogni campo ha anche l’interruttore «Su telefono» e il valore è `[{id, checked, pinned, phone}]`. Per un’opzione con `phoneSwitch: false` si riserva lo spazio senza mostrare l’interruttore. |
 
 #### Comuni a tutti i componenti
 
@@ -290,13 +290,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-settings>`, contratto `smart.settings`, versione `1.12.1` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-settings>`, contratto `smart.settings`, versione `1.13.4` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva lo spazio con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Menu con nome accessibile. Frecce, Home ed End percorrono le righe; Invio e Spazio attivano. Esc torna indietro o chiude e riporta il focus al pulsante. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/settings` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-settings` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
 
 ## Vedi anche
 

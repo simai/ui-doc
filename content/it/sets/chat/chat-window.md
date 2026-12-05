@@ -5,9 +5,9 @@ description: "La finestra riunisce elenco delle conversazioni, conversazione ape
 
 # Finestra di chat
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.14.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-window>` riunisce elenco delle conversazioni, conversazione aperta, campo di composizione, selezione dell’interlocutore e «I miei file». Il Loader carica automaticamente le singole parti: [Elenco delle conversazioni](/it/sets/chat/chat-threads/), [Flusso dei messaggi](/it/smart/content/list-feed/), [Campo di composizione](/it/sets/chat/chat-composer/), [Selezione dell’interlocutore](/it/sets/chat/chat-interlocutor/) e [Messaggio di chat](/it/sets/chat/chat-message/).
+La finestra della chat comprende l’elenco delle conversazioni, la conversazione aperta, il campo di composizione, il selettore dell’interlocutore e I miei file. Il Loader ne carica automaticamente le parti: [Elenco delle conversazioni](/it/sets/chat/chat-threads/), [Flusso](/it/smart/content/list-feed/), [Campo di composizione](/it/sets/chat/chat-composer/), [Selettore dell’interlocutore](/it/sets/chat/chat-interlocutor/) e [Messaggio della chat](/it/sets/chat/chat-message/). Usala quando ti serve una chat completa.
 
 L’host fornisce i dati e risponde alle intenzioni della finestra. Gestisce le richieste di rete, le autorizzazioni, la fatturazione, la memoria e la consegna. La finestra mantiene solo lo stato locale della pagina: le bozze per ogni conversazione, che non è riuscita risposta è già stata provata, e dove focus dovrebbe muoversi.
 
@@ -128,7 +128,7 @@ Le richieste sono `member.add`, `member.remove`, `member.role`, `member.transfer
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-781e310b0302`, costruito contro la versione di Framework  `ui-da57c86bfa12`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 
@@ -136,7 +136,7 @@ A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per es
 |:---|:---|
 | Tag | `<sf-chat-window>` |
 | Scopo | La finestra di chat usa la porta `simai.chat-port` 1.0.0 dell’applicazione. Comprende le conversazioni con archivio, paginazione, ricerca e fissaggio, la conversazione aperta con messaggi, proposte, valutazioni e descrizioni delle attività, il campo per testo e file con domande in coda durante l’attesa, la ricerca nella conversazione, l’interlocutore e «I miei file». L’applicazione gestisce il server, fornisce i dati e risponde a ogni richiesta tramite la porta o l’azione `settle`. |
-| Contratto | `smart.chat-window`, versione  `1.14.6` |
+| Contratto | `smart.chat-window`, versione  `1.15.0` |
 | Distribuzione | `chat`  pacchetto ( `SF_BOOT_CONFIG.packages.chat` ) |
 | [Ciclo di vita](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. L’API può cambiare tra le versioni. |
 | [Stato di preparazione](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | `host-required` |
@@ -240,8 +240,8 @@ Tutti gli eventi vengono attivati sull’elemento e sulla bolla. Vedere  [Nomi e
 
 ### Origine
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window/rule.js#name=cl-chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window/rule.js#name=cl-chat-window`
 
 ## Vedi anche
 

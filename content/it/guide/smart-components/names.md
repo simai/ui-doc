@@ -233,7 +233,7 @@ Ogni evento del feed viene emesso anche con il nome precedente e lo stesso `deta
 
 ### Nomi precedenti per componente
 
-Questa sezione deriva dai manifest della distribuzione `ui-da57c86bfa12` e dei pacchetti e viene aggiornata insieme a essi. Il nome precedente funziona fino alla data indicata nell’ultima colonna ed è segnalato in `SF.deprecations`. Nel nuovo markup usa il nome della prima colonna.
+Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei pacchetti e viene aggiornata insieme a essi. Il nome precedente funziona fino alla data indicata nell’ultima colonna ed è segnalato in `SF.deprecations`. Nel nuovo markup usa il nome della prima colonna.
 
 #### `<sf-accordion>`
 
@@ -442,6 +442,7 @@ Questa sezione deriva dai manifest della distribuzione `ui-da57c86bfa12` e dei p
 | `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status` | `destructive` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
+| Si aggiungono `state="waiting"` e l’attributo `waiting-text` | Stati esistenti: `open`, `pending`, `accepted`, `declined`, `expired` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-confirm-change>`
 
@@ -449,6 +450,7 @@ Questa sezione deriva dai manifest della distribuzione `ui-da57c86bfa12` e dei p
 |:---|:---|:---|:---|
 | `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| Si aggiungono `state="waiting"` e l’attributo `waiting-text` | Stati esistenti: `open`, `pending`, `accepted`, `declined`, `expired` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | Evento `sf-confirm-change-answer` | `sf-change-confirm-accept` | Attivo come alias | — |
 | Evento `sf-confirm-change-answer` | `sf-change-confirm-decline` | Attivo come alias | — |
 | Evento `sf-confirm-change-expired` | `sf-change-confirm-expire` | Attivo come alias | — |
@@ -794,6 +796,7 @@ Questa sezione deriva dai manifest della distribuzione `ui-da57c86bfa12` e dei p
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
+| `first-level="rail"` | `appearance="rail"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | Evento `sf-menu-navigate` | `sf-menu:navigate` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-menu-toggle` | `sf-menu:toggle` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 

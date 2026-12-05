@@ -5,7 +5,7 @@ description: "Cambia lingua con un pulsante che mostra il codice corrente e apre
 
 # Selettore della lingua
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
 
 Il selettore consente di cambiare la lingua del sito. Nell’intestazione, un pulsante con icona e codice corrente («IT ▾») apre il menu. Da otto lingue compare la ricerca. Nelle impostazioni del profilo puoi mostrare le lingue una accanto all’altra oppure usare un campo del modulo.
 
@@ -282,13 +282,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-language>`, contratto `smart.language`, versione `1.8.1` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-language>`, contratto `smart.language`, versione `1.9.0` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva lo spazio con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Pulsante o gruppo di scelta con nome localizzato. Tab raggiunge la scelta corrente, le frecce spostano il focus, Invio o Spazio selezionano ed Esc chiude il menu. Su telefono il pannello dà il focus alla lingua corrente. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/language` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-language` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
 
 ## Vedi anche
 

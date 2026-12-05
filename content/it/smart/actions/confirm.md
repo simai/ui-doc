@@ -5,7 +5,7 @@ description: "Pone una domanda nel punto in cui serve. Descrive l’effetto dell
 
 # Conferma
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.5.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
 
 Il componente chiede conferma nel punto in cui l’utente sta lavorando, ad esempio nella riga di un file da eliminare, per rimuovere un partecipante o ripristinare la vista di una sezione. Mostra le conseguenze, le due risposte, l’attesa e l’esito. Il clic comunica la risposta. È la pagina a eseguire l’azione.
 
@@ -164,7 +164,7 @@ Tab raggiunge le risposte. Invio e Spazio attivano il pulsante. Escape all’int
 | Attributo | Tipo | Valore predefinito | Valori | Effetto |
 | :--- | :--- | :--- | :--- | :--- |
 | `question` | stringa | vuoto | — | Domanda di una frase che descrive l’azione, ad esempio «Eliminare il file “Rapporto.pdf”?». Se manca, il lettore di schermo annuncia «Conferma». |
-| `state` | stringa | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | Con `open` si può rispondere. Un clic imposta `pending` durante l’invio. Negli stati `accepted`, `declined` e `expired` compare soltanto l’esito. Se l’utente rifiuta dalla scheda, questa si nasconde (`hidden`) e il focus torna con il suo indicatore all’elemento che ha posto la domanda. Se questo manca, passa all’elemento attivabile più vicino o al successivo nella pagina. Lo stato `declined` impostato dall’applicazione senza un rifiuto locale rimane visibile. |
+| `state` | stringa | `open` | `open`, `pending`, `waiting`, `accepted`, `declined`, `expired` | Con `open` si può rispondere. L’attivazione di un pulsante imposta `pending` durante l’invio. `waiting` indica che la risposta è stata inviata e attende la conferma di un’altra persona. I pulsanti di risposta vengono nascosti e sotto l’icona dell’orologio compare `waiting-text`. L’applicazione imposta `waiting` e decide quando passare a `accepted`, `declined` o `expired`. Questi ultimi tre stati mostrano solo l’esito. Se l’utente rifiuta qui, il componente si nasconde (`hidden`). Il focus, con un indicatore visibile, torna al controllo che ha aperto la domanda, a un elemento vicino che può ricevere il focus o all’elemento successivo della pagina. Uno stato `declined` impostato dall’applicazione senza una risposta locale resta visibile. |
 | `expires-at` | stringa | vuoto | — | Scadenza in formato ISO 8601, ad esempio `2026-12-01T18:00`. Dopo questo istante la domanda risulta scaduta ed emette `sf-confirm-expired` una sola volta. |
 | `confirm-id` | stringa | vuoto | — | Identificatore della domanda nell’applicazione, ad esempio l’ID di una riga o di un record. Viene restituito in ogni evento. |
 | `disabled` | sì/no | no | — | Il pulsante di conferma rimane visibile ma inattivo, ad esempio durante un altro invio. È comunque possibile rifiutare, premere Escape o chiudere la finestra. |
@@ -175,6 +175,7 @@ Tab raggiunge le risposte. Invio e Spazio attivano il pulsante. Escape all’int
 | `size` | stringa | `1` | `1/3`, `1/2`, `1`, `2`, `3` | Livello dimensionale dei due pulsanti. Il valore 1 corrisponde al livello del campo e del pulsante, salvo diversa indicazione della pagina. In un’area compatta (data-sf-density="compact") i pulsanti scendono automaticamente di un livello. |
 | `accept-text` | stringa | — | — | Etichetta del pulsante di conferma. Se vuota, usa «Conferma» nella lingua della pagina. |
 | `decline-text` | stringa | — | — | Etichetta del pulsante di rifiuto. Se vuota, usa «Annulla» nella lingua della pagina. |
+| `waiting-text` | stringa | — | — | Testo di stato mentre la domanda è in attesa di conferma da parte di un’altra persona (stato `waiting`). Se vuoto, mostra «In attesa di conferma» nella lingua della pagina. |
 
 #### Comuni a tutti i componenti
 
@@ -229,13 +230,13 @@ Variabili pubbliche con nomi stabili. Imposta il valore sull’elemento o su un 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-confirm>`, contratto `smart.confirm` versione `1.5.7` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-confirm>`, contratto `smart.confirm` versione `1.6.0` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle prossime versioni e richiede un’applicazione collegata tramite una porta. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo lo annuncia come gruppo. Il componente assegna il nome accessibile. Tasti supportati: `Tab`, `Enter`, `Spazio`, `Esc`. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
 
 ## Vedi anche
 

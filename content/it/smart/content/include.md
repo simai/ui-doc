@@ -140,12 +140,12 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | | |
 |:---|:---|
 | Tag | `<sf-include>`, contratto `smart.include`, versione `1.2.4` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Prima del caricamento il server riserva un blocco con `data-sf-skeleton="block"`. Durante la richiesta il componente mostra il proprio segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il componente gestisce il proprio nome e non richiede un ruolo dedicato. Con un errore visibile, Tab raggiunge «Riprova», attivabile con Invio o la barra spaziatrice. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/include` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-include` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/include` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-include` |
 
 ## Vedi anche
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Pulsanti
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.23.0]{variant=outline scheme=on-surface size=1/2}
 
 Il pulsante avvia un’azione nella pagina corrente, ad esempio salvare le modifiche, inviare un modulo o confermare una scelta. Per passare a un’altra pagina usa un link. Per un’azione senza etichetta visibile usa un [pulsante con icona](/it/components/actions/icon-buttons/).
 

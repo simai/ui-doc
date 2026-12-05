@@ -5,7 +5,7 @@ description: "Permette di digitare un numero o di modificarlo con i pulsanti «�
 
 # Quantità
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
 
 Usa il campo quantità per piccoli numeri da regolare a incrementi, come gli articoli nel carrello, il numero di ospiti o le righe per pagina. Puoi digitare il numero o modificarlo con «−» e «+» entro i limiti impostati.
 
@@ -235,13 +235,13 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-input-quantity>`, contratto `smart.input-quantity` versione `1.13.0` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-input-quantity>`, contratto `smart.input-quantity` versione `1.13.1` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle versioni successive. Funziona in Studio e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento compare un segnaposto a blocco. Il server imposta `data-sf-skeleton="block"`. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Annunciato come campo numerico. Richiede un’etichetta o `aria-label`. Da tastiera usa `Tab`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, `End`, `Enter` e `Esc`. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-quantity` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-quantity` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## Vedi anche
 

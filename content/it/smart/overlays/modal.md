@@ -6,7 +6,7 @@ profile: reference
 
 # Finestra di dialogo modale
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.11.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.11.4]{variant=outline scheme=on-surface size=1/2}
 
 Usa una finestra modale per un’operazione circoscritta: confermare un’azione, compilare un modulo breve o consultare un dettaglio. Finché è aperta, la pagina sottostante è inaccessibile e il focus resta nella finestra. Alla chiusura torna al controllo di partenza. L’applicazione fornisce i dati e implementa le azioni. Per un percorso lungo e autonomo usa una pagina dedicata.
 
@@ -264,13 +264,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-modal>`, contratto `smart.modal`, versione `1.11.2` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-modal>`, contratto `smart.modal`, versione `1.11.4` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Finestra di dialogo con nome accessibile. Tab e Maiusc+Tab percorrono i controlli. Esc chiude quando consentito. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/modal` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-modal` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/modal` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-modal` |
 
 ## Vedi anche
 

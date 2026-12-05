@@ -5,7 +5,7 @@ description: "Permette di scegliere una o più schede, ognuna con titolo, spiega
 
 # Selezione tramite schede
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
 
 Campo che consente di scegliere una o più opzioni presentate come schede. Ogni scheda contiene un titolo e una descrizione, con eventuali prezzo, tempi, immagine o etichetta. È adatto a pochi elementi che richiedono una spiegazione, come metodi di spedizione e pagamento, tariffe, moduli e modelli di sito. Tutte le opzioni sono subito visibili e sul telefono si dispongono in colonna.
 
@@ -156,7 +156,7 @@ field.addEventListener('change', (event) => {
 | `multiple` | sì/no | no | — | Consente di scegliere più opzioni. Ogni scheda funziona come casella di controllo. Senza l’attributo le schede funzionano come pulsanti di opzione e consentono una sola scelta. |
 | `appearance` | stringa | `cards` | `cards`, `list` | `cards` presenta schede nelle disposizioni `tile`, `list` o `picture` (C28). `list` (C165 (1)) presenta un gruppo di caselle o pulsanti di opzione. L’etichetta funge da titolo (testo `1`, peso medio) con i suoi indicatori «*» e «?». Seguono il suggerimento e una riga per opzione, con le classi usate da sf-checkbox e sf-radio: 40 alla dimensione `1`, 60 con la descrizione. Sono selezionabili il controllo e il suo testo. L’errore compare con un’icona sotto l’ultima riga. Le righe omettono icone, badge, prezzi, tempi e immagini delle opzioni. Entrambe le viste condividono valore, invio del modulo, tasti ed eventi. |
 | `layout` | stringa | `tile` | `tile`, `list`, `picture` | Disposizione delle schede (C28). tile crea una griglia con il controllo alla fine della riga del titolo. Titolo, descrizione e prezzo sono allineati a sinistra e il prezzo compare in fondo sotto un separatore (tariffe, moduli). list presenta righe separate in una cornice comune, con il controllo all’inizio e prezzo e tempi in una colonna alla fine del titolo (spedizione, pagamento). columns non ha effetto. picture presenta immagini a tutta larghezza, con didascalia sotto e controllo alla fine della riga del titolo. Nei campi più stretti di 30rem le schede diventano righe con l’immagine all’inizio. |
-| `flow` | stringa | `auto` | `auto`, `row`, `column` | Disposizione delle righe nella vista `list` (C165 (3)). Vale solo per `list`; `layout` resta riservato alle schede. `auto` dispone in orizzontale fino a tre opzioni brevi (nome di massimo 20 caratteri, senza spiegazione), altrimenti le impila. `row` le affianca con spaziatura `--sf-space-1` e va a capo quando necessario. Sotto 24rem (soglia g2 del contenitore) passa a una colonna, tipicamente sul telefono, mentre a metà colonna del modulo le opzioni possono restare affiancate. `column` le dispone una sotto l’altra. |
+| `flow` | stringa | `auto` | `auto`, `row`, `column` | Disposizione delle opzioni nella vista `list`. Le schede continuano a usare `layout`. `auto` affianca fino a tre opzioni brevi con nomi di massimo 20 caratteri e senza descrizione. Negli altri casi le dispone in colonna. `row` affianca le opzioni con una distanza di `--sf-space-1` e va a capo solo quando manca spazio, anche sui telefoni. `column` dispone sempre le opzioni una sotto l’altra. |
 | `columns` | stringa | `auto` | `auto`, `1`, `2`, `3`, `4` | Griglia per tile e picture. auto riempie la larghezza con schede larghe almeno --sf-choice-min-inline-size (15rem). Un numero indica il massimo di colonne: diminuiscono quando una scheda diventerebbe troppo stretta, fino a una sola sul telefono. list usa sempre una colonna. |
 | `label` | stringa | vuoto | — | Etichetta sopra le schede e nome accessibile del gruppo. Se manca, il gruppo prende il nome da `aria-label` dell’elemento. |
 | `hint` | stringa | vuoto | — | Riga sotto carta; descrive il gruppo. |
@@ -198,13 +198,13 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-input-choice>`, contratto `smart.input-choice` versione `1.12.1` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-input-choice>`, contratto `smart.input-choice` versione `1.12.3` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo annuncia un gruppo di controlli. Fornisci un’etichetta o `aria-label`. Con la scelta singola `Tab` porta alla scheda selezionata (o alla prima); le frecce selezionano quella adiacente, tornando alla prima dopo l’ultima. Con la scelta multipla `Tab` visita le schede e `Spazio` attiva o disattiva quella corrente. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-choice` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-choice` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
 
 ## Vedi anche
 

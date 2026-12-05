@@ -5,7 +5,7 @@ description: "Mostra le azioni disponibili per un oggetto in un menu compatto ut
 
 # Menu contestuale
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
 
 Il menu contestuale raggruppa le azioni su una pagina, riga di tabella, file o profilo. Puoi percorrere le voci con la tastiera. Fornisci i dati e chiama `openFor` per aprire il menu accanto a un pulsante. Per scegliere un valore in un modulo usa l’[elenco a discesa](/it/smart/navigation/dropdown/). Per un pannello dedicato alle preferenze usa [Impostazioni](/it/smart/navigation/settings/).
 
@@ -334,13 +334,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-menu-context>`, contratto `smart.menu-context`, versione `1.28.0` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-menu-context>`, contratto `smart.menu-context`, versione `1.28.2` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Menu con nome accessibile. Supporta frecce, Home, End, Invio, Spazio, Esc, Tab e ricerca per iniziale. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/menu-context` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-menu-context` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
 
 ## Vedi anche
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Anteprima del file
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
 
 L’anteprima mostra in un’unica riga un file selezionato o allegato: icona del tipo o miniatura, nome, dimensioni e azioni. Usala per un elenco di allegati o per mostrare un file selezionato prima dell’invio di un modulo. Per l’avanzamento del trasferimento e i tentativi di invio successivi usa il [caricamento di file](/it/components/forms/file-upload/).
 
@@ -101,7 +101,7 @@ Se il caricamento fallisce, assegna `sf-file-preview--error` alla riga. Indica i
 | Elemento | Classi |
 | :--- | :--- |
 | Blocco | `sf-file-preview` |
-| Parti | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
+| Parti | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-list`, `sf-file-preview-list-add`, `sf-file-preview-list-hint`, `sf-file-preview-list-input`, `sf-file-preview-list-message`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
 | Modificatori | `sf-file-preview--chip`, `sf-file-preview--compact`, `sf-file-preview--error`, `sf-file-preview--surface`, `sf-file-preview--tile` |
 
 Le classi e le variabili provengono dal CSS distribuito e vengono aggiornate a ogni versione.
@@ -144,6 +144,9 @@ Le altre variabili sono interne al componente. I modificatori ne definiscono i v
 | `--sf-file-preview-holder--color` | nessun valore di base; viene impostata dai modificatori, ad esempio `.sf-file-preview .sf-file-preview-holder`: `var(--sf-file-preview-holder-color, var(--sf-on-surface-variant))` | `color` |
 | `--sf-file-preview-holder--radius` | nessun valore di base; viene impostata dai modificatori, ad esempio `.sf-file-preview .sf-file-preview-holder`: `var(--sf-radius--ui)` | `border-radius` |
 | `--sf-file-preview-holder--size` | nessun valore di base; viene impostata dai modificatori, ad esempio `.sf-file-preview .sf-file-preview-holder`: `var(--sf-file-preview-holder-size, var(--sf-ui-2--control-height))` | `width`, `inline-size`, `height`, `block-size` |
+| `--sf-file-preview-list--inset` | nessun valore di base; viene impostata dai modificatori, ad esempio `.sf-file-preview-list`: `calc((var(--sf-file-preview-list--rung) - var(--sf-file-preview-list--tile)) / 2)` | `--sf-file-preview--gap`, `--sf-file-preview--padding`, `gap`, `padding-left`, `padding-right`, `padding-inline` |
+| `--sf-file-preview-list--rung` | nessun valore di base; viene impostata dai modificatori, ad esempio `.sf-file-preview-list`: `var(--sf-ui-3--control-height)` | `--sf-file-preview-list--inset`, `height`, `block-size`, `min-height`, `min-block-size` |
+| `--sf-file-preview-list--tile` | nessun valore di base; viene impostata dai modificatori, ad esempio `.sf-file-preview-list`: `var(--sf-ui-1--control-height)` | `--sf-file-preview-list--inset`, `--sf-file-preview-holder--size`, `margin-inline-start` |
 | `--sf-file-preview-name--color` | nessun valore di base; viene impostata dai modificatori, ad esempio `.sf-file-preview .sf-file-preview-name`: `var(--sf-on-surface)` | `color` |
 | `--sf-file-preview-name--font-family` | nessun valore di base; viene impostata dai modificatori, ad esempio `.sf-file-preview .sf-file-preview-name`: `var(--sf-text--family)` | `font-family` |
 | `--sf-file-preview-name--font-size` | nessun valore di base; viene impostata dai modificatori, ad esempio `.sf-file-preview .sf-file-preview-name`: `var(--sf-text-size-1)` | `font-size` |

@@ -5,7 +5,7 @@ description: "Presenta un file selezionato o allegato con nome, dimensione, ante
 
 # Anteprima di un file
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
 
 L’anteprima mostra un file già selezionato o allegato. La riga contiene un’icona o una miniatura, il nome, la dimensione e le azioni per scaricare o rimuovere il file. Per scegliere e caricare file usa il [controllo di caricamento](/it/smart/forms/file-upload/).
 
@@ -187,13 +187,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-file-preview>`, contratto `smart.file-preview`, versione `1.5.6` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-file-preview>`, contratto `smart.file-preview`, versione `1.6.1` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva un blocco con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il gruppo deve avere un’etichetta o un nome accessibile. Usa Tab per raggiungere i pulsanti e Invio o la barra spaziatrice per attivarli. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/file-preview` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-file-preview` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-preview` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-preview` |
 
 ## Vedi anche
 

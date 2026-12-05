@@ -6,7 +6,7 @@ profile: reference
 
 # Suggerimento
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.3]{variant=outline scheme=on-surface size=1/2}
 
 Il suggerimento mostra una breve spiegazione al passaggio del puntatore o quando il controllo riceve il focus da tastiera. Lascia visibili nella pagina le informazioni indispensabili per completare l’azione: su uno schermo tattile il suggerimento si apre solo con una pressione prolungata.
 

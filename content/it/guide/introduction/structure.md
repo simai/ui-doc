@@ -78,12 +78,12 @@ Un pacchetto del prodotto è organizzato come segue.
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "a3c7589a8d328ec67a2e7293aa83067c07e32c4a"
+      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
     }
   }
   ```
 
-  Usa esattamente il valore di `schema` mostrato sopra. Imposta `source.repository` su `simai/ui-source` e `source.revision` sul commit completo dei sorgenti usati per compilare la tua release. Lo trovi in `build_inputs.source.commit` nel [record della release](/it/guide/connection/delivery/#release-e-relativa-scheda). L’esempio usa la revisione dei sorgenti di `ui-da57c86bfa12`. Il campo facoltativo `package`, se presente, deve coincidere con il nome del pacchetto nella build. Lo strumento non legge altri campi.
+  Usa esattamente il valore di `schema` mostrato sopra. Imposta `source.repository` su `simai/ui-source` e `source.revision` sul commit completo dei sorgenti usati per compilare la tua release. Lo trovi in `build_inputs.source.commit` nel [record della release](/it/guide/connection/delivery/#release-e-relativa-scheda). L’esempio usa la revisione dei sorgenti di `ui-22467e65a6a9`. Il campo facoltativo `package`, se presente, deve coincidere con il nome del pacchetto nella build. Lo strumento non legge altri campi.
 - **Regola del componente.** Definisci una sola regola chiamata `cl-<folder>` in `src/smart/<folder>/rule.js`. Usa dati semplici, senza espressioni regolari, funzioni o il campo `package`.
 
   ```js
@@ -329,7 +329,7 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 Senza `gh`, scarica gli stessi file da `https://github.com/simai/ui-pro/releases/download/<release>/<file>`. Verifica il checksum prima di estrarre l’archivio. Al suo interno si trova una directory `smart/`. Dichiara il suo URL come `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<package-commit>/smart'}`. Se il checksum non coincide, interrompi l’operazione prima di estrarre l’archivio.
 
-Puoi riprodurre la build con `sf-build package` nelle stesse condizioni. L’archivio deve coincidere byte per byte con quello pubblicato e avere lo stesso checksum SHA-256. Servono le revisioni fissate di tre repository pubblici: `simai/ui-builder` (per l’installazione e l’uso vedi il [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)), `simai/ui-source` alla revisione indicata in `components/framework.lock.json` del pacchetto (`a3c7589a8d328ec67a2e7293aa83067c07e32c4a` per questa release) e `simai/ui-pro` per i sorgenti del pacchetto. L’esempio riproduce la release `ui-da57c86bfa12`. Sostituisci `<ui-builder>`, `<ui-source>` e `<ui>` con i percorsi delle rispettive copie di lavoro. Per `<ui>` usa il ramo `main` attuale.
+Puoi riprodurre la build con `sf-build package` nelle stesse condizioni. L’archivio deve coincidere byte per byte con quello pubblicato e avere lo stesso checksum SHA-256. Servono le revisioni fissate di tre repository pubblici: `simai/ui-builder` (per l’installazione e l’uso vedi il [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)), `simai/ui-source` alla revisione indicata in `components/framework.lock.json` del pacchetto (`4b03a636dfc51e23d0976e230eca0d18730b031c` per questa release) e `simai/ui-pro` per i sorgenti del pacchetto. L’esempio riproduce la release `ui-22467e65a6a9`. Sostituisci `<ui-builder>`, `<ui-source>` e `<ui>` con i percorsi delle rispettive copie di lavoro. Per `<ui>` usa il ramo `main` attuale.
 
 1. **Compila il pacchetto.** Usa la directory `components` di `simai/ui-pro`. Nella ricevuta, `package_source.revision` identifica l’ultimo commit che ha modificato quella directory per questa build. Vedi [Release e relativo record](/it/guide/connection/delivery/#release-e-relativa-scheda).
 
@@ -345,7 +345,7 @@ Puoi riprodurre la build con `sf-build package` nelle stesse condizioni. L’arc
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **Verifica la ricevuta.** Il comando deve restituire il codice di uscita `0` e `status: "PASS"`. In `build/pro/package-receipt.json` verifica che `framework.release` sia `ui-da57c86bfa12`, che `package_source.revision` coincida con il commit del primo passaggio e che `package_reference.status` sia `agrees`.
+2. **Verifica la ricevuta.** Il comando deve restituire il codice di uscita `0` e `status: "PASS"`. In `build/pro/package-receipt.json` verifica che `framework.release` sia `ui-22467e65a6a9`, che `package_source.revision` coincida con il commit del primo passaggio e che `package_reference.status` sia `agrees`.
 3. **Carica il pacchetto.** Colloca `build/pro/smart` in un percorso pubblico che includa il commit del pacchetto, ad esempio `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`. Dichiara il percorso prima di caricare `core.js`.
 
    ```js

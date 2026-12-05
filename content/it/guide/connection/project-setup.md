@@ -72,14 +72,14 @@ Dettagli da considerare nella configurazione:
 
 **Le parti del Core provengono dalla stessa posizione di `core.js`.** Il file `core.js` è piccolo: carica regole, Loader e base condivisa dei componenti Smart dalla propria cartella, nella stessa forma in cui è stato caricato. Con `core.min.js` usa i file minimizzati, con `core.js` quelli leggibili. Per i moduli delle utilità e dei componenti il Loader usa `sfPath`. Se `core.js` e `sfPath` puntano a distribuzioni diverse, la pagina carica insieme due versioni del Framework. Fai puntare entrambi gli indirizzi alla stessa cartella `distr/`.
 
-**Per una copia locale, usa l’identificatore della release come valore delle chiavi di cache.** `cacheVersion` e `pluginListVersion` possono essere stringhe non vuote: il Loader le confronta direttamente con quelle salvate in `localStorage` (vedi [Cache e versioni degli indirizzi](/it/guide/connection/loader/#cache-e-versioni-degli-indirizzi)). Assegna a entrambe l’identificatore della release, per esempio `ui-da57c86bfa12`. Quando cambi release, aggiorna le chiavi: il Loader cancella gli elenchi dei moduli salvati e aggiunge ai loro indirizzi il nuovo parametro `sf_v`.
+**Per una copia locale, usa l’identificatore della release come valore delle chiavi di cache.** `cacheVersion` e `pluginListVersion` possono essere stringhe non vuote: il Loader le confronta direttamente con quelle salvate in `localStorage` (vedi [Cache e versioni degli indirizzi](/it/guide/connection/loader/#cache-e-versioni-degli-indirizzi)). Assegna a entrambe l’identificatore della release, per esempio `ui-22467e65a6a9`. Quando cambi release, aggiorna le chiavi: il Loader cancella gli elenchi dei moduli salvati e aggiunge ai loro indirizzi il nuovo parametro `sf_v`.
 
 ```html
 <script>
   window.sfPath = '/assets/simai-framework/ui/distr/';
   window.SF_BOOT_CONFIG = {
-    cacheVersion: 'ui-da57c86bfa12',
-    pluginListVersion: 'ui-da57c86bfa12',
+    cacheVersion: 'ui-22467e65a6a9',
+    pluginListVersion: 'ui-22467e65a6a9',
   };
 </script>
 ```
@@ -109,11 +109,11 @@ Preleva la copia locale dal repository `simai/ui` al commit completo della relea
 
 ```bash
 git clone https://github.com/simai/ui.git simai-ui
-git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | shasum -a 256
-# uguale a runtime_sources.core.archive_sha256 nella scheda simai-ui/contracts/releases/ui-da57c86bfa12.lock.json
+git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
+# uguale a runtime_sources.core.archive_sha256 nella scheda simai-ui/contracts/releases/ui-22467e65a6a9.lock.json
 # e al campo runtime.ui.sha256 nel file /ai/framework-lock.json di questo sito
 mkdir -p public/assets/simai-framework/ui
-git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | tar -x -C public/assets/simai-framework/ui
+git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | tar -x -C public/assets/simai-framework/ui
 ```
 
 La cartella si trova ora in `public/assets/simai-framework/ui/distr/`.
@@ -121,12 +121,12 @@ La cartella si trova ora in `public/assets/simai-framework/ui/distr/`.
 Se usi un CDN, la pagina carica i file dal pacchetto npm `@simai-studio/ui`. Inserisci la stessa versione in tutti e tre gli indirizzi:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
 ```
 
-`5.20261128.1600` è la versione del pacchetto per la release `ui-da57c86bfa12`. Per ricavare la versione npm dal commit di un’altra release, consulta [Pacchetto npm](/it/guide/connection/delivery/#pacchetto-npm). Puoi usare anche unpkg con indirizzi del tipo `https://unpkg.com/@simai-studio/ui@5.20261128.1600/distr/`. Per una pagina completa, vedi [Una pagina con il Core](/it/guide/introduction/quick-start/#creare-una-pagina-con-core).
+`5.20261203.445` è la versione del pacchetto per la release `ui-22467e65a6a9`. Per ricavare la versione npm dal commit di un’altra release, consulta [Pacchetto npm](/it/guide/connection/delivery/#pacchetto-npm). Puoi usare anche unpkg con indirizzi del tipo `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/`. Per una pagina completa, vedi [Una pagina con il Core](/it/guide/introduction/quick-start/#creare-una-pagina-con-core).
 
 Nel pacchetto npm i moduli delle utilità, dei componenti e dei componenti Smart sono disponibili soltanto in versione minimizzata e non ci sono copie `.gz`. Dal CDN puoi caricare il Core in entrambe le forme. La modalità di debug (`?sf-debug`, `data-sf-debug`, `minified: false`) funziona anche con il pacchetto npm: dove manca un modulo leggibile, il Loader usa quello minimizzato. Per i moduli leggibili usa una copia locale della distribuzione (vedi [File minimizzati](/it/guide/connection/loader/#file-minimizzati)). I pacchetti di prodotto vengono distribuiti con il prodotto e vanno dichiarati come pacchetti (vedi [Pacchetti di componenti](/it/guide/connection/loader/#pacchetti-di-componenti)).
 

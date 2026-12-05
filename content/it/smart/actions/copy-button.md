@@ -5,7 +5,7 @@ description: "Copia un valore o il testo di un elemento, mostra una spunta di co
 
 # Pulsante di copia
 
-:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.9]{variant=outline scheme=on-surface size=1/2}
 
 Il pulsante copia negli appunti un valore, ad esempio una chiave, un comando o un collegamento. Per confermare la copia, l’icona diventa brevemente un segno di spunta e il lettore di schermo annuncia «Copiato». Se gli appunti non sono disponibili, il pulsante seleziona il testo per consentire la copia manuale.
 
@@ -245,13 +245,13 @@ Variabili pubbliche con nomi stabili. Imposta il valore sull’elemento o su un 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-button-copy>`, contratto `smart.button-copy` versione `1.7.8` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-button-copy>`, contratto `smart.button-copy` versione `1.7.9` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle versioni successive. Funziona in Studio e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo riconosce un pulsante. Assegna un’etichetta o `aria-label`. Comandi da tastiera: `Tab`, `Enter`, `Spazio`. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button-copy` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button-copy` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-copy` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-copy` |
 
 ## Vedi anche
 

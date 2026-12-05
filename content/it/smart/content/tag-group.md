@@ -5,7 +5,7 @@ description: "Raggruppa tag e filtri in una riga con navigazione da tastiera, se
 
 # Gruppo di tag
 
-:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.2]{variant=outline scheme=on-surface size=1/2}
 
 Un gruppo di [tag](/it/smart/content/tags/) può contenere valori selezionati rimovibili, filtri sopra un elenco o etichette di una cella, di una scheda o di un articolo. La pagina fornisce i tag. Il gruppo ne gestisce la spaziatura, la riga con «+N», la navigazione da tastiera e la semantica di elenco. Per scegliere fra due-cinque opzioni considera il [selettore a segmenti](/it/smart/actions/segmented/).
 
@@ -125,13 +125,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-tag-group>`, contratto `smart.tag-group`, versione `1.2.1` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-tag-group>`, contratto `smart.tag-group`, versione `1.2.2` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Elenco con nome da etichetta o `aria-label`. Tab raggiunge la riga una sola volta. Le frecce percorrono i tag e «+N», Home ed End raggiungono gli estremi. Canc o Backspace richiedono la rimozione del tag con focus e passano a quello vicino. Invio o la barra spaziatrice aprono «+N» ed Esc chiude il pannello. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tag-group` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tag-group` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag-group` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag-group` |
 
 ## Vedi anche
 

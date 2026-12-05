@@ -27,8 +27,8 @@ Il set dipende da `view`. Dichiara entrambi nella pagina:
 
 I dati della release provengono dal catalogo `@simai-studio/sets` e dal manifesto del set.
 
-- Versione: **1.1.2**, release `chat-781e310b0302`, 27 novembre 2026. Built del SIMAI Framework `ui-4f5678e8c0ed` (core `>=1.58.0`).
-- Componenti: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- Versione: **1.2.0**, release `chat-1b76c55e12c8` del 1° dicembre 2026, basata su SIMAI Framework `ui-4f5678e8c0ed` (core `>=1.58.0`).
+- Componenti: `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - Pacchetto npm: `@simai-studio/chat`. Dichiarazione nella pagina: `data-sf-sets="chat"`.
 - Licenza Pro. Gratuito per le piccole imprese e per gli usi non commerciali. Per gli altri utilizzi occorre una licenza commerciale SIMAI.
 - Set richiesto: `view` `>=1.3.0 <2.0.0`

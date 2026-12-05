@@ -7,7 +7,7 @@ description: "Il componente mostra la gerarchia delle sezioni e dei blocchi di u
 
 :badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
 
-La struttura presenta l’email come un elenco: le impostazioni del messaggio, una riga per ogni blocco nell’ordine in cui appare e un comando per richiedere un altro blocco. Il componente `<sf-mail-structure>` comunica le richieste dell’utente all’applicazione, che conserva l’email, la modifica e restituisce le righe aggiornate.
+Il pannello mostra le impostazioni dell’e-mail, una riga per ogni blocco nell’ordine del messaggio e un controllo per aggiungere blocchi. Comunica le richieste dell’utente. L’applicazione aggiorna l’e-mail e restituisce le righe. Posiziona il pannello nella colonna sinistra dell’editor, accanto alla libreria.
 
 **Componente del set `mail`.** Il componente è distribuito con [SIMAI Mail](/it/sets/mail/) (`simai/ui-mail`, pacchetto npm `@simai-studio/mail`) e usa la licenza [Pro](/it/sets/licence/). Le versioni dei componenti inclusi nella release si trovano in [Posta](/it/sets/mail/#release-del-set).
 

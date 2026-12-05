@@ -5,7 +5,7 @@ description: "Permette di scegliere un solo valore, ad esempio periodo, vista, f
 
 # Selettore segmentato
 
-:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.6]{variant=outline scheme=on-surface size=1/2}
 
 Il selettore segmentato applica subito una sola scelta fra più valori, ad esempio il periodo di un rapporto, la vista di un elenco, un filtro o il tema. L’aspetto predefinito è una traccia con un indicatore sotto il segmento selezionato. L’altra variante affianca più pulsanti e riempie quello selezionato. Entrambe supportano gli stessi comandi da tastiera, gli stessi eventi e lo stesso comportamento nei moduli.
 
@@ -389,13 +389,13 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-segmented>`, contratto `smart.segmented` versione `1.8.4` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-segmented>`, contratto `smart.segmented` versione `1.8.6` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle versioni successive. Funziona in Studio e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo lo annuncia come gruppo di pulsanti di opzione. Fornisci un’etichetta o `aria-label`. Tasti supportati: `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/segmented` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-segmented` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
 
 ### Per lo sviluppatore
 

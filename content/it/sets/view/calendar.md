@@ -7,7 +7,7 @@ description: "Il calendario mostra i record nel tempo e comunica all’applicazi
 
 :badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-calendar>` visualizza i record nelle date corrispondenti. Offre una vista mensile su sei settimane, le viste settimana e giorno suddivise in ore e un elenco per giorno. Con mouse, tocco o tastiera puoi spostare un record a un altro giorno od orario oppure ridimensionarlo dal bordo. Il calendario mostra subito la nuova posizione. L’applicazione salva la modifica oppure la rifiuta e ne indica il motivo.
+Il calendario mostra i record per data, con una griglia mensile di sei settimane, una vista settimanale o giornaliera per ora oppure un elenco per giorno. Usa il mouse, il tocco o la tastiera per spostare un record o ridimensionarlo trascinandone il bordo. Il calendario mostra subito la nuova posizione. L’applicazione salva la modifica oppure spiega perché la rifiuta. Usa il calendario quando la data è il criterio principale per organizzare i record.
 
 **Componente del set `view`, in anteprima.** È distribuito con [SIMAI View](/it/sets/view/) (`simai/ui-view`, pacchetto npm `@simai-studio/view`), con licenza [Pro](/it/sets/licence/). La versione del componente nella release del set è indicata in [Viste dei dati](/it/sets/view/#release-del-set).
 
@@ -64,7 +64,7 @@ La griglia ha un solo arresto della scheda. Utilizzare i tasti freccia per spost
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-576ff3348e33`, costruito contro la versione di Framework  `ui-da57c86bfa12`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-b3726e054f88`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 
@@ -135,5 +135,5 @@ Tutti gli eventi vengono attivati sull’elemento e sulla bolla. Vedere  [Nomi e
 
 ### Origine
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`

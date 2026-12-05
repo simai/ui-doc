@@ -7,7 +7,7 @@ description: "La vista a schede mostra una raccolta di record con le informazion
 
 :badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-cards>` mostra i record in una griglia. Ogni scheda contiene una copertina (l’immagine di un campo file), il titolo e fino a quattro campi. Il numero di colonne dipende dallo spazio disponibile. Selezionando «Mostra altri» sotto la griglia, l’applicazione restituisce il gruppo successivo di record, che viene aggiunto in coda.
+La vista a schede dispone i record in una griglia che adatta il numero di colonne allo spazio disponibile. Ogni scheda ha un’immagine di copertina proveniente da un campo file, un titolo e fino a quattro campi. Mostra altro chiede all’applicazione un altro gruppo di record e li aggiunge alla fine della griglia. Usa le schede per record riconoscibili dall’immagine, come prodotti, foto o documenti con copertina.
 
 **Componente del set `view`, in anteprima.** È distribuito con [SIMAI View](/it/sets/view/) (`simai/ui-view`, pacchetto npm `@simai-studio/view`), con licenza [Pro](/it/sets/licence/). La versione del componente nella release del set è indicata in [Viste dei dati](/it/sets/view/#release-del-set).
 
@@ -71,7 +71,7 @@ I tasti freccia navigano nella griglia per riga. Invio apre un record, Spazio se
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-576ff3348e33`, costruito contro la versione di Framework  `ui-da57c86bfa12`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-b3726e054f88`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 
@@ -135,5 +135,5 @@ Tutti gli eventi vengono attivati sull’elemento e sulla bolla. Vedere  [Nomi e
 
 ### Origine
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards/rule.js#name=cl-view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards/rule.js#name=cl-view-cards`

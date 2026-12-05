@@ -7,7 +7,7 @@ description: "Come proporre e inserire nell’email i blocchi disponibili nella 
 
 :badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
 
-La libreria mostra i blocchi disponibili nell’editor di email. Puoi cercarli, filtrarli per categoria e scegliere una variante per l’intestazione o il piè di pagina. L’applicazione decide dove inserire il blocco selezionato. Il componente `<sf-mail-library>` non modifica direttamente l’email.
+La libreria raggruppa per funzione i blocchi disponibili. Offre filtri per categoria, ricerca per titolo e descrizione e varianti per intestazione e piè di pagina. Ogni riga comunica la scelta dell’utente. L’applicazione decide dove inserire il blocco e aggiorna l’e-mail. Posiziona la libreria nella colonna sinistra dell’editor.
 
 **Componente del set `mail`.** Il componente è distribuito con [SIMAI Mail](/it/sets/mail/) (`simai/ui-mail`, pacchetto npm `@simai-studio/mail`) e usa la licenza [Pro](/it/sets/licence/). Le versioni dei componenti inclusi nella release si trovano in [Posta](/it/sets/mail/#release-del-set).
 

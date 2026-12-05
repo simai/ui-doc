@@ -7,7 +7,7 @@ description: "Come mostrare le conversazioni disponibili, indicare quella aperta
 
 :badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-threads>` mostra le conversazioni con un assistente o con altre persone, dalla più recente. Le raggruppa per giorno dell’ultima modifica, evidenzia quella aperta e permette di rinominarle sul posto o archiviarle. Quando diventa visibile la fine dell’elenco, richiede la pagina successiva. L’applicazione fornisce le conversazioni.
+L’elenco mostra le conversazioni con assistenti o altre persone, a partire dalle più recenti. Raggruppa le conversazioni per data dell’ultima modifica, contrassegna quella aperta e consente di rinominarla o archiviarla direttamente. Quando si raggiunge la fine dell’elenco, chiede la pagina successiva. L’applicazione fornisce le conversazioni. Posiziona l’elenco nella colonna laterale della chat.
 
 **Componente del set `chat`.** Il componente è distribuito con [SIMAI Chat](/it/sets/chat/) (`simai/ui-chat`, pacchetto npm `@simai-studio/chat`) e usa la licenza [Pro](/it/sets/licence/). L’esempio e il riferimento in questa pagina usano la release del set caricata dal sito. Il badge indica la versione del componente in quella release. Per le versioni di tutti i componenti vedi [Chat](/it/sets/chat/#release-del-set).
 
@@ -92,7 +92,7 @@ In `avatar`, `shape` ammette `circle` (predefinito, una persona) o `square` (gru
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-781e310b0302`, costruito contro la versione di Framework  `ui-da57c86bfa12`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 
@@ -165,5 +165,5 @@ Tutti gli eventi vengono attivati sull’elemento e sulla bolla. Vedere  [Nomi e
 
 ### Origine
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`

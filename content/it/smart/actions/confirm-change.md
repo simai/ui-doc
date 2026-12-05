@@ -5,7 +5,7 @@ description: "Chiede di confermare una modifica mostrando il valore precedente e
 
 # Conferma di una modifica
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.10.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
 
 La scheda mostra ogni valore prima e dopo la modifica proposta e chiede all’utente di scegliere. «Conferma» è il pulsante principale, mentre «Rifiuta» ha un’enfasi minore. Sotto i pulsanti compare la scadenza. Dopo la risposta rimane visibile soltanto l’esito. Usa la scheda per una proposta dell’assistente, una correzione di un collega o un’importazione da approvare prima del salvataggio. Il clic genera un evento. Spetta all’applicazione eseguire la modifica.
 
@@ -90,13 +90,14 @@ card.addEventListener('sf-confirm-change-answer', async (event) => {
 | :--- | :--- | :--- | :--- | :--- |
 | `heading` | stringa | vuoto | — | Descrive la modifica. In assenza di un valore, il titolo è «Cosa cambierà». |
 | `heading-level` | stringa | `3` | `2`, `3`, `4`, `5`, `6` | Livello del titolo nel punto del documento in cui compare la scheda. |
-| `state` | stringa | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | Con `open` si può rispondere. Un clic imposta `pending` durante l’invio. Negli stati `accepted`, `declined` e `expired` compare soltanto l’esito. Se l’utente rifiuta dalla scheda, questa si nasconde (`hidden`) e il focus torna con il suo indicatore all’elemento che ha posto la domanda. Se questo manca, passa all’elemento attivabile più vicino o al successivo nella pagina. Lo stato `declined` impostato dall’applicazione senza un rifiuto locale rimane visibile. |
+| `state` | stringa | `open` | `open`, `pending`, `waiting`, `accepted`, `declined`, `expired` | Con `open` si può rispondere. L’attivazione di un pulsante imposta `pending` durante l’invio. `waiting` indica che la risposta è stata inviata e attende la conferma di un’altra persona. I pulsanti di risposta vengono nascosti e sotto l’icona dell’orologio compare `waiting-text`. L’applicazione imposta `waiting` e decide quando passare a `accepted`, `declined` o `expired`. Questi ultimi tre stati mostrano solo l’esito. Se l’utente rifiuta qui, il componente si nasconde (`hidden`). Il focus, con un indicatore visibile, torna al controllo che ha aperto la domanda, a un elemento vicino che può ricevere il focus o all’elemento successivo della pagina. Uno stato `declined` impostato dall’applicazione senza una risposta locale resta visibile. |
 | `expires-at` | stringa | vuoto | — | Scadenza in formato ISO 8601. Prima della scadenza, sotto i pulsanti compare un orario formattato da sf-time, ad esempio «Puoi confermare fino alle 23:30» o «… fino a domani alle 10:00». Il suggerimento riporta l’istante esatto e il fuso orario. Alla scadenza la scheda ancora aperta scade ed emette `sf-confirm-change-expired` una sola volta. |
 | `change-id` | stringa | vuoto | — | Identificatore della modifica nell’applicazione. Viene restituito in ogni evento. |
 | `disabled` | sì/no | no | — | Il pulsante di conferma rimane visibile ma inattivo, ad esempio durante un altro invio. È comunque possibile rifiutare, premere Escape o chiudere la finestra. |
 | `status` | stringa | vuoto | vuoto, `danger` | Indica l’effetto della conferma (C25, come per sf-confirm). Per un’eliminazione o un’altra azione irreversibile, `danger` mostra la conferma come pulsante pieno di pericolo. Senza questa impostazione il pulsante principale usa il colore pieno `primary` (C183 (6)). Il rifiuto mantiene un’enfasi minore in entrambi i casi. |
 | `accept-text` | stringa | — | — | Etichetta del pulsante di conferma. Se vuota, usa «Conferma» nella lingua della pagina. |
 | `decline-text` | stringa | — | — | Etichetta della risposta negativa. Se vuota, usa «Rifiuta» nella lingua della pagina. |
+| `waiting-text` | stringa | — | — | Testo di stato mentre la modifica è in attesa di conferma da parte di un’altra persona (stato `waiting`). Se vuoto, mostra «In attesa di conferma» nella lingua della pagina. |
 | `changes` | elenco di oggetti | `[]` | — | Valori in formato JSON per il markup. La proprietà impostata dallo script ha la precedenza. |
 
 #### Comuni a tutti i componenti
@@ -131,10 +132,10 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-confirm-change>`, contratto `smart.confirm-change` versione `1.10.7` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-confirm-change>`, contratto `smart.confirm-change` versione `1.11.0` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle prossime versioni e richiede un’applicazione collegata tramite una porta. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo lo annuncia come regione della pagina. Il componente assegna da sé il nome accessibile. Tasti supportati: `Tab`, `Enter`, `Spazio`. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm-change` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm-change` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |

@@ -5,7 +5,7 @@ description: "Avvia un’azione con un pulsante compatto dotato di una sola icon
 
 # Pulsanti con icona
 
-:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
 
 Un pulsante con icona avvia un’azione come modificare, condividere, chiudere o aprire un menu. Usalo nelle barre degli strumenti e nelle righe di una tabella quando manca spazio per il testo e l’icona è riconoscibile. In caso di dubbio, scegli un [pulsante con etichetta](/it/smart/actions/buttons/).
 
@@ -351,13 +351,13 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-button-icon>`, contratto `smart.button-icon` versione `1.14.2` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-button-icon>`, contratto `smart.button-icon` versione `1.14.3` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Pulsante con nome accessibile. Tab porta il focus sul pulsante. Invio e la barra spaziatrice lo attivano. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button-icon` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button-icon` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-icon` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-icon` |
 
 ### Per lo sviluppatore
 

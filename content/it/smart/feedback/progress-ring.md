@@ -5,7 +5,7 @@ description: "Mostra una quantità o una percentuale di completamento in un anel
 
 # Anello di avanzamento
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
 
 L’anello mostra un valore da 0 a 100 e occupa lo spazio di un controllo, per esempio in una barra degli strumenti, in un pannello laterale o intorno a un avatar. Per un’operazione lunga nel corpo della pagina usa una [barra di avanzamento](/it/smart/feedback/progress-bar/); per una semplice attesa di durata sconosciuta usa un [indicatore di attesa](/it/smart/feedback/spinner/).
 
@@ -172,13 +172,13 @@ Il componente non emette eventi propri. Per gli eventi comuni vedi [Modello del 
 
 | | |
 |:---|:---|
-| Tag | `<sf-progress-ring>`, contratto `smart.progress-ring`, versione `1.8.0` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-progress-ring>`, contratto `smart.progress-ring`, versione `1.8.1` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Viene annunciata come indicatore di avanzamento. È necessaria un’etichetta o un nome tramite `aria-label`. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-ring` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-ring` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-ring` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-ring` |
 
 ## Vedi anche
 

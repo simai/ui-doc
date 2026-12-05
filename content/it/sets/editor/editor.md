@@ -7,9 +7,9 @@ description: "L’editor a blocchi permette di comporre la struttura e i contenu
 
 :badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-editor>` è l’editor a blocchi delle pagine SIMAI. Layout e testo condividono lo stesso documento e lo stesso editor. Si lavora a diversi livelli: fai clic sul testo per scrivere, accanto al testo per selezionare il blocco, usa `Esc` per salire di un livello e `Enter` per scendere.
+L’editor delle pagine SIMAI riunisce layout e testo nello stesso documento. Fai clic sul testo per scrivere o accanto al testo per selezionare il blocco. Premi `Esc` per salire di un livello o `Enter` per scendere.
 
-Dopo ogni modifica l’elemento emette `change` con il nuovo documento, che viene salvato dall’applicazione. Per le nuove pagine usa `<sf-editor>`: permette di modificare sia il layout sia il testo e apre anche i documenti del precedente editor a flusso unico, [editor di contenuti](/it/pro/editor/editor-content/). Il componente `<sf-editor>` è distribuito nel set [`editor`](/it/sets/editor/). Per aggiungere blocchi personalizzati al catalogo dell’editor vedi [Blocchi personalizzati](/it/sets/editor/blocks/).
+Dopo ogni modifica l’elemento emette `change` con il nuovo documento, che viene salvato dall’applicazione. Usa questo editor per assemblare pagine a blocchi e modificare il testo nello stesso punto. Può aprire anche i documenti del precedente editor a flusso unico, [editor di contenuti](/it/pro/editor/editor-content/). Il componente `<sf-editor>` è distribuito nel set [`editor`](/it/sets/editor/). Per aggiungere blocchi personalizzati al catalogo dell’editor vedi [Blocchi personalizzati](/it/sets/editor/blocks/).
 
 ## Esempio
 
@@ -130,7 +130,7 @@ La notazione corrisponde all’attributo  `data-sf-shortcut`  per  [tasti](/it/c
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `editor`  manifesto nella versione  `editor-bf638d73f3ea`, costruito contro la versione di Framework  `ui-da57c86bfa12`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `editor`  manifesto nella versione  `editor-bf638d73f3ea`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

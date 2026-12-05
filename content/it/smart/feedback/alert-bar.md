@@ -169,12 +169,12 @@ Gli eventi vengono emessi dall’elemento e risalgono il DOM. I verbi dei nomi s
 | | |
 |:---|:---|
 | Tag | `<sf-alert-bar>`, contratto `smart.alert-bar`, versione `1.8.0` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È stato verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento del codice, il server riserva un blocco con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Viene annunciata come regione con nome. `Tab` raggiunge il link di azione, il pulsante di conferma, l’orario della voce visibile con il suo suggerimento, «altri N» e il comando di chiusura o riduzione. Nell’elenco aperto raggiunge le azioni, le conferme e le chiusure di ogni riga. Gli orari delle righe sono testo. `Invio` o la barra spaziatrice attivano i pulsanti; `Invio` apre il link. `Esc` chiude l’elenco da qualsiasi punto della barra o dell’elenco e riporta il focus su «altri N». |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/alert-bar` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-alert-bar` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert-bar` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert-bar` |
 
 ## Vedi anche
 

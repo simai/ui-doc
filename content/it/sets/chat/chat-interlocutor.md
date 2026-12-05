@@ -7,7 +7,7 @@ description: "Come proporre un interlocutore e consentire la scelta tra persone 
 
 :badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-interlocutor>` mostra l’interlocutore corrente e permette di sceglierne un altro. Il server fornisce l’elenco. L’elemento lo visualizza e segnala la scelta. Ogni conversazione ha un solo interlocutore. Scegliendone un altro, si chiede all’applicazione di aprire una nuova conversazione.
+Il selettore mostra con chi stai conversando e permette di scegliere un altro interlocutore. L’applicazione fornisce l’elenco e il componente comunica la scelta. Ogni conversazione appartiene a un solo interlocutore. Se ne scegli un altro, il componente chiede all’applicazione di avviare una nuova conversazione. Posiziona il selettore sopra il flusso della chat quando ci sono più interlocutori.
 
 **Componente del set `chat`.** Il componente è distribuito con [SIMAI Chat](/it/sets/chat/) (`simai/ui-chat`, pacchetto npm `@simai-studio/chat`) e usa la licenza [Pro](/it/sets/licence/). L’esempio e il riferimento in questa pagina usano la release del set caricata dal sito. Il badge indica la versione del componente in quella release. Per le versioni di tutti i componenti vedi [Chat](/it/sets/chat/#release-del-set).
 
@@ -78,7 +78,7 @@ Variabili pubbliche: `--sf-chat-interlocutor-color`, `--sf-chat-interlocutor-ico
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-781e310b0302`, costruito contro la versione di Framework  `ui-da57c86bfa12`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 
@@ -125,8 +125,8 @@ Tutti gli eventi vengono attivati sull’elemento e sulla bolla. Vedere  [Nomi e
 
 ### Origine
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
 
 ## Vedi anche
 

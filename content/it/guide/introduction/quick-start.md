@@ -11,7 +11,7 @@ Per creare la prima pagina bastano un browser, un editor di testo e un server HT
 
 Questo esempio mostra una pagina minima con gli stili di Core, i token, le classi di utilità e un componente basato su classi.
 
-Crea una cartella vuota e salva il file seguente come `index.html`. La CDN distribuisce il framework dal pacchetto npm `@simai-studio/ui`. Tutti e tre gli URL specificano la versione `5.20261128.1600` del pacchetto, corrispondente alla release `ui-da57c86bfa12`. Per usare un’altra release, sostituisci la versione in tutti e tre gli URL. Vedi [Come fissare una release](/it/guide/connection/versions/).
+Crea una cartella vuota e salva il file seguente come `index.html`. La CDN distribuisce il framework dal pacchetto npm `@simai-studio/ui`. Tutti e tre gli URL specificano la versione `5.20261203.445` del pacchetto, corrispondente alla release `ui-22467e65a6a9`. Per usare un’altra release, sostituisci la versione in tutti e tre gli URL. Vedi [Come fissare una release](/it/guide/connection/versions/).
 
 ```html
 <!doctype html>
@@ -21,7 +21,7 @@ Crea una cartella vuota e salva il file seguente come `index.html`. La CDN distr
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>La mia prima pagina con SIMAI Framework</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +37,8 @@ Crea una cartella vuota e salva il file seguente come `index.html`. La CDN distr
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

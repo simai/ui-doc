@@ -7,7 +7,7 @@ description: "Il pannello modifica le proprietà dell’elemento selezionato nel
 
 :badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
 
-Il pannello delle proprietà occupa la colonna destra dell’editor di email. L’utente vi configura il blocco selezionato tramite intestazione con azioni, percorso, schede, sezioni e campi. Il componente `<sf-mail-inspector>` costruisce il modulo dai dati ricevuti. L’applicazione gestisce il messaggio, lo spazio di archiviazione e la validazione degli indirizzi. Fornisce i valori, gli errori, i suggerimenti e i segnaposto dei campi nella lingua dell’utente, riceve le azioni e restituisce il modulo aggiornato.
+Il pannello delle proprietà consente di configurare il blocco selezionato in un modulo con intestazione, azioni, percorso di navigazione, schede, sezioni e campi dell’editor. L’applicazione fornisce valori, errori, suggerimenti e segnaposto nella lingua dell’utente. Gestisce i dati dell’e-mail, l’archiviazione, le regole sugli indirizzi e la convalida. Il pannello comunica le azioni dell’utente e visualizza il modulo che l’applicazione restituisce. Posizionalo a destra dell’area di lavoro.
 
 **Componente del set `mail`.** Il componente è distribuito con [SIMAI Mail](/it/sets/mail/) (`simai/ui-mail`, pacchetto npm `@simai-studio/mail`) e usa la licenza [Pro](/it/sets/licence/). Le versioni dei componenti inclusi nella release si trovano in [Posta](/it/sets/mail/#release-del-set).
 

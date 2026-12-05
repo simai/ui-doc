@@ -13,7 +13,7 @@ I set di componenti (pro, view, chat, mail, editor, effects, chart) espongono le
 
 ## Nomi pubblici per livello
 
-Questa sezione deriva dal contratto della release `ui-da57c86bfa12` (`core/contracts/public-js-api.json`) e viene aggiornata con ogni release.
+Questa sezione deriva dal contratto della release `ui-22467e65a6a9` (`core/contracts/public-js-api.json`) e viene aggiornata con ogni release.
 
 ### Core
 

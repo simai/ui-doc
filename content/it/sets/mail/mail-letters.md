@@ -7,7 +7,7 @@ description: "Come mostrare e selezionare i messaggi da aprire nell’editor."
 
 :badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
 
-L’elenco delle email nell’editor permette di cercare per titolo e cambiare l’ordinamento. Ogni riga offre l’apertura del messaggio e, nel menu ⋯, i comandi per copiarlo, rinominarlo o eliminarlo. Il componente `<sf-mail-letters>` segnala la scelta dell’utente. L’applicazione fornisce, conserva e aggiorna le email.
+L’elenco mostra le e-mail dell’utente. Consente di cercare per titolo, cambiare l’ordinamento e aprire un’e-mail dalla sua riga. Il menu ⋯ offre le azioni per copiare, rinominare ed eliminare. Il componente comunica la scelta. L’applicazione fornisce, salva e aggiorna le e-mail. Usa l’elenco nella prima pagina dell’editor di e-mail.
 
 **Componente del set `mail`.** Il componente è distribuito con [SIMAI Mail](/it/sets/mail/) (`simai/ui-mail`, pacchetto npm `@simai-studio/mail`) e usa la licenza [Pro](/it/sets/licence/). Le versioni dei componenti inclusi nella release si trovano in [Posta](/it/sets/mail/#release-del-set).
 

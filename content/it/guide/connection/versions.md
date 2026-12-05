@@ -5,14 +5,14 @@ description: "Insieme alle altre dipendenze, il progetto conserva l’identifica
 
 # Versioni
 
-Registra l’identificatore della release del Framework, la ricevuta di ogni pacchetto di prodotto collegato e gli indirizzi da cui vengono caricati. Puoi usare un file di lock nella radice del repository del progetto, per esempio `simai-framework.lock.json`. Scegli il formato più adatto al progetto: il Framework non legge questo file. Se il file manca, identifica la release a partire dall’indirizzo da cui la pagina carica `distr/`. Con un CDN, usa la versione del pacchetto npm nell’indirizzo: il campo `simai` del pacchetto indica la release e il commit (vedi [Pacchetto npm](/it/guide/connection/delivery/#pacchetto-npm)). Se ospiti una copia locale, usa il commit completo da cui è stata ricavata. Registra subito la release nel file di lock. Il numero in `VERSION` non è sufficiente per identificarla. Ecco i dati minimi per la release `ui-da57c86bfa12` con il pacchetto di prodotto `pro` compilato per quella release:
+Registra l’identificatore della release del Framework, la ricevuta di ogni pacchetto di prodotto collegato e gli indirizzi da cui vengono caricati. Puoi usare un file di lock nella radice del repository del progetto, per esempio `simai-framework.lock.json`. Scegli il formato più adatto al progetto: il Framework non legge questo file. Se il file manca, identifica la release a partire dall’indirizzo da cui la pagina carica `distr/`. Con un CDN, usa la versione del pacchetto npm nell’indirizzo: il campo `simai` del pacchetto indica la release e il commit (vedi [Pacchetto npm](/it/guide/connection/delivery/#pacchetto-npm)). Se ospiti una copia locale, usa il commit completo da cui è stata ricavata. Registra subito la release nel file di lock. Il numero in `VERSION` non è sufficiente per identificarla. Ecco i dati minimi per la release `ui-22467e65a6a9` con il pacchetto di prodotto `pro` compilato per quella release:
 
 ```json
 {
   "framework": {
-    "release": "ui-da57c86bfa12",
-    "commit": "da57c86bfa12fe4449c50b5a412028220d5beb3b",
-    "npm": "@simai-studio/ui@5.20261128.1600",
+    "release": "ui-22467e65a6a9",
+    "commit": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
+    "npm": "@simai-studio/ui@5.20261203.445",
     "distr_archive_sha256": "<runtime_sources.core.archive_sha256 dalla scheda di release>",
     "distr_tree": "<runtime_sources.core.runtime_tree dalla scheda di release>"
   },
@@ -20,7 +20,7 @@ Registra l’identificatore della release del Framework, la ricevuta di ogni pac
     "pro": {
       "receipt": "<percorso della ricevuta del pacchetto>",
       "source_revision": "cfaab360bb397013e3eadec139b60b9d9b9f14e4",
-      "framework": "ui-da57c86bfa12",
+      "framework": "ui-22467e65a6a9",
       "manifest_sha256": "<output.manifest_sha256 dalla ricevuta>"
     }
   }

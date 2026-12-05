@@ -5,7 +5,7 @@ description: "Consente di scegliere una sola immagine e di visualizzarla, sostit
 
 # Campo immagine
 
-:badge[sf-input-image]{variant=outline scheme=on-surface size=1/2} :badge[1.10.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-image]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
 
 Il campo immagine accetta una sola immagine in un modulo, per esempio un logo, una copertina o la foto di un prodotto o di un dipendente. Mostra miniatura, nome e dimensione del file, con i pulsanti «Sostituisci…» e «Rimuovi». Puoi anche trascinare o incollare un file, modificarne l’inquadratura, impostare il punto focale e scrivere una descrizione. Per più file usa il [controllo di caricamento](/it/smart/forms/file-upload/).
 
@@ -241,13 +241,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-input-image>`, contratto `smart.input-image`, versione `1.10.7` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-input-image>`, contratto `smart.input-image`, versione `1.10.8` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva un blocco con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Gruppo con etichetta o nome accessibile. Tab raggiunge i pulsanti, Invio e la barra spaziatrice li attivano. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-image` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-image` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-image` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-image` |
 
 ## Vedi anche
 

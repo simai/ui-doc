@@ -7,7 +7,7 @@ description: "La bacheca raggruppa i record in colonne e permette di selezionarl
 
 :badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-board>` dispone i record in colonne. Ogni colonna corrisponde a un valore dello stesso campo, ad esempio stato dell’ordine, scelta, responsabile o valore booleano. Ogni scheda rappresenta un record. Spostandola in un’altra colonna cambia il valore del campo; l’applicazione salva la modifica. L’intestazione mostra il nome della colonna, il numero di record e gli importi totali. Nell’interfaccia questa vista si chiama «Kanban».
+La bacheca raggruppa i record in colonne secondo il valore di un campo, come lo stato di un ordine, un’opzione, la persona responsabile o un valore sì/no. Ogni scheda rappresenta un record. Quando una scheda passa a un’altra colonna, l’applicazione salva il nuovo valore del campo. L’intestazione della colonna mostra il nome, il numero di record e i totali monetari. Nell’interfaccia questa vista si chiama Kanban. Usala quando i record passano attraverso varie fasi.
 
 **Componente del set `view`, in anteprima.** È distribuito con [SIMAI View](/it/sets/view/) (`simai/ui-view`, pacchetto npm `@simai-studio/view`), con licenza [Pro](/it/sets/licence/). La versione del componente nella release del set è indicata in [Viste dei dati](/it/sets/view/#release-del-set).
 
@@ -94,7 +94,7 @@ La scheda ha un arresto della scheda. Spostamento sinistro e destro tra le colon
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-576ff3348e33`, costruito contro la versione di Framework  `ui-da57c86bfa12`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-b3726e054f88`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 
@@ -156,5 +156,5 @@ Tutti gli eventi vengono attivati sull’elemento e sulla bolla. Vedere  [Nomi e
 
 ### Origine
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board/rule.js#name=cl-view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board/rule.js#name=cl-view-board`

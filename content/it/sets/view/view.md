@@ -5,7 +5,7 @@ description: "Il componente sf-view coordina il caricamento dei record e le dive
 
 # Vista dei dati
 
-`<sf-view>` collega un elenco all’applicazione. Quando l’utente cerca, filtra, ordina i dati, cambia pagina o seleziona un’azione, il componente invia una richiesta, ad esempio `query.change`. L’applicazione gestisce i record e la rete e restituisce i dati. La vista inoltra la risposta alla tabella, alla bacheca, alle schede o al calendario e alla barra di paginazione.
+La vista dati collega un elenco di record all’applicazione. Quando l’utente cerca, filtra, ordina, cambia pagina o seleziona un’azione, la vista comunica la richiesta. L’applicazione gestisce l’archiviazione e le chiamate di rete e restituisce i record. La vista trasmette la risposta alla tabella, bacheca, griglia di schede o calendario e ai controlli di paginazione. Usala per integrare una qualsiasi di queste modalità di visualizzazione.
 
 **Componente del set `view`.** Il componente è distribuito con [SIMAI View](/it/sets/view/) (`simai/ui-view`, pacchetto npm `@simai-studio/view`) e usa la licenza [Pro](/it/sets/licence/). Questa pagina mostra una tabella. Per le altre modalità vedi [Bacheca](/it/sets/view/board/), [Schede](/it/sets/view/cards/) e [Calendario](/it/sets/view/calendar/). Per le versioni dei componenti nella release del set vedi [Viste dei dati](/it/sets/view/#release-del-set).
 

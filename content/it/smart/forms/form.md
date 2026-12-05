@@ -5,7 +5,7 @@ description: "Come definire campi, gruppi, etichette e regole di validazione, mo
 
 # Modulo
 
-:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.16.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
 
 Definisci i campi e i loro valori. Il modulo li dispone in gruppi e aggiunge etichette, asterischi per i campi obbligatori, aiuto, messaggi di errore, riepilogo e pulsanti. Usa lo stesso sistema di campi delle schede dei record, delle tabelle e dei filtri. È adatto alla modifica di un record, alle impostazioni di una pagina o di un blocco e alle richieste inviate dal sito. Per un menu vedi [Impostazioni](/it/smart/navigation/settings/). Per comporre il modulo a mano vedi [Campi del modulo](/it/guide/components/form-fields/).
 
@@ -203,13 +203,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-form>`, contratto `smart.form`, versione `1.16.0` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Tag | `<sf-form>`, contratto `smart.form`, versione `1.17.0` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Regione con ruolo `form` e nome accessibile. Tab percorre campi e pulsanti, Invio invia da un campo a riga singola. Dopo un invio con più errori, il riepilogo riceve il focus; i suoi collegamenti portano ai rispettivi campi. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/form` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-form` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/form` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-form` |
 
 ## Vedi anche
 

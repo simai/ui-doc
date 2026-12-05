@@ -223,12 +223,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-input-rich>`, contratto `smart.input-rich` versione `1.11.1` |
-| Distribuzione | Versione del Framework `ui-da57c86bfa12` |
+| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento compare un segnaposto a blocco. Il server imposta `data-sf-skeleton="block"`. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo annuncia un campo di testo. Assegna un’etichetta o `aria-label`. `Tab` porta alla barra (un’unica tappa), poi al testo e infine fuori dal campo. `←`, `→`, `Home` e `End` spostano il focus tra i pulsanti. `Ctrl/Cmd+B` e `Ctrl/Cmd+I` attivano e disattivano grassetto e corsivo; `Ctrl/Cmd+K` apre il campo dell’indirizzo. `Ctrl/Cmd+Z` annulla, `Ctrl/Cmd+Shift+Z` e `Ctrl/Cmd+Y` ripetono. Nel campo del collegamento `Enter` applica l’indirizzo e `Esc` chiude. |
-| Sorgente | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-rich` |
-| Regola delle classi | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-rich` |
+| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-rich` |
+| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-rich` |
 
 ## Vedi anche
 

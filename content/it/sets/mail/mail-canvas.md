@@ -7,7 +7,7 @@ description: "Il componente mostra il messaggio in composizione e permette di se
 
 :badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
 
-L’area di lavoro mostra l’email come apparirà al destinatario: un frame con gli script disabilitati contiene l’email, sopra si trovano il selettore della larghezza e gli avvisi di anteprima obsoleta o di dimensioni elevate. I contorni dei blocchi, la barra delle azioni e un albero accessibile da tastiera (`sf-editor-overlay`) si sovrappongono all’anteprima. Il componente `<sf-mail-canvas>` riceve dall’applicazione l’HTML già generato e i dati associati e comunica le azioni dell’utente.
+L’area di lavoro mostra l’e-mail come apparirà ai destinatari. Comprende un’anteprima in un riquadro che impedisce l’esecuzione di script, un selettore della larghezza e avvisi per un’anteprima non aggiornata o un’e-mail troppo pesante. Sopra l’anteprima appaiono i contorni dei blocchi, una barra delle azioni e un albero navigabile da tastiera. L’applicazione fornisce l’HTML renderizzato e i relativi dati. L’area di lavoro comunica le azioni dell’utente. Posizionala al centro dell’editor di e-mail.
 
 **Componente del set `mail`.** Il componente è distribuito con [SIMAI Mail](/it/sets/mail/) (`simai/ui-mail`, pacchetto npm `@simai-studio/mail`) e usa la licenza [Pro](/it/sets/licence/). Le versioni dei componenti inclusi nella release si trovano in [Posta](/it/sets/mail/#release-del-set).
 
