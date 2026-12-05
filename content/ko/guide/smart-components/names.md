@@ -233,7 +233,7 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 ### 컴포넌트별 이전 이름
 
-이 섹션은 `ui-da57c86bfa12` 릴리스 및 패키지 매니페스트에서 생성하며 매니페스트와 함께 갱신합니다. 이전 이름은 마지막 열의 날짜까지 작동하며 `SF.deprecations`에 기록됩니다. 새 마크업에서는 첫 번째 열의 이름을 사용하세요.
+이 섹션은 `ui-22467e65a6a9` 릴리스 및 패키지 매니페스트에서 생성하며 매니페스트와 함께 갱신합니다. 이전 이름은 마지막 열의 날짜까지 작동하며 `SF.deprecations`에 기록됩니다. 새 마크업에서는 첫 번째 열의 이름을 사용하세요.
 
 #### `<sf-accordion>`
 
@@ -442,6 +442,7 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 | `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | `status` | `destructive` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
+| `state="waiting"` 및 `waiting-text` 속성 추가 | 기존 상태: `open`, `pending`, `accepted`, `declined`, `expired` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 
 #### `<sf-confirm-change>`
 
@@ -449,6 +450,7 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 |:---|:---|:---|:---|
 | `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `state="waiting"` 및 `waiting-text` 속성 추가 | 기존 상태: `open`, `pending`, `accepted`, `declined`, `expired` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | 이벤트 `sf-confirm-change-answer` | `sf-change-confirm-accept` | 별칭으로 동작 | — |
 | 이벤트 `sf-confirm-change-answer` | `sf-change-confirm-decline` | 별칭으로 동작 | — |
 | 이벤트 `sf-confirm-change-expired` | `sf-change-confirm-expire` | 별칭으로 동작 | — |
@@ -794,6 +796,7 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
+| `first-level="rail"` | `appearance="rail"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | 이벤트 `sf-menu-navigate` | `sf-menu:navigate` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 이벤트 `sf-menu-toggle` | `sf-menu:toggle` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 

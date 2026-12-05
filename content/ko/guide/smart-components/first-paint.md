@@ -118,7 +118,7 @@ node scripts/snapshot-first-paint.mjs <빌드_디렉터리> --check
 
 ### 컴포넌트별 형태
 
-다음 표는 릴리스 `ui-da57c86bfa12` 및 패키지 매니페스트에서 가져왔으며 해당 파일과 함께 갱신됩니다. `presentation.skeleton.shape`는 형태를, `while_loading: template`은 데이터를 불러오는 동안 사용할 자체 스켈레톤을 지정합니다.
+다음 표는 릴리스 `ui-22467e65a6a9` 및 패키지 매니페스트에서 가져왔으며 해당 파일과 함께 갱신됩니다. `presentation.skeleton.shape`는 형태를, `while_loading: template`은 데이터를 불러오는 동안 사용할 자체 스켈레톤을 지정합니다.
 
 | 형태 | 컴포넌트 |
 |:---|:---|

@@ -5,7 +5,7 @@ description: "목록에서 항목을 선택하면 선택 수, 일괄 작업, 필
 
 # 일괄 액션
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
 
 항목을 선택하면 ‘N개 선택됨’, 최대 세 개의 작업 버튼, 나머지 작업을 담은 ⋯ 메뉴, 선택 해제 버튼이 나타납니다. 표, 카드, 갤러리, 트리, 일반 목록에 같은 막대를 사용합니다. 선택 관리와 작업 실행은 목록이 담당하고 막대는 선택 상태, 위험 작업 확인과 결과를 표시합니다.
 
@@ -143,9 +143,9 @@ bar.addEventListener('sf-bulk-actions-action', async (event) => {
 | `count` | 정수 | `0` | 0 이상 | 선택한 레코드 수입니다. 0이면 막대를 숨기되 라이브 영역은 남아 ‘선택 해제됨’을 읽습니다. 앱이 선택을 관리하고 변경할 때마다 이 값을 갱신합니다. |
 | `page-count` | 정수 | `0` | 0 이상 | 현재 페이지에 표시한 행 수입니다. `count`과 같고 `total`가 더 크면 ‘N개 모두 선택’을 제안합니다. 0은 미정으로 제안을 표시하지 않습니다. |
 | `total` | 숫자 | — | 0 이상 | 필터와 일치하는 전체 레코드 수입니다. 생략하거나 0이면 알 수 없음(커서 목록)으로 처리해 ‘N개 모두 선택’을 표시하지 않습니다. |
-| `all-selected` | 예/아니요 | 아니요 | — | 필터 결과 전체를 선택한 상태입니다. ‘240개 모두 선택됨’을 표시하고 제안이 ‘이 페이지만(12개)’으로 바뀌며 작업에는 `scope` `all`가 전달됩니다. ‘N개 모두 선택’으로 설정되고 ‘이 페이지만’, 선택 해제 또는 `count`과 `page-count` 값이 달라질 때 해제됩니다. |
+| `all-selected` | 예/아니요 | 아니요 | — | 필터에 맞는 레코드가 모두 선택된 상태입니다. 카운터에는 ‘240개 모두 선택됨’이 표시되고 선택 옵션이 ‘이 페이지만(12개)’으로 바뀝니다. 작업은 `scope: all`로 전달됩니다. `row`에서는 ‘선택 해제’로 전체 선택을 취소할 수 있습니다. ‘N개 모두 선택’으로 이 상태를 설정하고, ‘이 페이지만’을 선택하거나 선택을 해제하거나 `count`와 `page-count`가 달라지면 상태가 해제됩니다. |
 | `count-text` | 문자열 | 비어 있음 | — | ‘N개 선택됨’ 대신 표시할 문구입니다. 예를 들어 트리에서 ‘3개 선택됨 · 하위 항목 포함 48개’를 표시합니다. 비우면 기본 문구를 사용합니다. |
-| `place` | 문자열 | `dock` | `dock`, `top`, `float`, `inline` | 막대 위치입니다. `dock`은 목록 아래 전체 너비로 스크롤 하단에 고정, `top`는 기본색 컨테이너의 도구 모음 위치, `float`은 화면 아래 중앙의 떠 있는 배지, `inline`는 일반 행입니다. 앱은 `dock`와 `inline`을 목록 뒤에, `top`을 목록 앞에 배치합니다. |
+| `place` | 문자열 | `dock` | `dock`, `top`, `float`, `inline`, `row` | `dock`은 목록의 전체 너비를 차지하며 스크롤 중 하단에 고정됩니다. `top`은 기본 컨테이너의 도구 모음을 대체합니다. `float`은 창 하단 중앙에 배치하며, `inline`은 일반 흐름에 행으로 배치합니다. `row`는 보기 행 아래에 높이가 같고 배경이 있는 별도 행을 표시합니다. 닫기 버튼이 맨 앞에 오고 카운터 바로 뒤에 작업이 배치되며 선택 옵션은 항상 표시됩니다. 스크롤 중에는 고정된 앱 헤더 아래에 위치하며 결과는 알림으로 표시됩니다. 요소를 `dock`과 `inline`에서는 목록 뒤에, `top`에서는 목록 앞에 놓습니다. `row`에서는 목록 헤더의 보기 행 아래 또는 목록 바로 앞에 놓습니다. |
 | `size` | 문자열 | `1` | `1/2`, `1`, `2` | 버튼과 선택 수의 크기 단계입니다. 높이는 해당 컨트롤 높이와 위아래 `space-1/4`을 합한 값입니다(`1/2`는 42px, `1`은 50px). 생략하면 크기가 지정된 가장 가까운 조상(일반적으로 목록), 없으면 `1`를 따릅니다. |
 | `label` | 문자열 | — | — | 영역 이름입니다. 비우면 ‘선택 항목 작업’입니다. |
 | `actions` | 목록 | `[]` | — | 선택 항목 작업을 너비에 따라 최대 세 개의 레이블 있는 외곽선 버튼으로 표시합니다(휴대전화에서는 아이콘 버튼 하나). 나머지는 페이지 공통 메뉴 ⋯(`SF.menu.open`)로 이동하고 위험 작업은 항상 맨 끝에 둡니다. |
@@ -184,13 +184,13 @@ bar.addEventListener('sf-bulk-actions-action', async (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-bulk-actions>`, 계약 `smart.bulk-actions` 버전 `1.3.2` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-bulk-actions>`, 계약 `smart.bulk-actions` 버전 `1.4.1` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 페이지 영역으로 읽히며 레이블 또는 `aria-label`이 필요합니다. Tab은 전체 선택 제안, 각 작업, ⋯, 닫기 버튼을 순서대로 탐색하고 Enter 또는 스페이스바는 버튼을 누릅니다. 목록이나 막대 안의 Escape는 메뉴, 창 또는 입력 필드가 포커스를 사용 중이 아닐 때 선택을 해제합니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/bulk-actions` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-bulk-actions` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## 함께 보기
 

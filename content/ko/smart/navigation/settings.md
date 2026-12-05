@@ -5,7 +5,7 @@ description: "간편한 설정 패널: 스위치, 옵션 및 슬라이더를 사
 
 # 설정
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
 
 설정 – 여러 가지 설정을 포함하는 간결한 패널로, 사용자가 현장에서 직접 변경할 수 있습니다. 여기에는 리더의 텍스트 테마 및 크기, 채팅의 표 밀도, 오디오 설정 등이 포함됩니다. 이러한 설정은 데이터로 설정되며, 자체적으로 값을 저장합니다. 여기서 ’어두운 테마’ 또는 ’밀도 있는 표’와 같은 값의 의미는 페이지에 적용됩니다. 설정 패널은 설정을 위한 적절한 위치를 제공합니다. 일반적으로 메뉴의 한두 가지 설정을 표시하는 것은 [컨텍스트 메뉴](/ko/smart/navigation/context-menu/)으로 표시됩니다.
 
@@ -247,7 +247,7 @@ applyTheme(settings.values.theme);
 | `pin-label` | 문자열 | — | — | 무주석 행의 고정 버튼의 설명: 해당 행의 설명과 텍스트 앞의 이름 (“고정: 만료”) ; 설정되지 않은 경우 “고정” / 페이지 언어에서 “핀” |
 | `unpin-label` | 문자열 | — | — | 고정된 행의 버튼 이름은 ’고정’입니다. 만약 설정되지 않았다면, 페이지에서 ’해제’ 또는 ’Unpin’으로 표시됩니다. |
 | `move-label` | 문자열 | — | — | 다음 목록을 정렬하는 방법에 대한 안내: (어떤 행을 이동시킬지 지정되지 않은 경우, ’Alt 키와 상/하 화살표를 사용하면 순서를 변경할 수 있습니다.’를 페이지 언어로 사용). |
-| `items` | 목록 | `[]` | — | 각 설정이 고유한 값을 가집니다. 형식은 {id, type: switch, text, value: true}, {id, type: choice, text, value: `<id 변형>`, options: [{id, text, icon?}]}, {id, type: range, text, value, min, max, step, unit}, {id, type: color, text, value: &lt;팔레트 색조 이름 또는 #rrggbb&gt;, options?: [색조 이름], custom?: false}, {type: heading, text}, {type: separator}, {type: group, text, items}입니다. 색상 행에는 현재 색상의 견본이 표시되며 하위 화면에는 기본 10가지 색조와 sf-input-color 창의 사용자 지정 탭을 여는 항목이 있습니다. 설정에는 icon과 caption을, 설정이나 옵션에는 disabled를 지정합니다. tiles 유형이 없어 `tile`은 읽지 않습니다. 프로퍼티 또는 서버가 출력하는 JSON으로 지정합니다. panel 유형은 표의 열처럼 긴 체크 목록에 {id, type: fields, text, options: [{id, text, checked, pinned, disabled}], sortable, pinnable}도 지원합니다. sortable이면 핸들이나 Alt+화살표로 순서를 바꾸고 pinnable이면 맨 위에 고정합니다. 값은 고정 항목이 먼저 나오는 순서의 [{id, checked, pinned}]입니다. panel의 선택 목록(`choice`)도 저장된 필터처럼 정렬 및 고정을 지원합니다. 선택은 배경으로 표시하고 핸들은 앞에, 고정 버튼은 끝에 배치합니다. 값은 선택한 옵션 ID이고 순서는 arrange 및 arranged 이벤트에서 [{id, pinned}]로 전달됩니다. 시스템 열처럼 sortable: false 또는 pinnable: false인 옵션에서는 해당 컨트롤 공간만 남기며 다른 항목을 이동해도 위치가 유지됩니다. 항목, 그룹 안의 항목, 필드나 선택 목록의 옵션에 devices: [‘phone’] 또는 [‘desktop’](Core `SF.device`)을 지정하면 해당 레이아웃에서만 표시하고 다른 레이아웃에서도 값을 보존합니다. phoneSwitch: true를 사용하면 필드마다 ‘휴대전화에서’ 스위치(옵션의 phone)가 생겨 하나의 목록으로 데스크톱과 휴대전화 열을 설정합니다. 값은 [{id, checked, pinned, phone}]이며 phoneSwitch: false인 옵션은 스위치 공간만 유지합니다. |
+| `items` | 목록 | `[]` | — | 각 설정이 고유한 값을 가집니다. 형식은 {id, type: switch, text, value: true}, {id, type: choice, text, value: `<id 변형>`, options: [{id, text, icon?, swatch?}]}입니다. `swatch`는 CSS 색상 또는 `{light, dark}` 쌍을 받습니다. 유효한 색은 어떤 표시 방식에서든 옵션 이름 앞에 원으로 나타나며 아이콘보다 우선합니다. 유효하지 않은 색은 표시하지 않습니다. 다른 형식으로는 {id, type: range, text, value, min, max, step, unit}, {id, type: color, text, value: &lt;팔레트 색조 이름 또는 #rrggbb&gt;, options?: [색조 이름], custom?: false}, {type: heading, text}, {type: separator}, {type: group, text, items}입니다. 색상 행에는 현재 색상의 견본이 표시되며 하위 화면에는 기본 10가지 색조와 sf-input-color 창의 사용자 지정 탭을 여는 항목이 있습니다. 설정에는 icon과 caption을, 설정이나 옵션에는 disabled를 지정합니다. tiles 유형이 없어 `tile`은 읽지 않습니다. 프로퍼티 또는 서버가 출력하는 JSON으로 지정합니다. panel 유형은 표의 열처럼 긴 체크 목록에 {id, type: fields, text, options: [{id, text, checked, pinned, disabled}], sortable, pinnable}도 지원합니다. sortable이면 핸들이나 Alt+화살표로 순서를 바꾸고 pinnable이면 맨 위에 고정합니다. 값은 고정 항목이 먼저 나오는 순서의 [{id, checked, pinned}]입니다. panel의 선택 목록(`choice`)도 저장된 필터처럼 정렬 및 고정을 지원합니다. 선택은 배경으로 표시하고 핸들은 앞에, 고정 버튼은 끝에 배치합니다. 값은 선택한 옵션 ID이고 순서는 arrange 및 arranged 이벤트에서 [{id, pinned}]로 전달됩니다. 시스템 열처럼 sortable: false 또는 pinnable: false인 옵션에서는 해당 컨트롤 공간만 남기며 다른 항목을 이동해도 위치가 유지됩니다. 항목, 그룹 안의 항목, 필드나 선택 목록의 옵션에 devices: [‘phone’] 또는 [‘desktop’](Core `SF.device`)을 지정하면 해당 레이아웃에서만 표시하고 다른 레이아웃에서도 값을 보존합니다. phoneSwitch: true를 사용하면 필드마다 ‘휴대전화에서’ 스위치(옵션의 phone)가 생겨 하나의 목록으로 데스크톱과 휴대전화 열을 설정합니다. 값은 [{id, checked, pinned, phone}]이며 phoneSwitch: false인 옵션은 스위치 공간만 유지합니다. |
 
 #### 모든 컴포넌트의 공통 항목
 
@@ -290,13 +290,13 @@ applyTheme(settings.values.theme);
 
 | | |
 |:---|:---|
-| 태그 | `<sf-settings>`, 계약 `smart.settings` 버전 `1.12.1` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-settings>`, 계약 `smart.settings` 버전 `1.13.4` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 이것은 메뉴처럼 읽히는 인터페이스입니다. `Tab` 키보드에서, 이 명령은 패널에 포커스를 설정합니다 (한 번의 클릭만). `Home`와 `End`은 각각 첫 번째와 마지막 항목으로 이동합니다. `Enter` 또는 `스페이스`은 옵션이나 중첩 목록을 전환하거나 선택합니다. `→`은 내부로 이동하고, `←`과 `Esc`은 이전으로 돌아갑니다. 슬라이더는 `←`과 `→`으로 이동하며, `Esc`은 상단 레벨에서 패널을 닫고 버튼으로 포커스를 되돌립니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/settings` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-settings` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
 
 ## 함께 보기
 

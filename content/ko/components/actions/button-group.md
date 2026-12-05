@@ -6,7 +6,7 @@ profile: reference
 
 # 버튼 그룹
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
 
 그룹은 관련된 버튼을 하나의 간결한 요소로 묶습니다. 버튼이 맞닿는 부분은 테두리 하나로 표시하고 바깥쪽 모서리는 버튼의 곡률을 유지합니다. 같은 대상에 적용하는 관련 동작에 사용하세요. 여러 값 중 하나를 선택할 때는 [세그먼트 선택기 Smart 컴포넌트](/ko/smart/actions/segmented/)를 사용하세요. 버튼형 또는 선택 표시가 있는 트랙형을 지원합니다.
 
@@ -113,7 +113,7 @@ whenLoader(() => SF.Loader.ready('ButtonGroup', () => {
 |:---|:---|:---|
 | `--sf-button-group-background-color` | 기본 상태에서 세그먼트 트랙의 배경색입니다. | `var(--sf-surface-container)`. 스타일에 따라 다릅니다. |
 | `--sf-button-group-padding` | 트랙 네 방향의 안쪽 여백이며 세그먼트 사이의 간격이기도 합니다. 선택 표시와 트랙 모서리의 곡선은 같은 중심을 유지합니다. | `var(--sf-a4)`. 스타일과 크기에 따라 다릅니다. |
-| `--sf-button-group-radius` | 세그먼트와 그 아래에 있는 버튼 크기의 선택 표시 모서리 반경입니다. 트랙의 반경에는 안쪽 여백을 더하므로 두 곡선의 중심이 일치합니다. `radius` 속성을 설정하면 해당 값이 우선합니다. | `var(--sf-button-radius, var(--sf-radius--ui))`. 스타일과 크기에 따라 다릅니다. |
+| `--sf-button-group-radius` | 트랙의 모서리 반경입니다. 기본값은 주변 버튼과 동일한 시스템 반경입니다. 세그먼트와 선택 표시의 모서리가 트랙의 모서리와 중심을 공유하도록 트랙 반경에서 안쪽 여백을 뺍니다. 반경의 최솟값은 `a2`입니다. `radius` 속성을 지정하면 그 값이 우선합니다. | `var(--sf-button-radius, var(--sf-radius--ui))`. 스타일과 크기에 따라 다릅니다. |
 | `--sf-button-group-color` | 선택되지 않은 세그먼트의 기본 레이블 및 아이콘 색상입니다. 호버, 누름 및 비활성 상태는 각각의 색상을 유지합니다. | `var(--sf-on-surface-container-variant)`. 스타일에 따라 다릅니다. |
 | `--sf-button-group-plate-background-color` | 선택한 세그먼트 아래에 표시하는 배경색입니다. 비활성 상태는 자체 배경색을 유지합니다. | `var(--sf-place--plate, light-dark(var(--sf-surface-raised), var(--sf-surface-container-active)))`. 스타일과 색상 체계에 따라 다릅니다. |
 | `--sf-button-group-plate-color` | 선택한 세그먼트의 레이블, 아이콘 및 숫자 색상입니다. | `var(--sf-place--on-plate, var(--sf-on-surface))`. 스타일과 색상 체계에 따라 다릅니다. |
@@ -132,12 +132,13 @@ whenLoader(() => SF.Loader.ready('ButtonGroup', () => {
 | 변수 | 기본값 | 설정 대상 |
 |:---|:---|:---|
 | `--sf-button-group--count-gap` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-button-group.sf-button-group--segmented`의 값은 `var(--sf-ui-1--text-space-x)`입니다. | `margin-inline-start` |
-| `--sf-button-group--padding` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-button-group.sf-button-group--segmented`의 값은 `var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))`입니다. | `--sf-button-group--radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
+| `--sf-button-group--padding` | 기본값 없음. 수정자가 설정합니다. 설정 예: `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))` | `--sf-button-group--plate-inner-radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
 | `--sf-button-group--plate-fill` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-button-group--segmented.sf-button-group--primary`의 값은 `var(--sf-button-group-plate-background-color, var(--sf-primary))`입니다. | `--sf-button--background-color`, `background-color` |
-| `--sf-button-group--plate-radius` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-button-group.sf-button-group--segmented`의 값은 `var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))`입니다. | `--sf-button-group--radius`, `border-radius` |
+| `--sf-button-group--plate-inner-radius` | 기본값 없음. 수정자가 설정합니다. 설정 예: `.sf-button-group.sf-button-group--segmented`: `max(var(--sf-a2), calc(var(--sf-button-group--plate-radius) - var(--sf-button-group--padding)))` | `border-radius` |
+| `--sf-button-group--plate-radius` | 기본값 없음. 수정자가 설정합니다. 설정 예: `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))` | `--sf-button-group--radius`, `--sf-button-group--plate-inner-radius` |
 | `--sf-button-group--plate-shadow` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-button-group--segmented.sf-button-group--primary`의 값은 `none`입니다. | `--sf-button--box-shadow`, `box-shadow` |
 | `--sf-button-group--plate-variant` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-button-group--segmented.sf-button-group--plate-raised`의 값은 `var(--sf-on-surface-raised-variant)`입니다. | `--sf-on-surface-variant` |
-| `--sf-button-group--radius` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-button-group.sf-button-group--segmented`의 값은 `calc(var(--sf-button-group--plate-radius) + var(--sf-button-group--padding))`입니다. | `border-radius` |
+| `--sf-button-group--radius` | 기본값 없음. 수정자가 설정합니다. 설정 예: `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group--plate-radius)` | `border-radius` |
 | `--sf-button-group--segment-padding-block` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-button-group--segmented > .sf-button-group-segment`의 값은 `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-top) - var(--sf-button-group--padding)))`입니다. | `padding-top`, `padding-bottom`, `padding-block`, `padding-left`, `padding-right`, `padding-inline` |
 | `--sf-button-group--segment-padding-inline-end` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-button-group--segmented > .sf-button-group-segment`의 값은 `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-end) - var(--sf-button-group--padding)))`입니다. | `padding-inline-end` |
 | `--sf-button-group--segment-padding-inline-start` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-button-group--segmented > .sf-button-group-segment`의 값은 `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-start) - var(--sf-button-group--padding)))`입니다. | `padding-inline-start` |

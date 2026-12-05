@@ -177,12 +177,12 @@ faq.open(location.hash.slice(1));
 | | |
 |:---|:---|
 | 태그 | `<sf-accordion>`, 계약 `smart.accordion` 버전 `1.2.6` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 컴포넌트가 이름을 지정합니다. 키보드 조작은 `Tab`, `Enter`, `스페이스`, `↓`, `↑`, `Home`, `End`를 지원합니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/accordion` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-accordion` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/accordion` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-accordion` |
 
 ## 함께 보기
 

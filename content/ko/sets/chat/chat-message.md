@@ -7,7 +7,7 @@ description: "채팅 메시지 하나를 표시합니다. 서식과 출처, 평�
 
 :badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-message>` 챗 메시지를 생성합니다: 보조 아지의 레이블, 출처, 검증 표시 및 평가와 함께, 사용자의 파일과 함께. 템플릿 `person`에 따라, 사람들의 대화 메시지를 생성합니다. 이 메시지는 서버로 아무것도 보내지 않으며, 어떤 해결도 이루지 않습니다. 모든 행동은 이벤트이며, 그 의미는 호스트에 의해 부여됩니다.
+서식, 출처, 검증 표시, 평가가 있는 어시스턴트의 답변이나 첨부 파일이 있는 사용자의 질문을 표시합니다. `person` 템플릿은 사람 간 대화의 메시지를 표시합니다. 컴포넌트는 사용자의 작업을 애플리케이션에 알리고, 애플리케이션이 처리 방식과 전송을 담당합니다. 직접 구성하는 채팅 피드에 사용하세요.
 
 **`chat` 세트 컴포넌트입니다.** SIMAI Framework 릴리스와 별도로 [SIMAI Chat](/ko/sets/chat/) 세트(`simai/ui-chat`, npm `@simai-studio/chat`)에서 제공되며 [Pro](/ko/sets/licence/) 라이선스가 적용됩니다. 이 페이지의 예제와 레퍼런스는 사이트에서 연결한 세트 릴리스를 기준으로 합니다. 배지는 해당 릴리스의 컴포넌트 버전을 표시합니다. 세트에 포함된 모든 컴포넌트의 버전은 [채팅](/ko/sets/chat/#세트-릴리스)에서 확인할 수 있습니다.
 
@@ -114,7 +114,7 @@ log.renderMessage = (message, {view}) => {
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-da57c86bfa12`를 기반으로 한 `chat` 패키지의 `chat-781e310b0302` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 
@@ -176,8 +176,8 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 ### 소스
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message/rule.js#name=cl-chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message/rule.js#name=cl-chat-message`
 
 ## 참고 항목
 

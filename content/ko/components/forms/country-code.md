@@ -6,7 +6,7 @@ profile: reference
 
 # 국가 번호
 
-:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
 
 국가 코드 입력란은 국제전화 코드와 전화번호를 받습니다. 국기로 국가를 확인하고 목록에서 변경할 수 있습니다. 마스크는 선택한 국가의 규칙에 맞게 번호를 표시합니다. 한 국가의 번호만 받는다면 마스크를 지정한 [텍스트 입력란](/ko/components/forms/inputs/)으로 충분합니다.
 

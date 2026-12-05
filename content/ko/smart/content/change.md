@@ -115,12 +115,12 @@ description: "‘포장 완료 → 배송 인계’처럼 필드 변경을 텍�
 | | |
 |:---|:---|
 | 태그 | `<sf-change>`, 계약 `smart.change` 버전 `1.2.5` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더 전용 역할은 없습니다. 레이블 또는 `aria-label`를 권장합니다. 긴 값이 접혀 있으면 `Tab`로 ‘변경 사항 표시’ 버튼에 접근하고 `Enter` 또는 `스페이스`로 펼치거나 숨깁니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/change` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-change` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/change` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-change` |
 
 ## 함께 보기
 

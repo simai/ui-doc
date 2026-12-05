@@ -38,7 +38,7 @@ description: "view 세트는 하나의 데이터 포트에서 가져온 애플�
 
 아래 정보는 `@simai-studio/sets` 릴리스 카탈로그와 세트 명세를 바탕으로 합니다.
 
-- 버전: **1.20.1**. 2026년 11월 28일에 배포된 `view-576ff3348e33` 릴리스입니다. SIMAI Framework `ui-4f5678e8c0ed`(Core `>=1.69.0`)를 기반으로 빌드했습니다.
-- 컴포넌트: `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2 (프리뷰), `sf-view-board` 1.5.2 (프리뷰), `sf-view-cards` 1.5.4 (프리뷰), `sf-view-calendar` 1.3.3 (프리뷰)
+- 버전: **1.21.0**. 2026년 11월 30일에 배포된 `view-b3726e054f88` 릴리스입니다. SIMAI Framework `ui-23a7f858ed53`(Core `>=1.69.0`)를 기반으로 빌드했습니다.
+- 컴포넌트: `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2 (프리뷰), `sf-view-board` 1.5.2 (프리뷰), `sf-view-cards` 1.5.4 (프리뷰), `sf-view-calendar` 1.3.3 (프리뷰)
 - npm 패키지: `@simai-studio/view`, 페이지에 지정할 값: `data-sf-sets="view"`
 - 라이선스: Pro. 소규모 사업자와 비상업적 이용자에게 무료이며, 그 외에는 SIMAI 상업용 라이선스가 필요합니다.

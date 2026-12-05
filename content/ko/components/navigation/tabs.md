@@ -6,7 +6,7 @@ profile: reference
 
 # 탭
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.5.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
 
 탭은 한 페이지에서 서로 관련된 섹션 중 하나를 표시합니다. 같은 대상의 섹션에 짧은 이름을 붙이세요. 정해진 순서로 진행하는 작업에는 [단계 표시](/ko/components/navigation/step/)를 사용합니다.
 
@@ -132,7 +132,7 @@ profile: reference
 |:---|:---|
 | 블록 | `sf-tabs` |
 | 구성 요소 | `sf-tabs-count`, `sf-tabs-errors`, `sf-tabs-icon-only`, `sf-tabs-main-container`, `sf-tabs-more`, `sf-tabs-more-errors`, `sf-tabs-name`, `sf-tabs-overflowed`, `sf-tabs-said`, `sf-tabs-settings`, `sf-tabs-settings-handle`, `sf-tabs-settings-label`, `sf-tabs-settings-list`, `sf-tabs-settings-pin`, `sf-tabs-settings-row`, `sf-tabs-squeezed`, `sf-tabs-top`, `sf-tabs-top-container`, `sf-tabs-top-container--tools` |
-| 수정자 | `sf-tabs--overflow-more`, `sf-tabs--overflow-wrap`, `sf-tabs--pills`, `sf-tabs--sticky`, `sf-tabs--underline`, `sf-tabs--vertical` |
+| 수정자 | `sf-tabs--edge-fade`, `sf-tabs--overflow-more`, `sf-tabs--overflow-wrap`, `sf-tabs--pills`, `sf-tabs--sticky`, `sf-tabs--underline`, `sf-tabs--vertical` |
 | 크기 | `sf-tabs--size-1`, `sf-tabs--size-1-2`, `sf-tabs--size-2` |
 
 클래스와 변수는 배포 버전의 CSS에서 추출하며 해당 버전과 함께 갱신됩니다.
@@ -166,6 +166,12 @@ profile: reference
 
 | 변수 | 기본값 | 설정 대상 |
 |:---|:---|:---|
+| `--sf-tabs--bar-pad` | 기본값 없음. 수정자가 설정합니다. 설정 예: `:is(.sf-bar > sf-tabs > .sf-tabs, .sf-bar > .sf-tabs, .sf-bar > * > sf-tabs > .sf-tabs, .sf-tabs:has(> .sf-tabs-top-container.sf-bar)):not(.sf-tabs--pills):not(.sf-tabs--vertical) > .sf-tabs-top-container > .sf-tabs-top .sf-button`: `calc(var(--sf-ui-1--space-y-tightness-default) + var(--sf-bar--gap, var(--sf-space-1/3)))` | `--sf-button--padding-top`, `--sf-button--padding-bottom`, `--sf-icon-button--padding-top`, `--sf-icon-button--padding-bottom` |
+| `--sf-tabs--fade` | 기본값 없음. 수정자가 설정합니다. 설정 예: `:is(.sf-tabs.sf-tabs--edge-fade, .sf-tabs--edge-fade > .sf-tabs) > .sf-tabs-top-container > .sf-tabs-top[data-sf-tabs-edge]`: `var(--sf-space-2)` | `--sf-tabs--fade-start`, `--sf-tabs--fade-end`, `mask-image`, `--sf-tabs--fade-left`, `--sf-tabs--fade-right` |
+| `--sf-tabs--fade-end` | 기본값 없음. 수정자가 설정합니다. 설정 예: `:is(.sf-tabs.sf-tabs--edge-fade, .sf-tabs--edge-fade > .sf-tabs) > .sf-tabs-top-container > .sf-tabs-top[data-sf-tabs-edge]`: `var(--sf-tabs--fade)` | `--sf-tabs--fade-right`, `--sf-tabs--fade-left` |
+| `--sf-tabs--fade-left` | 기본값 없음. 수정자가 설정합니다. 설정 예: `:is(.sf-tabs.sf-tabs--edge-fade, .sf-tabs--edge-fade > .sf-tabs) > .sf-tabs-top-container > .sf-tabs-top[data-sf-tabs-edge]`: `var(--sf-tabs--fade-start)` | `mask-image` |
+| `--sf-tabs--fade-right` | 기본값 없음. 수정자가 설정합니다. 설정 예: `:is(.sf-tabs.sf-tabs--edge-fade, .sf-tabs--edge-fade > .sf-tabs) > .sf-tabs-top-container > .sf-tabs-top[data-sf-tabs-edge]`: `var(--sf-tabs--fade-end)` | `mask-image` |
+| `--sf-tabs--fade-start` | 기본값 없음. 수정자가 설정합니다. 설정 예: `:is(.sf-tabs.sf-tabs--edge-fade, .sf-tabs--edge-fade > .sf-tabs) > .sf-tabs-top-container > .sf-tabs-top[data-sf-tabs-edge]`: `var(--sf-tabs--fade)` | `--sf-tabs--fade-left`, `--sf-tabs--fade-right` |
 | `--sf-tabs--focus-ink` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-tabs-top .sf-button`의 값은 `var(--sf-on-surface)`입니다. | `--sf-focus--color` |
 | `--sf-tabs--icon-gap` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-tabs.sf-tabs--size-1-2:is(.sf-tabs--underline, .sf-tabs--vertical, :not(.sf-tabs--pills)) > .sf-tabs-top-container > .sf-tabs-top .sf-button`의 값은 `var(--sf-ui-1/2--text-space-x)`입니다. | `-moz-column-gap`, `column-gap` |
 | `--sf-tabs--icon-line` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `:is(.sf-tabs--underline, :where(.sf-tabs:not(.sf-tabs--pills):not(.sf-tabs--vertical))).sf-tabs--size-1-2 > .sf-tabs-top-container > .sf-tabs-top .sf-icon-button`의 값은 `var(--sf-text-height-1/2)`입니다. | `width`, `inline-size` |
@@ -176,6 +182,10 @@ profile: reference
 | `--sf-tabs-top--margin` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `:is(.sf-tabs--underline, :where(.sf-tabs:not(.sf-tabs--pills):not(.sf-tabs--vertical))) > .sf-tabs-top-container > .sf-tabs-top`의 값은 `0 0 calc(var(--sf-tabs-border-width, var(--sf-tabs--border-width, var(--sf-px))) * -1) 0`입니다. | `margin` |
 | `--sf-tabs-top-container--border-color` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-tabs--pills > .sf-tabs-top-container`의 값은 `transparent`입니다. | `border-color` |
 | `--sf-tabs-top-container--border-width` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-tabs--pills > .sf-tabs-top-container`의 값은 `0`입니다. | `border-width` |
+| `--sf-tabs-top-container--padding-bottom` | 기본값 없음. 수정자가 설정합니다. 설정 예: `:is(.sf-bar > sf-tabs > .sf-tabs, .sf-bar > .sf-tabs, .sf-bar > * > sf-tabs > .sf-tabs):not(.sf-tabs--pills):not(.sf-tabs--vertical) > .sf-tabs-top-container`: `0` | `padding-bottom` |
+| `--sf-tabs-top-container--padding-inline-end` | 기본값 없음. 수정자가 설정합니다. 설정 예: `:is(.sf-bar > sf-tabs > .sf-tabs, .sf-bar > .sf-tabs, .sf-bar > * > sf-tabs > .sf-tabs):not(.sf-tabs--pills):not(.sf-tabs--vertical) > .sf-tabs-top-container`: `0` | `padding-inline-end` |
+| `--sf-tabs-top-container--padding-inline-start` | 기본값 없음. 수정자가 설정합니다. 설정 예: `:is(.sf-bar > sf-tabs > .sf-tabs, .sf-bar > .sf-tabs, .sf-bar > * > sf-tabs > .sf-tabs):not(.sf-tabs--pills):not(.sf-tabs--vertical) > .sf-tabs-top-container`: `0` | `padding-inline-start` |
+| `--sf-tabs-top-container--padding-top` | 기본값 없음. 수정자가 설정합니다. 설정 예: `:is(.sf-bar > sf-tabs > .sf-tabs, .sf-bar > .sf-tabs, .sf-bar > * > sf-tabs > .sf-tabs):not(.sf-tabs--pills):not(.sf-tabs--vertical) > .sf-tabs-top-container`: `0` | `padding-top` |
 
 ## 관련 문서
 

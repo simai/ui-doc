@@ -7,7 +7,7 @@ description: "질문을 입력하고 파일을 첨부합니다. Enter로 전송�
 
 :badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-composer>`는 질문을 입력하고 파일을 첨부하는 채팅 입력 필드입니다. 텍스트 영역은 최대 8줄까지 늘어납니다. Enter로 전송하고 Shift+Enter로 줄을 바꿉니다. 컴포넌트는 파일을 검사하고 호스트에 알립니다. 업로드는 호스트가 수행하고 `files` 설정으로 파일 칩을 반환합니다. 파일을 실제로 받을지는 서버에서 결정합니다.
+채팅 입력란에서 질문을 작성하고 파일을 첨부할 수 있습니다. 입력란은 최대 8줄까지 늘어납니다. Enter 키로 전송하고 Shift+Enter 키로 줄을 바꿉니다. 컴포넌트는 파일을 검사하고 선택 내용을 알립니다. 파일을 업로드하고 수락 여부를 결정하는 것은 애플리케이션입니다. 채팅을 개별 컴포넌트로 구성할 때 사용하세요. 채팅 창에는 입력란이 이미 포함되어 있습니다.
 
 **`chat` 세트 컴포넌트입니다.** SIMAI Framework 릴리스와 별도로 [SIMAI Chat](/ko/sets/chat/) 세트(`simai/ui-chat`, npm `@simai-studio/chat`)에서 제공되며 [Pro](/ko/sets/licence/) 라이선스가 적용됩니다. 이 페이지의 예제와 레퍼런스는 사이트에서 연결한 세트 릴리스를 기준으로 합니다. 배지는 해당 릴리스의 컴포넌트 버전을 표시합니다. 세트에 포함된 모든 컴포넌트의 버전은 [채팅](/ko/sets/chat/#세트-릴리스)에서 확인할 수 있습니다.
 
@@ -95,7 +95,7 @@ composer.files = [{id: 'att_1', name: '계약서.pdf', bytes: 48213}];
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-da57c86bfa12`를 기반으로 한 `chat` 패키지의 `chat-781e310b0302` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 
@@ -157,8 +157,8 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 ### 소스
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
 
 ## 참고 항목
 

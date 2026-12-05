@@ -5,7 +5,7 @@ description: "작업 중인 위치에서 결과를 설명하고 두 가지 응�
 
 # 확인
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.5.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
 
 사용자는 파일 행에서 파일 삭제를 확인하거나, 구성원을 제외하거나, 섹션 보기를 복원할 수 있습니다. 컴포넌트는 예상되는 결과와 두 가지 응답을 제시하고 대기 상태와 최종 결과를 표시합니다. 버튼은 응답만 알리며 실제 작업은 페이지가 수행합니다.
 
@@ -164,7 +164,7 @@ Tab으로 응답에 이동하고 Enter 또는 스페이스바로 선택합니다
 | 속성 | 타입 | 기본값 | 값 | 동작 |
 |:---|:---|:---|:---|:---|
 | `question` | 문자열 | 비어 있음 | — | 어떤 일이 일어날지 한 문장으로 묻습니다. 예를 들어 ‘보고서.pdf 파일을 삭제할까요?’입니다. 질문을 생략하면 화면 낭독기에 ‘확인’으로 안내합니다. |
-| `state` | 문자열 | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | `open`는 응답을 선택할 수 있는 상태, `pending`는 버튼을 눌러 응답을 전송 중인 상태입니다. `accepted`, `declined`, `expired`에서는 결과만 표시합니다. 사용자가 여기서 거절하면 카드가 접히고(`hidden`) 포커스 링이 질문을 연 요소에 돌아갑니다. 해당 요소가 없으면 근처의 포커스 가능한 위치나 페이지의 다음 요소로 이동합니다. 사용자 응답 없이 앱이 지정한 `declined` 상태는 계속 표시됩니다. |
+| `state` | 문자열 | `open` | `open`, `pending`, `waiting`, `accepted`, `declined`, `expired` | `open`에서는 응답을 선택할 수 있습니다. 응답 버튼을 누르면 전송하는 동안 `pending` 상태가 됩니다. `waiting`은 응답을 보냈고 다른 사람의 확인을 기다리는 상태입니다. 응답 버튼을 숨기고 시계 아이콘 아래에 `waiting-text`를 표시합니다. 애플리케이션이 `waiting`을 설정하고 이후 `accepted`, `declined`, `expired`로 전환합니다. 이 세 상태에서는 결과만 표시합니다. 여기서 거절하면 컴포넌트가 숨겨지고(`hidden`), 포커스 표시와 함께 질문을 연 요소로 돌아갑니다. 해당 요소를 사용할 수 없으면 근처의 포커스 가능한 요소 또는 페이지의 다음 요소로 이동합니다. 컴포넌트에서 응답하지 않고 애플리케이션이 직접 `declined`를 설정하면 컴포넌트가 계속 표시됩니다. |
 | `expires-at` | 문자열 | 비어 있음 | — | ISO 8601 형식의 응답 기한입니다(예: `2026-12-01T18:00`). 기한이 지나면 질문이 만료되고 `sf-confirm-expired` 이벤트를 한 번 보냅니다. |
 | `confirm-id` | 문자열 | 비어 있음 | — | 애플리케이션에서 이 질문을 식별하는 값입니다. 행이나 레코드의 ID 등을 사용할 수 있으며 모든 이벤트에 포함됩니다. |
 | `disabled` | 예/아니요 | 아니요 | — | 다른 전송이 진행 중일 때처럼 승인 버튼이 보이지만 누를 수 없는 상태입니다. 거절, Escape, 창 닫기는 가능하므로 사용자는 언제든 나갈 수 있습니다. |
@@ -175,6 +175,7 @@ Tab으로 응답에 이동하고 Enter 또는 스페이스바로 선택합니다
 | `size` | 문자열 | `1` | `1/3`, `1/2`, `1`, `2`, `3` | 두 응답 버튼의 컨트롤 크기 단계입니다. 페이지에서 달리 지정하지 않으면 버튼과 입력 필드의 기본 단계인 1입니다. 밀집 영역(data-sf-density=’compact’)에서는 한 단계 작아집니다. |
 | `accept-text` | 문자열 | — | — | 승인 버튼의 레이블입니다. 비워 두면 페이지 언어의 ‘확인’을 사용합니다. |
 | `decline-text` | 문자열 | — | — | 거절 버튼 레이블입니다. 비워 두면 페이지 언어로 ‘취소’를 표시합니다. |
+| `waiting-text` | 문자열 | — | — | `waiting` 상태에서 질문에 대한 다른 사람의 확인을 기다리는 동안 표시할 메시지입니다. 비워 두면 페이지 언어로 ‘확인 대기 중’을 표시합니다. |
 
 #### 모든 컴포넌트의 공통 항목
 
@@ -229,13 +230,13 @@ Tab으로 응답에 이동하고 Enter 또는 스페이스바로 선택합니다
 
 | | |
 |:---|:---|
-| 태그 | `<sf-confirm>`, 계약 `smart.confirm` 버전 `1.5.7` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-confirm>`, 계약 `smart.confirm` 버전 `1.6.0` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 기능으로 향후 버전에서 변경될 수 있습니다. 포트를 통해 연결된 앱에서만 작동합니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 화면 낭독기는 그룹으로 읽으며 컴포넌트가 이름을 지정합니다. 사용 가능한 키는 `Tab`, `Enter`, `스페이스`, `Esc`입니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
 
 ## 함께 보기
 

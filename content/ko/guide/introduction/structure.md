@@ -78,12 +78,12 @@ description: "프레임워크 소스가 어떻게 배포본이 되고 프로젝�
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "a3c7589a8d328ec67a2e7293aa83067c07e32c4a"
+      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
     }
   }
   ```
 
-  위와 동일한 `schema` 문자열을 사용합니다. `source.repository`는 `simai/ui-source`, `source.revision`은 프레임워크 릴리스를 빌드한 전체 소스 커밋입니다. [릴리스 기록](/ko/guide/connection/delivery/#릴리스와-릴리스-기록)의 `build_inputs.source.commit`에서 확인하세요. 예제는 `ui-da57c86bfa12`의 소스 리비전을 사용합니다. 선택 필드 `package`를 작성하면 빌드의 패키지 이름과 일치해야 합니다. 빌더가 읽는 필드는 이것이 전부입니다.
+  위와 동일한 `schema` 문자열을 사용합니다. `source.repository`는 `simai/ui-source`, `source.revision`은 프레임워크 릴리스를 빌드한 전체 소스 커밋입니다. [릴리스 기록](/ko/guide/connection/delivery/#릴리스와-릴리스-기록)의 `build_inputs.source.commit`에서 확인하세요. 예제는 `ui-22467e65a6a9`의 소스 리비전을 사용합니다. 선택 필드 `package`를 작성하면 빌드의 패키지 이름과 일치해야 합니다. 빌더가 읽는 필드는 이것이 전부입니다.
 - **컴포넌트 규칙.** `src/smart/<folder>/rule.js`에 `cl-<folder>` 규칙을 하나만 정의합니다. 정규식, 함수, `package` 필드 없이 일반 데이터로 작성합니다.
 
   ```js
@@ -329,7 +329,7 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 `gh`가 없으면 `https://github.com/simai/ui-pro/releases/download/<release>/<file>`에서 같은 파일을 받습니다. 압축을 풀기 전에 체크섬을 확인하세요. 아카이브에는 `smart/`가 있습니다. 해당 URL을 `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<package-commit>/smart'}`로 선언합니다. 체크섬이 다르면 압축을 풀지 않습니다.
 
-같은 조건에서 `sf-build package`로 빌드를 재현할 수 있습니다. 아카이브가 게시된 파일과 바이트 단위로 일치하고 SHA-256도 같아야 합니다. 필요한 공개 저장소는 `simai/ui-builder`(설치와 사용법은 [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) 참조), 패키지의 `components/framework.lock.json`에 지정한 리비전의 `simai/ui-source`(이 릴리스는 `a3c7589a8d328ec67a2e7293aa83067c07e32c4a`), 패키지 소스인 `simai/ui-pro`입니다. 예제는 `ui-da57c86bfa12`를 재현합니다. `<ui-builder>`, `<ui-source>`, `<ui>`를 체크아웃 경로로 바꾸세요. `<ui>`는 현재 `main` 브랜치를 사용합니다.
+같은 조건에서 `sf-build package`로 빌드를 재현할 수 있습니다. 아카이브가 게시된 파일과 바이트 단위로 일치하고 SHA-256도 같아야 합니다. 필요한 공개 저장소는 `simai/ui-builder`(설치와 사용법은 [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) 참조), 패키지의 `components/framework.lock.json`에 지정한 리비전의 `simai/ui-source`(이 릴리스는 `4b03a636dfc51e23d0976e230eca0d18730b031c`), 패키지 소스인 `simai/ui-pro`입니다. 예제는 `ui-22467e65a6a9`를 재현합니다. `<ui-builder>`, `<ui-source>`, `<ui>`를 체크아웃 경로로 바꾸세요. `<ui>`는 현재 `main` 브랜치를 사용합니다.
 
 1. **빌드.** `simai/ui-pro`의 `components` 디렉터리를 사용합니다. 빌드 명세서의 `package_source.revision`은 빌드할 디렉터리를 마지막으로 수정한 커밋입니다. [릴리스와 릴리스 기록](/ko/guide/connection/delivery/#릴리스와-릴리스-기록)
 
@@ -345,7 +345,7 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **명세서 검증.** 종료 코드 `0`과 `status: "PASS"`를 확인합니다. `build/pro/package-receipt.json`에서 `framework.release`가 `ui-da57c86bfa12`이고 `package_source.revision`이 1단계의 커밋이며 `package_reference.status`가 `agrees`인지 확인합니다.
+2. **명세서 검증.** 종료 코드 `0`과 `status: "PASS"`를 확인합니다. `build/pro/package-receipt.json`에서 `framework.release`가 `ui-22467e65a6a9`이고 `package_source.revision`이 1단계의 커밋이며 `package_reference.status`가 `agrees`인지 확인합니다.
 3. **패키지 불러오기.** `build/pro/smart`를 `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`처럼 패키지 커밋이 들어간 공개 경로에 두고 `core.js`보다 먼저 경로를 선언합니다.
 
    ```js

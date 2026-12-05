@@ -236,12 +236,12 @@ list.addEventListener('sf-list-open', (event) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-list>`, 계약 `smart.list` 버전 `1.26.0` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 기능으로 향후 버전에서 변경될 수 있습니다. 포트를 통해 연결된 앱에서만 작동합니다. |
 | 코드 로드 전 | 코드 로딩 중에는 컴포넌트 위치에 ‘블록’ 자리표시자가 보입니다(서버에서 `data-sf-skeleton="block"` 출력). 데이터를 기다리는 동안에는 컴포넌트의 자체 자리표시자를 표시합니다. 자세한 내용은 [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)를 참고하세요. |
 | 접근성 | 목록으로 읽히며 이름은 컴포넌트가 지정합니다. 키보드에서는 `Tab`, `↑`, `↓`, `Home`, `End`, `Enter`, `F2`, `Shift+F10`, `메뉴 키`를 사용합니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
 
 ## 함께 보기
 

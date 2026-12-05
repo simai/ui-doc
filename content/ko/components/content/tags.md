@@ -6,7 +6,7 @@ profile: reference
 
 # 태그
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
 
 태그는 분류, 선택한 값, 필터 또는 상태를 간결하게 표시합니다. 기본은 텍스트 레이블이며 선택할 수 있는 태그만 버튼으로 만듭니다. 제거할 수 있는 값에는 별도의 제거 버튼을 넣으세요. 다른 요소의 모서리에 숫자나 상태를 표시하려면 [배지](/ko/components/feedback/badges/)를 사용합니다.
 

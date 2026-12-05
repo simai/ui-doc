@@ -7,7 +7,7 @@ description: "사용자가 편집기에서 작업하는 메일을 표시합니�
 
 :badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
 
-메일 목록에는 사용자가 편집기에서 작업하는 메일이 표시됩니다. 제목으로 검색하고, 순서를 바꾸거나, 행에서 ‘열기’를 선택할 수 있습니다. ⋯ 메뉴에는 복제, 이름 변경, 삭제가 있습니다. `<sf-mail-letters>`은 메일을 저장하거나 직접 수정하지 않습니다. 사용자가 고른 동작을 알리면 애플리케이션이 메일을 전달하고 수정합니다.
+이메일 목록은 사용자의 이메일을 표시합니다. 제목으로 검색하거나 정렬 순서를 바꾸거나 행에서 이메일을 열 수 있습니다. ⋯ 메뉴에는 복사, 이름 변경, 삭제 작업이 있습니다. 목록은 선택 내용을 알리고 애플리케이션이 이메일을 제공하고 저장하고 갱신합니다. 이메일 편집기의 첫 페이지에 사용하세요.
 
 **`mail` 세트 컴포넌트입니다.** SIMAI Framework 릴리스와 별도로 [SIMAI Mail](/ko/sets/mail/) 세트(`simai/ui-mail`, npm `@simai-studio/mail`)에 포함되며 [Pro](/ko/sets/licence/) 라이선스가 적용됩니다. 세트 릴리스의 컴포넌트별 버전은 [메일](/ko/sets/mail/#세트-릴리스)에서 확인할 수 있습니다.
 

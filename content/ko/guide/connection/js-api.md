@@ -13,7 +13,7 @@ description: "window.SF에서 사용할 수 있는 공개 함수와 객체를 �
 
 ## 로드 단계별 공개 이름
 
-이 목록은 릴리스 `ui-da57c86bfa12`의 계약 파일 `core/contracts/public-js-api.json`을 기준으로 하며 릴리스와 함께 갱신됩니다.
+이 목록은 릴리스 `ui-22467e65a6a9`의 계약 파일 `core/contracts/public-js-api.json`을 기준으로 하며 릴리스와 함께 갱신됩니다.
 
 ### 코어
 

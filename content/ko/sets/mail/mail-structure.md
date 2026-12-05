@@ -7,7 +7,7 @@ description: "메일 설정, 메일에 표시되는 순서에 따른 블록 행�
 
 :badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
 
-이 구조는 편지 편집기에서 편지를 목록 형태로 보여줍니다: 편지의 파라미터, 각 블록의 순서, 그리고 블록을 추가하는 방법. 이 구조 `<sf-mail-structure>`은 편지를 저장하거나 변경하지 않습니다. 대신, 사용자가 요청한 내용을 알려주고, 애플리케이션이 해당 내용을 실행하고 결과를 반환합니다.
+구조 패널에는 이메일 설정, 이메일 순서대로 배치한 블록별 행, 블록 추가 도구가 표시됩니다. 패널은 사용자의 요청을 알리고 애플리케이션이 이메일을 갱신한 뒤 행을 다시 제공합니다. 편집기 왼쪽 열의 라이브러리 옆에 배치하세요.
 
 **`mail` 세트 컴포넌트입니다.** SIMAI Framework 릴리스와 별도로 [SIMAI Mail](/ko/sets/mail/) 세트(`simai/ui-mail`, npm `@simai-studio/mail`)에 포함되며 [Pro](/ko/sets/licence/) 라이선스가 적용됩니다. 세트 릴리스의 컴포넌트별 버전은 [메일](/ko/sets/mail/#세트-릴리스)에서 확인할 수 있습니다.
 

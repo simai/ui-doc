@@ -6,7 +6,7 @@ profile: reference
 
 # 모달 대화상자
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
 
 모달 대화상자는 동작 확인이나 짧은 양식 작성처럼 중요한 작업 하나를 페이지 위에 표시합니다. 열려 있는 동안 배경 페이지는 조작할 수 없습니다. 긴 독립 작업은 별도 페이지에, 선택이 필요 없는 메시지는 [토스트 알림](/ko/components/feedback/toast/)에 표시하세요.
 
@@ -147,9 +147,9 @@ const modal = new Modal({
 |:---|:---|:---|
 | `--sf-modal--body-inset` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `[data-sf-modal-surface]`의 값은 `var(--sf-focus-room)`입니다. | `--sf-modal--body-outset`, `padding`, `--sf-modal--padding-end`, `--sf-modal-surface-padding`, `--sf-modal-surface-gap`, `padding-inline`, `gap`, `padding-bottom`, `padding-block-end`, `padding-block`, `margin-bottom`, `margin-block-end` |
 | `--sf-modal--body-outset` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `[data-sf-modal-surface]`의 값은 `0`입니다. | `margin-left`, `margin-right`, `margin-inline` |
-| `--sf-modal--frame` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-modal-surface`의 값은 `var(--sf-space-2)`입니다. | `margin-top`, `margin-block`, `--sf-modal--frame-block`, `--sf-modal--frame-inline`, `--sf-modal-surface-padding`, `padding-top`, `padding-block-start`, `padding-inline`, `padding-bottom`, `padding-block-end`, `padding-block`, `padding-inline-end`, `padding-inline-start`, `--sf-modal--body-outset`, `--sf-modal--question-block`, `--sf-modal--question-inline`, `--sf-modal--padding-end`, `padding` |
-| `--sf-modal--frame-block` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-modal-surface`의 값은 `var(--sf-modal-padding-block, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))`입니다. | `--sf-modal-surface-padding`, `--sf-modal--question-block` |
-| `--sf-modal--frame-inline` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-modal-surface`의 값은 `var(--sf-modal-padding-inline, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))`입니다. | `--sf-modal-surface-padding`, `--sf-modal--body-outset`, `--sf-modal--question-inline`, `padding` |
+| `--sf-modal--frame` | 기본값 없음. 수정자가 설정합니다. 설정 예: `.sf-modal-surface`: `var(--sf-space-2)` | `margin-top`, `margin-block`, `--sf-bar--inset`, `margin-inline`, `margin-block-start`, `--sf-modal--frame-block`, `--sf-modal--frame-inline`, `--sf-modal-surface-padding`, `padding-top`, `padding-block-start`, `padding-inline`, `padding-bottom`, `padding-block-end`, `padding-block`, `padding-inline-end`, `padding-inline-start`, `--sf-modal--body-outset`, `--sf-modal--question-block`, `--sf-modal--question-inline`, `--sf-modal--padding-end`, `padding` |
+| `--sf-modal--frame-block` | 기본값 없음. 수정자가 설정합니다. 설정 예: `.sf-modal-surface`: `var(--sf-modal-padding-block, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))` | `margin-top`, `margin-block-start`, `--sf-modal-surface-padding`, `--sf-modal--question-block` |
+| `--sf-modal--frame-inline` | 기본값 없음. 수정자가 설정합니다. 설정 예: `.sf-modal-surface`: `var(--sf-modal-padding-inline, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))` | `--sf-bar--inset`, `margin-left`, `margin-right`, `margin-inline`, `--sf-modal-surface-padding`, `--sf-modal--body-outset`, `--sf-modal--question-inline`, `padding` |
 | `--sf-modal--padding-end` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-modal--size-question [data-sf-modal-surface]`의 값은 `max(0px, calc(var(--sf-modal--question-block) - var(--sf-modal--body-inset)))`입니다. | `padding-bottom`, `padding-block-end`, `--sf-modal-surface-padding` |
 | `--sf-modal--question-block` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-modal--size-question [data-sf-modal-surface]`의 값은 `var(--sf-modal--frame-block)`입니다. | `--sf-modal--padding-end`, `--sf-modal-surface-padding` |
 | `--sf-modal--question-inline` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-modal--size-question [data-sf-modal-surface]`의 값은 `var(--sf-modal--frame-inline)`입니다. | `--sf-modal-surface-padding` |

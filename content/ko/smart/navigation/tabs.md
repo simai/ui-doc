@@ -6,7 +6,7 @@ profile: reference
 
 # 탭
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
 
 여러 패널이 한 곳에 모여 표시되며, 사용자는 이 패널들을 번갈아 보게 됩니다. 이러한 패널들은 문자, 레이아웃 또는 데이터로 정의되며, 키보드 또는 화면 안내 기능을 통해 작업할 수 있습니다.
 
@@ -287,13 +287,13 @@ window.addEventListener('popstate', () => tabs.goTo(fromAddress()));
 
 | | |
 |:---|:---|
-| 태그 | `<sf-tabs>`, 계약 `smart.tabs` 버전 `1.6.2` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-tabs>`, 계약 `smart.tabs` 버전 `1.7.0` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 이것은 탭 형식으로 읽어지는 내용입니다. 설명이나 `aria-label`이 필요하며, 키보드에서 `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `Enter`, `스페이스`을 사용해야 합니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tabs` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tabs` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
 
 ## 함께 보기
 

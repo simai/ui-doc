@@ -11,7 +11,7 @@ description: "패키지 설치, 번들러 설정, 백엔드 코드 없이 첫 �
 
 다음 예제는 Core 스타일과 토큰, 유틸리티, 클래스 기반 컴포넌트로 구성한 최소한의 페이지입니다.
 
-빈 폴더를 만들고 다음 내용을 `index.html`로 저장합니다. CDN은 npm 패키지 `@simai-studio/ui`의 파일을 제공합니다. 세 URL 모두 릴리스 `ui-da57c86bfa12`에 해당하는 버전 `5.20261128.1600`을 고정합니다. 다른 릴리스를 사용할 때는 세 주소의 버전을 함께 바꾸세요. [릴리스 고정](/ko/guide/connection/versions/)
+빈 폴더를 만들고 다음 내용을 `index.html`로 저장합니다. CDN은 npm 패키지 `@simai-studio/ui`의 파일을 제공합니다. 세 URL 모두 릴리스 `ui-22467e65a6a9`에 해당하는 버전 `5.20261203.445`을 고정합니다. 다른 릴리스를 사용할 때는 세 주소의 버전을 함께 바꾸세요. [릴리스 고정](/ko/guide/connection/versions/)
 
 ```html
 <!doctype html>
@@ -21,7 +21,7 @@ description: "패키지 설치, 번들러 설정, 백엔드 코드 없이 첫 �
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>첫 SIMAI Framework 페이지</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +37,8 @@ description: "패키지 설치, 번들러 설정, 백엔드 코드 없이 첫 �
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

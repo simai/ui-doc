@@ -23,8 +23,8 @@ description: "admin 세트는 SIMAI Framework에 관리자 메뉴와 페이지 �
 
 아래 정보는 `@simai-studio/sets` 릴리스 카탈로그와 세트 명세를 바탕으로 합니다.
 
-- 버전: **1.2.3**. 2026년 11월 27일에 배포된 `admin-dfdf718c8ae4` 릴리스입니다. SIMAI Framework `ui-4f5678e8c0ed`(Core `>=1.67.0`)를 기반으로 빌드했습니다.
-- 컴포넌트: `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1 (프리뷰), `sf-admin-notifications` 1.0.0 (프리뷰), `sf-admin-activity` 1.0.0 (프리뷰)
+- 버전: **1.3.0**. 2026년 11월 30일에 배포된 `admin-5e9efe2d552a` 릴리스입니다. SIMAI Framework `ui-23a7f858ed53`(Core `>=1.67.0`)를 기반으로 빌드했습니다.
+- 컴포넌트: `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0 (프리뷰), `sf-admin-notifications` 1.0.0 (프리뷰), `sf-admin-activity` 1.0.0 (프리뷰)
 - npm 패키지: `@simai-studio/admin`, 페이지에 지정할 값: `data-sf-sets="admin"`
 - 라이선스: Pro. 소규모 사업자와 비상업적 이용자에게 무료이며, 그 외에는 SIMAI 상업용 라이선스가 필요합니다.
 - [admin.simai.io 세트 사이트](https://admin.simai.io/)

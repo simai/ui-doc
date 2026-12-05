@@ -43,8 +43,8 @@ Loader는 페이지에 실제로 쓰이는 세트 컴포넌트만 로드합니�
 
 관리 UI를 구성하는 세트입니다. 관리자 메뉴 `sf-admin-menu`는 탐색 포트에서 사이트 섹션을 받아 표시하며 검색, 객체 메뉴, 편집 모드, 설정을 제공합니다. 페이지 셸 `sf-admin-shell`, 알림 목록 `sf-admin-notifications`, 백그라운드 작업 표시기 `sf-admin-activity`도 포함됩니다.
 
-- 버전: **1.2.3**. 2026년 11월 27일에 배포된 `admin-dfdf718c8ae4` 릴리스입니다. SIMAI Framework `ui-4f5678e8c0ed`(Core `>=1.67.0`)를 기반으로 빌드했습니다.
-- 컴포넌트: `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1 (프리뷰), `sf-admin-notifications` 1.0.0 (프리뷰), `sf-admin-activity` 1.0.0 (프리뷰)
+- 버전: **1.3.0**. 2026년 11월 30일에 배포된 `admin-5e9efe2d552a` 릴리스입니다. SIMAI Framework `ui-23a7f858ed53`(Core `>=1.67.0`)를 기반으로 빌드했습니다.
+- 컴포넌트: `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0 (프리뷰), `sf-admin-notifications` 1.0.0 (프리뷰), `sf-admin-activity` 1.0.0 (프리뷰)
 - npm 패키지: `@simai-studio/admin`, 페이지에 지정할 값: `data-sf-sets="admin"`
 - 라이선스: Pro. 소규모 사업자와 비상업적 이용자에게 무료이며, 그 외에는 SIMAI 상업용 라이선스가 필요합니다.
 - [세트 문서](/ko/sets/admin/) · [admin.simai.io 세트 사이트](https://admin.simai.io/)
@@ -67,8 +67,8 @@ Loader는 페이지에 실제로 쓰이는 세트 컴포넌트만 로드합니�
 
 페이지에 대화를 표시합니다. 채팅 창 `sf-chat-window`에서 대화 목록, 대화 내용, 입력 필드, 참가자를 보여 줍니다. 메시지 `sf-chat-message`, 입력 필드 `sf-chat-composer`, 대화 상대 선택 `sf-chat-interlocutor`, 대화 목록 `sf-chat-threads`도 제공합니다.
 
-- 버전: **1.1.2**. 2026년 11월 27일에 배포된 `chat-781e310b0302` 릴리스입니다. SIMAI Framework `ui-4f5678e8c0ed`(Core `>=1.58.0`)를 기반으로 빌드했습니다.
-- 컴포넌트: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- 버전: **1.2.0**. 2026년 12월 1일에 배포된 `chat-1b76c55e12c8` 릴리스입니다. SIMAI Framework `ui-4f5678e8c0ed`(Core `>=1.58.0`)를 기반으로 빌드했습니다.
+- 컴포넌트: `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - npm 패키지: `@simai-studio/chat`, 페이지에 지정할 값: `data-sf-sets="chat"`
 - 라이선스: Pro. 소규모 사업자와 비상업적 이용자에게 무료이며, 그 외에는 SIMAI 상업용 라이선스가 필요합니다.
 - 필요한 세트: `view` `>=1.3.0 <2.0.0`
@@ -116,8 +116,8 @@ Loader는 페이지에 실제로 쓰이는 세트 컴포넌트만 로드합니�
 
 애플리케이션 레코드를 여러 형태로 표시합니다. 데이터 포트에 연결하는 뷰 `sf-view`, 검색·필터·정렬·페이지 나누기·열·행 작업을 지원하는 표 `sf-view-table`, 레코드 카드 `sf-view-properties`, 피드 `sf-view-flow`, 보드 `sf-view-board`, 카드 목록 `sf-view-cards`, 캘린더 `sf-view-calendar`를 제공합니다.
 
-- 버전: **1.20.1**. 2026년 11월 28일에 배포된 `view-576ff3348e33` 릴리스입니다. SIMAI Framework `ui-4f5678e8c0ed`(Core `>=1.69.0`)를 기반으로 빌드했습니다.
-- 컴포넌트: `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2 (프리뷰), `sf-view-board` 1.5.2 (프리뷰), `sf-view-cards` 1.5.4 (프리뷰), `sf-view-calendar` 1.3.3 (프리뷰)
+- 버전: **1.21.0**. 2026년 11월 30일에 배포된 `view-b3726e054f88` 릴리스입니다. SIMAI Framework `ui-23a7f858ed53`(Core `>=1.69.0`)를 기반으로 빌드했습니다.
+- 컴포넌트: `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2 (프리뷰), `sf-view-board` 1.5.2 (프리뷰), `sf-view-cards` 1.5.4 (프리뷰), `sf-view-calendar` 1.3.3 (프리뷰)
 - npm 패키지: `@simai-studio/view`, 페이지에 지정할 값: `data-sf-sets="view"`
 - 라이선스: Pro. 소규모 사업자와 비상업적 이용자에게 무료이며, 그 외에는 SIMAI 상업용 라이선스가 필요합니다.
 - [세트 문서](/ko/sets/view/)

@@ -174,12 +174,12 @@ description: "브랜드, 섹션 링크와 도구를 한 줄에 배치하는 사�
 | | |
 |:---|:---|
 | 태그 | `<sf-header-site>`, 계약 `smart.header-site` 버전 `1.17.1` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 사이트 헤더로 읽으며 컴포넌트가 이름을 지정합니다. `Tab`으로 로고, 섹션, 링크, 도구를 차례로 이동합니다. 메뉴 버튼에서 `Enter` 또는 `스페이스`으로 패널을 열고 `Esc`로 닫아 포커스를 버튼으로 되돌립니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/header-site` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-header-site` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
 
 ## 함께 보기
 

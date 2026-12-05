@@ -198,7 +198,7 @@ SF.render(set.renderEditField(field, {set: true}, host), document.querySelector(
 | `startFieldUpload(field, items)`, `getFieldUploads(field)` | 파일 전송. 두 메서드가 모두 없으면 업로드 영역을 제공하지 않습니다. |
 | `retryFieldUpload(field, index)` | 파일 업로드 재시도 |
 
-필터는 다른 호스트인 표 필터 창의 상태와 연동합니다. `getFilterControlValue(key)`과 `patchTempFilterValue(key, {value, operator})`는 값, `getFilterOperatorLabel(operator)`은 연산자 문구, `getVisibleFilterOptions(field)`와 `renderFilterOption(field, option)`는 선택지 목록, `getFilterOptionSearch(key)`과 `patchTempFilterOptionSearch(key, search)`은 선택지 검색, `getEndpointFilterPage(field)`과 `loadEndpointFilterPage(field, cursor, search)`는 서버에서 가져오는 선택지에 사용합니다. `host.size`은 필터 요소의 크기 단계입니다.
+필터의 호스트는 표 필터 창의 상태를 관리합니다. 값을 읽고 갱신할 때는 `getFilterControlValue(key)`와 `patchTempFilterValue(key, {value, values, operator, currency})`를 사용합니다. `values`는 `in` 조건에 붙여 넣은 값의 목록입니다. 여러 통화를 지원하는 금액 필드에서는 `currency`가 통화를 지정합니다. 연산자 식별자는 `not_empty`, `last_days`, `next_days`처럼 `snake_case`로 작성합니다. 연산자 레이블은 `getFilterOperatorLabel(operator)`로 가져옵니다. 선택지 목록에는 `getVisibleFilterOptions(field)`와 `renderFilterOption(field, option)`, 선택지 검색에는 `getFilterOptionSearch(key)`와 `patchTempFilterOptionSearch(key, search)`, 서버에서 가져오는 선택지에는 `getEndpointFilterPage(field)`와 `loadEndpointFilterPage(field, cursor, search)`를 사용합니다. `host.size`는 필터 컨트롤의 크기 단계를 설정합니다.
 
 ## 호출 방법
 

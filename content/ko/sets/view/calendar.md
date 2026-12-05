@@ -7,7 +7,7 @@ description: "view 세트의 sf-view-calendar는 레코드를 날짜에 맞춰 �
 
 :badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-calendar>` 그 날짜의 날짜에 기록을 표시합니다 : 6 주, 일주일 또는 시간에 따라 날짜 목록. 기록은 다른 날 또는 시간으로 옮겨 마우스, 손가락 또는 키로 끝을 뻗어; 달력은 즉시 새로운 장소를 표시하고 애플리케이션은 그것을 저장하거나 거부하고 이유를 설명합니다.
+캘린더는 레코드를 날짜별로 표시합니다. 6주 월간 그리드, 시간대별 주간 또는 일간 보기, 날짜별 목록을 제공하며 마우스, 터치, 키보드로 레코드의 날짜와 시간을 바꾸거나 가장자리를 움직여 기간을 조절할 수 있습니다. 캘린더는 변경된 위치를 즉시 표시합니다. 애플리케이션은 변경을 저장하거나 거부 이유를 설명합니다. 날짜를 중심으로 정리하는 레코드에 사용하세요.
 
 **`view` 세트 컴포넌트입니다.** SIMAI Framework 릴리스와 별도로 [SIMAI View](/ko/sets/view/) 세트(`simai/ui-view`, npm `@simai-studio/view`)에 포함되며 [Pro](/ko/sets/licence/) 라이선스가 적용됩니다. 세트 릴리스에 포함된 컴포넌트의 버전은 [데이터 뷰](/ko/sets/view/#세트-릴리스)에서 확인할 수 있습니다.
 
@@ -64,7 +64,7 @@ query.context  // {timeZone: 'Asia/Seoul', weekStart: 1, locale: 'ko'}
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-da57c86bfa12`를 기반으로 한 `view` 패키지의 `view-576ff3348e33` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 
@@ -135,5 +135,5 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 ### 소스
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`

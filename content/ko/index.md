@@ -25,9 +25,9 @@
 3. 페이지를 열면 로더가 필요한 모듈을 가져옵니다.
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.min.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js"></script>
 
 <sf-button text="저장"></sf-button>
 ```
@@ -71,7 +71,7 @@
 
 ---
 
-**SIMAI Framework** · 릴리스 `ui-da57c86bfa12` ·
+**SIMAI Framework** · 릴리스 `ui-22467e65a6a9` ·
 [GitHub](https://github.com/simai/ui-source) ·
 [문제 신고](https://github.com/simai/ui-source/issues) ·
 [버전](/ko/guide/connection/versions/) ·

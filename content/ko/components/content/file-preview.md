@@ -6,7 +6,7 @@ profile: reference
 
 # 파일 미리보기
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
 
 선택하거나 첨부한 파일의 유형 아이콘 또는 썸네일, 이름, 크기 및 파일 동작을 한 줄로 표시합니다. 첨부 파일 목록이나 양식 제출 전 선택한 파일에 사용하세요. 업로드 진행과 재시도 기능은 [파일 업로드](/ko/components/forms/file-upload/)에서 제공합니다.
 
@@ -101,7 +101,7 @@ profile: reference
 | 구분 | 클래스 |
 |:---|:---|
 | 블록 | `sf-file-preview` |
-| 구성 요소 | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
+| 구성 요소 | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-list`, `sf-file-preview-list-add`, `sf-file-preview-list-hint`, `sf-file-preview-list-input`, `sf-file-preview-list-message`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
 | 수정자 | `sf-file-preview--chip`, `sf-file-preview--compact`, `sf-file-preview--error`, `sf-file-preview--surface`, `sf-file-preview--tile` |
 
 클래스와 변수는 배포 버전의 CSS에서 추출하며 해당 버전과 함께 갱신됩니다.
@@ -144,6 +144,9 @@ profile: reference
 | `--sf-file-preview-holder--color` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-file-preview .sf-file-preview-holder`의 값은 `var(--sf-file-preview-holder-color, var(--sf-on-surface-variant))`입니다. | `color` |
 | `--sf-file-preview-holder--radius` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-file-preview .sf-file-preview-holder`의 값은 `var(--sf-radius--ui)`입니다. | `border-radius` |
 | `--sf-file-preview-holder--size` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-file-preview .sf-file-preview-holder`의 값은 `var(--sf-file-preview-holder-size, var(--sf-ui-2--control-height))`입니다. | `width`, `inline-size`, `height`, `block-size` |
+| `--sf-file-preview-list--inset` | 기본값 없음. 수정자가 설정합니다. 설정 예: `.sf-file-preview-list`: `calc((var(--sf-file-preview-list--rung) - var(--sf-file-preview-list--tile)) / 2)` | `--sf-file-preview--gap`, `--sf-file-preview--padding`, `gap`, `padding-left`, `padding-right`, `padding-inline` |
+| `--sf-file-preview-list--rung` | 기본값 없음. 수정자가 설정합니다. 설정 예: `.sf-file-preview-list`: `var(--sf-ui-3--control-height)` | `--sf-file-preview-list--inset`, `height`, `block-size`, `min-height`, `min-block-size` |
+| `--sf-file-preview-list--tile` | 기본값 없음. 수정자가 설정합니다. 설정 예: `.sf-file-preview-list`: `var(--sf-ui-1--control-height)` | `--sf-file-preview-list--inset`, `--sf-file-preview-holder--size`, `margin-inline-start` |
 | `--sf-file-preview-name--color` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-file-preview .sf-file-preview-name`의 값은 `var(--sf-on-surface)`입니다. | `color` |
 | `--sf-file-preview-name--font-family` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-file-preview .sf-file-preview-name`의 값은 `var(--sf-text--family)`입니다. | `font-family` |
 | `--sf-file-preview-name--font-size` | 기본값 없음. 수정자가 설정합니다. 예를 들어 `.sf-file-preview .sf-file-preview-name`의 값은 `var(--sf-text-size-1)`입니다. | `font-size` |

@@ -7,7 +7,7 @@ description: "메일에 추가할 수 있는 블록을 그룹별로 표시합니
 
 :badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
 
-도서관은 문자에 추가 할 수있는 블록을 표시합니다, 목적지 그룹, 카테고리 칩, 이름 및 설명에 대한 검색 및 헤더와 바닥의 옵션. 라인은 사람이 선택한 것을보고, 어디에 블록을 넣어, 애플리케이션을 결정합니다 : 도서관 자체 `<sf-mail-library>` 문자는 변경되지 않습니다.
+라이브러리는 이메일에 추가할 수 있는 블록을 용도별로 묶습니다. 카테고리 필터, 제목과 설명 검색, 머리글과 바닥글의 변형을 제공합니다. 각 행은 사용자가 선택한 항목을 알립니다. 앱이 삽입 위치를 결정하고 이메일을 갱신합니다. 편집기의 왼쪽 열에 배치하세요.
 
 **`mail` 세트 컴포넌트입니다.** SIMAI Framework 릴리스와 별도로 [SIMAI Mail](/ko/sets/mail/) 세트(`simai/ui-mail`, npm `@simai-studio/mail`)에 포함되며 [Pro](/ko/sets/licence/) 라이선스가 적용됩니다. 세트 릴리스의 컴포넌트별 버전은 [메일](/ko/sets/mail/#세트-릴리스)에서 확인할 수 있습니다.
 

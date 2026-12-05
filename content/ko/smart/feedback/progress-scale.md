@@ -5,7 +5,7 @@ description: "알려진 진행률을 눈금으로 표시합니다. 백분율에�
 
 # 단계형 진행 표시
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
 
 진행률 눈금은 완료 비율을 10칸으로 표시합니다. `steps`를 설정하면 2~10칸으로 수준을 나타냅니다. 프로필 완성도, 준비 단계, 공간 사용량처럼 1% 단위의 값보다 큰 단위의 진행 상황을 보여 줄 때 적합합니다. 부드럽게 변화하는 로딩 진행률에는 [진행 막대](/ko/smart/feedback/progress-bar/)를 사용하세요.
 
@@ -134,13 +134,13 @@ description: "알려진 진행률을 눈금으로 표시합니다. 백분율에�
 
 | | |
 |:---|:---|
-| 태그 | `<sf-progress-scale>`, 계약 `smart.progress-scale` 버전 `1.5.0` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-progress-scale>`, 계약 `smart.progress-scale` 버전 `1.5.1` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 진행률 표시기로 읽습니다. 레이블 또는 `aria-label`가 필요합니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-scale` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-scale` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-scale` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-scale` |
 
 ## 함께 보기
 

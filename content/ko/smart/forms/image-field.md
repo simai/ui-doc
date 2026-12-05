@@ -5,7 +5,7 @@ description: "이미지 한 장을 선택합니다. 미리 보기, 파일 이름
 
 # 이미지 필드
 
-:badge[sf-input-image]{variant=outline scheme=on-surface size=1/2} :badge[1.10.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-image]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
 
 폼에서 로고, 표지, 상품 사진, 직원 사진 등 이미지 한 장을 받습니다. 미리 보기와 파일 이름·크기, ‘교체…’ 및 ‘제거’ 버튼을 표시합니다. 파일을 끌어 놓거나 붙여넣을 수 있습니다. 필드 안에서 자르기 영역과 초점을 지정하고 설명을 작성할 수 있습니다. 여러 파일을 받으려면 [파일 업로드](/ko/smart/forms/file-upload/)를 사용하세요.
 
@@ -241,13 +241,13 @@ logo.addEventListener('sf-input-image-attach', async (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-input-image>`, 계약 `smart.input-image` 버전 `1.10.7` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-input-image>`, 계약 `smart.input-image` 버전 `1.10.8` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 그룹으로 읽습니다. 레이블 또는 `aria-label`를 제공하세요. 지원 키: `Tab`, `Enter`, `스페이스`. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-image` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-image` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-image` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-image` |
 
 ## 함께 보기
 

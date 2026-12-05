@@ -7,7 +7,7 @@ description: "현재 채팅 상대의 이름을 표시하고 다른 상대를 �
 
 :badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-interlocutor>`는 누구와 대화하고 다른 대화를 선택할 수 있습니다. 대화 목록은 서버입니다: 요소는 단지 그것을 표시하고 선택에 대해보고합니다. 대화는 하나의 대화 상대에 속해 있으므로 다른 대화의 선택은 호스트가 수행하는 새로운 대화에 대한 요청입니다.
+대화 상대 선택기는 현재 대화 중인 상대를 표시하고 다른 상대를 선택할 수 있게 합니다. 애플리케이션이 목록을 제공하고 선택기는 선택 결과를 알립니다. 각 대화는 한 상대에게 속하므로 다른 상대를 선택하면 애플리케이션에 새 대화를 시작하도록 요청합니다. 대화 상대가 여러 명인 경우 메시지 피드 위에 배치하세요.
 
 **`chat` 세트 컴포넌트입니다.** SIMAI Framework 릴리스와 별도로 [SIMAI Chat](/ko/sets/chat/) 세트(`simai/ui-chat`, npm `@simai-studio/chat`)에서 제공되며 [Pro](/ko/sets/licence/) 라이선스가 적용됩니다. 이 페이지의 예제와 레퍼런스는 사이트에서 연결한 세트 릴리스를 기준으로 합니다. 배지는 해당 릴리스의 컴포넌트 버전을 표시합니다. 세트에 포함된 모든 컴포넌트의 버전은 [채팅](/ko/sets/chat/#세트-릴리스)에서 확인할 수 있습니다.
 
@@ -78,7 +78,7 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-da57c86bfa12`를 기반으로 한 `chat` 패키지의 `chat-781e310b0302` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 
@@ -125,8 +125,8 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 ### 소스
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
 
 ## 참고 항목
 

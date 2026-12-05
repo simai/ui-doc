@@ -5,9 +5,11 @@ description: "서버 컬렉션을 표로 표시합니다. 검색, 필터, 행 �
 
 # 표
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.41.1]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.40.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
 
-데이터 뷰는 데이터베이스의 상품, 주문, 사용자 레코드를 표로 표시합니다. 표 위에서 검색과 필터를 적용하고, 각 행을 선택하거나 작업을 실행하고, 아래에서 페이지를 이동합니다. 사용자는 열을 설정할 수 있습니다. 레코드가 많고 열별 비교가 필요한 관리 화면의 목록에 적합합니다. 데이터, 권한과 실제 작업은 애플리케이션이 관리합니다. 표 `<sf-view-table>`은 받은 데이터를 표시하고 사용자의 의도를 이벤트로 알립니다. `<sf-view>`는 표를 감싸고 호스트 포트로 애플리케이션에 연결합니다. 두 요소는 `view` 세트에 포함됩니다.
+관리 화면에서 많은 레코드를 표로 비교할 때 데이터 보기를 사용하세요. 표 위에는 검색과 필터가, 각 행에는 선택과 작업이, 아래에는 페이지 탐색이 표시됩니다. 사용자는 열을 원하는 대로 조정할 수 있습니다. 애플리케이션이 데이터, 권한, 작업을 관리합니다. 표는 전달받은 데이터를 표시하고 사용자의 요청을 알립니다.
+
+`<sf-view-table>`은 표를 표시합니다. `<sf-view>`는 표를 감싸고 호스트 포트를 통해 애플리케이션에 연결합니다. 두 컴포넌트 모두 `view` 세트에 포함됩니다.
 
 **`view` 세트 컴포넌트입니다.** SIMAI Framework 릴리스와 별도로 [SIMAI View](/ko/sets/view/) 세트(`simai/ui-view`, npm `@simai-studio/view`)에 포함되며 [Pro](/ko/sets/licence/) 라이선스가 적용됩니다. 세트 릴리스의 컴포넌트별 버전은 [데이터 뷰](/ko/sets/view/#세트-릴리스)에서 확인할 수 있습니다.
 
@@ -382,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## API 레퍼런스
 
-팩의 구성 요소 `view` 출판 `view-576ff3348e33`에서 Framework `ui-da57c86bfa12` 출판을 통해 수집 된 섹션은 출판과 함께 업데이트됩니다.
+팩의 구성 요소 `view` 출판 `view-b3726e054f88`에서 Framework `ui-22467e65a6a9` 출판을 통해 수집 된 섹션은 출판과 함께 업데이트됩니다.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 
@@ -392,7 +394,7 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 |:---|:---|
 | 태그 | `<sf-view>` |
 | 용도 | 데이터 제어 항목: 도구 패널, 콘텐츠 및 개별 데이터 포트 주위의 탐색. |
-| 계약 | `smart.view`, 버전 `1.41.1` |
+| 계약 | `smart.view`, 버전 `1.42.0` |
 | 배포 | `view` 패키지(`SF_BOOT_CONFIG.packages.view`) |
 | [수명 주기](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 실험 단계: 릴리스 간에 API가 바뀔 수 있습니다. |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | `host-required` |
@@ -518,8 +520,8 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 #### 소스
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view/rule.js#name=cl-view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view/rule.js#name=cl-view`
 
 ### `<sf-view-table>`
 
@@ -527,7 +529,7 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 |:---|:---|
 | 태그 | `<sf-view-table>` |
 | 용도 | 서버 데이터 컬렉션의 전체 프레젠테이션 : 검색, 필터, 테이블 설정, 행동 위와 대량 행동, 패기화. |
-| 계약 | `smart.view-table`, 버전 `1.40.1` |
+| 계약 | `smart.view-table`, 버전 `1.41.0` |
 | 배포 | `view` 패키지(`SF_BOOT_CONFIG.packages.view`) |
 | [수명 주기](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 실험 단계: 릴리스 간에 API가 바뀔 수 있습니다. |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | `host-required` |
@@ -571,7 +573,7 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 - `column-search-empty-text` - `string`. 검색이 하나의 필드를 찾지 못한 경우 열 설정 목록 대신 추출됩니다.
 - `vertical-scroll` - `string`, 기본적으로 `self`, 의미: `self`, `page`. 테이블 내부로 회전하거나 페이지로 회전하는지 여부.
 - `filter-apply-text` — `string`. 필터 창의 ‘적용’ 버튼 문구입니다. 편집 중인 값이 있으면 적용할 때 바뀌는 조건 수를 덧붙입니다. 지원 기한이 있는 이전 표 설정이며 컨테이너의 `sf-view`, `sf-pagination`, `sf-bulk-actions`가 담당합니다. 2027년 1월 1일까지는 기존 방식으로도 작동하며 독립형 표에서는 `SF.deprecations`에 한 번 기록합니다.
-- `layout` — `string`, 기본값 `auto`, 허용값 `auto`, `table`, `list`. 표, 압축 목록 또는 `auto`(1.19.0부터 기본값)으로 레코드를 표시합니다. 자동 모드는 표 컨테이너가 `list-below`픽셀 이상이면 표, 더 좁으면 목록을 표시합니다. `table`는 너비와 무관하게 표를 유지합니다. 좁은 프레임에서는 가로 스크롤을 할 수 있으며 첫 번째 열은 고정됩니다. `layout-switch`이 있으면 사용자의 선택이 우선합니다.
+- `layout` — `string`, 기본값 `auto`, 허용값 `auto`, `table`, `list`. 표, 압축 목록 또는 `auto`(기본값)으로 레코드를 표시합니다. 자동 모드는 표 컨테이너가 `list-below`픽셀 이상이면 표, 더 좁으면 목록을 표시합니다. `table`는 너비와 무관하게 표를 유지합니다. 좁은 프레임에서는 가로 스크롤을 할 수 있으며 첫 번째 열은 고정됩니다. `layout-switch`이 있으면 사용자의 선택이 우선합니다.
 - `layout-switch` — `boolean`, 기본값 `false`. 도구 모음에서 ‘만들기’ 버튼 앞에 두 아이콘으로 된 ‘목록/표’ 전환(`sf-segmented`)을 표시합니다. 사용자의 선택을 표 설정(`preferences-key`, `table-settings-key`, `remember-widths` 또는 페이지별 설정)과 저장된 뷰의 설정에 기록합니다. 선택에 따라 `layout="table"`을 `auto`로 처리합니다. `list-below`보다 좁으면 목록만 제공하고 전환을 숨깁니다. 지원 기한이 있는 이전 표 설정이며 컨테이너의 `sf-view`, `sf-pagination`, `sf-bulk-actions`이 담당합니다. 2027년 1월 1일까지는 이전 방식으로도 작동하며 독립형 표에서는 `SF.deprecations`에 한 번 기록합니다.
 - `list-below` - `number`, 기본적으로 `600`. 픽셀 컨테이너의 폭은 이미 자동차 모드가 컴팩트한 목록을 그린다.
 - `list-fields` - `number`, 기본적으로 `3`. 컴팩트 목록의 제목 아래에 기록 필드가 얼마나 많은지; 필드는 우선 순위로 열을 선택합니다.
@@ -704,8 +706,8 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 #### 소스
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table/rule.js#name=cl-view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table/rule.js#name=cl-view-table`
 
 ## 참고 항목
 

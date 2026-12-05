@@ -5,7 +5,7 @@ description: "작동을 간단한 버튼과 하나의 아이콘 및 사용 가�
 
 # 아이콘 버튼
 
-:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
 
 아이콘이 있는 버튼은 텍스트 대신 하나의 아이콘으로 동작을 실행합니다. 텍스트가 너무 길어 패널이나 표의 행에 사용될 때, 아이콘의 의미가 명확한 경우에 사용합니다. 의문이 있다면 [버튼과 함께 있는 텍스트](/ko/smart/actions/buttons/)을 사용하세요.
 
@@ -351,13 +351,13 @@ document.querySelector('sf-button-icon').focus();
 
 | | |
 |:---|:---|
-| 태그 | `<sf-button-icon>`, 계약 `smart.button-icon` 버전 `1.14.2` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-button-icon>`, 계약 `smart.button-icon` 버전 `1.14.3` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 쉽게 누르듯이 작동합니다. 서명이나 `aria-label`이 필요합니다. 키보드에서: `Tab`, `Enter`, `스페이스` |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button-icon` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button-icon` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-icon` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-icon` |
 
 ### 개발자에게
 

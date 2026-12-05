@@ -7,7 +7,7 @@ description: "사용자의 대화를 최신순으로 표시합니다. 날짜별 
 
 :badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-threads>` - 사람의 대화, 위에서 새로운 : 보조원 또는 사람들 사이. 그는 마지막 변경 날에 그들을 집합, 개방을 표시, 대화를 현장에서 이름을 바꾸고, 아카이브에 보내 다음 페이지를 요청합니다 목록의 끝이 나타났을 때.
+대화 목록은 어시스턴트 또는 다른 사람과 나눈 대화를 최신순으로 표시합니다. 마지막 변경 날짜별로 묶고, 현재 열린 대화를 표시하며, 목록에서 바로 이름을 바꾸거나 보관할 수 있습니다. 목록의 끝이 보이면 다음 페이지를 요청합니다. 대화 데이터는 애플리케이션이 제공합니다. 채팅의 사이드바에 배치하세요.
 
 **`chat` 세트 컴포넌트입니다.** SIMAI Framework 릴리스와 별도로 [SIMAI Chat](/ko/sets/chat/) 세트(`simai/ui-chat`, npm `@simai-studio/chat`)에서 제공되며 [Pro](/ko/sets/licence/) 라이선스가 적용됩니다. 이 페이지의 예제와 레퍼런스는 사이트에서 연결한 세트 릴리스를 기준으로 합니다. 배지는 해당 릴리스의 컴포넌트 버전을 표시합니다. 세트에 포함된 모든 컴포넌트의 버전은 [채팅](/ko/sets/chat/#세트-릴리스)에서 확인할 수 있습니다.
 
@@ -92,7 +92,7 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-da57c86bfa12`를 기반으로 한 `chat` 패키지의 `chat-781e310b0302` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 
@@ -165,5 +165,5 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 ### 소스
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`

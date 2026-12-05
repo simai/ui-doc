@@ -6,7 +6,7 @@ profile: reference
 
 # 드롭다운
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.5]{variant=outline scheme=on-surface size=1/2}
 
 드롭다운 목록은 공간을 절약하면서 하나 이상의 옵션을 선택하게 합니다. 보이는 레이블과 제출할 값은 별개입니다. 모든 옵션을 화면에 표시할 수 있다면 [라디오 버튼](/ko/components/forms/radio/) 또는 [체크박스](/ko/components/forms/checkbox/)가 편리합니다.
 

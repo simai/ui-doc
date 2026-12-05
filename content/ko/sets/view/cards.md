@@ -7,7 +7,7 @@ description: "view 세트의 sf-view-cards는 표지, 제목과 최대 네 필�
 
 :badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-cards>`는 그리드로 기록을 보여줍니다. 각 카드에는 표지(파일 폴더의 이미지), 제목 및 최대 4개의 필드가 있습니다. 그리드의 열 수는 그리드의 너비에 따라 결정됩니다. 그리드 아래에는 "더 보기"가 표시됩니다. 앱은 다음 세트의 기록을 제공하고, 그리드는 이 기록을 그리드의 끝에 추가합니다.
+카드 보기는 사용할 수 있는 너비에 맞춰 레코드를 여러 열로 표시합니다. 각 카드에는 파일 필드의 표지 이미지, 제목, 최대 4개의 필드가 표시됩니다. ‘더 보기’를 누르면 애플리케이션에 다음 묶음을 요청해 그리드 끝에 추가합니다. 상품, 사진, 표지가 있는 문서 등 이미지로 알아보기 쉬운 레코드에 사용하세요.
 
 **`view` 세트 컴포넌트입니다.** SIMAI Framework 릴리스와 별도로 [SIMAI View](/ko/sets/view/) 세트(`simai/ui-view`, npm `@simai-studio/view`)에 포함되며 [Pro](/ko/sets/licence/) 라이선스가 적용됩니다. 세트 릴리스에 포함된 컴포넌트의 버전은 [데이터 뷰](/ko/sets/view/#세트-릴리스)에서 확인할 수 있습니다.
 
@@ -71,7 +71,7 @@ description: "view 세트의 sf-view-cards는 표지, 제목과 최대 네 필�
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-da57c86bfa12`를 기반으로 한 `view` 패키지의 `view-576ff3348e33` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 
@@ -135,5 +135,5 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 ### 소스
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards/rule.js#name=cl-view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards/rule.js#name=cl-view-cards`

@@ -140,12 +140,12 @@ document.querySelector('#news').addEventListener('sf-include-load-failed', (even
 | | |
 |:---|:---|
 | 태그 | `<sf-include>`, 계약 `smart.include` 버전 `1.2.4` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드 로딩 중에는 컴포넌트 위치에 ‘블록’ 자리표시자가 보입니다(서버에서 `data-sf-skeleton="block"` 출력). 데이터를 기다리는 동안에는 컴포넌트의 자체 자리표시자를 표시합니다. 자세한 내용은 [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)를 참고하세요. |
 | 접근성 | 스크린 리더용 별도 역할은 없으며 컴포넌트가 이름을 지정합니다. 오류 시 `Tab`로 ‘다시 시도’에 접근하고 `Enter` 또는 `스페이스`로 누릅니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/include` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-include` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/include` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-include` |
 
 ## 함께 보기
 

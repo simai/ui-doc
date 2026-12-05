@@ -5,7 +5,7 @@ description: "버튼, 레이블, 아이콘 및 로딩 상태로 동작을 시작
 
 # 버튼
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
 
 버튼은 저장, 제출, 창 열기 같은 동작을 실행합니다. 속성으로 모양, 색상, 크기, 아이콘, 로딩 표시를 설정하세요. 템플릿이나 코드에서 버튼을 만들고 실행 중에 상태를 변경할 때 사용합니다.
 
@@ -510,14 +510,14 @@ menuButton.expanded = true; // aria-expanded="true" 버튼 안쪽에
 
 | | |
 |:---|:---|
-| 태그 | `<sf-button>`, 계약 `smart.button` 버전 `1.18.2` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-button>`, 계약 `smart.button` 버전 `1.18.3` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 짧게 누르는 듯한 느낌입니다. 서명이나 `aria-label`을 추가하면 좋고, 키보드에서: `Tab`, `Enter`, `스페이스`, `↓`, `↑`, `Esc`을 사용하면 됩니다. |
 | [마케팅 문서](/ko/guide/layouts/building/smart-component/#선언적-계약) | `smart.button`; 특성 - 위의 테이블에서 속성, 제외하고 `root-class`, `root-style`, `cycle`, `menu` |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
 
 ### 개발자에게
 

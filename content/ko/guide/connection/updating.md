@@ -39,7 +39,7 @@ description: "변경 기록과 sf-upgrade로 이전 이름을 찾고, 프레임�
 
 `ui-source` 저장소의 `scripts/sf-upgrade.mjs`는 변경 기록을 읽고 프로젝트 소스에서 이전 이름을 찾습니다. HTML, PHP와 Blade, Twig, Vue, JavaScript와 TypeScript, CSS와 SCSS, Markdown, JSON을 검사합니다. 도구와 변경 기록은 공개 저장소 [`simai/ui-source`](https://github.com/simai/ui-source)에 있으며 `ui` 배포본에서는 제공하지 않습니다. 빌드에 사용한 소스 커밋은 [릴리스 기록](/ko/guide/connection/delivery/#릴리스와-릴리스-기록)의 `build_inputs.source.commit`에서 확인하세요.
 
-도구와 변경 기록은 **대상 릴리스**의 소스에서 가져오세요. `ui-source`에서 `git checkout <build_inputs.source.commit>`을 실행합니다. 더 최신인 기록에는 대상 릴리스에 없는 새 이름이 포함될 수 있습니다. 이를 사용해 `--apply`를 실행하면 해당 릴리스가 인식할 수 없는 이름으로 바뀝니다. 릴리스 `ui-da57c86bfa12`의 소스 커밋은 `a3c7589a8d328ec67a2e7293aa83067c07e32c4a`입니다.
+도구와 변경 기록은 **대상 릴리스**의 소스에서 가져오세요. `ui-source`에서 `git checkout <build_inputs.source.commit>`을 실행합니다. 더 최신인 기록에는 대상 릴리스에 없는 새 이름이 포함될 수 있습니다. 이를 사용해 `--apply`를 실행하면 해당 릴리스가 인식할 수 없는 이름으로 바뀝니다. 릴리스 `ui-22467e65a6a9`의 소스 커밋은 `4b03a636dfc51e23d0976e230eca0d18730b031c`입니다.
 
 Node.js만 필요하며 별도로 의존성을 설치할 필요는 없습니다.
 
@@ -167,7 +167,7 @@ AI로 업데이트할 때 다음 규칙을 따르세요.
 
 ## 새 태그 이름
 
-릴리스 `ui-da57c86bfa12`(`@simai-studio/ui` 5.20261128.1600)부터 일부 스마트 컴포넌트 태그는 종류를 먼저, 세부 유형을 뒤에 씁니다. 예를 들어 `sf-datepicker`의 새 이름은 `sf-input-date`입니다. 2027-01-01까지는 로더가 이전 태그를 별칭으로 등록하므로 기존 마크업도 작동합니다. 사용 가능한 이전 이름은 `SF.tags.list()`로 확인하세요([JavaScript API](/ko/guide/connection/js-api/)). 문서 예시에는 이전 태그를 쓰는 경우가 있으며, 새 태그는 각 참조 페이지에서 확인할 수 있습니다.
+릴리스 `ui-22467e65a6a9`(`@simai-studio/ui` 5.20261203.445)부터 일부 스마트 컴포넌트 태그는 종류를 먼저, 세부 유형을 뒤에 씁니다. 예를 들어 `sf-datepicker`의 새 이름은 `sf-input-date`입니다. 2027-01-01까지는 로더가 이전 태그를 별칭으로 등록하므로 기존 마크업도 작동합니다. 사용 가능한 이전 이름은 `SF.tags.list()`로 확인하세요([JavaScript API](/ko/guide/connection/js-api/)). 문서 예시에는 이전 태그를 쓰는 경우가 있으며, 새 태그는 각 참조 페이지에서 확인할 수 있습니다.
 
 | 이전 태그 | 새 태그 |
 |:---|:---|

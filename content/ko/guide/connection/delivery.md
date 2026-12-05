@@ -25,17 +25,17 @@ description: "SIMAI Framework의 소스에서 배포본이 만들어지는 과�
 
 릴리스 하나는 `ui` 저장소의 빌드 커밋 하나에 대응합니다. 릴리스 식별자에는 해당 커밋 해시의 처음 12자리가 들어갑니다.
 
-| 항목 | 릴리스 `ui-da57c86bfa12`의 값 |
+| 항목 | 릴리스 `ui-22467e65a6a9`의 값 |
 |:---|:---|
-| 릴리스 식별자 | `ui-da57c86bfa12` |
-| `ui`의 전체 커밋 해시(자체 호스팅용 복사본과 프로젝트 릴리스 고정에 사용) | `da57c86bfa12fe4449c50b5a412028220d5beb3b` |
-| npm 패키지 `@simai-studio/ui`의 버전(CDN 주소에 사용) | `5.20261128.1600` |
-| `ui-source` 소스 커밋(패키지의 `framework.lock.json`에 사용) | `a3c7589a8d328ec67a2e7293aa83067c07e32c4a` |
+| 릴리스 식별자 | `ui-22467e65a6a9` |
+| `ui`의 전체 커밋 해시(자체 호스팅용 복사본과 프로젝트 릴리스 고정에 사용) | `22467e65a6a9c6995d5157fc0ae0c2a9856d2d04` |
+| npm 패키지 `@simai-studio/ui`의 버전(CDN 주소에 사용) | `5.20261203.445` |
+| `ui-source` 소스 커밋(패키지의 `framework.lock.json`에 사용) | `4b03a636dfc51e23d0976e230eca0d18730b031c` |
 | `ui-builder` 빌더 커밋 | `58fc73027f3b40a9f6fcc82f67e89542e4f1fb05` |
-| 릴리스 기록 | `ui` 저장소의 `contracts/releases/ui-da57c86bfa12.lock.json`. 커밋 `cd0a3bce4da73a3abcaa319add5a94bb8c5c3e11`에서 추가되었습니다. |
+| 릴리스 기록 | `ui` 저장소의 `contracts/releases/ui-22467e65a6a9.lock.json`. 커밋 `8bceaf3ebea5a82395242fffb14067a875cfcc43`에서 추가되었습니다. |
 | 이 릴리스용으로 빌드한 제품 패키지 `pro` | 소스는 `simai/ui-pro`의 커밋 `cfaab360bb397013e3eadec139b60b9d9b9f14e4`입니다([제품별 컴포넌트 패키지](/ko/guide/introduction/structure/#제품별-컴포넌트-패키지)). |
 
-**릴리스 식별자는 Git 태그로 사용할 수 없습니다.** 릴리스에는 태그를 붙이지 않으므로 릴리스 기록의 `tag` 값은 `null`이고 `simai/ui@ui-da57c86bfa12` 같은 참조는 존재하지 않습니다. 자체 호스팅용 파일을 가져올 때는 전체 커밋 해시를, CDN 주소에는 해당 릴리스의 [npm 패키지](#npm-패키지) 버전을 사용하세요.
+**릴리스 식별자는 Git 태그로 사용할 수 없습니다.** 릴리스에는 태그를 붙이지 않으므로 릴리스 기록의 `tag` 값은 `null`이고 `simai/ui@ui-22467e65a6a9` 같은 참조는 존재하지 않습니다. 자체 호스팅용 파일을 가져올 때는 전체 커밋 해시를, CDN 주소에는 해당 릴리스의 [npm 패키지](#npm-패키지) 버전을 사용하세요.
 
 각 릴리스의 **릴리스 기록**은 `ui/contracts/releases/`의 `ui-<리비전>.lock.json`에 있습니다. 적용되는 스키마는 `contracts/schema/framework-release-lock.v2.schema.json`입니다. 이 기록에는 릴리스 리비전, 배포본의 각 부분(`distr`와 `distr/smart`)을 마지막으로 기록한 커밋, 소스와 빌더의 리비전, 아카이브 체크섬이 들어 있습니다. 이 값으로 서버의 파일이 실제로 검증을 거친 릴리스와 일치하는지 확인할 수 있습니다.
 
@@ -63,9 +63,9 @@ git log --diff-filter=A --format='%cs %s' -- 'contracts/releases/ui-*.lock.json'
 **릴리스 파일 가져오기.** `simai/ui` 저장소에서 릴리스의 전체 커밋 해시로 `distr/`를 가져온 뒤 릴리스 기록과 대조하세요.
 
 ```bash
-git archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | shasum -a 256
+git archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
 # runtime_sources.core.archive_sha256 값과 일치해야 합니다.
-git rev-parse da57c86bfa12fe4449c50b5a412028220d5beb3b:distr
+git rev-parse 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr
 # runtime_sources.core.runtime_tree 값과 일치해야 합니다.
 ```
 
@@ -77,18 +77,18 @@ git rev-parse da57c86bfa12fe4449c50b5a412028220d5beb3b:distr
 
 각 릴리스는 [`@simai-studio/ui` npm 패키지](https://www.npmjs.com/package/@simai-studio/ui)로 배포됩니다. jsDelivr와 unpkg에서는 버전이 포함된 주소로 이 패키지의 파일을 불러올 수 있습니다.
 
-| CDN | 릴리스 `ui-da57c86bfa12`의 `distr/` 주소 |
+| CDN | 릴리스 `ui-22467e65a6a9`의 `distr/` 주소 |
 |:---|:---|
-| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/` |
-| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261128.1600/distr/` |
+| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/` |
+| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` |
 
 이 디렉터리 주소를 `window.sfPath`에 지정합니다. 코어 스타일시트는 그 아래의 `core/css/core.css`, 스크립트는 `core/js/core.js`에 있습니다([로드 순서](/ko/guide/connection/project-setup/#로드-순서)).
 
 **패키지 버전.** 버전은 릴리스 커밋의 UTC 날짜와 시각으로 정해지며 형식은 `5.<연도><월><일>.<시><분>`입니다. 마지막 부분에서 맨 앞의 0은 생략합니다. 예를 들어 09:05 UTC는 `905`, 15:59 UTC는 `1559`가 됩니다. 릴리스를 식별하는 값은 커밋이며 버전은 npm에서 해당 릴리스를 찾는 주소입니다. 버전에 대응하는 릴리스는 패키지의 `package.json`에 있는 `simai` 필드에서 확인하세요.
 
 ```bash
-npm view @simai-studio/ui@5.20261128.1600 simai
-# { release: 'ui-da57c86bfa12', commit: 'da57c86bfa12fe4449c50b5a412028220d5beb3b' }
+npm view @simai-studio/ui@5.20261203.445 simai
+# { release: 'ui-22467e65a6a9', commit: '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04' }
 ```
 
 **패키지 구성.** npm 패키지의 `distr/`에는 코어(`distr/core/`)의 일반 파일과 축소본이 모두 들어 있습니다. 유틸리티, 일반 컴포넌트, 스마트 컴포넌트 모듈에는 축소본(`<이름>.min.css`, `<이름>.min.js`)만 들어 있으며, 패키지에는 `.gz` 복사본도 없습니다. 로더는 기본적으로 축소본을 사용합니다. 디버그 모드에서도 일반 모듈 파일이 없으면 축소본을 불러오므로 페이지는 동일하게 작동합니다. 디버깅용 일반 모듈 파일은 `ui` 저장소의 전체 배포본에서 받을 수 있습니다([축소된 파일](/ko/guide/connection/loader/#축소된-파일)). `distr/` 옆의 `package-manifest.json`에는 릴리스, 커밋, 버전과 함께 각 파일의 SHA-256이 `integrity` 속성에 사용할 수 있는 `sha256-…` 형식으로 들어 있습니다.

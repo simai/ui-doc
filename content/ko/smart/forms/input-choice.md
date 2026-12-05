@@ -5,7 +5,7 @@ description: "이름, 설명, 아이콘, 배지가 있는 카드에서 하나 �
 
 # 카드 선택
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
 
 카드마다 이름과 설명을 표시하고 필요에 따라 가격, 기간, 이미지, 짧은 배지를 추가합니다. 배송·결제 방식, 요금제, 모듈, 사이트 템플릿처럼 옵션이 적고 각 항목의 차이를 설명해야 할 때 적합합니다. 모든 옵션을 한눈에 볼 수 있으며 휴대전화에서는 세로로 배치합니다.
 
@@ -156,7 +156,7 @@ field.addEventListener('change', (event) => {
 | `multiple` | 예/아니요 | 아니요 | — | 여러 옵션을 선택하도록 체크박스를 사용합니다. 생략하면 라디오 버튼으로 하나를 선택합니다. |
 | `appearance` | 문자열 | `cards` | `cards`, `list` | `cards`은 `tile`, `list` 또는 `picture` 배치의 카드입니다(C28). `list`(C165(1))는 체크박스 또는 라디오 그룹입니다. 중간 굵기의 `1` 텍스트 제목에 필수 표시와 도움말을 붙이고 그 아래 안내를 둡니다. 각 옵션은 sf-checkbox 및 sf-radio와 같은 클래스형 컨트롤 행입니다(`1` 크기에서 높이 40, 설명이 있으면 60). 컨트롤과 문구만 누를 수 있습니다. 오류는 마지막 행 아래에 아이콘과 표시합니다. 옵션 아이콘, 배지, 가격, 기간, 이미지는 생략합니다. 값, 폼 연동, 키보드, 이벤트는 두 모양에서 같습니다. |
 | `layout` | 문자열 | `tile` | `tile`, `list`, `picture` | 카드 배치(C28)입니다. tile은 그리드형이며 제목 끝에 컨트롤, 아래 구분선 밑에 가격을 둡니다. 제목, 설명, 가격을 왼쪽 정렬합니다(요금제, 모듈). list는 테두리 하나 안의 행 목록입니다. 시작에 컨트롤, 제목 끝의 열에 가격과 기간을 두고 행을 선으로 구분합니다(배송, 결제). columns는 적용되지 않습니다. picture는 카드 너비의 이미지 아래 제목과 컨트롤을 두며 필드가 30rem 미만이면 시작에 이미지가 오는 가로 행으로 바뀝니다. |
-| `flow` | 문자열 | `auto` | `auto`, `row`, `column` | `list` 모양의 행 배치(C165(3))이며 `list`에서만 읽습니다. `layout`은 카드용입니다. `auto`는 설명 없이 이름이 20자 이하인 짧은 옵션이 최대 세 개일 때 가로, 그 외에는 세로입니다. `row`는 `--sf-space-1` 간격으로 가로 배치하고 공간이 부족하면 줄바꿈합니다. 필드가 24rem 미만(g2)이면 세로가 됩니다. `column`은 항상 세로입니다. |
+| `flow` | 문자열 | `auto` | `auto`, `row`, `column` | `list`에서 선택지를 배치하는 방식을 설정합니다. 카드에는 기존대로 `layout`을 사용합니다. `auto`는 이름이 20자 이하이고 설명이 없는 짧은 선택지가 세 개 이하이면 옆으로 나열하고 그 외에는 세로로 배치합니다. `row`는 선택지를 `--sf-space-1` 간격으로 나란히 놓고 공간이 부족할 때만 줄을 바꿉니다. 휴대전화에서도 같은 규칙을 적용합니다. `column`은 항상 세로로 배치합니다. |
 | `columns` | 문자열 | `auto` | `auto`, `1`, `2`, `3`, `4` | tile과 picture의 그리드입니다. auto는 --sf-choice-min-inline-size(15rem) 이상인 카드로 너비를 채웁니다. 숫자는 최대 열 수이며 카드가 너무 좁아지면 열을 줄입니다. list는 항상 한 열입니다. |
 | `label` | 문자열 | 비어 있음 | — | 카드 위 레이블이자 그룹 이름입니다. 생략하면 요소의 `aria-label`을 사용합니다. |
 | `hint` | 문자열 | 비어 있음 | — | 카드 아래 문구로 그룹의 설명을 제공합니다. |
@@ -198,13 +198,13 @@ field.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-input-choice>`, 계약 `smart.input-choice` 버전 `1.12.1` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-input-choice>`, 계약 `smart.input-choice` 버전 `1.12.3` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 선택 그룹으로 읽습니다. 레이블 또는 `aria-label`가 필요합니다. 단일 선택은 `Tab`로 선택 카드(없으면 첫 카드)에 진입하고 방향키로 다음 카드를 선택하며 끝에서 처음으로 돌아갑니다. 다중 선택은 `Tab`으로 이동하고 `스페이스`로 체크를 전환합니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-choice` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-choice` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
 
 ## 함께 보기
 

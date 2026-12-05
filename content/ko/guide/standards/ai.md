@@ -20,13 +20,13 @@ Framework의 각 규칙에는 기계가 읽을 수 있는 출처가 있으므로
 | 문서의 대상 릴리스 | `/ai/framework-lock.json` | 문서 사이트가 설명하는 릴리스 ID(`runtime.pair_id`), 배포본의 리비전과 해시입니다. 이 파일은 문서 사이트의 잠금 파일입니다. `runtime.boot`의 `core.css`, `core.js`, `smart-base.js`는 사람이 읽을 수 있는 파일이며, 운영 페이지는 같은 디렉터리의 [축소된 파일](/ko/guide/connection/loader/#축소된-파일)을 로드합니다. `package_projections.<name>.receipt`에는 패키지 확인서의 `schema`와 `framework_source`만 담기므로 전체 `package-receipt.json`의 형식과 구별해야 합니다. [제품별 컴포넌트 패키지](/ko/guide/introduction/structure/#제품별-컴포넌트-패키지)를 참고하세요. |
 | 표준 | `/ai/standards/<id>/<version>/` | 표준 파일, Standard Contract 스키마, 매니페스트·포트·조각 설명자·효과 매니페스트 스키마, Composition Recipe 키트가 있습니다. 각 파일은 발행된 버전 아래에 있습니다. 예: `/ai/standards/simai.interface-fragment/1.1.1/standard.json`, `/ai/standards/simai.effect/1.5.0/standard.json`, `/ai/standards/interface-fragment-schema/1.2.0/descriptor.schema.json`, `/ai/standards/effect-schema/1.3.0/effect.schema.json`. |
 | 포트 | `ui`의 `distr/core/contracts/ports/<port>/<version>/`, 문서 사이트의 `/ai/ports/<port>/<version>/` | 포트 선언과 적합성 테스트 모음입니다. 발행된 전체 버전은 배포본에서 확인할 수 있습니다. |
-| 컴포넌트 매니페스트 | 컴포넌트 폴더의 `smart.manifest.json`. `ui`에서는 `distr/smart/<folder>/`, 제품 패키지 소스에서는 `src/smart/<folder>/`입니다. 문서 사이트에서는 컴포넌트 매니페스트를 게시하지 않습니다. 릴리스 파일 주소의 예는 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/smart/<folder>/smart.manifest.json`입니다. `pro` 패키지는 확인서에 적힌 커밋의 `simai/ui-pro`에서 `components/src/smart/<folder>/smart.manifest.json`을 읽습니다. | 컴포넌트의 계약과 `ai_guidance` 항목입니다. |
+| 컴포넌트 매니페스트 | 컴포넌트 폴더의 `smart.manifest.json`. `ui`에서는 `distr/smart/<folder>/`, 제품 패키지 소스에서는 `src/smart/<folder>/`입니다. 문서 사이트에서는 컴포넌트 매니페스트를 게시하지 않습니다. 릴리스 파일 주소의 예는 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/smart/<folder>/smart.manifest.json`입니다. `pro` 패키지는 확인서에 적힌 커밋의 `simai/ui-pro`에서 `components/src/smart/<folder>/smart.manifest.json`을 읽습니다. | 컴포넌트의 계약과 `ai_guidance` 항목입니다. |
 | 패키지 명세 | `ui`의 `distr/core/contracts/packages/<name>.package.json` | 패키지가 제공하는 요소와 각 요소가 Framework에 요구하는 사항입니다. |
 | 변경 기록 | 공개 저장소 `simai/ui-source`의 `contracts/changes/journal.json`([변경 기록](/ko/guide/connection/change-lifecycle/#변경-기록)) | 이전 이름과 새 이름, 제거 시점, 교체 방법입니다. |
 | 로딩 규칙 | `ui`의 `distr/core/js/core-rules.js`와 `distr/rule/` | 태그에 대응하는 폴더를 찾을 수 있습니다. `cl-<folder>` 규칙의 `tags`에 태그가 나열됩니다. 예를 들어 `cl-buttons`의 `sf-button`은 `distr/smart/buttons/`에 있습니다. |
 | 업그레이드 보고서 | 릴리스의 소스 커밋으로 체크아웃한 `simai/ui-source`에서 `node scripts/sf-upgrade.mjs <project> --json` 실행([sf-upgrade 도구](/ko/guide/connection/updating/#sf-upgrade-도구)) | 프로젝트에서 이전 이름을 사용하는 위치와 필요한 조치입니다. |
 
-문서 사이트의 `/ai/framework-lock.json`과 [프로젝트의 잠금 파일](/ko/guide/connection/versions/)은 서로 다른 릴리스를 가리킬 수 있습니다. 프로젝트 잠금 파일에서 릴리스를 확인한 뒤 문서 사이트의 `runtime.pair_id`(예: `ui-da57c86bfa12`)와 대조하세요. 다르다면 AI 도우미는 다른 버전의 문서를 적용하기 전에 그 차이를 알려야 합니다.
+문서 사이트의 `/ai/framework-lock.json`과 [프로젝트의 잠금 파일](/ko/guide/connection/versions/)은 서로 다른 릴리스를 가리킬 수 있습니다. 프로젝트 잠금 파일에서 릴리스를 확인한 뒤 문서 사이트의 `runtime.pair_id`(예: `ui-22467e65a6a9`)와 대조하세요. 다르다면 AI 도우미는 다른 버전의 문서를 적용하기 전에 그 차이를 알려야 합니다.
 
 컴포넌트 매니페스트의 `ai_guidance`에는 다음 항목이 있습니다.
 

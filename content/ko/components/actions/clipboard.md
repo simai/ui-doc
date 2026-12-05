@@ -6,7 +6,7 @@ profile: reference
 
 # 클립보드 복사
 
-:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
 
 어떤 버튼이든 지정한 값이나 다른 요소의 텍스트를 클립보드에 복사할 수 있습니다. 명령어, 키, 주문 코드처럼 독자가 다른 곳에 옮길 내용 옆에 버튼을 배치하세요. 직접 선택할 수 있도록 원문도 표시하세요. 레이블과 툴팁을 갖춘 완성형 [복사 버튼](/ko/smart/actions/copy-button/)을 사용할 수도 있습니다. 여기서는 직접 버튼을 구성하는 속성을 설명합니다.
 

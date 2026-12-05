@@ -18,7 +18,7 @@ description: "SIMAI Framework 내장 유형과 함께 페이지 및 레이아웃
 
 세트는 SIMAI 프레임 워크의 리포지토리, 폴더 [`kits/block/`](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block)에 있습니다 : 시작하는 템플릿, 발전기 및 개발자가 자신의 블록에서 시작하는 검사. 링크는이 문서가 수집 된 출력 `ui-1ed6b6c9a040`로 이동합니다. 이러한 도구는 SIMAI 프레임 워크 (`src/`) 출력 이외에 위치하고 있으며, 배달에 수집되지 않으며 모듈 버전은 변경되지 않습니다.
 
-단지 수집 수단으로 만든 블록의 예는 `sample.quote` (작가와 인용) 및 `sample.cards` (데이터 블록 : 카탈로그의 위치, 옵션, 배치 매개 변수, 지정된 위치 및 호스트에 대한 링크). 그들은 `src/core/kits/block/`에 있으며 전체 공급에 포함됩니다 : `distr/core/kits/block/sample-quote/` 및 `distr/core/kits/block/sample-cards/` `@simai-studio/ui` 패키지. 호스트는 CDN에서 다운로드 할 수 있습니다, 예를 들어 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/kits/block/sample-quote/type.json`.
+단지 수집 수단으로 만든 블록의 예는 `sample.quote` (작가와 인용) 및 `sample.cards` (데이터 블록 : 카탈로그의 위치, 옵션, 배치 매개 변수, 지정된 위치 및 호스트에 대한 링크). 그들은 `src/core/kits/block/`에 있으며 전체 공급에 포함됩니다 : `distr/core/kits/block/sample-quote/` 및 `distr/core/kits/block/sample-cards/` `@simai-studio/ui` 패키지. 호스트는 CDN에서 다운로드 할 수 있습니다, 예를 들어 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
 
 ## 빠른 시작
 

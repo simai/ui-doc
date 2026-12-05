@@ -5,7 +5,7 @@ description: "값이나 요소의 텍스트를 복사하고 성공 여부를 체
 
 # 복사 버튼
 
-:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.9]{variant=outline scheme=on-surface size=1/2}
 
 복사 버튼은 키, 명령, 링크 등의 값을 클립보드에 복사합니다. 성공하면 아이콘이 잠시 체크 표시로 바뀌고 화면 낭독기가 ‘복사됨’을 알립니다. 클립보드에 접근할 수 없으면 직접 복사할 수 있도록 텍스트를 선택합니다.
 
@@ -245,13 +245,13 @@ document.addEventListener('sf-button-copy-copied', (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-button-copy>`, 계약 `smart.button-copy` 버전 `1.7.8` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-button-copy>`, 계약 `smart.button-copy` 버전 `1.7.9` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 버튼으로 읽습니다. 레이블 또는 `aria-label`을 제공하는 것이 좋습니다. 키보드: `Tab`, `Enter`, `스페이스`. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button-copy` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button-copy` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-copy` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-copy` |
 
 ## 함께 보기
 

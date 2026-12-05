@@ -5,7 +5,7 @@ description: "필드 설명을 바탕으로 레이블, 필수 표시, 도움말,
 
 # 폼
 
-:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.16.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
 
 페이지가 필드와 값을 지정하면 폼이 레이블, 필수 표시, 도움말, 오류, 그룹, 배치, 오류 요약과 버튼을 렌더링합니다. 실제 필드는 레코드 카드, 표, 필터와 같은 SIMAI Framework 공통 필드 모듈이 표시합니다. 레코드 편집, 설정, 블록 매개변수, 사이트 신청서에 사용하세요. 설정 메뉴의 행은 [설정](/ko/smart/navigation/settings/), 직접 필드를 배치하는 폼은 [폼 필드](/ko/guide/components/form-fields/)를 참조하세요.
 
@@ -203,13 +203,13 @@ form.addEventListener('sf-form-submit', async (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-form>`, 계약 `smart.form` 버전 `1.16.0` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-form>`, 계약 `smart.form` 버전 `1.17.0` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 역할은 `form`이며 레이블 또는 `aria-label`를 권장합니다. Tab으로 필드와 저장·취소(보기는 편집)를 방문하고 한 줄 필드에서 Enter로 제출합니다. 오류가 둘 이상이면 요약에서 Tab으로 링크에 이동하고 Enter로 해당 필드에 포커스를 줍니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/form` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-form` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/form` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-form` |
 
 ## 함께 보기
 

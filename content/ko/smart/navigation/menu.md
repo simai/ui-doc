@@ -5,7 +5,7 @@ description: "사이트 내의 데이터 또는 링크를 탐색하기 위한 �
 
 # 메뉴
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.16.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
 
 메뉴는 사이트, 섹션 또는 계정 내에서 이동하며, 중첩된 섹션, 현재 페이지, 열리고 닫히는 경로를 안내합니다. 메뉴는 데이터 또는 중첩된 링크 목록을 사용하여 구성됩니다. 이는 탐색 기능을 제공하며, 사이트의 상단, 사이드바 또는 목차에서 사용됩니다. 선택된 객체에 대한 작업은 [컨텍스트 메뉴](/ko/smart/navigation/context-menu/)을 참조하고, 관리 애플리케이션의 탐색은 [관리자 메뉴](/ko/sets/admin/admin-menu/)을 참조하십시오.
 
@@ -187,7 +187,13 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 | 속성 | 타입 | 기본값 | 값 | 동작 |
 |:---|:---|:---|:---|:---|
 | `orientation` | 문자열 | `vertical` | `vertical`, `horizontal` | 수직: 열리는 위치에서 열리는 열, 수평: 첫 번째 줄의 첫 번째 열, 각 열은 프레임워크의 기하학적 구조 아래에 있는 패널 (위로 더 깊게는 옆으로). |
-| `appearance` | 문자열 | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | 메뉴 클래스의 표시 유형입니다. `default`은 C30 사이트 탐색 메뉴입니다. 각 행에는 테두리가 없고 세로 메뉴의 현재 페이지는 배경으로, 헤더 가로 메뉴에서는 2px 선으로 표시합니다(C23, C30). `documentation-tree`은 계층별로 들여쓴 테두리 없는 트리입니다. `rail`은 첫 단계 아이콘 막대이며 링크 이름에 레이블을 유지하고 가지는 펼치지 않습니다. 둘 다 세로형입니다. `navigation`는 사이트 헤더의 섹션을 `orientation`에 따라 가로 또는 세로로 배치합니다. 평소에는 테두리와 배경이 없고 포인터를 올리면 배경이 생기며 현재 페이지는 강조됩니다. `framed`은 예전 기본 모양으로 각 행에 1px 테두리가 있고 현재 페이지는 표시하지 않습니다. 2027-01-01까지 사용하는 이름입니다(C238에서는 탐색 모양이 기본값입니다. 생성되는 클래스 `sf-menu--framed`은 `SF.deprecations`에 기록되며 변경 기록은 `class-c238-menu-default-navigation`입니다). 예전 값 `compact`은 2027-01-01까지 `rail`의 별칭입니다(C134에서 `compact`는 밀도만 지정합니다. `SF.deprecations` 및 변경 기록 `value-menu-appearance-compact-to-rail` 참고). |
+| `appearance` | 문자열 | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | `default`는 테두리가 없는 사이트 탐색 메뉴입니다. 현재 페이지는 세로 메뉴에서 배경으로, 가로 헤더에서 2px 선으로 표시합니다. `documentation-tree`는 테두리를 표시하지 않고 계층마다 들여쓰는 트리입니다. `rail`은 2027년 1월 1일까지 지원하는 `first-level="rail"`의 이전 이름입니다. 첫 번째 계층의 아이콘과 이름 툴팁을 표시하고 분기를 떠 있는 패널로 엽니다. `SF.deprecations`에 `value-menu-appearance-rail-to-first-level`로 기록됩니다. `navigation`은 `orientation`에 따라 헤더의 섹션을 가로나 세로로 배치합니다. 기본 상태에서는 테두리와 배경이 없으며 포인터를 올리면 상태 레이어 배경이 나타나고 현재 페이지에 표시가 붙습니다. `framed`는 행마다 1px 테두리를 그리되 현재 페이지에는 표시를 붙이지 않는 이전 기본 모양입니다. 2027년 1월 1일까지 지원하며, 생성되는 `sf-menu--framed` 클래스는 `class-c238-menu-default-navigation`으로 기록됩니다. 기존 `compact` 값은 2027년 1월 1일까지 `rail`의 별칭으로 지원되며 `value-menu-appearance-compact-to-rail`로 기록됩니다. 현재 `compact`는 표시 밀도만 뜻합니다. |
+| `first-level` | 문자열 | `expanded` | `expanded`, `overlay`, `rail` | 데스크톱에서 첫 번째 계층의 표시 방식을 지정합니다. `expanded`는 일반 흐름에 이름과 아이콘을 표시합니다. `overlay`는 아이콘 막대를 표시합니다. 포인터를 300ms 동안 올려놓거나 키보드 포커스를 막대로 옮기면 첫 번째 계층이 콘텐츠 위의 최상위 레이어에서 펼쳐집니다. 포인터가 벗어난 지 150ms 후에 닫힙니다. `rail`은 아이콘만 표시하고 이름과 개수는 툴팁으로, 두 번째 계층은 떠 있는 패널로 보여 줍니다. 태블릿에서 md부터 xl까지 `adapt="auto"`이면 `expanded`가 `overlay`로 바뀝니다(R10). 휴대전화의 세로 메뉴는 `collapse="none"`일 때를 제외하면 ‘메뉴’ 버튼을 눌러 여는 슬라이드 패널이 됩니다(R11). 터치 화면에서 `overlay`는 `rail`처럼 동작합니다(R14). `data-first-level`에는 실제 모드(`expanded`, `overlay`, `rail`, `drawer`)가, `data-resolved`에는 적용된 규칙이 표시됩니다. |
+| `panels` | 문자열 | `one` | `one`, `two` | `one`은 첫 번째와 두 번째 계층을 한 패널에 표시합니다. `two`는 관리자 메뉴 `sf-admin-menu`용입니다. `sf-menu`에 지정하면 `one`으로 표시합니다(R1). |
+| `branches` | 문자열 | `inline` | `inline`, `flyout`, `drill` | 단일 패널에서 두 번째 계층과 하위 계층을 여는 방식입니다. `inline`은 아코디언처럼 해당 위치에서 분기를 펼칩니다. `flyout`은 루트 항목 옆에 패널을 열며 좁은 아이콘 막대에서만 동작합니다(R7). `expanded`와 `overlay`에서는 `inline`으로 바뀝니다(R8). `drill`은 분기 안으로 이동하고 ‘뒤로’ 행을 표시합니다. 휴대전화에서 `flyout`은 `drill`로 바뀝니다(R12). 가로 메뉴는 이 속성을 무시합니다(R6). |
+| `side` | 문자열 | `start` | `start`, `end` | 세로 메뉴가 놓일 논리적 페이지 가장자리입니다. 오른쪽에서 왼쪽으로 쓰는 경우 반대편에 놓입니다. 오버레이와 떠 있는 패널은 가장자리에서 안쪽으로 열리고 휴대전화 패널은 그 가장자리에서 미끄러져 나옵니다. 값은 `data-side`에 반영되며 가로 메뉴에서는 무시됩니다(R6). |
+| `adapt` | 문자열 | `auto` | `auto`, `none` | `auto`는 md부터 xl까지의 태블릿에서 콘텐츠 공간을 확보하도록 `expanded`를 `overlay`로 표시합니다(R10). `none`은 휴대전화 레이아웃이 적용될 때까지 설정된 모드를 유지합니다. 휴대전화 규칙(R11)은 두 값 모두에 적용됩니다. |
+| `remember` | 문자열 | 비어 있음 | — | Cmd/Ctrl+B와 고정 버튼으로 바꾼 사용자의 상태를 저장할 이름입니다. SF.Preferences의 키는 `sf-menu/<remember>`, 값은 `{v: 1, collapsed, from}`입니다. 첫 렌더링 전에 읽으며, `from`이 설정된 `first-level` 값과 다르면 저장된 상태를 버립니다. 비어 있어도 단축키는 작동하지만 상태는 저장되지 않습니다. |
 | `current-from-location` | 예/아니요 | 아니요 | — | `current`이 없으면 현재 페이지 주소로 연결되는 항목을 현재 항목으로 간주합니다. 페이지 안의 섹션 링크(`#주소`)는 해당 섹션을 보는 동안 현재 항목이 됩니다. 브라우저 방문 기록을 통한 이동도 반영됩니다. |
 | `collapse` | 문자열 | `auto` | `auto`, `always`, `narrow`, `none` | `auto`: 텍스트가 너비에 맞지 않을 경우, 해당 텍스트는 링크를 열어주는 버튼으로 바뀌고, 너비가 다시 조정되면 원래 텍스트로 돌아갑니다. `overflow="collapse"`는 기본적으로 적용되며, 모든 방향에서 버튼으로 표시됩니다. `always` - 모든 방향에서 버튼으로 표시됩니다. `narrow` - 페이지가 모바일(`md`) 상태일 때만 버튼으로 표시되며, 이 경우 단어와 아이콘을 통해 현재 항목을 선택할 수 있습니다. `none` - 적용되지 않습니다. |
 | `overflow` | 문자열 | `collapse` | `more`, `collapse`, `none` | 첫 단계 항목이 가로 행에 모두 들어가지 않을 때의 동작입니다(의미가 같은 경우 sf-tabs의 overflow 값과 동일합니다). more는 뒤쪽 항목부터 행 끝의 ‘더 보기’(more-label) 가지로 옮깁니다. 현재 섹션은 옆에 공간이 있으면 남기며 모든 항목이 이동하면 ‘더 보기’를 ‘메뉴’(toggle-label)로 읽습니다. 기본값 collapse는 md보다 넓으면 같은 ‘더 보기’를 사용하고 md보다 좁은 휴대전화 화면에서는 ‘메뉴’ 버튼을 표시합니다(collapse auto). none은 행을 유지합니다. sf-menu-overflow는 이동한 항목을 알립니다. |
@@ -224,6 +230,7 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 | `toggle(args: object\|string)` | 객체 | 문을 열거나 닫습니다. 작동 여부를 확인합니다: `applied` – 예, 그렇지 않으면 거부 이유. |
 | `closeAll()` | 객체 | 열린 패널들을 닫고, 접힌 메뉴 버튼 패널을 닫습니다. 열려있는 열거 그룹의 상태를 유지합니다. 결과는 다음과 같습니다: 적용(무언가가 닫혔을 경우), 아니면 ’이미 있음’. |
 | `isOpen(id: string)` | 예/아니요 | 이 ID의 브랜치가 열려 있습니까? |
+| `toggleCollapsed()` | 객체 | 이 요소에서 Cmd/Ctrl+B와 같은 동작을 수행합니다. `expanded`와 `rail`을 전환하거나, 펼친 `overlay`를 흐름 안에 고정했다가 해제합니다. 상태는 `remember`로 저장합니다. `applied`를 반환하거나, 휴대전화 패널에는 `drawer`, 가로 메뉴에는 `row`, 문서 트리에는 `fixed`로 거부합니다. |
 
 ### 이벤트
 
@@ -232,21 +239,22 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 | 이벤트 | `detail` | 발생 시점 |
 |:---|:---|:---|
 | `sf-menu-navigate` | `{ id: any, href: string, item: object }` | 메뉴 링크가 클릭되어, 동일 탭 내 자신의 페이지로 이동합니다 (id, href, item 링크 포함). 이 이벤트를 취소하면 페이지 내에서 이동하며, 브라우저는 이동하지 않습니다. 다른 탭이나 창을 열도록 클릭하면 이벤트가 발생하지 않습니다. |
-| `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method", item: object\|null }` | 가지고 있는 분기는 열리거나 닫히는 상태를 나타냅니다. 분기의 ID와 아이템 (수축된 메뉴 버튼 패널의 경우 null), 그리고 사용자의 입력, 키, 지연 또는 메뉴에서 포커스를 벗어나는 경우에 대한 'open' 및 'source' 값입니다. 'open', 'close', 'toggle', 'close-all' 메서드를 사용하여 작동합니다. 각 변경된 분기에 한 번씩 트리거됩니다. |
+| `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method" \| "adapt", item: object\|null, layer?: "overlay" \| "drawer" \| "flyout" \| "panel" \| "inline" }` | 분기가 열리거나 닫힐 때 발생합니다. 분기의 `id`와 `item`(접힌 메뉴 버튼으로 여는 패널이면 `null`), `open`, `source`가 포함됩니다. `user`는 버튼이나 키 조작, 포인터가 머물거나 벗어나는 동작, 메뉴에서 포커스가 벗어나는 동작을 나타냅니다. `method`는 `open`, `close`, `toggle`, `closeAll` 호출을 나타냅니다. 상태가 바뀐 분기마다 한 번씩 발생합니다. `layer`는 열린 대상을 나타냅니다. `overlay`와 `drawer`의 `id`와 `item`은 `null`이며, `flyout`에는 루트 ID가 들어갑니다. `panel`은 가로 메뉴 패널 또는 버튼으로 열린 패널을, `inline`은 세로 메뉴 분기 또는 `drill`로 들어간 분기를 뜻합니다. |
 | `sf-menu-overflow` | `{ hidden: array, fits: boolean }` | `overflow="more"` 이후의 줄은 첫 번째 레벨 항목의 목록을 변경했습니다: `hidden` – ’더 보기’로 이동한 항목들을 순서대로 나열 (비어있는 경우, 다시 모두 표시할 수 있을 때); `fits` – `false`, ’더 보기’ 옆에 더 이상 항목이 없을 때: 한 섹션과 ’더 보기’를 포함하여 한 줄에 모두 표시할 수 없을 때, 해당 위치는 접기될 수 있습니다 (예: `sf-header-site`와 `collapse="auto"`가 수행하는 방식). |
 | `sf-menu-search` | `{ query: string, count: number }` | 검색 필드의 단어 변경: `query` – 공백 없이 단일 단어 (필드가 비어 있을 때), `count` – 그룹 내의 항목과 제목의 단어 일치 횟수 |
+| `sf-menu-layout` | `{ firstLevel: "expanded" \| "overlay" \| "rail" \| "drawer", branches: "inline" \| "flyout" \| "drill" \| "column" \| "row", panels: "one" \| "two", side: "start" \| "end", collapsed: boolean, resolved: array, source: "user" \| "adapt" \| "method" }` | 메뉴의 실제 표시 방식이 바뀔 때 발생합니다. `firstLevel`, `branches`, `panels`, `side`, `collapsed`와 설정을 바꾼 규칙 ID 배열 `resolved`를 전달합니다. `source`는 Cmd/Ctrl+B 또는 고정 버튼이면 `user`, 너비 단계나 입력 방식 변경이면 `adapt`, `toggleCollapsed()` 호출이면 `method`입니다. 첫 렌더링에서는 발생하지 않습니다. |
 
 ### 컴포넌트 정보
 
 | | |
 |:---|:---|
-| 태그 | `<sf-menu>`, 계약 `smart.menu` 버전 `1.16.0` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-menu>`, 계약 `smart.menu` 버전 `1.17.2` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 이것은 내비게이션처럼 읽어지는 형식입니다. 설명이나 `aria-label`이 추가될 것을 권장합니다. 키보드에서: `Tab`, `Enter`, `스페이스`, `Esc` |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/menu` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-menu` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu` |
 
 ## 함께 보기
 

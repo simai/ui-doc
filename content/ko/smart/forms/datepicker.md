@@ -5,7 +5,7 @@ description: "필드 옆 팝업 또는 페이지에 표시한 달력에서 날�
 
 # 달력
 
-:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
 
 월과 연도를 이동해 날짜 하나나 기간을 선택하고, 날짜와 시각 또는 시각만 입력할 수 있습니다. 직접 입력하는 것보다 날짜를 찾기 쉬울 때 사용합니다. 키보드 입력이 주된 용도면 [입력 필드](/ko/smart/forms/inputs/)로 충분합니다.
 
@@ -348,13 +348,13 @@ period.value = ['2026-10-01', '2026-10-31'];
 
 | | |
 |:---|:---|
-| 태그 | `<sf-input-date>`, 계약 `smart.input-date` 버전 `1.18.1` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-input-date>`, 계약 `smart.input-date` 버전 `1.18.2` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 다음 릴리스에서 변경될 수 있으며 제품에서 사용 중입니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 대화 상자로 읽습니다. 레이블 또는 `aria-label`가 필요합니다. 키보드: `Tab`, `Shift+Tab`, `Enter`, `스페이스`, `Esc`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `PageUp`, `PageDown`. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-date` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-date` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-date` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-date` |
 
 ## 함께 보기
 

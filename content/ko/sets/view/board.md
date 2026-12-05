@@ -7,7 +7,7 @@ description: "view 세트의 sf-view-board는 레코드를 필드 하나의 값�
 
 :badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-board>`는 열에 기록을 구성 : 열 - 하나의 필드의 값 (주문 상태, 선택, 책임, 예 또는 아니), 카드 - 기록. 카드를 다른 열로 이동하는 것은이 필드를 변경하는 것을 의미; 변경은 애플리케이션을 유지합니다. 열 헤더에서 - 이름, 기록의 수 및 금액. 인터페이스에서이 표시 방법은 "칸반"이라고합니다.
+보드는 주문 상태, 선택 항목, 담당자, 예·아니요 등 하나의 필드 값에 따라 레코드를 열로 나눕니다. 카드 한 장이 레코드 하나에 해당합니다. 카드를 다른 열로 옮기면 애플리케이션이 변경된 값을 저장합니다. 열 머리글에는 이름, 레코드 수, 금액 합계가 표시됩니다. 인터페이스에서는 이 보드를 ‘칸반’이라고 부릅니다. 레코드가 여러 단계를 거치는 경우에 사용하세요.
 
 **`view` 세트 컴포넌트입니다.** SIMAI Framework 릴리스와 별도로 [SIMAI View](/ko/sets/view/) 세트(`simai/ui-view`, npm `@simai-studio/view`)에 포함되며 [Pro](/ko/sets/licence/) 라이선스가 적용됩니다. 세트 릴리스에 포함된 컴포넌트의 버전은 [데이터 뷰](/ko/sets/view/#세트-릴리스)에서 확인할 수 있습니다.
 
@@ -94,7 +94,7 @@ board.addEventListener('sf-view-board-move', async (event) => {
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-da57c86bfa12`를 기반으로 한 `view` 패키지의 `view-576ff3348e33` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 
@@ -156,5 +156,5 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 ### 소스
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board/rule.js#name=cl-view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board/rule.js#name=cl-view-board`

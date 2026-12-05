@@ -5,7 +5,7 @@ description: "레코드 한 건의 필드를 섹션과 그룹으로 나눠 표�
 
 # 레코드 카드
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
 
 속성 뷰는 주문, 상품, 프로필, 사이트 설정 등 레코드 한 건을 보여 주는 카드입니다. 필드는 그룹으로, 그룹은 섹션으로 나뉩니다. 사용자는 카드를 읽고 그룹 전체를 편집하며, 애플리케이션은 그룹의 변경을 한 번에 저장합니다. 한 레코드에는 이 카드를 사용하고 여러 레코드는 [데이터 뷰](/ko/sets/view/table/)로 표시하세요.
 
@@ -296,7 +296,7 @@ view: {
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-da57c86bfa12`를 기반으로 한 `view` 패키지의 `view-576ff3348e33` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 
@@ -304,7 +304,7 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 |:---|:---|
 | 태그 | `<sf-view-properties>` |
 | 용도 | 각 필드는 각 유형의 렌더의 세트를 그리며 데이터는 애플리케이션의 개별 포트를 통해 이동합니다. 그룹은 단 하나의 버튼을 통해 편집하고 저장되며, 링크 필드의 값은 항목 후보자에서 선택됩니다. 데이터를 표시하기위한 쌍 구성 요소 : 그것은 기록의 세트를 표시합니다.이 - 하나의 항목입니다. |
-| 계약 | `smart.view-properties`, 버전 `1.33.1` |
+| 계약 | `smart.view-properties`, 버전 `1.33.2` |
 | 배포 | `view` 패키지(`SF_BOOT_CONFIG.packages.view`) |
 | [수명 주기](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 실험 단계: 릴리스 간에 API가 바뀔 수 있습니다. |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | `host-required` |
@@ -373,7 +373,7 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 - `save-text` — `string`. 이 동작을 유지하는 기능을 나타냅니다. 한 번의 클릭은 한 번의 검토를 의미합니다.
 - `section-icon-text` - `string`. 소개의 구성 기간 동안 섹션의 상징 선택을 지정합니다.
 - `section-icons` – `string`은 기본적으로 비어 있습니다. 섹션을 표시할 수 있는 아이콘은 공백이나 쉼표로 구분된 이름, 예를 들어 `star flag` 입니다. “비어 있음”은 가장 유용한 120개의 아이콘 목록입니다. 이 목록은 기존 아이콘을 대체하며, 추가하는 것이 아닙니다.
-- `sections-as` - `string`, 기본적으로 `list`, 의미: `list`, `tabs`. 왼쪽에 있는 그룹(단체)의 목록을 읽는 방법은, 그들이 많을 때 편리하거나, 그들 위에 있는 포스트 라인은, 그들이 거의 없을 때 편리합니다. 기본적으로 위치에 따라 달라집니다 (버전 1.22.0에서): 측면 패널의 목록 (`panel`), 페이지에 삽입; 기록 된 값은 항상 중요합니다. 옆 패널은 섹션의 열에 더 넓어, 그래서 필드는 `panel-size`의 폭을 유지; 그 위의 층은 층으로 이동, `full` 크기의 패널은 열을 유지, 전화는 라인 목록을 표시합니다.
+- `sections-as` — `string`, 기본값 `list`, 허용값 `list`, `tabs`. 섹션이 많으면 그룹 왼쪽의 목록으로, 섹션이 적으면 위쪽의 탭으로 표시할 수 있습니다. 기본 표시 방식은 위치에 따라 달라집니다. 사이드 패널(`panel`)에서는 목록, 페이지에서는 탭이 기본입니다. 명시한 값이 우선합니다. 목록을 사용하는 사이드 패널은 필드의 너비 `panel-size`를 유지하도록 섹션 열만큼 넓어집니다. 레이아웃은 세로로 쌓이고, 크기가 `full`인 패널도 열을 유지합니다. 휴대전화에서는 행 목록으로 표시됩니다.
 - `sections-label` - `string`. 사용 가능한 이름은 섹션 목록입니다. 기본적으로 - 페이지 언어의 단어; 그 속성은 다시 정의합니다.
 - `shared-layer-text` — `string`. 모든 사람이 보는 층. 만약 그 사람이 그것을 바꾸지 못한다면, 그 층은 접근 불가능한 것으로 표시되며, 적용 때문이 아닌, 숨겨진 것이 아닙니다.
 - `show-rare` - `boolean`, 기본적으로 `false`. 그것은 부서, 그룹 및 필드를 표시합니다, 애플리케이션은 희귀 한 것으로 간주. 이것은 개념의 결정입니다 : 그것은 아무것도 기록하지 않고 의미를 변경하지 않습니다.
@@ -435,7 +435,7 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 모든 이벤트는 요소에서 발생하고 버블링합니다. 이벤트 이름의 동사는 [이름과 공통 용어](/ko/guide/smart-components/names/)에 정의되어 있습니다. 기본 요소의 공통 이벤트는 [컴포넌트 모델 → 기본 인터페이스](/ko/guide/smart-components/model/#기본-인터페이스)를 참고하세요.
 
-- `sf-view-properties-close` - `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. 패널은 닫기를 요청합니다 (그것의 닫기 버튼, Esc, 닫기 페이지 또는 "제거"를 누르고) 그리고 얼마나 많은 필드가 사라질 것인지 지적합니다 : 변경되지 않고 저장되지 않은 또는 입력되지 않은 아직 의미가 없습니다. 버전 1.18.0에서 저장되지 않은 입력에서 카드는 먼저 사람에게 물어; `asked`는 사람이 이미 선택한 경우에 동일한 `true`, 호스트는 다시 물어하지 않습니다.
+- `sf-view-properties-close` - `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. 닫기 버튼, Esc 키, 어두워진 배경 클릭 또는 취소를 통해 패널 닫기를 요청합니다. 변경했지만 저장하지 않았거나 입력이 끝나지 않아 잃게 될 필드의 수를 알립니다. 저장하지 않은 내용이 있으면 카드가 먼저 확인을 요청합니다. 사용자가 이미 ‘저장하지 않고 닫기’를 선택했다면 `asked`가 `true`이므로 애플리케이션은 다시 묻지 않아도 됩니다.
 - `sf-view-properties-open-full` - `detail`: `{ id: any, address: string, record_id: any }`. 사용자는 애플리케이션을 전달 한 주소로 전체 페이지에이 항목을 요청했습니다.
 - `sf-view-properties-saved` - `detail` : `{ id: any, revision?: string }`. 적용 된 보존 후 사실 (`group.save` 또는 `record.save`): `{id, revision}`.
 - `sf-view-properties-failed` - `detail`: `{ reason: string, message?: string }`. 읽을 수없는 기록 후 사실, `{reason, message}` : 첨부 코드 (지난 링크를위한 기록-불명) 및 그 문장.
@@ -466,8 +466,8 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 ### 소스
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties/rule.js#name=cl-view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties/rule.js#name=cl-view-properties`
 
 ## 참고 항목
 

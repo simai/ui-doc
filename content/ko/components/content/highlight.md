@@ -6,7 +6,7 @@ profile: reference
 
 # 코드 구문 강조
 
-:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
 
 `pre code` 블록의 코드에 구문 강조를 적용하고 언어 이름과 복사 버튼을 도구 모음에 표시합니다. 기술 문서나 개발자 인터페이스의 코드 예제에 사용하세요. 본문 안의 짧은 식별자에는 일반 `code` 요소면 충분합니다.
 

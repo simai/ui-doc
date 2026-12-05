@@ -5,7 +5,7 @@ description: "숫자를 입력하거나 ‘−’와 ‘+’ 버튼으로 지정
 
 # 수량
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
 
 수량 필드는 장바구니의 상품 수, 방문객 수, 페이지당 항목 수처럼 조금씩 조절하는 작은 숫자에 적합합니다. 직접 입력하거나 ‘−’와 ‘+’ 버튼으로 설정한 범위 안에서 조절할 수 있습니다.
 
@@ -235,13 +235,13 @@ guests.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-input-quantity>`, 계약 `smart.input-quantity` 버전 `1.13.0` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-input-quantity>`, 계약 `smart.input-quantity` 버전 `1.13.1` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 숫자 필드로 읽힙니다. 레이블 또는 `aria-label`가 필요합니다. 키보드: `Tab`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, `End`, `Enter`, `Esc`. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-quantity` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-quantity` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## 함께 보기
 

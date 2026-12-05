@@ -7,9 +7,9 @@ description: "레이아웃과 텍스트를 한 문서에서 편집하는 통합 
 
 :badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-editor>` - SIMAI 페이지 블록의 단일 편집기 : 복잡성과 텍스트 - 하나의 문서와 하나의 편집기. 모드가 없습니다, 깊이가있다 : 텍스트를 클릭 - 인쇄, 옆에 클릭 - 블록 선택, `Esc` - 수준 위, `Enter` - 아래.
+SIMAI 페이지 편집기는 레이아웃과 텍스트를 한 문서에서 편집합니다. 텍스트를 클릭하면 내용을 입력할 수 있고 그 옆을 클릭하면 블록을 선택합니다. `Esc` 키로 상위 단계로 이동하고 `Enter` 키로 하위 단계로 이동합니다.
 
-이 요소는 아무것도 저장하지 않습니다. 각 변경 사항이 발생할 때마다 `change`과 새로운 문서를 전송하고, 기존 호스트를 유지합니다. 새로운 페이지는 `<sf-editor>`에서 생성됩니다. 여기서는 레이아웃과 텍스트를 수정하고, 이전 편집자의 문서를 한 번에 불러옵니다. [콘텐츠 편집기](/ko/pro/editor/editor-content/). `<sf-editor>`는 [`editor`](/ko/sets/editor/)의 모음을 제공합니다. 편집자의 카탈로그를 위한 블록은 [사용자 정의 블록](/ko/sets/editor/blocks/) 페이지에서 설명합니다.
+편집할 때마다 갱신된 문서를 담은 `change` 이벤트가 발생합니다. 문서 저장은 애플리케이션이 담당합니다. 블록으로 페이지를 조립하고 그 자리에서 텍스트를 편집할 때 사용하세요. 이전 [콘텐츠 편집기](/ko/pro/editor/editor-content/)의 문서도 열 수 있습니다. 이 컴포넌트는 [`editor` 세트](/ko/sets/editor/)에 포함됩니다. 카탈로그에 블록을 추가하려면 [사용자 정의 블록](/ko/sets/editor/blocks/)을 참조하세요.
 
 ## 예제
 
@@ -130,7 +130,7 @@ editor.addEventListener('sf-editor-page-action', (event) => event.detail.action 
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-da57c86bfa12`를 기반으로 한 `editor` 패키지의 `editor-bf638d73f3ea` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `editor` 패키지의 `editor-bf638d73f3ea` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

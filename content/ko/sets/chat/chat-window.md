@@ -5,9 +5,9 @@ description: "호스트 포트에 연결하는 채팅 창 전체입니다. 대�
 
 # 채팅 창
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.14.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-window>` - 전체 채팅 창 : 대화 목록, 열린 대화, 입력 필드, 대화 상대 선택 및 "나의 파일."창은 부분으로 수집 - [대화 목록](/ko/sets/chat/chat-threads/), [피드](/ko/smart/content/list-feed/), [채팅 입력 필드](/ko/sets/chat/chat-composer/), [대화 상대 선택](/ko/sets/chat/chat-interlocutor/) 및 [채팅 메시지](/ko/sets/chat/chat-message/), - 다운로드자는 그들을 직접 가져옵니다.
+채팅 창에는 대화 목록, 현재 열린 대화, 입력란, 대화 상대 선택기, ‘내 파일’이 포함되어 있습니다. 로더가 [대화 목록](/ko/sets/chat/chat-threads/), [메시지 피드](/ko/smart/content/list-feed/), [채팅 입력란](/ko/sets/chat/chat-composer/), [대화 상대 선택기](/ko/sets/chat/chat-interlocutor/), [채팅 메시지](/ko/sets/chat/chat-message/)를 자동으로 불러옵니다. 완성된 채팅 인터페이스가 필요할 때 사용하세요.
 
 창은 네트워크에 접속할 수 없습니다: 데이터는 호스트에서 제공되며, 호스트가 창의 명령에 응답합니다. 권한, 돈, 메모리 및 전달은 모두 호스트에 남아 있습니다. 창은 한 페이지에서 보이는 것만 유지합니다: 대화에 입력된 텍스트, 이미 다시 질문된 실패한 답변, 포커스의 이동 등.
 
@@ -128,7 +128,7 @@ C `x-members-manage` 그룹을 관리하는 모습. 머리에 - " 추가" (대�
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-da57c86bfa12`를 기반으로 한 `chat` 패키지의 `chat-781e310b0302` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 
@@ -136,7 +136,7 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 |:---|:---|
 | 태그 | `<sf-chat-window>` |
 | 용도 | 채팅 창 전체 애플리케이션 포트 `simai.chat-port` 1.0.0 : 대화 (아카이브, 후속 다운로드, 검색, 고정), 메시지, 제안, 평가 및 작업 설명을 가진 열린 대화, 파일 및 질문 입력 필드, 대답을 기다리는 동안, 대화 검색, 대화 상대 및 "나의 파일."서버는 말하지 않습니다 : 데이터는 애플리케이션을 제공, 그것은 각 의도에 응답 - 포트 또는 행동을 통해 `settle`. |
-| 계약 | `smart.chat-window`, 버전 `1.14.6` |
+| 계약 | `smart.chat-window`, 버전 `1.15.0` |
 | 배포 | `chat` 패키지(`SF_BOOT_CONFIG.packages.chat`) |
 | [수명 주기](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 실험 단계: 릴리스 간에 API가 바뀔 수 있습니다. |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | `host-required` |
@@ -240,8 +240,8 @@ HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니
 
 ### 소스
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window/rule.js#name=cl-chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window/rule.js#name=cl-chat-window`
 
 ## 참고 항목
 

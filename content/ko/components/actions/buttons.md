@@ -6,7 +6,7 @@ profile: reference
 
 # 버튼
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.23.0]{variant=outline scheme=on-surface size=1/2}
 
 버튼은 변경 사항을 저장하거나 양식을 제출하거나 선택을 확인하는 등 현재 페이지에서 동작을 실행합니다. 다른 페이지로 이동할 때는 링크를, 레이블 없이 동작을 표시할 때는 [아이콘 버튼](/ko/components/actions/icon-buttons/)을 사용하세요.
 

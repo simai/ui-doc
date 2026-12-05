@@ -5,7 +5,7 @@ description: "레이블 옆의 물음표를 누르면 짧은 설명이 열립니
 
 # 물음표 도움말
 
-:badge[sf-help-mark]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-help-mark]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
 
 레이블 옆의 물음표를 누르면 필드나 설정의 의미를 설명하는 짧은 도움말이 열립니다. 아이콘 버튼에 포인터를 올렸을 때 이름을 표시하려면 [도움말](/ko/components/overlays-media/tooltip/) 클래스를 사용하세요.
 
@@ -136,13 +136,13 @@ description: "레이블 옆의 물음표를 누르면 짧은 설명이 열립니
 
 | | |
 |:---|:---|
-| 태그 | `<sf-help-mark>`, 계약 `smart.help-mark` 버전 `1.7.0` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-help-mark>`, 계약 `smart.help-mark` 버전 `1.7.1` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 버튼으로 읽습니다. 레이블 또는 `aria-label`를 권장합니다. 키보드 조작은 `Enter`, `스페이스`, `Esc`, `Tab`를 지원합니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/help-mark` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-help-mark` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/help-mark` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-help-mark` |
 
 ## 함께 보기
 

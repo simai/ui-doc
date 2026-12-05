@@ -27,8 +27,8 @@ description: "chat 세트는 SIMAI Framework와 view 세트 위에서 채팅 창
 
 아래 정보는 `@simai-studio/sets` 릴리스 카탈로그와 세트 명세를 바탕으로 합니다.
 
-- 버전: **1.1.2**. 2026년 11월 27일에 배포된 `chat-781e310b0302` 릴리스입니다. SIMAI Framework `ui-4f5678e8c0ed`(Core `>=1.58.0`)를 기반으로 빌드했습니다.
-- 컴포넌트: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- 버전: **1.2.0**. 2026년 12월 1일에 배포된 `chat-1b76c55e12c8` 릴리스입니다. SIMAI Framework `ui-4f5678e8c0ed`(Core `>=1.58.0`)를 기반으로 빌드했습니다.
+- 컴포넌트: `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - npm 패키지: `@simai-studio/chat`, 페이지에 지정할 값: `data-sf-sets="chat"`
 - 라이선스: Pro. 소규모 사업자와 비상업적 이용자에게 무료이며, 그 외에는 SIMAI 상업용 라이선스가 필요합니다.
 - 필요한 세트: `view` `>=1.3.0 <2.0.0`

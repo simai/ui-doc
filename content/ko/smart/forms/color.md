@@ -5,7 +5,7 @@ description: "SIMAI Framework 팔레트, 제품 색상 또는 사용자 지정 �
 
 # 색상
 
-:badge[sf-input-color]{variant=outline scheme=on-surface size=1/2} :badge[1.20.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-color]{variant=outline scheme=on-surface size=1/2} :badge[1.20.4]{variant=outline scheme=on-surface size=1/2}
 
 색상 필드는 선택한 색을 견본과 코드로 표시합니다. 누르면 이름이 붙은 Framework 팔레트, 제품 색상, 최근 사용한 색, 직접 지정하는 ‘사용자 지정’이 있는 선택 창이 열립니다. 레이블, 차트 계열, 사이트 디자인 색상을 선택하거나 헤더와 디자인 설정에서 테마의 브랜드 색상을 정할 때 사용하세요.
 
@@ -259,13 +259,13 @@ SIMAI 프레임워크의 동일한 기능이, `src/core/js/theme-palette.js` 오
 
 | | |
 |:---|:---|
-| 태그 | `<sf-input-color>`, 계약 `smart.input-color` 버전 `1.20.1` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-input-color>`, 계약 `smart.input-color` 버전 `1.20.4` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 그룹으로 읽습니다. 레이블 또는 `aria-label`을 권장합니다. 키보드: `Tab`, `Enter`, `스페이스`, `Esc`. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-color` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-color` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-color` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-color` |
 
 ## 함께 보기
 

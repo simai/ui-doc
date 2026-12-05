@@ -5,7 +5,7 @@ description: "현재 언어 코드를 표시하는 버튼으로 사이트 언어
 
 # 언어 선택
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
 
 헤더에서는 아이콘과 현재 언어 코드가 있는 버튼(예: ‘KO ▾’)으로 언어 메뉴를 엽니다. 언어가 8개 이상이면 검색창이 나타납니다. 설정 페이지에서는 모든 언어를 한 줄에 표시하거나 폼 필드로 배치할 수 있습니다. 사이트 헤더와 프로필 설정에 적합합니다.
 
@@ -282,13 +282,13 @@ picker.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-language>`, 계약 `smart.language` 버전 `1.8.1` |
-| 배포 | Framework 릴리스 `ui-da57c86bfa12` |
+| 태그 | `<sf-language>`, 계약 `smart.language` 버전 `1.9.0` |
+| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 접근 가능한 이름이 지정된 전환기 그룹입니다. inline에서는 Tab으로 현재 항목에 진입하고 방향키와 Home/End로 포커스만 이동한 뒤 Enter나 스페이스바로 선택합니다. 메뉴에서는 Tab으로 버튼에 진입해 Enter 또는 스페이스바로 열고 방향키·글자로 이동해 Enter로 선택합니다. Escape로 닫으면 버튼으로 돌아갑니다. 열 때 선택 항목이 보이며 검색 없는 메뉴에서는 해당 행에, 검색 있는 메뉴에서는 검색창에 포커스가 갑니다. 아래쪽 화살표로 검색창에서 행으로 이동합니다. 휴대전화의 하단 패널(search-from 이상)에서는 키보드가 열리지 않도록 선택된 행에 포커스를 줍니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/language` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-language` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
 
 ## 함께 보기
 

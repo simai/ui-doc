@@ -96,12 +96,12 @@ JavaScript 없이 정적 마크업으로 단일 아바타, 그룹, 레이블, �
 | | |
 |:---|:---|
 | 태그 | `<sf-avatar-group>`, 계약 `smart.avatar-group`, 버전 `1.5.3` |
-| 배포본 | Framework 릴리스 `ui-da57c86bfa12` |
+| 배포본 | Framework 릴리스 `ui-22467e65a6a9` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 실험 단계입니다. 문서화와 자체 시나리오 검사는 완료했으며 제품 검증은 아직 진행 전입니다. 향후 릴리스에서 달라질 수 있습니다. |
 | 코드 로드 전 | 스켈레톤이 없습니다. [코드가 도착하기 전에 확보하는 공간](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간) |
 | 접근성 | 그룹으로 안내되며 컴포넌트가 접근 가능한 이름을 설정합니다. |
-| 소스 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/avatar-group` |
-| 클래스 규칙 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-avatar-group` |
+| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar-group` |
+| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar-group` |
 
 ## 함께 보기
 
