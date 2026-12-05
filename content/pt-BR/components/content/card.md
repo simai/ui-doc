@@ -6,7 +6,7 @@ profile: reference
 
 # Cartão
 
-:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
 
 O cartão reúne título, parágrafos, listas e ações em uma superfície própria, com borda fina e cantos arredondados. Use-o para distinguir um produto de catálogo, um plano de preços ou um item de feed do restante da página. O componente dispensa JavaScript.
 

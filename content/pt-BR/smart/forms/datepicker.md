@@ -5,7 +5,7 @@ description: "Selecione uma data, uma data e hora, um horário ou um período, d
 
 # Seletor de data e hora
 
-:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
 
 O calendário permite escolher uma data, um período, uma data e hora ou apenas um horário. A pessoa pode navegar por meses e anos. Use-o quando for mais fácil localizar a data no calendário. Para um fluxo baseado na digitação, basta um [Campo de texto](/pt-br/smart/forms/inputs/).
 
@@ -348,13 +348,13 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-input-date>`, contrato `smart.input-date`, versão `1.18.1` |
-| Distribuição | versão `ui-da57c86bfa12` do Framework |
+| Tag | `<sf-input-date>`, contrato `smart.input-date`, versão `1.18.2` |
+| Distribuição | versão `ui-22467e65a6a9` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Versão de teste: pode mudar nos próximos lançamentos; utilizada nos produtos. |
 | Antes de carregar o código | Enquanto o código carrega, um bloco reserva o espaço do componente. O servidor inclui `data-sf-skeleton="block"` na marcação. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Exposto como diálogo. Forneça um rótulo ou `aria-label`. Teclas: `Tab`, `Shift+Tab`, `Enter`, `Espaço`, `Esc`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `PageUp` e `PageDown`. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-date` |
-| Regra das classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-date` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-date` |
+| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-date` |
 
 ## Veja também
 

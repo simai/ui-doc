@@ -5,7 +5,7 @@ description: "Permita selecionar um ou mais cartões com título, descrição, �
 
 # Seleção por cartões
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
 
 Os cartões permitem escolher uma ou mais opções. Cada cartão tem título e descrição e pode incluir preço e período, imagem ou um rótulo curto. Use-os quando houver poucas opções que precisem de explicação, como formas de entrega, pagamento, planos, módulos ou modelos de site. As opções aparecem juntas e, no celular, ficam em uma única coluna.
 
@@ -156,7 +156,7 @@ field.addEventListener('change', (event) => {
 | `multiple` | booleano | não | — | Pode-se escolher vários opções: as cartelas funcionam como checkboxes. Sem o atributo, seleciona-se uma opção, as cartelas funcionam como botões de opção. |
 | `appearance` | texto | `cards` | `cards`, `list` | `cards` exibe cartões nos layouts `tile`, `list` ou `picture` (C28). `list` (C165 (1)) monta um grupo de caixas de seleção ou botões de opção. O rótulo aparece como título em `1`, com peso médio e indicadores de obrigatoriedade e ajuda. A dica vem abaixo. Cada opção usa uma linha como sf-checkbox e sf-radio: altura 40 no tamanho `1` ou 60 com descrição. Somente o controle e seu texto são clicáveis. O erro vem abaixo da última linha com ícone. Essa aparência omite ícone, selo, preço, período e imagem da opção. Valor, envio, teclado e eventos são iguais nos dois estilos. |
 | `layout` | texto | `tile` | `tile`, `list`, `picture` | Como estão as cartelas (solução do proprietário C28). tile — cartelas em grade: elemento de seleção no final da linha do nome, nome, descrição e preço alinhados à esquerda, preço no final, abaixo do separador (tarifas, módulos). list — uma única caixa composta por linhas separadas por linhas: elemento de seleção no início, preço e prazo — coluna no final da linha do nome (entrega, pagamento); columns não é aplicado aqui. picture — placas com imagem até os bordos, rótulo abaixo dela, elemento de seleção no final da linha do rótulo; no campo já são 30rem (telefone) cada placa se torna uma linha com imagem no início. |
-| `flow` | texto | `auto` | `auto`, `row`, `column` | Como estão as linhas do tipo `list` (C165 (3)); são lidas apenas quando `list`, `layout` permanece nas cartelas. `auto` — como linha até três opções curtas (nome não excede 20 caracteres, sem explicação), caso contrário, como coluna; `row` — lado a lado, através de `--sf-space-1`, com quebra quando não cabem, e em coluna no campo que já atinge 24rem (nível do contêiner g2: telefone, metade da coluna da forma permanece como linha); `column` — uma abaixo da outra. |
+| `flow` | texto | `auto` | `auto`, `row`, `column` | Define como as opções aparecem no modo `list`. Os cartões continuam usando `layout`. `auto` coloca até três opções curtas em uma linha quando os rótulos têm no máximo 20 caracteres e não há descrição. Nos demais casos, empilha as opções. `row` coloca as opções lado a lado, com espaço de `--sf-space-1`, e quebra a linha apenas quando falta espaço, inclusive no celular. `column` sempre empilha as opções. |
 | `columns` | texto | `auto` | `auto`, `1`, `2`, `3`, `4` | Grade para tile e picture: auto preenche a largura com cartões não já -- sf-choice-min-inline-size (15rem); número — o maior número de colunas, menos onde o cartão já ficaria, portanto no telefone eles ficam um em cima do outro. list — sempre uma coluna. |
 | `label` | texto | vazio | — | Rótulo do campo acima das cartelas; também o nome do grupo. Sem ela, o nome é obtido do elemento `aria-label`. |
 | `hint` | texto | vazio | — | Linha abaixo das cartelas; descreve um grupo. |
@@ -198,13 +198,13 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-input-choice>`, contrato `smart.input-choice`, versão `1.12.1` |
-| Distribuição | versão `ui-da57c86bfa12` do Framework |
+| Tag | `<sf-input-choice>`, contrato `smart.input-choice`, versão `1.12.3` |
+| Distribuição | versão `ui-22467e65a6a9` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Exposto como grupo. Forneça um rótulo ou `aria-label`. Em seleção única, `Tab` leva ao cartão selecionado ou ao primeiro, e as setas selecionam o anterior ou próximo, voltando ao início após o último. Em seleção múltipla, `Tab` percorre os cartões e `Espaço` alterna cada seleção. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-choice` |
-| Regra das classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-choice` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
+| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
 
 ## Veja também
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Menu
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
 
 O menu leva a seções de um site, de uma área ou de uma conta de usuário e permite expandir grupos de subseções. O mesmo componente funciona na barra lateral, no cabeçalho horizontal e em uma árvore de documentação. Para ações sobre um objeto selecionado, use um [menu de contexto](/pt-br/components/navigation/context-menu/). O [componente inteligente do menu](/pt-br/smart/navigation/menu/) monta o menu a partir de dados e acompanha a página atual e o estado dos ramos. O script baseado em classes ignora a marcação gerada pelo componente inteligente.
 

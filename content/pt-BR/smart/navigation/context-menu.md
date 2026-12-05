@@ -5,7 +5,7 @@ description: "Exiba ações sobre um objeto em um menu de contexto com navegaç�
 
 # Menu de contexto
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
 
 O menu de contexto mostra uma lista curta de ações para uma página, linha de tabela, arquivo ou perfil, com navegação pelo teclado. Forneça os itens como dados e chame `openFor` para abrir um menu ao lado de um botão. Para escolher valores em formulários, use [Menu suspenso](/pt-br/smart/navigation/dropdown/). Para um painel dedicado de configurações, use [Configurações](/pt-br/smart/navigation/settings/).
 
@@ -334,13 +334,13 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 
 | | |
 |:---|:---|
-| Marca | `<sf-menu-context>`, contrato `smart.menu-context` versão `1.28.0` |
-| Distribuição | Release Framework `ui-da57c86bfa12` |
+| Marca | `<sf-menu-context>`, contrato `smart.menu-context` versão `1.28.2` |
+| Distribuição | Release Framework `ui-22467e65a6a9` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Menu nomeado. Forneça uma etiqueta ou `aria-label`. Suporta `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Space`, `Esc`, `Tab` e tipo de cabeça. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/menu-context` |
-| Regra da classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-menu-context` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
+| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
 
 ## Veja também
 

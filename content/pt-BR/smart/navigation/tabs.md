@@ -6,7 +6,7 @@ profile: reference
 
 # Abas
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
 
 As abas exibem um entre vários painéis relacionados no mesmo espaço. Forneça os itens como texto abreviado, elementos filhos ou dados estruturados. O componente oferece navegação por teclado e suporte a leitores de tela.
 
@@ -287,13 +287,13 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 
 | | |
 |:---|:---|
-| Marca | `<sf-tabs>`, contrato `smart.tabs` versão `1.6.2` |
-| Distribuição | Release Framework `ui-da57c86bfa12` |
+| Marca | `<sf-tabs>`, contrato `smart.tabs` versão `1.7.0` |
+| Distribuição | Release Framework `ui-22467e65a6a9` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de blocos (`data-sf-skeleton="block"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Exposto como abas. Forneça uma etiqueta ou `aria-label`. Suporta `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `Enter` e `Space`. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tabs` |
-| Regra da classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tabs` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
+| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
 
 ## Veja também
 

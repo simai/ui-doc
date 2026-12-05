@@ -5,7 +5,7 @@ description: "Troque o idioma do site pelo botão com o código do idioma atual.
 
 # Seletor de idioma
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
 
 O seletor permite mudar o idioma do site. No cabeçalho, um botão com ícone e código do idioma atual, como “PT ▾”, abre o menu. A busca aparece a partir de oito idiomas. Em configurações, os idiomas podem ser exibidos em linha. Em um formulário, use um campo. O cabeçalho do site e as configurações de perfil são locais comuns para o seletor.
 
@@ -282,13 +282,13 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 
 | | |
 |:---|:---|
-| Marca | `<sf-language>`, contrato `smart.language` versão `1.8.1` |
-| Distribuição | Release Framework `ui-da57c86bfa12` |
+| Marca | `<sf-language>`, contrato `smart.language` versão `1.9.0` |
+| Distribuição | Release Framework `ui-22467e65a6a9` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de blocos (`data-sf-skeleton="block"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Grupo de rádio nomeado. No modo inline A aba atinge a seleção, setas e Home/ Fim move foco, e Digite ou Espaço seleciona. No modo de menu A aba atinge o gatilho. Digite ou Space abre, setas se movem, digite saltos para uma língua, Digite seleções e Escape restaura o foco para o gatilho. A linha selecionada é mantida visível e recebe foco sem pesquisa. Com a pesquisa, o campo recebe foco e Baixo atinge as linhas. Uma folha de telefone pesquisable inicialmente concentra a linha selecionada para manter o teclado fechado. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/language` |
-| Regra da classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-language` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
+| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
 
 ## Veja também
 

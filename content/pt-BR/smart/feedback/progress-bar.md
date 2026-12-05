@@ -5,7 +5,7 @@ description: "Indique o andamento de uma operação com uma barra contínua de 0
 
 # Barra de progresso
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.8]{variant=outline scheme=on-surface size=1/2}
 
 Use a barra quando souber quanto já foi concluído, por exemplo, durante o envio de um arquivo, uma importação ou uma verificação. Se o progresso for indeterminado, use [Indicador de carregamento](/pt-br/smart/feedback/spinner/). Para mostrar etapas maiores, use [Escala de progresso](/pt-br/smart/feedback/progress-scale/).
 
@@ -161,13 +161,13 @@ O componente usa os eventos comuns do elemento base. Consulte [Modelo do compone
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-progress-bar>`, contrato `smart.progress-bar`, versão `1.5.7` |
-| Distribuição | versão `ui-da57c86bfa12` do Framework |
+| Tag | `<sf-progress-bar>`, contrato `smart.progress-bar`, versão `1.5.8` |
+| Distribuição | versão `ui-22467e65a6a9` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | É lido como um indicador de progresso; precisa de rótulo ou `aria-label`. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-bar` |
-| Regra das classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-bar` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-bar` |
+| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-bar` |
 
 ## Veja também
 

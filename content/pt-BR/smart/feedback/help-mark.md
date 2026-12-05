@@ -5,7 +5,7 @@ description: "O botão de interrogação ao lado do rótulo abre uma explicaçã
 
 # Botão de ajuda
 
-:badge[sf-help-mark]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-help-mark]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
 
 Ao lado do rótulo, o botão de interrogação abre uma explicação curta sobre o campo ou a configuração. Para identificar um botão de ícone ao passar o ponteiro sobre ele, use as classes de [Dica de contexto](/pt-br/components/overlays-media/tooltip/).
 
@@ -136,13 +136,13 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-help-mark>`, contrato `smart.help-mark`, versão `1.7.0` |
-| Distribuição | versão `ui-da57c86bfa12` do Framework |
+| Tag | `<sf-help-mark>`, contrato `smart.help-mark`, versão `1.7.1` |
+| Distribuição | versão `ui-22467e65a6a9` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Versão de teste: pode mudar nos próximos lançamentos; funciona na Estúdio, ainda não testado nos produtos. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | É lido como um botão; recomendável a presença de uma submissão ou `aria-label`; com teclado: `Enter`, `Barra de espaço`, `Esc`, `Tab`. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/help-mark` |
-| Regra das classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-help-mark` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/help-mark` |
+| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-help-mark` |
 
 ## Veja também
 

@@ -5,9 +5,9 @@ description: "Busque mensagens pelo título, altere a ordem e abra, duplique, re
 
 # Lista de mensagens
 
-:badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2}:badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
 
-A lista apresenta as mensagens da pessoa no editor de e-mails. Ela pode buscar pelo título, alterar a ordem, abrir uma mensagem ou usar o menu ⋯ da linha para duplicar, renomear ou excluir. A aplicação fornece e armazena as mensagens e processa os eventos de `<sf-mail-letters>`.
+A lista exibe os e-mails do usuário no editor. É possível buscar por nome, alterar a ordenação e abrir um e-mail pela linha correspondente. O menu ⋯ oferece as opções de copiar, renomear e excluir. A lista informa a escolha. O aplicativo fornece, armazena e atualiza os e-mails. Use a lista na primeira página do editor.
 
 **Componente do conjunto `mail`.** O componente é distribuído em [SIMAI Mail](/pt-br/sets/mail/) (`simai/ui-mail`, pacote npm `@simai-studio/mail`), sob a licença [Pro](/pt-br/sets/licence/). Consulte [Mensagens](/pt-br/sets/mail/#versão-do-conjunto) para ver as versões dos componentes.
 

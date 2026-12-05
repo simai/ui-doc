@@ -169,12 +169,12 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 | | |
 |:---|:---|
 | Marca | `<sf-list-item>`, contrato `smart.list-item`, versão `1.7.1` |
-| Distribuição | Release Framework `ui-da57c86bfa12` |
+| Distribuição | Release Framework `ui-22467e65a6a9` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Usado em produtos e sujeito a alterações em futuras versões. |
 | Antes de carregar o código | Enquanto o código carrega, um esqueleto de linha ocupa o espaço do componente. O servidor define o `data-sf-skeleton="line"`. Veja o [Disposição antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Nenhum papel explícito de leitor de tela. Forneça um rótulo ou `aria-label`. Teclado: `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Space`, `Esc`. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list-item` |
-| Regra da classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list-item` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
+| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
 
 ## Veja também
 

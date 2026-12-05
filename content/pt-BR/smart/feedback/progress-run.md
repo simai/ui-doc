@@ -200,12 +200,12 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 | | |
 | :--- | :--- |
 | Tag | `<sf-progress-run>`, contrato `smart.progress-run`, versão `1.6.1` |
-| Distribuição | versão `ui-da57c86bfa12` do Framework |
+| Distribuição | versão `ui-22467e65a6a9` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Lê-se como uma região da página; o nome do componente é definido pelo próprio componente; com teclado: Tab navega por links para erros, logs de etapas, interruptor de saída, saída, cópia, download e ações, na sequência; Enter ou espaço pressiona o botão; Enter navega por links para erros. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-run` |
-| Regra das classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-run` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
+| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
 
 ## Veja também
 

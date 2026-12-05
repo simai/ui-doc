@@ -276,12 +276,12 @@ Os eventos são disparados no elemento e propagam (bubblam). Os nomes dos evento
 | | |
 |:---|:---|
 | Tag | `<sf-search>`, contrato `smart.search` versão `1.13.0` |
-| Distribuição | Framework release `ui-da57c86bfa12` |
+| Distribuição | Framework release `ui-22467e65a6a9` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente de teste. Documentado e testado em sua própria cena. Ainda não foi testado em produtos e pode sofrer alterações em versões futuras. |
 | Antes do código carregar | No esqueleto. Veja [Espaço reservado antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciado como um diálogo. O componente fornece seu próprio nome. Use `Ctrl/Cmd+K` ou `/` fora de um campo de texto para abri-lo. Use ↑ e ↓ para selecionar um resultado e Enter para abrir o mesmo. Esc limpa a consulta ou fecha um diálogo vazio e restaura o foco. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/search` |
-| Regra de classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-search` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
+| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
 
 ## Veja também
 

@@ -176,12 +176,12 @@ Os eventos são disparados no próprio elemento e se propagam pela árvore do DO
 | | |
 |:---|:---|
 | Tag | `<sf-header-page>`, contrato `smart.header-page` versão `1.12.0` |
-| Distribuição | Framework release `ui-da57c86bfa12` |
+| Distribuição | Framework release `ui-22467e65a6a9` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, documentado e testado em seu cenário de uso. Ainda não foi testado em produtos e pode mudar nas próximas versões. |
 | Antes do código carregar | Um bloco de carregamento reserva espaço enquanto o código do componente é carregado. O servidor escreve `data-sf-skeleton="block"`. Consulte [A caixa antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | O componente fornece seu próprio nome e não possui papel dedicado para leitores de tela. Use `Tab` para acessar a estrela e as ações, e `Enter` ou `Space` para alternar a estrela. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/header-page` |
-| Regra de classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-header-page` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
+| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
 
 ## Veja também
 

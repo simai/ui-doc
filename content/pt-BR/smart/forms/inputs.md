@@ -5,7 +5,7 @@ description: "Receba uma linha de texto, como nome, e-mail, senha, telefone ou e
 
 # Campo de texto
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
 
 O campo recebe uma linha de texto, como nome, e-mail, senha, telefone, endereço de site ou termo de busca. Pode ter rótulo, dica e mensagem de erro. O formulário envia o valor como faria com um campo nativo.
 
@@ -317,13 +317,13 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-input>`, contrato `smart.input`, versão `1.17.0` |
-| Distribuição | versão `ui-da57c86bfa12` do Framework |
+| Tag | `<sf-input>`, contrato `smart.input`, versão `1.17.1` |
+| Distribuição | versão `ui-22467e65a6a9` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | Enquanto o código carrega, um bloco reserva o espaço do componente. O servidor inclui `data-sf-skeleton="block"` na marcação. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | É lido como um campo de texto; precisa de rótulo ou `aria-label`; com teclado: `Tab`; edição normal do texto. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input` |
-| Regra das classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input` |
+| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input` |
 
 ## Veja também
 

@@ -5,9 +5,9 @@ description: "Mostre o interlocutor atual no botão e permita escolher outro em 
 
 # Seletor de interlocutor
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2}:badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
 
-O componente `<sf-chat-interlocutor>` mostra o interlocutor atual e permite escolher outro. O servidor fornece a lista; o componente apenas a exibe e informa a escolha. Cada conversa pertence a um único interlocutor. Selecionar outra pessoa ou assistente solicita à aplicação que abra uma nova conversa.
+O seletor mostra com quem você está conversando e permite escolher outro interlocutor. O aplicativo fornece a lista, e o seletor informa a escolha. Cada conversa pertence a um único interlocutor. Ao escolher outro, o seletor pede que o aplicativo inicie uma conversa. Coloque-o acima do feed do chat quando houver vários interlocutores disponíveis.
 
 **Componente do conjunto `chat`.** O componente é distribuído em [SIMAI Chat](/pt-br/sets/chat/) (`simai/ui-chat`, pacote npm `@simai-studio/chat`), sob a licença [Pro](/pt-br/sets/licence/). O exemplo e a referência desta página usam a versão do conjunto carregada pelo site. O selo indica a versão do componente nessa distribuição. Consulte [Chat](/pt-br/sets/chat/#versão-do-conjunto) para ver as versões dos demais componentes.
 
@@ -78,7 +78,7 @@ Variáveis públicas: `--sf-chat-interlocutor-color`, `--sf-chat-interlocutor-ic
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-781e310b0302`, construído contra o lançamento Framework `ui-da57c86bfa12`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 
@@ -125,8 +125,8 @@ Todos os eventos são associados diretamente ao elemento e aparecem. Conforme ex
 
 ### Origem
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
 
 ## Veja também
 

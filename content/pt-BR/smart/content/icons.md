@@ -153,12 +153,12 @@ O componente não define eventos próprios. Consulte [Modelo de componentes](/pt
 | | |
 |:---|:---|
 | Marca | `<sf-icon>`, contrato `smart.icon`, versão `1.4.5` |
-| Distribuição | Release Framework `ui-da57c86bfa12` |
+| Distribuição | Release Framework `ui-22467e65a6a9` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciou como uma imagem. Forneça um rótulo ou `aria-label`. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/icon` |
-| Regra da classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-icon` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/icon` |
+| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-icon` |
 
 ## Veja também
 

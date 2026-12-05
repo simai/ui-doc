@@ -5,9 +5,9 @@ description: "Agrupe registros por status em colunas. Ao mover um cartão, alter
 
 # Quadro
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2}:badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
 
-O componente `<sf-view-board>` agrupa os registros em colunas conforme o valor de um campo. O cabeçalho de cada coluna mostra o número de registros. Mover um cartão para outra coluna altera o campo de agrupamento. A aplicação confirma a alteração ou informa por que ela foi recusada.
+O quadro agrupa registros em colunas conforme o valor de um campo, como status do pedido, uma opção, a pessoa responsável ou um valor de sim ou não. Cada cartão representa um registro. Mover um cartão de coluna altera o valor do campo, e o aplicativo salva a alteração. O cabeçalho da coluna mostra o nome, a quantidade de registros e os valores monetários totais. A interface chama essa visualização de Kanban. Use-a quando os registros passam por etapas.
 
 **Componente em versão preliminar do conjunto `view`.** O componente é distribuído em [SIMAI View](/pt-br/sets/view/) (`simai/ui-view`, pacote npm `@simai-studio/view`), sob a licença [Pro](/pt-br/sets/licence/). Consulte [Visualizações de dados](/pt-br/sets/view/#versão-do-conjunto) para ver a versão de cada componente.
 
@@ -94,7 +94,7 @@ O quadro tem uma parada Tab. Esquerda e direita se movem entre colunas. Para cim
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `view` no lançamento `view-576ff3348e33`, construído contra o lançamento Framework `ui-da57c86bfa12`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `view` no lançamento `view-b3726e054f88`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 
@@ -156,5 +156,5 @@ Todos os eventos são associados diretamente ao elemento e aparecem. Conforme ex
 
 ### Origem
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board/rule.js#name=cl-view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board/rule.js#name=cl-view-board`

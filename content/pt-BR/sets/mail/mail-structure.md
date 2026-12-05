@@ -5,9 +5,9 @@ description: "Mostre as configurações da mensagem e os blocos na ordem do e-ma
 
 # Estrutura da mensagem
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2}:badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
 
-O componente `<sf-mail-structure>` exibe a estrutura do e-mail: as configurações da mensagem e as linhas dos blocos na ordem em que aparecem. A pessoa pode selecionar um bloco ou solicitar a inclusão de outro. A aplicação mantém e atualiza a mensagem.
+O painel de estrutura mostra as configurações do e-mail, uma linha por bloco na ordem do e-mail e um controle para adicionar blocos. O painel informa o que o usuário solicitou. O aplicativo atualiza o e-mail e devolve as linhas atualizadas. Coloque o painel na coluna esquerda do editor, junto à biblioteca.
 
 **Componente do conjunto `mail`.** O componente é distribuído em [SIMAI Mail](/pt-br/sets/mail/) (`simai/ui-mail`, pacote npm `@simai-studio/mail`), sob a licença [Pro](/pt-br/sets/licence/). Consulte [Mensagens](/pt-br/sets/mail/#versão-do-conjunto) para ver as versões dos componentes.
 

@@ -38,7 +38,7 @@ Os exemplos interativos desta seção usam a versão indicada em **Versão do co
 
 Os dados abaixo vêm do catálogo de versões `@simai-studio/sets` e do manifesto do conjunto.
 
-- Versão: **1.20.1**, identificador `view-576ff3348e33` de 28/11/2026, compilada com SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.69.0`)
-- Componentes: `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2 (preliminar), `sf-view-board` 1.5.2 (preliminar), `sf-view-cards` 1.5.4 (preliminar), `sf-view-calendar` 1.3.3 (preliminar)
+- Versão: **1.21.0**, identificador `view-b3726e054f88` de 30/11/2026, compilada com SIMAI Framework `ui-23a7f858ed53` (núcleo `>=1.69.0`).
+- Componentes: `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2 (preliminar), `sf-view-board` 1.5.2 (preliminar), `sf-view-cards` 1.5.4 (preliminar), `sf-view-calendar` 1.3.3 (preliminar)
 - Pacote npm: `@simai-studio/view`, declaração na página: `data-sf-sets="view"`
 - Licença: Pro. O uso é gratuito para pequenas empresas e para fins não comerciais. Os demais usos exigem uma licença comercial da SIMAI.

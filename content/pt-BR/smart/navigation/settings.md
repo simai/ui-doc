@@ -5,7 +5,7 @@ description: "Reúna interruptores, opções e controles deslizantes em um paine
 
 # Configurações
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
 
 Use um painel dedicado para escolhas alteradas no próprio local: tema e tamanho de texto do leitor, densidade da tabela ou sons do chat. As configurações são entradas de dados que mantêm os próprios valores. A página aplica o resultado, como o tema escuro ou a tabela compacta. Para apenas uma ou duas configurações junto a comandos, use linhas com valores em [Menu de contexto](/pt-br/smart/navigation/context-menu/).
 
@@ -247,7 +247,7 @@ Altere uma configuração e selecione Redibujar. Um novo elemento com os mesmos 
 | `pin-label` | string | — | — | Dica e prefixo do nome acessível do botão que fixa uma linha, como “Fixar: data de vencimento”. Por padrão, o componente usa a tradução de “Fixar” para o idioma atual. |
 | `unpin-label` | string | — | — | Nome da ação que solta uma linha fixada. O padrão é “Desafixar” no idioma atual. |
 | `move-label` | string | — | — | Instruções de teclado para listas reordenáveis. O texto padrão orienta a usar Alt com as setas para cima e para baixo. |
-| `items` | array | `[]` | — | Cada configuração tem seu próprio valor. Interruptores aceitam um booleano. Campos de escolha usam o ID da opção e uma lista de opções com `id`, `text` e `icon` opcional. Controles de intervalo aceitam `min`, `max`, `step` e `unit`. Cores aceitam o nome de um tom ou `#rrggbb`. A paleta padrão tem dez tons. Use `options` para alterá-la, `custom: false` para desativar a cor personalizada ou abra `sf-input-color` no modo de cor personalizada. Títulos aceitam `text`, separadores dividem linhas e grupos aceitam `text` e `items`. As configurações aceitam `icon`, `caption` e `disabled`. Opções também podem ser desabilitadas. O componente ignora o sinalizador legado `tile`. Forneça os dados pela propriedade ou como JSON gerado no servidor. No modo de painel, listas de campos aceitam opções com `id`, `text`, `checked`, `pinned` e `disabled`. Com `sortable`, o usuário pode reordenar os campos pela alça ou com Alt e as setas. Com `pinnable`, os campos fixados vêm primeiro. O valor é a lista ordenada `[{id, checked, pinned}]`. Nos modelos de filtros salvos, opções de escolha também admitem reordenação e fixação. O preenchimento destaca a seleção, com a alça no início e o botão de fixar no fim. O valor continua sendo o ID selecionado. `arrange` e `arranged` informam a ordem em `[{id, pinned}]`. Use `sortable: false` ou `pinnable: false` nas opções fixas para manter a posição e reservar o espaço da alça ou do botão. Itens, filhos de grupos e opções de campos ou de escolha aceitam `devices: ["phone"]` ou `["desktop"]`. O componente consulta `SF.device` e oculta essas opções nos demais layouts, preservando seus valores. Com `phoneSwitch: true`, cada campo ganha a opção “No celular” e o valor passa a `[{id, checked, pinned, phone}]`. Uma opção com `phoneSwitch: false` apenas reserva esse espaço. |
+| `items` | array | `[]` | — | Cada configuração tem seu próprio valor. Interruptores aceitam um booleano. Controles de seleção usam o ID da opção e uma lista de opções com `id`, `text` e, opcionalmente, `icon` e `swatch`. `swatch` aceita uma cor CSS ou um par `{light, dark}`. Uma cor válida aparece como um círculo antes do rótulo em qualquer apresentação e tem prioridade sobre o ícone. Cores inválidas são ignoradas. Controles de intervalo aceitam `min`, `max`, `step` e `unit`. Cores aceitam o nome de um tom ou `#rrggbb`. A paleta padrão tem dez tons. Use `options` para alterá-la, `custom: false` para desativar a cor personalizada ou abra `sf-input-color` no modo de cor personalizada. Títulos aceitam `text`, separadores dividem linhas e grupos aceitam `text` e `items`. As configurações aceitam `icon`, `caption` e `disabled`. Opções também podem ser desabilitadas. O componente ignora o sinalizador legado `tile`. Forneça os dados pela propriedade ou como JSON gerado no servidor. No modo de painel, listas de campos aceitam opções com `id`, `text`, `checked`, `pinned` e `disabled`. Com `sortable`, o usuário pode reordenar os campos pela alça ou com Alt e as setas. Com `pinnable`, os campos fixados vêm primeiro. O valor é a lista ordenada `[{id, checked, pinned}]`. Nos modelos de filtros salvos, opções de escolha também admitem reordenação e fixação. O preenchimento destaca a seleção, com a alça no início e o botão de fixar no fim. O valor continua sendo o ID selecionado. `arrange` e `arranged` informam a ordem em `[{id, pinned}]`. Use `sortable: false` ou `pinnable: false` nas opções fixas para manter a posição e reservar o espaço da alça ou do botão. Itens, filhos de grupos e opções de campos ou de escolha aceitam `devices: ["phone"]` ou `["desktop"]`. O componente consulta `SF.device` e oculta essas opções nos demais layouts, preservando seus valores. Com `phoneSwitch: true`, cada campo ganha a opção “No celular” e o valor passa a `[{id, checked, pinned, phone}]`. Uma opção com `phoneSwitch: false` apenas reserva esse espaço. |
 
 #### Comuns a todos os componentes
 
@@ -290,13 +290,13 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 
 | | |
 |:---|:---|
-| Marca | `<sf-settings>`, contrato `smart.settings` versão `1.12.1` |
-| Distribuição | Release Framework `ui-da57c86bfa12` |
+| Marca | `<sf-settings>`, contrato `smart.settings` versão `1.13.4` |
+| Distribuição | Release Framework `ui-22467e65a6a9` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de blocos (`data-sf-skeleton="block"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Menú nomeado com uma parada de Aba. Setas, Casa e Fim se movem entre linhas. Digite ou Space comuta, selecione ou abra uma lista ninhada. Entra à direita e retorna Esca ou esquerda. Ajuste os deslizadores esquerdo e direito. No topo, Esca fecha o painel e restaura o foco no gatilho. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/settings` |
-| Regra da classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-settings` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
+| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
 
 ## Veja também
 

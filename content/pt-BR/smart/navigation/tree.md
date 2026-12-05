@@ -267,12 +267,12 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 | | |
 |:---|:---|
 | Marca | `<sf-tree>`, contrato `smart.tree` versão `2.5.0` |
-| Distribuição | Release Framework `ui-da57c86bfa12` |
+| Distribuição | Release Framework `ui-22467e65a6a9` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de menu (`data-sf-skeleton="menu"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Arvore nomeada. Forneça uma etiqueta ou `aria-label`. Suporta `Tab`, `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `Space`, e tipoahead. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tree` |
-| Regra da classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tree` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree` |
+| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree` |
 
 ### `<sf-tree-item>`
 
@@ -339,12 +339,12 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 | | |
 |:---|:---|
 | Marca | `<sf-tree-item>`, contrato `smart.tree-item` versão `1.3.5` |
-| Distribuição | Release Framework `ui-da57c86bfa12` |
+| Distribuição | Release Framework `ui-22467e65a6a9` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de linha (`data-sf-skeleton="line"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Item da árvore. Forneça uma etiqueta ou `aria-label`. Suporta `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, e `Space`. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tree-item` |
-| Regra da classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tree-item` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree-item` |
+| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree-item` |
 
 ## Veja também
 

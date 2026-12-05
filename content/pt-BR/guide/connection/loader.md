@@ -128,7 +128,7 @@ O Loader acompanha separadamente os módulos da página, os identificadores de v
 
 **Identificador de versão na URL.** Quando `cacheVersion` ou `pluginListVersion` está definido, o Loader acrescenta `sf_v=<version>` à URL de cada arquivo. Alterar o identificador gera novas chaves de cache para o navegador e a CDN. O Loader também limpa a lista de módulos salva.
 
-**Escolha dos identificadores.** Use uma string não vazia. O Loader a compara diretamente com o valor salvo. Para uma cópia local, defina os dois identificadores com o ID da versão, como `ui-da57c86bfa12`, e altere-os ao atualizar. Veja [Configurações globais](/pt-br/guide/connection/project-setup/#configurações-globais).
+**Escolha dos identificadores.** Use uma string não vazia. O Loader a compara diretamente com o valor salvo. Para uma cópia local, defina os dois identificadores com o ID da versão, como `ui-22467e65a6a9`, e altere-os ao atualizar. Veja [Configurações globais](/pt-br/guide/connection/project-setup/#configurações-globais).
 
 **Arquivos ausentes.** O Loader registra quando falta um módulo JavaScript e evita repetir a requisição. Se uma folha de estilo falhar, ele remove a entrada incompleta e tenta de novo no próximo carregamento da página.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Grupo de botões
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
 
 O grupo reúne botões relacionados em um controle compacto. Os botões adjacentes compartilham a borda e os cantos externos mantêm o arredondamento. Use-o para ações sobre o mesmo objeto. Para selecionar apenas um valor, use o [controle segmentado inteligente](/pt-br/smart/actions/segmented/), com botões ou com um indicador sobre um trilho rebaixado.
 
@@ -113,7 +113,7 @@ Estas variáveis públicas permitem personalizar o componente. Seus nomes são e
 |:---|:---|:---|
 | `--sf-button-group-background-color` | Fundo do trilho da variante segmentada em repouso. | `var(--sf-surface-container)`, conforme a aparência |
 | `--sf-button-group-padding` | Espaçamento interno do trilho em todos os lados e distância entre os segmentos. O arredondamento do indicador permanece concêntrico. | `var(--sf-a4)`, conforme a aparência e o tamanho |
-| `--sf-button-group-radius` | Raio dos cantos do segmento e do fundo que marca a seleção, ambos com o tamanho do botão. O raio do trilho inclui o espaçamento interno para manter os cantos concêntricos. O atributo `radius` tem prioridade. | `var(--sf-button-radius, var(--sf-radius--ui))`, conforme a aparência e o tamanho |
+| `--sf-button-group-radius` | Raio dos cantos do trilho. Por padrão, é o mesmo raio do sistema usado nos botões próximos. O segmento e o fundo que indica a seleção usam esse raio menos o espaçamento interno, respeitando o mínimo de `a2` para manter os cantos concêntricos. Se definido, o atributo `radius` tem prioridade. | `var(--sf-button-radius, var(--sf-radius--ui))`, conforme a aparência e o tamanho |
 | `--sf-button-group-color` | Cor do rótulo e do ícone do segmento não selecionado em repouso. Os estados de ponteiro, pressionamento e desabilitado mantêm suas cores. | `var(--sf-on-surface-container-variant)`, conforme a aparência |
 | `--sf-button-group-plate-background-color` | Fundo do indicador do segmento selecionado. O estado desabilitado tem um fundo próprio. | `var(--sf-place--plate, light-dark(var(--sf-surface-raised), var(--sf-surface-container-active)))`, conforme a aparência e o esquema |
 | `--sf-button-group-plate-color` | Cor do rótulo, do ícone e do número do segmento selecionado. | `var(--sf-place--on-plate, var(--sf-on-surface))`, conforme a aparência e o esquema |
@@ -132,12 +132,13 @@ Estas variáveis são internas. Os modificadores definem seus valores, e as part
 | Variável | Padrão | Propriedades afetadas |
 |:---|:---|:---|
 | `--sf-button-group--count-gap` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group.sf-button-group--segmented`: `var(--sf-ui-1--text-space-x)` | `margin-inline-start` |
-| `--sf-button-group--padding` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))` | `--sf-button-group--radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
+| `--sf-button-group--padding` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))` | `--sf-button-group--plate-inner-radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
 | `--sf-button-group--plate-fill` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group--segmented.sf-button-group--primary`: `var(--sf-button-group-plate-background-color, var(--sf-primary))` | `--sf-button--background-color`, `background-color` |
-| `--sf-button-group--plate-radius` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))` | `--sf-button-group--radius`, `border-radius` |
+| `--sf-button-group--plate-inner-radius` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group.sf-button-group--segmented`: `max(var(--sf-a2), calc(var(--sf-button-group--plate-radius) - var(--sf-button-group--padding)))` | `border-radius` |
+| `--sf-button-group--plate-radius` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))` | `--sf-button-group--radius`, `--sf-button-group--plate-inner-radius` |
 | `--sf-button-group--plate-shadow` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group--segmented.sf-button-group--primary`: `none` | `--sf-button--box-shadow`, `box-shadow` |
 | `--sf-button-group--plate-variant` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group--segmented.sf-button-group--plate-raised`: `var(--sf-on-surface-raised-variant)` | `--sf-on-surface-variant` |
-| `--sf-button-group--radius` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group.sf-button-group--segmented`: `calc(var(--sf-button-group--plate-radius) + var(--sf-button-group--padding))` | `border-radius` |
+| `--sf-button-group--radius` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group--plate-radius)` | `border-radius` |
 | `--sf-button-group--segment-padding-block` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group--segmented > .sf-button-group-segment`: `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-top) - var(--sf-button-group--padding)))` | `padding-top`, `padding-bottom`, `padding-block`, `padding-left`, `padding-right`, `padding-inline` |
 | `--sf-button-group--segment-padding-inline-end` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group--segmented > .sf-button-group-segment`: `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-end) - var(--sf-button-group--padding)))` | `padding-inline-end` |
 | `--sf-button-group--segment-padding-inline-start` | Sem valor inicial. Exemplo de regra que define o valor: `.sf-button-group--segmented > .sf-button-group-segment`: `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-start) - var(--sf-button-group--padding)))` | `padding-inline-start` |

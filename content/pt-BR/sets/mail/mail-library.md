@@ -5,9 +5,9 @@ description: "Agrupe os blocos por categoria, permita buscá-los e escolha varia
 
 # Biblioteca de blocos de e-mail
 
-:badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2}:badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
 
-A biblioteca `<sf-mail-library>` mostra os blocos que a pessoa pode acrescentar à mensagem. Os blocos ficam agrupados por categoria e podem ser encontrados pela busca. A aplicação fornece o catálogo e processa a inclusão de blocos ou a escolha de uma variante de cabeçalho ou rodapé.
+A biblioteca agrupa por finalidade os blocos disponíveis para um e-mail. Inclui filtros por categoria, busca por nome e descrição e variações de cabeçalho e rodapé. Cada linha informa a escolha do usuário. O aplicativo decide onde inserir o bloco e atualiza o e-mail. Coloque a biblioteca na coluna esquerda do editor.
 
 **Componente do conjunto `mail`.** O componente é distribuído em [SIMAI Mail](/pt-br/sets/mail/) (`simai/ui-mail`, pacote npm `@simai-studio/mail`), sob a licença [Pro](/pt-br/sets/licence/). Consulte [Mensagens](/pt-br/sets/mail/#versão-do-conjunto) para ver as versões dos componentes.
 

@@ -43,8 +43,8 @@ O catálogo mostra a versão mais recente de cada conjunto. As informações vê
 
 Crie uma interface administrativa com o menu de navegação `sf-admin-menu` (seções fornecidas pela porta de navegação, busca, menu do objeto, modo de edição e configurações), a estrutura de página `sf-admin-shell`, a lista de notificações `sf-admin-notifications` e o indicador de tarefas em segundo plano `sf-admin-activity`.
 
-- Versão: **1.2.3**, identificador `admin-dfdf718c8ae4` de 27/11/2026, compilada com SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.67.0`)
-- Componentes: `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1 (preliminar), `sf-admin-notifications` 1.0.0 (preliminar), `sf-admin-activity` 1.0.0 (preliminar)
+- Versão: **1.3.0**, identificador `admin-5e9efe2d552a` de 30/11/2026, compilada com SIMAI Framework `ui-23a7f858ed53` (núcleo `>=1.67.0`).
+- Componentes: `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0 (preliminar), `sf-admin-notifications` 1.0.0 (preliminar), `sf-admin-activity` 1.0.0 (preliminar)
 - Pacote npm: `@simai-studio/admin`, declaração na página: `data-sf-sets="admin"`
 - Licença: Pro. O uso é gratuito para pequenas empresas e para fins não comerciais. Os demais usos exigem uma licença comercial da SIMAI.
 - [Documentação do conjunto](/pt-br/sets/admin/) · [Site do conjunto: admin.simai.io](https://admin.simai.io/)
@@ -67,8 +67,8 @@ Crie gráficos de linhas, barras, setores, dispersão, caixa, radar, velas e cas
 
 Acrescente conversas à página com `sf-chat-window` (lista de conversas, conversa aberta, campo de mensagem e participantes), `sf-chat-message`, o campo de mensagem `sf-chat-composer`, o seletor de interlocutor `sf-chat-interlocutor` e a lista de conversas `sf-chat-threads`.
 
-- Versão: **1.1.2**, identificador `chat-781e310b0302` de 27/11/2026, compilada com SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.58.0`)
-- Componentes: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- Versão: **1.2.0**, identificador `chat-1b76c55e12c8` de 01/12/2026, compilada com SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.58.0`).
+- Componentes: `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - Pacote npm: `@simai-studio/chat`, declaração na página: `data-sf-sets="chat"`
 - Licença: Pro. O uso é gratuito para pequenas empresas e para fins não comerciais. Os demais usos exigem uma licença comercial da SIMAI.
 - Conjunto obrigatório: `view` `>=1.3.0 <2.0.0`
@@ -116,8 +116,8 @@ Monte um editor de e-mails com a lista de mensagens `sf-mail-letters`, a bibliot
 
 Apresente registros da aplicação em várias visualizações: `sf-view` conecta a visualização à porta de dados; `sf-view-table` oferece busca, filtros, classificação, paginação, configuração de colunas e ações por linha. Use `sf-view-properties` para detalhes de um registro, `sf-view-flow` para um fluxo, `sf-view-board` para um quadro, `sf-view-cards` para cartões e `sf-view-calendar` para um calendário.
 
-- Versão: **1.20.1**, identificador `view-576ff3348e33` de 28/11/2026, compilada com SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.69.0`)
-- Componentes: `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2 (preliminar), `sf-view-board` 1.5.2 (preliminar), `sf-view-cards` 1.5.4 (preliminar), `sf-view-calendar` 1.3.3 (preliminar)
+- Versão: **1.21.0**, identificador `view-b3726e054f88` de 30/11/2026, compilada com SIMAI Framework `ui-23a7f858ed53` (núcleo `>=1.69.0`).
+- Componentes: `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2 (preliminar), `sf-view-board` 1.5.2 (preliminar), `sf-view-cards` 1.5.4 (preliminar), `sf-view-calendar` 1.3.3 (preliminar)
 - Pacote npm: `@simai-studio/view`, declaração na página: `data-sf-sets="view"`
 - Licença: Pro. O uso é gratuito para pequenas empresas e para fins não comerciais. Os demais usos exigem uma licença comercial da SIMAI.
 - [Documentação do conjunto](/pt-br/sets/view/)

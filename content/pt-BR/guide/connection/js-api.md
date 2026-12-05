@@ -13,7 +13,7 @@ Os conjuntos de componentes (pro, view, chat, mail, editor, effects e chart) dis
 
 ## API por camada
 
-Este índice acompanha `core/contracts/public-js-api.json` da versão `ui-da57c86bfa12` e é atualizado junto com a distribuição.
+Este índice acompanha `core/contracts/public-js-api.json` da versão `ui-22467e65a6a9` e é atualizado junto com a distribuição.
 
 ### Core
 

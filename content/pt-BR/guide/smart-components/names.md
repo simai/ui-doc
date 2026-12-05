@@ -231,7 +231,7 @@ O feed também envia cada evento sob o seu nome anterior com o mesmo `detail`. U
 
 ### Nomes anteriores por componente
 
-As tabelas abaixo vêm dos manifestos para a liberação do `ui-da57c86bfa12` e seus pacotes e são atualizadas com esses manifestos. A última coluna dá a data de corte para o nome anterior, onde especificado. A coluna de estado descreve relatórios de compatibilidade e deprecação. Use a primeira coluna em novo marcador.
+As tabelas abaixo vêm dos manifestos para a liberação do `ui-22467e65a6a9` e seus pacotes e são atualizadas com esses manifestos. A última coluna dá a data de corte para o nome anterior, onde especificado. A coluna de estado descreve relatórios de compatibilidade e deprecação. Use a primeira coluna em novo marcador.
 
 #### `<sf-accordion>`
 
@@ -440,6 +440,7 @@ As tabelas abaixo vêm dos manifestos para a liberação do `ui-da57c86bfa12` e 
 | `status="error"` | `status="danger"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status` | `destructive` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
+| Foram adicionados `state="waiting"` e o atributo `waiting-text` | Estados existentes: `open`, `pending`, `accepted`, `declined`, `expired` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-confirm-change>`
 
@@ -447,6 +448,7 @@ As tabelas abaixo vêm dos manifestos para a liberação do `ui-da57c86bfa12` e 
 |:---|:---|:---|:---|
 | `status="error"` | `status="danger"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| Foram adicionados `state="waiting"` e o atributo `waiting-text` | Estados existentes: `open`, `pending`, `accepted`, `declined`, `expired` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | evento `sf-confirm-change-answer` | `sf-change-confirm-accept` | Suportado como um pseudônimo | — |
 | evento `sf-confirm-change-answer` | `sf-change-confirm-decline` | Suportado como um pseudônimo | — |
 | evento `sf-confirm-change-expired` | `sf-change-confirm-expire` | Suportado como um pseudônimo | — |
@@ -792,6 +794,7 @@ As tabelas abaixo vêm dos manifestos para a liberação do `ui-da57c86bfa12` e 
 | Nome | Nome anterior | Estado | Remover depois |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
+| `first-level="rail"` | `appearance="rail"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | evento `sf-menu-navigate` | `sf-menu:navigate` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | evento `sf-menu-toggle` | `sf-menu:toggle` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 

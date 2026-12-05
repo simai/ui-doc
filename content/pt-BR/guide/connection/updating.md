@@ -39,7 +39,7 @@ Para reverter, restaure a versão anterior do Framework junto com as compilaçõ
 
 O script `scripts/sf-upgrade.mjs` lê o registro de alterações e procura nomes descontinuados no código-fonte do projeto. Ele aceita HTML, PHP, Blade, Twig, Vue, JavaScript, TypeScript, CSS, SCSS, Markdown e JSON. O [repositório público `simai/ui-source`](https://github.com/simai/ui-source) contém o script e o registro. Em `build_inputs.source.commit`, o registro de versão identifica o commit de `ui-source` usado para gerar a distribuição `ui` (veja [Versão e registro de versão](/pt-br/guide/connection/delivery/#versão-e-registro-de-versão)).
 
-Use a ferramenta e o registro de alterações da **versão de destino**. Em `ui-source`, execute `git checkout <build_inputs.source.commit>`. Um registro mais novo pode indicar um nome canônico introduzido depois da versão que você escolheu. Executar `--apply` com esse registro poderia gravar um nome que a versão não reconhece. Para a versão `ui-da57c86bfa12`, use o commit `a3c7589a8d328ec67a2e7293aa83067c07e32c4a`.
+Use a ferramenta e o registro de alterações da **versão de destino**. Em `ui-source`, execute `git checkout <build_inputs.source.commit>`. Um registro mais novo pode indicar um nome canônico introduzido depois da versão que você escolheu. Executar `--apply` com esse registro poderia gravar um nome que a versão não reconhece. Para a versão `ui-22467e65a6a9`, use o commit `4b03a636dfc51e23d0976e230eca0d18730b031c`.
 
 A ferramenta requer apenas Node.js, sem dependências adicionais.
 
@@ -167,7 +167,7 @@ Em mudanças de comportamento (`kind` é `behaviour`) e renomeações de proprie
 
 ## Novos nomes de tags
 
-A partir da versão `ui-da57c86bfa12` (`@simai-studio/ui` 5.20261128.1600), algumas tags de componentes inteligentes começam pelo nome da família. Por exemplo, `sf-datepicker` passa a ser `sf-input-date`. A tag antiga funciona até 2027-01-01 porque o Loader a registra como alias. Consulte os nomes com `SF.tags.list()` (veja [API JavaScript](/pt-br/guide/connection/js-api/)). Os exemplos da documentação ainda usam as tags anteriores. A página de cada componente informa a nova tag na referência.
+A partir da versão `ui-22467e65a6a9` (`@simai-studio/ui` 5.20261203.445), algumas tags de componentes inteligentes começam pelo nome da família. Por exemplo, `sf-datepicker` passa a ser `sf-input-date`. A tag antiga funciona até 2027-01-01 porque o Loader a registra como alias. Consulte os nomes com `SF.tags.list()` (veja [API JavaScript](/pt-br/guide/connection/js-api/)). Os exemplos da documentação ainda usam as tags anteriores. A página de cada componente informa a nova tag na referência.
 
 | Tag anterior | Nova tag |
 |:---|:---|

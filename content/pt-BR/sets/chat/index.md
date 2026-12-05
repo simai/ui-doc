@@ -27,8 +27,8 @@ O conjunto depende de `view`. Declare ambos na página:
 
 Os dados abaixo vêm do catálogo de versões `@simai-studio/sets` e do manifesto do conjunto.
 
-- Versão: **1.1.2**, identificador `chat-781e310b0302` de 27/11/2026, compilada com SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.58.0`)
-- Componentes: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- Versão: **1.2.0**, identificador `chat-1b76c55e12c8` de 01/12/2026, compilada com SIMAI Framework `ui-4f5678e8c0ed` (núcleo `>=1.58.0`).
+- Componentes: `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - Pacote npm: `@simai-studio/chat`, declaração na página: `data-sf-sets="chat"`
 - Licença: Pro. O uso é gratuito para pequenas empresas e para fins não comerciais. Os demais usos exigem uma licença comercial da SIMAI.
 - Conjunto obrigatório: `view` `>=1.3.0 <2.0.0`

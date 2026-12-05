@@ -124,7 +124,7 @@ Um placeholder aparece apenas enquanto o elemento não está definido (`:not(:de
 
 ### Formas dos componentes
 
-Esta lista vem do `ui-da57c86bfa12` e dos manifestos de pacotes e é atualizada com eles. O campo `presentation.skeleton.shape` declara a forma. Um componente com seu próprio esqueleto para carregar dados declara `while_loading: template`.
+Esta lista vem do `ui-22467e65a6a9` e dos manifestos de pacotes e é atualizada com eles. O campo `presentation.skeleton.shape` declara a forma. Um componente com seu próprio esqueleto para carregar dados declara `while_loading: template`.
 
 | Forma | Componentes |
 |:---|:---|

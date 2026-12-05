@@ -5,7 +5,7 @@ description: "Arraste um marcador para escolher um valor ou dois marcadores para
 
 # Controle deslizante
 
-:badge[sf-slider-range]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider-range]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
 
 Use um ou dois marcadores para ajustar aproximadamente um valor ou um intervalo, como preço, volume ou distância. Se a pessoa precisar informar um número exato, ofereça também um [Campo de texto](/pt-br/smart/forms/inputs/).
 
@@ -226,13 +226,13 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-slider-range>`, contrato `smart.slider-range`, versão `1.8.0` |
-| Distribuição | versão `ui-da57c86bfa12` do Framework |
+| Tag | `<sf-slider-range>`, contrato `smart.slider-range`, versão `1.8.1` |
+| Distribuição | versão `ui-22467e65a6a9` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | Enquanto o código carrega, um bloco reserva o espaço do componente. O servidor inclui `data-sf-skeleton="block"` na marcação. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | É lido como um controle deslizante; precisa de uma etiqueta ou `aria-label`; com teclado: `Tab`, `←`, `→`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, `End`. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/slider-range` |
-| Regra das classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-slider-range` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/slider-range` |
+| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-slider-range` |
 
 ## Veja também
 

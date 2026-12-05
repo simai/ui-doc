@@ -25,9 +25,9 @@ Clique e digite no painel administrativo, no chat e no editor. Cada aba carrega 
 3. Abra a página. O carregador identifica os componentes presentes e carrega o que eles precisam.
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.min.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js"></script>
 
 <sf-button text="Salvar"></sf-button>
 ```
@@ -71,7 +71,7 @@ O pacote anterior `pro` continua disponível até 1º de março de 2027 para pro
 
 ---
 
-**SIMAI Framework** · versão `ui-da57c86bfa12` ·
+**SIMAI Framework** · versão `ui-22467e65a6a9` ·
 [GitHub](https://github.com/simai/ui-source) ·
 [Relatar um problema](https://github.com/simai/ui-source/issues) ·
 [Versões](/pt-br/guide/connection/versions/) ·

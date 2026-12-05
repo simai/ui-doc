@@ -5,7 +5,7 @@ description: "Conecte os registros da aplicação a uma tabela, quadro, grade de
 
 # Visualização de dados
 
-O componente `<sf-view>` conecta a lista à aplicação. Quando a pessoa busca, filtra, classifica, muda de página ou seleciona uma ação, o componente envia uma intenção, como `query.change`. A aplicação responde com os registros. O componente repassa a resposta à tabela, ao quadro, à grade de cartões ou ao calendário e ao controle de paginação. Os registros e o acesso à rede ficam a cargo da aplicação.
+A visualização de dados conecta uma lista de registros ao aplicativo. Quando a pessoa busca, filtra, ordena, navega entre páginas ou seleciona uma ação, a visualização informa a solicitação. O aplicativo cuida do armazenamento e das chamadas de rede e devolve os registros. A visualização encaminha a resposta à tabela, ao quadro, aos cartões ou ao calendário e aos controles de paginação. Use-a em torno de qualquer uma dessas formas de exibição.
 
 **Componente do conjunto `view`.** O componente é distribuído em [SIMAI View](/pt-br/sets/view/) (`simai/ui-view`, pacote npm `@simai-studio/view`), sob a licença [Pro](/pt-br/sets/licence/). Esta página apresenta a tabela. Para conhecer os outros modos, consulte [Quadro](/pt-br/sets/view/board/), [Cartões](/pt-br/sets/view/cards/) e [Calendário](/pt-br/sets/view/calendar/). As versões dos componentes estão em [Visualizações de dados](/pt-br/sets/view/#versão-do-conjunto).
 

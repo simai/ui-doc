@@ -5,9 +5,9 @@ description: "Mostre os registros por mês, semana, dia ou lista. Permita mover 
 
 # Calendário
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2}:badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
 
-O componente `<sf-view-calendar>` mostra cada registro na data correspondente, em um mês com seis semanas, na grade horária da semana ou do dia, ou em uma lista por dia. A pessoa pode mover um registro para outra data ou horário e ajustar sua duração pelas bordas usando mouse, toque ou teclado. O calendário apresenta a alteração imediatamente; a aplicação a salva ou informa por que foi recusada.
+O calendário mostra os registros por data, em uma grade mensal de seis semanas, em uma visão semanal ou diária por hora ou em uma lista agrupada por dia. Use o mouse, o toque ou o teclado para mover um registro ou ajustar sua duração pela borda. O calendário mostra a alteração de imediato. O aplicativo salva a alteração ou explica por que a rejeitou. Use o calendário quando a data for o principal critério de organização dos registros.
 
 **Componente em versão preliminar do conjunto `view`.** O componente é distribuído em [SIMAI View](/pt-br/sets/view/) (`simai/ui-view`, pacote npm `@simai-studio/view`), sob a licença [Pro](/pt-br/sets/licence/). Consulte [Visualizações de dados](/pt-br/sets/view/#versão-do-conjunto) para ver a versão de cada componente.
 
@@ -64,7 +64,7 @@ A rede tem uma parada de tabulação. Use as teclas de seta para mover por dia o
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `view` no lançamento `view-576ff3348e33`, construído contra o lançamento Framework `ui-da57c86bfa12`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `view` no lançamento `view-b3726e054f88`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 
@@ -135,5 +135,5 @@ Todos os eventos são associados diretamente ao elemento e aparecem. Conforme ex
 
 ### Origem
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`

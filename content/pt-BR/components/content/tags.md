@@ -6,7 +6,7 @@ profile: reference
 
 # Tags
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
 
 Uma etiqueta é uma etiqueta compacta para uma categoria, valor selecionado, filtro ou status. Use um botão para uma etiqueta selecionável e dê um valor removível um botão separado remover. Para uma contagem ou status no canto de outro elemento, use um [distintivo](/pt-br/components/feedback/badges/).
 

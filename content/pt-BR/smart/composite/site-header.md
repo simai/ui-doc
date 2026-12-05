@@ -174,12 +174,12 @@ Os eventos são disparados no elemento e se propagam pela árvore do DOM. Seus n
 | | |
 |:---|:---|
 | Tag | `<sf-header-site>`, contrato `smart.header-site` versão `1.17.1` |
-| Distribuição | Framework release `ui-da57c86bfa12` |
+| Distribuição | Framework release `ui-22467e65a6a9` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente de teste. Documentado e testado em sua própria cena. Ainda não foi testado em produtos e pode sofrer alterações em versões futuras. |
 | Antes do código carregar | Um bloco de carregamento reserva espaço enquanto o código é carregado. O servidor escreve `data-sf-skeleton="block"`. Consulte [Espaço reservado antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Leitores de tela anunciam o cabeçalho do site. O componente fornece o próprio nome. Tab percorre logotipo, navegação, links e ferramentas. Com foco no botão do menu, Enter ou Espaço abre o painel. Escape o fecha e devolve o foco ao botão. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/header-site` |
-| Regra de classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-header-site` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
+| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
 
 ## Veja também
 

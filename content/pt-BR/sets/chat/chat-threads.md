@@ -5,9 +5,9 @@ description: "Agrupe conversas por dia da última alteração, destaque a conver
 
 # Lista de conversas
 
-:badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2}:badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
 
-O componente `<sf-chat-threads>` mostra as conversas da pessoa com assistentes ou com outras pessoas. As mais recentes vêm primeiro e são agrupadas pelo dia da última alteração. A lista indica qual conversa está aberta e permite renomear uma conversa no próprio item, arquivá-la ou carregar mais conversas.
+A lista mostra as conversas da pessoa com assistentes ou com outras pessoas, da mais recente para a mais antiga. Ela agrupa as conversas pela data da última alteração, destaca a conversa aberta e permite renomear ou arquivar conversas na própria lista. Quando o usuário chega ao fim da lista, ela solicita a próxima página. O aplicativo fornece as conversas. Coloque a lista na coluna lateral do chat.
 
 **Componente do conjunto `chat`.** O componente é distribuído em [SIMAI Chat](/pt-br/sets/chat/) (`simai/ui-chat`, pacote npm `@simai-studio/chat`), sob a licença [Pro](/pt-br/sets/licence/). O exemplo e a referência desta página usam a versão do conjunto carregada pelo site. O selo indica a versão do componente nessa distribuição. Consulte [Chat](/pt-br/sets/chat/#versão-do-conjunto) para ver as versões dos demais componentes.
 
@@ -92,7 +92,7 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-781e310b0302`, construído contra o lançamento Framework `ui-da57c86bfa12`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 
@@ -165,5 +165,5 @@ Todos os eventos são associados diretamente ao elemento e aparecem. Conforme ex
 
 ### Origem
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`

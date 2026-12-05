@@ -5,7 +5,7 @@ description: "Abra um painel junto a um botão para exibir filtros, opções ou 
 
 # Painel flutuante
 
-:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
 
 O popover abre ao lado de um botão e pode conter um filtro, configurações de campo ou uma lista de itens para adicionar. Pressione `Escape` ou clique fora para fechá-lo e retornar o foco ao botão. Utilize um [menu de contexto](/pt-br/smart/navigation/context-menu/) para ações sobre um objeto, um [dropdown](/pt-br/smart/navigation/dropdown/) para escolher um valor de formulário e um [dialogo modal](/pt-br/smart/overlays/modal/) para uma tarefa que exige a atenção completa do usuário.
 
@@ -144,12 +144,12 @@ Eventos são disparados no elemento e propagam. Os nomes dos eventos utilizam ve
 
 | | |
 |:---|:---|
-| Tag | `<sf-popover>`, contrato `smart.popover` versão `1.11.0` |
-| Distribuição | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-popover>`, contrato `smart.popover` versão `1.12.0` |
+| Distribuição | Framework release `ui-22467e65a6a9` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A validação do produto está pendente, e o componente pode mudar em versões futuras. |
 | Antes do código carregar | No placeholder. Veja [Espaço reservado antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/popover` |
-| Regra de classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-popover` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/popover` |
+| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-popover` |
 
 ## Veja também
 

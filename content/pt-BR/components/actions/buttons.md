@@ -6,7 +6,7 @@ profile: reference
 
 # Botões
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.23.0]{variant=outline scheme=on-surface size=1/2}
 
 Um botão executa uma ação na página atual, como salvar alterações, enviar um formulário ou confirmar uma escolha. Para navegar até outra página, use um link. Para uma ação sem rótulo visível, use um [botão de ícone](/pt-br/components/actions/icon-buttons/).
 

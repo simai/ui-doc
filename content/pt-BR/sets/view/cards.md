@@ -5,9 +5,9 @@ description: "Exiba registros em uma grade de cartões com capa, título e até 
 
 # Cartões
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2}:badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
 
-O componente `<sf-view-cards>` exibe os registros em uma grade. Cada cartão contém uma imagem de capa obtida de um campo de arquivo, um título e até quatro campos. A largura disponível determina quantas colunas cabem na tela. Ao selecionar Mostrar mais, a aplicação envia o próximo lote de registros e a grade o acrescenta ao final.
+A visualização em cartões mostra os registros em uma grade com tantas colunas quantas couberem. Cada cartão tem uma imagem de capa de um campo de arquivo, um título e até quatro campos. O botão Mostrar mais solicita novos registros ao aplicativo e os adiciona ao fim da grade. Use cartões para registros facilmente reconhecidos pela imagem, como produtos, fotos e documentos com capa.
 
 **Componente em versão preliminar do conjunto `view`.** O componente é distribuído em [SIMAI View](/pt-br/sets/view/) (`simai/ui-view`, pacote npm `@simai-studio/view`), sob a licença [Pro](/pt-br/sets/licence/). Consulte [Visualizações de dados](/pt-br/sets/view/#versão-do-conjunto) para ver a versão de cada componente.
 
@@ -71,7 +71,7 @@ Teclas de seta navegam pela grade por linha. Enter abre um registro, Space selec
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `view` no lançamento `view-576ff3348e33`, construído contra o lançamento Framework `ui-da57c86bfa12`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `view` no lançamento `view-b3726e054f88`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 
@@ -135,5 +135,5 @@ Todos os eventos são associados diretamente ao elemento e aparecem. Conforme ex
 
 ### Origem
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards/rule.js#name=cl-view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards/rule.js#name=cl-view-cards`

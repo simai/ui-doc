@@ -5,9 +5,9 @@ description: "Crie a navegação da interface administrativa a partir das respos
 
 # Menu administrativo
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2}:badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
 
-O componente `<sf-admin-menu>` monta a navegação do painel administrativo com os dados recebidos da aplicação. Ele exibe a barra de seções, a coluna da seção aberta, a busca, os favoritos, o sino de notificações e o perfil. A aplicação usa a porta de navegação `simai.admin-navigation-port` para determinar o que mostrar e quais ações permitir. O menu solicita os dados e os apresenta. Para mostrar o título, o número de registros e as ações da página, use [Cabeçalho da página](/pt-br/smart/composite/page-header/).
+O menu de administração organiza a navegação em uma barra de seções e uma coluna para a seção aberta. Ele inclui busca, favoritos, notificações e perfil. O aplicativo decide o que mostrar e quais operações permitir. O menu solicita as informações e as exibe. Use-o em interfaces de administração ou em outros aplicativos com menu lateral. O [cabeçalho da página](/pt-br/smart/composite/page-header/) exibe o título, a contagem de registros e as ações da página.
 
 **Componente do conjunto `admin`.** Este componente é distribuído no conjunto [`admin`](/pt-br/sets/admin/), mantido no repositório `simai/ui-admin`, sob a licença [Pro](/pt-br/sets/licence/). A documentação completa, a estrutura da interface administrativa e as notificações estão em [admin.simai.io](https://admin.simai.io/ru/components/admin-menu/).
 
@@ -102,7 +102,7 @@ Em uma tela estreita, o menu está recolhido, até que a página seja salva. `op
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `admin` no lançamento `admin-dfdf718c8ae4`, construído contra o lançamento Framework `ui-da57c86bfa12`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `admin` no lançamento `admin-5e9efe2d552a`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 
@@ -110,7 +110,7 @@ Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exem
 |:---|:---|
 | Tag | `<sf-admin-menu>` |
 | Finalidade | Navegação na interface administrativa através do painel de navegação da aplicação: barra de ícones, coluna de seções, pesquisa, favoritos, notificações e modo de configuração. |
-| Contrato | `smart.admin-menu`, versão `1.17.2` |
+| Contrato | `smart.admin-menu`, versão `1.18.0` |
 | Distribuição | Pacote `admin` ( `SF_BOOT_CONFIG.packages.admin` ) |
 | [Ciclo de vida](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | experimental: A API pode mudar entre as versões. |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | `host-required` |
@@ -124,7 +124,12 @@ Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exem
 - `search-shortcut` — `string`, por padrão `mod+k`. O botão que abre a busca a partir de qualquer lugar da página; um valor vazio desativa-o.
 - `current` — `string`, por padrão, está vazio. A string na qual a página está localizada é definida pelo seu identificador; vazio — a string no endereço da página que está aberta.
 - `expected-columns` — `integer`, por padrão `2`, valores: de 1 a 2. Quantas colunas tem o modelo de menu em tela grande, enquanto a aplicação não responde: `1` — em uma página sem seção aberta (por exemplo, painel de controle), `2` — com a seção aberta. Com o número correto de colunas, o menu não altera a largura após a resposta; isso não é um limite.
-- `open` — `boolean`, por padrão `false`. Registra a página que abre seu menu com um botão: na tela estreito, o menu está recolhido, a menos que false (`data-open`). Se não registrado – nada muda.
+- `open` — `boolean`, por padrão `false`. A página define o atributo quando usa seu próprio botão para abrir o menu. No celular, o menu permanece oculto enquanto o valor for `false` (`data-open`). Se o atributo for omitido em um menu fora de `sf-admin-shell`, o menu oferece seu próprio botão Menu e um painel deslizante. Dentro de `sf-admin-shell`, o botão da barra superior da estrutura abre o menu.
+- `first-level` — `string`, por padrão `overlay`. Valores: `expanded`, `overlay`, `rail`. No computador, `overlay` exibe uma barra de ícones. Deixe o ponteiro sobre a barra por 300 ms ou mova o foco para ela para expandir o primeiro nível sobre o conteúdo. Ele fecha 150 ms depois que o ponteiro sai. `expanded` mostra nomes e ícones no fluxo da página. `rail` mostra só os ícones, com o nome e o contador em uma dica. A preferência Exibição do menu no perfil tem prioridade e fica em `SF.Preferences`, chave `sf-admin-menu/main`, campo `firstLevel`. No tablet com `adapt="auto"`, `expanded` passa a `overlay` (R10). No celular, o menu sempre usa um painel deslizante (R11). Com entrada por toque, `overlay` se comporta como `rail` (R14). Refletido em `data-first-level` (`expanded`, `overlay`, `rail` ou `drawer`) e `data-resolved`.
+- `panels` — `string`, por padrão `two`. Valores: `one`, `two`. `two` exibe o primeiro nível junto à coluna da seção. `one` reúne os dois níveis em um painel. O atributo `branches` define como abrir as linhas raiz. O controle da coluna vira um botão de fixação que alterna o painel entre expandido e recolhido. A preferência é guardada por usuário em `sf-admin-menu/main`, campo `collapsed`. Refletido em `data-panels`.
+- `branches` — `string`, por padrão `inline`. Valores: `inline`, `flyout`, `drill`. Aplica-se ao layout de um painel. `inline` abre as linhas raiz no próprio local. `flyout` abre um painel ao lado da raiz apenas no modo barra de ícones (R7). Em `expanded` e `overlay`, as linhas abrem no próprio local (R8). `drill` entra na linha raiz e oferece uma linha Voltar. No celular, `flyout` passa a `drill` (R12). O layout de dois painéis ignora o atributo. Refletido em `data-branches`.
+- `side` — `string`, por padrão `start`. Valores: `start`, `end`. Define a borda lógica da página onde fica o menu. A borda é espelhada em páginas com texto da direita para a esquerda. Sobreposições e painéis flutuantes abrem em direção ao interior da página, e o painel do celular desliza a partir da borda. Com `side="end"`, `sf-admin-shell` coloca o menu no fim da linha. Refletido em `data-side`.
+- `adapt` — `string`, por padrão `auto`. Valores: `auto`, `none`. Com `auto`, em tablets de 44rem a 72rem, `expanded` é exibido como `overlay` para liberar espaço para o conteúdo (R10). `none` mantém o modo configurado até a largura do celular. Ambos os modos usam um painel deslizante no celular.
 - `aria-label` — `string`, por padrão `Admin menu`, valores: mínimo 1.
 - `first-answer` — `object`. A primeira resposta da aplicação ao `navigation.load`, exibida juntamente com a página (JSON em `data-sf-settings`): o menu é gerado imediatamente a partir dele, sem a necessidade de uma estrutura prévia, e o servidor responde em seguida.
 
@@ -132,7 +137,7 @@ Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exem
 
 O nó do tipo `smart.admin-menu` em [Layout do documento](/pt-br/guide/layouts/building/smart-component/) (`simai.composition.document.v1`) aceita:
 
-- Propriedades: `template`, `search-shortcut`, `current`, `expected-columns`, `open`, `aria-label`.
+- Propriedades: `template`, `search-shortcut`, `current`, `expected-columns`, `open`, `first-level`, `panels`, `branches`, `side`, `adapt` e `aria-label`.
 
 Os valores das propriedades são os mesmos dos atributos correspondentes, e do mesmo tipo que na lista de atributos: um valor de string é escrito como `"size": "1"`, e não como `1` — um número é desviado com a detecção `schema_enum` ou `schema_type`, e um valor lógico é `true` ou `false`.
 
@@ -155,7 +160,7 @@ Todos os eventos são associados diretamente ao elemento e aparecem. Conforme ex
 - `sf-admin-menu-navigate` — `detail`: `{ id: any, key: string, href: string|null, region?: boolean }`. A aplicação aplicada `item.open`, tornando esta a linha da página. Uma aplicação com seu próprio roteador navega neste evento. A página pode chamar `preventDefault` quando ele não foi salvo muda. A linha atual, tela e foco, em seguida, permanecer no lugar e o link do menu objeto não abre. Se a navegação for aprovada mais tarde, a página navega e identifica a linha através `current`Caso contrário, a linha se torna atual quando o evento é concluído sem cancelamento.
 - `sf-admin-menu-refresh` — `detail`: `{ kind: string, intent: string, payload: object, reason?: string|null, site?: any }`. A aplicação requer `navigation.load` ou `notifications.load`.
 - `sf-admin-menu-open` — `detail`: `{ kind: string, intent: string, payload: object, id: any, href?: string|null, group?: string|null }`. Solicita-se `item.open`, `site.switch`, `view.profile` ou `search.choose`.
-- `sf-admin-menu-toggle` — `detail`: `{ kind: string, intent: string, payload: object, id: any, on: boolean }`. Pedidos `favourite.toggle`.
+- `sf-admin-menu-toggle` — `detail`: `{ kind: string, intent: string, payload: object, id: any, on: boolean, layer?: "overlay" | "drawer" | "flyout" | "inline", open?: boolean, source?: "user" | "method" | "adapt" }`. Solicita `favourite.toggle` com `kind: "favourite"`. Quando uma camada é aberta ou fechada, informa `kind: "layer"`, a camada (`layer`), se está aberta (`open`), a origem (`source`) e o `id` da raiz de um painel flutuante ou de uma ramificação no próprio local. Em sobreposições e painéis deslizantes, `id` é `null`.
 - `sf-admin-menu-save` — `detail`: `{ kind: string, intent: string, payload: object, values?: object, id?: any, revision?: number|null }`. Solicita-se a preservação da preferência ou `view.save`.
 - `sf-admin-menu-create` — `detail`: `{ kind: string, intent: string, payload: object }`. Pedidos `view.create`.
 - `sf-admin-menu-rename` — `detail`: `{ kind: string, intent: string, payload: object, id: any, title: string }`. Pedidos `view.rename`.
@@ -163,6 +168,7 @@ Todos os eventos são associados diretamente ao elemento e aparecem. Conforme ex
 - `sf-admin-menu-read` — `detail`: `{ kind: string, intent: string, payload: object, ids: array }`. Solicitação: `notifications.read`: `ids` — chaves lidas (vazio — todas); `payload` — `{keys, all}` porta.
 - `sf-admin-menu-sign-out` — `detail`: `{ kind: string, intent: string, payload: object }`. Pedidos `session.sign-out`.
 - `sf-admin-menu-column-change` — `detail`: `{ open: boolean }`. O usuário ou página mostrou ou escondeu a coluna de seção. `open` relata sua visibilidade. A preferência é salva por usuário (`SF.Preferences`, `sf-admin-menu/main`, `second`).
+- `sf-admin-menu-layout` — `detail`: `{ firstLevel: "expanded" | "overlay" | "rail" | "drawer", branches: "inline" | "flyout" | "drill" | "column", panels: "one" | "two", side: "start" | "end", collapsed: boolean, resolved: array, source: "user" | "adapt" | "method" }`. O layout exibido do menu mudou. O campo `resolved` contém os identificadores das regras que alteraram os valores configurados. `source` é `user` quando a alteração vem de Exibição do menu no perfil, de Cmd/Ctrl+B ou do botão de fixação. É `adapt` quando a faixa de largura ou o método de entrada muda e `method` quando a página altera o painel deslizante por meio de `open`. O evento não é emitido na renderização inicial.
 - `sf-host-port-request` — `detail`: `{ component: object, context: object }`. Ao conectar, perguntar à página qual é o número da porta da aplicação. A página que responder com a porta `simai.admin-navigation-port` recebe o menu; a página que não responder com nada exibe um menu padrão até que se conecte à porta. Método anterior: a página transmite a porta através de `connectPort({port})`; o evento é enviado até 01/01/2026.
 
 ### Acessibilidade
@@ -180,8 +186,8 @@ Todos os eventos são associados diretamente ao elemento e aparecem. Conforme ex
 
 ### Origem
 
-- `simai/ui-admin@dfdf718c8ae48bb95fbfb9483422225d7bedd0b1:package/src/smart/admin-menu`
-- `simai/ui-admin@dfdf718c8ae48bb95fbfb9483422225d7bedd0b1:package/src/smart/admin-menu/rule.js#name=cl-admin-menu`
+- `simai/ui-admin@5e9efe2d552a3e0ffd692814881143fc8066a95b:package/src/smart/admin-menu`
+- `simai/ui-admin@5e9efe2d552a3e0ffd692814881143fc8066a95b:package/src/smart/admin-menu/rule.js#name=cl-admin-menu`
 
 ## Veja também
 

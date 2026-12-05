@@ -6,7 +6,7 @@ profile: reference
 
 # Dica de contexto
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.3]{variant=outline scheme=on-surface size=1/2}
 
 A dica apresenta uma explicação breve quando o ponteiro passa sobre um elemento ou quando ele recebe foco pelo teclado. Mantenha instruções essenciais à ação visíveis fora da dica: na tela sensível ao toque, ela só aparece após um toque prolongado.
 

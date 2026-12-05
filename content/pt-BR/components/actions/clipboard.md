@@ -6,7 +6,7 @@ profile: reference
 
 # Copiar para a área de transferência
 
-:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
 
 Um botão pode copiar um valor definido na marcação ou o texto de outro elemento, como um comando, uma chave ou um código de pedido. Coloque o botão ao lado do texto e mantenha o texto visível e selecionável para permitir a cópia manual. O [botão de cópia](/pt-br/smart/actions/copy-button/) já inclui rótulo e dica. Os atributos descritos aqui permitem implementar uma versão própria.
 

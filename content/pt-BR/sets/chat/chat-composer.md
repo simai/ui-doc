@@ -5,9 +5,9 @@ description: "Escreva perguntas, anexe arquivos e acompanhe a contagem de caract
 
 # Campo de mensagem
 
-:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2}:badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
 
-Com `<sf-chat-composer>`, a pessoa pode digitar uma pergunta e anexar arquivos. O campo cresce até oito linhas: Enter envia a mensagem e Shift+Enter insere uma quebra de linha. O campo verifica os arquivos e notifica a aplicação. A aplicação faz o upload e devolve os indicadores pela configuração `files`. O servidor decide se aceita cada arquivo.
+O campo de mensagem permite digitar perguntas e anexar arquivos. O campo de texto cresce até oito linhas. Pressione Enter para enviar ou Shift+Enter para inserir uma quebra de linha. O componente valida os arquivos e informa a seleção. O aplicativo envia os arquivos e decide quais aceitar. Use este campo para montar um chat personalizado. A janela de chat já o inclui.
 
 **Componente do conjunto `chat`.** O componente é distribuído em [SIMAI Chat](/pt-br/sets/chat/) (`simai/ui-chat`, pacote npm `@simai-studio/chat`), sob a licença [Pro](/pt-br/sets/licence/). O exemplo e a referência desta página usam a versão do conjunto carregada pelo site. O selo indica a versão do componente nessa distribuição. Consulte [Chat](/pt-br/sets/chat/#versão-do-conjunto) para ver as versões dos demais componentes.
 
@@ -95,7 +95,7 @@ Variáveis abertas: `--sf-chat-composer-background-color`, `--sf-chat-composer-b
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-781e310b0302`, construído contra o lançamento Framework `ui-da57c86bfa12`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 
@@ -157,8 +157,8 @@ Todos os eventos são associados diretamente ao elemento e aparecem. Conforme ex
 
 ### Origem
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
 
 ## Veja também
 

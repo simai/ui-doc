@@ -5,7 +5,7 @@ description: "Apresente os valores anterior e proposto, a ação principal de co
 
 # Confirmação de alterações
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.10.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
 
 A confirmação de alteração mostra o que muda antes de pedir aprovação: os valores anterior e proposto, um botão preenchido “Confirmar”, um botão discreto “Recusar” e o prazo para responder. Depois da resposta, fica visível apenas o resultado. Use-a para sugestões de um assistente, edições de um colega ou importações que exigem aprovação. Os botões emitem um evento; cabe ao aplicativo aplicar a alteração.
 
@@ -90,13 +90,14 @@ card.addEventListener('sf-confirm-change-answer', async (event) => {
 |:---|:---|:---|:---|:---|
 | `heading` | string | vazio | — | Nome da alteração. Se omitido, o cartão recebe o nome “O que vai mudar”. |
 | `heading-level` | string | `3` | `2`, `3`, `4`, `5`, `6` | Nível de cabeçalho apropriado à posição do cartão na página. |
-| `state` | string | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | O `open` oferece as respostas. O `pending` indica uma resposta em trânsito e está definido na ativação. O `accepted`, o `declined` e o `expired` mostram apenas o resultado. Se o usuário declinar aqui, a superfície colapsa (`hidden`). O foco, com um anel visível, retorna ao controle que fez a pergunta, um alvo focado próximo ou o próximo elemento da página. Um estado `declined` definido pelo aplicativo sem resposta local permanece visível. |
+| `state` | string | `open` | `open`, `pending`, `waiting`, `accepted`, `declined`, `expired` | `open` apresenta as respostas. `pending` indica que uma resposta está sendo enviada e é definido ao acionar um botão. `waiting` indica que a resposta foi enviada e aguarda confirmação de outra pessoa. Os botões ficam ocultos e `waiting-text` aparece abaixo do ícone de relógio. O aplicativo define `waiting` e decide quando passar para `accepted`, `declined` ou `expired`. Esses três estados mostram apenas o resultado. Se o usuário recusar a solicitação aqui, o componente é ocultado (`hidden`). O foco, com indicador visível, volta ao controle que abriu a pergunta, a um elemento próximo que possa receber foco ou ao próximo elemento da página. O estado `declined` definido pelo aplicativo sem uma resposta aqui permanece visível. |
 | `expires-at` | string | vazio | — | Prazo no formato ISO 8601. Até o vencimento, a linha de status usa sf-time para indicar até quando é possível responder, por exemplo, “Confirme até as 23h30” ou “Confirme até amanhã às 10h”. Uma dica de ferramenta informa a hora exata e o fuso horário. Ao vencer o prazo, um cartão aberto passa para o estado expirado e emite `sf-confirm-change-expired` uma única vez. |
 | `change-id` | string | vazio | — | Identificador do aplicativo para a mudança, retornado em cada evento. |
 | `disabled` | booleano | falso | — | Mantém a resposta primária visível, mas bloqueia a ativação enquanto outra submissão está em andamento. Decline, Escape e feche o diálogo permanece disponível. |
 | `status` | string | vazio | vazio, `danger` | Efeito da aceitação (C25, como em sf- confirma). Para a exclusão ou outra ação irreversível, o `danger` mostra um botão de perigo preenchido. Caso contrário, o botão de aceitação usa o estilo `primary` preenchido (C183 (6)). Declinar permanece uma ação de baixa enfase em ambos os casos. |
 | `accept-text` | string | — | — | Rótulo do botão de confirmação. Se estiver vazio, usa “Confirmar” no idioma da página. |
 | `decline-text` | string | — | — | Rótulo do botão de recusa. Se vazio, usa “Recusar” no idioma da página. |
+| `waiting-text` | string | — | — | Texto de status enquanto a alteração aguarda confirmação de outra pessoa no estado `waiting`. Se vazio, mostra “Aguardando confirmação” no idioma da página. |
 | `changes` | lista de objetos | `[]` | — | Valores como JSON para usar no marcador. Uma propriedade definida em um script tem prioridade. |
 
 #### Válido para todos os componentes
@@ -131,10 +132,10 @@ Os eventos são disparados no elemento e se propagam pela árvore do DOM. Seus n
 
 | | |
 |:---|:---|
-| Tag | `<sf-confirm-change>`, contrato `smart.confirm-change` versão `1.10.7` |
-| Distribuição | Framework release `ui-da57c86bfa12` |
+| Tag | `<sf-confirm-change>`, contrato `smart.confirm-change` versão `1.11.0` |
+| Distribuição | Framework release `ui-22467e65a6a9` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, sujeito a mudanças nas próximas versões. Requer um aplicativo conectado por uma porta. |
 | Antes do código carregar | No placeholder. Veja [Layout antes do carregamento do código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Os leitores de tela anunciam o componente como uma região de página. O componente fornece o seu próprio nome. Teclas de navegação: `Tab`, `Enter` e `Space`. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm-change` |
-| Regra de classe | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm-change` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
+| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |

@@ -5,9 +5,9 @@ description: "Crie o painel de propriedades do bloco selecionado com título, a�
 
 # Painel de propriedades do e-mail
 
-:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2}:badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
 
-No painel direito do editor, a pessoa ajusta as propriedades do bloco selecionado. O painel reúne título, ações, caminho de navegação, abas, seções e os campos do editor. A aplicação define o formulário por meio dos dados enviados a `<sf-mail-inspector>`. O componente não conhece a estrutura da mensagem, o armazenamento ou as regras de endereçamento dos campos.
+O painel de propriedades permite configurar o bloco selecionado. Inclui cabeçalho, ações, trilha de navegação, abas, seções e os campos do editor. O aplicativo fornece o valor, o erro, a dica e o texto de exemplo de cada campo no idioma do usuário. Também gerencia os dados do e-mail, o armazenamento, as regras de endereço e a validação. O painel informa as ações do usuário e exibe o formulário atualizado. Coloque-o à direita da área de edição.
 
 **Componente do conjunto `mail`.** O componente é distribuído em [SIMAI Mail](/pt-br/sets/mail/) (`simai/ui-mail`, pacote npm `@simai-studio/mail`), sob a licença [Pro](/pt-br/sets/licence/). Consulte [Mensagens](/pt-br/sets/mail/#versão-do-conjunto) para ver as versões dos componentes.
 

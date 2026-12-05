@@ -5,11 +5,11 @@ description: "Edite o layout e o texto de uma página no mesmo documento com o e
 
 # Editor de páginas
 
-:badge[sf-editor]{variant=outline scheme=on-surface size=1/2}:badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
 
-O componente `<sf-editor>` é o editor de blocos de páginas do SIMAI. Layout e texto fazem parte do mesmo documento. A interação depende do nível selecionado: clique no texto para escrever ou ao lado dele para selecionar o bloco. Use `Esc` para subir um nível e `Enter` para descer.
+O editor de páginas do SIMAI permite editar o texto e o layout dos blocos no mesmo documento. Clique no texto para digitar ou ao lado dele para selecionar o bloco. Pressione `Esc` para subir um nível ou `Enter` para descer.
 
-Este elemento não armazena nada: após cada alteração, ele envia `change` com um novo documento, mas mantém a aplicação. As novas páginas são criadas em `<sf-editor>`: ele ajusta a formatação, o layout, o texto e abre os documentos do editor anterior em um único fluxo de texto, [Editores de conteúdo](/pt-br/pro/editor/editor-content/). `<sf-editor>` fornece um conjunto de [`editor`](/pt-br/sets/editor/). As seções para o catálogo do editor são descritas na página [Blocos personalizados](/pt-br/sets/editor/blocks/).
+Este elemento não armazena nada: após cada alteração, ele envia `change` com um novo documento, mas mantém a aplicação. Use o editor para montar páginas com blocos e editar o texto no mesmo lugar. Ele também abre os documentos do editor anterior em um único fluxo de texto, [Editores de conteúdo](/pt-br/pro/editor/editor-content/). `<sf-editor>` fornece um conjunto de [`editor`](/pt-br/sets/editor/). As seções para o catálogo do editor são descritas na página [Blocos personalizados](/pt-br/sets/editor/blocks/).
 
 ## Exemplo
 
@@ -130,7 +130,7 @@ A notação corresponde ao atributo `data-sf-shortcut` para [Teclado](/pt-br/com
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `editor` no lançamento `editor-bf638d73f3ea`, construído contra o lançamento Framework `ui-da57c86bfa12`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `editor` no lançamento `editor-bf638d73f3ea`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

@@ -5,7 +5,7 @@ description: "Mostre a fração concluída em um anel compacto, em um painel, em
 
 # Anel de progresso
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
 
 O anel indica valores de 0 a 100 no espaço de um controle, por exemplo, em uma barra de ferramentas, em uma barra lateral ou ao redor de um avatar. Para uma tarefa longa no corpo da página, use [Barra de progresso](/pt-br/smart/feedback/progress-bar/). Se você só sabe que a operação continua em andamento, use [Indicador de carregamento](/pt-br/smart/feedback/spinner/).
 
@@ -172,13 +172,13 @@ O componente usa os eventos comuns do elemento base. Consulte [Modelo do compone
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-progress-ring>`, contrato `smart.progress-ring`, versão `1.8.0` |
-| Distribuição | versão `ui-da57c86bfa12` do Framework |
+| Tag | `<sf-progress-ring>`, contrato `smart.progress-ring`, versão `1.8.1` |
+| Distribuição | versão `ui-22467e65a6a9` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | É exibido como uma escala; precisa de rótulo ou `aria-label`. |
-| Origem | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-ring` |
-| Regra das classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-ring` |
+| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-ring` |
+| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-ring` |
 
 ## Veja também
 
