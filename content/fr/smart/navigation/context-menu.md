@@ -5,7 +5,7 @@ description: "Proposez les actions applicables à un objet dans un menu utilisab
 
 # Menu contextuel
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
 
 Un menu contextuel regroupe les actions disponibles sur une page, une ligne de tableau, un fichier ou un profil. Fournissez les entrées sous forme de données et ouvrez le menu près d’un bouton avec `openFor`. Le composant gère alors la navigation au clavier et la fermeture. Pour choisir une valeur de formulaire, utilisez [Liste déroulante](/fr/smart/navigation/dropdown/). Pour un panneau de préférences dédié, utilisez [Réglages](/fr/smart/navigation/settings/).
 
@@ -334,13 +334,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-menu-context>`, contrat `smart.menu-context`, version `1.28.0` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-menu-context>`, contrat `smart.menu-context`, version `1.28.2` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un menu. Donnez-lui un libellé ou `aria-label`. Commandes clavier : `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Espace`, `Esc`, `Tab` et recherche par les premières lettres. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/menu-context` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-menu-context` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
 
 ## Voir aussi
 

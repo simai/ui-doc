@@ -5,7 +5,7 @@ description: "Déclenchez une action avec un bouton qui associe un libellé, une
 
 # Boutons
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
 
 Un bouton enregistre, envoie ou ouvre une fenêtre. Des attributs règlent son style, sa couleur, sa taille, ses icônes et l’indicateur de chargement. Utilisez le composant lorsqu’un modèle ou un script crée le bouton et que son état évolue pendant l’utilisation.
 
@@ -510,14 +510,14 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-button>`, contrat `smart.button`, version `1.18.2` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-button>`, contrat `smart.button`, version `1.18.3` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran annoncent un bouton. Indiquez de préférence un libellé ou `aria-label`. Commandes au clavier : `Tab`, `Enter`, `Espace`, `↓`, `↑`, `Esc`. |
 | [Document de mise en page](/fr/guide/layouts/building/smart-component/#contrat-déclaratif) | nœud `smart.button` ; les propriétés correspondent aux attributs du tableau précédent, sauf `root-class`, `root-style`, `cycle` et `menu` |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
 
 ### Pour les développeurs
 

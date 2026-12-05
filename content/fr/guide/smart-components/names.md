@@ -231,7 +231,7 @@ Le flux expédie également chaque événement sous son nom précédent avec le 
 
 ### Noms antérieurs par composante
 
-Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-da57c86bfa12` et de ses paquets et sont mis à jour avec ces manifestes. La dernière colonne donne la date de coupure pour le nom précédent, là où spécifié. La colonne d'état décrit la compatibilité et les rapports de déprécation. Utilisez la première colonne dans le nouveau balisage.
+Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9` et de ses paquets et sont mis à jour avec ces manifestes. La dernière colonne donne la date de coupure pour le nom précédent, là où spécifié. La colonne d'état décrit la compatibilité et les rapports de déprécation. Utilisez la première colonne dans le nouveau balisage.
 
 #### `<sf-accordion>`
 
@@ -440,6 +440,7 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-da57c86bfa12
 | `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | `status` | `destructive` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
+| Ajout de `state="waiting"` et de l’attribut `waiting-text` | États existants : `open`, `pending`, `accepted`, `declined`, `expired` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-confirm-change>`
 
@@ -447,6 +448,7 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-da57c86bfa12
 |:---|:---|:---|:---|
 | `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| Ajout de `state="waiting"` et de l’attribut `waiting-text` | États existants : `open`, `pending`, `accepted`, `declined`, `expired` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | événement `sf-confirm-change-answer` | `sf-change-confirm-accept` | Appuyé en tant qu'alias | — |
 | événement `sf-confirm-change-answer` | `sf-change-confirm-decline` | Appuyé en tant qu'alias | — |
 | événement `sf-confirm-change-expired` | `sf-change-confirm-expire` | Appuyé en tant qu'alias | — |
@@ -792,6 +794,7 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-da57c86bfa12
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
+| `first-level="rail"` | `appearance="rail"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | événement `sf-menu-navigate` | `sf-menu:navigate` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | événement `sf-menu-toggle` | `sf-menu:toggle` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 

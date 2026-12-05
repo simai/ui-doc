@@ -6,7 +6,7 @@ profile: reference
 
 # Carte
 
-:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
 
 Une carte regroupe du contenu, par exemple un titre, un paragraphe, une liste et une action, sur une surface distincte à bordure fine et aux angles arrondis. Utilisez-la pour faire ressortir un ensemble dans la page : un article du catalogue, une offre tarifaire ou un élément de fil d’actualité. Le composant n’utilise aucun script JavaScript propre.
 

@@ -124,7 +124,7 @@ Un marqueur de place apparaît seulement alors que l'élément n'est pas défini
 
 ### Formes des composants
 
-Cette liste vient de la version `ui-da57c86bfa12` et le paquet manifeste et est mis à jour avec eux. Le champ `presentation.skeleton.shape` déclare la forme. Un composant avec son propre squelette pour le chargement des données déclare `while_loading: template`.
+Cette liste vient de la version `ui-22467e65a6a9` et le paquet manifeste et est mis à jour avec eux. Le champ `presentation.skeleton.shape` déclare la forme. Un composant avec son propre squelette pour le chargement des données déclare `while_loading: template`.
 
 | Forme | Composants |
 |:---|:---|

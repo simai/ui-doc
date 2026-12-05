@@ -5,7 +5,7 @@ description: "Regroupe des étiquettes avec un seul arrêt de tabulation, naviga
 
 # Groupe d’étiquettes
 
-:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.2]{variant=outline scheme=on-surface size=1/2}
 
 Regroupez des [étiquettes](/fr/smart/content/tags/) pour afficher des valeurs sélectionnées que l’on peut retirer, des filtres de liste, les sujets d’un article ou des étiquettes dans une carte ou un tableau. La page fournit les étiquettes. Le groupe gère leur espacement, le débordement « +N », les touches et la sémantique de liste. Pour choisir entre deux et cinq options, utilisez [Sélecteur segmenté](/fr/smart/actions/segmented/).
 
@@ -125,13 +125,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-tag-group>`, contrat `smart.tag-group`, version `1.2.1` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-tag-group>`, contrat `smart.tag-group`, version `1.2.2` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme une liste. Un libellé ou `aria-label` est recommandé. Tab atteint le groupe une seule fois. Les flèches horizontales parcourent les étiquettes et « +N » ; Home et End atteignent les extrémités. Suppr ou Retour arrière retire l’étiquette si elle le permet et place le focus sur une voisine. Entrée ou Espace ouvre « +N », Échap le ferme. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tag-group` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tag-group` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag-group` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag-group` |
 
 ## Voir aussi
 

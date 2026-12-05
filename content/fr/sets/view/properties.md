@@ -5,7 +5,7 @@ description: "Consultez et modifiez les champs d’un enregistrement par rubriqu
 
 # Fiche d’enregistrement
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
 
 Une fiche de propriétés présente un objet : commande, produit, profil ou paramètres du site. Les champs sont regroupés en zones, puis les zones en sections. L’utilisateur consulte la fiche et modifie une zone à la fois. L’application enregistre toute la zone en une opération. Pour une collection d’enregistrements, utilisez [vue de données](/fr/sets/view/table/).
 
@@ -296,7 +296,7 @@ Le composant utilise le langage de page pour les boutons, les conseils et les é
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-576ff3348e33`, pour la version `ui-da57c86bfa12` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-b3726e054f88`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 
@@ -304,7 +304,7 @@ Chaque attribut correspond à une propriété de l’élément écrite en camelC
 |:---|:---|
 | Balise | `<sf-view-properties>` |
 | Objet | Affiche un objet par section, groupe et champ. Chaque champ utilise ses rendus de type . Les données sont fournies par un port d’application dédié. Un groupe est édité et sauvegardé comme une révision sur demande. Les candidats de champ de référence sont paginés. Ce composant affiche un objet et complète la vue des données, qui affiche une collection. |
-| Contrat | `smart.view-properties`, version `1.33.1` |
+| Contrat | `smart.view-properties`, version `1.33.2` |
 | Distribution | paquet `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Cycle de vie](/fr/guide/smart-components/quality/#maturité-des-composants) | expérimental : l’API peut changer d’une version à l’autre |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | `host-required` |
@@ -373,7 +373,7 @@ Chaque attribut correspond à une propriété de l’élément écrite en camelC
 - `save-text` — `string`. Étiquette pour enregistrer le groupe ouvert. Une presse enregistre une révision.
 - `section-icon-text` — `string`. Nom du sélecteur d’icônes de section en mode mise en page.
 - `section-icons` — `string`, vide par défaut. Noms d’icônes autorisées pour une rubrique, séparés par des espaces ou des virgules, par exemple `star flag`. Sans liste explicite, la fiche propose 120 icônes courantes. Une liste personnalisée remplace cette sélection.
-- `sections-as` — `string`. Par défaut: `list`. Valeurs: `list`, `tabs`. Affiche les sections comme liste à gauche des groupes pour de nombreuses sections, ou comme onglets au-dessus des champs pour quelques sections. Depuis 1.22.0 la valeur par défaut dépend du placement: liste dans un panneau latéral (`panel`), onglets sur une page. Un réglage explicite a priorité. Le panneau latéral ajoute la largeur de la colonne de section pour préserver `panel-size` pour les champs. Sa disposition empile verticalement, un panneau de taille `full` conserve la colonne et les téléphones affichent une liste de lignes.
+- `sections-as` — `string`, valeur par défaut `list`. Valeurs : `list`, `tabs`. Affiche les sections dans une liste à gauche des groupes ou dans des onglets au-dessus des champs. La liste convient aux nombreuses sections et les onglets aux sections peu nombreuses. Par défaut, le panneau latéral (`panel`) utilise une liste et la page des onglets. Une valeur explicite est prioritaire. Le panneau latéral avec liste s’élargit d’une colonne pour conserver la largeur des champs définie par `panel-size`. Les éléments s’y empilent verticalement. Le panneau `full` conserve la colonne. Sur téléphone, les sections s’affichent sous forme de liste.
 - `sections-label` — `string`. Nom accessible de la liste de section. Surpasse la valeur par défaut dans la langue de la page.
 - `shared-layer-text` — `string`. Nom du calque visible pour tout le monde. Si un utilisateur ne peut pas le modifier, affichez-le comme désactivé avec la raison de l’application.
 - `show-rare` — `boolean`. Par défaut: `false`. Affiche les sections, les groupes et les champs marqués peu fréquemment par l’application. Cette option d’affichage n’écrit aucune donnée et laisse les valeurs inchangées.
@@ -435,7 +435,7 @@ Les propriétés reprennent les valeurs et les types des attributs correspondant
 
 Les événements sont émis par l’élément et remontent dans le DOM. Les verbes sont définis dans [Noms et mots courants](/fr/guide/smart-components/names/). Les événements communs figurent dans [Modèle de composant → Interface de base](/fr/guide/smart-components/model/#interface-de-base).
 
-- `sf-view-properties-close` — `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. Le panneau demande la fermeture via Close, Esc, le fond ou Annuler, en indiquant combien de valeurs de champ modifiées ou incomplètes seraient perdues. Depuis 1.18.0 la carte invite à l’entrée non enregistrée d’abord. `asked` est `true` si l’utilisateur a déjà choisi Close sans enregistrer, de sorte que l’hôte peut sauter une seconde invite.
+- `sf-view-properties-close` — `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. Demande la fermeture du panneau par le bouton Fermer, la touche Échap, un clic sur l’arrière-plan ou Annuler. L’événement indique combien de valeurs seraient perdues, qu’il s’agisse de changements non enregistrés ou de saisies incomplètes. La fiche demande d’abord confirmation si des modifications sont en cours. `asked` vaut `true` si la personne a déjà choisi Fermer sans enregistrer.
 - `sf-view-properties-open-full` — `detail`: `{ id: any, address: string, record_id: any }`. L’utilisateur a demandé l’objet sur une page complète à l’URL fournie par l’application.
 - `sf-view-properties-saved` — `detail`: `{ id: any, revision?: string }`. Notification après un enregistrement réussi (`group.save` ou `record.save`): `{id, revision}`.
 - `sf-view-properties-failed` — `detail`: `{ reason: string, message?: string }`. Notification après un enregistrement non chargé, `{reason, message}`: le code d’application (enregistrement inconnu pour une référence statique) et son message.
@@ -466,8 +466,8 @@ Les événements sont émis par l’élément et remontent dans le DOM. Les verb
 
 ### Source
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties/rule.js#name=cl-view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties/rule.js#name=cl-view-properties`
 
 ## Voir aussi
 

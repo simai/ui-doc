@@ -200,12 +200,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-progress-run>`, contrat `smart.progress-run`, version `1.6.1` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Région nommée par le composant. Tab parcourt le lien des erreurs, les journaux d’étapes, le bouton de sortie, le journal, les commandes de copie et de téléchargement et les actions. Entrée ou Espace active le bouton ; le journal peut défiler au clavier. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-run` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-run` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
 
 ## Voir aussi
 

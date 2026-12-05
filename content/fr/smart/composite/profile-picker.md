@@ -5,7 +5,7 @@ description: "Sélectionnez, créez, renommez, supprimez ou réinitialisez un pr
 
 # Sélecteur de profil
 
-:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.3]{variant=outline scheme=on-surface size=1/2}
 
 Le sélecteur regroupe les actions disponibles sur les profils, qu’il s’agisse d’une configuration de menu ou d’une vue de fiche. Fermé, il ressemble à un champ et affiche par exemple « Profil : Standard ». Ouvrez-le pour gérer les profils directement dans le panneau. Le menu d’administration et la vue des propriétés de Larena l’utilisent.
 
@@ -139,13 +139,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-profile-picker>`, contrat `smart.profile-picker`, version `1.9.1` |
-| Distribution | Version `ui-da57c86bfa12` de SIMAI Framework. |
+| Balise | `<sf-profile-picker>`, contrat `smart.profile-picker`, version `1.9.3` |
+| Distribution | Version `ui-22467e65a6a9` de SIMAI Framework. |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant fonctionne dans Studio et peut évoluer dans les prochaines versions. Son utilisation dans des produits reste à valider. |
 | Avant le chargement du code | Le serveur ajoute `data-sf-skeleton="block"` pour réserver un bloc. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Annoncé comme un menu. Donnez-lui de préférence un libellé ou `aria-label`. Commandes : `↑`, `↓`, `Home`, `End`, `Enter`, `Espace`, `F2`, `Delete`, `Esc`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/profile-picker` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-profile-picker` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/profile-picker` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-profile-picker` |
 
 ## Voir aussi
 

@@ -7,7 +7,7 @@ description: "Affichez les conversations de la plus récente à la plus ancienne
 
 :badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-threads>` affiche les conversations d’une personne avec des assistants ou d’autres personnes, de la plus récente à la plus ancienne. La liste les regroupe selon la date de dernière modification, indique celle qui est ouverte et permet de les renommer, de les archiver et de charger la suite.
+La liste présente les discussions avec un assistant ou d’autres personnes, des plus récentes aux plus anciennes. Elle les regroupe par date de dernière modification, indique la discussion ouverte et permet de renommer ou d’archiver une discussion directement. Quand la fin de la liste devient visible, elle demande la page suivante. L’application fournit les discussions. Placez cette liste dans la colonne latérale.
 
 **Composant du kit `chat`.** Il est distribué avec [SIMAI Chat](/fr/sets/chat/) (`simai/ui-chat`, npm `@simai-studio/chat`), séparément de SIMAI Framework, sous licence [Pro](/fr/sets/licence/). L’exemple et la référence utilisent la version du kit chargée sur ce site. Le badge indique la version du composant dans ce kit. Les versions de tous les composants figurent dans [Chat](/fr/sets/chat/#version-du-kit).
 
@@ -92,7 +92,7 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-781e310b0302`, pour la version `ui-da57c86bfa12` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-1b76c55e12c8`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 
@@ -165,5 +165,5 @@ Les événements sont émis par l’élément et remontent dans le DOM. Les verb
 
 ### Source
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-threads/rule.js#name=cl-chat-threads`

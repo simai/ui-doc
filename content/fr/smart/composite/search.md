@@ -274,12 +274,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-search>`, contrat `smart.search`, version `1.13.0` |
-| Distribution | Version `ui-da57c86bfa12` de SIMAI Framework. |
+| Distribution | Version `ui-22467e65a6a9` de SIMAI Framework. |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer. |
 | Avant le chargement du code | Aucun emplacement réservé. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Annoncé comme un dialogue nommé. Ctrl/Commande+K ou / hors champ ouvre la recherche. Les flèches choisissent un résultat, Entrée l’ouvre et Échap efface la requête ou ferme le dialogue vide en restituant le focus. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/search` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-search` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
 
 ## Voir aussi
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Menu
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
 
 Un menu mène aux rubriques d’un site, à une zone particulière ou à un espace utilisateur. Il permet de déplier des groupes de rubriques imbriquées. Le même composant convient à une barre latérale verticale, un en-tête horizontal ou une arborescence de documentation. Pour des actions sur l’objet sélectionné, utilisez [menu contextuel](/fr/components/navigation/context-menu/). [composant Smart du menu](/fr/smart/navigation/menu/) construit les menus à partir des données et suit la page courante et l’état des branches. Le script des classes ignore le balisage généré par le composant Smart.
 

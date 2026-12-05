@@ -7,7 +7,7 @@ description: "Saisissez un message et joignez des fichiers. Entrée envoie le me
 
 :badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-composer>` accueille le texte et les pièces jointes d’un message. Le champ grandit jusqu’à huit lignes. Entrée envoie le message et Maj+Entrée insère un saut de ligne. Le champ vérifie les fichiers et les signale à l’hôte. L’hôte les transfère au serveur et transmet leurs états via `files`. Le serveur décide des fichiers acceptés.
+Le champ de saisie permet d’écrire une question et de joindre des fichiers. Il s’étend jusqu’à huit lignes. Appuyez sur Entrée pour envoyer le message et sur Maj+Entrée pour insérer un saut de ligne. Le composant vérifie les fichiers et communique la sélection. L’application les téléverse et décide lesquels accepter. Utilisez ce champ pour composer une interface de discussion. La fenêtre de discussion l’inclut déjà.
 
 **Composant du kit `chat`.** Il est distribué avec [SIMAI Chat](/fr/sets/chat/) (`simai/ui-chat`, npm `@simai-studio/chat`), séparément de SIMAI Framework, sous licence [Pro](/fr/sets/licence/). L’exemple et la référence utilisent la version du kit chargée sur ce site. Le badge indique la version du composant dans ce kit. Les versions de tous les composants figurent dans [Chat](/fr/sets/chat/#version-du-kit).
 
@@ -95,7 +95,7 @@ Variables disponibles : `--sf-chat-composer-background-color`, `--sf-chat-compos
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-781e310b0302`, pour la version `ui-da57c86bfa12` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-1b76c55e12c8`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 
@@ -157,8 +157,8 @@ Les événements sont émis par l’élément et remontent dans le DOM. Les verb
 
 ### Source
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
 
 ## Voir aussi
 

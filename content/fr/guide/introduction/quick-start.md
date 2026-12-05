@@ -11,7 +11,7 @@ Il vous faut un navigateur, un éditeur de texte et un serveur HTTP local. Votre
 
 Cette page minimale utilise les styles de Core, les tokens, les utilitaires et un composant à base de classes.
 
-Créez un dossier vide et enregistrez-y le fichier suivant sous le nom `index.html`. Le CDN distribue le paquet npm `@simai-studio/ui`. Les trois URL fixent la version `5.20261128.1600`, qui correspond à la version du framework `ui-da57c86bfa12`. Pour en utiliser une autre, modifiez les trois URL. Voir [Fixer une version](/fr/guide/connection/versions/).
+Créez un dossier vide et enregistrez-y le fichier suivant sous le nom `index.html`. Le CDN distribue le paquet npm `@simai-studio/ui`. Les trois URL fixent la version `5.20261203.445`, qui correspond à la version du framework `ui-22467e65a6a9`. Pour en utiliser une autre, modifiez les trois URL. Voir [Fixer une version](/fr/guide/connection/versions/).
 
 ```html
 <!doctype html>
@@ -21,7 +21,7 @@ Créez un dossier vide et enregistrez-y le fichier suivant sous le nom `index.ht
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ma première page avec SIMAI Framework</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +37,8 @@ Créez un dossier vide et enregistrez-y le fichier suivant sous le nom `index.ht
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

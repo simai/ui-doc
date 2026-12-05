@@ -5,7 +5,7 @@ description: "Affichez la part accomplie d’une opération sur une barre contin
 
 # Barre de progression
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.8]{variant=outline scheme=on-surface size=1/2}
 
 La barre suit une opération dont on connaît la part accomplie, comme un transfert, un import ou une vérification. Si cette part est inconnue, utilisez [Indicateur de chargement](/fr/smart/feedback/spinner/) ; pour afficher des paliers, utilisez [Échelle de progression](/fr/smart/feedback/progress-scale/).
 
@@ -161,13 +161,13 @@ Le composant ne définit pas d’événements spécifiques. Pour les événement
 
 | | |
 |:---|:---|
-| Balise | `<sf-progress-bar>`, contrat `smart.progress-bar`, version `1.5.7` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-progress-bar>`, contrat `smart.progress-bar`, version `1.5.8` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme une barre de progression. Donnez-lui un libellé ou un `aria-label`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-bar` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-bar` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-bar` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-bar` |
 
 ## Voir aussi
 

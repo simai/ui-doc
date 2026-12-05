@@ -43,8 +43,8 @@ Le catalogue présente la dernière version de chaque kit. Il est généré à p
 
 Le menu d’administration `sf-admin-menu` affiche les rubriques fournies par le port de navigation, la recherche, le menu de l’objet, le mode édition et les réglages. Le kit comprend aussi la structure de page `sf-admin-shell`, la liste des notifications `sf-admin-notifications` et l’indicateur de tâches en arrière-plan `sf-admin-activity`.
 
-- Version : **1.2.3**, version `admin-dfdf718c8ae4` du 27 novembre 2026, compilée avec SIMAI Framework `ui-4f5678e8c0ed` (noyau `>=1.67.0`)
-- Composants : `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1 (en préversion), `sf-admin-notifications` 1.0.0 (en préversion), `sf-admin-activity` 1.0.0 (en préversion)
+- Version : **1.3.0**, version `admin-5e9efe2d552a` du 30 novembre 2026, compilée avec SIMAI Framework `ui-23a7f858ed53` (noyau `>=1.67.0`).
+- Composants : `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0 (en préversion), `sf-admin-notifications` 1.0.0 (en préversion), `sf-admin-activity` 1.0.0 (en préversion)
 - Paquet npm : `@simai-studio/admin`, déclaration sur la page : `data-sf-sets="admin"`
 - Licence : Pro, gratuite pour les petites entreprises et les usages non commerciaux. Dans les autres cas, une licence commerciale SIMAI est requise.
 - [Documentation du kit](/fr/sets/admin/) · [Site du kit : admin.simai.io](https://admin.simai.io/)
@@ -67,8 +67,8 @@ Le kit propose des courbes, diagrammes en barres et en secteurs, cartes de chale
 
 La fenêtre `sf-chat-window` réunit les conversations, les messages, le champ de saisie et les participants. Le kit fournit aussi le message `sf-chat-message`, l’éditeur de message `sf-chat-composer`, le sélecteur d’interlocuteur `sf-chat-interlocutor` et la liste des conversations `sf-chat-threads`.
 
-- Version : **1.1.2**, version `chat-781e310b0302` du 27 novembre 2026, compilée avec SIMAI Framework `ui-4f5678e8c0ed` (noyau `>=1.58.0`)
-- Composants : `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- Version : **1.2.0**, version `chat-1b76c55e12c8` du 1er décembre 2026, compilée avec SIMAI Framework `ui-4f5678e8c0ed` (noyau `>=1.58.0`).
+- Composants : `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - Paquet npm : `@simai-studio/chat`, déclaration sur la page : `data-sf-sets="chat"`
 - Licence : Pro, gratuite pour les petites entreprises et les usages non commerciaux. Dans les autres cas, une licence commerciale SIMAI est requise.
 - Dépendance : `view` `>=1.3.0 <2.0.0`
@@ -116,8 +116,8 @@ L’éditeur réunit la liste des messages `sf-mail-letters`, la bibliothèque d
 
 La vue `sf-view` accède aux enregistrements par le port de données. Le tableau `sf-view-table` prend en charge la recherche, les filtres, le tri, la pagination, les colonnes et les actions par ligne. Le kit fournit aussi la fiche `sf-view-properties`, le flux `sf-view-flow`, le tableau de suivi `sf-view-board`, les cartes `sf-view-cards` et le calendrier `sf-view-calendar`.
 
-- Version : **1.20.1**, version `view-576ff3348e33` du 28 novembre 2026, compilée avec SIMAI Framework `ui-4f5678e8c0ed` (noyau `>=1.69.0`)
-- Composants : `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2 (en préversion), `sf-view-board` 1.5.2 (en préversion), `sf-view-cards` 1.5.4 (en préversion), `sf-view-calendar` 1.3.3 (en préversion)
+- Version : **1.21.0**, version `view-b3726e054f88` du 30 novembre 2026, compilée avec SIMAI Framework `ui-23a7f858ed53` (noyau `>=1.69.0`).
+- Composants : `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2 (en préversion), `sf-view-board` 1.5.2 (en préversion), `sf-view-cards` 1.5.4 (en préversion), `sf-view-calendar` 1.3.3 (en préversion)
 - Paquet npm : `@simai-studio/view`, déclaration sur la page : `data-sf-sets="view"`
 - Licence : Pro, gratuite pour les petites entreprises et les usages non commerciaux. Dans les autres cas, une licence commerciale SIMAI est requise.
 - [Documentation du kit](/fr/sets/view/)

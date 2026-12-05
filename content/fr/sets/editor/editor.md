@@ -7,9 +7,9 @@ description: "Modifiez la mise en page et le texte des blocs dans le même docum
 
 :badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-editor>` réunit les blocs, la mise en page et le texte dans un seul document. Cliquez sur le texte pour écrire ou à côté pour sélectionner le bloc. `Esc` remonte d’un niveau et `Enter` descend d’un niveau. Il n’est pas nécessaire de changer de mode d’édition.
+L’éditeur de pages SIMAI réunit les blocs, la mise en page et le texte dans un seul document. Cliquez sur le texte pour écrire ou à côté pour sélectionner le bloc. Appuyez sur `Esc` pour remonter d’un niveau ou sur `Enter` pour descendre.
 
-Cet élément ne stocke aucune donnée : après chaque modification, il envoie `change` avec un nouveau document, tout en conservant l’hôte. Les nouvelles pages sont créées via `<sf-editor>` : il ajuste la mise en page, le texte et ouvre les documents de l’ancien éditeur en une seule opération de texte, [Rédacteur du contenu](/fr/pro/editor/editor-content/). `<sf-editor>` fournit un ensemble de [`editor`](/fr/sets/editor/). Il décrit la page [Blocs personnalisés](/fr/sets/editor/blocks/) pour la liste des éléments du rédacteur.
+L’élément émet `change` avec le document mis à jour après chaque modification. L’application se charge de l’enregistrement. Utilisez l’éditeur pour composer une page avec des blocs et modifier le texte au même endroit. Il ouvre aussi les documents de l’ancien [éditeur de contenu](/fr/pro/editor/editor-content/). Le composant est distribué dans le [jeu `editor`](/fr/sets/editor/). Pour enrichir son catalogue, consultez [Blocs personnalisés](/fr/sets/editor/blocks/).
 
 ## Exemple
 
@@ -130,7 +130,7 @@ La notation correspond à l’attribut `data-sf-shortcut` pour [Claviers](/fr/co
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `editor`, version `editor-bf638d73f3ea`, pour la version `ui-da57c86bfa12` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `editor`, version `editor-bf638d73f3ea`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

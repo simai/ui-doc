@@ -5,9 +5,11 @@ description: "Présentez une collection du serveur dans un tableau avec recherch
 
 # Tableau
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.41.1]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.40.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
 
-Cette vue présente les produits, commandes ou utilisateurs d’une application dans un tableau. La recherche et les filtres apparaissent au-dessus ; la sélection et les actions figurent dans les lignes, et la pagination en dessous. Chaque utilisateur peut personnaliser les colonnes. Ce format convient aux longues listes administratives où l’on compare plusieurs enregistrements. L’application fournit les données, contrôle les droits et exécute les actions. `<sf-view-table>` affiche les données reçues et signale les intentions de l’utilisateur. `<sf-view>` entoure le tableau et le relie au port de l’hôte. Les deux composants appartiennent au kit `view`.
+Utilisez cette vue dans une interface d’administration pour comparer de nombreux enregistrements dans un tableau. En haut figurent la recherche et les filtres. Les lignes proposent la sélection et des actions. Les commandes de pagination sont placées en bas. Les utilisateurs peuvent personnaliser les colonnes. L’application gère les données, les autorisations et les actions. Le tableau affiche les données reçues et communique les demandes des utilisateurs.
+
+`<sf-view-table>` affiche le tableau. `<sf-view>` l’enveloppe et le relie à l’application par un port hôte. Les deux composants appartiennent au jeu `view`.
 
 **Composant du kit `view`.** Il est distribué avec [SIMAI View](/fr/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) sous licence [Pro](/fr/sets/licence/), séparément de SIMAI Framework. Les versions de chaque composant figurent dans [Vues de données](/fr/sets/view/#version-du-kit).
 
@@ -382,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## Référence de l’API
 
-Cette référence provient des manifestes de composants dans le paquet `view`, release `view-576ff3348e33`, construit sur la publication Framework `ui-da57c86bfa12`. Il met à jour avec la publication. Pour corriger une description, mettre à jour le manifeste.
+Cette référence provient des manifestes de composants dans le paquet `view`, release `view-b3726e054f88`, construit sur la publication Framework `ui-22467e65a6a9`. Il met à jour avec la publication. Pour corriger une description, mettre à jour le manifeste.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 
@@ -392,7 +394,7 @@ Chaque attribut correspond à une propriété de l’élément écrite en camelC
 |:---|:---|
 | Balise | `<sf-view>` |
 | Objet | Vue des données gérées par l’élément avec une barre d’outils, une zone de contenu et une pagination autour d’un port de données dédié. |
-| Contrat | `smart.view`, version `1.41.1` |
+| Contrat | `smart.view`, version `1.42.0` |
 | Distribution | paquet `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Cycle de vie](/fr/guide/smart-components/quality/#maturité-des-composants) | expérimental : l’API peut changer d’une version à l’autre |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | `host-required` |
@@ -518,8 +520,8 @@ Les événements sont émis par l’élément et remontent dans le DOM. Les verb
 
 #### Source
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view/rule.js#name=cl-view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view/rule.js#name=cl-view`
 
 ### `<sf-view-table>`
 
@@ -527,7 +529,7 @@ Les événements sont émis par l’élément et remontent dans le DOM. Les verb
 |:---|:---|
 | Balise | `<sf-view-table>` |
 | Objet | Vue complète de la collection avec serveur avec recherche, filtres, paramètres de table, actions en rangée et en vrac, et pagination. |
-| Contrat | `smart.view-table`, version `1.40.1` |
+| Contrat | `smart.view-table`, version `1.41.0` |
 | Distribution | paquet `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Cycle de vie](/fr/guide/smart-components/quality/#maturité-des-composants) | expérimental : l’API peut changer d’une version à l’autre |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | `host-required` |
@@ -571,7 +573,7 @@ Les événements sont émis par l’élément et remontent dans le DOM. Les verb
 - `column-search-empty-text` — `string`. Message affiché à la place de la liste des paramètres de la colonne lorsqu’aucun champ ne correspond.
 - `vertical-scroll` — `string`. Par défaut: `self`. Valeurs: `self`, `page`. Choisissez si la table ou la page défile verticalement. Accepte l’une des deux chaînes.
 - `filter-apply-text` — `string`. Libellé du bouton d’application du filtre. En présence d’un brouillon, il inclut le nombre de conditions qui changeraient. Le conteneur gère désormais ce réglage via `sf-view`, `sf-pagination` et `sf-bulk-actions`. L’ancien réglage fonctionne jusqu’au 2027-01-01 ; une table autonome signale son utilisation une fois dans `SF.deprecations`.
-- `layout` — `string`. Par défaut: `auto`. Valeurs: `auto`, `table`, `list`. Affiche une table, une liste compacte ou `auto` (par défaut depuis 1.19.0), qui passe de table à liste ci-dessous `list-below` px de largeur du conteneur. `table` utilise toujours une table avec défilement horizontal et une première colonne fixe dans des conteneurs étroits. Avec `layout-switch`, le choix de l’utilisateur a priorité.
+- `layout` — `string`. Par défaut: `auto`. Valeurs: `auto`, `table`, `list`. Affiche une table, une liste compacte ou `auto` (valeur par défaut), qui passe de table à liste ci-dessous `list-below` px de largeur du conteneur. `table` utilise toujours une table avec défilement horizontal et une première colonne fixe dans des conteneurs étroits. Avec `layout-switch`, le choix de l’utilisateur a priorité.
 - `layout-switch` — `boolean`, par défaut `false`. Sélecteur liste/table (`sf-segmented` à deux icônes) avant « Créer » dans la barre d’outils. Le choix persiste dans les réglages de la table (`preferences-key`, `table-settings-key` ou `remember-widths`, sinon pour la page) et dans ceux de la vue enregistrée. Dans ce cas, `layout="table"` s’interprète comme `auto`. En dessous de `list-below`, seule la liste reste visible. Le conteneur gère désormais ce réglage via `sf-view`, `sf-pagination` et `sf-bulk-actions`. L’ancien réglage fonctionne jusqu’au 2027-01-01 ; une table autonome signale son utilisation une fois dans `SF.deprecations`.
 - `list-below` — `number`. Par défaut: `600`. Largeur du conteneur en pixels au-dessous desquels le mode automatique utilise une liste compacte.
 - `list-fields` — `number`. Par défaut: `3`. Nombre de champs sous le titre dans un enregistrement de liste compact, sélectionné par priorité de colonne.
@@ -704,8 +706,8 @@ La clé `sf-table/<preferences-key>` partagée par des éléments de ce type est
 
 #### Source
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table/rule.js#name=cl-view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table/rule.js#name=cl-view-table`
 
 ## Voir aussi
 

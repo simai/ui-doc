@@ -169,12 +169,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-alert-bar>`, contrat `smart.alert-bar`, version `1.8.0` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Région nommée par le composant. Tab parcourt le lien d’action, la confirmation de lecture, l’horodatage et son infobulle, « N autres », puis la fermeture ou la réduction. Dans la liste déployée, Tab parcourt les actions, confirmations et fermetures ; les horodatages y sont du texte ordinaire. `Enter` et `Espace` activent un bouton. `Enter` suit le lien. Échap ferme la liste et replace le focus sur « N autres ». |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/alert-bar` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-alert-bar` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert-bar` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert-bar` |
 
 ## Voir aussi
 

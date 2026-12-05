@@ -176,12 +176,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-header-page>`, contrat `smart.header-page`, version `1.12.0` |
-| Distribution | Version `ui-da57c86bfa12` de SIMAI Framework. |
+| Distribution | Version `ui-22467e65a6a9` de SIMAI Framework. |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant a été documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider. |
 | Avant le chargement du code | Un bloc réserve la place de l’en-tête. Le serveur ajoute `data-sf-skeleton="block"`. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Pas de rôle dédié pour les lecteurs d’écran. Le composant fournit son nom. `Tab` atteint l’étoile et les actions ; `Enter` ou Espace bascule l’étoile. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/header-page` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-header-page` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
 
 ## Voir aussi
 

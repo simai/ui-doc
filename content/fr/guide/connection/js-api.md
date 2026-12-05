@@ -13,7 +13,7 @@ Les ensembles de composants (pro, view, chat, mail, editor, effects et chart) ex
 
 ## API par couche
 
-Cet index suit `core/contracts/public-js-api.json` pour la version `ui-da57c86bfa12` et est mis à jour avec elle.
+Cet index suit `core/contracts/public-js-api.json` pour la version `ui-22467e65a6a9` et est mis à jour avec elle.
 
 ### Core
 

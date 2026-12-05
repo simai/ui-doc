@@ -5,7 +5,7 @@ description: "Choisissez une date, une date et une heure, une heure ou une péri
 
 # Calendrier
 
-:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
 
 Le calendrier permet de passer d’un mois ou d’une année à l’autre pour choisir une date ou une période. Il permet aussi de choisir une heure, avec ou sans date. Utilisez-le lorsqu’il est plus facile de repérer une date dans un calendrier que de la saisir. Si la saisie au clavier est l’usage principal, un [champ de saisie](/fr/smart/forms/inputs/) suffit.
 
@@ -348,13 +348,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-input-date>`, contrat `smart.input-date`, version `1.18.1` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-input-date>`, contrat `smart.input-date`, version `1.18.2` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Déjà utilisé dans des produits, il peut encore évoluer dans les prochaines versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme une boîte de dialogue. Fournissez un libellé ou `aria-label`. Touches prises en charge : `Tab`, `Shift+Tab`, `Enter`, `Espace`, `Esc`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `PageUp` et `PageDown`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-date` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-date` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-date` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-date` |
 
 ## Voir aussi
 

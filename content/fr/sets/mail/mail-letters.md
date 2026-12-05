@@ -7,7 +7,7 @@ description: "Recherchez et triez les courriels de l’éditeur. Chaque ligne pe
 
 :badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
 
-La liste présente les courriels de l’utilisateur dans l’éditeur. Elle offre une recherche par nom, un sélecteur de tri et une commande d’ouverture. Le menu « ⋯ » permet de dupliquer, renommer ou supprimer le courriel. `<sf-mail-letters>` signale l’action choisie. L’application fournit les courriels, les conserve et applique les modifications.
+La liste affiche les e-mails de la personne. Elle permet de chercher par titre, de changer l’ordre et d’ouvrir un e-mail depuis sa ligne. Le menu ⋯ propose de copier, renommer et supprimer. La liste communique le choix. L’application fournit, conserve et modifie les e-mails. Utilisez la liste sur la page d’accueil de l’éditeur d’e-mails.
 
 **Composant du kit `mail`.** Il est distribué avec [SIMAI Mail](/fr/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) sous licence [Pro](/fr/sets/licence/), séparément de SIMAI Framework. Les versions de chaque composant figurent dans [Courriel](/fr/sets/mail/#version-du-kit).
 

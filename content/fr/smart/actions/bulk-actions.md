@@ -5,7 +5,7 @@ description: "Barre d’actions pour une sélection : compteur, actions groupé
 
 # Actions groupées
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
 
 La barre apparaît dès qu’un élément de la liste est sélectionné. Elle indique le nombre d’éléments sélectionnés, affiche jusqu’à trois actions sous forme de boutons, regroupe les autres dans « ⋯ » et propose une croix pour effacer la sélection. Elle convient aux tableaux, aux cartes, aux albums, aux arbres et aux listes simples. La liste conserve la sélection et exécute les actions. La barre présente la sélection, demande confirmation avant les opérations à risque et annonce le résultat.
 
@@ -143,9 +143,9 @@ Variables publiques : `--sf-bulk-actions-background`, `--sf-bulk-actions-border
 | `count` | nombre entier | `0` | à partir de 0 | Nombre d’éléments sélectionnés. La valeur 0 masque la barre. Sa région d’annonce reste présente pour signaler que la sélection a été effacée. L’application conserve la sélection et met cette valeur à jour à chaque changement. |
 | `page-count` | nombre entier | `0` | à partir de 0 | Nombre de lignes affichées sur la page. Lorsque `count` atteint ce nombre et que `total` est supérieur, la barre propose de sélectionner les N résultats. La valeur 0 signifie que le nombre est inconnu et masque la proposition. |
 | `total` | nombre | — | à partir de 0 | Nombre total de résultats du filtre. Une valeur absente ou égale à 0 signifie « inconnu », notamment en cas de pagination par curseur. La sélection de tous les résultats n’est alors pas proposée. |
-| `all-selected` | oui/non | non | — | Indique que tous les résultats du filtre sont sélectionnés. Le compteur annonce, par exemple, les 240 éléments, et « Cette page uniquement (12) » remplace la commande de sélection globale. L’action transmet `scope` avec la valeur `all`. La barre active ce mode quand l’utilisateur sélectionne tous les résultats. Elle le désactive quand il revient à cette page, efface la sélection ou lorsque `count` diffère de `page-count`. |
+| `all-selected` | oui/non | non | — | Tous les éléments qui correspondent au filtre sont sélectionnés. Le compteur affiche « Les 240 éléments sont sélectionnés », l’option devient « Cette page uniquement (12) » et l’action utilise `scope: all`. En mode `row`, « Annuler la sélection » désélectionne tous les éléments. La barre active l’état avec « Sélectionner les N éléments » et le désactive avec « Cette page uniquement », quand la sélection est annulée ou quand `count` cesse de correspondre à `page-count`. |
 | `count-text` | chaîne de caractères | vide | — | Texte personnalisé du compteur, par exemple « 3 éléments sélectionnés · 48 avec leurs descendants » dans un arbre. La valeur vide utilise le texte de la barre. |
-| `place` | chaîne de caractères | `dock` | `dock`, `top`, `float`, `inline` | Position de la barre. `dock` : sous la liste, sur toute sa largeur, fixée en bas pendant le défilement. `top` : à la place de la barre d’outils du conteneur principal. `float` : au centre du bord inférieur de la fenêtre. `inline` : sur une ligne dans le flux normal. L’application place l’élément après la liste pour `dock` et `inline`, avant elle pour `top`. |
+| `place` | chaîne de caractères | `dock` | `dock`, `top`, `float`, `inline`, `row` | `dock` occupe toute la largeur sous la liste et reste fixée en bas pendant le défilement. `top` remplace la barre d’outils dans le conteneur principal. `float` centre la barre au bas de la fenêtre. `inline` l’insère sur une ligne dans le flux normal. `row` occupe une ligne distincte sous la ligne des vues, de même hauteur et avec son propre fond. Le bouton de fermeture figure en premier, les actions suivent le compteur et l’option de sélection reste visible. Pendant le défilement, la barre reste fixée sous l’en-tête de l’application et le résultat apparaît dans une notification. Placez l’élément après la liste pour `dock` et `inline`, avant pour `top` et sous la ligne des vues de l’en-tête de liste ou juste avant la liste pour `row`. |
 | `size` | chaîne de caractères | `1` | `1/2`, `1`, `2` | Taille des boutons et du compteur. La hauteur de la barre comprend le contrôle de cette taille et `space-1/4` en haut et en bas, soit 42 px pour `1/2` et 50 px pour `1`. Sans valeur explicite, elle reprend la taille de l’ancêtre dimensionné le plus proche (la liste qui héberge la barre), ou `1` à défaut. |
 | `label` | chaîne de caractères | — | — | Nom de la région. À défaut : « Actions sur les éléments sélectionnés ». |
 | `actions` | liste | `[]` | — | Actions disponibles pour la sélection. Selon l’espace disponible, jusqu’à trois boutons affichent un libellé et une bordure. Sur téléphone, un seul bouton à icône reste visible. Les autres actions se trouvent dans « ⋯ », le menu partagé de la page (`SF.menu.open`). L’action à risque vient toujours à la fin du menu. |
@@ -184,13 +184,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-bulk-actions>`, contrat `smart.bulk-actions`, version `1.3.2` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-bulk-actions>`, contrat `smart.bulk-actions`, version `1.4.1` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran annoncent une région de la page. Fournissez un libellé ou `aria-label`. Tab atteint le composant, chacune de ses actions, le menu « ⋯ » et la croix. Entrée et Espace activent le bouton. Échap efface la sélection depuis la barre ou la liste, sauf si un menu, une fenêtre ou un champ de saisie retient le focus. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/bulk-actions` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-bulk-actions` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## Voir aussi
 

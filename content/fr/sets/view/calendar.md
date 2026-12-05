@@ -7,7 +7,7 @@ description: "Placez les enregistrements sur leur date dans sf-view-calendar. Af
 
 :badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-calendar>` affiche les enregistrements à leur date, par mois, semaine ou jour, ou sous forme de liste. Vous pouvez déplacer une entrée ou ajuster sa durée à la souris, au toucher ou au clavier. Le calendrier affiche immédiatement sa nouvelle position. L’application enregistre le changement ou le refuse en indiquant pourquoi.
+Le calendrier place les enregistrements à leur date. Il propose une grille mensuelle de six semaines, une vue hebdomadaire ou quotidienne par heure et une liste par jour. Déplacez un enregistrement ou ajustez sa durée par le bord à la souris, au toucher ou au clavier. Le calendrier affiche aussitôt la modification. L’application l’enregistre ou explique son refus. Utilisez cette vue lorsque la date détermine l’organisation des enregistrements.
 
 **Preview component dans le jeu `view`.** Inclus dans le jeu [SIMAI View](/fr/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) sous le [Pro](/fr/sets/licence/). Voir [Vues de données](/fr/sets/view/#version-du-kit) pour la version du jeu.
 
@@ -64,7 +64,7 @@ La grille a un arrêt d’onglet. Utilisez les touches fléchées pour déplacer
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-576ff3348e33`, pour la version `ui-da57c86bfa12` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-b3726e054f88`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 
@@ -135,5 +135,5 @@ Les événements sont émis par l’élément et remontent dans le DOM. Les verb
 
 ### Source
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`

@@ -7,7 +7,7 @@ description: "Affichez le courriel tel qu’il sera reçu, changez la largeur de
 
 :badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
 
-La zone de composition affiche le courriel tel que le verra le destinataire, dans un cadre où les scripts sont désactivés. Un sélecteur règle la largeur et deux avertissements signalent un aperçu périmé ou un message trop volumineux. Au-dessus, `sf-editor-overlay` affiche les contours des blocs, les actions et une arborescence utilisable au clavier. L’application fournit le HTML rendu et ses métadonnées. `<sf-mail-canvas>` affiche le résultat et signale les actions de l’utilisateur sans dépendre du modèle du courriel ni de son moteur de rendu.
+La zone de travail montre l’e-mail tel que les destinataires le verront. Elle propose un aperçu dans un cadre sans exécution de scripts, un sélecteur de largeur et des avertissements si l’aperçu est obsolète ou si l’e-mail est trop volumineux. Des contours de blocs, une barre d’actions et une arborescence utilisable au clavier se superposent à l’aperçu. L’application fournit le HTML rendu et les données associées. La zone de travail transmet les actions de la personne. Placez-la au centre de l’éditeur d’e-mails.
 
 **Composant du kit `mail`.** Il est distribué avec [SIMAI Mail](/fr/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) sous licence [Pro](/fr/sets/licence/), séparément de SIMAI Framework. Les versions de chaque composant figurent dans [Courriel](/fr/sets/mail/#version-du-kit).
 

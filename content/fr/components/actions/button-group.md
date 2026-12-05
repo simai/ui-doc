@@ -6,7 +6,7 @@ profile: reference
 
 # Groupe de boutons
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
 
 Un groupe de boutons réunit dans un contrôle compact plusieurs actions portant sur le même objet. Les bordures voisines se confondent et les angles extérieurs gardent l’arrondi des boutons. Pour sélectionner une valeur parmi plusieurs, utilisez [Composant Smart de commande segmentée](/fr/smart/actions/segmented/) : il peut présenter des boutons ou une piste en creux avec un indicateur de sélection.
 
@@ -113,7 +113,7 @@ Ces variables publiques permettent de personnaliser le composant. Leurs noms son
 |:---|:---|:---|
 | `--sf-button-group-background-color` | Fond de la piste segmentée au repos. | `var(--sf-surface-container)`, varie selon le style |
 | `--sf-button-group-padding` | Remplissage autour de la piste segmentée et espacement entre les segments. Garde l'indicateur de sélection des coins concentriques. | `var(--sf-a4)`, varie selon le style et la taille |
-| `--sf-button-group-radius` | Le rayon du segment et l'indicateur de taille des boutons sous la sélection. La piste ajoute son espacement intérieur à ce rayon pour garder les coins concentriques. Un attribut `radius` explicite a priorité. | `var(--sf-button-radius, var(--sf-radius--ui))`, varie selon le style et la taille |
+| `--sf-button-group-radius` | Rayon des coins de la piste. Par défaut, il utilise le même rayon du système que les boutons voisins. Le segment et l’indicateur de sélection reprennent ce rayon moins l’espacement intérieur, avec un minimum de `a2` pour garder les coins concentriques. Si l’attribut `radius` est défini, il a priorité. | `var(--sf-button-radius, var(--sf-radius--ui))`, varie selon le style et la taille |
 | `--sf-button-group-color` | Couleur du libellé et de l’icône d’un segment non sélectionné. Le survol et les états enfoncé et désactivé conservent leurs propres couleurs. | `var(--sf-on-surface-container-variant)`, varie selon le style |
 | `--sf-button-group-plate-background-color` | Remplir l'indicateur sous le segment sélectionné. L'état désactivé conserve son propre remplissage. | `var(--sf-place--plate, light-dark(var(--sf-surface-raised), var(--sf-surface-container-active)))`, varie selon le style et le schéma |
 | `--sf-button-group-plate-color` | Étiquetez, icône et comptez la couleur sur l'indicateur segmenté. | `var(--sf-place--on-plate, var(--sf-on-surface))`, varie selon le style et le schéma |
@@ -132,12 +132,13 @@ Les autres variables sont internes. Les modificateurs leur attribuent une valeur
 | Variable | Valeur par défaut | Propriété contrôlée |
 |:---|:---|:---|
 | `--sf-button-group--count-gap` | Aucune valeur par défaut. Exemple de modificateur : `.sf-button-group.sf-button-group--segmented` définit `var(--sf-ui-1--text-space-x)`. | `margin-inline-start` |
-| `--sf-button-group--padding` | Aucune valeur par défaut. Exemple de modificateur : `.sf-button-group.sf-button-group--segmented` définit `var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))`. | `--sf-button-group--radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
+| `--sf-button-group--padding` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))` | `--sf-button-group--plate-inner-radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
 | `--sf-button-group--plate-fill` | Aucune valeur par défaut. Exemple de modificateur : `.sf-button-group--segmented.sf-button-group--primary` définit `var(--sf-button-group-plate-background-color, var(--sf-primary))`. | `--sf-button--background-color`, `background-color` |
-| `--sf-button-group--plate-radius` | Aucune valeur par défaut. Exemple de modificateur : `.sf-button-group.sf-button-group--segmented` définit `var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))`. | `--sf-button-group--radius`, `border-radius` |
+| `--sf-button-group--plate-inner-radius` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-button-group.sf-button-group--segmented`: `max(var(--sf-a2), calc(var(--sf-button-group--plate-radius) - var(--sf-button-group--padding)))` | `border-radius` |
+| `--sf-button-group--plate-radius` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))` | `--sf-button-group--radius`, `--sf-button-group--plate-inner-radius` |
 | `--sf-button-group--plate-shadow` | Aucune valeur par défaut. Exemple de modificateur : `.sf-button-group--segmented.sf-button-group--primary` définit `none`. | `--sf-button--box-shadow`, `box-shadow` |
 | `--sf-button-group--plate-variant` | Aucune valeur par défaut. Exemple de modificateur : `.sf-button-group--segmented.sf-button-group--plate-raised` définit `var(--sf-on-surface-raised-variant)`. | `--sf-on-surface-variant` |
-| `--sf-button-group--radius` | Aucune valeur par défaut. Exemple de modificateur : `.sf-button-group.sf-button-group--segmented` définit `calc(var(--sf-button-group--plate-radius) + var(--sf-button-group--padding))`. | `border-radius` |
+| `--sf-button-group--radius` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group--plate-radius)` | `border-radius` |
 | `--sf-button-group--segment-padding-block` | Aucune valeur par défaut. Exemple de modificateur : `.sf-button-group--segmented > .sf-button-group-segment` définit `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-top) - var(--sf-button-group--padding)))`. | `padding-top`, `padding-bottom`, `padding-block`, `padding-left`, `padding-right`, `padding-inline` |
 | `--sf-button-group--segment-padding-inline-end` | Aucune valeur par défaut. Exemple de modificateur : `.sf-button-group--segmented > .sf-button-group-segment` définit `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-end) - var(--sf-button-group--padding)))`. | `padding-inline-end` |
 | `--sf-button-group--segment-padding-inline-start` | Aucune valeur par défaut. Exemple de modificateur : `.sf-button-group--segmented > .sf-button-group-segment` définit `max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-start) - var(--sf-button-group--padding)))`. | `padding-inline-start` |

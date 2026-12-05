@@ -20,7 +20,7 @@ Le composant possède la valeur, un objet JSON simple. Il ne lit que les champs 
 
 ## Champs de valeur
 
-Ces champs proviennent de `persistence.view_preference` dans les manifestes pour la version `ui-da57c86bfa12` et ses paquets. Cette référence est mise à jour avec les manifestes.
+Ces champs proviennent de `persistence.view_preference` dans les manifestes pour la version `ui-22467e65a6a9` et ses paquets. Cette référence est mise à jour avec les manifestes.
 
 ### `<sf-resizer>`
 

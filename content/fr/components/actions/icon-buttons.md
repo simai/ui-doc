@@ -6,7 +6,7 @@ profile: reference
 
 # Boutons à icône
 
-:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.21.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.0]{variant=outline scheme=on-surface size=1/2}
 
 Un bouton à icône exécute une action sans étiquette visible, comme l'édition, la suppression ou l'ouverture des paramètres. Utilisez-la lorsque l'espace est limité et que l'icône est familière. Si l'action est ambiguë, utilisez un [bouton](/fr/components/actions/buttons/) avec une étiquette texte.
 

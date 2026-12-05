@@ -5,7 +5,7 @@ description: "Posez une question là où l’utilisateur travaille : conséquen
 
 # Confirmation
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.5.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
 
 Demandez confirmation sur place avant de supprimer un fichier dans sa ligne, de retirer un participant ou de rétablir l’affichage d’une rubrique. Le composant explique les conséquences, propose deux réponses, signale l’attente et affiche le résultat. Une activation transmet seulement la réponse ; la page exécute l’action.
 
@@ -164,7 +164,7 @@ Tab atteint les réponses. Entrée et Espace activent la réponse choisie. Écha
 | Attribut | Type | Par défaut | Valeurs | Rôle |
 |:---|:---|:---|:---|:---|
 | `question` | chaîne de caractères | vide | — | Question en une phrase sur les conséquences de l’action, par exemple « Supprimer le fichier Rapport.pdf ? ». À défaut, les lecteurs d’écran annoncent « Confirmation ». |
-| `state` | chaîne de caractères | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | `open` affiche les réponses disponibles. `pending` indique qu’une réponse est en cours d’envoi après activation. `accepted`, `declined` et `expired` affichent uniquement le résultat. Si l’utilisateur refuse depuis la carte, celle-ci se replie (`hidden`). Le focus visible revient au déclencheur de la question ou, à défaut, à l’élément focalisable le plus proche, puis à l’élément suivant dans la page. Si l’application définit `declined` sans réponse depuis la carte, le résultat reste affiché. |
+| `state` | chaîne de caractères | `open` | `open`, `pending`, `waiting`, `accepted`, `declined`, `expired` | `open` affiche les réponses disponibles. L’activation d’un bouton déclenche `pending` pendant l’envoi de la réponse. `waiting` indique que la réponse a été envoyée et qu’une autre personne doit la confirmer. Les boutons de réponse sont masqués et `waiting-text` s’affiche sous l’icône d’horloge. L’application définit `waiting`, puis passe à `accepted`, `declined` ou `expired`. Ces trois états affichent uniquement le résultat. Si la personne refuse ici, le composant est masqué (`hidden`). Le focus revient, avec son contour visible, au contrôle qui a posé la question, à un élément voisin pouvant recevoir le focus, ou à l’élément suivant de la page. Un état `declined` défini par l’application sans réponse dans le composant reste visible. |
 | `expires-at` | chaîne de caractères | vide | — | Échéance au format ISO 8601, par exemple `2026-12-01T18:00`. Une fois cette date passée, la question expire et `sf-confirm-expired` est émis. |
 | `confirm-id` | chaîne de caractères | vide | — | Identifiant de la question dans l’application, par exemple celui de la ligne ou de l’enregistrement. Chaque événement le renvoie. |
 | `disabled` | oui/non | non | — | La confirmation reste visible mais désactivée, par exemple pendant un envoi. Le refus, Échap et la fermeture de la fenêtre restent possibles pour permettre de quitter la carte. |
@@ -175,6 +175,7 @@ Tab atteint les réponses. Entrée et Espace activent la réponse choisie. Écha
 | `size` | chaîne de caractères | `1` | `1/3`, `1/2`, `1`, `2`, `3` | Taille des deux boutons de réponse. Par défaut, le pas 1 correspond au champ et au bouton, sauf réglage de la page. Dans une zone compacte (data-sf-density=compact), les deux boutons diminuent d’un pas. |
 | `accept-text` | chaîne de caractères | — | — | Libellé du bouton d’acceptation. À défaut : « Confirmer » dans la langue de la page. |
 | `decline-text` | chaîne de caractères | — | — | Libellé de la réponse négative. À défaut : « Annuler » dans la langue de la page. |
+| `waiting-text` | chaîne de caractères | — | — | Texte d’état lorsque la question attend la confirmation d’une autre personne (état `waiting`). À défaut, « En attente de confirmation » dans la langue de la page. |
 
 #### Attributs communs à tous les composants
 
@@ -229,13 +230,13 @@ Les noms des variables publiques sont stables. Définissez-les sur le composant 
 
 | | |
 |:---|:---|
-| Balise | `<sf-confirm>`, contrat `smart.confirm`, version `1.5.7` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-confirm>`, contrat `smart.confirm`, version `1.6.0` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Prototype susceptible d’évoluer dans les prochaines versions. Son fonctionnement exige une application connectée via le port. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran annoncent un groupe dont le composant fournit le nom. Commandes au clavier : `Tab`, `Enter`, `Espace`, `Esc`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
 
 ## Voir aussi
 

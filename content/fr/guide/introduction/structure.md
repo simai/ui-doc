@@ -78,12 +78,12 @@ Un paquet produit est organisé comme suit :
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "a3c7589a8d328ec67a2e7293aa83067c07e32c4a"
+      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
     }
   }
   ```
 
-  Reprenez exactement la chaîne `schema` ci-dessus. Inscrivez `simai/ui-source` dans `source.repository` et le commit complet des sources de la version dans `source.revision`. Vous le trouverez dans `build_inputs.source.commit` de la [fiche de version](/fr/guide/connection/delivery/#version-et-fiche-de-version). L’exemple utilise la révision de `ui-da57c86bfa12`. Le champ facultatif `package` doit correspondre au nom du paquet compilé. L’outil ignore les autres champs.
+  Reprenez exactement la chaîne `schema` ci-dessus. Inscrivez `simai/ui-source` dans `source.repository` et le commit complet des sources de la version dans `source.revision`. Vous le trouverez dans `build_inputs.source.commit` de la [fiche de version](/fr/guide/connection/delivery/#version-et-fiche-de-version). L’exemple utilise la révision de `ui-22467e65a6a9`. Le champ facultatif `package` doit correspondre au nom du paquet compilé. L’outil ignore les autres champs.
 - **Règle du composant.** Définissez une seule règle `cl-<folder>` dans `src/smart/<folder>/rule.js`. Utilisez des données simples, sans expressions régulières, fonctions ni champ `package` :
 
   ```js
@@ -329,7 +329,7 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 Sans `gh`, téléchargez les mêmes fichiers depuis `https://github.com/simai/ui-pro/releases/download/<release>/<file>`. Vérifiez l’empreinte avant d’extraire l’archive, qui contient le dossier `smart/`. Déclarez son URL sous la forme `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<package-commit>/smart'}`. Si l’empreinte diffère, interrompez l’opération avant l’extraction.
 
-Pour reproduire la compilation avec `sf-build package`, utilisez les mêmes conditions. L’archive doit être identique à l’octet près et produire la même empreinte SHA-256. Fixez les révisions de trois dépôts publics : `simai/ui-builder` (voir le [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) pour l’installation et l’utilisation), `simai/ui-source` à la révision de `components/framework.lock.json` du paquet (`a3c7589a8d328ec67a2e7293aa83067c07e32c4a` pour cette version) et `simai/ui-pro` pour les sources du paquet. L’exemple reproduit `ui-da57c86bfa12`. Remplacez `<ui-builder>`, `<ui-source>` et `<ui>` par les chemins de vos copies de travail. La copie `<ui>` utilise la branche `main` actuelle.
+Pour reproduire la compilation avec `sf-build package`, utilisez les mêmes conditions. L’archive doit être identique à l’octet près et produire la même empreinte SHA-256. Fixez les révisions de trois dépôts publics : `simai/ui-builder` (voir le [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) pour l’installation et l’utilisation), `simai/ui-source` à la révision de `components/framework.lock.json` du paquet (`4b03a636dfc51e23d0976e230eca0d18730b031c` pour cette version) et `simai/ui-pro` pour les sources du paquet. L’exemple reproduit `ui-22467e65a6a9`. Remplacez `<ui-builder>`, `<ui-source>` et `<ui>` par les chemins de vos copies de travail. La copie `<ui>` utilise la branche `main` actuelle.
 
 1. **Compiler.** Utilisez le dossier `components` de `simai/ui-pro`. Le champ `package_source.revision` du reçu identifie le dernier commit ayant modifié ce dossier pour cette compilation. Voir [Version et fiche de version](/fr/guide/connection/delivery/#version-et-fiche-de-version).
 
@@ -345,7 +345,7 @@ Pour reproduire la compilation avec `sf-build package`, utilisez les mêmes cond
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **Vérifier le reçu.** La commande doit renvoyer le code `0` et `status: "PASS"`. Dans `build/pro/package-receipt.json`, vérifiez que `framework.release` vaut `ui-da57c86bfa12`, que `package_source.revision` correspond au commit de l’étape 1 et que `package_reference.status` vaut `agrees`.
+2. **Vérifier le reçu.** La commande doit renvoyer le code `0` et `status: "PASS"`. Dans `build/pro/package-receipt.json`, vérifiez que `framework.release` vaut `ui-22467e65a6a9`, que `package_source.revision` correspond au commit de l’étape 1 et que `package_reference.status` vaut `agrees`.
 3. **Charger le paquet.** Placez `build/pro/smart` sous un chemin public contenant le commit du paquet, par exemple `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`. Déclarez-le avant de charger `core.js` :
 
    ```js

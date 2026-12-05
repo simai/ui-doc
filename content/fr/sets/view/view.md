@@ -5,7 +5,7 @@ description: "Reliez sf-view à un port de données pour rechercher, filtrer, tr
 
 # Vue de données
 
-`<sf-view>` relie la liste à l’application. Lorsqu’un utilisateur recherche, filtre, trie, change de page ou déclenche une action, le composant émet une intention, par exemple `query.change`. L’application gère le stockage et les requêtes réseau et renvoie les enregistrements. Le composant transmet la réponse à la vue (tableau, tableau de suivi, cartes ou calendrier) ainsi qu’à la barre de pagination.
+La vue de données relie une liste d’enregistrements à l’application. Quand une personne lance une recherche, filtre, trie, change de page ou choisit une action, la vue transmet la demande. L’application gère le stockage et les requêtes réseau, puis renvoie les enregistrements. La vue transmet la réponse au tableau, au tableau Kanban, aux cartes ou au calendrier, ainsi qu’aux commandes de pagination. Utilisez-la pour intégrer l’un de ces modes d’affichage.
 
 **Composant du kit `view`.** Il est fourni par [SIMAI View](/fr/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) sous licence [Pro](/fr/sets/licence/), séparément de SIMAI Framework. Cette page présente le tableau. Les autres présentations ont leur propre exemple : [Tableau de suivi](/fr/sets/view/board/), [Cartes](/fr/sets/view/cards/) et [Calendrier](/fr/sets/view/calendar/). Les versions des composants figurent dans [Vues de données](/fr/sets/view/#version-du-kit).
 

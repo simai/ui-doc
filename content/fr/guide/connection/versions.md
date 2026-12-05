@@ -5,14 +5,14 @@ description: "Consignez l’identifiant de version du framework, le reçu de cha
 
 # Versions
 
-Conservez l’identifiant de version du framework, les reçus des paquets produits et leurs URL de chargement avec vos autres dépendances. Vous pouvez utiliser un fichier de verrouillage comme `simai-framework.lock.json` à la racine du dépôt. Le projet en définit le format et le maintient. Sans fichier de verrouillage, identifiez la version depuis la source de `distr/`. Pour un CDN, retrouvez la version npm : le champ `simai` du paquet indique la version du framework et le commit (voir le [paquet npm](/fr/guide/connection/delivery/#paquet-npm)). Pour une copie hébergée par vos soins, utilisez le commit complet d’origine. Consignez le résultat dans le fichier de verrouillage. Le numéro de `VERSION` ne suffit pas à identifier la version. Voici les informations minimales pour la version `ui-da57c86bfa12` et un paquet `pro` compilé pour elle :
+Conservez l’identifiant de version du framework, les reçus des paquets produits et leurs URL de chargement avec vos autres dépendances. Vous pouvez utiliser un fichier de verrouillage comme `simai-framework.lock.json` à la racine du dépôt. Le projet en définit le format et le maintient. Sans fichier de verrouillage, identifiez la version depuis la source de `distr/`. Pour un CDN, retrouvez la version npm : le champ `simai` du paquet indique la version du framework et le commit (voir le [paquet npm](/fr/guide/connection/delivery/#paquet-npm)). Pour une copie hébergée par vos soins, utilisez le commit complet d’origine. Consignez le résultat dans le fichier de verrouillage. Le numéro de `VERSION` ne suffit pas à identifier la version. Voici les informations minimales pour la version `ui-22467e65a6a9` et un paquet `pro` compilé pour elle :
 
 ```json
 {
   "framework": {
-    "release": "ui-da57c86bfa12",
-    "commit": "da57c86bfa12fe4449c50b5a412028220d5beb3b",
-    "npm": "@simai-studio/ui@5.20261128.1600",
+    "release": "ui-22467e65a6a9",
+    "commit": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
+    "npm": "@simai-studio/ui@5.20261203.445",
     "distr_archive_sha256": "<valeur de runtime_sources.core.archive_sha256 dans la fiche de version>",
     "distr_tree": "<valeur de runtime_sources.core.runtime_tree dans la fiche de version>"
   },
@@ -20,7 +20,7 @@ Conservez l’identifiant de version du framework, les reçus des paquets produi
     "pro": {
       "receipt": "<chemin du reçu du paquet>",
       "source_revision": "cfaab360bb397013e3eadec139b60b9d9b9f14e4",
-      "framework": "ui-da57c86bfa12",
+      "framework": "ui-22467e65a6a9",
       "manifest_sha256": "<valeur de output.manifest_sha256 dans le reçu>"
     }
   }

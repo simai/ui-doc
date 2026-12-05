@@ -5,7 +5,7 @@ description: "Affichez une progression sur une échelle de dix segments pour un 
 
 # Échelle de progression
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
 
 L’échelle représente la part accomplie par dix segments, ou un niveau de deux à dix segments avec `steps`. Elle convient quand des paliers sont plus utiles qu’un pourcentage précis : profil à compléter, étapes de préparation, espace occupé. Pour suivre un transfert en continu, utilisez [Barre de progression](/fr/smart/feedback/progress-bar/).
 
@@ -134,13 +134,13 @@ Le composant ne définit pas d’événements spécifiques. Pour les événement
 
 | | |
 |:---|:---|
-| Balise | `<sf-progress-scale>`, contrat `smart.progress-scale`, version `1.5.0` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-progress-scale>`, contrat `smart.progress-scale`, version `1.5.1` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme une barre de progression. Donnez-lui un libellé ou un `aria-label`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-scale` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-scale` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-scale` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-scale` |
 
 ## Voir aussi
 

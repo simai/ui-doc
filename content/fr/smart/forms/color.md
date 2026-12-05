@@ -5,7 +5,7 @@ description: "Permet de choisir une couleur de la palette, du produit ou personn
 
 # Couleur
 
-:badge[sf-input-color]{variant=outline scheme=on-surface size=1/2} :badge[1.20.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-color]{variant=outline scheme=on-surface size=1/2} :badge[1.20.4]{variant=outline scheme=on-surface size=1/2}
 
 Le champ affiche la couleur choisie sous forme d’échantillon et de code. Il ouvre le sélecteur de SIMAI Framework : couleurs nommées de la palette, couleurs du produit, couleurs personnalisées récentes et onglet « Personnalisée ». Utilisez-le pour un libellé, une série de graphique ou l’apparence du site. Dans l’en-tête ou l’écran des réglages d’apparence, il peut aussi générer le thème à partir de la couleur de marque.
 
@@ -259,13 +259,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-input-color>`, contrat `smart.input-color`, version `1.20.1` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-input-color>`, contrat `smart.input-color`, version `1.20.4` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un groupe. Fournissez un libellé ou `aria-label`. Commandes clavier : `Tab`, `Enter`, `Espace` et `Esc`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-color` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-color` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-color` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-color` |
 
 ## Voir aussi
 

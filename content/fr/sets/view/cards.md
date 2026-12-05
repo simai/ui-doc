@@ -7,7 +7,7 @@ description: "Affichez les enregistrements dans une grille sf-view-cards. Chaque
 
 :badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-cards>` affiche une grille dont le nombre de colonnes dépend de la largeur disponible. Chaque carte comporte une couverture (image issue d’un champ de type fichier), un titre et jusqu’à quatre champs. « Afficher plus » demande à l’application le lot suivant et l’ajoute à la fin de la grille.
+La vue par cartes organise les enregistrements dans une grille dont le nombre de colonnes dépend de la largeur disponible. Chaque carte affiche une image de couverture issue d’un champ de fichier, un titre et jusqu’à quatre champs. Le bouton Afficher plus demande un lot d’enregistrements supplémentaire à l’application et l’ajoute à la fin de la grille. Utilisez les cartes pour les éléments reconnaissables à leur image, comme les produits, les photos ou les documents avec couverture.
 
 **Preview component dans le jeu `view`.** Inclus dans le jeu [SIMAI View](/fr/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`) sous le [Pro](/fr/sets/licence/). Voir [Vues de données](/fr/sets/view/#version-du-kit) pour la version du jeu.
 
@@ -71,7 +71,7 @@ Les touches fléchées naviguent sur la grille par rangée. Entrée ouvre un enr
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-576ff3348e33`, pour la version `ui-da57c86bfa12` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-b3726e054f88`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 
@@ -135,5 +135,5 @@ Les événements sont émis par l’élément et remontent dans le DOM. Les verb
 
 ### Source
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards/rule.js#name=cl-view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards/rule.js#name=cl-view-cards`

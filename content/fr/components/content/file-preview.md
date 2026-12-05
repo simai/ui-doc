@@ -6,7 +6,7 @@ profile: reference
 
 # Aperçu de fichier
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
 
 Un aperçu du fichier montre un fichier sélectionné ou joint sur une ligne avec son icône de type ou sa vignette, son nom, sa taille et ses actions. Utilisez-le dans les listes de pièces jointes ou avant une soumission du formulaire. Utilisez [Envoi de fichiers](/fr/components/forms/file-upload/) pour télécharger les progrès et les tentatives.
 
@@ -101,7 +101,7 @@ Si un téléchargement échoue, donnez la ligne `sf-file-preview--error`, expliq
 | Élément | Classes |
 |:---|:---|
 | Bloc | `sf-file-preview` |
-| Éléments | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
+| Éléments | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-list`, `sf-file-preview-list-add`, `sf-file-preview-list-hint`, `sf-file-preview-list-input`, `sf-file-preview-list-message`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
 | Modificateurs | `sf-file-preview--chip`, `sf-file-preview--compact`, `sf-file-preview--error`, `sf-file-preview--surface`, `sf-file-preview--tile` |
 
 Les classes et les variables sont extraites de la feuille CSS distribuée avec le framework. Les listes sont mises à jour à chaque version.
@@ -144,6 +144,9 @@ Les autres variables sont internes. Les modificateurs leur attribuent une valeur
 | `--sf-file-preview-holder--color` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-file-preview .sf-file-preview-holder` : `var(--sf-file-preview-holder-color, var(--sf-on-surface-variant))` | `color` |
 | `--sf-file-preview-holder--radius` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-file-preview .sf-file-preview-holder` : `var(--sf-radius--ui)` | `border-radius` |
 | `--sf-file-preview-holder--size` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-file-preview .sf-file-preview-holder` : `var(--sf-file-preview-holder-size, var(--sf-ui-2--control-height))` | `width`, `inline-size`, `height`, `block-size` |
+| `--sf-file-preview-list--inset` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-file-preview-list`: `calc((var(--sf-file-preview-list--rung) - var(--sf-file-preview-list--tile)) / 2)` | `--sf-file-preview--gap`, `--sf-file-preview--padding`, `gap`, `padding-left`, `padding-right`, `padding-inline` |
+| `--sf-file-preview-list--rung` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-file-preview-list`: `var(--sf-ui-3--control-height)` | `--sf-file-preview-list--inset`, `height`, `block-size`, `min-height`, `min-block-size` |
+| `--sf-file-preview-list--tile` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-file-preview-list`: `var(--sf-ui-1--control-height)` | `--sf-file-preview-list--inset`, `--sf-file-preview-holder--size`, `margin-inline-start` |
 | `--sf-file-preview-name--color` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-file-preview .sf-file-preview-name` : `var(--sf-on-surface)` | `color` |
 | `--sf-file-preview-name--font-family` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-file-preview .sf-file-preview-name` : `var(--sf-text--family)` | `font-family` |
 | `--sf-file-preview-name--font-size` | Sans valeur par défaut. Définie par des modificateurs, par exemple `.sf-file-preview .sf-file-preview-name` : `var(--sf-text-size-1)` | `font-size` |

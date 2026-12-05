@@ -5,7 +5,7 @@ description: "Permet de changer la langue du site. Le bouton affiche le code de 
 
 # Sélecteur de langue
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
 
 Dans l’en-tête, le sélecteur de langue se présente sous la forme d’un bouton avec une icône et le code courant (« FR ▾ »). Il ouvre un menu avec un champ de recherche à partir de huit langues. Sur une page de préférences, affichez les langues dans une rangée de segments ; dans un formulaire, utilisez un champ. Le composant convient à l’en-tête du site et aux réglages du profil.
 
@@ -282,13 +282,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-language>`, contrat `smart.language`, version `1.8.1` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-language>`, contrat `smart.language`, version `1.9.0` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Groupe de sélection nommé par le composant. En mode `inline`, Tab atteint la sélection ; flèches, Début et Fin déplacent le focus ; Entrée ou Espace sélectionne. En mode menu, Entrée ou Espace ouvre, les flèches et la saisie d’une lettre déplacent le focus, Entrée sélectionne et Échap revient au bouton. La ligne sélectionnée reste visible et reçoit le focus sans recherche. Avec recherche, le champ reçoit le focus et la flèche bas atteint la liste ; sur téléphone, le panneau donne le focus à la ligne sélectionnée pour éviter d’ouvrir le clavier virtuel. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/language` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-language` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
 
 ## Voir aussi
 

@@ -5,7 +5,7 @@ description: "Permet de choisir une ou plusieurs options dans des cartes qui pr�
 
 # Sélection par cartes
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
 
 Ce champ présente les options sous forme de cartes pour sélectionner une ou plusieurs valeurs. Chaque carte a un titre et une description auxquels peuvent s’ajouter un prix, un délai, une image ou un badge. Utilisez-le pour un petit nombre de choix à expliquer : modes de livraison ou de paiement, forfaits, modules et modèles de site. Toutes les options sont visibles et s’empilent sur téléphone.
 
@@ -156,7 +156,7 @@ field.addEventListener('change', (event) => {
 | `multiple` | oui/non | non | — | Autorise plusieurs choix sous forme de cases à cocher. En l’absence de cet attribut, les cartes fonctionnent comme des boutons radio à choix unique. |
 | `appearance` | chaîne de caractères | `cards` | `cards`, `list` | `cards` présente les cartes en `tile`, `list` ou `picture` (C28). `list` (C165 (1)) affiche un groupe de cases à cocher ou de boutons radio. Le libellé sert de titre (texte `1` de graisse moyenne) avec ses marques « * » et « ? », suivi de l’aide. Chaque option reprend une ligne de case ou de bouton radio comme sf-checkbox et sf-radio (40 px à la taille `1`, 60 px avec description). Seuls l’indicateur et son texte sont cliquables. Sous la dernière ligne, une icône accompagne l’erreur. Ce mode masque icônes, badges, prix, délais et images des options. Valeur, formulaire, clavier et événements restent identiques. |
 | `layout` | chaîne de caractères | `tile` | `tile`, `list`, `picture` | Disposition des cartes (décision C28). tile : grille de tuiles pour les forfaits et les modules, indicateur en fin de ligne du titre, titre et description alignés à gauche, prix sous un trait en bas. list : lignes dans un cadre commun pour la livraison et le paiement, indicateur au début, prix et délai en colonne à droite du titre ; columns est sans effet. picture : image à fond perdu au-dessus de la légende, indicateur en fin de ligne de légende. Sous 30rem, chaque tuile devient une ligne avec l’image au début. |
-| `flow` | chaîne de caractères | `auto` | `auto`, `row`, `column` | Alignement des lignes de `list` (C165 (3)), utilisé uniquement avec `list`. `layout` reste réservé aux cartes. `auto` place en ligne jusqu’à trois options courtes (nom de 20 caractères au plus, sans description), sinon en colonne. `row` juxtapose les options avec `--sf-space-1` entre elles, passe à la ligne par manque de place et les empile sous 24rem (palier de conteneur g2 ; une demi-colonne de formulaire peut rester en ligne). `column` les empile. |
+| `flow` | chaîne de caractères | `auto` | `auto`, `row`, `column` | Disposition des options dans le mode `list`. Les cartes conservent leur propre paramètre `layout`. `auto` place jusqu’à trois options courtes en ligne si leurs noms font au plus 20 caractères et qu’elles n’ont pas de description. Dans les autres cas, elles s’empilent. `row` place les options côte à côte, avec un écart de `--sf-space-1`, et revient à la ligne uniquement quand la place manque, y compris sur téléphone. `column` empile toujours les options. |
 | `columns` | chaîne de caractères | `auto` | `auto`, `1`, `2`, `3`, `4` | Grille pour tile et picture. auto remplit la largeur avec des cartes d’au moins --sf-choice-min-inline-size (15rem). Un nombre fixe le maximum de colonnes. Ce nombre diminue si les cartes devaient être plus étroites ; sur téléphone, elles s’empilent. list conserve une colonne. |
 | `label` | chaîne de caractères | vide | — | Libellé visible qui nomme le groupe. À défaut, `aria-label` sur l’élément fournit le nom. |
 | `hint` | chaîne de caractères | vide | — | Texte d’aide sous les cartes qui décrit le groupe. |
@@ -198,13 +198,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-input-choice>`, contrat `smart.input-choice`, version `1.12.1` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-input-choice>`, contrat `smart.input-choice`, version `1.12.3` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un groupe. Fournissez un libellé ou `aria-label`. En choix unique, `Tab` passe sur la carte sélectionnée ou la première ; les flèches sélectionnent les cartes voisines et reviennent à la première après la dernière. En choix multiple, `Tab` parcourt chaque carte et `Espace` la coche ou la décoche. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-choice` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-choice` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
 
 ## Voir aussi
 

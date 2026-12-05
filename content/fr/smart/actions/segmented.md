@@ -5,7 +5,7 @@ description: "Choisissez une seule valeur parmi plusieurs — période, affichag
 
 # Sélecteur segmenté
 
-:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.6]{variant=outline scheme=on-surface size=1/2}
 
 Le sélecteur segmenté choisit une seule valeur et l’applique immédiatement, par exemple la période d’un rapport, l’affichage d’une liste, un filtre ou un thème. Par défaut, une piste porte un fond mobile sous le segment actif. L’autre style réunit des boutons jointifs et colore le bouton actif. Dans les deux cas, la sélection, le clavier, les événements et le fonctionnement dans un formulaire restent identiques.
 
@@ -389,13 +389,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-segmented>`, contrat `smart.segmented`, version `1.8.4` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-segmented>`, contrat `smart.segmented`, version `1.8.6` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant fonctionne dans Studio. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran annoncent un groupe de boutons radio. Donnez-lui un libellé ou `aria-label`. Commandes au clavier : `Tab`, `←`, `→`, `↑`, `↓`, `Home` et `End`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/segmented` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-segmented` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
 
 ### Pour les développeurs
 

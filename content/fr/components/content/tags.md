@@ -6,7 +6,7 @@ profile: reference
 
 # Étiquettes
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
 
 Une étiquette est une étiquette compacte pour une catégorie, une valeur sélectionnée, un filtre ou un statut. Utilisez un bouton pour une étiquette sélectionnable et donnez une valeur amovible un bouton de suppression séparé. Pour un compte ou un statut dans le coin d'un autre élément, utilisez un [badge](/fr/components/feedback/badges/).
 

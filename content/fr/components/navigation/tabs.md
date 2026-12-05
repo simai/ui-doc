@@ -6,7 +6,7 @@ profile: reference
 
 # Onglets
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.5.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
 
 Les onglets montrent une des sections liées en place. Gardez les étiquettes courtes et les sections de groupe qui décrivent le même objet. Pour un processus avec étapes commandées, utilisez [étapes](/fr/components/navigation/step/).
 
@@ -132,7 +132,7 @@ Le script charge automatiquement pour chaque `.sf-tabs`, y compris les instances
 |:---|:---|
 | Bloc | `sf-tabs` |
 | Éléments | `sf-tabs-count`, `sf-tabs-errors`, `sf-tabs-icon-only`, `sf-tabs-main-container`, `sf-tabs-more`, `sf-tabs-more-errors`, `sf-tabs-name`, `sf-tabs-overflowed`, `sf-tabs-said`, `sf-tabs-settings`, `sf-tabs-settings-handle`, `sf-tabs-settings-label`, `sf-tabs-settings-list`, `sf-tabs-settings-pin`, `sf-tabs-settings-row`, `sf-tabs-squeezed`, `sf-tabs-top`, `sf-tabs-top-container`, `sf-tabs-top-container--tools` |
-| Modificateurs | `sf-tabs--overflow-more`, `sf-tabs--overflow-wrap`, `sf-tabs--pills`, `sf-tabs--sticky`, `sf-tabs--underline`, `sf-tabs--vertical` |
+| Modificateurs | `sf-tabs--edge-fade`, `sf-tabs--overflow-more`, `sf-tabs--overflow-wrap`, `sf-tabs--pills`, `sf-tabs--sticky`, `sf-tabs--underline`, `sf-tabs--vertical` |
 | Tailles | `sf-tabs--size-1`, `sf-tabs--size-1-2`, `sf-tabs--size-2` |
 
 Les listes de classes et de variables proviennent de la feuille de style distribuée avec le framework et sont mises à jour à chaque version.
@@ -166,6 +166,12 @@ Les autres variables sont internes. Les modificateurs leur attribuent une valeur
 
 | Variable | Valeur par défaut | Ensembles |
 |:---|:---|:---|
+| `--sf-tabs--bar-pad` | Sans valeur par défaut. Définie par des modificateurs, par exemple `:is(.sf-bar > sf-tabs > .sf-tabs, .sf-bar > .sf-tabs, .sf-bar > * > sf-tabs > .sf-tabs, .sf-tabs:has(> .sf-tabs-top-container.sf-bar)):not(.sf-tabs--pills):not(.sf-tabs--vertical) > .sf-tabs-top-container > .sf-tabs-top .sf-button`: `calc(var(--sf-ui-1--space-y-tightness-default) + var(--sf-bar--gap, var(--sf-space-1/3)))` | `--sf-button--padding-top`, `--sf-button--padding-bottom`, `--sf-icon-button--padding-top`, `--sf-icon-button--padding-bottom` |
+| `--sf-tabs--fade` | Sans valeur par défaut. Définie par des modificateurs, par exemple `:is(.sf-tabs.sf-tabs--edge-fade, .sf-tabs--edge-fade > .sf-tabs) > .sf-tabs-top-container > .sf-tabs-top[data-sf-tabs-edge]`: `var(--sf-space-2)` | `--sf-tabs--fade-start`, `--sf-tabs--fade-end`, `mask-image`, `--sf-tabs--fade-left`, `--sf-tabs--fade-right` |
+| `--sf-tabs--fade-end` | Sans valeur par défaut. Définie par des modificateurs, par exemple `:is(.sf-tabs.sf-tabs--edge-fade, .sf-tabs--edge-fade > .sf-tabs) > .sf-tabs-top-container > .sf-tabs-top[data-sf-tabs-edge]`: `var(--sf-tabs--fade)` | `--sf-tabs--fade-right`, `--sf-tabs--fade-left` |
+| `--sf-tabs--fade-left` | Sans valeur par défaut. Définie par des modificateurs, par exemple `:is(.sf-tabs.sf-tabs--edge-fade, .sf-tabs--edge-fade > .sf-tabs) > .sf-tabs-top-container > .sf-tabs-top[data-sf-tabs-edge]`: `var(--sf-tabs--fade-start)` | `mask-image` |
+| `--sf-tabs--fade-right` | Sans valeur par défaut. Définie par des modificateurs, par exemple `:is(.sf-tabs.sf-tabs--edge-fade, .sf-tabs--edge-fade > .sf-tabs) > .sf-tabs-top-container > .sf-tabs-top[data-sf-tabs-edge]`: `var(--sf-tabs--fade-end)` | `mask-image` |
+| `--sf-tabs--fade-start` | Sans valeur par défaut. Définie par des modificateurs, par exemple `:is(.sf-tabs.sf-tabs--edge-fade, .sf-tabs--edge-fade > .sf-tabs) > .sf-tabs-top-container > .sf-tabs-top[data-sf-tabs-edge]`: `var(--sf-tabs--fade)` | `--sf-tabs--fade-left`, `--sf-tabs--fade-right` |
 | `--sf-tabs--focus-ink` | Aucune valeur par défaut. Exemple de modificateur : `.sf-tabs-top .sf-button` définit `var(--sf-on-surface)`. | `--sf-focus--color` |
 | `--sf-tabs--icon-gap` | Aucune valeur par défaut. Exemple de modificateur : `.sf-tabs.sf-tabs--size-1-2:is(.sf-tabs--underline, .sf-tabs--vertical, :not(.sf-tabs--pills)) > .sf-tabs-top-container > .sf-tabs-top .sf-button` définit `var(--sf-ui-1/2--text-space-x)`. | `-moz-column-gap`, `column-gap` |
 | `--sf-tabs--icon-line` | Aucune valeur par défaut. Exemple de modificateur : `:is(.sf-tabs--underline, :where(.sf-tabs:not(.sf-tabs--pills):not(.sf-tabs--vertical))).sf-tabs--size-1-2 > .sf-tabs-top-container > .sf-tabs-top .sf-icon-button` définit `var(--sf-text-height-1/2)`. | `width`, `inline-size` |
@@ -176,6 +182,10 @@ Les autres variables sont internes. Les modificateurs leur attribuent une valeur
 | `--sf-tabs-top--margin` | Aucune valeur par défaut. Exemple de modificateur : `:is(.sf-tabs--underline, :where(.sf-tabs:not(.sf-tabs--pills):not(.sf-tabs--vertical))) > .sf-tabs-top-container > .sf-tabs-top` définit `0 0 calc(var(--sf-tabs-border-width, var(--sf-tabs--border-width, var(--sf-px))) * -1) 0`. | `margin` |
 | `--sf-tabs-top-container--border-color` | Aucune valeur par défaut. Exemple de modificateur : `.sf-tabs--pills > .sf-tabs-top-container` définit `transparent`. | `border-color` |
 | `--sf-tabs-top-container--border-width` | Aucune valeur par défaut. Exemple de modificateur : `.sf-tabs--pills > .sf-tabs-top-container` définit `0`. | `border-width` |
+| `--sf-tabs-top-container--padding-bottom` | Sans valeur par défaut. Définie par des modificateurs, par exemple `:is(.sf-bar > sf-tabs > .sf-tabs, .sf-bar > .sf-tabs, .sf-bar > * > sf-tabs > .sf-tabs):not(.sf-tabs--pills):not(.sf-tabs--vertical) > .sf-tabs-top-container`: `0` | `padding-bottom` |
+| `--sf-tabs-top-container--padding-inline-end` | Sans valeur par défaut. Définie par des modificateurs, par exemple `:is(.sf-bar > sf-tabs > .sf-tabs, .sf-bar > .sf-tabs, .sf-bar > * > sf-tabs > .sf-tabs):not(.sf-tabs--pills):not(.sf-tabs--vertical) > .sf-tabs-top-container`: `0` | `padding-inline-end` |
+| `--sf-tabs-top-container--padding-inline-start` | Sans valeur par défaut. Définie par des modificateurs, par exemple `:is(.sf-bar > sf-tabs > .sf-tabs, .sf-bar > .sf-tabs, .sf-bar > * > sf-tabs > .sf-tabs):not(.sf-tabs--pills):not(.sf-tabs--vertical) > .sf-tabs-top-container`: `0` | `padding-inline-start` |
+| `--sf-tabs-top-container--padding-top` | Sans valeur par défaut. Définie par des modificateurs, par exemple `:is(.sf-bar > sf-tabs > .sf-tabs, .sf-bar > .sf-tabs, .sf-bar > * > sf-tabs > .sf-tabs):not(.sf-tabs--pills):not(.sf-tabs--vertical) > .sf-tabs-top-container`: `0` | `padding-top` |
 
 ## Voir aussi
 

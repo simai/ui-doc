@@ -25,17 +25,17 @@ Les composants intelligents utilisent les styles des composants à base de class
 
 Une version correspond à un commit de compilation dans `ui`. Son identifiant reprend les douze premiers caractères du commit :
 
-| Élément | Valeur pour la version `ui-da57c86bfa12` |
+| Élément | Valeur pour la version `ui-22467e65a6a9` |
 |:---|:---|
-| Identifiant de version | `ui-da57c86bfa12` |
-| Commit complet de `ui` pour héberger la distribution ou fixer la version dans le projet | `da57c86bfa12fe4449c50b5a412028220d5beb3b` |
-| Version du paquet npm `@simai-studio/ui` pour les URL du CDN | `5.20261128.1600` |
-| Commit de `ui-source` pour le fichier `framework.lock.json` du paquet | `a3c7589a8d328ec67a2e7293aa83067c07e32c4a` |
+| Identifiant de version | `ui-22467e65a6a9` |
+| Commit complet de `ui` pour héberger la distribution ou fixer la version dans le projet | `22467e65a6a9c6995d5157fc0ae0c2a9856d2d04` |
+| Version du paquet npm `@simai-studio/ui` pour les URL du CDN | `5.20261203.445` |
+| Commit de `ui-source` pour le fichier `framework.lock.json` du paquet | `4b03a636dfc51e23d0976e230eca0d18730b031c` |
 | Commit de `ui-builder` | `58fc73027f3b40a9f6fcc82f67e89542e4f1fb05` |
-| Fiche de version | `contracts/releases/ui-da57c86bfa12.lock.json` dans `ui`, ajoutée au commit `cd0a3bce4da73a3abcaa319add5a94bb8c5c3e11` |
+| Fiche de version | `contracts/releases/ui-22467e65a6a9.lock.json` dans `ui`, ajoutée au commit `8bceaf3ebea5a82395242fffb14067a875cfcc43` |
 | Paquet produit `pro` compilé pour cette version | `simai/ui-pro` au commit `cfaab360bb397013e3eadec139b60b9d9b9f14e4`. Voir [Paquets de composants des produits](/fr/guide/introduction/structure/#paquets-de-composants-des-produits). |
 
-**Pour une copie hébergée par vos soins, utilisez le commit complet. Pour un CDN, utilisez la version npm.** Les versions n’ont pas de tag Git : la fiche affecte `null` à `tag`. Une référence telle que `simai/ui@ui-da57c86bfa12` n’existe donc pas. Voir le [paquet npm](#paquet-npm).
+**Pour une copie hébergée par vos soins, utilisez le commit complet. Pour un CDN, utilisez la version npm.** Les versions n’ont pas de tag Git : la fiche affecte `null` à `tag`. Une référence telle que `simai/ui@ui-22467e65a6a9` n’existe donc pas. Voir le [paquet npm](#paquet-npm).
 
 Pour chaque version, `ui/contracts/releases/` contient une **fiche de version** nommée `ui-<revision>.lock.json`, conforme à `contracts/schema/framework-release-lock.v2.schema.json`. Elle indique la révision de publication, le dernier commit ayant modifié chaque partie de la distribution (`distr` et `distr/smart`), les révisions des sources et de l’outil de compilation, ainsi que les empreintes des archives. Elle permet de vérifier que les fichiers servis correspondent à la version testée.
 
@@ -63,9 +63,9 @@ Consultez les champs suivants :
 **Obtenir les fichiers.** Récupérez `distr/` depuis `simai/ui` au commit complet de la version, puis comparez-le à la fiche :
 
 ```bash
-git archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | shasum -a 256
+git archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
 # correspond à runtime_sources.core.archive_sha256
-git rev-parse da57c86bfa12fe4449c50b5a412028220d5beb3b:distr
+git rev-parse 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr
 # correspond à runtime_sources.core.runtime_tree
 ```
 
@@ -77,18 +77,18 @@ Le fichier `VERSION` facilite la lecture du journal. Pour vérifier la compatibi
 
 Chaque version est publiée sous forme de [paquet npm `@simai-studio/ui`](https://www.npmjs.com/package/@simai-studio/ui). jsDelivr et unpkg servent ses fichiers avec des URL qui contiennent le numéro de version.
 
-| CDN | URL de `distr/` pour la version `ui-da57c86bfa12` |
+| CDN | URL de `distr/` pour la version `ui-22467e65a6a9` |
 |:---|:---|
-| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/` |
-| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261128.1600/distr/` |
+| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/` |
+| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` |
 
 Affectez l’URL du dossier à `window.sfPath`. La feuille de style et le script de Core se trouvent sous `core/css/core.css` et `core/js/core.js`. Voir l’[ordre de chargement](/fr/guide/connection/project-setup/#ordre-de-chargement).
 
 **Version du paquet.** Elle dérive de l’horodatage UTC du commit de publication selon `5.<year><month><day>.<hour><minute>`. Le dernier segment ne comporte pas de zéro initial : 09:05 UTC donne `905` et 15:59 donne `1559`. Le commit identifie la version du framework. Le numéro de paquet permet de la trouver sur npm. Dans `package.json`, le champ `simai` établit la correspondance :
 
 ```bash
-npm view @simai-studio/ui@5.20261128.1600 simai
-# { release: 'ui-da57c86bfa12', commit: 'da57c86bfa12fe4449c50b5a412028220d5beb3b' }
+npm view @simai-studio/ui@5.20261203.445 simai
+# { release: 'ui-22467e65a6a9', commit: '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04' }
 ```
 
 **Contenu du paquet.** Le paquet contient le dossier `distr/` de la version avec deux différences par rapport au dépôt `ui`. Pour Core (`distr/core/`), il fournit les fichiers lisibles et minifiés. Pour les modules d’utilitaires, de composants et de composants intelligents, seuls les fichiers `<name>.min.css` et `<name>.min.js` sont fournis. Les copies `.gz` sont également omises. Le chargeur utilise les modules minifiés par défaut et se rabat sur eux en mode débogage lorsque les fichiers lisibles sont absents. Pour ces derniers, utilisez la distribution complète de `ui`. Voir les [fichiers minifiés](/fr/guide/connection/loader/#fichiers-minifiés). À côté de `distr/`, le fichier `package-manifest.json` indique la version, le commit, le numéro du paquet et l’empreinte SHA-256 de chaque fichier au format `sha256-…` accepté par l’attribut `integrity`.

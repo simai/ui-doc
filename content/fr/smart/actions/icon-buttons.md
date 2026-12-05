@@ -5,7 +5,7 @@ description: "Déclenchez une action avec un bouton compact qui possède une ic�
 
 # Boutons à icône
 
-:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
 
 Un bouton à icône déclenche une action comme modifier, partager, fermer ou ouvrir un menu. Utilisez-le dans une barre d’outils ou une ligne de tableau lorsque l’espace est limité et que l’icône est reconnaissable. Si sa signification risque d’être ambiguë, choisissez un [bouton avec libellé](/fr/smart/actions/buttons/).
 
@@ -351,13 +351,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-button-icon>`, contrat `smart.button-icon`, version `1.14.2` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-button-icon>`, contrat `smart.button-icon`, version `1.14.3` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran annoncent un bouton. Indiquez un libellé ou `aria-label`. Commandes au clavier : `Tab`, `Enter`, `Espace`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button-icon` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button-icon` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-icon` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-icon` |
 
 ### Pour les développeurs
 

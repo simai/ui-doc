@@ -6,7 +6,7 @@ profile: reference
 
 # Infobulle
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.3]{variant=outline scheme=on-surface size=1/2}
 
 Un tooltip donne une brève explication lorsqu'un utilisateur plane sur un élément ou le concentre avec le clavier. Gardez les informations nécessaires pour compléter l'action visible sur la page. Sur les écrans tactiles, les utilisateurs doivent appuyer et tenir pour voir un tooltip.
 

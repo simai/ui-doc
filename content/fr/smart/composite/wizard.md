@@ -5,7 +5,7 @@ description: "Guidez l’utilisateur dans un parcours ponctuel avec une indicati
 
 # Assistant par étapes
 
-:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
 
 Utilisez un assistant pour une opération ponctuelle où l’application intervient entre les étapes : configuration initiale d’un serveur, installation, importation CSV, ajout d’un paquet ou création d’un site. `sf-wizard` affiche la progression, le titre et la description de l’étape courante, son contenu et les boutons. Chaque enfant `sf-wizard-step` contient le corps d’une étape : champs Framework, image, état ou liste des modifications proposées.
 
@@ -245,12 +245,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-wizard>`, contrat `smart.wizard`, version `1.5.5` |
-| Distribution | Version `ui-da57c86bfa12` de SIMAI Framework. |
+| Distribution | Version `ui-22467e65a6a9` de SIMAI Framework. |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant a été documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider. |
 | Avant le chargement du code | Un bloc réserve la place du composant. Le serveur ajoute `data-sf-skeleton="block"`. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Région nommée. Tab parcourt Reprendre plus tard, les étapes accessibles, les champs et les actions. Entrée soumet un champ. Échap en mode modal ou panneau ferme et sauvegarde, avec le motif `escape`. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/wizard` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-wizard` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard` |
 
 ### `<sf-wizard-step>`
 
@@ -291,13 +291,13 @@ L’étape n’émet pas d’événements spécifiques. Pour les événements co
 
 | | |
 |:---|:---|
-| Balise | `<sf-wizard-step>`, contrat `smart.wizard-step`, version `1.0.8` |
-| Distribution | Version `ui-da57c86bfa12` de SIMAI Framework. |
+| Balise | `<sf-wizard-step>`, contrat `smart.wizard-step`, version `1.0.9` |
+| Distribution | Version `ui-22467e65a6a9` de SIMAI Framework. |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant a été documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider. |
 | Avant le chargement du code | Un bloc réserve la place du composant. Le serveur ajoute `data-sf-skeleton="block"`. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Le composant fournit son nom et n’ajoute aucun rôle dédié pour les lecteurs d’écran. Navigation avec Tab. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/wizard-step` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-wizard-step` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard-step` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard-step` |
 
 
 ## Voir aussi

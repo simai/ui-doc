@@ -27,8 +27,8 @@ Le kit de chat dépend du kit `view`. Déclarez les deux sur la page.
 
 Ces informations proviennent du catalogue des versions `@simai-studio/sets` et du manifeste du kit.
 
-- Version : **1.1.2**, version `chat-781e310b0302` du 27 novembre 2026, compilée avec SIMAI Framework `ui-4f5678e8c0ed` (noyau `>=1.58.0`)
-- Composants : `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- Version : **1.2.0**, version `chat-1b76c55e12c8` du 1er décembre 2026, compilée avec SIMAI Framework `ui-4f5678e8c0ed` (noyau `>=1.58.0`).
+- Composants : `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - Paquet npm : `@simai-studio/chat`, déclaration sur la page : `data-sf-sets="chat"`
 - Licence : Pro, gratuite pour les petites entreprises et les usages non commerciaux. Dans les autres cas, une licence commerciale SIMAI est requise.
 - Dépendance : `view` `>=1.3.0 <2.0.0`

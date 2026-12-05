@@ -6,7 +6,7 @@ profile: reference
 
 # Liste déroulante
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.5]{variant=outline scheme=on-surface size=1/2}
 
 Une liste déroulante occupe peu de place : ses options restent masquées jusqu’au choix d’une valeur. Chaque option possède un libellé visible et une valeur distincte que le programme peut exploiter. Pour un petit nombre d’options qui tiennent à l’écran, utilisez [boutons radio](/fr/components/forms/radio/) ou [cases à cocher](/fr/components/forms/checkbox/).
 

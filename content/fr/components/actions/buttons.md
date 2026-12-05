@@ -6,7 +6,7 @@ profile: reference
 
 # Boutons
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.23.0]{variant=outline scheme=on-surface size=1/2}
 
 Un bouton exécute une action sur la page actuelle, comme enregistrer des modifications, soumettre un formulaire ou confirmer une sélection. Pour la navigation, utilisez un lien. Pour les actions sans étiquette visible, utilisez un [bouton icône](/fr/components/actions/icon-buttons/).
 

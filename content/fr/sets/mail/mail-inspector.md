@@ -7,7 +7,7 @@ description: "Configurez les blocs d’un courriel avec un panneau de propriét�
 
 :badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
 
-Le panneau de droite permet de régler le bloc sélectionné dans l’éditeur de courriels. L’application décrit le formulaire : en-tête, actions, fil d’Ariane, onglets, sections et champs. Elle fournit les valeurs, erreurs, aides et indications de saisie dans la langue de l’utilisateur. `<sf-mail-inspector>` présente ces éléments et signale les interactions. La validation, les règles d’adressage, le stockage et la mise à jour du courriel relèvent de l’application.
+Le panneau de propriétés permet de configurer le bloc sélectionné avec un en-tête, des actions, un fil d’Ariane, des onglets, des sections et des champs. L’application fournit les valeurs, les erreurs, les indices et les textes de remplacement dans la langue de la personne. Elle gère les données de l’e-mail, le stockage, les règles d’adresse et la validation. Le panneau communique les actions et affiche le formulaire mis à jour. Placez-le à droite de l’aperçu.
 
 **Composant du kit `mail`.** Il est distribué avec [SIMAI Mail](/fr/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) sous licence [Pro](/fr/sets/licence/), séparément de SIMAI Framework. Les versions de chaque composant figurent dans [Courriel](/fr/sets/mail/#version-du-kit).
 

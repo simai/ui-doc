@@ -7,7 +7,7 @@ description: "Affichez les paramètres du courriel, parcourez les blocs dans leu
 
 :badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
 
-Le panneau commence par les paramètres du courriel, puis présente une ligne par bloc dans l’ordre du message, ainsi qu’une commande d’ajout. `<sf-mail-structure>` signale la demande de l’utilisateur. L’application conserve le courriel, applique l’action et transmet les lignes mises à jour.
+Le panneau de structure présente les réglages de l’e-mail, une ligne par bloc dans l’ordre du message et une commande pour ajouter des blocs. Il communique les actions demandées. L’application met à jour l’e-mail et renvoie les lignes. Placez le panneau dans la colonne de gauche de l’éditeur, à côté de la bibliothèque.
 
 **Composant du kit `mail`.** Il est distribué avec [SIMAI Mail](/fr/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) sous licence [Pro](/fr/sets/licence/), séparément de SIMAI Framework. Les versions de chaque composant figurent dans [Courriel](/fr/sets/mail/#version-du-kit).
 

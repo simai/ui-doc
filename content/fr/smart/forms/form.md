@@ -5,7 +5,7 @@ description: "Construit un formulaire à partir de définitions de champs et gè
 
 # Formulaire
 
-:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.16.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
 
 La page fournit les définitions et les valeurs. Le formulaire affiche pour chaque champ son libellé, les marques « * » et « ? », l’aide et l’erreur. Il gère aussi les groupes, la disposition, le récapitulatif des erreurs et les boutons. Le module de champs de SIMAI Framework assure le rendu, comme dans les fiches, les tableaux et les filtres. Utilisez-le pour modifier une fiche, régler un site ou un bloc, ou recueillir une demande. Pour des lignes de menu de réglages, consultez [Réglages](/fr/smart/navigation/settings/). Pour assembler un formulaire à la main, consultez [Champs du formulaire](/fr/guide/components/form-fields/).
 
@@ -203,13 +203,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-form>`, contrat `smart.form`, version `1.16.0` |
-| Distribution | version `ui-da57c86bfa12` de SIMAI Framework |
+| Balise | `<sf-form>`, contrat `smart.form`, version `1.17.0` |
+| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Rôle `form`. Fournissez un libellé ou `aria-label`. Tab parcourt les champs, puis les boutons. Entrée dans un champ sur une seule ligne envoie le formulaire. Après un envoi avec au moins deux erreurs, le récapitulatif reçoit le focus. Tab atteint ses liens et Entrée passe au champ lié. |
-| Source | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/form` |
-| Convention de nommage des classes | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-form` |
+| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/form` |
+| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-form` |
 
 ## Voir aussi
 

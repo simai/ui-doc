@@ -7,7 +7,7 @@ description: "Parcourez les blocs d’un courriel par groupe ou par catégorie. 
 
 :badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
 
-La bibliothèque regroupe les blocs par usage. Elle propose des filtres de catégorie, une recherche sur le nom et la description ainsi que des variantes d’en-tête et de pied de page. `<sf-mail-library>` signale le bloc sélectionné. L’application choisit son emplacement et modifie le courriel.
+La bibliothèque regroupe les blocs disponibles par fonction. Elle propose des filtres de catégorie, la recherche par titre et description, et des variantes d’en-tête et de pied de page. Chaque ligne communique la sélection. L’application choisit où insérer le bloc et met à jour l’e-mail. Placez la bibliothèque dans la colonne de gauche de l’éditeur.
 
 **Composant du kit `mail`.** Il est distribué avec [SIMAI Mail](/fr/sets/mail/) (`simai/ui-mail`, npm `@simai-studio/mail`) sous licence [Pro](/fr/sets/licence/), séparément de SIMAI Framework. Les versions de chaque composant figurent dans [Courriel](/fr/sets/mail/#version-du-kit).
 
