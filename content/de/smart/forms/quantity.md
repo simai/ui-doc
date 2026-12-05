@@ -5,7 +5,7 @@ description: "Erfasst eine Zahl oder ändert sie mit „−“ und „+“ in vo
 
 # Menge
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
 
 Das Mengenfeld ist für kleine Zahlen gedacht, die sich in Schritten ändern, etwa Artikel im Warenkorb, Gäste oder Einträge pro Seite. Sie können die Zahl eingeben oder „−“ und „+“ verwenden. Die gesetzten Grenzen bleiben dabei wirksam.
 
@@ -235,13 +235,13 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 
 | | |
 |:---|:---|
-| Tag | `<sf-input-quantity>`, Vertrag `smart.input-quantity` Version `1.13.0` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-input-quantity>`, Vertrag `smart.input-quantity` Version `1.13.1` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Liest sich als Zahlenfeld; eine Beschriftung oder `aria-label` erforderlich; mit der Tastatur: `Tab`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, `End`, `Enter`, `Esc`. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-quantity` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-quantity` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## Siehe auch
 

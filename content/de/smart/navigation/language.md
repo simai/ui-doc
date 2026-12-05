@@ -5,7 +5,7 @@ description: "Die Sprache der Website über eine Schaltfläche mit aktuellem Kü
 
 # Sprachauswahl
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
 
 Mit der Sprachauswahl wechseln Besucher die Sprache der Website. In der Kopfzeile öffnet eine Schaltfläche mit Symbol und aktuellem Sprachkürzel („DE ▾“) das Menü. Ab acht Sprachen steht eine Suche bereit. Auf einer Einstellungsseite können Sie alle Sprachen nebeneinander anzeigen, in einem Formular als Feld. Typische Einsatzorte sind die Kopfzeile und die Profileinstellungen.
 
@@ -282,13 +282,13 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-language>`, Vertrag `smart.language`, Version `1.8.1` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-language>`, Vertrag `smart.language`, Version `1.9.0` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Benannte Optionsgruppe. In der Inline-Liste erreicht Tab die Auswahl. Pfeiltasten, Pos1 und Ende bewegen den Fokus, Eingabe oder Leertaste wählt aus. Im Menümodus fokussiert Tab den Auslöser. Eingabe oder Leertaste öffnet, Pfeiltasten navigieren, ein Buchstabe springt zu einem Eintrag, Eingabe wählt aus und Escape schließt und gibt den Fokus zurück. Die gewählte Zeile bleibt sichtbar. Ohne Suchfeld erhält sie den Fokus, mit Suche zuerst das Feld. Pfeil abwärts wechselt vom Feld in die Liste. Auf Smartphones erhält beim Öffnen der durchsuchbaren Liste zunächst die gewählte Zeile den Fokus, damit die Tastatur geschlossen bleibt. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/language` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-language` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
 
 ## Siehe auch
 

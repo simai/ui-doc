@@ -5,7 +5,7 @@ description: "Erzeugt ein Formular aus Feldbeschreibungen, etwa Beschriftungen, 
 
 # Formular
 
-:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.16.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
 
 Die Seite liefert die Feldbeschreibungen und Werte. Das Formular rendert Beschriftung, Pflichtzeichen, Hilfe, Hinweis und Fehler je Feld sowie Gruppen, Layout, Fehlerübersicht und Schaltflächen. Die Felder rendert dasselbe Framework-Modul wie in Datensatzkarte, Tabelle und Filter. Nutzen Sie die Komponente für Datensätze, Einstellungsseiten, Blockparameter und Anträge. Für einzelne Einstellungszeilen verwenden Sie [Einstellungen](/de/smart/navigation/settings/). Ein aus einzelnen Feldern von Hand zusammengestelltes Formular beschreibt [Formularfelder](/de/guide/components/form-fields/).
 
@@ -203,13 +203,13 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 
 | | |
 |:---|:---|
-| Tag | `<sf-form>`, Vertrag `smart.form` Version `1.16.0` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-form>`, Vertrag `smart.form` Version `1.17.0` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Es liegen keine Vorlagen vor. Weitere Informationen – [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Rolle `form`. Geben Sie möglichst eine Beschriftung oder `aria-label` an. Tab durchläuft die Felder in Anzeigereihenfolge und dann „Speichern“ und „Abbrechen“, in der Leseansicht „Bearbeiten“. Enter in einem einzeiligen Feld sendet das Formular. Bei zwei oder mehr Fehlern erhält die Zusammenfassung den Fokus. Tab erreicht ihre Links, Enter setzt den Fokus ins jeweilige Feld. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/form` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-form` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/form` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-form` |
 
 ## Siehe auch
 

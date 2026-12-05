@@ -99,12 +99,12 @@ Die Komponente löst keine eigenen Ereignisse aus. Gemeinsame Ereignisse stehen 
 | | |
 |:---|:---|
 | Tag | `<sf-avatar-group>`, Vertrag `smart.avatar-group`, Version `1.5.3` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Kann sich in folgenden Ausgaben ändern. Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft, in Produkten steht die Prüfung noch aus. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Details unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Gruppe vorgelesen. Die Komponente vergibt den Namen selbst. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/avatar-group` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-avatar-group` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar-group` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar-group` |
 
 ## Siehe auch
 

@@ -128,7 +128,7 @@ Der Loader verwendet drei unterschiedliche Speichermechanismen.
 
 **Versionskennung in URLs.** Ist `cacheVersion` oder `pluginListVersion` gesetzt, hängt der Loader an jede Dateiadresse den Parameter `sf_v=<Version>` an. Eine neue Kennung erzeugt neue URLs. Browser und CDN liefern damit keine veralteten Dateien aus. Bei einer Änderung leert der Loader auch seine gespeicherte Liste.
 
-**Werte der Kennungen.** Jede nicht leere Zeichenfolge ist zulässig. Der Loader vergleicht sie unverändert mit dem gespeicherten Wert. Bei einer eigenen Kopie der Distribution setzen Sie beide Kennungen auf die Release-Kennung, etwa `ui-da57c86bfa12`. Der Wert ändert sich dann genau mit dem Release (siehe [Globale Einstellungen](/de/guide/connection/project-setup/#globale-einstellungen)).
+**Werte der Kennungen.** Jede nicht leere Zeichenfolge ist zulässig. Der Loader vergleicht sie unverändert mit dem gespeicherten Wert. Bei einer eigenen Kopie der Distribution setzen Sie beide Kennungen auf die Release-Kennung, etwa `ui-22467e65a6a9`. Der Wert ändert sich dann genau mit dem Release (siehe [Globale Einstellungen](/de/guide/connection/project-setup/#globale-einstellungen)).
 
 **Liste fehlender Dateien.** Fehlt das JavaScript eines Moduls, merkt sich der Loader dies und fragt es nicht erneut an. Fehler beim Laden von CSS speichert er nicht. Er entfernt die unvollständige Einbindung und versucht es beim nächsten Seitenaufruf erneut.
 

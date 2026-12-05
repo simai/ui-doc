@@ -7,11 +7,7 @@ description: "Zeigt E-Mail-Einstellungen, Blockzeilen in Dokumentreihenfolge und
 
 :badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
 
-Die Struktur stellt eine E-Mail im Editor als Liste dar: Einstellungen
-der E-Mail, eine Zeile pro Block in Dokumentreihenfolge und eine Aktion
-zum Einfügen eines Blocks. `<sf-mail-structure>` meldet die gewünschten
-Änderungen. Die Anwendung speichert die E-Mail, führt Änderungen aus
-und liefert die aktualisierten Zeilen.
+Der Strukturbereich zeigt die E-Mail-Einstellungen, eine Zeile pro Block in der Reihenfolge der E-Mail und eine Schaltfläche zum Hinzufügen von Blöcken. Er meldet die angeforderten Aktionen. Die Anwendung aktualisiert die E-Mail und liefert die Zeilen zurück. Platzieren Sie den Strukturbereich in der linken Spalte des Editors gleich neben der Bibliothek.
 
 **Komponente aus dem Paket `mail`.** Sie gehört zu [SIMAI Mail](/de/sets/mail/)
 (`simai/ui-mail`, npm `@simai-studio/mail`) und steht unter der

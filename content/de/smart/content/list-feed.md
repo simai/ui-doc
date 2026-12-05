@@ -167,12 +167,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-list-feed>`, Vertrag `smart.list-feed`, Version `1.5.5` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert nur mit einer über einen Port verbundenen Anwendung und kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Seitenregion gelesen. Die Komponente vergibt den Namen. Tastatur: `Tab`, Eingabe, Leertaste, Aufwärts- und Abwärtspfeil, Pos1 und Ende. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list-feed` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list-feed` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-feed` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-feed` |
 
 ## Siehe auch
 

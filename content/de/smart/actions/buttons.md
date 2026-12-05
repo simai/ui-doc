@@ -5,7 +5,7 @@ description: "Löst Aktionen aus und unterstützt Ladezustände, Formulare, Men�
 
 # Schaltflächen
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
 
 Eine Schaltfläche löst eine Aktion aus, etwa Speichern, Senden oder das Öffnen eines Dialogs. Über Attribute legen Sie Darstellung, Farbe, Größe, Symbole und Ladeindikator fest. Verwenden Sie die Smart-Komponente, wenn die Schaltfläche in einer Vorlage oder aus einem Skript entsteht und sich ihr Zustand zur Laufzeit ändert.
 
@@ -510,14 +510,14 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 
 | | |
 |:---|:---|
-| Tag | `<sf-button>`, Vertrag `smart.button` in Version `1.18.2` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-button>`, Vertrag `smart.button` in Version `1.18.3` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: mit eigenem Testszenario dokumentiert und geprüft. Die Erprobung in Produkten steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Als Schaltfläche erkennbar. Beschriftung oder `aria-label` empfohlen. Tastatur: Tabulator, Eingabe, Leertaste, ↓, ↑ und Escape. |
 | [Layoutdokument](/de/guide/layouts/building/smart-component/) | Knoten `smart.button`. Eigenschaften sind die dokumentierten Attribute außer `root-class`, `root-style`, `cycle` und `menu`. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
 
 ### Hinweise zur Implementierung
 

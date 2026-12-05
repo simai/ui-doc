@@ -200,12 +200,12 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 | | |
 |:---|:---|
 | Tag | `<sf-progress-run>`, Vertrag `smart.progress-run` in Version `1.6.1` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: mit eigenem Testszenario dokumentiert und geprüft. Die Erprobung in Produkten steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Benannte Region. Tab durchläuft Fehlerlink, Schrittprotokolle, Ausgabeschalter, Ausgabe, Kopieren, Herunterladen und Aktionen. Eingabe oder Leertaste aktiviert Schaltflächen. Eingabe folgt dem Fehlerlink. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-run` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-run` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
 
 ## Siehe auch
 

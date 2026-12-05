@@ -5,7 +5,7 @@ description: "Eine kleine Fläche für Filter, Einstellungen oder Listen neben e
 
 # Popover
 
-:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
 
 Ein Popover öffnet sich neben einer Schaltfläche, etwa für einen Filter, Feldeinstellungen oder eine Liste hinzufügbarer Einträge. Escape oder ein Klick außerhalb schließt es und gibt den Fokus an die Schaltfläche zurück. Für Aktionen an einem Objekt eignet sich ein [Kontextmenü](/de/smart/navigation/context-menu/), für einen Formularwert eine [Auswahlliste](/de/smart/navigation/dropdown/) und für Aufgaben, die volle Aufmerksamkeit erfordern, ein [modaler Dialog](/de/smart/overlays/modal/).
 
@@ -144,12 +144,12 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-popover>`, Vertrag `smart.popover`, Version `1.11.0` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-popover>`, Vertrag `smart.popover`, Version `1.12.0` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Für das eigene Szenario dokumentiert und geprüft, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Kein Ladeplatzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/popover` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-popover` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/popover` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-popover` |
 
 ## Siehe auch
 

@@ -5,9 +5,11 @@ description: "Zeigt serverseitige Datensätze in einer Tabelle mit Suche, Filter
 
 # Tabelle
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.41.1]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.40.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
 
-Die Datenansicht zeigt Datensätze aus der Datenbank als Tabelle, etwa Produkte, Bestellungen und Benutzerkonten. Über der Tabelle stehen Suche und Filter, in den Zeilen die Auswahl und Aktionen, darunter die Seitennavigation. Die Spalten kann der Benutzer anpassen. Die Tabelle eignet sich für umfangreiche Datensatzlisten in der Verwaltung, in denen Inhalte nach Spalten verglichen werden. Die Anwendung verwaltet Daten und Berechtigungen und führt Aktionen aus. `<sf-view-table>` zeigt die übergebenen Daten an und meldet Benutzerabsichten per Ereignis. `<sf-view>` umschließt die Tabelle und verbindet sie über den Host-Port mit der Anwendung. Beide Elemente gehören zum Paket `view`.
+Die Datenansicht eignet sich für eine Verwaltungstabelle, in der viele Datensätze verglichen werden. Über der Tabelle stehen Suche und Filter, in den Zeilen die Auswahl und Aktionen und darunter die Seitennavigation. Benutzer können die Spalten anpassen. Die Anwendung verwaltet die Daten, Berechtigungen und Aktionen. Die Tabelle zeigt die gelieferten Daten an und meldet Benutzeranfragen.
+
+`<sf-view-table>` rendert die Tabelle. `<sf-view>` umschließt die Tabelle und verbindet sie über den Host-Port mit der Anwendung. Beide Elemente gehören zum Paket `view`.
 
 **Komponente aus dem Paket `view`.** Sie gehört zu [SIMAI View](/de/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`), wird also getrennt vom SIMAI Framework veröffentlicht und verwendet die Lizenz [Pro](/de/sets/licence/). Die Komponentenversionen stehen unter [Paketversion](/de/sets/view/#paketausgabe).
 
@@ -382,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## API-Referenz
 
-Dieser Abschnitt stammt aus den Manifesten des Pakets `view` im Release `view-576ff3348e33` auf Basis des Framework-Releases `ui-da57c86bfa12`. Er wird mit dem Release aktualisiert. Korrigieren Sie die Beschreibung im Manifest.
+Dieser Abschnitt stammt aus den Manifesten des Pakets `view` im Release `view-b3726e054f88` auf Basis des Framework-Releases `ui-22467e65a6a9`. Er wird mit dem Release aktualisiert. Korrigieren Sie die Beschreibung im Manifest.
 
 Zu jedem Attribut gehört eine gleichnamige Elementeigenschaft in camelCase. `search-placeholder` wird zu `searchPlaceholder`. Die Eigenschaft für `template` heißt `templateName`.
 
@@ -392,7 +394,7 @@ Zu jedem Attribut gehört eine gleichnamige Elementeigenschaft in camelCase. `se
 |:---|:---|
 | Tag | `<sf-view>` |
 | Zweck | Vom Element verwaltete Datenansicht mit Werkzeugleiste, Inhalt und Seitennavigation um einen separaten Datenport. |
-| Vertrag | `smart.view`, Version `1.41.1` |
+| Vertrag | `smart.view`, Version `1.42.0` |
 | Lieferung | Paket `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Lebenszyklus](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell, die API kann sich zwischen Releases ändern |
 | [Bereitschaft](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | `host-required` |
@@ -518,8 +520,8 @@ Alle Ereignisse erreichen das Element und steigen zu seinen Vorfahren auf. Die B
 
 #### Quelle
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view/rule.js#name=cl-view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view/rule.js#name=cl-view`
 
 ### `<sf-view-table>`
 
@@ -527,7 +529,7 @@ Alle Ereignisse erreichen das Element und steigen zu seinen Vorfahren auf. Die B
 |:---|:---|
 | Tag | `<sf-view-table>` |
 | Zweck | Vollständige Ansicht einer serverseitigen Sammlung mit Suche, Filtern, Tabelleneinstellungen, Zeilen- und Sammelaktionen sowie Seitennavigation. |
-| Vertrag | `smart.view-table`, Version `1.40.1` |
+| Vertrag | `smart.view-table`, Version `1.41.0` |
 | Lieferung | Paket `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Lebenszyklus](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell, die API kann sich zwischen Releases ändern |
 | [Bereitschaft](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | `host-required` |
@@ -571,7 +573,7 @@ Alle Ereignisse erreichen das Element und steigen zu seinen Vorfahren auf. Die B
 - `column-search-empty-text` — `string`. Ersetzt die Liste der Spalteneinstellungen, wenn die Suche kein Feld gefunden hat.
 - `vertical-scroll` — `string`, standardmäßig `self`, Werte: `self`, `page`. Steuert, ob die Tabelle intern oder die ganze Seite scrollt. Das Attribut ist eine Zeichenfolge mit einem der beiden Werte.
 - `filter-apply-text` — `string`. Beschriftung der Schaltfläche zum Anwenden im Filterdialog. Bei vorhandenen Änderungen wird die Anzahl der von der Anwendung betroffenen Bedingungen ergänzt. Bisherige Tabelleneinstellung mit Übergangsfrist. Zuständig sind die Container `sf-view`, `sf-pagination` und `sf-bulk-actions`. Bis 2027-01-01 gilt das bisherige Verhalten. Eine eigenständige Tabelle vermerkt die Verwendung einmal in `SF.deprecations`.
-- `layout` — `string`, standardmäßig `auto`, Werte: `auto`, `table`, `list`. Darstellung als Tabelle, kompakte Datensatzliste oder `auto` (Standard seit 1.19.0). Bei `auto` bleibt die Tabelle oberhalb der in Pixeln angegebenen Containerbreite `list-below` sichtbar, darunter die Liste. `table` behält die Tabelle bei jeder Breite bei. In einem schmalen Rahmen scrollt sie horizontal, wobei die erste Spalte feststeht. Mit `layout-switch` hat die Benutzerwahl Vorrang.
+- `layout` — `string`, standardmäßig `auto`, Werte: `auto`, `table`, `list`. Darstellung als Tabelle, kompakte Datensatzliste oder `auto` (Standardeinstellung). Bei `auto` bleibt die Tabelle oberhalb der in Pixeln angegebenen Containerbreite `list-below` sichtbar, darunter die Liste. `table` behält die Tabelle bei jeder Breite bei. In einem schmalen Rahmen scrollt sie horizontal, wobei die erste Spalte feststeht. Mit `layout-switch` hat die Benutzerwahl Vorrang.
 - `layout-switch` — `boolean`, standardmäßig `false`. Umschalter „Liste/Tabelle“ (`sf-segmented` mit zwei Symbolen) vor „Erstellen“ in der Werkzeugleiste. Die Wahl wird mit den Tabelleneinstellungen (`preferences-key`, `table-settings-key` oder `remember-widths`, sonst seitenbezogen) und den Einstellungen der gespeicherten Ansicht abgelegt. Dann wird `layout="table"` als `auto` gelesen. Unter `list-below` gibt es nur die Liste und keinen Umschalter. Bisherige Tabelleneinstellung mit Übergangsfrist. Zuständig sind die Container `sf-view`, `sf-pagination` und `sf-bulk-actions`. Bis 2027-01-01 gilt das bisherige Verhalten. Eine eigenständige Tabelle vermerkt die Verwendung einmal in `SF.deprecations`.
 - `list-below` — `number`, standardmäßig `600`. Containerbreite in Pixeln, unter der `auto` die kompakte Liste anzeigt.
 - `list-fields` — `number`, standardmäßig `3`. Anzahl der Felder unter dem Titel in der kompakten Liste. Die Spaltenpriorität bestimmt die Auswahl.
@@ -704,8 +706,8 @@ Der Schlüssel ist `sf-table/<preferences-key>`, für alle Elemente dieser Art g
 
 #### Quelle
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table/rule.js#name=cl-view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table/rule.js#name=cl-view-table`
 
 ## Siehe auch
 

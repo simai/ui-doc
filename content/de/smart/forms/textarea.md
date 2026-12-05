@@ -264,12 +264,12 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 | | |
 |:---|:---|
 | Tag | `<sf-input-textarea>`, Vertrag `smart.input-textarea` Version `1.14.0` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Liest sich wie ein Textfeld; eine Beschriftung oder `aria-label` benötigt wird; mit der Tastatur: `Tab`; eine gewöhnliche Berichtigung des mehrzehnfachen Texts. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-textarea` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-textarea` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-textarea` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-textarea` |
 
 ## Siehe auch
 

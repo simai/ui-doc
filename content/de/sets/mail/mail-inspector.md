@@ -7,14 +7,7 @@ description: "Zeigt Kopfleiste, Pfad, Registerkarten, Abschnitte und Felder eine
 
 :badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
 
-Die Eigenschaften stehen in der rechten Spalte des E-Mail-Editors. Hier
-konfigurieren Nutzer den ausgewählten Block über eine Kopfleiste mit
-Aktionen, einen Pfad, Registerkarten, Abschnitte und die verschiedenen
-Feldtypen des Editors. `<sf-mail-inspector>` rendert ein Formular aus
-Daten. Die Anwendung liefert Feldwerte, Fehler, Hilfetexte und
-Platzhalter in der gewünschten Sprache, verarbeitet die Aktionen
-und übergibt das Formular erneut. Sie ist für die E-Mail, die
-Speicherung und die Prüfung von Adressen zuständig.
+Im Eigenschaftenbereich konfigurieren Sie den ausgewählten Block in einem Formular mit Kopfzeile, Aktionen, Pfad, Tabs, Abschnitten und den Feldern des Editors. Die Anwendung liefert Werte, Fehler, Hilfetexte und Platzhalter in der Sprache der Person. Sie verwaltet die E-Mail-Daten und die Speicherung und prüft die Adressen. Der Eigenschaftenbereich meldet die Aktionen und zeigt das aktualisierte Formular an. Platzieren Sie ihn rechts neben der E-Mail-Arbeitsfläche.
 
 **Komponente aus dem Paket `mail`.** Sie gehört zu [SIMAI Mail](/de/sets/mail/)
 (`simai/ui-mail`, npm `@simai-studio/mail`) und steht unter der

@@ -131,12 +131,12 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 | | |
 |:---|:---|
 | Tag | `<sf-display-settings>`, Vertrag `smart.display-settings`, Version `1.3.0` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Kein Ladeplatzhalter. Siehe [Platz vor dem Laden reservieren](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Gruppe angekündigt. Vergeben Sie einen Namen mit `label` oder `aria-label`. Mit Tab erreichen Sie den Auslöser und alle Schaltflächen im Panel. Eingabe oder Leertaste aktiviert eine Schaltfläche. Im Modus `disclosure` schließt Escape das Panel und bringt den Fokus zum Auslöser zurück. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/display-settings` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-display-settings` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/display-settings` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-display-settings` |
 
 ## Siehe auch
 

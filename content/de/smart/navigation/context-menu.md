@@ -5,7 +5,7 @@ description: "Zeigt wenige Aktionen zu einem Objekt und lässt sich mit den übl
 
 # Kontextmenü
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
 
 Das Kontextmenü zeigt eine kurze Liste von Aktionen für eine Seite, Tabellenzeile, Datei oder ein Profil. Die Einträge kommen aus Daten und lassen sich per Tastatur bedienen. `openFor` öffnet das Menü an einer Schaltfläche und verwaltet es danach. Für eine Formularauswahl verwenden Sie [Dropdown-Liste](/de/smart/navigation/dropdown/), für mehrere Einstellungen [Einstellungen](/de/smart/navigation/settings/).
 
@@ -334,13 +334,13 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 
 | | |
 |:---|:---|
-| Tag | `<sf-menu-context>`, Vertrag `smart.menu-context` Version `1.28.0` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-menu-context>`, Vertrag `smart.menu-context` Version `1.28.2` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Es liegen keine Vorlagen vor. Weitere Informationen – [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Lesen Sie als Menü; Sie benötigen eine Beschriftung oder `aria-label`; mit der Taste: `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Leerzeichen`, `Esc`, `Tab`; Suchen Sie nach den ersten Buchstaben. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/menu-context` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-menu-context` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
 
 ## Siehe auch
 

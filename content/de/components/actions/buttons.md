@@ -6,7 +6,7 @@ profile: reference
 
 # Schaltflächen
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.23.0]{variant=outline scheme=on-surface size=1/2}
 
 Eine Schaltfläche löst eine Aktion auf der aktuellen Seite aus, etwa Änderungen speichern, ein Formular absenden oder eine Auswahl bestätigen. Für die Navigation zu einer anderen Seite verwenden Sie einen Link, für eine Aktion ohne sichtbare Beschriftung eine [Symbolschaltfläche](/de/components/actions/icon-buttons/).
 

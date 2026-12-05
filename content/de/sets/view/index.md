@@ -46,7 +46,7 @@ Paketausgabe mit den aufgeführten Komponentenversionen.
 
 Die Angaben stammen aus dem Ausgabeverzeichnis `@simai-studio/sets` und den Paketmetadaten.
 
-- Version: **1.20.1**, Ausgabe `view-576ff3348e33` vom 28.11.2026, erstellt mit SIMAI Framework `ui-4f5678e8c0ed` (Kern `>=1.69.0`)
-- Komponenten: `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2 (Vorschau), `sf-view-board` 1.5.2 (Vorschau), `sf-view-cards` 1.5.4 (Vorschau), `sf-view-calendar` 1.3.3 (Vorschau)
+- Version: **1.21.0**, Ausgabe `view-b3726e054f88` vom 30.11.2026, erstellt mit SIMAI Framework `ui-23a7f858ed53` (Kern `>=1.69.0`)
+- Komponenten: `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2 (Vorschau), `sf-view-board` 1.5.2 (Vorschau), `sf-view-cards` 1.5.4 (Vorschau), `sf-view-calendar` 1.3.3 (Vorschau)
 - npm-Paket: `@simai-studio/view`, auf der Seite — `data-sf-sets="view"`
 - Lizenz: Pro — kostenlos für Kleinunternehmen und nichtkommerzielle Nutzung, sonst kommerzielle SIMAI-Lizenz

@@ -7,11 +7,7 @@ description: "Eingabe von Chatnachrichten und Anhängen mit Senden per Enter, Ze
 
 :badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-composer>` nimmt Chatnachrichten und Anhänge auf. Das Feld wächst
-bis auf acht Zeilen, Enter sendet und Umschalt+Enter fügt einen Zeilenumbruch
-ein. Die Komponente prüft ausgewählte Dateien und meldet sie der Anwendung.
-Die Anwendung lädt sie hoch und liefert ihren Status über `files` als
-Dateimarker zurück. Über die Annahme entscheidet der Server.
+Im Chat-Eingabefeld schreiben Sie Fragen und hängen Dateien an. Das Textfeld wächst auf bis zu acht Zeilen. Enter sendet die Nachricht, Umschalt+Enter fügt einen Zeilenumbruch ein. Die Komponente prüft die Dateien und meldet die Auswahl. Die Anwendung lädt die Dateien hoch und entscheidet, welche sie annimmt. Verwenden Sie das Eingabefeld für einen individuell aufgebauten Chat. Im Chatfenster ist es bereits enthalten.
 
 **Komponente aus dem Paket `chat`.** Sie gehört zu [SIMAI Chat](/de/sets/chat/)
 (`simai/ui-chat`, npm `@simai-studio/chat)) und steht unter der
@@ -121,8 +117,8 @@ Die öffentlichen Variablen sind `--sf-chat-composer-background-color`,
 
 ## API-Referenz
 
-Dieser Abschnitt stammt aus dem Manifest der Komponente in `chat-781e310b0302`
-für Framework `ui-da57c86bfa12`. Er wird mit der Paketausgabe aktualisiert.
+Dieser Abschnitt stammt aus dem Manifest der Komponente in `chat-1b76c55e12c8`
+für Framework `ui-22467e65a6a9`. Er wird mit der Paketausgabe aktualisiert.
 Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine Eigenschaft in camelCase, etwa
@@ -190,8 +186,8 @@ Gemeinsame Ereignisse stehen unter
 
 ### Quelle
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
 
 ## Siehe auch
 

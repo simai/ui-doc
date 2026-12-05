@@ -5,7 +5,7 @@ description: "Zeigt ausgewählte oder angehängte Dateien mit Name, Größe, Vor
 
 # Dateivorschau
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
 
 Die Dateivorschau zeigt eine bereits ausgewählte oder angehängte Datei mit Symbol oder Miniaturansicht, Name und Größe sowie zwei Schaltflächen zum Herunterladen und Entfernen. Für die Auswahl und den Upload von Dateien verwenden Sie [Datei-Upload](/de/smart/forms/file-upload/).
 
@@ -187,13 +187,13 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 
 | | |
 |:---|:---|
-| Tag | `<sf-file-preview>`, Vertrag `smart.file-preview`, Version `1.5.6` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-file-preview>`, Vertrag `smart.file-preview`, Version `1.6.1` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Blockförmiger Platzhalter beim Laden des Codes mit `data-sf-skeleton="block"`. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Gruppe gelesen. Benötigt eine Beschriftung oder `aria-label`. Tastatur: `Tab`, Eingabe und Leertaste. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/file-preview` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-file-preview` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-preview` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-preview` |
 
 ## Siehe auch
 

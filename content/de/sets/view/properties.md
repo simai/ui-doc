@@ -5,7 +5,7 @@ description: "Zeigt die Felder eines Datensatzes in Abschnitten und Gruppen. Än
 
 # Datensatzkarte
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
 
 Die Datensatzkarte zeigt ein einzelnes Objekt, etwa eine Bestellung, ein Produkt,
 ein Profil oder die Einstellungen einer Website. Sie gliedert die Felder in
@@ -500,7 +500,7 @@ Weitere Attribute stehen in der API-Referenz.
 ## API-Referenz
 
 Die Referenz stammt aus dem Komponentenmanifest des Pakets `view`, Ausgabe
-`view-576ff3348e33`, für die Framework-Ausgabe `ui-da57c86bfa12`. Sie wird mit
+`view-b3726e054f88`, für die Framework-Ausgabe `ui-22467e65a6a9`. Sie wird mit
 der Paketausgabe aktualisiert. Korrigieren Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine Eigenschaft in camelCase, beispielsweise
@@ -511,7 +511,7 @@ Zu jedem Attribut gehört eine Eigenschaft in camelCase, beispielsweise
 |:---|:---|
 | Tag | `<sf-view-properties>` |
 | Zweck | Zeigt die Felder eines Objekts in Abschnitten und Gruppen. Jeder Eigenschaftstyp hat eigene Renderer. Die Anwendung liefert die Daten über eine eigene Schnittstelle. Die Karte speichert die Änderungen einer Gruppe per Schaltfläche in einer Revision. Werte für Referenzfelder lädt sie seitenweise. Die Datensatzkarte ergänzt die Datenansicht für mehrere Datensätze. |
-| Vertrag | `smart.view-properties`, Version `1.33.1` |
+| Vertrag | `smart.view-properties`, Version `1.33.2` |
 | Bereitstellung | Paket `view` (`SF_BOOT_CONFIG.packages.view`) |
 | [Lebenszyklus](/de/guide/smart-components/quality/#qualitätsprofil) | Experimentell. Die API kann sich zwischen Ausgaben ändern. |
 | [Einsatzbereitschaft](/de/guide/smart-components/quality/#qualitätsprofil) | `host-required` |
@@ -580,7 +580,7 @@ Zu jedem Attribut gehört eine Eigenschaft in camelCase, beispielsweise
 - `save-text` — `string`. Beschriftung zum Speichern der geöffneten Gruppe in einer Revision.
 - `section-icon-text` — `string`. Zugänglicher Name der Symbolauswahl für einen Abschnitt im Anordnungsmodus.
 - `section-icons` — `string`, standardmäßig leer. Für Abschnitte verfügbare Symbolnamen, getrennt durch Leerzeichen oder Kommas, zum Beispiel `star flag`. Ist das Attribut leer, stehen 120 häufig verwendete Symbole zur Verfügung. Eine eigene Liste ersetzt diese Auswahl.
-- `sections-as` — `string`, Standard `list`, Werte: `list`, `tabs`. `list` zeigt viele Abschnitte als Liste links neben den Gruppen. `tabs` zeigt wenige Abschnitte als Tabzeile über den Gruppen. Seit 1.22.0 hängt die Darstellung bei fehlender Angabe vom Einbauort ab: In einem seitlichen Panel (`panel`) erscheint eine Liste, auf der Seite erscheinen Tabs. Ein ausdrücklich gesetzter Wert hat Vorrang. Das seitliche Panel wird bei einer Liste um deren Spalte breiter, damit die Felder `panel-size` behalten. Die Abschnitte stehen untereinander. Auch `full` behält die Spalte, auf einem Telefon erscheinen die Einträge als Liste von Zeilen.
+- `sections-as` — `string`, Standard `list`, Werte: `list`, `tabs`. `list` zeigt viele Abschnitte als Liste links neben den Gruppen. `tabs` zeigt wenige Abschnitte als Tabzeile über den Gruppen. Die Darstellung richtet sich bei fehlender Angabe nach dem Einbauort: In einem seitlichen Panel (`panel`) erscheint eine Liste, auf der Seite erscheinen Tabs. Ein ausdrücklich gesetzter Wert hat Vorrang. Das seitliche Panel wird bei einer Liste um deren Spalte breiter, damit die Felder `panel-size` behalten. Die Abschnitte stehen untereinander. Auch `full` behält die Spalte, auf einem Telefon erscheinen die Einträge als Liste von Zeilen.
 - `sections-label` — `string`. Zugänglicher Name der Abschnittsliste. Ohne Angabe gilt der Text der Seitensprache.
 - `shared-layer-text` — `string`. Beschriftung der allen sichtbaren Ebene. Fehlt die Berechtigung zum Bearbeiten, bleibt sie deaktiviert mit der Begründung der Anwendung sichtbar.
 - `show-rare` — `boolean`, Standard `false`. Zeigt Abschnitte, Gruppen und Felder, die die Anwendung als selten verwendet kennzeichnet. Das ändert nur die Darstellung und speichert keine Werte.
@@ -651,7 +651,7 @@ Bedeutung der Verben in Ereignisnamen steht unter
 Die allgemeinen Ereignisse des Basiselements stehen unter
 [Komponentenmodell → Basisschnittstelle](/de/guide/smart-components/model/#basisschnittstelle).
 
-- `sf-view-properties-close` — `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. Fordert das Schließen des Panels an, etwa über seine Schließen-Schaltfläche, Esc, einen Klick auf den abgedunkelten Bereich oder »Abbrechen«. Enthält die Anzahl der Felder, deren Werte verloren gingen: geänderte, noch nicht gespeicherte Felder und angefangene Eingaben ohne vollständigen Wert. Ab 1.18.0 fragt die Karte bei ungespeicherten Eingaben vorher nach. `asked` ist `true`, wenn »Ohne Speichern schließen« bereits gewählt wurde und die Anwendung nicht erneut fragen muss.
+- `sf-view-properties-close` — `detail`: `{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`. Fordert das Schließen des Panels an, etwa über seine Schließen-Schaltfläche, Esc, einen Klick auf den abgedunkelten Bereich oder »Abbrechen«. Enthält die Anzahl der Felder, deren Werte verloren gingen: geänderte, noch nicht gespeicherte Felder und angefangene Eingaben ohne vollständigen Wert. Die Karte fragt bei ungespeicherten Eingaben vorher nach. `asked` ist `true`, wenn »Ohne Speichern schließen« bereits gewählt wurde und die Anwendung nicht erneut fragen muss.
 - `sf-view-properties-open-full` — `detail`: `{ id: any, address: string, record_id: any }`. Fordert an, das Objekt auf der eigenen Seite unter der von der Anwendung gelieferten Adresse zu öffnen.
 - `sf-view-properties-saved` — `detail`: `{ id: any, revision?: string }`. Meldet nach erfolgreichem Speichern (`group.save` oder `record.save`) `{id, revision}`.
 - `sf-view-properties-failed` — `detail`: `{ reason: string, message?: string }`. Meldet nach einem fehlgeschlagenen Ladevorgang `{reason, message}` mit dem Fehlercode der Anwendung (record-unknown bei einer veralteten Referenz) und ihrer Meldung.
@@ -682,8 +682,8 @@ Die allgemeinen Ereignisse des Basiselements stehen unter
 
 ### Quelle
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties/rule.js#name=cl-view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties/rule.js#name=cl-view-properties`
 
 ## Siehe auch
 

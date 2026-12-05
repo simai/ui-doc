@@ -6,7 +6,7 @@ profile: reference
 
 # Tooltip
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.3]{variant=outline scheme=on-surface size=1/2}
 
 Ein Tooltip erklärt ein Element kurz, wenn der Mauszeiger darüber steht oder es den Tastaturfokus erhält. Platzieren Sie für die Bedienung notwendige Informationen direkt auf der Seite: Auf Touchscreens erscheint der Tooltip erst nach längerem Drücken.
 

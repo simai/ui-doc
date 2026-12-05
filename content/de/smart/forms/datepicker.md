@@ -5,7 +5,7 @@ description: "Wählt ein Datum, Datum und Uhrzeit, eine Uhrzeit oder einen Zeitr
 
 # Kalender
 
-:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
 
 Im Kalender wählen Sie ein Datum oder einen Zeitraum und wechseln zwischen Monaten und Jahren. Sie können auch ein Datum mit Uhrzeit oder nur die Uhrzeit auswählen. Verwenden Sie den Kalender, wenn ein Datum leichter zu finden als einzutippen ist. Für vorwiegende Tastatureingabe reicht ein [Eingabefeld](/de/smart/forms/inputs/).
 
@@ -348,13 +348,13 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 
 | | |
 |:---|:---|
-| Tag | `<sf-input-date>`, Vertrag `smart.input-date` Version `1.18.1` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-input-date>`, Vertrag `smart.input-date` Version `1.18.2` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Probed: kann sich in zukünftigen Ausgaben ändern; wird in Produkten verwendet. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Dialog ausgegeben. Geben Sie eine Beschriftung oder `aria-label` an. Tastatur: `Tab`, `Shift+Tab`, `Enter`, `Leerzeichen`, `Esc`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `PageUp`, `PageDown`. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-date` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-date` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-date` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-date` |
 
 ## Siehe auch
 

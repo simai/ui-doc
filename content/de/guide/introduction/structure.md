@@ -76,12 +76,12 @@ Aufbau eines Produktpakets:
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "a3c7589a8d328ec67a2e7293aa83067c07e32c4a"
+      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
     }
   }
   ```
 
-  `schema` muss exakt diesen Wortlaut haben. `source.repository` ist immer `simai/ui-source`. `source.revision` ist der vollständige Quellcommit, aus dem der gewählte Framework-Release gebaut wurde (Feld `build_inputs.source.commit` im [Release-Eintrag](/de/guide/connection/delivery/#release-und-release-eintrag); im Beispiel ist dies die Revision von `ui-da57c86bfa12`). `package` ist optional und muss, falls vorhanden, mit dem Paketnamen im Build übereinstimmen. Andere Felder liest der Build nicht.
+  `schema` muss exakt diesen Wortlaut haben. `source.repository` ist immer `simai/ui-source`. `source.revision` ist der vollständige Quellcommit, aus dem der gewählte Framework-Release gebaut wurde (Feld `build_inputs.source.commit` im [Release-Eintrag](/de/guide/connection/delivery/#release-und-release-eintrag); im Beispiel ist dies die Revision von `ui-22467e65a6a9`). `package` ist optional und muss, falls vorhanden, mit dem Paketnamen im Build übereinstimmen. Andere Felder liest der Build nicht.
 - **Komponentenregel.** Die Datei `src/smart/<Ordner>/rule.js` deklariert genau eine Regel `cl-<Ordner>` als einfache Daten, ohne reguläre Ausdrücke, Funktionen oder das Feld `package`:
 
   ```js
@@ -326,7 +326,7 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 Ohne `gh` können Sie dieselben Dateien unter `https://github.com/simai/ui-pro/releases/download/<Release>/<Datei>` herunterladen. Beim Entpacken entsteht der Ordner `smart/`. Geben Sie dessen Adresse auf der Seite als `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<Paket-Commit>/smart'}` an. Entpacken Sie das Archiv nur, wenn die SHA-256-Prüfsumme übereinstimmt.
 
-Unter denselben Voraussetzungen erzeugt `sf-build package` aus den Quellen ein bytegleiches Archiv mit derselben veröffentlichten SHA-256-Prüfsumme. Dazu werden drei öffentliche Repositorys in festgeschriebenen Revisionen benötigt: `simai/ui-builder` mit dem Build-Werkzeug (Installation und Aufruf stehen in der [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)), `simai/ui-source` mit dem Framework-Quellcode in der durch `components/framework.lock.json` festgelegten Revision (für diesen Release: `a3c7589a8d328ec67a2e7293aa83067c07e32c4a`) und `simai/ui-pro` mit dem Paketquellcode. Das Beispiel reproduziert den Release `ui-da57c86bfa12`. `<ui-builder>`, `<ui-source>` und `<ui>` sind Pfade zu den Arbeitskopien. `<ui>` steht auf dem aktuellen Branch `main`.
+Unter denselben Voraussetzungen erzeugt `sf-build package` aus den Quellen ein bytegleiches Archiv mit derselben veröffentlichten SHA-256-Prüfsumme. Dazu werden drei öffentliche Repositorys in festgeschriebenen Revisionen benötigt: `simai/ui-builder` mit dem Build-Werkzeug (Installation und Aufruf stehen in der [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)), `simai/ui-source` mit dem Framework-Quellcode in der durch `components/framework.lock.json` festgelegten Revision (für diesen Release: `4b03a636dfc51e23d0976e230eca0d18730b031c`) und `simai/ui-pro` mit dem Paketquellcode. Das Beispiel reproduziert den Release `ui-22467e65a6a9`. `<ui-builder>`, `<ui-source>` und `<ui>` sind Pfade zu den Arbeitskopien. `<ui>` steht auf dem aktuellen Branch `main`.
 
 1. **Build.** Der Paketordner ist `components` im Repository `simai/ui-pro`. Verwenden Sie als Revision den Paket-Commit für den gewünschten Release. Das ist der letzte Commit, der `components` geändert hat; er steht im Paketnachweis unter `package_source.revision`. Siehe [Release und Release-Eintrag](/de/guide/connection/delivery/#release-und-release-eintrag).
 
@@ -342,7 +342,7 @@ Unter denselben Voraussetzungen erzeugt `sf-build package` aus den Quellen ein b
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **Nachweis prüfen.** Der Befehl endet mit Code `0` und `status: "PASS"`. In `build/pro/package-receipt.json` muss `framework.release` den Wert `ui-da57c86bfa12` haben, `package_source.revision` dem Commit aus Schritt 1 entsprechen und `package_reference.status` den Wert `agrees` haben.
+2. **Nachweis prüfen.** Der Befehl endet mit Code `0` und `status: "PASS"`. In `build/pro/package-receipt.json` muss `framework.release` den Wert `ui-22467e65a6a9` haben, `package_source.revision` dem Commit aus Schritt 1 entsprechen und `package_reference.status` den Wert `agrees` haben.
 3. **Einbindung.** Legen Sie `build/pro/smart` im öffentlichen Ordner des Projekts unter einem Pfad mit dem Paket-Commit ab, beispielsweise `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`. Deklarieren Sie das Paket vor `core.js`:
 
    ```js

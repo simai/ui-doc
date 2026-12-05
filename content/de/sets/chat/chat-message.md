@@ -7,11 +7,7 @@ description: "Zeigt eine einzelne Nachricht: eine formatierte Assistentenantwort
 
 :badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-message>` rendert eine einzelne Chatnachricht: eine formatierte
-Assistentenantwort mit Quellen, Prüfstatus und Bewertung, eine Nutzerfrage
-mit Dateien oder mit der Vorlage `person` einen Beitrag in einem Gespräch
-zwischen Personen. Das Element meldet jede Aktion als Ereignis. Die
-Anwendung interpretiert die Ereignisse und kommuniziert mit dem Server.
+Die Komponente zeigt eine einzelne Nachricht an: eine Antwort des Assistenten mit Formatierung, Quellen, Prüfhinweis und Bewertung oder eine Frage mit Dateianhängen. Die Vorlage `person` zeigt Nachrichten zwischen Personen an. Die Komponente meldet jede Benutzeraktion an die Anwendung, die über die Verarbeitung entscheidet und den Versand übernimmt. Verwenden Sie die Komponente für einen individuell aufgebauten Nachrichtenverlauf.
 
 **Komponente aus dem Paket `chat`.** Sie gehört zu [SIMAI Chat](/de/sets/chat/)
 (`simai/ui-chat`, npm `@simai-studio/chat`) und steht unter der
@@ -158,8 +154,8 @@ Die Komponente liest die öffentlichen CSS-Variablen
 
 ## API-Referenz
 
-Dieser Abschnitt stammt aus dem Manifest der Komponente in `chat-781e310b0302`
-für Framework `ui-da57c86bfa12`. Er wird mit der Paketausgabe aktualisiert.
+Dieser Abschnitt stammt aus dem Manifest der Komponente in `chat-1b76c55e12c8`
+für Framework `ui-22467e65a6a9`. Er wird mit der Paketausgabe aktualisiert.
 Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine Eigenschaft in camelCase, etwa
@@ -227,8 +223,8 @@ Gemeinsame Ereignisse stehen unter
 
 ### Quelle
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message/rule.js#name=cl-chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message/rule.js#name=cl-chat-message`
 
 ## Siehe auch
 

@@ -5,7 +5,7 @@ description: "Zeigt für ausgewählte Datensätze die Anzahl, mögliche Sammelak
 
 # Sammelaktionen
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
 
 Sobald in einer Liste Einträge ausgewählt sind, erscheint die Leiste für Sammelaktionen. Sie zeigt die Anzahl, bis zu drei Aktionsschaltflächen, ein Menü für weitere Aktionen und eine Schaltfläche zum Aufheben der Auswahl. Tabellen, Karten, Galerien, Bäume und einfache Listen können dieselbe Leiste verwenden. Die Liste verwaltet die Auswahl und führt Aktionen aus. Die Leiste zeigt den Stand und meldet die angeforderte Aktion.
 
@@ -143,9 +143,9 @@ Das Kreuz und Escape lösen `sf-bulk-actions-clear` mit `reason: button` bzw. `e
 | `count` | Ganzzahl | `0` | ab 0 | Größe der Auswahl. 0 blendet die Leiste aus und behält die Live-Region für die Ansage bei. Die Anwendung aktualisiert den Wert bei jeder Auswahländerung. |
 | `page-count` | Ganzzahl | `0` | ab 0 | Anzahl sichtbarer Datensätze. Sind alle ausgewählt und gibt es weitere Treffer, erscheint die Option zur Gesamtauswahl. 0 bedeutet unbekannt und blendet die Option aus. |
 | `total` | Zahl | — | ab 0 | Gesamtzahl der Treffer. Ohne Wert oder bei 0 entfällt die Option zur Gesamtauswahl, etwa bei einer cursorbasierten Liste. |
-| `all-selected` | boolesch | nein | — | Alle gefilterten Datensätze sind ausgewählt. Der Zähler nennt die Gesamtzahl, die Option wechselt zur aktuellen Seite und Aktionen erhalten `scope: all`. Die Leiste setzt das Attribut bei Gesamtauswahl und entfernt es bei Wahl der aktuellen Seite, Aufheben der Auswahl oder Abweichung zwischen `count` und `page-count`. |
+| `all-selected` | boolesch | nein | — | Alle Datensätze, die zum Filter passen, sind ausgewählt. Der Zähler zeigt „Alle 240 ausgewählt“, die Option wechselt zu „Nur diese Seite (12)“ und die Aktion verwendet `scope: all`. Im Layout `row` hebt „Auswahl aufheben“ die gesamte Auswahl auf. Die Leiste aktiviert den Zustand bei „Alle N auswählen“ und deaktiviert ihn bei „Nur diese Seite“, beim Aufheben der Auswahl oder sobald `count` nicht mehr mit `page-count` übereinstimmt. |
 | `count-text` | Zeichenfolge | leer | — | Eigener Auswahltext, etwa „3 ausgewählt · 48 einschließlich untergeordneter Einträge“. Ohne Angabe gilt der Standardtext. |
-| `place` | Zeichenfolge | `dock` | `dock`, `top`, `float`, `inline` | `dock` am unteren Rand der Liste und beim Scrollen am Fensterrand. `inline` im Seitenfluss, `top` anstelle der Werkzeugleiste und `float` schwebend unten am Fenster. Element bei `dock` und `inline` hinter, bei `top` vor die Liste setzen. |
+| `place` | Zeichenfolge | `dock` | `dock`, `top`, `float`, `inline`, `row` | `dock` nimmt den gesamten unteren Rand der Liste ein und bleibt beim Scrollen unten. `top` ersetzt die Werkzeugleiste im Hauptcontainer. `float` liegt mittig am unteren Fensterrand. `inline` bildet eine Zeile im normalen Seitenfluss. `row` bildet eine eigene Zeile unter der Ansichtszeile, mit gleicher Höhe und eigener Hintergrundfläche. Die Schließen-Schaltfläche steht am Anfang, die Aktionen folgen direkt auf den Zähler. Die Auswahloption bleibt stets sichtbar. Beim Scrollen bleibt die Leiste unter dem fixierten Anwendungskopf sichtbar, das Ergebnis erscheint als Benachrichtigung. Setze das Element für `dock` und `inline` hinter die Liste, für `top` davor und für `row` unter die Ansichtszeile des Listenkopfs oder direkt vor die Liste. |
 | `size` | Zeichenfolge | `1` | `1/2`, `1`, `2` | Größenstufe für Aktionen und Zähler, zuzüglich `space-1/4` ober- und unterhalb. Daraus ergeben sich z. B. 42 px bei `1/2` und 50 px bei `1`. Standard ist die nächste übergeordnete Größenangabe, sonst `1`. |
 | `label` | Zeichenfolge | — | — | Zugänglicher Name der Region. Standard ist die lokale Bezeichnung für Aktionen auf der Auswahl. |
 | `actions` | Liste | `[]` | — | Aktionen für ausgewählte Datensätze. Bis zu drei beschriftete Schaltflächen mit Rahmen, auf Mobilgeräten eine Symbolschaltfläche. Weitere Aktionen stehen im gemeinsamen Seitenmenü (`SF.menu.open`). Gefährliche Aktionen stehen immer zuletzt. |
@@ -184,13 +184,13 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 
 | | |
 |:---|:---|
-| Tag | `<sf-bulk-actions>`, Vertrag `smart.bulk-actions` in Version `1.3.2` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-bulk-actions>`, Vertrag `smart.bulk-actions` in Version `1.4.1` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: mit eigenem Testszenario dokumentiert und geprüft. Die Erprobung in Produkten steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Benannte Region. Geben Sie eine Beschriftung oder ein `aria-label` an. Tab durchläuft Gesamtauswahl, Aktionen, Menü und Aufheben der Auswahl. Eingabe oder Leertaste aktiviert eine Schaltfläche. Escape hebt die Auswahl auf, wenn der Fokus in der Liste oder Leiste außerhalb eines Menüs, Dialogs oder Eingabefelds liegt. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/bulk-actions` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-bulk-actions` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## Siehe auch
 

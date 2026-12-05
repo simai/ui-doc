@@ -177,12 +177,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-accordion>`, Vertrag `smart.accordion`, Version `1.2.6` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Beim Laden des Codes erscheint ein blockförmiger Platzhalter (der Server setzt `data-sf-skeleton="block"`). Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Die Komponente vergibt den Namen selbst. Tastatur: `Tab`, Eingabe, Leertaste, `↓`, `↑`, Pos1 und Ende. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/accordion` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-accordion` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/accordion` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-accordion` |
 
 ## Siehe auch
 

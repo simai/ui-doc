@@ -116,12 +116,12 @@ Die Komponente löst keine eigenen Ereignisse aus. Gemeinsame Ereignisse stehen 
 | | |
 |:---|:---|
 | Tag | `<sf-change>`, Vertrag `smart.change`, Version `1.2.5` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft, in Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Details unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Keine eigene Screenreader-Rolle. Empfohlen ist ein Feldname oder ein `aria-label`. Sind lange Werte eingeklappt, erreicht `Tab` die Schaltfläche „Änderungen anzeigen“. `Enter` oder die Leertaste zeigt die Werte an oder blendet sie aus. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/change` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-change` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/change` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-change` |
 
 ## Siehe auch
 

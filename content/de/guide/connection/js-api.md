@@ -13,7 +13,7 @@ Komponentenpakete (pro, view, chat, mail, editor, effects, chart) stellen ihre F
 
 ## Namen nach Ebene
 
-Diese Übersicht folgt dem Vertrag des Releases `ui-da57c86bfa12` (`core/contracts/public-js-api.json`) und wird mit jedem Release aktualisiert.
+Diese Übersicht folgt dem Vertrag des Releases `ui-22467e65a6a9` (`core/contracts/public-js-api.json`) und wird mit jedem Release aktualisiert.
 
 ### Kern
 

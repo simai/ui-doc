@@ -5,7 +5,7 @@ description: "Wählt in einem Formular eine oder mehrere Karten mit Titel, Erlä
 
 # Kartenauswahl
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
 
 Bei der Kartenauswahl sind alle Optionen sofort sichtbar. Jede Karte hat einen Titel und eine Erläuterung, bei Bedarf auch Preis und Laufzeit, Bild oder kurze Markierung. Das eignet sich für wenige Optionen, die eine Erklärung brauchen, etwa Versand, Zahlung, Tarife, Module oder Website-Vorlagen. Auf kleinen Bildschirmen stehen die Karten untereinander.
 
@@ -156,7 +156,7 @@ field.addEventListener('change', (event) => {
 | `multiple` | Ja/Nein | nein | — | Es gibt verschiedene Möglichkeiten: Karten funktionieren wie Flaggen, ohne Attribut, eine Variante, Karten funktionieren wie Funkknopfen. |
 | `appearance` | Zeichenfolge | `cards` | `cards`, `list` | `cards` - Varianten von Karten in den Abschnellen `tile`, `list` oder `picture` (C28). `list` (C165 (1)) - eine fertige Gruppe von Flaggen oder Schaltflächen: Beschriftung mit dem Titel (Text `1`, mittlere Fülle) mit ihren „*“ und „?“, ein Hinweis unter ihm, jede Variante - eine Klasse Flagge oder Schaltfläche (wie sie geführt werden sf-checkbox und sf-radio: 40 in der Größe `1`, 60 mit Erklärung; Zweck der Druck - nur Element und seine Worte), Fehler unter der letzten Reihe mit einem Fehlerzeichen; Ikon, Zeichen, Preis, Zeit und Bild der Variante nicht geführt. Bedeutung, Form, Tasten und Ereignisse in beiden Arten sind die gleichen. |
 | `layout` | Zeichenfolge | `tile` | `tile`, `list`, `picture` | Wie die Karten stehen (Lösung des Besitzers C28). tile - Karten im Netz: das Element der Auswahl am Ende der Zeile Name, Name, Beschreibung und Preis auf einem linken Rand, der Preis nach unten nach dem Teiler (Tarif, Module). list - ein Rahmen aus den Zeilen, die von den Linien geteilt sind: das Element der Auswahl am Anfang, Preis und Zeit - eine Stücke am Ende der Zeile der Name (Zuliefer, Zahlung); Columns hier nicht funktioniert. picture - Platten mit dem Bild bis zu den Rand, Beschriftung unter ihm, das Element der Auswahl am Ende der Zeile der Beschriftung; im Feld bereits 30rem (Telefon) jede Platte wird eine Zeile mit dem Bild am Anfang. |
-| `flow` | Zeichenfolge | `auto` | `auto`, `row`, `column` | Wie die Zeilen der Art `list` (C165 (3)); nur bei `list` gelesen, `layout` bleibt bei Karten. `auto` - eine Reihe bis zu drei kurzen Varianten (Name nicht länger als 20 Zeichen, ohne Erklärung), sonst mit einer Stütze; `row` - in der Nähe, über `--sf-space-1`, mit einem Transfer, wo sie nicht platziert werden, und mit einer Stütze im Feld bereits 24rem (Gehalt G2: Telefon, und die Hälfte der Formstücke bleibt eine Reihe); `column` - unter dem anderen. |
+| `flow` | Zeichenfolge | `auto` | `auto`, `row`, `column` | Ordnet Optionen in der Darstellung `list` an. Karten verwenden weiterhin `layout`. `auto` zeigt bis zu drei kurze Optionen nebeneinander, wenn ihre Namen höchstens 20 Zeichen lang sind und keine Beschreibung vorhanden ist. Andernfalls stehen sie untereinander. `row` ordnet Optionen mit einem Abstand von `--sf-space-1` nebeneinander an und bricht nur bei Platzmangel um, auch auf Smartphones. `column` ordnet Optionen immer untereinander an. |
 | `columns` | Zeichenfolge | `auto` | `auto`, `1`, `2`, `3`, `4` | Tile und picture-Netzwerk: Auto füllt die Breite mit Karten nicht mehr -sf-choice-min-inline-size (15rem); die Zahl ist die größte Anzahl der Stücke, weniger dort, wo die Karte bereits geworden wäre, so dass sie auf dem Telefon unter dem anderen stehen. |
 | `label` | Zeichenfolge | leer | — | Beschriftung über den Karten und zugänglicher Gruppenname. Ohne sichtbare Beschriftung übernimmt die Gruppe `aria-label` des Elements. |
 | `hint` | Zeichenfolge | leer | — | Die Zeile unter den Karten; beschreibt die Gruppe. |
@@ -198,13 +198,13 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 
 | | |
 |:---|:---|
-| Tag | `<sf-input-choice>`, Vertrag `smart.input-choice` Version `1.12.1` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-input-choice>`, Vertrag `smart.input-choice` Version `1.12.3` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Es liegen keine Vorlagen vor. Weitere Informationen – [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Es wird als eine Gruppe von Schaltflächen gelesen; Sie benötigen einen Beschriftung oder `aria-label`; aus der Tastatur: eine Option: `Tab` führt auf die gewählte Karte (oder die erste), die Schildkröten gehen zu der Nachbarkarte und wählen sie, vom Ende - zum Anfang; mehrere Optionen: `Tab` geht über jede Karte, `Leerzeichen` enthält und ausschließt sie. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-choice` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-choice` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
 
 ## Siehe auch
 

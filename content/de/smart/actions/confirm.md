@@ -5,7 +5,7 @@ description: "Fragt vor einer Aktion nach, erklärt die Folgen und zeigt anschli
 
 # Bestätigung
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.5.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
 
 Stellen Sie die Frage dort, wo die Person arbeitet: vor dem Löschen einer Datei in ihrer Zeile, beim Entfernen eines Teilnehmers oder beim Zurücksetzen einer Ansicht. Die Komponente zeigt die Folgen, zwei Antworten, den Fortschritt und das Ergebnis an. Die Anwendung führt die Aktion aus. Das Aktivieren einer Schaltfläche meldet die Antwort.
 
@@ -164,7 +164,7 @@ Mit Tab erreichen Sie beide Antworten. Eingabe oder Leertaste aktiviert sie. Esc
 | Attribut | Typ | Standardwert | Werte | Wirkung |
 |:---|:---|:---|:---|:---|
 | `question` | Zeichenfolge | leer | — | Vollständige Frage zu den Folgen, etwa „Datei Bericht.pdf löschen?“. Ohne Frage verwenden Screenreader den lokalisierten Namen „Bestätigung“. |
-| `state` | Zeichenfolge | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | `open` zeigt die Antworten. Aktivieren setzt `pending`. `accepted`, `declined` und `expired` zeigen das Ergebnis. Nach lokaler Ablehnung wird die Fläche ausgeblendet und der Fokus mit sichtbarem Ring zum Auslöser, zu einem nahen Fokusziel oder zum nächsten Element gesetzt. Ein programmgesteuertes `declined` ohne lokale Antwort bleibt sichtbar. |
+| `state` | Zeichenfolge | `open` | `open`, `pending`, `waiting`, `accepted`, `declined`, `expired` | `open` bietet die Antworten an. Beim Betätigen einer Schaltfläche setzt die Komponente `pending`, solange die Antwort übertragen wird. `waiting` zeigt, dass die Antwort gesendet wurde und eine andere Person sie noch bestätigen muss. Die Antwortschaltflächen sind ausgeblendet, unter dem Uhrsymbol steht `waiting-text`. Die Anwendung setzt `waiting` und schaltet anschließend auf `accepted`, `declined` oder `expired`. In diesen drei Zuständen erscheint nur das Ergebnis. Wird die Frage hier abgelehnt, blendet sich die Komponente aus (`hidden`). Der Fokus kehrt mit sichtbarer Markierung zum auslösenden Bedienelement, zu einem fokussierbaren Element in der Nähe oder zum nächsten Element auf der Seite zurück. Setzt die Anwendung `declined` ohne eine Antwort in der Komponente, bleibt die Komponente sichtbar. |
 | `expires-at` | Zeichenfolge | leer | — | Antwortfrist in ISO 8601, etwa `2026-12-01T18:00`. Nach Ablauf meldet `sf-confirm-expired` die Frist einmal. |
 | `confirm-id` | Zeichenfolge | leer | — | Kennung der Frage in der Anwendung, etwa der Zeile oder des Datensatzes. Jedes Ereignis enthält sie. |
 | `disabled` | boolesch | nein | — | Die Hauptaktion bleibt sichtbar, ist aber gesperrt. Abbrechen, Escape und das Schließen des Dialogs bleiben verfügbar. |
@@ -175,6 +175,7 @@ Mit Tab erreichen Sie beide Antworten. Eingabe oder Leertaste aktiviert sie. Esc
 | `size` | Zeichenfolge | `1` | `1/3`, `1/2`, `1`, `2`, `3` | Größenstufe für beide Antworten. Standard ist die Feld- und Schaltflächengröße 1. In einem kompakten Bereich (`data-sf-density="compact"`) fallen die Antworten automatisch eine Stufe kleiner aus. |
 | `accept-text` | Zeichenfolge | — | — | Beschriftung der Zustimmung. Standard ist die lokale Bezeichnung für Bestätigen. |
 | `decline-text` | Zeichenfolge | — | — | Beschriftung der Ablehnung. Standard ist die lokale Bezeichnung für Abbrechen. |
+| `waiting-text` | Zeichenfolge | — | — | Statustext, wenn die Frage im Zustand `waiting` auf die Bestätigung einer anderen Person wartet. Ohne Angabe erscheint „Wartet auf Bestätigung“ in der Sprache der Seite. |
 
 #### Gemeinsame Attribute aller Komponenten
 
@@ -229,13 +230,13 @@ Die Namen der öffentlichen CSS-Variablen sind stabil. Setzen Sie die Werte am E
 
 | | |
 |:---|:---|
-| Tag | `<sf-confirm>`, Vertrag `smart.confirm` in Version `1.5.7` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-confirm>`, Vertrag `smart.confirm` in Version `1.6.0` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: Änderungen in späteren Ausgaben sind möglich. Für den Einsatz muss eine Anwendung über einen Port angebunden sein. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Benannte Gruppe. Die Komponente vergibt den Namen. Tastatur: Tabulator, Eingabe, Leertaste, Escape. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
 
 
 ## Siehe auch

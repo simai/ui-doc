@@ -5,9 +5,9 @@ description: "Vollständiges Chatfenster an der Schnittstelle des Hosts mit Gesp
 
 # Chatfenster
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.14.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-window>` vereint Gesprächsliste, geöffnetes Gespräch, Eingabefeld, Auswahl des Gesprächspartners und „Meine Dateien“. Der Loader lädt die nötigen Komponenten automatisch: [Gesprächsliste](/de/sets/chat/chat-threads/), [Nachrichtenverlauf](/de/smart/content/list-feed/), [Chat-Eingabefeld](/de/sets/chat/chat-composer/), [Gesprächspartner auswählen](/de/sets/chat/chat-interlocutor/) und [Chatnachricht](/de/sets/chat/chat-message/).
+Das Chatfenster vereint Gesprächsliste, geöffnetes Gespräch, Eingabefeld, Auswahl des Gesprächspartners und „Meine Dateien“. Der Loader lädt die nötigen Komponenten automatisch: [Gesprächsliste](/de/sets/chat/chat-threads/), [Nachrichtenverlauf](/de/smart/content/list-feed/), [Chat-Eingabefeld](/de/sets/chat/chat-composer/), [Auswahl des Gesprächspartners](/de/sets/chat/chat-interlocutor/) und [Chatnachricht](/de/sets/chat/chat-message/). Verwenden Sie das Fenster für einen vollständigen Chat.
 
 Das Fenster verwendet die Daten des Hosts und meldet ihm die gewünschten Aktionen. Netzwerkzugriffe, Berechtigungen, Abrechnung, dauerhafte Speicherung und Zustellung übernimmt der Host. Der Zustand des Fensters gilt nur für die aktuelle Seite, etwa eingegebener Text je Gespräch, bereits erneut gestellte Fragen und die Fokusposition.
 
@@ -128,7 +128,7 @@ Mit `x-members-manage` kann der Benutzer die Gruppe verwalten. Der Kopfbereich z
 
 ## API-Referenz
 
-Dieser Abschnitt stammt aus dem Komponentenmanifest des Pakets `chat` der Ausgabe `chat-781e310b0302` auf Basis der Framework-Ausgabe `ui-da57c86bfa12`. Er wird mit der Ausgabe aktualisiert. Ändern Sie Beschreibungen im Manifest.
+Dieser Abschnitt stammt aus dem Komponentenmanifest des Pakets `chat` der Ausgabe `chat-1b76c55e12c8` auf Basis der Framework-Ausgabe `ui-22467e65a6a9`. Er wird mit der Ausgabe aktualisiert. Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine gleichnamige Eigenschaft in camelCase, etwa `searchPlaceholder` für `search-placeholder`. Die Eigenschaft zu `template` heißt `templateName`.
 
@@ -136,7 +136,7 @@ Zu jedem Attribut gehört eine gleichnamige Eigenschaft in camelCase, etwa `sear
 |:---|:---|
 | Tag | `<sf-chat-window>` |
 | Zweck | Vollständiges Chatfenster an der Anwendungsschnittstelle `simai.chat-port` 1.0.0. Es bietet Gespräche mit Archiv, Seitennachladen, Suche und Anheften, das geöffnete Gespräch mit Nachrichten, Vorschlägen, Bewertungen und Aufgabenbeschreibungen, das Eingabefeld mit Dateien und wartenden Fragen, die Gesprächssuche, die Auswahl des Gesprächspartners und „Meine Dateien“. Die Anwendung kommuniziert mit dem Server, übergibt Daten und beantwortet Aktionsanfragen über die Schnittstelle oder `settle`. |
-| Vertrag | `smart.chat-window`, Version `1.14.6` |
+| Vertrag | `smart.chat-window`, Version `1.15.0` |
 | Bereitstellung | Paket `chat` (`SF_BOOT_CONFIG.packages.chat`) |
 | [Lebenszyklus](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell, die API kann sich zwischen Ausgaben ändern |
 | [Einsatzbereitschaft](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | `host-required` |
@@ -240,8 +240,8 @@ Alle Ereignisse werden am Element ausgelöst und steigen im DOM auf. Das Glossar
 
 ### Quelle
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window/rule.js#name=cl-chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window/rule.js#name=cl-chat-window`
 
 ## Siehe auch
 

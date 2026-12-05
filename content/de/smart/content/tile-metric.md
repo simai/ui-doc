@@ -172,12 +172,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-tile-metric>`, Vertrag `smart.tile-metric`, Version `1.6.4` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Blockförmiger Platzhalter, den der Server mit `data-sf-skeleton="block"` ausgibt. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Gruppe gelesen. Sie benötigt eine Beschriftung oder `aria-label`. Link und Schaltfläche haben einen `Tab`-Stopp. Eingabe öffnet den Link, Eingabe oder Leertaste aktiviert die Schaltfläche. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tile-metric` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tile-metric` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tile-metric` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tile-metric` |
 
 ## Siehe auch
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Dropdown-Liste
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.5]{variant=outline scheme=on-surface size=1/2}
 
 Eine aufklappbare Liste spart Platz und erlaubt die Wahl eines oder mehrerer Werte. Die sichtbare Beschriftung eines Eintrags ist von seinem maschinenlesbaren Wert getrennt. Bei wenigen gleichzeitig sichtbaren Optionen eignen sich [Optionsfelder](/de/components/forms/radio/) oder [Kontrollkästchen](/de/components/forms/checkbox/).
 

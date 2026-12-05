@@ -31,8 +31,8 @@ Das Paket verwendet `view`. Geben Sie deshalb beide Pakete an:
 
 Die Angaben stammen aus dem Ausgabeverzeichnis `@simai-studio/sets` und den Paketmetadaten.
 
-- Version: **1.1.2**, Ausgabe `chat-781e310b0302` vom 27.11.2026, erstellt mit SIMAI Framework `ui-4f5678e8c0ed` (Kern `>=1.58.0`)
-- Komponenten: `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- Version: **1.2.0**, Ausgabe `chat-1b76c55e12c8` vom 01.12.2026, erstellt mit SIMAI Framework `ui-4f5678e8c0ed` (Kern `>=1.58.0`)
+- Komponenten: `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - npm-Paket: `@simai-studio/chat`, auf der Seite — `data-sf-sets="chat"`
 - Lizenz: Pro — kostenlos für Kleinunternehmen und nichtkommerzielle Nutzung, sonst kommerzielle SIMAI-Lizenz
 - Benötigtes Paket: `view` `>=1.3.0 <2.0.0`

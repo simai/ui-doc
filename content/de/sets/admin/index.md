@@ -31,8 +31,8 @@ Wenn die Seite sie benötigt, nennt sie beide Pakete: `data-sf-sets="admin view"
 
 Die Angaben stammen aus dem Ausgabeverzeichnis `@simai-studio/sets` und den Paketmetadaten.
 
-- Version: **1.2.3**, Ausgabe `admin-dfdf718c8ae4` vom 27.11.2026, erstellt mit SIMAI Framework `ui-4f5678e8c0ed` (Kern `>=1.67.0`)
-- Komponenten: `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1 (Vorschau), `sf-admin-notifications` 1.0.0 (Vorschau), `sf-admin-activity` 1.0.0 (Vorschau)
+- Version: **1.3.0**, Ausgabe `admin-5e9efe2d552a` vom 30.11.2026, erstellt mit SIMAI Framework `ui-23a7f858ed53` (Kern `>=1.67.0`)
+- Komponenten: `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0 (Vorschau), `sf-admin-notifications` 1.0.0 (Vorschau), `sf-admin-activity` 1.0.0 (Vorschau)
 - npm-Paket: `@simai-studio/admin`, auf der Seite — `data-sf-sets="admin"`
 - Lizenz: Pro — kostenlos für Kleinunternehmen und nichtkommerzielle Nutzung, sonst kommerzielle SIMAI-Lizenz
 - [Paketwebsite admin.simai.io](https://admin.simai.io/)

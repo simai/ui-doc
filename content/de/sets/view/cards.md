@@ -7,11 +7,7 @@ description: "sf-view-cards zeigt Datensätze in einem Raster mit Titelbild, Nam
 
 :badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-cards>` zeigt Datensätze in einem Raster. Jede Karte enthält ein
-Titelbild aus einem Dateifeld, einen Namen und bis zu vier Felder. Die
-verfügbare Breite bestimmt die Zahl der Spalten. Über „Mehr anzeigen“
-fordert das Raster weitere Datensätze bei der Anwendung an und hängt
-sie am Ende an.
+Die Kartenansicht ordnet Datensätze in einem Raster an, dessen Spaltenzahl sich nach der verfügbaren Breite richtet. Jede Karte enthält ein Titelbild aus einem Dateifeld, einen Titel und bis zu vier Felder. Mehr anzeigen fordert weitere Datensätze von der Anwendung an und hängt sie an. Verwenden Sie diese Ansicht, wenn sich Datensätze wie Produkte, Fotos oder Dokumente anhand ihrer Bilder erkennen lassen.
 
 **Komponente aus dem Paket `view`, Vorschau.** Sie gehört zu
 [SIMAI View](/de/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`)
@@ -91,7 +87,7 @@ Fokus an seiner Position.
 ## API-Referenz
 
 Dieser Abschnitt stammt aus dem Manifest der Komponente für die Ausgabe
-`view-576ff3348e33` des Pakets `view` und Framework `ui-da57c86bfa12`. Er
+`view-b3726e054f88` des Pakets `view` und Framework `ui-22467e65a6a9`. Er
 wird mit der Ausgabe aktualisiert. Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine Eigenschaft in camelCase, etwa
@@ -161,5 +157,5 @@ Gemeinsame Ereignisse stehen unter
 
 ### Quelle
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards/rule.js#name=cl-view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards/rule.js#name=cl-view-cards`

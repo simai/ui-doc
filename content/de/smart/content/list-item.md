@@ -170,12 +170,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-list-item>`, Vertrag `smart.list-item`, Version `1.7.1` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: In Produkten im Einsatz und in späteren Ausgaben änderbar. |
 | Vor dem Laden | Zeilenförmiger Platzhalter beim Laden des Codes, den der Server als `data-sf-skeleton="line"` ausgibt. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Keine eigene Screenreader-Rolle. Benötigt Beschriftung oder `aria-label`. Tastatur: `↓`, `↑`, Pos1, Ende, `→`, `←`, Eingabe, Leertaste und Escape. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list-item` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list-item` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
 
 ## Siehe auch
 

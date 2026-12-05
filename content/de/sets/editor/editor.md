@@ -7,9 +7,9 @@ description: "Ein Editor für Layout und Text im selben Seitendokument. Die Bear
 
 :badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
 
-Mit `<sf-editor>` bearbeiten Sie in SIMAI das Layout und den Text einer Seite im selben Dokument. Ein Klick auf den Text startet die Eingabe, ein Klick daneben wählt den Block aus. Mit `Esc` gehen Sie eine Ebene nach oben, mit `Enter` eine Ebene nach unten.
+Der Seiteneditor von SIMAI vereint Layout und Text in einem Dokument. Klicken Sie auf den Text, um zu schreiben, oder daneben, um den Block auszuwählen. Mit `Esc` gehen Sie eine Ebene nach oben, mit `Enter` eine Ebene nach unten.
 
-Nach jeder Änderung meldet das Element `change` mit dem neuen Dokument. Der Host übernimmt die Speicherung. Verwenden Sie `<sf-editor>` für neue Seiten. Er bearbeitet Layout und Text und öffnet die Dokumente des bisherigen [Inhaltseditors](/de/pro/editor/editor-content/) als zusammenhängenden Text. `<sf-editor>` gehört zum Paket [`editor`](/de/sets/editor/). Unter [Eigene Blöcke](/de/sets/editor/blocks/) erfahren Sie, wie Sie den Katalog erweitern.
+Nach jeder Änderung meldet das Element `change` mit dem neuen Dokument. Der Host übernimmt die Speicherung. Verwenden Sie ihn, um Seiten aus Blöcken zusammenzusetzen und den Text direkt zu bearbeiten. Er öffnet die Dokumente des bisherigen [Inhaltseditors](/de/pro/editor/editor-content/) als zusammenhängenden Text. `<sf-editor>` gehört zum Paket [`editor`](/de/sets/editor/). Unter [Eigene Blöcke](/de/sets/editor/blocks/) erfahren Sie, wie Sie den Katalog erweitern.
 
 ## Beispiel
 
@@ -130,7 +130,7 @@ Die Kürzel verwenden die Schreibweise von `data-sf-shortcut` für [Tastenkombin
 
 ## API-Referenz
 
-Dieser Abschnitt stammt aus dem Komponentenmanifest des Pakets `editor` in Ausgabe `editor-bf638d73f3ea` auf Basis der Framework-Ausgabe `ui-da57c86bfa12`. Er wird mit der Ausgabe aktualisiert. Ändern Sie Beschreibungen im Manifest.
+Dieser Abschnitt stammt aus dem Komponentenmanifest des Pakets `editor` in Ausgabe `editor-bf638d73f3ea` auf Basis der Framework-Ausgabe `ui-22467e65a6a9`. Er wird mit der Ausgabe aktualisiert. Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine gleichnamige Eigenschaft in camelCase, zum Beispiel `searchPlaceholder` für `search-placeholder`. Die Eigenschaft zu `template` heißt `templateName`.
 

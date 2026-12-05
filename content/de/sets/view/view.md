@@ -5,12 +5,7 @@ description: "sf-view verbindet Anwendungsdatensätze über eine Datenschnittste
 
 # Ansicht
 
-`<sf-view>` verbindet die Liste mit der Anwendung. Wenn jemand sucht,
-filtert, sortiert, die Seite wechselt oder eine Aktion auslöst, sendet die
-Komponente eine Anfrage wie `query.change` an die Anwendung. Diese liefert
-die Datensätze. Die Ansicht reicht die Antwort an die Tabelle, das Board,
-das Kartenraster oder den Kalender und an die Seitennavigation weiter.
-Die Anwendung verwaltet die Daten und die Netzwerkverbindung.
+Die Datenansicht verbindet eine Liste von Datensätzen mit der Anwendung. Wenn jemand sucht, filtert, sortiert, die Seite wechselt oder eine Aktion auslöst, meldet die Datenansicht die Anfrage. Die Anwendung verwaltet die Datensätze und übernimmt Netzwerkzugriffe. Die Datenansicht reicht die Antwort an Tabelle, Board, Kartenraster oder Kalender und an die Seitennavigation weiter. Verwenden Sie die Datenansicht als Rahmen für jede dieser Darstellungen.
 
 **Komponente aus dem Paket `view`.** Sie gehört zu
 [SIMAI View](/de/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`).

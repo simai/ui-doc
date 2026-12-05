@@ -7,11 +7,7 @@ description: "Listet E-Mails im Editor mit Titelsuche, Sortierung und Zeilenakti
 
 :badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
 
-Die E-Mail-Liste zeigt die E-Mails einer Person im Editor. Sie bietet
-Titelsuche, Sortierung und die Zeilenaktion „Öffnen“. Über „⋯“ lassen
-sich E-Mails kopieren, umbenennen und löschen. `<sf-mail-letters>` meldet
-die Auswahl. Die Anwendung stellt die E-Mails bereit, speichert und
-ändert sie.
+Die Liste zeigt die E-Mails der Person an. Sie können nach dem Titel suchen, die Sortierung ändern und eine E-Mail über ihre Zeile öffnen. Das Menü ⋯ bietet Kopieren, Umbenennen und Löschen an. Die Liste meldet die Auswahl. Die Anwendung liefert, speichert und aktualisiert die E-Mails. Verwenden Sie die Liste auf der Startseite des E-Mail-Editors.
 
 **Komponente aus dem Paket `mail`.** Sie gehört zu [SIMAI Mail](/de/sets/mail/)
 (`simai/ui-mail`, npm `@simai-studio/mail`) und steht unter der

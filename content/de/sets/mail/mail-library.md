@@ -7,11 +7,7 @@ description: "Fügt gruppierte Blöcke mit Kategorien, Suche und Varianten für 
 
 :badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
 
-Die Bibliothek zeigt die Blöcke, die sich in eine E-Mail einfügen lassen.
-Sie gruppiert sie nach Zweck und bietet Kategorien, eine Suche nach
-Name und Beschreibung sowie Varianten für Kopf- und Fußbereich.
-`<sf-mail-library>` meldet, welchen Block jemand wählt. Die Anwendung
-bestimmt, wohin er eingefügt wird, und ändert die E-Mail.
+Die Bibliothek gruppiert verfügbare E-Mail-Blöcke nach ihrem Zweck. Sie bietet Kategoriefilter, eine Suche nach Titel und Beschreibung sowie Varianten für Kopf- und Fußzeile. Jede Zeile meldet die Auswahl. Die Anwendung entscheidet, wo der Block eingefügt wird, und aktualisiert die E-Mail. Platzieren Sie die Bibliothek in der linken Spalte des Editors.
 
 **Komponente aus dem Paket `mail`.** Sie gehört zu [SIMAI Mail](/de/sets/mail/)
 (`simai/ui-mail`, npm `@simai-studio/mail`) und steht unter der

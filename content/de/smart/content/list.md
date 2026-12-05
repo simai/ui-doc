@@ -236,12 +236,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-list>`, Vertrag `smart.list`, Version `1.26.0` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert nur mit einer über einen Port verbundenen Anwendung und kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Beim Laden des Codes zeigt der Server einen Blockplatzhalter mit `data-sf-skeleton="block"`. Beim Laden der Daten zeigt die Komponente ihren eigenen Platzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Liste gelesen. Die Komponente vergibt den Namen. Tastatur: `Tab`, `↑`, `↓`, Pos1, Ende, Eingabe, F2, Umschalt+F10 und Kontextmenütaste. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
 
 ## Siehe auch
 

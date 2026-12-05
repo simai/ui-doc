@@ -5,7 +5,7 @@ description: "Profile auswählen, erstellen, umbenennen, löschen und zurückset
 
 # Profilauswahl
 
-:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.3]{variant=outline scheme=on-surface size=1/2}
 
 In der Profilauswahl verwalten Sie Menüprofile, Datensatzansichten und andere benannte Profile an einer Stelle. Geschlossen sieht sie wie ein Feld mit dem Wert „Profil: Standard“ aus. Im geöffneten Auswahlfenster können Sie Profile direkt verwalten. Das Administrationsmenü und die Eigenschaftenansicht von Larena verwenden diese Komponente.
 
@@ -139,13 +139,13 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-profile-picker>`, Vertrag `smart.profile-picker`, Version `1.9.1` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-profile-picker>`, Vertrag `smart.profile-picker`, Version `1.9.3` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Wird als Menü angekündigt. Vergeben Sie einen Namen mit `label` oder `aria-label`. Tastatur: Pfeiltasten nach oben und unten, Pos1, Ende, Eingabe, Leertaste, F2, Entf und Escape. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/profile-picker` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-profile-picker` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/profile-picker` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-profile-picker` |
 
 ## Siehe auch
 

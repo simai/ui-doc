@@ -6,7 +6,7 @@ profile: reference
 
 # Textfelder
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.14.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
 
 Ein Textfeld erfasst einen kurzen einzeiligen Wert, etwa einen Namen, eine E-Mail-Adresse, ein Passwort oder einen Suchbegriff. Für mehrzeiligen Text verwenden Sie ein [mehrzeiliges Textfeld](/de/components/forms/textarea/), für eine Zahl mit Schrittweite die [Mengeneingabe](/de/components/forms/quantity/).
 

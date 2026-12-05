@@ -233,7 +233,7 @@ Jedes Ereignis der Liste wird mit dem alten Namen und dem gleichen `detail` abge
 
 ### Frühere Namen nach Komponente
 
-Der Abschnitt wird aus den Manifest-Dateien der Version `ui-da57c86bfa12` und Paketdateien zusammengesetzt und wird gemeinsam mit ihnen aktualisiert. Der alte Name bleibt bis zum Datum im letzten Spalte und wird in `SF.deprecations` markiert; in der neuen Struktur verwenden Sie den Namen aus dem ersten Spalte.
+Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Paketdateien zusammengesetzt und wird gemeinsam mit ihnen aktualisiert. Der alte Name bleibt bis zum Datum im letzten Spalte und wird in `SF.deprecations` markiert; in der neuen Struktur verwenden Sie den Namen aus dem ersten Spalte.
 
 #### `<sf-accordion>`
 
@@ -442,6 +442,7 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-da57c86bfa12` und Pa
 | `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status` | `destructive` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
+| Neu: `state="waiting"` und das Attribut `waiting-text` | Vorhandene Zustände: `open`, `pending`, `accepted`, `declined`, `expired` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 
 #### `<sf-confirm-change>`
 
@@ -449,6 +450,7 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-da57c86bfa12` und Pa
 | :--- | :--- | :--- | :--- |
 | `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| Neu: `state="waiting"` und das Attribut `waiting-text` | Vorhandene Zustände: `open`, `pending`, `accepted`, `declined`, `expired` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | Ereignis `sf-confirm-change-answer` | `sf-change-confirm-accept` | funktioniert als Pseudonym | — |
 | Ereignis `sf-confirm-change-answer` | `sf-change-confirm-decline` | funktioniert als Pseudonym | — |
 | Ereignis `sf-confirm-change-expired` | `sf-change-confirm-expire` | funktioniert als Pseudonym | — |
@@ -794,6 +796,7 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-da57c86bfa12` und Pa
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
 | `appearance="rail"` | `appearance="compact"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
+| `first-level="rail"` | `appearance="rail"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | Ereignis `sf-menu-navigate` | `sf-menu:navigate` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-menu-toggle` | `sf-menu:toggle` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 

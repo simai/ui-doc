@@ -6,7 +6,7 @@ profile: reference
 
 # In die Zwischenablage kopieren
 
-:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
 
 Mit einer Schaltfläche lassen sich Befehle, Schlüssel oder Bestellnummern kopieren. Als Quelle dient ein fester Wert oder der Text eines anderen Elements. Platzieren Sie die Schaltfläche neben dem Text. Der Text sollte sichtbar bleiben, damit er sich auch von Hand auswählen lässt. Die [Smart-Komponente zum Kopieren](/de/smart/actions/copy-button/) bringt Beschriftung und Tooltip mit. Für eigene Schaltflächen verwenden Sie die hier beschriebenen Attribute.
 

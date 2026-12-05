@@ -5,7 +5,7 @@ description: "Wählt ein Bild aus und zeigt Vorschau, Dateinamen und Größe. Un
 
 # Bildfeld
 
-:badge[sf-input-image]{variant=outline scheme=on-surface size=1/2} :badge[1.10.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-image]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
 
 Das Bildfeld nimmt ein Bild für ein Formular an, etwa ein Logo, Titelbild, Produktfoto oder Profilbild. Es zeigt eine Vorschau mit Dateinamen und Größe sowie „Ersetzen…“ und „Entfernen“. Dateien lassen sich in das Feld ziehen oder einfügen. Dort können Sie das Bild beschneiden, einen Fokuspunkt setzen und es beschreiben. Für mehrere Dateien verwenden Sie [den Datei-Upload](/de/smart/forms/file-upload/).
 
@@ -241,13 +241,13 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 
 | | |
 |:---|:---|
-| Tag | `<sf-input-image>`, Vertrag `smart.input-image` Version `1.10.7` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-input-image>`, Vertrag `smart.input-image` Version `1.10.8` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Liest sich als Gruppe; eine Signatur oder `aria-label`; mit der Tastatur: `Tab`, `Enter`, `Leerzeichen`. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-image` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-image` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-image` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-image` |
 
 ## Siehe auch
 

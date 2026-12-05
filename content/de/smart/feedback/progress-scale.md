@@ -5,7 +5,7 @@ description: "Zeigt den erledigten Anteil in zehn Segmenten oder einen erreichte
 
 # Fortschrittsskala
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
 
 Die Skala zeigt einen bekannten Fortschritt in zehn Segmenten. Mit `steps` stellt sie zwei bis zehn Stufen dar. Verwenden Sie sie, wenn grobe Schritte besser lesbar sind als einzelne Prozentpunkte, etwa für die Profilvollständigkeit, Vorbereitungsschritte oder belegten Speicherplatz. Für einen kontinuierlichen Upload eignet sich ein [Fortschrittsbalken](/de/smart/feedback/progress-bar/).
 
@@ -134,13 +134,13 @@ Keine komponentenspezifischen Ereignisse. Die gemeinsamen Ereignisse erläutert 
 
 | | |
 |:---|:---|
-| Tag | `<sf-progress-scale>`, Vertrag `smart.progress-scale` in Version `1.5.0` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-progress-scale>`, Vertrag `smart.progress-scale` in Version `1.5.1` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: eigenes Szenario dokumentiert und geprüft, Produkterprobung steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Wird als Indikator vorgelesen. Eine Beschriftung oder ein `aria-label` ist erforderlich. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/progress-scale` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-progress-scale` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-scale` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-scale` |
 
 ## Siehe auch
 

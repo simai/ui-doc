@@ -7,12 +7,7 @@ description: "sf-view-board ordnet Datensätze nach einem Feldwert in Spalten. V
 
 :badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-board>` ordnet Datensätze in Spalten. Die Spalten entsprechen
-den Werten eines Felds, etwa Bestellstatus, Auswahl, verantwortliche
-Person oder Ja und Nein. Eine Karte steht für einen Datensatz. Beim
-Verschieben in eine andere Spalte ändert sich der Feldwert und die
-Anwendung speichert ihn. Der Spaltenkopf zeigt Titel, Anzahl der
-Datensätze und Geldsummen. In der Oberfläche heißt diese Ansicht „Kanban“.
+Das Board gruppiert Datensätze anhand eines Feldwerts in Spalten, etwa nach Bestellstatus, Auswahl, zuständiger Person oder Ja/Nein. Jede Karte steht für einen Datensatz. Wird sie in eine andere Spalte verschoben, speichert die Anwendung den neuen Feldwert. Der Spaltenkopf zeigt Name, Anzahl der Datensätze und Geldsummen. In der Oberfläche heißt diese Ansicht Kanban. Verwenden Sie sie, wenn Datensätze mehrere Phasen durchlaufen.
 
 **Komponente aus dem Paket `view`, Vorschau.** Sie gehört zu
 [SIMAI View](/de/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`)
@@ -128,7 +123,7 @@ Spalte unter einer Spaltenauswahl mit Anzahlen.
 ## API-Referenz
 
 Dieser Abschnitt stammt aus dem Manifest der Komponente für die Ausgabe
-`view-576ff3348e33` des Pakets `view` und Framework `ui-da57c86bfa12`.
+`view-b3726e054f88` des Pakets `view` und Framework `ui-22467e65a6a9`.
 Er wird mit der Paketausgabe aktualisiert. Ändern Sie Beschreibungen
 im Manifest.
 
@@ -197,5 +192,5 @@ Gemeinsame Ereignisse stehen unter
 
 ### Quelle
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board/rule.js#name=cl-view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board/rule.js#name=cl-view-board`

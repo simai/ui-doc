@@ -6,7 +6,7 @@ profile: reference
 
 # Menü
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
 
 Ein Menü führt durch eine Website, einen Bereich oder ein Benutzerkonto und klappt Gruppen mit untergeordneten Bereichen auf. Dieselbe Komponente eignet sich für eine vertikale Seitenleiste, eine horizontale Kopfzeile oder einen Dokumentationsbaum. Für Aktionen an einem ausgewählten Objekt verwenden Sie ein [Kontextmenü](/de/components/navigation/context-menu/). Das [Smart-Menü](/de/smart/navigation/menu/) erzeugt seine Einträge aus Daten und verwaltet aktuelle Seite und Zweigzustände. Das Skript des klassenbasierten Menüs lässt das so erzeugte HTML unverändert.
 

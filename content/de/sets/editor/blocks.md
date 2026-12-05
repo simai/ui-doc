@@ -18,7 +18,7 @@ Ein Block verwendet die vorhandenen Formate von SIMAI Framework:
 
 Das Toolkit liegt unter [`kits/block/`](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block) im Repository von SIMAI Framework. Es enthält eine Vorlage als Ausgangspunkt, einen Generator und ein Prüfwerkzeug für den eigenen Block. Der Link verweist auf den Quellstand der Ausgabe `ui-1ed6b6c9a040`, für die diese Dokumentation erstellt wurde. Die Werkzeuge liegen außerhalb von `src/`, sind nicht Teil des ausgelieferten Pakets und ändern keine Modulversionen.
 
-`sample.quote` (Zitat mit Autor) und `sample.cards` (Block mit Datenquelle, Katalogeintrag, Varianten, Layoutparametern und benanntem Slot) wurden allein mit dem Toolkit erstellt. Beide liegen unter `src/core/kits/block/` und werden im Paket `@simai-studio/ui` vollständig ausgeliefert: `distr/core/kits/block/sample-quote/` und `distr/core/kits/block/sample-cards/`. Der Host kann sie vom CDN laden, etwa von `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/kits/block/sample-quote/type.json`.
+`sample.quote` (Zitat mit Autor) und `sample.cards` (Block mit Datenquelle, Katalogeintrag, Varianten, Layoutparametern und benanntem Slot) wurden allein mit dem Toolkit erstellt. Beide liegen unter `src/core/kits/block/` und werden im Paket `@simai-studio/ui` vollständig ausgeliefert: `distr/core/kits/block/sample-quote/` und `distr/core/kits/block/sample-cards/`. Der Host kann sie vom CDN laden, etwa von `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
 
 ## Schnellstart
 

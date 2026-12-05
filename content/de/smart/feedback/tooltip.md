@@ -5,7 +5,7 @@ description: "Zeigt kurzen Text, eine Erläuterung und einen Pfeil an. Die aufru
 
 # Tooltip
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
 
 Ein Tooltip zeigt kurze Informationen neben einem Element, etwa den aktuellen Wert eines Schiebereglers, eine Erläuterung zu einer Zahl oder ein Tastenkürzel. Die aufrufende Komponente, zum Beispiel der [Bereichsregler](/de/smart/forms/range-slider/), erkennt das Überfahren mit dem Zeiger und positioniert den Tooltip.
 
@@ -98,13 +98,13 @@ Keine komponentenspezifischen Ereignisse. Die gemeinsamen Ereignisse erläutert 
 
 | | |
 |:---|:---|
-| Tag | `<sf-tooltip>`, Vertrag `smart.tooltip` in Version `1.5.5` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-tooltip>`, Vertrag `smart.tooltip` in Version `1.5.6` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Freigegeben und in Produkten im Einsatz. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Als Tooltip erkennbar. Die Komponente vergibt den Namen. Esc schließt den geöffneten Tooltip. Der Fokus bleibt am Auslöser. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tooltip` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tooltip` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
 
 ## Siehe auch
 

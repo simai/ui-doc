@@ -5,7 +5,7 @@ description: "Überschriften und Absätze direkt auf der Seite bearbeiten und Ä
 
 # Inline-Editor
 
-:badge[sf-editor-inline]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor-inline]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
 
 Mit dem Inline-Editor bearbeiten Sie Überschriften und Absätze (`content.heading` und `content.paragraph`) direkt auf der Seite. Das Inhaltsmodell unterstützt Fettdruck, Kursivschrift, Code, Links und eingebettete Komponenten (`badge`, `kbd`, `icon`, `button`). Listen sind im Modell nicht vorgesehen. Der Editor gibt Änderungen als Inhaltsmodell zurück.
 
@@ -128,13 +128,13 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 
 | | |
 |:---|:---|
-| Tag | `<sf-editor-inline>`, Vertrag `smart.editor-inline`, Version `1.13.1` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-editor-inline>`, Vertrag `smart.editor-inline`, Version `1.13.2` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Keine eigene Screenreader-Rolle. Die Komponente setzt ihren Namen selbst. Tastatur: `Strg/Cmd+B`, `Strg/Cmd+I`, `Strg/Cmd+E`, `Strg/Cmd+K`, `Strg/Cmd+Z`, `Strg/Cmd+Umschalt+Z`, `Strg/Cmd+Y`, Eingabe, Umschalt+Eingabe und Escape. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/editor-inline` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-editor-inline` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-inline` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-inline` |
 
 ## Siehe auch
 

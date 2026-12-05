@@ -5,7 +5,7 @@ description: "Wählt einen Wert für Ansichten, Zeiträume oder Farbschemata und
 
 # Segmentierte Auswahl
 
-:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.6]{variant=outline scheme=on-surface size=1/2}
 
 Mit einer segmentierten Auswahl wählen Sie genau einen Wert, der sofort angewendet wird, etwa den Berichtszeitraum, eine Listenansicht, einen Filter oder das Farbschema. Standardmäßig liegt die Auswahlmarkierung auf einer Schiene hinter dem aktiven Segment. Die alternative Darstellung besteht aus bündigen Schaltflächen, von denen die ausgewählte gefüllt ist. Auswahlverhalten, Tastatursteuerung, Ereignisse und Formularanbindung sind bei beiden Formen gleich.
 
@@ -389,13 +389,13 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 
 | | |
 |:---|:---|
-| Tag | `<sf-segmented>`, Vertrag `smart.segmented` in Version `1.8.4` |
-| Auslieferung | Framework-Ausgabe `ui-da57c86bfa12` |
+| Tag | `<sf-segmented>`, Vertrag `smart.segmented` in Version `1.8.6` |
+| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: mit eigenem Testszenario dokumentiert und geprüft. Die Erprobung in Produkten steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Benannte Optionsgruppe. Verwenden Sie ein `aria-label`. Tastatur: Tabulator, Pfeiltasten, Pos1 und Ende. |
-| Quelle | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/segmented` |
-| Klassenregel | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-segmented` |
+| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
+| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
 
 ### Hinweise zur Implementierung
 

@@ -7,12 +7,7 @@ description: "sf-view-calendar zeigt Datensätze nach Datum im Monat, in der Woc
 
 :badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-calendar>` zeigt Datensätze an ihren jeweiligen Tagen. Die
-Monatsansicht hat sechs Wochen, die Wochen- und Tagesansichten haben
-Stundenzeilen, und die Liste ist nach Tagen gruppiert. Mit Maus, Touch
-oder Tastatur lassen sich Termine verlegen oder über ihren Rand
-verlängern. Die neue Position erscheint sofort. Die Anwendung speichert
-die Änderung oder lehnt sie mit einer Begründung ab.
+Der Kalender zeigt Datensätze nach Datum: in einem Monatsraster mit sechs Wochen, einer Wochen- oder Tagesansicht mit Stunden oder einer nach Tagen gruppierten Liste. Verschieben Sie einen Datensatz mit Maus, Touch oder Tastatur auf einen anderen Tag oder eine andere Uhrzeit. Über den Rand passen Sie die Dauer an. Der Kalender zeigt die neue Position sofort an. Die Anwendung speichert die Änderung oder begründet die Ablehnung. Verwenden Sie den Kalender, wenn das Datum für die Datensätze im Vordergrund steht.
 
 **Komponente aus dem Paket `view`, Vorschau.** Sie gehört zu
 [SIMAI View](/de/sets/view/) (`simai/ui-view`, npm `@simai-studio/view`)
@@ -92,7 +87,7 @@ ein Zeitintervall. Der Screenreader kündigt jede Verschiebung an.
 ## API-Referenz
 
 Dieser Abschnitt stammt aus dem Manifest der Komponente für die Ausgabe
-`view-576ff3348e33` des Pakets `view` und Framework `ui-da57c86bfa12`.
+`view-b3726e054f88` des Pakets `view` und Framework `ui-22467e65a6a9`.
 Er wird mit der Paketausgabe aktualisiert. Ändern Sie Beschreibungen
 im Manifest.
 
@@ -170,5 +165,5 @@ Gemeinsame Ereignisse stehen unter
 
 ### Quelle
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
