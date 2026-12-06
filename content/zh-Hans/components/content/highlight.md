@@ -6,7 +6,7 @@ profile: reference
 
 # 代码高亮
 
-:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
 
 代码高亮为 `pre code` 区块中的语法着色，并提供带工具栏的代码区域，其中包含语言名称和复制按钮。适用于文档和开发者界面中的代码示例。正文中的简短标识符仍应使用普通 `code` 元素。
 

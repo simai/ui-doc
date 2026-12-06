@@ -198,7 +198,7 @@ SF.render(set.renderEditField(field, {set: true}, host), document.querySelector(
 | `startFieldUpload(field, items)`, `getFieldUploads(field)` | 文件传输；缺少任一方法时，加载区不可用 |
 | `retryFieldUpload(field, index)` | 重复加载文件 |
 
-过滤器与另一个宿主通信——与表格过滤器窗口状态同步：`getFilterControlValue(key)` 和 `patchTempFilterValue(key, {value, operator})` 用于值，`getFilterOperatorLabel(operator)` 用于操作员单词，`getVisibleFilterOptions(field)` 和 `renderFilterOption(field, option)` 用于选项列表，`getFilterOptionSearch(key)` 和 `patchTempFilterOptionSearch(key, search)` 用于按选项搜索，`getEndpointFilterPage(field)` 和 `loadEndpointFilterPage(field, cursor, search)` 用于来自服务器的选项。`host.size` 设置过滤器元素的层级。
+筛选器的宿主管理表格筛选对话框的状态。使用 `getFilterControlValue(key)` 和 `patchTempFilterValue(key, {value, values, operator, currency})` 读取和更新筛选值。`values` 是粘贴到 `in` 条件中的值列表。对于支持多种货币的金额字段，`currency` 指定货币。运算符标识符采用 `snake_case`，例如 `not_empty`、`last_days` 和 `next_days`。使用 `getFilterOperatorLabel(operator)` 获取运算符的显示名称。使用 `getVisibleFilterOptions(field)` 和 `renderFilterOption(field, option)` 显示选项列表，使用 `getFilterOptionSearch(key)` 和 `patchTempFilterOptionSearch(key, search)` 搜索选项，使用 `getEndpointFilterPage(field)` 和 `loadEndpointFilterPage(field, cursor, search)` 从服务器获取选项。`host.size` 指定筛选控件的尺寸档位。
 
 ## 调用方法
 

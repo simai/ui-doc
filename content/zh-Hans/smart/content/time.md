@@ -134,12 +134,12 @@ description: "根据上下文显示时间：一小时内显示“28 分钟前”
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-time>`，契约 `smart.time`，版本 `1.8.4` |
-| 发行版本 | Framework 版本 `ui-da57c86bfa12` |
+| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 角色为 `time`。建议提供标签或 `aria-label`。按 `Tab` 可移至带提示的独立时间并显示完整时间（位于按钮或链接内时除外）。按 `Escape` 隐藏提示。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/time` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-time` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/time` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-time` |
 
 ## 另请参阅
 

@@ -7,7 +7,7 @@ description: "用 sf-view-calendar 按月、周、日或列表显示记录。通
 
 :badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-calendar>` 按记录的日期显示日程。月视图显示六周，周视图和日视图按小时排列，列表则按天分组。可以用鼠标、触屏或键盘把日程移到其他日期或时间，也可以调整结束时间；使用鼠标或触屏时，拖动日程边缘即可调整时长。日历立即显示改动。应用随后保存更改，或拒绝更改并说明原因。
+日历按日期显示记录，提供六周的月历、按小时划分的周视图或日视图，也可以按天显示列表。可用鼠标、触摸或键盘将记录移到不同日期或时间，也可操作边缘调整时长。日历立即显示新位置，由应用保存变更或说明拒绝原因。日期是主要组织依据时，可使用日历视图。
 
 **本组件属于 `view` 组件集，目前为预览版。** [SIMAI View](/zh-hans/sets/view/) 通过 `simai/ui-view` 和 npm 包 `@simai-studio/view` 提供，采用 [Pro 许可证](/zh-hans/sets/licence/)。当前发行版中的组件版本见[组件集发行信息](/zh-hans/sets/view/#组件集发行信息)。
 
@@ -64,7 +64,7 @@ query.context  // {timeZone: 'Asia/Shanghai', weekStart: 1, locale: 'zh-Hans'}
 
 ## API 参考
 
-本节根据 `view` 组件包发行版 `view-576ff3348e33` 的组件清单生成，对应的 Framework 发行版为 `ui-da57c86bfa12`。参考内容随发行版更新。要修正说明，请修改组件清单。
+本节根据 `view` 组件包发行版 `view-b3726e054f88` 的组件清单生成，对应的 Framework 发行版为 `ui-22467e65a6a9`。参考内容随发行版更新。要修正说明，请修改组件清单。
 
 HTML 属性对应同名的小驼峰式元素属性，例如 `search-placeholder` 对应 `searchPlaceholder`。`template` 对应的元素属性名为 `templateName`。
 
@@ -135,5 +135,5 @@ HTML 属性对应同名的小驼峰式元素属性，例如 `search-placeholder`
 
 ### 源码
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-calendar/rule.js#name=cl-view-calendar`

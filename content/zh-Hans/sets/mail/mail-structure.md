@@ -7,7 +7,7 @@ description: "在邮件编辑器中查看邮件设置、按顺序排列的内容
 
 :badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-mail-structure>` 将编辑器中的邮件显示为列表。第一行是邮件设置，随后按邮件中的顺序列出各个内容块，每块占一行。用户也可以在列表中添加块。组件通过事件通知应用用户想执行的操作。应用保存和修改邮件，再将更新后的列表行传回组件。
+邮件结构面板显示邮件设置、按邮件顺序列出的区块行，以及添加区块的控件。面板负责报告用户请求。应用更新邮件，并返回更新后的区块行。请将面板放在编辑器左栏，紧邻区块库。
 
 **属于 `mail` 组件集。** 此组件随 [SIMAI Mail](/zh-hans/sets/mail/)（`simai/ui-mail`，npm 包 `@simai-studio/mail`）独立于 SIMAI Framework 发行，使用 [Pro 许可证](/zh-hans/sets/licence/)。各组件版本见[组件集发行信息](/zh-hans/sets/mail/#组件集发行信息)。
 

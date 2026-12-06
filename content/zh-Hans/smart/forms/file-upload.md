@@ -304,12 +304,12 @@ await put(item.id, item.file); // 写入 IndexedDB
 | | |
 |:---|:---|
 | 标签 | `<sf-file-upload>`，契约 `smart.file-upload` 版本 `1.6.5` |
-| 发行版本 | Framework 发行版 `ui-da57c86bfa12` |
+| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，组件位置会显示块状占位元素（服务端输出 `data-sf-skeleton="block"`）。详见[代码加载前的占位框](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作按钮。建议提供标签或 `aria-label`，支持 `Tab`、`Enter` 和空格键。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/file-upload` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-file-upload` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-upload` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-upload` |
 
 ## 另请参阅
 

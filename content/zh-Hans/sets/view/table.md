@@ -5,9 +5,11 @@ description: "以表格展示服务端记录，支持搜索、筛选、选择行
 
 # 表格
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.41.1]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.40.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
 
-后台需要按列比较大量商品、订单或用户记录时，可以使用数据视图。表格上方提供搜索和筛选，每行可以选择并执行操作，底部可以翻页。用户还可以调整列。应用负责数据、权限和操作的执行。`<sf-view-table>` 展示传入的数据，通过事件报告用户意图。外层的 `<sf-view>` 通过宿主端口连接应用。两个元素都属于 `view` 组件集。
+需要在管理界面横向比较大量记录时，可使用表格视图。搜索和筛选位于表格上方，选择控件和操作位于各行，分页控件位于下方。用户可自定义列。应用管理数据、权限和操作。表格显示收到的数据并报告用户请求。
+
+`<sf-view-table>` 负责显示表格。`<sf-view>` 封装表格，并通过宿主端口将它连接到应用。两者均属于 `view` 组件集。
 
 **属于 `view` 组件集。** 此组件随 [SIMAI View](/zh-hans/sets/view/)（`simai/ui-view`，npm 包 `@simai-studio/view`）单独发行，采用 [Pro 许可证](/zh-hans/sets/licence/)。各组件的发行版本见[数据视图](/zh-hans/sets/view/#组件集发行信息)。
 
@@ -382,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## API 参考
 
-本节根据 `view` 包的组件清单生成，对应发行版本 `view-576ff3348e33` 和 Framework 版本 `ui-da57c86bfa12`，随发行同步更新。如需修正说明，请修改清单。
+本节根据 `view` 包的组件清单生成，对应发行版本 `view-b3726e054f88` 和 Framework 版本 `ui-22467e65a6a9`，随发行同步更新。如需修正说明，请修改清单。
 
 每个属性都有同名的 camelCase 元素属性，例如 `search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 
@@ -392,7 +394,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 |:---|:---|
 | 标签 | `<sf-view>` |
 | 用途 | 元素管理的数据视图，在独立的数据端口外围提供工具栏、内容区和分页。 |
-| 契约 | `smart.view`，版本 `1.41.1` |
+| 契约 | `smart.view`，版本 `1.42.0` |
 | 分发 | `view` 包（`SF_BOOT_CONFIG.packages.view`） |
 | [生命周期](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 实验性，API 可能随版本更改。 |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | `host-required` |
@@ -518,8 +520,8 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 #### 来源
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view/rule.js#name=cl-view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view/rule.js#name=cl-view`
 
 ### `<sf-view-table>`
 
@@ -527,7 +529,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 |:---|:---|
 | 标签 | `<sf-view-table>` |
 | 用途 | 完整的服务端数据集合视图，支持搜索、筛选、表格设置、行操作、批量操作和分页。 |
-| 契约 | `smart.view-table`，版本 `1.40.1` |
+| 契约 | `smart.view-table`，版本 `1.41.0` |
 | 分发 | `view` 包（`SF_BOOT_CONFIG.packages.view`） |
 | [生命周期](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 实验性，API 可能随版本更改。 |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | `host-required` |
@@ -571,7 +573,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 - `column-search-empty-text`（`string`）。无匹配字段时替换列设置列表的提示。
 - `vertical-scroll`（`string`），默认 `self`，可选值为 `self`、`page`。选择由表格还是页面处理垂直滚动，取两个字符串值之一。
 - `filter-apply-text`（`string`）。筛选对话框的“应用”标签。有草稿时附上将更改的条件数。旧表格设置已移至容器（`sf-view`、`sf-pagination`、`sf-bulk-actions`），支持到 2027-01-01，独立表格会在 `SF.deprecations` 中报告一次使用情况。
-- `layout`（`string`），默认 `auto`，可选值为 `auto`、`table`、`list`。显示表格、紧凑列表或 `auto`（自 1.19.0 起的默认值）。容器宽度低于 `list-below` 像素时，自动模式切换到列表。`table` 始终显示表格，容器较窄时第一列固定并允许横向滚动。启用 `layout-switch` 时优先采用用户选择。
+- `layout`（`string`），默认 `auto`，可选值为 `auto`、`table`、`list`。显示表格、紧凑列表或 `auto`（默认值）。容器宽度低于 `list-below` 像素时，自动模式切换到列表。`table` 始终显示表格，容器较窄时第一列固定并允许横向滚动。启用 `layout-switch` 时优先采用用户选择。
 - `layout-switch`（`boolean`），默认 `false`。工具栏“创建”之前的列表／表格切换控件（含两个图标的 `sf-segmented`）。用户选择保存在表格设置（`preferences-key`、`table-settings-key` 或 `remember-widths`，否则按页面保存）以及已保存视图的设置中。启用后 `layout="table"` 视为 `auto`。小于 `list-below` 时仅显示列表并隐藏切换按钮。旧设置已移至容器（`sf-view`、`sf-pagination`、`sf-bulk-actions`），支持到 2027-01-01，独立表格会在 `SF.deprecations` 中报告一次使用情况。
 - `list-below`（`number`），默认 `600`。容器宽度阈值，单位为像素。自动模式在低于该宽度时显示紧凑列表。
 - `list-fields`（`number`），默认 `3`。紧凑列表中标题下方的字段数，按列优先级选择。
@@ -704,8 +706,8 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 #### 来源
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-table/rule.js#name=cl-view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-table/rule.js#name=cl-view-table`
 
 ## 另请参阅
 

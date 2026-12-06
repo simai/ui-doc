@@ -6,7 +6,7 @@ profile: reference
 
 # 模态框
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
 
 模态框将需要专注的任务放在页面上方，例如确认操作或填写简短表单。窗口打开时，不能与背后的页面交互。较长的独立流程适合使用单独页面；仅需报告结果时，可使用[轻提示](/zh-hans/components/feedback/toast/)。
 
@@ -147,9 +147,9 @@ const modal = new Modal({
 | :--- | :--- | :--- |
 | `--sf-modal--body-inset` | 未指定，由修饰类设置，例如 `[data-sf-modal-surface]`：`var(--sf-focus-room)` | `--sf-modal--body-outset`, `padding`, `--sf-modal--padding-end`, `--sf-modal-surface-padding`, `--sf-modal-surface-gap`, `padding-inline`, `gap`, `padding-bottom`, `padding-block-end`, `padding-block`, `margin-bottom`, `margin-block-end` |
 | `--sf-modal--body-outset` | 未指定，由修饰类设置，例如 `[data-sf-modal-surface]`：`0` | `margin-left`, `margin-right`, `margin-inline` |
-| `--sf-modal--frame` | 未指定，由修饰类设置，例如 `.sf-modal-surface`：`var(--sf-space-2)` | `margin-top`, `margin-block`, `--sf-modal--frame-block`, `--sf-modal--frame-inline`, `--sf-modal-surface-padding`, `padding-top`, `padding-block-start`, `padding-inline`, `padding-bottom`, `padding-block-end`, `padding-block`, `padding-inline-end`, `padding-inline-start`, `--sf-modal--body-outset`, `--sf-modal--question-block`, `--sf-modal--question-inline`, `--sf-modal--padding-end`, `padding` |
-| `--sf-modal--frame-block` | 未指定，由修饰类设置，例如 `.sf-modal-surface`：`var(--sf-modal-padding-block, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))` | `--sf-modal-surface-padding`, `--sf-modal--question-block` |
-| `--sf-modal--frame-inline` | 未指定，由修饰类设置，例如 `.sf-modal-surface`：`var(--sf-modal-padding-inline, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))` | `--sf-modal-surface-padding`, `--sf-modal--body-outset`, `--sf-modal--question-inline`, `padding` |
+| `--sf-modal--frame` | 未指定，由修饰类设置，例如 `.sf-modal-surface`: `var(--sf-space-2)` | `margin-top`, `margin-block`, `--sf-bar--inset`, `margin-inline`, `margin-block-start`, `--sf-modal--frame-block`, `--sf-modal--frame-inline`, `--sf-modal-surface-padding`, `padding-top`, `padding-block-start`, `padding-inline`, `padding-bottom`, `padding-block-end`, `padding-block`, `padding-inline-end`, `padding-inline-start`, `--sf-modal--body-outset`, `--sf-modal--question-block`, `--sf-modal--question-inline`, `--sf-modal--padding-end`, `padding` |
+| `--sf-modal--frame-block` | 未指定，由修饰类设置，例如 `.sf-modal-surface`: `var(--sf-modal-padding-block, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))` | `margin-top`, `margin-block-start`, `--sf-modal-surface-padding`, `--sf-modal--question-block` |
+| `--sf-modal--frame-inline` | 未指定，由修饰类设置，例如 `.sf-modal-surface`: `var(--sf-modal-padding-inline, calc(var(--sf-modal--frame) - var(--sf-modal-surface-border-width)))` | `--sf-bar--inset`, `margin-left`, `margin-right`, `margin-inline`, `--sf-modal-surface-padding`, `--sf-modal--body-outset`, `--sf-modal--question-inline`, `padding` |
 | `--sf-modal--padding-end` | 未指定，由修饰类设置，例如 `.sf-modal--size-question [data-sf-modal-surface]`：`max(0px, calc(var(--sf-modal--question-block) - var(--sf-modal--body-inset)))` | `padding-bottom`, `padding-block-end`, `--sf-modal-surface-padding` |
 | `--sf-modal--question-block` | 未指定，由修饰类设置，例如 `.sf-modal--size-question [data-sf-modal-surface]`：`var(--sf-modal--frame-block)` | `--sf-modal--padding-end`, `--sf-modal-surface-padding` |
 | `--sf-modal--question-inline` | 未指定，由修饰类设置，例如 `.sf-modal--size-question [data-sf-modal-surface]`：`var(--sf-modal--frame-inline)` | `--sf-modal-surface-padding` |

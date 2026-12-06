@@ -140,12 +140,12 @@ document.querySelector('#news').addEventListener('sf-include-load-failed', (even
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-include>`，契约 `smart.include`，版本 `1.2.4` |
-| 发行版本 | Framework 版本 `ui-da57c86bfa12` |
+| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，组件位置显示块状骨架屏（服务器输出 `data-sf-skeleton="block"`）；等待数据时，组件显示自身的占位内容。参见[代码加载前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 组件没有专用的屏幕阅读器角色，会自行设置名称。出错时，按 `Tab` 可移至“重试”按钮，按 `Enter` 或 `空格` 可重试。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/include` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-include` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/include` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-include` |
 
 ## 另请参阅
 

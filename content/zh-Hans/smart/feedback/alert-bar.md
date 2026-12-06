@@ -169,12 +169,12 @@ bar.addEventListener('sf-alert-bar-close', (event) => {
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-alert-bar>`，契约 `smart.alert-bar`，版本 `1.8.0` |
-| 发行版本 | Framework 版本 `ui-da57c86bfa12` |
+| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段，后续版本可能调整。已按组件自身的使用场景编写文档并完成测试，尚未在产品中验证。 |
 | 代码加载前 | 代码加载时，服务器通过 `data-sf-skeleton="block"` 为组件预留块状骨架。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为页面区域，名称由组件提供。`Tab` 依次移至操作链接、已读按钮、当前通知的时间提示、“另有 N 条”以及关闭或折叠按钮。展开后继续按行遍历操作、已读和关闭控件；行内时间只是文本，不占焦点。按 Enter 或空格激活按钮，按 Enter 打开操作链接。在横幅或展开列表中的任意位置按 Escape 可收起列表，并将焦点返回“另有 N 条”。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/alert-bar` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-alert-bar` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert-bar` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert-bar` |
 
 ## 另请参阅
 

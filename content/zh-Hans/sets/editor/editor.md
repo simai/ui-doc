@@ -7,9 +7,9 @@ description: "在同一份文档中编辑页面布局与文字，通过进入或
 
 :badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-editor>` 是 SIMAI 的页面区块编辑器，页面布局和文字都在同一份文档中编辑。点击文字即可输入，点击文字旁边则选中区块；按 `Esc` 返回上一层，按 `Enter` 进入下一层。无需另行切换编辑模式。
+SIMAI 页面编辑器可在同一份文档中编辑区块布局和文字。点击文字可输入，点击文字旁边可选中区块。按 `Esc` 返回上一层，按 `Enter` 进入下一层。
 
-每次更改后，元素都会通过 `change` 事件返回新文档，保存由宿主应用负责。新页面请使用 `<sf-editor>`：它既可编辑布局和文字，也能以连续文本流打开旧版[内容编辑器](/zh-hans/pro/editor/editor-content/)的文档。该组件由 [`editor` 组件包](/zh-hans/sets/editor/)提供。如何为目录添加项目区块，见[自定义区块](/zh-hans/sets/editor/blocks/)。
+每次编辑后，组件通过 `change` 事件返回更新后的文档，由应用负责保存。需要用区块拼装页面并就地编辑文字时，请使用此编辑器。它也可以打开旧版[内容编辑器](/zh-hans/pro/editor/editor-content/)的文档。该组件由 [`editor` 组件集](/zh-hans/sets/editor/)提供。如何为目录添加区块，见[自定义区块](/zh-hans/sets/editor/blocks/)。
 
 ## 示例
 
@@ -130,7 +130,7 @@ editor.addEventListener('sf-editor-page-action', (event) => event.detail.action 
 
 ## API 参考
 
-本节来自 `editor` 组件包发布版本 `editor-bf638d73f3ea` 的组件清单，对应框架版本 `ui-da57c86bfa12`，并随发布版本更新。要修正说明，请修改清单。
+本节来自 `editor` 组件包发布版本 `editor-bf638d73f3ea` 的组件清单，对应框架版本 `ui-22467e65a6a9`，并随发布版本更新。要修正说明，请修改清单。
 
 HTML 属性对应同名的驼峰式元素属性，例如 `search-placeholder` 对应 `searchPlaceholder`。例外是 `template`，其元素属性名为 `templateName`。
 

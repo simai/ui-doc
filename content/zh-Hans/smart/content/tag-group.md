@@ -5,7 +5,7 @@ description: "一组标签共用一个 Tab 焦点，支持方向键和 Delete，
 
 # 标签组
 
-:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.2]{variant=outline scheme=on-surface size=1/2}
 
 标签组将一组[标签](/zh-hans/smart/content/tags/)组织在一起，例如可移除的选中值、列表筛选条件、表格或卡片内的标签以及文章标签。标签组负责间距、以“+N”折叠的单行布局、键盘操作和屏幕阅读器识别的列表语义。页面只需提供标签。在两到五个选项中切换时，使用[分段控件](/zh-hans/smart/actions/segmented/)。
 
@@ -125,13 +125,13 @@ group.addEventListener('sf-tag-close', (event) => event.target.remove());
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-tag-group>`，契约 `smart.tag-group`，版本 `1.2.1` |
-| 发行版本 | Framework 版本 `ui-da57c86bfa12` |
+| 标签 | `<sf-tag-group>`，契约 `smart.tag-group`，版本 `1.2.2` |
+| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为列表。建议使用标签或 `aria-label`。按 Tab 只进入标签行一次；左右方向键在标签与“+N”之间移动，Home 和 End 跳至行首和行尾。Delete 或 Backspace 移除当前聚焦的可移除标签，然后将焦点移至相邻项。在“+N”上按 Enter 或空格打开隐藏标签，按 Escape 关闭。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tag-group` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tag-group` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag-group` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag-group` |
 
 ## 另请参阅
 

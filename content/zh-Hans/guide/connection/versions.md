@@ -5,14 +5,14 @@ description: "记录 Framework 发行版本标识、各产品包的构建记录�
 
 # 版本管理
 
-在项目的依赖记录中，保存 Framework 发行版本标识、每个已接入产品包的构建记录以及加载地址。可使用仓库根目录下的锁定文件，例如 `simai-framework.lock.json`。格式由项目决定，Framework 不读取此文件。没有锁定文件时，根据页面加载 `distr/` 的地址确认版本：若使用 CDN，可查地址中的 npm 版本，包的 `simai` 字段给出发行版本和提交（见 [npm 包](/zh-hans/guide/connection/delivery/#npm-包)）；自托管时则需找到复制该版本时所用的完整提交哈希。将结果写入锁定文件。单凭 `VERSION` 中的编号无法识别发行版本。以下是 `ui-da57c86bfa12` 和基于该版本构建的 `pro` 产品包所需的最少信息：
+在项目的依赖记录中，保存 Framework 发行版本标识、每个已接入产品包的构建记录以及加载地址。可使用仓库根目录下的锁定文件，例如 `simai-framework.lock.json`。格式由项目决定，Framework 不读取此文件。没有锁定文件时，根据页面加载 `distr/` 的地址确认版本：若使用 CDN，可查地址中的 npm 版本，包的 `simai` 字段给出发行版本和提交（见 [npm 包](/zh-hans/guide/connection/delivery/#npm-包)）；自托管时则需找到复制该版本时所用的完整提交哈希。将结果写入锁定文件。单凭 `VERSION` 中的编号无法识别发行版本。以下是 `ui-22467e65a6a9` 和基于该版本构建的 `pro` 产品包所需的最少信息：
 
 ```json
 {
   "framework": {
-    "release": "ui-da57c86bfa12",
-    "commit": "da57c86bfa12fe4449c50b5a412028220d5beb3b",
-    "npm": "@simai-studio/ui@5.20261128.1600",
+    "release": "ui-22467e65a6a9",
+    "commit": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
+    "npm": "@simai-studio/ui@5.20261203.445",
     "distr_archive_sha256": "<runtime_sources.core.archive_sha256 来自发行记录>",
     "distr_tree": "<runtime_sources.core.runtime_tree 来自发行记录>"
   },
@@ -20,7 +20,7 @@ description: "记录 Framework 发行版本标识、各产品包的构建记录�
     "pro": {
       "receipt": "<path-to-package-receipt>",
       "source_revision": "cfaab360bb397013e3eadec139b60b9d9b9f14e4",
-      "framework": "ui-da57c86bfa12",
+      "framework": "ui-22467e65a6a9",
       "manifest_sha256": "<output.manifest_sha256 来自构建记录>"
     }
   }

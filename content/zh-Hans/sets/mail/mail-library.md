@@ -7,7 +7,7 @@ description: "按组浏览邮件块，按类别筛选，按名称或用途搜索
 
 :badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
 
-邮件块库按用途对可用的块进行分组。用户可以通过分类标签筛选块、按名称和用途搜索，也可以选择页眉和页脚的样式。用户选择某一行时，`<sf-mail-library>` 会通知应用。应用负责确定插入位置并更新邮件。
+邮件区块库按用途组织可用区块。用户可以按类别筛选，按标题和描述搜索，并选择不同的页眉和页脚。每一行都可以报告用户选择的区块，由应用确定插入位置并更新邮件。请将区块库放在编辑器左栏。
 
 **此组件属于 `mail` 组件集。** [SIMAI Mail](/zh-hans/sets/mail/)（`simai/ui-mail`，npm 包 `@simai-studio/mail`）按 [Pro 许可证](/zh-hans/sets/licence/)单独发行，发行周期独立于 SIMAI Framework。各组件的版本见[组件集发行信息](/zh-hans/sets/mail/#组件集发行信息)。
 

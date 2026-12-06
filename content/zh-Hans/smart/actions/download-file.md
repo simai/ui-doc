@@ -211,12 +211,12 @@ file.addEventListener('sf-file-download-request', async (event) => {
 | | |
 |:---|:---|
 | 标签 | `<sf-file-download>`，契约 `smart.file-download`，版本 `1.6.3` |
-| 发行版本 | Framework 发行版 `ui-da57c86bfa12` |
+| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读屏软件将其识别为链接。建议提供标签或 `aria-label`。支持 `Tab`、`Enter` 和空格。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/file-download` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-file-download` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-download` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-download` |
 
 ## 另请参阅
 

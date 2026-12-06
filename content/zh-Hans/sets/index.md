@@ -43,8 +43,8 @@ Loader 只加载页面实际使用的组件。详见[加载组件集](/zh-hans/s
 
 管理界面外壳包含管理菜单 `sf-admin-menu`、页面框架 `sf-admin-shell`、通知列表 `sf-admin-notifications` 和后台任务指示器 `sf-admin-activity`。管理菜单通过导航端口读取站点栏目，还支持搜索、对象菜单、编辑模式和设置。
 
-- 版本： **1.2.3**，发行标识 `admin-dfdf718c8ae4`，发布于 2026 年 11 月 27 日，基于 SIMAI Framework `ui-4f5678e8c0ed`（核心版本 `>=1.67.0`）
-- 组件： `sf-admin-menu` 1.17.2, `sf-admin-shell` 1.0.1（预览版）, `sf-admin-notifications` 1.0.0（预览版）, `sf-admin-activity` 1.0.0（预览版）
+- 版本：**1.3.0**，发行标识 `admin-5e9efe2d552a`，发布于 2026 年 11 月 30 日，基于 SIMAI Framework `ui-23a7f858ed53`（核心版本 `>=1.67.0`）。
+- 组件： `sf-admin-menu` 1.18.0, `sf-admin-shell` 1.1.0（预览版）, `sf-admin-notifications` 1.0.0（预览版）, `sf-admin-activity` 1.0.0（预览版）
 - npm 包： `@simai-studio/admin`，页面配置为 `data-sf-sets="admin"`
 - 许可证：Pro，小企业和非商业用途可免费使用，其他用途需要 SIMAI 商业许可证。
 - [组件集文档](/zh-hans/sets/admin/) · [组件集网站 admin.simai.io](https://admin.simai.io/)
@@ -67,8 +67,8 @@ Loader 只加载页面实际使用的组件。详见[加载组件集](/zh-hans/s
 
 在页面中嵌入会话。聊天窗口 `sf-chat-window` 包含会话列表、当前会话、输入区和联系人。组件集还提供消息 `sf-chat-message`、消息输入区 `sf-chat-composer`、联系人选择器 `sf-chat-interlocutor` 以及会话列表 `sf-chat-threads`。
 
-- 版本： **1.1.2**，发行标识 `chat-781e310b0302`，发布于 2026 年 11 月 27 日，基于 SIMAI Framework `ui-4f5678e8c0ed`（核心版本 `>=1.58.0`）
-- 组件： `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- 版本：**1.2.0**，发行标识 `chat-1b76c55e12c8`，发布于 2026 年 12 月 1 日，基于 SIMAI Framework `ui-4f5678e8c0ed`（核心版本 `>=1.58.0`）。
+- 组件： `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - npm 包： `@simai-studio/chat`，页面配置为 `data-sf-sets="chat"`
 - 许可证：Pro，小企业和非商业用途可免费使用，其他用途需要 SIMAI 商业许可证。
 - 依赖的组件集： `view` `>=1.3.0 <2.0.0`
@@ -116,8 +116,8 @@ Loader 只加载页面实际使用的组件。详见[加载组件集](/zh-hans/s
 
 用不同视图展示应用记录。`sf-view` 连接数据端口，`sf-view-table` 提供搜索、筛选、排序、分页、列设置和行操作。其他视图包括记录详情 `sf-view-properties`、信息流 `sf-view-flow`、看板 `sf-view-board`、卡片 `sf-view-cards` 和日历 `sf-view-calendar`。
 
-- 版本： **1.20.1**，发行标识 `view-576ff3348e33`，发布于 2026 年 11 月 28 日，基于 SIMAI Framework `ui-4f5678e8c0ed`（核心版本 `>=1.69.0`）
-- 组件： `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2（预览版）, `sf-view-board` 1.5.2（预览版）, `sf-view-cards` 1.5.4（预览版）, `sf-view-calendar` 1.3.3（预览版）
+- 版本：**1.21.0**，发行标识 `view-b3726e054f88`，发布于 2026 年 11 月 30 日，基于 SIMAI Framework `ui-23a7f858ed53`（核心版本 `>=1.69.0`）。
+- 组件： `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2（预览版）, `sf-view-board` 1.5.2（预览版）, `sf-view-cards` 1.5.4（预览版）, `sf-view-calendar` 1.3.3（预览版）
 - npm 包： `@simai-studio/view`，页面配置为 `data-sf-sets="view"`
 - 许可证：Pro，小企业和非商业用途可免费使用，其他用途需要 SIMAI 商业许可证。
 - [组件集文档](/zh-hans/sets/view/)

@@ -5,7 +5,7 @@ description: "在按钮旁弹出筛选器、设置或列表，关闭后将焦点
 
 # 弹出层
 
-:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
 
 弹出层在按钮旁打开，可放置筛选器、字段设置或可添加的项目列表。按 `Escape` 或点击外部即可关闭，焦点随即返回按钮。若要对某个对象执行操作，使用[上下文菜单](/zh-hans/smart/navigation/context-menu/)；若要选择字段值，使用[下拉列表](/zh-hans/smart/navigation/dropdown/)；需要用户专注于单一任务时，使用[模态对话框](/zh-hans/smart/overlays/modal/)。
 
@@ -144,12 +144,12 @@ HTML 属性对应同名的驼峰式 JavaScript 属性，例如 `icon-start` 对�
 
 | | |
 |:---|:---|
-| 标签 | `<sf-popover>`，契约 `smart.popover`，版本 `1.11.0` |
-| 发行版本 | Framework 版本 `ui-da57c86bfa12` |
+| 标签 | `<sf-popover>`，契约 `smart.popover`，版本 `1.12.0` |
+| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
-| 来源 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/popover` |
-| CSS 类命名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-popover` |
+| 来源 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/popover` |
+| CSS 类命名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-popover` |
 
 ## 另请参阅
 

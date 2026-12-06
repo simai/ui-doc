@@ -7,7 +7,7 @@ description: "根据应用提供的数据，在邮件编辑器中显示标题及
 
 :badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
 
-属性面板位于邮件编辑器右侧，供用户设置选中的块。标题栏提供操作按钮，下方显示导航路径、选项卡、分区和编辑字段。应用以数据描述整张表单，并用用户的语言提供字段值、错误消息、提示和占位文本。`<sf-mail-inspector>` 只显示表单并报告用户操作。邮件内容、存储、地址规则和校验均由应用负责；应用处理操作后，再将更新后的表单传回面板。
+属性面板通过表单配置所选区块。表单包含标题、操作、面包屑、选项卡、分区和编辑器字段。应用以用户所用的语言提供字段值、错误、提示和占位文字，并负责邮件数据、存储、地址规则和验证。面板报告用户操作，并显示应用返回的表单。请将它放在邮件画布右侧。
 
 **此组件属于 `mail` 组件集。** [SIMAI Mail](/zh-hans/sets/mail/)（`simai/ui-mail`，npm 包 `@simai-studio/mail`）按 [Pro 许可证](/zh-hans/sets/licence/)单独发行，发行周期独立于 SIMAI Framework。各组件的版本见[组件集发行信息](/zh-hans/sets/mail/#组件集发行信息)。
 

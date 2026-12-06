@@ -13,7 +13,7 @@ Framework 的函数和对象位于 `window.SF`。本页按提供这些名称的�
 
 ## 按层级查看名称
 
-以下内容来自发行版 `ui-da57c86bfa12` 的接口约定（`core/contracts/public-js-api.json`），并随发行版更新。
+以下内容来自发行版 `ui-22467e65a6a9` 的接口约定（`core/contracts/public-js-api.json`），并随发行版更新。
 
 ### 核心
 

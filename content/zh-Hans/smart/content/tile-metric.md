@@ -172,12 +172,12 @@ description: "在面板中突出显示一个关键指标，包含名称、数值
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-tile-metric>`，契约 `smart.tile-metric`，版本 `1.6.4` |
-| 发行版本 | Framework 版本 `ui-da57c86bfa12` |
+| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载时，服务器通过 `data-sf-skeleton="block"` 为组件预留块状骨架。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为组，需提供标签或 `aria-label`。卡片链接或按钮只有一个 `Tab` 停靠点。按 `Enter` 打开链接；按 `Enter` 或 `空格` 激活按钮。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/tile-metric` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-tile-metric` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tile-metric` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tile-metric` |
 
 ## 另请参阅
 

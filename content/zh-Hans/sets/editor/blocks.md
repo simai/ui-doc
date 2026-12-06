@@ -18,7 +18,7 @@ description: "使用区块开发工具包生成并验证自定义节点类型，
 
 SIMAI Framework 仓库的 [`kits/block/` 目录](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block)包含起始模板、生成器和用于检查区块的工具。链接指向构建本文档时采用的发行版本 `ui-1ed6b6c9a040` 的源码。这些工具位于 SIMAI Framework 的源码目录（`src/`）之外，不编入发行包，也不改变模块版本。
 
-两个示例完全使用工具包构建：`sample.quote` 是带作者署名的引文，`sample.cards` 是带数据的区块，包含目录位置、变体、布局参数、命名插槽和宿主绑定。它们位于 `src/core/kits/block/`，并完整收录在 `@simai-studio/ui` 包的 `distr/core/kits/block/sample-quote/` 与 `distr/core/kits/block/sample-cards/` 目录中。宿主也可通过 CDN 加载，例如 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/kits/block/sample-quote/type.json`。
+两个示例完全使用工具包构建：`sample.quote` 是带作者署名的引文，`sample.cards` 是带数据的区块，包含目录位置、变体、布局参数、命名插槽和宿主绑定。它们位于 `src/core/kits/block/`，并完整收录在 `@simai-studio/ui` 包的 `distr/core/kits/block/sample-quote/` 与 `distr/core/kits/block/sample-cards/` 目录中。宿主也可通过 CDN 加载，例如 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`。
 
 ## 快速入门
 

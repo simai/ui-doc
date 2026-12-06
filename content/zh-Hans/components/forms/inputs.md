@@ -6,7 +6,7 @@ profile: reference
 
 # 文本输入框
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.14.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
 
 文本字段接受单行短值：姓名、邮箱地址、密码或搜索查询。对于支持换行的文本，请使用[多行字段](/zh-hans/components/forms/textarea/)，对于带步长的数值，请使用[数量字段](/zh-hans/components/forms/quantity/)。
 

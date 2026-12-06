@@ -11,7 +11,7 @@ description: "创建第一个页面，无需安装软件包、使用打包工具
 
 这个最小示例使用了样式、设计令牌、工具类，以及由 CSS 类构成的组件。
 
-新建一个空目录，将以下内容保存为 `index.html`。页面通过 CDN 引入 npm 包 `@simai-studio/ui`，锁定的发布版本是 `ui-da57c86bfa12`，因此三个地址中都使用对应的包版本 `5.20261128.1600`。如需切换版本，请同时更新这三个地址，见[如何锁定发布版本](/zh-hans/guide/connection/versions/)。
+新建一个空目录，将以下内容保存为 `index.html`。页面通过 CDN 引入 npm 包 `@simai-studio/ui`，锁定的发布版本是 `ui-22467e65a6a9`，因此三个地址中都使用对应的包版本 `5.20261203.445`。如需切换版本，请同时更新这三个地址，见[如何锁定发布版本](/zh-hans/guide/connection/versions/)。
 
 ```html
 <!doctype html>
@@ -21,7 +21,7 @@ description: "创建第一个页面，无需安装软件包、使用打包工具
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>第一个 SIMAI Framework 页面</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +37,8 @@ description: "创建第一个页面，无需安装软件包、使用打包工具
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

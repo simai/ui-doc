@@ -38,7 +38,7 @@ description: "view 组件集通过同一数据端口，以表格、记录详情�
 
 以下信息来自 `@simai-studio/sets` 发行目录和组件集清单。
 
-- 版本： **1.20.1**，发行标识 `view-576ff3348e33`，发布于 2026 年 11 月 28 日，基于 SIMAI Framework `ui-4f5678e8c0ed`（核心版本 `>=1.69.0`）
-- 组件： `sf-view` 1.41.1, `sf-view-table` 1.40.1, `sf-view-properties` 1.33.1, `sf-view-flow` 1.3.2（预览版）, `sf-view-board` 1.5.2（预览版）, `sf-view-cards` 1.5.4（预览版）, `sf-view-calendar` 1.3.3（预览版）
+- 版本：**1.21.0**，发行标识 `view-b3726e054f88`，发布于 2026 年 11 月 30 日，基于 SIMAI Framework `ui-23a7f858ed53`（核心版本 `>=1.69.0`）。
+- 组件： `sf-view` 1.42.0, `sf-view-table` 1.41.0, `sf-view-properties` 1.33.2, `sf-view-flow` 1.3.2（预览版）, `sf-view-board` 1.5.2（预览版）, `sf-view-cards` 1.5.4（预览版）, `sf-view-calendar` 1.3.3（预览版）
 - npm 包： `@simai-studio/view`，页面配置为 `data-sf-sets="view"`
 - 许可证：Pro，小企业和非商业用途可免费使用，其他用途需要 SIMAI 商业许可证。

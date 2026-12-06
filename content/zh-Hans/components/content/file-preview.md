@@ -6,7 +6,7 @@ profile: reference
 
 # 文件预览
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
 
 预览以单行形式显示所选或已附加的文件：文件类型图标或缩略图、文件名、大小以及文件操作。该功能用于附件列表和表单提交前选定文件的显示；上传进度和重新提交详见[文件上传](/zh-hans/components/forms/file-upload/)。
 
@@ -101,7 +101,7 @@ profile: reference
 | 类别 | 类名 |
 | :--- | :--- |
 | 区块 | `sf-file-preview` |
-| 组成部分 | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
+| 组成部分 | `sf-file-preview-actions`, `sf-file-preview-badge`, `sf-file-preview-error`, `sf-file-preview-extension`, `sf-file-preview-fit`, `sf-file-preview-full`, `sf-file-preview-holder`, `sf-file-preview-holder--picture`, `sf-file-preview-list`, `sf-file-preview-list-add`, `sf-file-preview-list-hint`, `sf-file-preview-list-input`, `sf-file-preview-list-message`, `sf-file-preview-main`, `sf-file-preview-name`, `sf-file-preview-play`, `sf-file-preview-progress`, `sf-file-preview-question`, `sf-file-preview-retry`, `sf-file-preview-retry-icon`, `sf-file-preview-said`, `sf-file-preview-size`, `sf-file-preview-thumbnail` |
 | 修饰类 | `sf-file-preview--chip`, `sf-file-preview--compact`, `sf-file-preview--error`, `sf-file-preview--surface`, `sf-file-preview--tile` |
 
 类名和变量取自当前版本的 CSS，并随版本同步更新。
@@ -144,6 +144,9 @@ profile: reference
 | `--sf-file-preview-holder--color` | 未指定，由修饰类设置，例如 `.sf-file-preview .sf-file-preview-holder`：`var(--sf-file-preview-holder-color, var(--sf-on-surface-variant))` | `color` |
 | `--sf-file-preview-holder--radius` | 未指定，由修饰类设置，例如 `.sf-file-preview .sf-file-preview-holder`：`var(--sf-radius--ui)` | `border-radius` |
 | `--sf-file-preview-holder--size` | 未指定，由修饰类设置，例如 `.sf-file-preview .sf-file-preview-holder`：`var(--sf-file-preview-holder-size, var(--sf-ui-2--control-height))` | `width`, `inline-size`, `height`, `block-size` |
+| `--sf-file-preview-list--inset` | 未指定，由修饰类设置，例如 `.sf-file-preview-list`: `calc((var(--sf-file-preview-list--rung) - var(--sf-file-preview-list--tile)) / 2)` | `--sf-file-preview--gap`, `--sf-file-preview--padding`, `gap`, `padding-left`, `padding-right`, `padding-inline` |
+| `--sf-file-preview-list--rung` | 未指定，由修饰类设置，例如 `.sf-file-preview-list`: `var(--sf-ui-3--control-height)` | `--sf-file-preview-list--inset`, `height`, `block-size`, `min-height`, `min-block-size` |
+| `--sf-file-preview-list--tile` | 未指定，由修饰类设置，例如 `.sf-file-preview-list`: `var(--sf-ui-1--control-height)` | `--sf-file-preview-list--inset`, `--sf-file-preview-holder--size`, `margin-inline-start` |
 | `--sf-file-preview-name--color` | 未指定，由修饰类设置，例如 `.sf-file-preview .sf-file-preview-name`：`var(--sf-on-surface)` | `color` |
 | `--sf-file-preview-name--font-family` | 未指定，由修饰类设置，例如 `.sf-file-preview .sf-file-preview-name`：`var(--sf-text--family)` | `font-family` |
 | `--sf-file-preview-name--font-size` | 未指定，由修饰类设置，例如 `.sf-file-preview .sf-file-preview-name`：`var(--sf-text-size-1)` | `font-size` |

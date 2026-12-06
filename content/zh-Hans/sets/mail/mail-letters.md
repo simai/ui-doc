@@ -7,7 +7,7 @@ description: "按标题搜索邮件、调整排序方式，或从列表中打开
 
 :badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
 
-邮件列表显示用户在编辑器中的邮件。用户可以按标题搜索、更改排序方式、打开邮件，或通过每一行的“⋯”菜单复制、重命名和删除邮件。`<sf-mail-letters>` 通过事件报告这些操作。邮件数据由应用提供、保存和更新。
+邮件列表显示用户的邮件，支持按标题搜索、更改排序和从对应行打开邮件。⋯ 菜单提供复制、重命名和删除操作。列表报告用户的选择，由应用提供、存储和更新邮件。请将列表放在邮件编辑器的首页。
 
 **此组件属于 `mail` 组件集。** [SIMAI Mail](/zh-hans/sets/mail/)（`simai/ui-mail`，npm 包 `@simai-studio/mail`）按 [Pro 许可证](/zh-hans/sets/licence/)单独发行，发行周期独立于 SIMAI Framework。各组件的版本见[组件集发行信息](/zh-hans/sets/mail/#组件集发行信息)。
 

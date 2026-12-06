@@ -25,9 +25,9 @@
 3. 打开页面，加载器会自动加载页面用到的组件。
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.min.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js"></script>
 
 <sf-button text="保存"></sf-button>
 ```
@@ -71,7 +71,7 @@
 
 ---
 
-**SIMAI Framework** · 版本 `ui-da57c86bfa12` ·
+**SIMAI Framework** · 版本 `ui-22467e65a6a9` ·
 [GitHub](https://github.com/simai/ui-source) ·
 [报告问题](https://github.com/simai/ui-source/issues) ·
 [版本](/zh-hans/guide/connection/versions/) ·

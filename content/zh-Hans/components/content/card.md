@@ -6,7 +6,7 @@ profile: reference
 
 # 卡片
 
-:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
 
 卡片通过细边框和圆角将标题、段落、列表及操作按钮等内容组合在一起。使用卡片可使一组相关区块与页面其余部分分离，例如商品目录中的商品、套餐或信息流中的文章。组件本身无需 JavaScript。
 

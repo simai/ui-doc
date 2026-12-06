@@ -20,13 +20,13 @@ description: "Framework 提供哪些机器可读的数据源，发生冲突时�
 | 文档所述的发行包 | `/ai/framework-lock.json` | 文档站描述的发行包：`runtime.pair_id` 中的发行标识符，以及交付内容的修订号和哈希值。这是**文档站自身**的锁文件。`runtime.boot` 中的路径（`core.css`、`core.js`、`smart-base.js`）指向可读文件；同目录中还包含页面运行时加载的 `.min` 压缩版本（参见[压缩文件](/zh-hans/guide/connection/loader/#压缩文件)）。`package_projections.<name>.receipt` 是组件包交付凭据的摘要，含 `schema` 和 `framework_source` 字段；完整凭据采用 `package-receipt.json` 格式（参见[产品组件包](/zh-hans/guide/introduction/structure/#产品组件包)）。 |
 | 标准 | `/ai/standards/<id>/<version>/` | 标准契约文件，Standard Contract、清单、端口、片段描述文件和效果清单的模式，以及 Composition Recipe 套件。按版本发布，例如 `/ai/standards/simai.interface-fragment/1.1.1/standard.json`、`/ai/standards/simai.effect/1.5.0/standard.json`、`/ai/standards/interface-fragment-schema/1.2.0/descriptor.schema.json` 和 `/ai/standards/effect-schema/1.3.0/effect.schema.json`。 |
 | 端口 | `ui` 中的 `distr/core/contracts/ports/<port>/<version>/`，以及文档站上的 `/ai/ports/<port>/<version>/`。 | 端口声明和一致性测试套件。发行包中包含所有已发布的版本。 |
-| 组件清单 | 组件目录下的 `smart.manifest.json`：在 `ui` 中为 `distr/smart/<folder>/`，在产品组件包源码中为 `src/smart/<folder>/`。文档站不发布组件清单。对指定的发行包，使用 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/smart/<folder>/smart.manifest.json`；对 `pro` 组件包，在 `simai/ui-pro` 中切换到交付凭据指定的提交，读取 `components/src/smart/<folder>/smart.manifest.json`。 | 组件契约与 `ai_guidance` 部分 |
+| 组件清单 | 组件目录下的 `smart.manifest.json`：在 `ui` 中为 `distr/smart/<folder>/`，在产品组件包源码中为 `src/smart/<folder>/`。文档站不发布组件清单。对指定的发行包，使用 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/smart/<folder>/smart.manifest.json`；对 `pro` 组件包，在 `simai/ui-pro` 中切换到交付凭据指定的提交，读取 `components/src/smart/<folder>/smart.manifest.json`。 | 组件契约与 `ai_guidance` 部分 |
 | 组件包参考文件 | `ui` 中的 `distr/core/contracts/packages/<name>.package.json` | 组件包提供的元素，以及每个元素依赖 Framework 的哪些部分 |
 | 变更记录 | 公开仓库 `simai/ui-source` 中的 `contracts/changes/journal.json`（参见[变更记录](/zh-hans/guide/connection/change-lifecycle/#变更日志)） | 哪些名称已更改、新名称是什么、何时移除旧名称以及如何替换 |
 | 加载规则 | `ui` 中的 `distr/core/js/core-rules.js` 和 `distr/rule/` | 标签与目录的对应关系：`cl-<folder>` 规则的 `tags` 字段列出标签，例如 `cl-buttons` → `sf-button`，目录为 `distr/smart/buttons/`。 |
 | 升级报告 | 在 `simai/ui-source` 的工作副本中切换到发行包的源码提交，然后运行 `node scripts/sf-upgrade.mjs <project> --json`（参见[`sf-upgrade` 工具](/zh-hans/guide/connection/updating/#sf-upgrade-工具)）。 | 项目中哪些地方使用了旧名称，以及相应的处理方法 |
 
-`/ai/framework-lock.json` 与项目锁文件（参见[如何锁定发布版本](/zh-hans/guide/connection/versions/)）是两个不同的文件。应从项目锁文件读取项目版本，并与 `/ai/framework-lock.json` 的 `runtime.pair_id` 字段相比较（例如 `ui-da57c86bfa12`）。版本不同时，意味着文档站描述的是另一版本，AI 应指出差异，而不能直接照搬文档。
+`/ai/framework-lock.json` 与项目锁文件（参见[如何锁定发布版本](/zh-hans/guide/connection/versions/)）是两个不同的文件。应从项目锁文件读取项目版本，并与 `/ai/framework-lock.json` 的 `runtime.pair_id` 字段相比较（例如 `ui-22467e65a6a9`）。版本不同时，意味着文档站描述的是另一版本，AI 应指出差异，而不能直接照搬文档。
 
 清单的 `ai_guidance` 部分包含以下字段：
 

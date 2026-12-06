@@ -7,7 +7,7 @@ description: "在按钮上显示当前联系人，用户可以从菜单中选择
 
 :badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-interlocutor>` 显示当前联系人，并允许用户选择其他联系人。服务器提供联系人列表，组件负责展示列表并通知应用用户选了谁。每个对话只对应一个联系人，因此用户选择其他联系人时，宿主应用需要新建对话。
+聊天对象选择器显示当前聊天对象，也可以选择其他对象。应用提供候选列表，组件报告选择结果。每段会话对应一个聊天对象。选择其他对象时，组件会请求应用开启新会话。支持多个聊天对象时，请将选择器放在消息流上方。
 
 **此组件属于 `chat` 组件集。** [SIMAI Chat](/zh-hans/sets/chat/)（`simai/ui-chat`，npm 包 `@simai-studio/chat`）按 [Pro 许可证](/zh-hans/sets/licence/)单独发行，发行周期独立于 SIMAI Framework。本页的示例和 API 参考均基于本站加载的组件集版本。徽标标明该版本中此组件的版本号。各组件的版本见[组件集发行信息](/zh-hans/sets/chat/#组件集发行信息)。
 
@@ -78,7 +78,7 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ## API 参考
 
-本节根据 `chat` 包在 `chat-781e310b0302` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-da57c86bfa12`。本节随发行版更新。如需更正说明，请修改清单。
+本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-22467e65a6a9`。本节随发行版更新。如需更正说明，请修改清单。
 
 每个 HTML 属性都对应元素上的一个 camelCase 属性。例如，`search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 
@@ -125,8 +125,8 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ### 源码
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-interlocutor/rule.js#name=cl-chat-interlocutor`
 
 ## 另请参阅
 

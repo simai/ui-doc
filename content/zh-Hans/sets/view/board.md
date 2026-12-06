@@ -7,7 +7,7 @@ description: "view 组件集的 sf-view-board 按一个字段的值将记录分�
 
 :badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-board>` 按一个字段的值将记录分列，每张卡片代表一条记录。可以按订单状态、选项、负责人或布尔值分列。将卡片移到另一列会改变该记录的字段值，由应用保存更改。每列顶部显示列名、记录数和金额合计。界面将这种视图称为“看板”。
+看板根据一个字段的值把记录分到不同列，例如按订单状态、选项、负责人或是/否分组。每张卡片代表一条记录。卡片移到另一列后，应用保存新的字段值。列标题区域显示名称、记录数和金额合计。记录需要按阶段流转时，可用看板来展示。
 
 **这是 `view` 组件集的预览版组件。** 它包含在 [SIMAI View](/zh-hans/sets/view/)（`simai/ui-view`，npm 包 `@simai-studio/view`）中，使用 [Pro 许可证](/zh-hans/sets/licence/)。各组件的发行版本见[组件集发行信息](/zh-hans/sets/view/#组件集发行信息)。
 
@@ -94,7 +94,7 @@ board.addEventListener('sf-view-board-move', async (event) => {
 
 ## API 参考
 
-本节根据组件集 `view` 的发行版 `view-576ff3348e33` 中的组件清单生成，对应的 Framework 发行标识为 `ui-da57c86bfa12`。本节随发行版更新，如需修正说明，请修改组件清单。
+本节根据组件集 `view` 的发行版 `view-b3726e054f88` 中的组件清单生成，对应的 Framework 发行标识为 `ui-22467e65a6a9`。本节随发行版更新，如需修正说明，请修改组件清单。
 
 每个 HTML 属性都有对应的驼峰式元素属性，例如 `search-placeholder` 对应 `searchPlaceholder`。`template` 对应的元素属性名为 `templateName`。
 
@@ -156,5 +156,5 @@ board.addEventListener('sf-view-board-move', async (event) => {
 
 ### 来源
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-board/rule.js#name=cl-view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-board/rule.js#name=cl-view-board`

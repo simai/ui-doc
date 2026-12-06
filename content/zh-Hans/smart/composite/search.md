@@ -276,12 +276,12 @@ HTML 属性对应同名的驼峰式 JavaScript 属性，例如 `icon-start` 对�
 | | |
 |:---|:---|
 | 标签 | `<sf-search>`，契约 `smart.search`，版本 `1.13.0` |
-| 分发 | Framework 版本 `ui-da57c86bfa12` |
+| 分发 | Framework 版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 作为对话框朗读，由组件命名。`Ctrl/Cmd+K` 或文本字段外的 `/` 可打开窗口。`↓` 和 `↑` 移动选中项，`Enter` 打开结果。`Esc` 清空输入框；字段为空时关闭窗口并归还焦点。 |
-| 源码 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/search` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-search` |
+| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
 
 ## 相关内容
 

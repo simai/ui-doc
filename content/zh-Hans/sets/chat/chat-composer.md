@@ -7,7 +7,7 @@ description: "输入问题并添加附件，按 Enter 发送。字符计数器�
 
 :badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-composer>` 供用户输入问题并添加附件。输入框随内容增高，最多显示八行。按 Enter 发送消息，按 Shift+Enter 换行。组件校验用户选择的文件并通知宿主应用。宿主应用负责上传文件，再通过 `files` 属性传回附件标签。文件能否被接受，最终由服务器决定。
+聊天输入框用于输入问题和附加文件。输入框最多扩展到八行。按 Enter 发送，按 Shift+Enter 换行。输入框检查文件并报告选中的文件，由应用上传并决定是否接收。自定义聊天界面时可使用这个输入框。聊天窗口已包含该组件。
 
 **此组件属于 `chat` 组件集。** [SIMAI Chat](/zh-hans/sets/chat/)（`simai/ui-chat`，npm 包 `@simai-studio/chat`）按 [Pro 许可证](/zh-hans/sets/licence/)单独发行，发行周期独立于 SIMAI Framework。本页的示例和 API 参考均基于本站加载的组件集版本。徽标标明该版本中此组件的版本号。各组件的版本见[组件集发行信息](/zh-hans/sets/chat/#组件集发行信息)。
 
@@ -95,7 +95,7 @@ composer.files = [{id: 'att_1', name: '合同.pdf', bytes: 48213}];
 
 ## API 参考
 
-本节根据 `chat` 包在 `chat-781e310b0302` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-da57c86bfa12`。本节随发行版更新。如需更正说明，请修改清单。
+本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-22467e65a6a9`。本节随发行版更新。如需更正说明，请修改清单。
 
 每个 HTML 属性都对应元素上的一个 camelCase 属性。例如，`search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 
@@ -157,8 +157,8 @@ composer.files = [{id: 'att_1', name: '合同.pdf', bytes: 48213}];
 
 ### 源码
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-composer/rule.js#name=cl-chat-composer`
 
 ## 另请参阅
 

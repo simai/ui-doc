@@ -124,7 +124,7 @@ node scripts/snapshot-first-paint.mjs <构建目录> --check
 
 ### 组件的外形
 
-该组合组件由发布 `ui-da57c86bfa12` 的清单和包组成，并与之同步更新。该公式声明 `presentation.skeleton.shape`，其骨架在加载数据时为 `while_loading: template`。
+该组合组件由发布 `ui-22467e65a6a9` 的清单和包组成，并与之同步更新。该公式声明 `presentation.skeleton.shape`，其骨架在加载数据时为 `while_loading: template`。
 
 | 形状 | 组件 |
 |:---|:---|

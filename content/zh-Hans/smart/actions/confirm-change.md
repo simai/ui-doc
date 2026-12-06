@@ -5,7 +5,7 @@ description: "展示更改前后的值，等待用户确认，并显示答复期
 
 # 确认更改
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.10.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
 
 确认更改卡片展示已准备好的更改，等待用户接受或拒绝。它逐项列出更改前后的值，提供实心的主按钮“确认”和弱化的“拒绝”按钮，在按钮下方显示答复期限；答复后只显示结果。它适合审阅助手的建议、同事的修改或即将写入的导入数据。卡片只发送事件，由应用执行更改。
 
@@ -90,13 +90,14 @@ card.addEventListener('sf-confirm-change-answer', async (event) => {
 |:---|:---|:---|:---|:---|
 | `heading` | 字符串 | 空 | — | 说明要进行的更改。省略时卡片标题为“更改内容”。 |
 | `heading-level` | 字符串 | `3` | `2`, `3`, `4`, `5`, `6` | 卡片标题在页面中的层级。 |
-| `state` | 字符串 | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | `open` 显示回复按钮。`pending` 表示正在发送答复，点击按钮后进入此状态。`accepted`、`declined` 和 `expired` 只显示结果。用户在卡片上拒绝时，卡片收起（`hidden`），带焦点环的焦点返回发起提问的元素。如果该元素不可用，焦点移到附近可聚焦的位置或页面中的下一个元素。应用直接设置 `declined` 时，卡片保持可见。 |
+| `state` | 字符串 | `open` | `open`, `pending`, `waiting`, `accepted`, `declined`, `expired` | `open` 显示可选回复。触发回复按钮后进入 `pending`，表示正在发送。`waiting` 表示回复已发送，正在等待其他人确认。此时隐藏回复按钮，在时钟图标下显示 `waiting-text`。应用设置 `waiting`，随后由应用将其转为 `accepted`、`declined` 或 `expired`。这三种状态只显示结果。在此处拒绝时，组件会隐藏（`hidden`），焦点及可见的焦点环返回触发问题的控件。如果无法返回，则跳到附近可聚焦的元素或页面中的下一个元素。如果应用直接设置 `declined`，而用户未在组件中作答，则组件仍然可见。 |
 | `expires-at` | 字符串 | 空 | — | ISO 8601 格式的截止时间。到期前，按钮下方的状态行使用 sf-time 显示期限，例如“可在 23:30 前确认”或“可在明天 10:00 前确认”。工具提示中显示准确的时间和时区。过期后，仍打开的卡片视为已过期，并发送一次 `sf-confirm-change-expired`。 |
 | `change-id` | 字符串 | 空 | — | 应用用来标识更改的名称。每个事件都会返回此值。 |
 | `disabled` | 是/否 | 否 | — | 确认按钮可见但不可点击（例如另一项答复正在提交）。拒绝按钮、Escape 和关闭窗口仍可用，用户始终可以退出。 |
 | `status` | 字符串 | 空 | 空，`danger` | 接受操作的性质（C25，与 sf-confirm 的设置相同）。`danger` 表示删除或其他不可撤销的操作，将接受按钮显示为危险操作的实心按钮。省略时，接受按钮为 `primary` 实心主按钮（C183 (6)）。两种情况下拒绝按钮都保持较低的视觉强调。 |
 | `accept-text` | 字符串 | — | — | 接受按钮的标签；为空时使用页面语言中的“确认”。 |
 | `decline-text` | 字符串 | — | — | 拒绝按钮的文字；为空时使用页面语言中的“拒绝”。 |
+| `waiting-text` | 字符串 | — | — | `waiting` 状态下，更改等待其他人确认时显示的状态文字。为空时按页面语言显示“等待确认”。 |
 | `changes` | 列表：对象 | `[]` | — | 标记中以 JSON 列出的更改项，脚本设置的元素属性优先。 |
 
 #### 所有组件共用的属性
@@ -131,10 +132,10 @@ card.addEventListener('sf-confirm-change-answer', async (event) => {
 
 | | |
 |:---|:---|
-| 标签 | `<sf-confirm-change>`，契约 `smart.confirm-change`，版本 `1.10.7` |
-| 发行版本 | Framework 发行版 `ui-da57c86bfa12` |
+| 标签 | `<sf-confirm-change>`，契约 `smart.confirm-change`，版本 `1.11.0` |
+| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 实验性。需要通过端口连接宿主应用，后续发行版可能会发生变化。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读屏软件将其识别为页面区域，组件会自动命名。支持 `Tab`、`Enter` 和空格。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm-change` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm-change` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |

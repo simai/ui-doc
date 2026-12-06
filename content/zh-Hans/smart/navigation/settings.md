@@ -5,7 +5,7 @@ description: "紧凑的设置面板，通过开关、选项和滑块就地更改
 
 # 设置
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
 
 设置面板将多个可就地更改的选项集中展示，例如阅读器的主题和字号、表格密度或聊天提示音。通过数据定义设置项。组件保存这些值，由页面负责应用其含义（例如启用深色主题或紧凑表格）。需要独立设置区域时使用面板；如果只有一两项并位于通用操作菜单中，可将其放进[上下文菜单](/zh-hans/smart/navigation/context-menu/)。
 
@@ -247,7 +247,7 @@ applyTheme(settings.values.theme);
 | `pin-label` | 字符串 | — | — | 未固定行的图钉按钮文字，用于工具提示及以行名结尾的无障碍名称（如“固定：截止时间”）。默认采用页面语言中的“固定”，英文为“Pin”。 |
 | `unpin-label` | 字符串 | — | — | 已固定行的图钉按钮文字。默认采用页面语言中的“取消固定”，英文为“Unpin”。 |
 | `move-label` | 字符串 | — | — | 可排序列表的操作提示，说明如何移动行。默认采用页面语言中的“按 Alt 加上、下方向键调整顺序”。 |
-| `items` | 列表 | `[]` | — | 每项设置均有自己的值：{id, type: switch, text, value: true}、{id, type: choice, text, value: `<id 选项>`, options: [{id, text, icon?}]}、{id, type: range, text, value, min, max, step, unit}、{id, type: color, text, value: <调色板色调名称或 #rrggbb>, options?: [色名], custom?: false}。颜色行用圆点表示当前色，进入下一层后列出色块（默认十种）及“自定义颜色…”，后者打开 sf-input-color 的自定义页面。也支持 {type: heading, text}、{type: separator}、{type: group, text, items}。设置项可指定 icon 和 caption，设置项及选项均可指定 disabled；已移除 tiles 外观，因此不再读取 `tile`。可通过元素属性或服务器输出的 JSON 传入。panel 还支持字段列表 {id, type: fields, text, options: [{id, text, checked, pinned, disabled}], sortable, pinnable}，例如选择表格列。sortable 支持拖动手柄或 Alt 加方向键排序；pinnable 支持置顶。值是按顺序排列的 [{id, checked, pinned}]，固定项在前。panel 中的选择项（`choice`）也支持 sortable 和 pinnable，例如保存的筛选模板。选中项只以底色标识，手柄在行首，固定按钮在行尾，固定项在前。值仍是选中项的 id，顺序通过 arrange、arranged 事件传递（[{id, pinned}]）。单项可用 sortable: false 或 pinnable: false 禁用对应控件（例如系统列），控件位置仍保留，其他项目移动时此项保持原位。所有设置项、组内项以及字段列表或选择列表的选项都可指定 devices: ["phone"] 或 ["desktop"]（核心的 `SF.device`）。项目仅在相应布局中显示，在另一布局中隐藏，值仍然保留。字段列表开启 phoneSwitch: true 时，每个字段显示“在手机上显示”开关，对应选项的 phone 值。同一列表同时管理桌面和手机列，此时值为 [{id, checked, pinned, phone}]。选项设为 phoneSwitch: false 时不显示开关，但保留其位置。 |
+| `items` | 列表 | `[]` | — | 每项设置均有自己的值：{id, type: switch, text, value: true}、{id, type: choice, text, value: `<id 选项>`, options: [{id, text, icon?, swatch?}]}。选项的 `swatch` 可以是 CSS 颜色或 `{light, dark}`。在任意外观中，有效颜色都会作为圆形色样显示在选项名称前，优先于图标。无效的颜色不会显示。其他设置包括 {id, type: range, text, value, min, max, step, unit}、{id, type: color, text, value: <调色板色调名称或 #rrggbb>, options?: [色名], custom?: false}。颜色行用圆点表示当前色，进入下一层后列出色块（默认十种）及“自定义颜色…”，后者打开 sf-input-color 的自定义页面。也支持 {type: heading, text}、{type: separator}、{type: group, text, items}。设置项可指定 icon 和 caption，设置项及选项均可指定 disabled；已移除 tiles 外观，因此不再读取 `tile`。可通过元素属性或服务器输出的 JSON 传入。panel 还支持字段列表 {id, type: fields, text, options: [{id, text, checked, pinned, disabled}], sortable, pinnable}，例如选择表格列。sortable 支持拖动手柄或 Alt 加方向键排序；pinnable 支持置顶。值是按顺序排列的 [{id, checked, pinned}]，固定项在前。panel 中的选择项（`choice`）也支持 sortable 和 pinnable，例如保存的筛选模板。选中项只以底色标识，手柄在行首，固定按钮在行尾，固定项在前。值仍是选中项的 id，顺序通过 arrange、arranged 事件传递（[{id, pinned}]）。单项可用 sortable: false 或 pinnable: false 禁用对应控件（例如系统列），控件位置仍保留，其他项目移动时此项保持原位。所有设置项、组内项以及字段列表或选择列表的选项都可指定 devices: ["phone"] 或 ["desktop"]（核心的 `SF.device`）。项目仅在相应布局中显示，在另一布局中隐藏，值仍然保留。字段列表开启 phoneSwitch: true 时，每个字段显示“在手机上显示”开关，对应选项的 phone 值。同一列表同时管理桌面和手机列，此时值为 [{id, checked, pinned, phone}]。选项设为 phoneSwitch: false 时不显示开关，但保留其位置。 |
 
 #### 所有组件的通用属性
 
@@ -290,13 +290,13 @@ applyTheme(settings.values.theme);
 
 | | |
 | :--- | :--- |
-| 标签 | `<sf-settings>`，契约 `smart.settings`，版本 `1.12.1` |
-| 发行版本 | Framework 发行版本 `ui-da57c86bfa12` |
+| 标签 | `<sf-settings>`，契约 `smart.settings`，版本 `1.13.4` |
+| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 在加载代码时，智能组件位置显示为“块”模板（服务器输出 `data-sf-skeleton="block"`）。详情请参见 [代码加载前的盒装结构](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作菜单，组件自动命名。`Tab` 将焦点移到面板（一个停靠点），方向键浏览各行，`Home` 和 `End` 跳至首行和末行。`Enter` 或 `空格` 切换开关、选择项目或展开子列表。`→` 进入下一级，`←` 和 `Esc` 返回。`←` 和 `→` 调整滑块，顶层按 `Esc` 关闭面板并将焦点还给按钮。 |
-| 源码 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/settings` |
-| CSS 类规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-settings` |
+| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
+| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
 
 ## 另请参阅
 

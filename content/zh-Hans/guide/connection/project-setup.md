@@ -72,14 +72,14 @@ Framework 的其他 CSS 和 JavaScript 由 Loader 自动加载。
 
 **核心各部分从加载 `core.js` 的位置获取。** `core.js` 很小，规则、Loader 和 Smart 组件基类都从其所在目录按同样的形式加载：`core.min.js` 加载压缩版，`core.js` 加载可读版。Loader 从 `sfPath` 获取实用类和组件模块。如果 `core.js` 和 `sfPath` 指向不同的分发包，一个页面会同时使用两个 Framework 版本。因此两个地址必须指向同一个 `distr/`。
 
-**自托管副本的缓存标记使用发行版本标识。** `cacheVersion` 和 `pluginListVersion` 可取任意非空字符串。Loader 将它们与 `localStorage` 中保存的值直接比较（见[缓存与资源地址版本](/zh-hans/guide/connection/loader/#缓存与资源地址版本)）。自托管时，二者都使用发行版本标识，例如 `ui-da57c86bfa12`。升级时同步更改标记，Loader 会清除已保存的模块列表，并为模块地址设置新的 `sf_v` 参数。
+**自托管副本的缓存标记使用发行版本标识。** `cacheVersion` 和 `pluginListVersion` 可取任意非空字符串。Loader 将它们与 `localStorage` 中保存的值直接比较（见[缓存与资源地址版本](/zh-hans/guide/connection/loader/#缓存与资源地址版本)）。自托管时，二者都使用发行版本标识，例如 `ui-22467e65a6a9`。升级时同步更改标记，Loader 会清除已保存的模块列表，并为模块地址设置新的 `sf_v` 参数。
 
 ```html
 <script>
   window.sfPath = '/assets/simai-framework/ui/distr/';
   window.SF_BOOT_CONFIG = {
-    cacheVersion: 'ui-da57c86bfa12',
-    pluginListVersion: 'ui-da57c86bfa12',
+    cacheVersion: 'ui-22467e65a6a9',
+    pluginListVersion: 'ui-22467e65a6a9',
   };
 </script>
 ```
@@ -109,11 +109,11 @@ SIMAI Framework: window.sfPath is not set and Core could not tell where it was l
 
 ```bash
 git clone https://github.com/simai/ui.git simai-ui
-git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | shasum -a 256
-# 应与以下字段相等： runtime_sources.core.archive_sha256 ，见发行记录 simai-ui/contracts/releases/ui-da57c86bfa12.lock.json
+git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
+# 应与以下字段相等： runtime_sources.core.archive_sha256 ，见发行记录 simai-ui/contracts/releases/ui-22467e65a6a9.lock.json
 # 以及字段 runtime.ui.sha256 位于 /ai/framework-lock.json （本站）
 mkdir -p public/assets/simai-framework/ui
-git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | tar -x -C public/assets/simai-framework/ui
+git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | tar -x -C public/assets/simai-framework/ui
 ```
 
 这会生成 `public/assets/simai-framework/ui/distr/` 目录。
@@ -121,12 +121,12 @@ git -C simai-ui archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b di
 通过 CDN 接入时，页面从 npm 包 `@simai-studio/ui` 加载文件。以下三个地址必须指定同一版本号：
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
 ```
 
-`5.20261128.1600` 对应发行版 `ui-da57c86bfa12`。其他版本及基于提交时间生成版本号的规则见 [npm 包](/zh-hans/guide/connection/delivery/#npm-包)。unpkg 也提供同一个包，`https://unpkg.com/@simai-studio/ui@5.20261128.1600/distr/` 等地址可使用相同方式加载。完整页面见[使用 Core 的页面](/zh-hans/guide/introduction/quick-start/#使用-core-创建页面)。
+`5.20261203.445` 对应发行版 `ui-22467e65a6a9`。其他版本及基于提交时间生成版本号的规则见 [npm 包](/zh-hans/guide/connection/delivery/#npm-包)。unpkg 也提供同一个包，`https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` 等地址可使用相同方式加载。完整页面见[使用 Core 的页面](/zh-hans/guide/introduction/quick-start/#使用-core-创建页面)。
 
 npm 包中的实用类、普通组件和 Smart 组件模块只有压缩版，且没有 `.gz` 副本。核心仍可从 CDN 以任一形式加载。调试模式（`?sf-debug`、`data-sf-debug`、`minified: false`）也可使用 npm 包，但模块缺少可读版时 Loader 仍加载压缩版。可读版模块仅包含在完整的自托管副本中（见[压缩文件](/zh-hans/guide/connection/loader/#压缩文件)）。产品包随产品分发，通过包声明接入（见[组件包](/zh-hans/guide/connection/loader/#组件包)）。
 

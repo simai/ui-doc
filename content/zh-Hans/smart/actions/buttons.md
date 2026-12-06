@@ -5,7 +5,7 @@ description: "使用带标签、图标和加载状态的按钮执行操作。"
 
 # 按钮
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
 
 按钮用于执行保存、发送或打开窗口等操作。通过属性设置外观、颜色、尺寸、图标和加载指示器。在模板或代码中创建按钮且需要动态变更其状态时，使用此组件。
 
@@ -510,14 +510,14 @@ menuButton.expanded = true; // aria-expanded="true" 位于组件内的按钮上
 
 | | |
 |:---|:---|
-| 标签 | `<sf-button>`，契约 `smart.button`，版本 `1.18.2` |
-| 发行版本 | Framework 发行版 `ui-da57c86bfa12` |
+| 标签 | `<sf-button>`，契约 `smart.button`，版本 `1.18.3` |
+| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读作按钮；建议带有标签或 `aria-label`；键盘操作：`Tab`, `Enter`, `空格`, `↓`, `↑`, `Esc`。 |
 | [布局文档](/zh-hans/guide/layouts/building/smart-component/#声明式契约) | 节点 `smart.button`；属性 — 上表中除 `root-class`、`root-style`、`cycle`、`menu` 外的属性 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/button` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-button` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
 
 ### 为开发者
 

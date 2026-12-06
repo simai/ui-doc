@@ -267,12 +267,12 @@ view.value = 'archived';
 | | |
 | :--- | :--- |
 | 标签 | `<sf-dropdown>`，契约 `smart.dropdown`，版本 `1.25.3` |
-| 发行版本 | Framework 发行版本 `ui-da57c86bfa12` |
+| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 没有坯件。详情为[到代码的盒装](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间) |
 | 无障碍 | 屏幕阅读器将其读作组合框，请提供标签或 `aria-label`。支持 `Tab`、`↓`、`↑`、`Home`、`End`、`PageDown`、`PageUp`、`Enter`、`空格`、`Esc`。 |
-| 源码 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/dropdown` |
-| CSS 类规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-dropdown` |
+| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/dropdown` |
+| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-dropdown` |
 
 ## 另请参阅
 

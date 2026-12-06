@@ -27,8 +27,8 @@ description: "chat 组件集基于 SIMAI Framework 和 view 组件集，提供�
 
 以下信息来自 `@simai-studio/sets` 发行目录和组件集清单。
 
-- 版本： **1.1.2**，发行标识 `chat-781e310b0302`，发布于 2026 年 11 月 27 日，基于 SIMAI Framework `ui-4f5678e8c0ed`（核心版本 `>=1.58.0`）
-- 组件： `sf-chat-window` 1.14.6, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
+- 版本：**1.2.0**，发行标识 `chat-1b76c55e12c8`，发布于 2026 年 12 月 1 日，基于 SIMAI Framework `ui-4f5678e8c0ed`（核心版本 `>=1.58.0`）。
+- 组件： `sf-chat-window` 1.15.0, `sf-chat-message` 1.8.2, `sf-chat-composer` 1.3.1, `sf-chat-interlocutor` 1.0.9, `sf-chat-threads` 2.0.5
 - npm 包： `@simai-studio/chat`，页面配置为 `data-sf-sets="chat"`
 - 许可证：Pro，小企业和非商业用途可免费使用，其他用途需要 SIMAI 商业许可证。
 - 依赖的组件集： `view` `>=1.3.0 <2.0.0`

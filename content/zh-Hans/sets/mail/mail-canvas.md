@@ -7,7 +7,7 @@ description: "在禁用脚本的内嵌框架中预览邮件、切换宽度、查
 
 :badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
 
-在邮件编辑器中，画布按收件人看到的样式显示邮件。邮件位于禁用脚本的内嵌框架中，上方可切换预览宽度。画布会在预览过期或邮件过大时显示提示。编辑层（`sf-editor-overlay`）提供块边框、操作栏和支持键盘操作的树。宿主应用负责渲染邮件，将 HTML 和相关数据交给 `<sf-mail-canvas>`；画布通过事件把用户操作通知应用。
+邮件画布展示收件人看到的邮件效果。邮件预览在禁止执行脚本的框架内显示，上方提供宽度选择，以及预览过期或邮件体积过大时的提示。预览上还会显示区块边框、操作栏和支持键盘操作的树。应用提供已渲染的 HTML 和关联数据，画布将用户操作报告给应用。请将画布放在邮件编辑器的中间。
 
 **本组件属于 `mail` 组件集。** [SIMAI Mail](/zh-hans/sets/mail/)（`simai/ui-mail`，npm 包名为 `@simai-studio/mail`）独立于 SIMAI Framework 发布，采用 [Pro 许可证](/zh-hans/sets/licence/)。各组件的版本见[组件集发行信息](/zh-hans/sets/mail/#组件集发行信息)。
 

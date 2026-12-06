@@ -233,7 +233,7 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 ### 按组件列出的旧名称
 
-本节根据 `ui-da57c86bfa12` 和各软件包发行版本的清单生成，随发行版同步更新。旧名称在最后一列所示日期前有效，使用情况会记入 `SF.deprecations`。新标记应使用第一列中的名称。
+本节根据 `ui-22467e65a6a9` 和各软件包发行版本的清单生成，随发行版同步更新。旧名称在最后一列所示日期前有效，使用情况会记入 `SF.deprecations`。新标记应使用第一列中的名称。
 
 #### `<sf-accordion>`
 
@@ -442,6 +442,7 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 | `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | `status` | `destructive` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
+| 新增 `state="waiting"` 和 `waiting-text` 属性 | 原有状态： `open`, `pending`, `accepted`, `declined`, `expired` | 仍可使用，使用情况记入 `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-confirm-change>`
 
@@ -449,6 +450,7 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 |:---|:---|:---|:---|
 | `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| 新增 `state="waiting"` 和 `waiting-text` 属性 | 原有状态： `open`, `pending`, `accepted`, `declined`, `expired` | 仍可使用，使用情况记入 `SF.deprecations` | 2027-01-01 |
 | 事件 `sf-confirm-change-answer` | `sf-change-confirm-accept` | 用作别名 | — |
 | 事件 `sf-confirm-change-answer` | `sf-change-confirm-decline` | 用作别名 | — |
 | 事件 `sf-confirm-change-expired` | `sf-change-confirm-expire` | 用作别名 | — |
@@ -794,6 +796,7 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
+| `first-level="rail"` | `appearance="rail"` | 仍可使用，使用情况记入 `SF.deprecations` | 2027-01-01 |
 | 事件 `sf-menu-navigate` | `sf-menu:navigate` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 事件 `sf-menu-toggle` | `sf-menu:toggle` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 

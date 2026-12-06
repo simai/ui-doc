@@ -82062,11 +82062,11 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/button-group.md",
-            "source_sha256": "d860245746cfdff2b08f2551cdc2ab34b221423be882c0aa9857f0bb64ba44a8",
-            "source_structure_sha256": "ff8e6ac0b6d04651181422f47d17377bb508739a2917b165b42e51bf5238e95d",
+            "source_sha256": "26013a529931a53457bd7417b4777b15d821ae404baafe1294b43d294021ba12",
+            "source_structure_sha256": "0c5e966f7a5f476d966cdd02fdf1cc2a1c3275041aafb73889e14087445353d4",
             "target_path": "content/zh-Hans/components/actions/button-group.md",
-            "target_sha256": "7751a7af7aaa4f19d3e4eb94d9fc6e02d0ee86125814a6be3ab544b8baffb64b",
-            "target_structure_sha256": "ff8e6ac0b6d04651181422f47d17377bb508739a2917b165b42e51bf5238e95d"
+            "target_sha256": "a2d1207f9dd3a5511de5389e0a762b1deaff817ead4905e2dba9552c8a002e61",
+            "target_structure_sha256": "0c5e966f7a5f476d966cdd02fdf1cc2a1c3275041aafb73889e14087445353d4"
         },
         {
             "key": "components/actions/buttons.md",
@@ -82074,10 +82074,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/buttons.md",
-            "source_sha256": "5bfa27439a977a7e4c4244ceb20f2463b8d3a82229840ad62639ee73d786a597",
+            "source_sha256": "1c3f168b9c15f62dff914f9b37704ccc10ce958e8c52429ff0acf0878bc6f7bc",
             "source_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
             "target_path": "content/zh-Hans/components/actions/buttons.md",
-            "target_sha256": "e2e85caa85acb9c628f5b8fd079fa4d48ddbd4d69ef83c509101bcdaa2023273",
+            "target_sha256": "876c180d71cf19b69a4094c737437b091f467ef6a357a1f6d67835c3c2cb46e2",
             "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0"
         },
         {
@@ -82086,10 +82086,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/clipboard.md",
-            "source_sha256": "392aff08a4f0e4085566cebb963afea048184f3c5e713c621df03b7db71e610b",
+            "source_sha256": "866578e9a2dc31f4524873b80d8e8e740de1e7f112988cceb0e83437fc0d0de3",
             "source_structure_sha256": "6d823b03ed3a019ed7349dab2299b5d28870d45579ede61a18794f134effaee3",
             "target_path": "content/zh-Hans/components/actions/clipboard.md",
-            "target_sha256": "2f077c32d5ee3c7b804dec5775e89a24fe34298925f5e8b55e1e34fd037fb222",
+            "target_sha256": "03154167bc1cb1e4ee7f32c8ca151f3a8a2fda207d75fb8500797930cdf1c521",
             "target_structure_sha256": "6d823b03ed3a019ed7349dab2299b5d28870d45579ede61a18794f134effaee3"
         },
         {
@@ -82134,10 +82134,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/icon-buttons.md",
-            "source_sha256": "441223f450abac8380e9002950adccccc7b8437287e125c1429b138c3196583f",
+            "source_sha256": "e2494f28b375c61129a4d24b8b9cc7b1d3c9f04895827e2f1cbc1ff0f2a79aa7",
             "source_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
             "target_path": "content/zh-Hans/components/actions/icon-buttons.md",
-            "target_sha256": "41ba03a062cd73aeff1a50fc16ed88339583a99fc296fa2519840dc54d007bd6",
+            "target_sha256": "e65d733f445c98e107e50707b294a1846406bb19b662119c2db41d5f273bab3e",
             "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee"
         },
         {
@@ -82182,10 +82182,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/card.md",
-            "source_sha256": "0bb326c33289dd626df9ec857d1386b84a377583c1ceeffc5d3913ace56239b2",
+            "source_sha256": "e36241a7d780a9ed9d794d07d01aedc944746709b7105744a886849fd36d343b",
             "source_structure_sha256": "ed33000529f6f11a3f6801b19dc6ecf478dda7a8bac603d69aeb59dd71b0f63b",
             "target_path": "content/zh-Hans/components/content/card.md",
-            "target_sha256": "8864cd4942abf5c16c9e3076b3b4bd9542f7502c70e843fd95c492713d59c741",
+            "target_sha256": "3aa1ca494574f8b99f962d1b02f1bab02a77ec1e1f87b523c711594bd049a539",
             "target_structure_sha256": "ed33000529f6f11a3f6801b19dc6ecf478dda7a8bac603d69aeb59dd71b0f63b"
         },
         {
@@ -82254,11 +82254,11 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/file-preview.md",
-            "source_sha256": "3261699d6906dca3047c133de30a7ed3e22581e34807b70ca16acfc8d54d1fe6",
-            "source_structure_sha256": "0408d1f26109a4b74df71fbdabd0d2f2aef2ed516eb0d7a7bf666c03043db28c",
+            "source_sha256": "c412a079c3040f241364047435a5852f7132cde72200961d7bdbf8f4132accec",
+            "source_structure_sha256": "6414c3405bc41ec83ac19400d470bdaf80ac21589bf280f8eadcc655f2fd545b",
             "target_path": "content/zh-Hans/components/content/file-preview.md",
-            "target_sha256": "9f1bf4aa7554a47a50cf7b7bf6cfc7c91cd9c4058d194a21ebb425c5cc89ef57",
-            "target_structure_sha256": "0408d1f26109a4b74df71fbdabd0d2f2aef2ed516eb0d7a7bf666c03043db28c"
+            "target_sha256": "1f19382b55eddeb355074fa1f0457f0d80ef053d4066ff744c28e25dcf6aa74f",
+            "target_structure_sha256": "6414c3405bc41ec83ac19400d470bdaf80ac21589bf280f8eadcc655f2fd545b"
         },
         {
             "key": "components/content/flag.md",
@@ -82278,10 +82278,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/highlight.md",
-            "source_sha256": "c8aaaa16247e3ca4bcea6ab4b603426ce4fbbde47de58c470e77158a29340516",
+            "source_sha256": "b1487430aa5c9bceca6bc7122e6ae9733387b7b6d04a420c9f58bf2cd90c6da7",
             "source_structure_sha256": "d698cefb632b89b165f1648ff4c794f7a010ba9a778a6d8912e369bbcc67126f",
             "target_path": "content/zh-Hans/components/content/highlight.md",
-            "target_sha256": "97ffcd2f8cf17879fc1207877886b2f1ebfb5aac42b090494fe55113552c055d",
+            "target_sha256": "5171d0c57fa37033bb92a25ac363da193dc0588ff3eca3db8b91062d1cae2c51",
             "target_structure_sha256": "d698cefb632b89b165f1648ff4c794f7a010ba9a778a6d8912e369bbcc67126f"
         },
         {
@@ -82350,10 +82350,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/tags.md",
-            "source_sha256": "d33d6e7c5e9c78afd019df882e89b531b394598a1a8b8048ea854b9e15693472",
+            "source_sha256": "150ce3b4db53f24149d6b1fcac22fdffb267b3db4abc86d55da04dfe303d5505",
             "source_structure_sha256": "7431e84b1cb4f100a1fb0dd88fae7b8ac24af9f30709bdc2d2f3e7c73d28dc36",
             "target_path": "content/zh-Hans/components/content/tags.md",
-            "target_sha256": "d070caf7780a013632c7a13fffcf1baebc42a085c85253337a42d06edceb4c3e",
+            "target_sha256": "c35fbf3dde6ef4a5bad2afd832c91029bd12f46fe823badac50950c838592ec2",
             "target_structure_sha256": "7431e84b1cb4f100a1fb0dd88fae7b8ac24af9f30709bdc2d2f3e7c73d28dc36"
         },
         {
@@ -82506,10 +82506,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/country-code.md",
-            "source_sha256": "16a135f84b8fe7a01a009eaf215e0eac9aad662e09322b2760e6cb74601e09b5",
+            "source_sha256": "8de7bb8c4472a21391234cd6323073c5f9430f9f4387acce79de99210220e00c",
             "source_structure_sha256": "044d2ff847c58dedc2e05e356cc39e48bc0ef0a94f64ea54148a2f22bcd62687",
             "target_path": "content/zh-Hans/components/forms/country-code.md",
-            "target_sha256": "c03088b2b844b92614268874107c9dc50052570a078a405fc6aa3dbc26ab4667",
+            "target_sha256": "1bb17e446941f5eb5d3fc054bbfaf43fcf114bf54af237e0a24129bf8633063f",
             "target_structure_sha256": "044d2ff847c58dedc2e05e356cc39e48bc0ef0a94f64ea54148a2f22bcd62687"
         },
         {
@@ -82554,10 +82554,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/inputs.md",
-            "source_sha256": "bcde92e724aa25202c8de25244bcbb7b4761260e2ec5bc89f026be71f2602e2e",
+            "source_sha256": "0e80ab73137f5256077c8f7283043eea27a10e17498ac9a21cf00d25c8efd2d4",
             "source_structure_sha256": "a41f496d9a6f3f21e7c10ade502ebd01331dff73a2e29ea92f525f607c543fc9",
             "target_path": "content/zh-Hans/components/forms/inputs.md",
-            "target_sha256": "b2916240adfb6f2bba5722228d90560fa413b2e26ef32e454708d3e9b5cc7d07",
+            "target_sha256": "9606602603a2274f9e24517567f6eb15e7fca5bbab7be80afd208bfa00c1974a",
             "target_structure_sha256": "a41f496d9a6f3f21e7c10ade502ebd01331dff73a2e29ea92f525f607c543fc9"
         },
         {
@@ -82698,10 +82698,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/dropdown.md",
-            "source_sha256": "d0ff4ca3c0750d84866005aaeb326ff352d90b3b6e14b57d68150a5412851ff3",
+            "source_sha256": "7a08b06d5351967c45164365af2d103d972464f95a759dd4456c5b08e9d8fea2",
             "source_structure_sha256": "b49ce457a363b6ff295848f2781011b6f9749d70604871d6dc59327921291a93",
             "target_path": "content/zh-Hans/components/navigation/dropdown.md",
-            "target_sha256": "33c1bba10f4f7ebe1c4b9cf5ddbaed3e564328314ccce5abaa3bc47082f70f94",
+            "target_sha256": "359cf6f92e7d07f90eaf432f62908e0ec5af23aedad8e7ea4203dae298b32b0d",
             "target_structure_sha256": "b49ce457a363b6ff295848f2781011b6f9749d70604871d6dc59327921291a93"
         },
         {
@@ -82734,10 +82734,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/menu.md",
-            "source_sha256": "bf4563751a0afa7e3c5cd4a9b51dfecf58e4147f4e2b143e91e39fa250e85547",
+            "source_sha256": "bc0d8cd6d90fd759420d5cc31ae8053a623cbfe5ef9b57ad6a7dc763732fbbce",
             "source_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
             "target_path": "content/zh-Hans/components/navigation/menu.md",
-            "target_sha256": "3028be14406fb7a623b2f596ec83294a8dce02d56fbc0ceb364fe79a27a20b51",
+            "target_sha256": "a713e4d7818e63468f732c43ee221563d0fccc3c6bea6f32d5346880648c8793",
             "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84"
         },
         {
@@ -82770,11 +82770,11 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/tabs.md",
-            "source_sha256": "5e3cff2735519c0a2467f2d4fd13dc4351e56a9e18125927c9649afc7d1ba07f",
-            "source_structure_sha256": "c0a49b1866b5669585a027449718bccbe87dae1916839a4568eca4dc31f4c957",
+            "source_sha256": "19eeab21265a5a7dfb94e8b48a3f270c6759dba9a8fb4355da42c7c82cd59c5a",
+            "source_structure_sha256": "1f628e8ae2a3f352a862f47f805fc572720cfe29cfbf37c81f02f9e3693971c5",
             "target_path": "content/zh-Hans/components/navigation/tabs.md",
-            "target_sha256": "7f5101ab746806ad565c43188523c3dd7df3bc49ff942840c9b3c8117d3e23f3",
-            "target_structure_sha256": "c0a49b1866b5669585a027449718bccbe87dae1916839a4568eca4dc31f4c957"
+            "target_sha256": "b65dc278a0e135da79bf9268606fe945d9a37239f042675f02c13664b9332396",
+            "target_structure_sha256": "1f628e8ae2a3f352a862f47f805fc572720cfe29cfbf37c81f02f9e3693971c5"
         },
         {
             "key": "components/navigation/tree.md",
@@ -82818,10 +82818,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/overlays-media/modal.md",
-            "source_sha256": "35f4dd9b8f79ff35de55ed1962ecacbe2389ab104394507e456f93f8ec88a417",
+            "source_sha256": "8f92e66c49e5d13248d41c1b54492ffeef8a3ed882ef45bd532899d7fc3c4a62",
             "source_structure_sha256": "c58275097078541aabb7d3f5814693b51044e7fb73b673c1ef501a320cc59225",
             "target_path": "content/zh-Hans/components/overlays-media/modal.md",
-            "target_sha256": "c1cc17d57022c212145b473f144ad56fdf58224d9aab260532a0df2c08230471",
+            "target_sha256": "ecc19e4c7e9809801b314776e4481cea238a022f242067154ba698298cc953d0",
             "target_structure_sha256": "c58275097078541aabb7d3f5814693b51044e7fb73b673c1ef501a320cc59225"
         },
         {
@@ -82842,10 +82842,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/overlays-media/tooltip.md",
-            "source_sha256": "7447e056cb5826483015bf3e7e505f253029a152d38759875d3d135505081486",
+            "source_sha256": "33acac980e31b0684f80ab0f0b42a54a0fdb2a204978f2ecbd76eccb0faac790",
             "source_structure_sha256": "f425fc65a8aabf3a7e909bbb4582d811b526c26102cea9afa39da6e95fd038ab",
             "target_path": "content/zh-Hans/components/overlays-media/tooltip.md",
-            "target_sha256": "7bb96bcd131484eebbc100f0e734d7d63325d78fda643e90c58a9c03373e1a93",
+            "target_sha256": "f1773deab5e94579514f407260ba6043422a0606bef3db39c707ba3d13a057f1",
             "target_structure_sha256": "f425fc65a8aabf3a7e909bbb4582d811b526c26102cea9afa39da6e95fd038ab"
         },
         {
@@ -83010,11 +83010,11 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/colour/all-tokens.md",
-            "source_sha256": "17f5b4ab8def3b6cbf31eccf3920ee50979e7ece440faece4f83a81f6fa81b88",
-            "source_structure_sha256": "37ef7e4b7004a6be2baac31882a4005be693a31c21c8e811703b96ce3ba23828",
+            "source_sha256": "0921f0d6445767f9fe370ea7c1802e4b468d72e686a6126c37c48a11aad50727",
+            "source_structure_sha256": "61c802e79dbcc4ad38dcb3d96525dbb75dfaa7ace894f6c4ee736f20f076cdc0",
             "target_path": "content/zh-Hans/guide/colour/all-tokens.md",
-            "target_sha256": "c9e82a90b5d7abf1a0694b9ff4a6e5817caea56f403203b8538686dda4e540cb",
-            "target_structure_sha256": "37ef7e4b7004a6be2baac31882a4005be693a31c21c8e811703b96ce3ba23828"
+            "target_sha256": "ff88d3b5702bae3d12bf82e2a6b5e9b8df262e5738e32b0911bc3f90eec425ed",
+            "target_structure_sha256": "61c802e79dbcc4ad38dcb3d96525dbb75dfaa7ace894f6c4ee736f20f076cdc0"
         },
         {
             "key": "guide/colour/cascade-layers.md",
@@ -83262,10 +83262,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/connection/delivery.md",
-            "source_sha256": "2d85589554bd80f32a4175fcb42592b8eaf9ff57e695db5a3dcb42ce05ee169a",
+            "source_sha256": "30bf1403e90ffb845ec7cd468140c274fec1e0249a7d453ed81c834f7e9a565d",
             "source_structure_sha256": "579b02da6cc3773d3ac0daa5f27f9e40371f1f3088be3fcb9de3d2de2a6faf16",
             "target_path": "content/zh-Hans/guide/connection/delivery.md",
-            "target_sha256": "2d37dba670e82b657feac41eaf79b5bf2bb9998308431dfc85338aeda309a446",
+            "target_sha256": "f44fe80bbf6b967b555de23c55e88be03f0b5f41d905c5d050c02f5cafc83d80",
             "target_structure_sha256": "579b02da6cc3773d3ac0daa5f27f9e40371f1f3088be3fcb9de3d2de2a6faf16"
         },
         {
@@ -83286,10 +83286,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/connection/js-api.md",
-            "source_sha256": "d5b7925bd147735f99a99a54d033628ae3dea1335f33eaed9c0599d8bbbf3c3a",
+            "source_sha256": "1cb1e19839b300dab82cdabfb23513928477878432d9d0367af81991dd55dc1b",
             "source_structure_sha256": "b164b1df5cd73ced3d33eb9a8b0dfcb2682bc73cda217278a4623949284ba95e",
             "target_path": "content/zh-Hans/guide/connection/js-api.md",
-            "target_sha256": "91a68d42cc7eee5a8c2a0927f70dab7812b7a3741b457eb8d08350ce40ad5fa9",
+            "target_sha256": "d95f8e59552e8e73c163f4d1d2d13ed56ff7905b178af79b2c4603f4aec855e2",
             "target_structure_sha256": "b164b1df5cd73ced3d33eb9a8b0dfcb2682bc73cda217278a4623949284ba95e"
         },
         {
@@ -83298,10 +83298,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/connection/loader.md",
-            "source_sha256": "df3228e1eac0907f7534a6e43ee8e3309cee6d01868771e1dbdd473b12159756",
+            "source_sha256": "1f1d834cb14504dcb1cdffd8d3db829a5130ffe628bf4e0bbfdcb31cf28874ce",
             "source_structure_sha256": "f9afa5083b6c1cd2cda9057e02040297baed7ac92cfb04f8005cfb32ba012e70",
             "target_path": "content/zh-Hans/guide/connection/loader.md",
-            "target_sha256": "d07f444fc8f6fd23373e3c253e07c3f6f8124ee5a1bb98a097ec95da6e1cd7ed",
+            "target_sha256": "bdbb338fe6b8628d77b90d3f1ae9896550c834f58bfcce4f780ea92fc63223e3",
             "target_structure_sha256": "f9afa5083b6c1cd2cda9057e02040297baed7ac92cfb04f8005cfb32ba012e70"
         },
         {
@@ -83310,10 +83310,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/connection/project-setup.md",
-            "source_sha256": "ce6ad299cafe4cca4167b7ddc2c57e33c9b4819f41901d1183578f8bd8a44f03",
+            "source_sha256": "3bcf3dcb56225e5e650f5d57b03fe060046831ca756234e9a7ac6ea8c772df4b",
             "source_structure_sha256": "fb4115931b8c74fc5b773acc1b250881d979417d4da7a50ef5d798a64b6028b1",
             "target_path": "content/zh-Hans/guide/connection/project-setup.md",
-            "target_sha256": "639f331bf21263dc0874f1ca3e9f02fb549b0c225d71a5b4d3af0f900a8bbf75",
+            "target_sha256": "cacf38304dfd98c11543d974b908106393b7ac1978277dbd7183159c85f8292f",
             "target_structure_sha256": "fb4115931b8c74fc5b773acc1b250881d979417d4da7a50ef5d798a64b6028b1"
         },
         {
@@ -83322,10 +83322,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/connection/updating.md",
-            "source_sha256": "832923ad73dc5c146302b8d9003cf6b97550d4b099da38814be78b11b82c99da",
+            "source_sha256": "ae638996bf880ef861ac443250732c9b70d1357a53e822f91ba4940b5542858c",
             "source_structure_sha256": "5bfe04d284058447fb34004cf83b0311d9ec1b1beb4d431a94ff8fed2787745e",
             "target_path": "content/zh-Hans/guide/connection/updating.md",
-            "target_sha256": "874d8c20a1f5add9af7f80cb3d8757cdd4c0827167c7ac81e32454d20fb1657d",
+            "target_sha256": "e4d78a26033adb07c3d52ff1745a3f266034085cf8792cd3dbe4dd92413c8cbe",
             "target_structure_sha256": "5bfe04d284058447fb34004cf83b0311d9ec1b1beb4d431a94ff8fed2787745e"
         },
         {
@@ -83334,10 +83334,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/connection/versions.md",
-            "source_sha256": "fadcffd616509ff2d71b81e592a9cc09aa341924bef9e9e52f3a8b548c328efc",
+            "source_sha256": "71ffb1233b5cb9f91ee958a785a3e0d1210a1321383b395f3852a5806822025c",
             "source_structure_sha256": "55eacf1434fd5bfa1ff596c54f799f1d3b73b686d54025a0e131ff73a93c5fe3",
             "target_path": "content/zh-Hans/guide/connection/versions.md",
-            "target_sha256": "1046d05bed0fa3b219868f8ab187c9897ed829102e9bfc11b82c9fa5995cbeca",
+            "target_sha256": "debad9890d582b6bed54c323149b674a3e297495b87456e7b8c14c1297cf4b78",
             "target_structure_sha256": "55eacf1434fd5bfa1ff596c54f799f1d3b73b686d54025a0e131ff73a93c5fe3"
         },
         {
@@ -83778,10 +83778,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/introduction/quick-start.md",
-            "source_sha256": "0ead38ef01e78aff3a7e7f9bc9070cc00da01eabba0cd569d9cbb2e54b7dbdea",
+            "source_sha256": "4376e5e8c349cbe305f246ab33fa91bd671343667a0947771e6317fb2863cbc9",
             "source_structure_sha256": "4fea909404c16a57641881d3a250ceef529b3dd1c5fc0c377315d2797fe6ec5a",
             "target_path": "content/zh-Hans/guide/introduction/quick-start.md",
-            "target_sha256": "009018278f0d304cfc4b1df7c47fa6d40884e343b0f1cff6f7f9fa64fd79c216",
+            "target_sha256": "6ba946c401ce4810d585973228c485999aa8a35dfb3da688bf501bcf92de9c94",
             "target_structure_sha256": "4fea909404c16a57641881d3a250ceef529b3dd1c5fc0c377315d2797fe6ec5a"
         },
         {
@@ -83790,10 +83790,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/introduction/structure.md",
-            "source_sha256": "80bb0eab3cbf5b2ca2dc1704630a779147e73baf8064e6b31de8c642d6365d5d",
+            "source_sha256": "dea750f8713bb0dd839bd72765fa88f3c7eb6d421c326b6840f578823b058b10",
             "source_structure_sha256": "896e13c718b1e81dd98eb8c8121dc0148dbf8de415d7ed961e66219dca84a128",
             "target_path": "content/zh-Hans/guide/introduction/structure.md",
-            "target_sha256": "e265aeadd27f08b92f150d794f6073618dfe2931685b25135a13113001ba6fd3",
+            "target_sha256": "6378a1f4ee116ebde008eb0466469e4220a3dc5f874d8aeb9e82d5da94a0f4ba",
             "target_structure_sha256": "896e13c718b1e81dd98eb8c8121dc0148dbf8de415d7ed961e66219dca84a128"
         },
         {
@@ -84666,10 +84666,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/field-renderers.md",
-            "source_sha256": "7e48b9dc031a0f368b9c640e3109d7b1dc40e917e2786b0e3c53dfe93d451425",
+            "source_sha256": "4722fc32b554e4a8907e17151e07207e11e38c90df85c6d55c2407a7218ec60c",
             "source_structure_sha256": "b96e33d6a4da62a0661057a2f909553bf69b747cbd70df10811ca72afbc1e029",
             "target_path": "content/zh-Hans/guide/smart-components/field-renderers.md",
-            "target_sha256": "e6b6eb7884efd7e5193c6e6915efb0756243bbf8741ec1b94a387c92fe8f94b7",
+            "target_sha256": "b9b307f85110e9c39b2325e63452bc4c78d903bd1d5d87a14c5c9238e7b4b656",
             "target_structure_sha256": "b96e33d6a4da62a0661057a2f909553bf69b747cbd70df10811ca72afbc1e029"
         },
         {
@@ -84678,10 +84678,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/first-paint.md",
-            "source_sha256": "adcd869f274d860d24ac62098eeb62ca69ce420ef05ad4dcb80a6a43e284f760",
+            "source_sha256": "13d262ed001cfd3457cac9b32174f42bb0a35623701714a5ca2304f0672a0392",
             "source_structure_sha256": "fab28eac613b785782935f9a8dac90a37590aad658859a8df576770a11c73e47",
             "target_path": "content/zh-Hans/guide/smart-components/first-paint.md",
-            "target_sha256": "4e0eebf2d7f10fdd50cdb7ac1527e15221b56e1fc89a4c5f82d334d9f45a0bdb",
+            "target_sha256": "be5bfeeef9fafc10fd6ae7d1ea6e6b33244eeb14a52d7d6e2bbd47f120998d08",
             "target_structure_sha256": "fab28eac613b785782935f9a8dac90a37590aad658859a8df576770a11c73e47"
         },
         {
@@ -84786,11 +84786,11 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/names.md",
-            "source_sha256": "50770df1871d1828cfbe0de709e600f499a75bec819e7a374c33fdcddc7082bd",
-            "source_structure_sha256": "cfbbb89a51743b3db64616cfd5ad37ff77d93aa47bbbee1a5250e3c67974c7bf",
+            "source_sha256": "e4e3f4e804d903d7fa91b206913f5622a69d6b72ed698ff69e53265494d899a4",
+            "source_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294",
             "target_path": "content/zh-Hans/guide/smart-components/names.md",
-            "target_sha256": "bb9054a464d967b6ffeeee34100de745ed31dc2b61e8fbbfce5a34366c907ca0",
-            "target_structure_sha256": "cfbbb89a51743b3db64616cfd5ad37ff77d93aa47bbbee1a5250e3c67974c7bf"
+            "target_sha256": "fb3fc129fbfa8e7e163b58c24a608181f39a2bacda6e6676f8dfe17b86ae86a1",
+            "target_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294"
         },
         {
             "key": "guide/smart-components/packages.md",
@@ -84894,10 +84894,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/view-preferences.md",
-            "source_sha256": "d8ffc6946fa00b264a7b72b971b0b8586f0e84fa68d997517f159c14149df641",
+            "source_sha256": "46978d239a4db2d642c39e1d68ba5ff45af433b3b7b574dcb1570ed3e1ec77ea",
             "source_structure_sha256": "e444cf2a6e4f059656540b6f3970b6cfde5cf96cc4ea56580e4f37f84432171f",
             "target_path": "content/zh-Hans/guide/smart-components/view-preferences.md",
-            "target_sha256": "cc77c7803b9e1c7438905a8023fd6135951dbdbf124e4074966bd445335edbf6",
+            "target_sha256": "7f6ca7501d72662ebb4e5a910d849a16a33486e2abe6e63b045f9cd99d796cfd",
             "target_structure_sha256": "e444cf2a6e4f059656540b6f3970b6cfde5cf96cc4ea56580e4f37f84432171f"
         },
         {
@@ -84906,10 +84906,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/standards/ai.md",
-            "source_sha256": "c0ad67df6077f9f93234ff236eefdbb42582837bb6163770b115cb853ec2befc",
+            "source_sha256": "cdf8c46399fa2819047341fa5943ba70e5b4163aed28ddf0374d02e8547dbc84",
             "source_structure_sha256": "064381fb0b99f9a689d3fd2890adea1a24c69c23b66fbcdfe9d2d841d327ef5d",
             "target_path": "content/zh-Hans/guide/standards/ai.md",
-            "target_sha256": "3755d476c91a453bad2984b213c79f6a70a60920052e5adca57cb01f01b524bd",
+            "target_sha256": "57098ed525304034f67a4f217827070f778c98a2affadbce41b7b2e1d348abd2",
             "target_structure_sha256": "064381fb0b99f9a689d3fd2890adea1a24c69c23b66fbcdfe9d2d841d327ef5d"
         },
         {
@@ -85110,10 +85110,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/index.md",
-            "source_sha256": "e3fc37c96a8deab68f7a747cd2bb549cb6fe423dcc54d009653371784741d982",
+            "source_sha256": "a20058198926b62c631d96354278833552ac574520d1e734cff6d4ab6ca3b1ea",
             "source_structure_sha256": "317ca3101fd48ed553f2df1aaab0889d113ba038dc853a53362dad836bc96ef8",
             "target_path": "content/zh-Hans/index.md",
-            "target_sha256": "ab6d50e7681569af777270f61ca2841175eb5471b8d65e78aa6f3a5681c40db5",
+            "target_sha256": "55bb9e174016647b0a6b7d733755f04291e45503cfa90ad9a364c104581278e4",
             "target_structure_sha256": "317ca3101fd48ed553f2df1aaab0889d113ba038dc853a53362dad836bc96ef8"
         },
         {
@@ -85662,11 +85662,11 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/admin/admin-menu.md",
-            "source_sha256": "8266eac7a9bef3204054e2207a49557a38ac2b1a1af6974a0106c3512f88de0f",
-            "source_structure_sha256": "34dad27b3311103f2f94b2f65b5921efd27e88927595601620e4c7eb10cc1ce1",
+            "source_sha256": "b49a281136f173503a507491c774fcf560f0a4ca10cce4bbd39fdc00136110ae",
+            "source_structure_sha256": "7370c9a1038b6835dbf2a77fb14634371be9a26f892d3781f348f9d1501d2e7c",
             "target_path": "content/zh-Hans/sets/admin/admin-menu.md",
-            "target_sha256": "653fd24a99e94bc52875fa1ab2a56c4a45669f72a14db1343cbd1c1bc36fb336",
-            "target_structure_sha256": "34dad27b3311103f2f94b2f65b5921efd27e88927595601620e4c7eb10cc1ce1"
+            "target_sha256": "313c39034325b52f6634ada50facf55867f9cc8f5c5f869af87e54e034f11675",
+            "target_structure_sha256": "7370c9a1038b6835dbf2a77fb14634371be9a26f892d3781f348f9d1501d2e7c"
         },
         {
             "key": "sets/admin/index.md",
@@ -85674,10 +85674,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/admin/index.md",
-            "source_sha256": "bf8bd2e67f23eee3c8c83ec122d4c77e0dd1da2fc9825358a4736130a21574a8",
+            "source_sha256": "bbda29eca7862e394e915eefbb70316dcf4aa183dddbeab481f2899c9e263295",
             "source_structure_sha256": "940936d5dd5888bc441e26968c27f9fa340f41555ef2c612e0046c5f77d8bfab",
             "target_path": "content/zh-Hans/sets/admin/index.md",
-            "target_sha256": "925c70bf5549b03faf3d383aef024a6c82e72106e23dfbf32e4d550f52b5e7e4",
+            "target_sha256": "5e38f168e3a3d3b748cd62938819230a96d53b7de7164e172057e9e3fae190a3",
             "target_structure_sha256": "940936d5dd5888bc441e26968c27f9fa340f41555ef2c612e0046c5f77d8bfab"
         },
         {
@@ -85698,10 +85698,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/chat/chat-composer.md",
-            "source_sha256": "9b1c3d7183dfa15de2d5ffdc55ed103c47608a8f6ce615c4b6ec418d2ceeb9ae",
+            "source_sha256": "2c11cd87a0144b21f05f3ed2863bdcab1c31b208cd94a7e2df9adb17e3fbb5bb",
             "source_structure_sha256": "810ee0d4d5ce1d9d4579fd7a4dd2844a471e3e8f70ba80079b23bc72d55ade8f",
             "target_path": "content/zh-Hans/sets/chat/chat-composer.md",
-            "target_sha256": "f2b2001fb304575b5a7a70e3884293fdd471074cab1f1fe6bf1088e485cca3f0",
+            "target_sha256": "39a2409a9b8c8bfcb99b84f71d2d0c63dd7946eca03487945d2bb53e771c0f05",
             "target_structure_sha256": "810ee0d4d5ce1d9d4579fd7a4dd2844a471e3e8f70ba80079b23bc72d55ade8f"
         },
         {
@@ -85710,10 +85710,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/chat/chat-interlocutor.md",
-            "source_sha256": "7be63c034a61d6b41a5987932333a68bbda17b5716fa697cbb692a6c63a97c0d",
+            "source_sha256": "fac33a5d7c76bcbf5f7114ac990d88d136b96bd6ee91df5047dfd735f24660f6",
             "source_structure_sha256": "f1b1e8be7c35f68490b3bfcff980f462e80bff056510bb8bb06a1a7f48bf0d12",
             "target_path": "content/zh-Hans/sets/chat/chat-interlocutor.md",
-            "target_sha256": "094c28f50bb49b7e4d1377bba14d30c21c144dfc52a336b8053cb58a097eff67",
+            "target_sha256": "b80542be4eae4c8dc2344b1d0ca3b247e6f39576c740015a5187a16f2b65aefa",
             "target_structure_sha256": "f1b1e8be7c35f68490b3bfcff980f462e80bff056510bb8bb06a1a7f48bf0d12"
         },
         {
@@ -85722,10 +85722,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/chat/chat-message.md",
-            "source_sha256": "90fadc51808ad01526111303fe8dac324df7986b144b5ace51a793e146dd49ad",
+            "source_sha256": "6d87a055b7c7d06b7d41423b0d1f56702edce5bb9d45655de3ac87434500bec5",
             "source_structure_sha256": "fd0a16fef87743fb03a589ec69eca2721e3bd618c408ff646f24a3583efc1408",
             "target_path": "content/zh-Hans/sets/chat/chat-message.md",
-            "target_sha256": "3648e9c0443fece9a92070a1bb6dc10bcf615de48c3a5706fc9bb6535de39d54",
+            "target_sha256": "ea125b2ce4617af6fa4899f106fe7b735ffe6101b76b58216bf83033a0babf5a",
             "target_structure_sha256": "fd0a16fef87743fb03a589ec69eca2721e3bd618c408ff646f24a3583efc1408"
         },
         {
@@ -85734,10 +85734,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/chat/chat-threads.md",
-            "source_sha256": "95c0d78bf94a9178726d7fe179110997c1b399efc39c946025a2ea47afe4ab5e",
+            "source_sha256": "a52c4c3124b4ac3c889d92407f35b76177a7622df6c98546458801fa9ef64f68",
             "source_structure_sha256": "97f6fefa149e16e831bab13873dadab38f24953ce51e55b0fa1e8c2f73f425ed",
             "target_path": "content/zh-Hans/sets/chat/chat-threads.md",
-            "target_sha256": "f74b02f9a84e115fa48e3d7bfc22e06196643350bd2195e4d50b7e39483b2cf2",
+            "target_sha256": "462789364793eebeb1dd167ecb8a0d73f25cda310be814f6fff00d37b0d39bde",
             "target_structure_sha256": "97f6fefa149e16e831bab13873dadab38f24953ce51e55b0fa1e8c2f73f425ed"
         },
         {
@@ -85746,10 +85746,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/chat/chat-window.md",
-            "source_sha256": "5dbfd40da4337d772a5af913d417a946c58ae86961f910e8aef4722ce9d9bb73",
+            "source_sha256": "83a71b718ec7f9db5896e307cd083911a77788ac82066295c400513bd94c5d29",
             "source_structure_sha256": "6d044b339c642ed1db28fb0ab4322ed7cdb6ef49e1da1be13e66ebf42c0ccc18",
             "target_path": "content/zh-Hans/sets/chat/chat-window.md",
-            "target_sha256": "379a2fa1ba0f481d56f56c156fbaf150815e842dd45d986e134da7edca7c7530",
+            "target_sha256": "baf4f4381142f66c83c2862e801682aa45b4c544d2b702f3055a9d4ed06ad7c5",
             "target_structure_sha256": "6d044b339c642ed1db28fb0ab4322ed7cdb6ef49e1da1be13e66ebf42c0ccc18"
         },
         {
@@ -85758,10 +85758,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/chat/index.md",
-            "source_sha256": "49c6a4a643d1cd6d5a87a5cefae0c07a2615e20d013b3fb48740979fd3acbdad",
+            "source_sha256": "273ebc6c4f55eb3b83aebc5457d02119d1c6e8e628959d7716b4e35edc7c2ce0",
             "source_structure_sha256": "15693bb6bbb39c80fde5c6c34503d7f69535e55a537bf83c72c9c5612f8200c7",
             "target_path": "content/zh-Hans/sets/chat/index.md",
-            "target_sha256": "2b93db4d42b57364951f5d5c351fd3597a8c0f7e9936d2635682a0d8dc9f0738",
+            "target_sha256": "45bd939fd16088cfb7c5afab28c88de306dd3ef853f54a0d4e72f36710e7610c",
             "target_structure_sha256": "15693bb6bbb39c80fde5c6c34503d7f69535e55a537bf83c72c9c5612f8200c7"
         },
         {
@@ -85770,10 +85770,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/connect.md",
-            "source_sha256": "86d392a12d5e2a4bdf755545d7c2325c75a914222bf38835503b3db9b94b8d9f",
+            "source_sha256": "f08e35c13e1b3c08d7c6e2e65d92ee154fcb8a93f85b1ed3e50b7d8fada66d6c",
             "source_structure_sha256": "67461947480ef966ff1fdc15e14226c6cf510feda3b105e3f702fc1a852b0f4b",
             "target_path": "content/zh-Hans/sets/connect.md",
-            "target_sha256": "c600b0eb8349791d3f008ad96cab3ff32f33f25459f7b6f9dbf6ccce52c86c35",
+            "target_sha256": "a4d047ebd0dbda4a1c0700b0ada5b2b8e27d3ad9b5d2678035d1d3b0a604f9f5",
             "target_structure_sha256": "67461947480ef966ff1fdc15e14226c6cf510feda3b105e3f702fc1a852b0f4b"
         },
         {
@@ -85782,10 +85782,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/editor/blocks.md",
-            "source_sha256": "b3ff39b4ca7875df08cde74a911111640edf23d931878f2b6aa0a3a996dbc81b",
+            "source_sha256": "cfc652888baebd2a3a8b788f66ca3fb19553fe1b8e75ee176b6ba9e146e24112",
             "source_structure_sha256": "ee9c5d11c6990a5005ed178e801c4ad12c80bc79f838e98bd57701718ac87f79",
             "target_path": "content/zh-Hans/sets/editor/blocks.md",
-            "target_sha256": "d18506a1bf5270f8d170556e56bb0c56910ce22cd7f25777e2c54300a464f59e",
+            "target_sha256": "0b20e87f87371701ff46286f29f6894a5f591d7229e352cdb68b037a383399ef",
             "target_structure_sha256": "ee9c5d11c6990a5005ed178e801c4ad12c80bc79f838e98bd57701718ac87f79"
         },
         {
@@ -85794,10 +85794,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/editor/editor.md",
-            "source_sha256": "e56257ae29e8196b6b702e5abe962e3374ea7a52da721fd6e78afbe02294284f",
+            "source_sha256": "52d97b14b7f3e5e29da3279b25072408fd20ece70004612eb25fc7ce2828c96d",
             "source_structure_sha256": "b14ee709f9fbe050c77e9bdd127f001e465f3b3910aef00fe0d8c478b2d6fb57",
             "target_path": "content/zh-Hans/sets/editor/editor.md",
-            "target_sha256": "53a63da8ca1bb6067dd11870c3e80f7d3f66a66d04ffbf76f8b819dcce5b1362",
+            "target_sha256": "0260e8dc883eb4dc3a7445de336bcb8e08c89b38d2a442e436ef78e7d26547d8",
             "target_structure_sha256": "b14ee709f9fbe050c77e9bdd127f001e465f3b3910aef00fe0d8c478b2d6fb57"
         },
         {
@@ -85830,10 +85830,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/index.md",
-            "source_sha256": "e87c51ef172fb07ee41adcfb528604bfbacbcdebdb6dac90b7cf725fb0590c20",
+            "source_sha256": "b2909bec046978da239f034191d59ecd5f8f378cbd115b98cce4d93d4553c03e",
             "source_structure_sha256": "d298c84f913e1186b8d2dc29e00a3aa4bc482ca2ab2bf71998f30090e961441b",
             "target_path": "content/zh-Hans/sets/index.md",
-            "target_sha256": "9431655920ab5bc061a1fbf5a8660a29ab6315f93c158360ad451ddaa9355fc5",
+            "target_sha256": "94eabf54777ff76d7a2e181e10f0e794165b464635443811be6104be89250c07",
             "target_structure_sha256": "d298c84f913e1186b8d2dc29e00a3aa4bc482ca2ab2bf71998f30090e961441b"
         },
         {
@@ -85866,10 +85866,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/mail/mail-canvas.md",
-            "source_sha256": "9b172fdf3624990fa4dd25eb8f5c0d1408c883c4dacf8d13119d705fb95738e9",
+            "source_sha256": "073738b478e71cc77ff225e2d3d1086c48d0a2cfefd1ba37bb332438eb734e5a",
             "source_structure_sha256": "e1f070c647c2f7701700949ffea602dc58882d79a5af547ed63e257841eea4dd",
             "target_path": "content/zh-Hans/sets/mail/mail-canvas.md",
-            "target_sha256": "a278e103ea55f6aa1bc23144c7fcc1c97215e56010e8d0dd6b320acbf3228672",
+            "target_sha256": "2f2baabd9273a805b25883299aa7de62ef9b67680c42cfbeba258d25a0f1042d",
             "target_structure_sha256": "e1f070c647c2f7701700949ffea602dc58882d79a5af547ed63e257841eea4dd"
         },
         {
@@ -85878,10 +85878,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/mail/mail-inspector.md",
-            "source_sha256": "ba3bbceb70c92f96e91322123b65d523925511faf3ac215fd1f09106a366623a",
+            "source_sha256": "ca458043f78ed290d3da01aef9c1bc5dc144cd1b8909caa14a72274f80e3651b",
             "source_structure_sha256": "5d62156a0a10a02839ceca4fa407f75e963d177287bed7093e670739f81e0c17",
             "target_path": "content/zh-Hans/sets/mail/mail-inspector.md",
-            "target_sha256": "dd12ff101df06016c395d8dec6b9b879e7c3b1665112fc1ae091730ec60845de",
+            "target_sha256": "139a349c881af4bfc341d219da7b3d8b331115650f897cbc0c07ca0e6656d51d",
             "target_structure_sha256": "5d62156a0a10a02839ceca4fa407f75e963d177287bed7093e670739f81e0c17"
         },
         {
@@ -85890,10 +85890,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/mail/mail-letters.md",
-            "source_sha256": "6f36962fdee169aea5fd0329a0edca042aa4fd6f7330469a303c0a1c583eb7e8",
+            "source_sha256": "88eb7c7a69c72ff3ed9b51396c0f6fefe9615face4904dd6b53a28664107303e",
             "source_structure_sha256": "b70c063a39a70d4a25cc3cb0fea347acbf21d168f7354fc69ab26e9486d671e7",
             "target_path": "content/zh-Hans/sets/mail/mail-letters.md",
-            "target_sha256": "0edbe3cc623af422ca67f6477a2fe6e8b046555ce370e9b0e1c1692c1547f77b",
+            "target_sha256": "24069e37aa7429cbb70d9023175c240259383aaf5a98b40ffaf5b8ca356b36f5",
             "target_structure_sha256": "b70c063a39a70d4a25cc3cb0fea347acbf21d168f7354fc69ab26e9486d671e7"
         },
         {
@@ -85902,10 +85902,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/mail/mail-library.md",
-            "source_sha256": "619c961469703d53e1bf6db9aa455f0f40fa0152bd24372b99cf647bd36bb597",
+            "source_sha256": "6e3e86f6d3637505a5a86a3a49d09b5bc0f18c39f69dd4f86bf327d86ad8aac8",
             "source_structure_sha256": "5856c5f0c99f7cdc5fe89cf07dd69e59ca720fcd1bd24bc416b62e65fe3e6b14",
             "target_path": "content/zh-Hans/sets/mail/mail-library.md",
-            "target_sha256": "a5718409a6d9f7205d43f9c5d96b186198bfbeef2c6a7ae4d59438e836cf2212",
+            "target_sha256": "75e7a5ceebc9ca8d2f1a4e0d9f26f2e82c12d01e4617c5832098af696d3d0bb6",
             "target_structure_sha256": "5856c5f0c99f7cdc5fe89cf07dd69e59ca720fcd1bd24bc416b62e65fe3e6b14"
         },
         {
@@ -85914,10 +85914,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/mail/mail-structure.md",
-            "source_sha256": "38daf7fb004e41a362bac693a3ef15d9272bfe7ada96206a87219e15bbe6a03d",
+            "source_sha256": "e9cee834aeb635386d70135cdf1739f356f2d078c4e2bdac50ae7b252cc7c5bc",
             "source_structure_sha256": "a4f9eebbc79af9d24487aa8004ecb1af488819d59eaa063949ecc004761928f9",
             "target_path": "content/zh-Hans/sets/mail/mail-structure.md",
-            "target_sha256": "6653c58f21cfb9d0c005ac60752a4498d9a4e30fc94cb6360f4279bca9b229a8",
+            "target_sha256": "0614f24f9320ace38ff8aac4ab1ce2cad884f18524a5fba85dcdd4c1eb6c5996",
             "target_structure_sha256": "a4f9eebbc79af9d24487aa8004ecb1af488819d59eaa063949ecc004761928f9"
         },
         {
@@ -85950,10 +85950,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/view/board.md",
-            "source_sha256": "5bafaf36e9ac0c03a1e34922a7a467cd52386a9f286b9fc8cabffca6af91ec89",
+            "source_sha256": "130023532ced5824acc3a450ce517a1e76cce9e15fed5e3f9989964ff77efc6c",
             "source_structure_sha256": "95a97a79ccf26cc1bf479d0d6cff8ee8a0b3c9ecce64d3fc7995fccb10753625",
             "target_path": "content/zh-Hans/sets/view/board.md",
-            "target_sha256": "25312cf414ca9f43ec1679c3b02c7e870d32274454dc031acaa27ecd5c54f386",
+            "target_sha256": "77903a65c0f931fc238f7f52ebac8c4819a24b8042f562e1a88044e288ad48b8",
             "target_structure_sha256": "95a97a79ccf26cc1bf479d0d6cff8ee8a0b3c9ecce64d3fc7995fccb10753625"
         },
         {
@@ -85962,10 +85962,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/view/calendar.md",
-            "source_sha256": "9c19476cd3906e56a190d9618ea67d58eaa283b74e438bfafe7d68f17b4ce12d",
+            "source_sha256": "b28021e4f08d0446515575d70dc61936399a17353b139bde14a3316f126e8769",
             "source_structure_sha256": "c0d4f7d58f6f6520e7aa66d94533f71dce782f85d3f76fe2bab4d48b2a16e038",
             "target_path": "content/zh-Hans/sets/view/calendar.md",
-            "target_sha256": "35eb1d038b796ddaeaacd6c9574d5cb04357948f514837cfe6b9e039fc89e2f4",
+            "target_sha256": "8eed57a34b8492c7f7dd33ac4bd9e8284ce2ea8998012307c65d1bb2ba499925",
             "target_structure_sha256": "c0d4f7d58f6f6520e7aa66d94533f71dce782f85d3f76fe2bab4d48b2a16e038"
         },
         {
@@ -85974,10 +85974,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/view/cards.md",
-            "source_sha256": "07e9aaddc93fe6ee3c469b002bf748b6d51fefb7cae16e6ef676b9d9db115103",
+            "source_sha256": "299acb45027b01b4b0eb8ac0f7eceb15df2a35225a4c68e8c34a2066f6330c94",
             "source_structure_sha256": "471eea7dbf48dcc17a3ab422abb2b6feac4539546fada467684c170ca00e5275",
             "target_path": "content/zh-Hans/sets/view/cards.md",
-            "target_sha256": "40d454d0653c69385ea7b3ffddfab35ea3d49361fa6d957f9c586bcf11857e03",
+            "target_sha256": "a434eafaa6019cbfb26814a2c4b6a346f31667c039cc0379392038086c6b4093",
             "target_structure_sha256": "471eea7dbf48dcc17a3ab422abb2b6feac4539546fada467684c170ca00e5275"
         },
         {
@@ -85986,10 +85986,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/view/index.md",
-            "source_sha256": "201c282d945bab0825c39ef97b3ff5807086fdf3c34e3bcdada8b732fa28984e",
+            "source_sha256": "b036301fac6caf110a3ec7ab2c93a23313990f77097ecd5175d14e67d2e5b735",
             "source_structure_sha256": "9efc27fb64a53fc64815de135e2f34b7e64d6b7673fddee43d2636e51f29d126",
             "target_path": "content/zh-Hans/sets/view/index.md",
-            "target_sha256": "d77d56ed5e5efe8e9974bcbe8f457fc847db02f3b2ba48913acb3739559da587",
+            "target_sha256": "7a14ca812d4a9de6e1ef915820b13a272a63a37dd3ce02a8eb76dd6040033022",
             "target_structure_sha256": "9efc27fb64a53fc64815de135e2f34b7e64d6b7673fddee43d2636e51f29d126"
         },
         {
@@ -85998,10 +85998,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/view/properties.md",
-            "source_sha256": "ce3a2f9b2c23b2ce431e828ec8b4209241493c5dd83694ea1e640b3ce7c4eb0d",
+            "source_sha256": "4916535ba67e08f35700d6db62ad069b362b7664b153116e2941578d0be557b0",
             "source_structure_sha256": "399e2e30fd8b0308f71ab4f85b85fb44e430c603d1a6c5f434ad9d4577a7802a",
             "target_path": "content/zh-Hans/sets/view/properties.md",
-            "target_sha256": "2b347c2968bdf02b0874134787f581fe2fe96e4ac49e983e260abe32370acdda",
+            "target_sha256": "4be42b8786f2c8560e10bbe7fbd58981c42821247993ec610cab28a07cb46b3a",
             "target_structure_sha256": "399e2e30fd8b0308f71ab4f85b85fb44e430c603d1a6c5f434ad9d4577a7802a"
         },
         {
@@ -86010,10 +86010,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/view/table.md",
-            "source_sha256": "de294e385b8d903eae38bf62b3462877cffa38db369db1d1ca552ab1166176e9",
+            "source_sha256": "199176258dcac3a8e7ea9b39ec19f6e95a69f47fe420191750729aa0b31cb026",
             "source_structure_sha256": "3a8afea0187598040c3665e9994d7d342912d93a2c6f46a02af69508c8643ffd",
             "target_path": "content/zh-Hans/sets/view/table.md",
-            "target_sha256": "3758eff77644b1196f9224e4c7ee10e03da72693cadfa63d8ffa04b560688080",
+            "target_sha256": "2e62df64c7c92c24922984546d99a9f1f5859213254d8f30f5f1ac828421c900",
             "target_structure_sha256": "3a8afea0187598040c3665e9994d7d342912d93a2c6f46a02af69508c8643ffd"
         },
         {
@@ -86022,10 +86022,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/sets/view/view.md",
-            "source_sha256": "7e11055ac6cc1d57f53b76cbaddaa87ec84423b7e7501228c7db074f79b015fb",
+            "source_sha256": "088acb6ae7f1106d99c3f730f4ecb26b17bce88192a99cca493c366299aa0d2d",
             "source_structure_sha256": "7598c84452ceec6a42954e82802083bf85f5408d495f304a69b771943df6a9d0",
             "target_path": "content/zh-Hans/sets/view/view.md",
-            "target_sha256": "925cee85c6c048a288d46eece91fbd3d6a4a1139848ac33b02a37032ea13bdba",
+            "target_sha256": "67817af5373da5ac48a07b6c12a8bae43c295a74040541700443170d1c7cf63f",
             "target_structure_sha256": "7598c84452ceec6a42954e82802083bf85f5408d495f304a69b771943df6a9d0"
         },
         {
@@ -86034,10 +86034,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/actions/bulk-actions.md",
-            "source_sha256": "e4a3712be1996858c4fbe9d38ca7c57769c84657a1cf9c8108c87920f6da6af4",
+            "source_sha256": "7c72014b70a26697f435e5391c2a266e74bcdb61ff586aecf8f0c9bbbb863167",
             "source_structure_sha256": "e2b1d0699b8c9d84b66d62beca39f75996521d471276ef063fd3f23ce3cdeb4e",
             "target_path": "content/zh-Hans/smart/actions/bulk-actions.md",
-            "target_sha256": "b519a7ced5f613732ef30c5eeb3b4b148fd5fe3b1c4e8a5103549b05e89a28d3",
+            "target_sha256": "a51b564c31a45515bcc73eb305a6dfb2db2f99b4ff8b20dbca25ea72aaeea0e2",
             "target_structure_sha256": "e2b1d0699b8c9d84b66d62beca39f75996521d471276ef063fd3f23ce3cdeb4e"
         },
         {
@@ -86046,10 +86046,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/actions/buttons.md",
-            "source_sha256": "29e0e8998654d01de2a2b4f20bd0df97e7da480d4717b4007cd42166c31b4b51",
+            "source_sha256": "6c487f90255e8f3aedc177313ad217a12030d2bec8218e0abe9e49f264b0fa15",
             "source_structure_sha256": "6a849d35bdcac3395ea55b56e67306e87e217c37a197378b3dc62b086fd386ac",
             "target_path": "content/zh-Hans/smart/actions/buttons.md",
-            "target_sha256": "ed880a22ba8a001a6c1164b1fd7e9ef1fa327cc5b4408fbb02e26747d6192aab",
+            "target_sha256": "acb89a54977d1bee660a0be8590dd659189b72dd1e71deaea40393b340e9d48e",
             "target_structure_sha256": "6a849d35bdcac3395ea55b56e67306e87e217c37a197378b3dc62b086fd386ac"
         },
         {
@@ -86058,10 +86058,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/actions/close.md",
-            "source_sha256": "400f443ba4fe55cfcb60bc561084fe8c2129490ee398fca75b09cc6582c11830",
+            "source_sha256": "71222de43eb1dd4b2740918260e4b21012715fd1ca939d9b34b261be8b6f3a93",
             "source_structure_sha256": "40ac013e3831ca8e3313819034dedb4ada10cea50c96a7146f16a2e191d3040c",
             "target_path": "content/zh-Hans/smart/actions/close.md",
-            "target_sha256": "e15ab5bcc9f40ab3ab8a16f1f3833a883c10373ebddf11da7cfd3ad75ab0c6c0",
+            "target_sha256": "d516f703627085eb364c56a9703a39a848ad696b4ce0bdb66b6b356053dae8be",
             "target_structure_sha256": "40ac013e3831ca8e3313819034dedb4ada10cea50c96a7146f16a2e191d3040c"
         },
         {
@@ -86070,11 +86070,11 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/actions/confirm-change.md",
-            "source_sha256": "4cbd0302e70c6462e20af9adfeb0fb30027dcf337167f86231b46325be1a0e3e",
-            "source_structure_sha256": "1c4edf3b893327f3913b3588e911e9343ed614633523f86b73e4da50f08089a3",
+            "source_sha256": "4d3325e7ac5e986c1fb1f3c7d327ea3e15f3b47fcf2711fdfe7a1a48ecaeae8d",
+            "source_structure_sha256": "7b9f1c2fddaf3744f6499ee91b0151842287d818fdeb3bb2b6d51ac22f39fe41",
             "target_path": "content/zh-Hans/smart/actions/confirm-change.md",
-            "target_sha256": "cae19aad7ce50dca595f17e4b5cb5ef9b28e35ed71f6919375e57f7fe689176b",
-            "target_structure_sha256": "1c4edf3b893327f3913b3588e911e9343ed614633523f86b73e4da50f08089a3"
+            "target_sha256": "f207673a5a9641d0b8eefef490707203d5e4598e8b8914b616e7f0448877e865",
+            "target_structure_sha256": "7b9f1c2fddaf3744f6499ee91b0151842287d818fdeb3bb2b6d51ac22f39fe41"
         },
         {
             "key": "smart/actions/confirm.md",
@@ -86082,11 +86082,11 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/actions/confirm.md",
-            "source_sha256": "ec1bf57594c007047b1c31970b2242609ca8136aca22f7779b5bddfa25f66215",
-            "source_structure_sha256": "17085683ec930a44160912d85875f10a68e3af9f8657ff9eecf7f43d9f850b5f",
+            "source_sha256": "97fbf69b15b1fcd8eec16acf68ed349c0f1420e64c3fd0b91896f870302923c3",
+            "source_structure_sha256": "9fdc4ab93b362a6a58307356a3d270c151352366aff52aa4dc1e1d087d594bdb",
             "target_path": "content/zh-Hans/smart/actions/confirm.md",
-            "target_sha256": "50ed58c13dc1dbb73531d70f5c13494b69581bb030964e86f5020334fd1031c1",
-            "target_structure_sha256": "17085683ec930a44160912d85875f10a68e3af9f8657ff9eecf7f43d9f850b5f"
+            "target_sha256": "ceccd29ba6e0e398c2c14a8f2a8746651358f8605116bc48983d048164107949",
+            "target_structure_sha256": "9fdc4ab93b362a6a58307356a3d270c151352366aff52aa4dc1e1d087d594bdb"
         },
         {
             "key": "smart/actions/copy-button.md",
@@ -86094,10 +86094,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/actions/copy-button.md",
-            "source_sha256": "70e5308cf49984b1ec27c11ef30f3074db6cfb6445b388db88f08750f21dc057",
+            "source_sha256": "a5677eb36683465f4f3bc4ca9d1aeb2dbad880d24cb8e92c11d716cce6974128",
             "source_structure_sha256": "b46d40a3c924f3d58e23fe1d72df461a14e4789e9fd28b80f194f4e964df8607",
             "target_path": "content/zh-Hans/smart/actions/copy-button.md",
-            "target_sha256": "602b57b4b865256f9c79c2e844d6c5c245bac85dcafe26f4bc8e513d3ae0b658",
+            "target_sha256": "e956f15290abffc959a711d98e2c40c04cc7528d04427c89acc415a5516437e8",
             "target_structure_sha256": "b46d40a3c924f3d58e23fe1d72df461a14e4789e9fd28b80f194f4e964df8607"
         },
         {
@@ -86106,10 +86106,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/actions/download-file.md",
-            "source_sha256": "b831a13b7dc98c3d488f95a14357ee24d7f54df1cc958540eca60c0795e82261",
+            "source_sha256": "4fe53014c7f3de0641eb8237333e124b95a035a8343448be4f35a47a8616ef82",
             "source_structure_sha256": "7cb12f34983f37ed08f1ac02910d9b73451b3aed32c7b0399eee0811c46b3415",
             "target_path": "content/zh-Hans/smart/actions/download-file.md",
-            "target_sha256": "50777f89630607726f30a458c750969bb92d86915effd4d7b8ae613f211d3897",
+            "target_sha256": "cae36c953b2b7e0ece0d55fe748225f6f0f768ef0daf299c00779357973338c6",
             "target_structure_sha256": "7cb12f34983f37ed08f1ac02910d9b73451b3aed32c7b0399eee0811c46b3415"
         },
         {
@@ -86118,10 +86118,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/actions/icon-buttons.md",
-            "source_sha256": "2d6719142073c283e4350e046ef4c78ff0e116ea928246deabc9b079cd452904",
+            "source_sha256": "ff41b014db109aeb2001072aa161e6a2a5d3b27f387af7d91b7a1fc27f880092",
             "source_structure_sha256": "2b71d5c49c52ed1485a79dff6f3e564b31aa197258759e77f88501624c6800ae",
             "target_path": "content/zh-Hans/smart/actions/icon-buttons.md",
-            "target_sha256": "2bb56d21485147504cbcaff0717c8ae8cfbb32a8b0637ce0b847aab6777b3180",
+            "target_sha256": "ea37c93967512459066785f0308e251dce195c4703a74c998776628cace03cb4",
             "target_structure_sha256": "2b71d5c49c52ed1485a79dff6f3e564b31aa197258759e77f88501624c6800ae"
         },
         {
@@ -86142,10 +86142,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/actions/segmented.md",
-            "source_sha256": "31eefff8df30a4cd1f935004eda4efdc9b52c0ae8e34d6bec626350c102fdba5",
+            "source_sha256": "76de08300107541249809917ef609f5cc60ae2f997805b69df0f0edbdfa97b9b",
             "source_structure_sha256": "3f664d5e105f95e3999d2d486ab75c4ff70fcc87e5bf3b80200d589be77f9466",
             "target_path": "content/zh-Hans/smart/actions/segmented.md",
-            "target_sha256": "0c3bf8be5455675bec88edca473c3e45676737f548ff14961c9d508b771c084b",
+            "target_sha256": "38cb7d9136d1cfe73cbc15eedbcb927baa7d316ba843c608dc1e4c9412dfb20b",
             "target_structure_sha256": "3f664d5e105f95e3999d2d486ab75c4ff70fcc87e5bf3b80200d589be77f9466"
         },
         {
@@ -86166,10 +86166,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/composite/page-header.md",
-            "source_sha256": "6b2400aebdf7dc3710b0b5bf80e8a140793d5df405930d2b78d86a9a5052b2da",
+            "source_sha256": "47a27299191693ca9ab191d7425e358f3d8ea36b534bc15f1cf680d22c93e820",
             "source_structure_sha256": "0c7ad4fe5f6dbdd10c36e6eed60b5848ea8f5b00cd2b92c7279a76bb97538073",
             "target_path": "content/zh-Hans/smart/composite/page-header.md",
-            "target_sha256": "d94a77fde2dbba5c0d136cee3fcf93ae1e92ca3a085af3d8b095a69c4de3a490",
+            "target_sha256": "2c6d2fb9bf9b148b8bea70f30f22048a1d87478a32b234b8979874557845d6c6",
             "target_structure_sha256": "0c7ad4fe5f6dbdd10c36e6eed60b5848ea8f5b00cd2b92c7279a76bb97538073"
         },
         {
@@ -86178,10 +86178,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/composite/profile-picker.md",
-            "source_sha256": "395545fb37fabf282dd06efd93ca2639f4efb3bff541fa8503f53d7aa91e4a6b",
+            "source_sha256": "2ab1364f709cc98f748446cbd2791f158b4ec13316d3769a532cabdf22c2ffc8",
             "source_structure_sha256": "8ab23eb31c7a5c3da1f3dd06003321649338a26ac7b0b9b147c8da0e288ad0f8",
             "target_path": "content/zh-Hans/smart/composite/profile-picker.md",
-            "target_sha256": "cf3fc1b6dcf0d236cf82109b0df47f60b3d337ae2756572d0944946c98ecd094",
+            "target_sha256": "6d8722a29a9830f83a72249488a118de4298c941f104b166a9fa29ce3f4f8ffd",
             "target_structure_sha256": "8ab23eb31c7a5c3da1f3dd06003321649338a26ac7b0b9b147c8da0e288ad0f8"
         },
         {
@@ -86190,10 +86190,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/composite/search.md",
-            "source_sha256": "9d8ae79f0ac44278b0fb66750366f09c9cfcf37f4facd9ea092536188faa7445",
+            "source_sha256": "28caeacfff764c3657de1e720b6e912384d6fd00a79d92bb025298011366483f",
             "source_structure_sha256": "e0ab70681f824772c15cee64e29b6b5586b0e8cde823070e9fea15589bc22fc6",
             "target_path": "content/zh-Hans/smart/composite/search.md",
-            "target_sha256": "e8933c15547e3fb739f1cd5ebf72f48a252e61248b14673e1647150a4e92db5c",
+            "target_sha256": "339b638cb0522d6df8fe52d1a891ed9dfcaff3bd418dfcaf0852145d3d059f68",
             "target_structure_sha256": "e0ab70681f824772c15cee64e29b6b5586b0e8cde823070e9fea15589bc22fc6"
         },
         {
@@ -86202,10 +86202,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/composite/site-header.md",
-            "source_sha256": "9c64e7aee78b6ef9650fda53341affb0dea6dd861957dce1d7bde4a7fa0447b0",
+            "source_sha256": "ba10ece7e67aaa13c9d71198ae8de7a55a6eb94beb4471baef69222a33e6e007",
             "source_structure_sha256": "9c445d54848d114f90a333e50de556786ff681b5ddb704723fde4364efc98d3e",
             "target_path": "content/zh-Hans/smart/composite/site-header.md",
-            "target_sha256": "f1ad32b8072d071d3aff055d6ceab9b7e29cfa1d0bbdae6dfaefb454c646e17e",
+            "target_sha256": "9b54ee39854f1e55299f269cb59386fe6ea169fac47032cf55c3263b078d123d",
             "target_structure_sha256": "9c445d54848d114f90a333e50de556786ff681b5ddb704723fde4364efc98d3e"
         },
         {
@@ -86214,10 +86214,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/composite/wizard.md",
-            "source_sha256": "aa3bd526fec07367ddf09043f4ce6bea14af4a12e0bb87dc71d6e12ccfa81409",
+            "source_sha256": "94bd60d33700c38999c21e903af12e571c7f4e933bcf1b2fac34a756e076ae49",
             "source_structure_sha256": "4e8efcab683c315aa1e7ac80032db364a9c0c2fe32e5b2d5e5122295f1f50d05",
             "target_path": "content/zh-Hans/smart/composite/wizard.md",
-            "target_sha256": "481a0fa04ab2789c2e803759679b6519c55f6ff752a24c104e8b28ccfec20bbd",
+            "target_sha256": "33c627ffc2fbbd6a2a2ea80305e7f95016809110876460b2730e883ea49360f0",
             "target_structure_sha256": "4e8efcab683c315aa1e7ac80032db364a9c0c2fe32e5b2d5e5122295f1f50d05"
         },
         {
@@ -86226,10 +86226,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/accordion.md",
-            "source_sha256": "4e30660f63340a85cef7557c8f43998dfcd15948f07a900415ade1a353b639aa",
+            "source_sha256": "aecc8f49b184cdcb8095deed7aadbc0f3086cad0a036a6ee9a335ad0ede51e1e",
             "source_structure_sha256": "444591408266cc44e4010d08b51023b1d76cbd7d77f387b516003ba46d7e4515",
             "target_path": "content/zh-Hans/smart/content/accordion.md",
-            "target_sha256": "0f479454535f20c06eaeba1b87f1054ecb76fb7a6ab534893b60ef61e4de6ed4",
+            "target_sha256": "11ff63da415b90e039a3c737089b9fd95d3f8ed6c5bdda9ede12e5bada572ce7",
             "target_structure_sha256": "444591408266cc44e4010d08b51023b1d76cbd7d77f387b516003ba46d7e4515"
         },
         {
@@ -86238,10 +86238,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/avatar.md",
-            "source_sha256": "8120f28e70381be405b7c407f4b8cde9c276674e9bab7dcda1900a806857306c",
+            "source_sha256": "d2e601543a2769871ae685936cd8ee898e094e1e421b2e49079e8a658d53db69",
             "source_structure_sha256": "d5f679b00bfc237f43d1df2abaf0681f7460b4d31b80a283860524ece5f0e507",
             "target_path": "content/zh-Hans/smart/content/avatar.md",
-            "target_sha256": "4c87d29c990663f6eff1700a059e9ac8a62b9f95b6e727a2eeef5b31155240b1",
+            "target_sha256": "5ca826f4daa6db12eb71d78041c0890cd4b584527d589325247753cb56ffd9e3",
             "target_structure_sha256": "d5f679b00bfc237f43d1df2abaf0681f7460b4d31b80a283860524ece5f0e507"
         },
         {
@@ -86250,10 +86250,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/avatars.md",
-            "source_sha256": "77b30911d8aee59801411f081434575d9c687504900491ba4c03a64c71095225",
+            "source_sha256": "8c3e46837d8af232fdf4731fa0222bb07ec2f1951fa156308c416e4d13c8013f",
             "source_structure_sha256": "32ac74f8c061e6e295e7cd9f59f10b5ec754f7242bb6b57207e966edb647b5b9",
             "target_path": "content/zh-Hans/smart/content/avatars.md",
-            "target_sha256": "14a13998fd63fd3f7d03d963eb5c4e717eaf3f5131455aa8d7582b5e5d165b84",
+            "target_sha256": "af3f2ebd609df9b3bf2cf4a3777cf7f5b5d4f44cc3029d9074f4ab2329815cb3",
             "target_structure_sha256": "32ac74f8c061e6e295e7cd9f59f10b5ec754f7242bb6b57207e966edb647b5b9"
         },
         {
@@ -86262,10 +86262,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/change.md",
-            "source_sha256": "ca4a19f79c4230a1ad6d82cb246f65ffe36364393e324b43a8b27b6a3cd1599a",
+            "source_sha256": "dd0b08d0bac8c5330c34ab20259414b1c54f9451c307045e9dd70cfb50e1787f",
             "source_structure_sha256": "bbc068c06b6910c95afb747a9401234d6cbe39b65577e612c7538c93238e9e80",
             "target_path": "content/zh-Hans/smart/content/change.md",
-            "target_sha256": "ff5f21464315c58158fbfde52a45d7aa0283a74ae8abeae1e29e998c720c3ad8",
+            "target_sha256": "6b9fe016f99f8a5ac3f5b21f9357ede34ebbb55edc144e9b4a9aac0f5b52b94b",
             "target_structure_sha256": "bbc068c06b6910c95afb747a9401234d6cbe39b65577e612c7538c93238e9e80"
         },
         {
@@ -86274,10 +86274,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/file-preview.md",
-            "source_sha256": "d2ade342f799149848a9317d4d00b907c8c11f1937ad9a84658e659bb13f6410",
+            "source_sha256": "bc9438f64e53c57579a80c9e4c9ef7eaf46472bbc0e8ae040a5ce7167ee7e7dc",
             "source_structure_sha256": "c150850cb07335ca6a6815c75a8c906cacd6a7732751959ea086a4afdf7abb90",
             "target_path": "content/zh-Hans/smart/content/file-preview.md",
-            "target_sha256": "1cb3703c110bf0853e7f3610d80d1109c2f2ad7f604c3797adb64bf6a7460f28",
+            "target_sha256": "050b3fd7ab739a20462651d441059c7bf8199415b6a03c949dbfade480d971c9",
             "target_structure_sha256": "c150850cb07335ca6a6815c75a8c906cacd6a7732751959ea086a4afdf7abb90"
         },
         {
@@ -86286,10 +86286,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/gallery.md",
-            "source_sha256": "3fc0451813c6bb56b5bee16cb5cc2d7cb131f8c944696b48b5742b3bbdbaf830",
+            "source_sha256": "d3c6d121aeeb6b8154d1b7c157478bbd4e8abb132d1372a48f68b40294c7943f",
             "source_structure_sha256": "427b2ed92642dbc6229194ddc09efb8c5dc637dff52923d7b656a7ff3ef13ed1",
             "target_path": "content/zh-Hans/smart/content/gallery.md",
-            "target_sha256": "ed68a27d9f188e506fcd5e9fa282e37d735df76d9252606e8543b5f3773bbaab",
+            "target_sha256": "b472cf37bfd08cb81e83d134042fdf96b36030896e6c6ea878ff84d80b973f37",
             "target_structure_sha256": "427b2ed92642dbc6229194ddc09efb8c5dc637dff52923d7b656a7ff3ef13ed1"
         },
         {
@@ -86298,10 +86298,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/icons.md",
-            "source_sha256": "fba6b69637b20088175b7687408ccf531f88c46fc34644f67686ba20eba053c1",
+            "source_sha256": "0467ffb900f73c0a6b8aee2747b9a73ebe8bde3184a3a199ee5d0f9acb84dc86",
             "source_structure_sha256": "57b667979226ac31120b2effb7633d291be29745c714ef162691efe24567bb02",
             "target_path": "content/zh-Hans/smart/content/icons.md",
-            "target_sha256": "d49c92bc247f3797ae0c0afec6143668355fc2bc860184e3d0e063d969156392",
+            "target_sha256": "b7255cae3697544a0e145ddeb354d51dca1240282ca8fb5e4c88ac4161777791",
             "target_structure_sha256": "57b667979226ac31120b2effb7633d291be29745c714ef162691efe24567bb02"
         },
         {
@@ -86310,10 +86310,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/include.md",
-            "source_sha256": "075ad43c4145c626924ec7ff374ddf7dec8017480d6f8155965b7d029d3b9351",
+            "source_sha256": "98310cdbbdf70a952315cd5408df8a63e56444c886defb24a0efe4bc64b8a4e2",
             "source_structure_sha256": "7e19e7dc37140b1169013c6fbb2aae46e2ecb204f816fc04ad78fd71d6b1cf34",
             "target_path": "content/zh-Hans/smart/content/include.md",
-            "target_sha256": "68b79d188edc2c525005156a7e12b44643ef3aa64115ad9ae0415b1663310ce2",
+            "target_sha256": "26bac1e1bce6b52c9ea096c3e4a4cdf7d66a75b04f5c9815d48b6b394cadd6a3",
             "target_structure_sha256": "7e19e7dc37140b1169013c6fbb2aae46e2ecb204f816fc04ad78fd71d6b1cf34"
         },
         {
@@ -86334,10 +86334,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/list-description.md",
-            "source_sha256": "8cb5cd0adf2fb2c6622a673d45f72295dad4308fe2e9c571e81921b36e44004a",
+            "source_sha256": "eb409b3b499eb3cc31e8171bd3081a7c37f6ec5a568fb4fb2ede98eab5566056",
             "source_structure_sha256": "e3300f08d93ed948c5c81e28b4a94edfd0996c318923e97c869cec4a7334d1a2",
             "target_path": "content/zh-Hans/smart/content/list-description.md",
-            "target_sha256": "de35a2835071f12d83e62d417eeb19ded54faee07339617eef409616683fd1f8",
+            "target_sha256": "6feaaa7c4f5ebdbf8b4876996cb2b9e65ed1fde3f51cf6e4d43bc8b9c7020886",
             "target_structure_sha256": "e3300f08d93ed948c5c81e28b4a94edfd0996c318923e97c869cec4a7334d1a2"
         },
         {
@@ -86346,10 +86346,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/list-feed.md",
-            "source_sha256": "9722086bc85e3f805ec8f9b75eb5d6ace1496b7a922b5585f4d288d7d7a14cab",
+            "source_sha256": "21d1ed3924c1ce8d6f5cafe28ed0a7edd0cdab9f0ccab7bce055294c9a6f1368",
             "source_structure_sha256": "baa727320d9cbb4295a2bc2bf2bee5f8c2ee2f251ca5fbc36cedb526d8cd55c6",
             "target_path": "content/zh-Hans/smart/content/list-feed.md",
-            "target_sha256": "8e0c713c9cb41c871cb95b4220820ff22da88b307db1d38b2ee1d357d2a4a152",
+            "target_sha256": "305829e2c259f7d85bb232b7f5d7446b5d87d308c36da7885ce723995f3f5061",
             "target_structure_sha256": "baa727320d9cbb4295a2bc2bf2bee5f8c2ee2f251ca5fbc36cedb526d8cd55c6"
         },
         {
@@ -86358,10 +86358,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/list-item.md",
-            "source_sha256": "7c8a1e25d315fb88535a223a7b1504cf150136baa630379c36e9147322663554",
+            "source_sha256": "f1320a9f830e23a72ad9315c2d100f876a18f8ab30540969f7ab8aa8de83030c",
             "source_structure_sha256": "c00e913b00d6e939eea2d2bbab26bff9007a4781d58ab6d05c3f18f239818024",
             "target_path": "content/zh-Hans/smart/content/list-item.md",
-            "target_sha256": "00b58ba5ca934fab7decf8f5853fa646a28da2ba17c7d4f07922f2f0777b0598",
+            "target_sha256": "c22883588e0834b99b29addb6b640acecf5d63afa8984827be7b6b655aed44d0",
             "target_structure_sha256": "c00e913b00d6e939eea2d2bbab26bff9007a4781d58ab6d05c3f18f239818024"
         },
         {
@@ -86370,10 +86370,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/list-timeline.md",
-            "source_sha256": "1a449ec5bffd08ea12583d52fbeabeb553951f4c460e2f8bd616b191b48d8d1b",
+            "source_sha256": "b54ebf2d30740620b402c75f27b0ffc44f128738d214c2e0a23ddea9f0badd37",
             "source_structure_sha256": "8979c95bc7e7a3ea1ceceee8ffa1f9c21b61348aa2e32ac7f8c23da493bb8c22",
             "target_path": "content/zh-Hans/smart/content/list-timeline.md",
-            "target_sha256": "b20e32aefb5b14ecb0c86becb3320ad69795e03c8bd14857fc07d310e91b0f29",
+            "target_sha256": "077882aa996b1d5a44b332622d497327a41c94e94dd183229fe5bb7ee2ec1a16",
             "target_structure_sha256": "8979c95bc7e7a3ea1ceceee8ffa1f9c21b61348aa2e32ac7f8c23da493bb8c22"
         },
         {
@@ -86382,10 +86382,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/list.md",
-            "source_sha256": "717e58b1e5c410ab297a91335eb68383cd41102cf3b5d81a3109425deed3a36f",
+            "source_sha256": "376e042f06844d60016fd6a314ffee043f3868f01f409d4d446e34706cd4c8a4",
             "source_structure_sha256": "3eb2562d7cf4c9a2048d208c2cbeb7830fc512ffc19c048842c7f326291832fb",
             "target_path": "content/zh-Hans/smart/content/list.md",
-            "target_sha256": "a78eb59b2af47f39324742528f6a976d0c6590b8eb086aa511307275ac77957f",
+            "target_sha256": "621bc6e2831f7eceeaf430d6a1228d48bfe3708946618b9bf9c7bd1674e11f9e",
             "target_structure_sha256": "3eb2562d7cf4c9a2048d208c2cbeb7830fc512ffc19c048842c7f326291832fb"
         },
         {
@@ -86394,10 +86394,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/reference-link.md",
-            "source_sha256": "9f432db8dc7c522fd26b5feac72c1831c089e1248bdfef180992b09a97d62e60",
+            "source_sha256": "2451a324002930986bd308a6ffc3ac8c1b424a6a13882afe86ed0505c807cf8a",
             "source_structure_sha256": "02e39614c67234da82c8510d1366b9800cc14b104e9dd058cfe90dc8b3a6373a",
             "target_path": "content/zh-Hans/smart/content/reference-link.md",
-            "target_sha256": "39bf1a3d4e467c8b8e3dd7c0bda7a3f05205edce6dc828154127c6f97589c65d",
+            "target_sha256": "b6e073b054640b6b767e235442c179cc7113c87a34e4b2b8fb2f75a694adb4f1",
             "target_structure_sha256": "02e39614c67234da82c8510d1366b9800cc14b104e9dd058cfe90dc8b3a6373a"
         },
         {
@@ -86406,10 +86406,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/slider.md",
-            "source_sha256": "0fbfad262cfb702be4a474792a0b8de24356a927da043121c95c8ae67681a6f3",
+            "source_sha256": "3b1c31ac82a7cfd83985536c5a62cd17b61b90b2f9b2b1066316bf02ed134515",
             "source_structure_sha256": "ebbe7913f4ff71155a54d1330ad0453349b9127fa3a16d5e331c9da34819b1c2",
             "target_path": "content/zh-Hans/smart/content/slider.md",
-            "target_sha256": "e6f84d140e6b59b9378dee0a38674afc3ba6e0bbae06e9bfab15a4ada568c5de",
+            "target_sha256": "f19a55a4040afa42ede4b520f835ff73e682da585e5d9c4d5c68e29d632a7ed6",
             "target_structure_sha256": "ebbe7913f4ff71155a54d1330ad0453349b9127fa3a16d5e331c9da34819b1c2"
         },
         {
@@ -86418,10 +86418,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/tag-group.md",
-            "source_sha256": "82d5f1a87bc4128c08a6bfea6c4bd56b82aea34ca6e0335d9a99eaab222527a1",
+            "source_sha256": "e9e0618de6233e71e3661043ae1b400ebf905f49f0b06e6c08736a879e386c0a",
             "source_structure_sha256": "555dd4ccaff40f8bd0078da77a703608b8b60f0ef44e0d23f14af33ac99923d1",
             "target_path": "content/zh-Hans/smart/content/tag-group.md",
-            "target_sha256": "575e45499703b09e8a91f07313a9e52ae646762c11d97b080bacc9ae4e4283e8",
+            "target_sha256": "ccb875ff3c8d25acd035662f5d65debf425ad9663b330a406443b3f29db78707",
             "target_structure_sha256": "555dd4ccaff40f8bd0078da77a703608b8b60f0ef44e0d23f14af33ac99923d1"
         },
         {
@@ -86430,10 +86430,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/tags.md",
-            "source_sha256": "dfd786d0f7fe3c6eac19028b347a19522f6e1f161fd7a469a84b4728c65fd38f",
+            "source_sha256": "1b7afb291ce98c15222894c711826244ed070c7463cd8408ec29cca143ed75b4",
             "source_structure_sha256": "ae63a4d57a0218eadc17818e6f5f8913a53f904d2fefb0b843061122aa439039",
             "target_path": "content/zh-Hans/smart/content/tags.md",
-            "target_sha256": "e2da5761c29d77b224db784e9329a876b133a8acb51241eb578c443aa5394499",
+            "target_sha256": "16893ce96a29dc6f89eaab06e7517f9725deef0a2cbbecebfe4d4b4fda4a9d05",
             "target_structure_sha256": "ae63a4d57a0218eadc17818e6f5f8913a53f904d2fefb0b843061122aa439039"
         },
         {
@@ -86442,10 +86442,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/tile-metric.md",
-            "source_sha256": "b39d107b12840ad15de7058cc6d968510e558b2c63c15a84da7fbd981dd76a92",
+            "source_sha256": "17e6a472283b3e9d9e3e796ef5dffd918d1c9d68209c17becdd4d41174995fcf",
             "source_structure_sha256": "03cc52cff274c60b23a6672c98e020bb4b0285f4a92d644296b55c13593bb159",
             "target_path": "content/zh-Hans/smart/content/tile-metric.md",
-            "target_sha256": "57575831b194d2408ab18c9dd32e01988ca3d9e1400701d9c179caa831c4ac5f",
+            "target_sha256": "c0a8e7ad7a1ddf55600b3db96fc353944918cca81d40413d7d181f78b0878267",
             "target_structure_sha256": "03cc52cff274c60b23a6672c98e020bb4b0285f4a92d644296b55c13593bb159"
         },
         {
@@ -86454,10 +86454,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/content/time.md",
-            "source_sha256": "d8ea2afa968d25987ada0673dece5448337cb436df8a2d812c0efcd692c8175b",
+            "source_sha256": "e6e1e481ed55425ada8fccea726d4ad27606e06c95785a4a9af4d537b4361cdc",
             "source_structure_sha256": "76f41b93bdea9cf16770a36f364260ab3c090528257e152129410a23372c18c7",
             "target_path": "content/zh-Hans/smart/content/time.md",
-            "target_sha256": "a2b5dc481c4fd78b607239baa3b61894e4f3cf9cf4a9420194fff53e308f5ffc",
+            "target_sha256": "c0044b3ab61c7a3658cb4c63ba8d6defa229f4355cf37ca35251fecaf9fbc3a3",
             "target_structure_sha256": "76f41b93bdea9cf16770a36f364260ab3c090528257e152129410a23372c18c7"
         },
         {
@@ -86466,10 +86466,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/editor/composition-overlay.md",
-            "source_sha256": "27f149b41a67f1e93631c3e460159ffa4dda6ba04e1972b4c2432f4a259de974",
+            "source_sha256": "047dfd915e786103e5647961785fda77a2036ddc046ecddd7ed145b068b4334b",
             "source_structure_sha256": "beaa4c523a8ecab7e1413750f213a564146493b7d9ad4cb288eaf81e841a8a99",
             "target_path": "content/zh-Hans/smart/editor/composition-overlay.md",
-            "target_sha256": "c658cdab0d7cd04c4810cfdc68887d58dcd53365a5da39c1cf32e34db00bdf1a",
+            "target_sha256": "c8731610bde1997f8d60d7866fb4b0f72ff5d0c1215ca8089e82d88b53b2c070",
             "target_structure_sha256": "beaa4c523a8ecab7e1413750f213a564146493b7d9ad4cb288eaf81e841a8a99"
         },
         {
@@ -86490,10 +86490,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/editor/inline-editor.md",
-            "source_sha256": "cf090eacf7f7c12c561009b7143bf35ae730d7feb70884ef033897869e4a3edd",
+            "source_sha256": "b6a42a6a5b928d31d5334f80cf9280fcd844f3869e16ccd74d70d9aae4424c16",
             "source_structure_sha256": "75f887ba2ff31ea0fc2e75ddcd80437e7634dace1a121fd58abee252491030a7",
             "target_path": "content/zh-Hans/smart/editor/inline-editor.md",
-            "target_sha256": "2ea372aa8cccdd6682bfe865a70917562289d9ae6037577b2b992d2567f7eeb1",
+            "target_sha256": "71d03d0f8f5b5eb0e9db14ae47905384e359290055e493a3423fb4241dc45f69",
             "target_structure_sha256": "75f887ba2ff31ea0fc2e75ddcd80437e7634dace1a121fd58abee252491030a7"
         },
         {
@@ -86502,10 +86502,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/editor/sortable.md",
-            "source_sha256": "0c32eeefa6588548eaf0f02772a54b4d543db66856b0b95808c244ee5b8d76fd",
+            "source_sha256": "090ba4f66f7166e7767490f27fb4e9adb23b58ab1347dc06432f7eb7fa026f0a",
             "source_structure_sha256": "b32323b79b15b5ecc4aa773a12ea36e16cf9ce551c8562ff35431c77272464e5",
             "target_path": "content/zh-Hans/smart/editor/sortable.md",
-            "target_sha256": "60ad661dd54f691ab1e38efded56300814b281216b72c9cdd578e0e9e3e4ba3d",
+            "target_sha256": "030aeb83ea72e744ddf1a975925d27a9228a8d566220ee7f493fbaa3f02abff9",
             "target_structure_sha256": "b32323b79b15b5ecc4aa773a12ea36e16cf9ce551c8562ff35431c77272464e5"
         },
         {
@@ -86514,10 +86514,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/alert-bar.md",
-            "source_sha256": "7be16eced18aa1aeba507471b5d59521fab7d0a3e19e4d9bcbf2b21b04473d0f",
+            "source_sha256": "8795de65a85ea6f06793379d54d222e796f3ec203d58a1d4732b03993c32b442",
             "source_structure_sha256": "de8f1c68351a9f69b06f7a08a8d2120a76549663a2e9c8285e6618a900a0ea93",
             "target_path": "content/zh-Hans/smart/feedback/alert-bar.md",
-            "target_sha256": "815b386d9997cc55c4c9478c8394cfa6cb7dd79e30b12f05c1faed228c3be667",
+            "target_sha256": "8d776660ea16c8095384d1f2561a1123a7d669495e8b3d423f87bc536be28595",
             "target_structure_sha256": "de8f1c68351a9f69b06f7a08a8d2120a76549663a2e9c8285e6618a900a0ea93"
         },
         {
@@ -86526,10 +86526,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/alert.md",
-            "source_sha256": "b79e4a2bb1252bdb9632a5f652a897002bdcfdb74885400ce7cd2e0c63d19488",
+            "source_sha256": "e4516d89dffebb1b57468a51ce3aa6b8538197e73fb68c14cab78246213800d0",
             "source_structure_sha256": "22e26ef3be7845136301638224abab56e2bb55c90c36e39f07e62da4d77d0887",
             "target_path": "content/zh-Hans/smart/feedback/alert.md",
-            "target_sha256": "ce7b5d24d3533698e1f1f5742725ae1fc7e0e0f180c37e2d508036424831f663",
+            "target_sha256": "5993007e7f89f0f7f682863487aded095fd0b1832e8f82f972d117b3f4b066af",
             "target_structure_sha256": "22e26ef3be7845136301638224abab56e2bb55c90c36e39f07e62da4d77d0887"
         },
         {
@@ -86538,10 +86538,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/badges.md",
-            "source_sha256": "1cc1ca2cb2e769afe524643febe433036462a4987abba8790ec9071f3dff3eb4",
+            "source_sha256": "61dfb004650a276d9f2c6287bc22d6d129a47f5e9d0034e44f25d61fd629c810",
             "source_structure_sha256": "482b7a161f3420488f354a81f33c1d1022f6a2f48cb148bd864ecf71ee8fabde",
             "target_path": "content/zh-Hans/smart/feedback/badges.md",
-            "target_sha256": "a3bb98df7064fe2e9925ac7a0944ca405f68648f6e1bee8855d3f2f1495155ec",
+            "target_sha256": "9bbcccac245c8af7a5b9b1fd2550582d1b556e3557c62c92c504c8582d08bf17",
             "target_structure_sha256": "482b7a161f3420488f354a81f33c1d1022f6a2f48cb148bd864ecf71ee8fabde"
         },
         {
@@ -86550,10 +86550,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/empty-state.md",
-            "source_sha256": "18800eb7762e13d2bf6e0713336ebc1f2a1408a4ace5a8d655cfe6559d1aaefb",
+            "source_sha256": "4c6dccd025d57594ee8fdad1a64d692b829ba27418bbe3d7230b63d4f96bcbd3",
             "source_structure_sha256": "8d1ee8bb85da5a4f314f9fbe313d18d8335ffdccebc77fd7beff052a17a8d688",
             "target_path": "content/zh-Hans/smart/feedback/empty-state.md",
-            "target_sha256": "4e958cb9132ac81d0252a008e7cf683d2a5300d7c046e97a068f29a0012473ff",
+            "target_sha256": "b08cf925aefc6ddb25d607f4c8caf01d18ffae70cfb3258fd75c1b82a0188786",
             "target_structure_sha256": "8d1ee8bb85da5a4f314f9fbe313d18d8335ffdccebc77fd7beff052a17a8d688"
         },
         {
@@ -86562,10 +86562,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/help-mark.md",
-            "source_sha256": "1e68dd61c99916aa2dfac686a66a563513c965d7b565bfaaaad28b2d954a2c3d",
+            "source_sha256": "e4bacaea86267261931f7783738caadb73cec63054b2dbb3ad980e548c7b4a17",
             "source_structure_sha256": "d93612762465dd60e18d26090190659e207856a73bc682403acac70671d04eff",
             "target_path": "content/zh-Hans/smart/feedback/help-mark.md",
-            "target_sha256": "d846dfd389ea83d6ff6b4408a997b71ebb44083eda7453bb9815ea3ee5f715eb",
+            "target_sha256": "517fe69a7365b2ff471d428f568eabdc4f9ef622d378f30dcf0e160980135d76",
             "target_structure_sha256": "d93612762465dd60e18d26090190659e207856a73bc682403acac70671d04eff"
         },
         {
@@ -86586,10 +86586,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/list-attention.md",
-            "source_sha256": "b1f91b1962190d949746e07b0038d798d4793392053966baa76bfb563e43f761",
+            "source_sha256": "b79a5199949b0c732414b808da2363015fe42647e609cd7a8942860a59239c9f",
             "source_structure_sha256": "2c5a55f76cc7b1d889b61d133e9a8c089ea1d88d0b646c05d499eff7a6172807",
             "target_path": "content/zh-Hans/smart/feedback/list-attention.md",
-            "target_sha256": "0ae74abb1911b8b12d23a5bbb15b84643d54599669f23f6e73516916fe4beb77",
+            "target_sha256": "4d3dd55802007b05d2360e4744fac31ecdee16003731f2e07f9f5427861b3b28",
             "target_structure_sha256": "2c5a55f76cc7b1d889b61d133e9a8c089ea1d88d0b646c05d499eff7a6172807"
         },
         {
@@ -86598,10 +86598,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/progress-bar.md",
-            "source_sha256": "5e3cc28076e3618840ba8aa20a4b480a42e5e92baf88e78dd6baf5e98c551ea5",
+            "source_sha256": "bdca6995cadf95bb21e5e90568f00cee109f927c190ae16563b1950a58493dfc",
             "source_structure_sha256": "3e16db621f12d563cfd3413cc43671b9c461d253b31a2aa15ae60ae576e223d5",
             "target_path": "content/zh-Hans/smart/feedback/progress-bar.md",
-            "target_sha256": "6e41e81703b9ad3ec2afa07a11874b2c9423752bcba0660e5545f991ee10e343",
+            "target_sha256": "e4ed146a2cac0525cc125c51356ef7e379edd62d9df60e8eb6aedecc78995134",
             "target_structure_sha256": "3e16db621f12d563cfd3413cc43671b9c461d253b31a2aa15ae60ae576e223d5"
         },
         {
@@ -86610,10 +86610,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/progress-ring.md",
-            "source_sha256": "533ea1b2996a97364940cf2e55937c72603ba9349181d65c2393b3ffa21ecbf7",
+            "source_sha256": "3f2979d4412905150487749c7c712ad6c38ed8f0183e746813adf01c8f4e7165",
             "source_structure_sha256": "65b8403ad27d8ad0999feabf28b94ea5410e826395e5fdcce766a52393781c71",
             "target_path": "content/zh-Hans/smart/feedback/progress-ring.md",
-            "target_sha256": "6435ed8ef41a73775dcaed7e0adad2b4cae38baacee8bb716f1e503912867b6d",
+            "target_sha256": "86a0527e53612376f8f45be65f6624f92d8d999f695696dd1bca3332ec515f43",
             "target_structure_sha256": "65b8403ad27d8ad0999feabf28b94ea5410e826395e5fdcce766a52393781c71"
         },
         {
@@ -86622,10 +86622,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/progress-run.md",
-            "source_sha256": "b814505f6ec0b870b2285b519ceb631ecf0932c968febe9008a7755cd2ae0430",
+            "source_sha256": "834524b4aa09f37cc0372879491dac6602be183afab45e0d7c017c5e1dc570df",
             "source_structure_sha256": "e9cbff29c807308a58639ba92bc613e545c818f7b49cbc9649384418f426e890",
             "target_path": "content/zh-Hans/smart/feedback/progress-run.md",
-            "target_sha256": "5629cf00b2f883be2ac29bd63256b0a3572e9e6a5c6d0d602569e5d126c4e3eb",
+            "target_sha256": "0340262fb99aa31b476dd71432bd71ff27d0218685a241b8dcbed2441b5378e4",
             "target_structure_sha256": "e9cbff29c807308a58639ba92bc613e545c818f7b49cbc9649384418f426e890"
         },
         {
@@ -86634,10 +86634,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/progress-scale.md",
-            "source_sha256": "d509168a37034f0aad5ca072105756fea8693363c6380a293ddf18c979988efa",
+            "source_sha256": "61316c8bf5aecb60314d27a4e4b79fa509f93dfb55558dbeac6b910f04990b5f",
             "source_structure_sha256": "c6fabaa8512dcf6af2612c9d652a624cb3b921d2f9d7be37283ef7f1829fa6e2",
             "target_path": "content/zh-Hans/smart/feedback/progress-scale.md",
-            "target_sha256": "7105f36e0d27dfe083de315451685cc08833b5a33ba9dc1f5d36c4e9d565712c",
+            "target_sha256": "48bb988354d6b5b34f6caa0f3b044a6d30ea52b2920c81232ca28906d5c99337",
             "target_structure_sha256": "c6fabaa8512dcf6af2612c9d652a624cb3b921d2f9d7be37283ef7f1829fa6e2"
         },
         {
@@ -86646,10 +86646,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/skeleton.md",
-            "source_sha256": "5dca7d6987859f4e2f6213e2512fbebb7c8e0b8677533326ac51d28f3cf91be4",
+            "source_sha256": "04896eef562c6eefe134a7bc39f7e5af010da4fdba200a52c85f206ac0a42c4a",
             "source_structure_sha256": "4028bd06b217e5172136a84b4695410bd52ed801cb702891cdcfaa2584ef7f44",
             "target_path": "content/zh-Hans/smart/feedback/skeleton.md",
-            "target_sha256": "f15330c1ed12d96ea3adc67e3509e098b0ee308906e3830579878375c8ce81bb",
+            "target_sha256": "785699f7d914f32fe232335779ae5bf14dd412c13cc52a67b5e7cf15f812b0f5",
             "target_structure_sha256": "4028bd06b217e5172136a84b4695410bd52ed801cb702891cdcfaa2584ef7f44"
         },
         {
@@ -86658,10 +86658,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/spinner.md",
-            "source_sha256": "e578f15408c5c215bd6bf88864ae6d1adc59d920119bf787dc0017ad10b8bd50",
+            "source_sha256": "c0236361c6ff71fdffe2beecd64892cc987af0b343ec3ccf7c2cb011fcc68574",
             "source_structure_sha256": "150f2a5d1ea81de7da640ee5e61a7f14862fa31d8eb7e1397e9457ddb44755e8",
             "target_path": "content/zh-Hans/smart/feedback/spinner.md",
-            "target_sha256": "f24e7adeb9683be2cc5a263a5afcfacd9c27ce6dfa702e120599936acb4ba95d",
+            "target_sha256": "fd1e8d5d1216debba884dc03ca9d3be965c3ad6808373fb2b16f4b05cd609348",
             "target_structure_sha256": "150f2a5d1ea81de7da640ee5e61a7f14862fa31d8eb7e1397e9457ddb44755e8"
         },
         {
@@ -86670,10 +86670,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/toast.md",
-            "source_sha256": "532e85f4eecc4f67ef8cf612f31a75895e8a416c8e792b70d365ec6084f88af7",
+            "source_sha256": "5315c4aa08f717625b9487576169446a6f77dc0437fe28eb7ace8bde8c450673",
             "source_structure_sha256": "06a6653ed923af0c1fb347ff05b600f0ce2d481e06ce781513d8598be78a14c0",
             "target_path": "content/zh-Hans/smart/feedback/toast.md",
-            "target_sha256": "0deb574d2ed1d57c483ff0e9fbcb2bce51b161dc98835bdb0b22be90f41ab19a",
+            "target_sha256": "0eb74fede8f04fe89ee07aaa1b8e4a66cd923add0f17803649f43117692ccfe0",
             "target_structure_sha256": "06a6653ed923af0c1fb347ff05b600f0ce2d481e06ce781513d8598be78a14c0"
         },
         {
@@ -86682,10 +86682,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/feedback/tooltip.md",
-            "source_sha256": "4a767be7f5ae4b18315b2d4fd2641b2f2fe462b32d490d0bf3d224556a2d54c8",
+            "source_sha256": "483169420f2f0f5ee09203ee81aa269b3a2fd9b06c0bc3be4be2a32903c55122",
             "source_structure_sha256": "4f5f7c96261d1651b6f0608f6880ad640bc2a9a72abf2679c12852eae62ebb7e",
             "target_path": "content/zh-Hans/smart/feedback/tooltip.md",
-            "target_sha256": "54f1a5bc309a18836a3549e537c1d455db10a16c3c0c912b25d99d43a9a5f19c",
+            "target_sha256": "65d591ed053b346caa5cf228216b5bc24252f3e76a2a159f1cf48c1054e59539",
             "target_structure_sha256": "4f5f7c96261d1651b6f0608f6880ad640bc2a9a72abf2679c12852eae62ebb7e"
         },
         {
@@ -86694,10 +86694,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/checkbox.md",
-            "source_sha256": "64c00c4f4cac7e408d6a9d4389941ce1acff3ff7699a469af7267949210339c6",
+            "source_sha256": "3d377d619d41afaf2a1a55bd8cb2eb674443aab488e74caa204b274784bc9394",
             "source_structure_sha256": "5d0490c553c55f011046bd0ec2905cfc472c45787b56842a82b390f33be6dfd4",
             "target_path": "content/zh-Hans/smart/forms/checkbox.md",
-            "target_sha256": "9e62531f12442d06b3269098751b7497743cca6b65a944355c81a8953924eb3c",
+            "target_sha256": "3be10b60c479cb878a47ade790c7c5f7c09f81a31f230e063b2db891086c9cec",
             "target_structure_sha256": "5d0490c553c55f011046bd0ec2905cfc472c45787b56842a82b390f33be6dfd4"
         },
         {
@@ -86706,10 +86706,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/code-input.md",
-            "source_sha256": "7599209036d6c34ed9cae7cc8d59841cd21e2a92b81f408a47334ff3d866c090",
+            "source_sha256": "2d8c8be04fae2e8853f24798ff6c57a8f72637a50feea872f2153b4d34c2d8ee",
             "source_structure_sha256": "58f99d7df15f80a6cbeb4f9afbd0cfb71123cc7ca410666c80907254fe938f32",
             "target_path": "content/zh-Hans/smart/forms/code-input.md",
-            "target_sha256": "67b3ff4adbee7d46d11c46de6d48eef2699194ff002030dfebb0e4411d5b1a23",
+            "target_sha256": "178f55a2b5736412b65c4e08da547c16d0cca1cfe3558b50bb65f757e7564499",
             "target_structure_sha256": "58f99d7df15f80a6cbeb4f9afbd0cfb71123cc7ca410666c80907254fe938f32"
         },
         {
@@ -86718,10 +86718,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/color.md",
-            "source_sha256": "ea9a6267570afdc184ce194c41e29bd24429cd4603a3c12203583d6f8e4dd295",
+            "source_sha256": "373fe63f85edb7df782d864dbfa020fa04f8738818531512c2119eab4b5c0d7b",
             "source_structure_sha256": "1e39cda6cdfdd719a178331c532adfe5f563016a6171cd52b011561f6bcee35a",
             "target_path": "content/zh-Hans/smart/forms/color.md",
-            "target_sha256": "8ffec316c378f5ac116a2257f11cc9810da13f4b2c7a4731ed93b6d317ca9f58",
+            "target_sha256": "315d843cd40e691181a8686d22a21b7aa1878461f206dfff55adc4de3a922c5e",
             "target_structure_sha256": "1e39cda6cdfdd719a178331c532adfe5f563016a6171cd52b011561f6bcee35a"
         },
         {
@@ -86730,10 +86730,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/country-code.md",
-            "source_sha256": "654c7a85da6529a6f240772014cbefe6f6ed2e2a4298dfe57b4455e496d925a7",
+            "source_sha256": "1edab80bf173556753fb43b481d95f43c7c7e035f690a0011dcde7de69791d4f",
             "source_structure_sha256": "bf28f1df4605b50f2a7d1390692935f034cd0586eaa635de79b802947cf45b94",
             "target_path": "content/zh-Hans/smart/forms/country-code.md",
-            "target_sha256": "d6c150d80b8739b79de37a65ca963e613d76b7b155ac946de015589250a27865",
+            "target_sha256": "e5ccf133de58d80cd8a4c3fa3d6a1c4cfdd316e13c3221826f9f7152a10676eb",
             "target_structure_sha256": "bf28f1df4605b50f2a7d1390692935f034cd0586eaa635de79b802947cf45b94"
         },
         {
@@ -86742,10 +86742,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/datepicker.md",
-            "source_sha256": "48957a55c5d71cbd47784ea465047a310c2afa264eb670d78ea2c83c37a382a9",
+            "source_sha256": "fc2e05a27eb2a7d2a21b9685e794b60050ab35e1f4ab79e7717e05dae5b75f0a",
             "source_structure_sha256": "cb7fdbc4ef59ed1560e382faececfbdcaed9b825454926eb0c4ce189ae43b199",
             "target_path": "content/zh-Hans/smart/forms/datepicker.md",
-            "target_sha256": "44b9a5ceaa4623d5dae590ca9e2f2368c59f05c53aef40dafdc9296a849cae91",
+            "target_sha256": "f62839468a03dab8198274773f9ff9b310c5e0edda3f5856d07d417e1e749306",
             "target_structure_sha256": "cb7fdbc4ef59ed1560e382faececfbdcaed9b825454926eb0c4ce189ae43b199"
         },
         {
@@ -86754,10 +86754,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/file-upload.md",
-            "source_sha256": "465c6729c946cd0ee18cb798ff453c6f8a924af7f6064e8dfacdacb429b1fb09",
+            "source_sha256": "0f2052c483d7c7a40fe42363e2a4f31301c1d69d66c2ab63c8963ceec4e491fe",
             "source_structure_sha256": "2a9415f3999a514691b6dfc86c6d1ad50e805f3028fa34b33c2f7787554eac30",
             "target_path": "content/zh-Hans/smart/forms/file-upload.md",
-            "target_sha256": "2e2cbb83bb90287ff967cdb8bbc7cb6b01d441a7b787be49535772d0c8b1bdfd",
+            "target_sha256": "5d720d4cadf09700744cb1a6059d40de77abc3407093b1455f7bf25b80f7ae3e",
             "target_structure_sha256": "2a9415f3999a514691b6dfc86c6d1ad50e805f3028fa34b33c2f7787554eac30"
         },
         {
@@ -86766,10 +86766,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/form.md",
-            "source_sha256": "d016d235317dbebe3fd5db4b35048e8e5961561b6faa175667956144f5dbd168",
+            "source_sha256": "fbaebbe2c6330f3ee9d796b41b8c12389cc3948604f48be4148f5615b8cf69be",
             "source_structure_sha256": "fcca0a98f1914d59910560e003136cc822d576d19a88405b0a474c70807c66ca",
             "target_path": "content/zh-Hans/smart/forms/form.md",
-            "target_sha256": "0c03dc53d34a3fcf59800e77db4b36c27f7f51fbe51e027a5e114cb98617a7bb",
+            "target_sha256": "9d0399fad9416680e772cd1373a6d3133c1c8021770d0d9f7b34ff53c396a459",
             "target_structure_sha256": "fcca0a98f1914d59910560e003136cc822d576d19a88405b0a474c70807c66ca"
         },
         {
@@ -86778,10 +86778,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/image-field.md",
-            "source_sha256": "1481cb99793e89e9c43a8da6282945428955a2e7fdd0287a36fb1d21c210d545",
+            "source_sha256": "2082b5833dac302f3fe8a6625a423b71ba2f9c0d6582ab93d4b79d2dad78f4c7",
             "source_structure_sha256": "03294d05bf78e5feb808e79cb5c83109910277ace13a585091f480ae51ac10cb",
             "target_path": "content/zh-Hans/smart/forms/image-field.md",
-            "target_sha256": "d2e84a2d5e19ed2772f225d6aba1c0e718c073136717db92340269835a426bb2",
+            "target_sha256": "8e71a4577f2a3226c7d210af8391c88ea7fc26db7dc355373ae14db0f2f89bd1",
             "target_structure_sha256": "03294d05bf78e5feb808e79cb5c83109910277ace13a585091f480ae51ac10cb"
         },
         {
@@ -86802,10 +86802,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/input-choice.md",
-            "source_sha256": "50b0c80bc01b0e40b6bc110daffd09eb6e4a4f5e5066bbaba939aa4fcae4ac54",
+            "source_sha256": "85bc1e79018838b8795c123379021a157cf3d310b117ac90e17ade390ac084ed",
             "source_structure_sha256": "048d3f38de81b9e1c11bf481914ab9f1918b33f8e9f992011f32df6ae4d79995",
             "target_path": "content/zh-Hans/smart/forms/input-choice.md",
-            "target_sha256": "72f8b40e8ae5057f5ef15bfa993435b87de041702cc6dd9a3876c1951d6c35c0",
+            "target_sha256": "80c3f0c9e394f4684bc0aaddac7c2c171840a255135fa176214916395eb469ef",
             "target_structure_sha256": "048d3f38de81b9e1c11bf481914ab9f1918b33f8e9f992011f32df6ae4d79995"
         },
         {
@@ -86814,10 +86814,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/inputs.md",
-            "source_sha256": "6497e8d6940aa4c18f766770296b00e91f46696a918646a1c4fc44c88df9222f",
+            "source_sha256": "2eddcbe250abd55a68577d3b2b1f150e26100ed54f50fb01c5b5f9e810fbfb02",
             "source_structure_sha256": "d58bb5494c6b43460aefd0c81f28ce7335de07b78d7bbef347cea402b2448890",
             "target_path": "content/zh-Hans/smart/forms/inputs.md",
-            "target_sha256": "7abb12b1f5fe81aa711752e8e81fa598ddf7696824c7dfede07afc4cfeff854f",
+            "target_sha256": "4b9855db14a2a5ba615dbd93f87f8ab0e3599df44a5247d03fbb04372632646f",
             "target_structure_sha256": "d58bb5494c6b43460aefd0c81f28ce7335de07b78d7bbef347cea402b2448890"
         },
         {
@@ -86826,10 +86826,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/lookup.md",
-            "source_sha256": "6e025900c745f96e8adb1be3ecee2f7b3f85a1f7b26ed627395d0417ffbdbf95",
+            "source_sha256": "e3499b13d5ad5f6c3fc54a5e481335f8cddff8770985e74ac0f6ba4654043c43",
             "source_structure_sha256": "49095c2e642fac9d5f3cd5955dd53b79e38a04f82df071bc32badc6baa0e0dc1",
             "target_path": "content/zh-Hans/smart/forms/lookup.md",
-            "target_sha256": "76b26a3362e026c913cb08e805768adc4dfeec296a51a0ffe69f91c24c851f64",
+            "target_sha256": "bda96a8d16e806a098c48e2a93e8cec6b99667e5418f18156659ed788f7eff87",
             "target_structure_sha256": "49095c2e642fac9d5f3cd5955dd53b79e38a04f82df071bc32badc6baa0e0dc1"
         },
         {
@@ -86838,10 +86838,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/quantity.md",
-            "source_sha256": "4bb4e38a46aaf4db72b56b3c60e8db989832702c3119ef00fd298461570b446f",
+            "source_sha256": "1c1358ac56be043dd9bdaadc87766baa6743eaedf0b7a616bf01050902d5647a",
             "source_structure_sha256": "b47892f90c76dcf8ac836ce1ce01addf734d7ff93c0fa0d1acfc7cd1e6532bc1",
             "target_path": "content/zh-Hans/smart/forms/quantity.md",
-            "target_sha256": "48b65d29913d2d37782219f31220324ecb17c00a113dc28323fbf2953a4a81c8",
+            "target_sha256": "ebdc32f8d03bb14f746139a1ab2b4c9c302943dd27abe7c9bb5ad5830a182663",
             "target_structure_sha256": "b47892f90c76dcf8ac836ce1ce01addf734d7ff93c0fa0d1acfc7cd1e6532bc1"
         },
         {
@@ -86850,10 +86850,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/radio.md",
-            "source_sha256": "440847cf0cc6ac06b91d26e8d3a2c289b140c4c3ce8c09b87b1af9f72fa1f2d2",
+            "source_sha256": "18fca92ddab66541a54307676508da4e05b8b823abb5e5903a85554380c3a629",
             "source_structure_sha256": "7d53eb881a1e82f61dd3020c01bb261bbc462af37e395b3c224a103dc8ea18a2",
             "target_path": "content/zh-Hans/smart/forms/radio.md",
-            "target_sha256": "436b62586bd6e691e6c15a2957582cc6ec44ac838abd9828890f70ab0559eb39",
+            "target_sha256": "894f9de5669d0f4319db21a40eea6796756dd37106699c5cf8a7757b5d330c41",
             "target_structure_sha256": "7d53eb881a1e82f61dd3020c01bb261bbc462af37e395b3c224a103dc8ea18a2"
         },
         {
@@ -86862,10 +86862,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/range-slider.md",
-            "source_sha256": "5357b4add89f73c163c8714902fde831281531f997dd742a9f41353ce235988c",
+            "source_sha256": "3edf411f71dd6bd20bc46232167f3a643d1be704f44dc0292648a3b752ceb663",
             "source_structure_sha256": "e06e2170bb3037939987f690d67fd52b75913c8517b3a5b79c11997528dd57df",
             "target_path": "content/zh-Hans/smart/forms/range-slider.md",
-            "target_sha256": "0365fa4a5775908c3ee9ad272aa6857c584000d8e1da40b2b346d556d071f217",
+            "target_sha256": "eeb9105e27327c31db9b03ccd037cdedbf2f6db3f357fbb71d1015ae2551ee5f",
             "target_structure_sha256": "e06e2170bb3037939987f690d67fd52b75913c8517b3a5b79c11997528dd57df"
         },
         {
@@ -86874,10 +86874,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/rich-text.md",
-            "source_sha256": "57e3928606cbcf9b0ea4690c78cd38cd8476f00c8a3df16d1dfc7839f55832d5",
+            "source_sha256": "17841bff09042ccf305425229bdb23934ccd02bd54afc6c96e141c2ac2656122",
             "source_structure_sha256": "cd974e34c8bfef7f9d9a6ca5d4ff6907ae66e793b718e738f0fabcd3fcf2f0e5",
             "target_path": "content/zh-Hans/smart/forms/rich-text.md",
-            "target_sha256": "f3d209660484fd03740d2b2780d9da41780649645aa038caed0d37c20080e355",
+            "target_sha256": "f6caece8f2580bf2380e1797adde9cfb954a1e95d94d8dc62a37bacc091cbaf5",
             "target_structure_sha256": "cd974e34c8bfef7f9d9a6ca5d4ff6907ae66e793b718e738f0fabcd3fcf2f0e5"
         },
         {
@@ -86886,10 +86886,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/switch.md",
-            "source_sha256": "7116ddfe7064a850f10f4106ef9f3449cbcbbe96637445199ce3f6a614ef9533",
+            "source_sha256": "3dfaa085b4b074709994ce375fd95dd6b5ac1bccb4a9c486453fa9c06ec84156",
             "source_structure_sha256": "d4cd45fadd88f87bc43881e384960a561917feb867acfaf62d9c02839649ca3b",
             "target_path": "content/zh-Hans/smart/forms/switch.md",
-            "target_sha256": "bf3eee8b8866b14b9ec037d3554dda27e445c251be3100c1c5952afb125626db",
+            "target_sha256": "c86419b16cfad36f5daabaa1ca5798ba9b1d77fe6141f88369f7304337412571",
             "target_structure_sha256": "d4cd45fadd88f87bc43881e384960a561917feb867acfaf62d9c02839649ca3b"
         },
         {
@@ -86898,10 +86898,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/forms/textarea.md",
-            "source_sha256": "c8d22d192ffff0c338df00e6546f14af9603675fac20519828e2ef286eae6a4d",
+            "source_sha256": "8d09716139c03091d4d71de4723cd600120a995f774646d64ac53d0fd5e2a558",
             "source_structure_sha256": "f7a0dafcc19856c71996e4633dade178e2c419edb9032ca09c3ec42749dafbaa",
             "target_path": "content/zh-Hans/smart/forms/textarea.md",
-            "target_sha256": "d5dea26ef382b428fb2b95e6c8bc823ff0293bb2fdd7a6cf4369d657d85fdf89",
+            "target_sha256": "09056a8a4c43f6b023cb33b1417a917e4099a71fae4269b4403d4aa3cb4b6741",
             "target_structure_sha256": "f7a0dafcc19856c71996e4633dade178e2c419edb9032ca09c3ec42749dafbaa"
         },
         {
@@ -86922,10 +86922,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/breadcrumbs.md",
-            "source_sha256": "955eaa9d0cc2ee34943a5188966a09e6ddf7597aad4fde7ebe82217f128a0b25",
+            "source_sha256": "ff6dfbe2e055a30793657ae8b549245d62f15cc08364542d49c89eedfba3524c",
             "source_structure_sha256": "bc6eba29b191f8ae43bb0bb8bc6ed53d554770ee60f9b085cf81951047453da5",
             "target_path": "content/zh-Hans/smart/navigation/breadcrumbs.md",
-            "target_sha256": "64d6cf7e475d1600b445b3cb3220ee582b515798e55f1181be9ad1e61c179f12",
+            "target_sha256": "25049581d0879844961b57d26ed5c4a7d7c8fd29d1186689c582b95b06c555cc",
             "target_structure_sha256": "bc6eba29b191f8ae43bb0bb8bc6ed53d554770ee60f9b085cf81951047453da5"
         },
         {
@@ -86934,10 +86934,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/contents.md",
-            "source_sha256": "bcd4d9199ecd34feacc7861f06e3d83d80db579d3851144aee99084d73fb5aee",
+            "source_sha256": "15ed6b4f892e325a6d511da52cc52e1e0c9169715fa996d3f4f30e3a982f811f",
             "source_structure_sha256": "071ef7d11f6fbf605c129ffb89f665c8937abbe2f2766b2bc77f464bbdb4e441",
             "target_path": "content/zh-Hans/smart/navigation/contents.md",
-            "target_sha256": "f83646b5fc7444abeceb6c8026538eed499800fa0f7e621f99dc8c51b12870a2",
+            "target_sha256": "f13c29aa25c7d981880167088e25b7b28a8bde4838f3f74277978385b0ac9e6e",
             "target_structure_sha256": "071ef7d11f6fbf605c129ffb89f665c8937abbe2f2766b2bc77f464bbdb4e441"
         },
         {
@@ -86946,10 +86946,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/context-menu.md",
-            "source_sha256": "8a213f33d422a5b47ea587f3df2f5ff4f750f767f3bdf036cb6cd35057fd514f",
+            "source_sha256": "596896437bf6960f865a11955ea00ef700b6f3c97a5d8ff367493d9e0c677779",
             "source_structure_sha256": "e37a58e240e9744a363441892e9fa81ab29accfa02650f79dcc9832ff68386f4",
             "target_path": "content/zh-Hans/smart/navigation/context-menu.md",
-            "target_sha256": "6ac21acd1f0b0853c8b9f2d6a81bb7556aafac626440a85eff96dac61a4a77a0",
+            "target_sha256": "e129e961c4883f6af42a369e3e2d612a4f1f85740978ae670670b78840d088b9",
             "target_structure_sha256": "e37a58e240e9744a363441892e9fa81ab29accfa02650f79dcc9832ff68386f4"
         },
         {
@@ -86958,10 +86958,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/display-settings.md",
-            "source_sha256": "cc1598080e3d70112f8662a35a2ec8772a89c6c4fa9a77e6b8b33da101ad3148",
+            "source_sha256": "c882caeb7d42aa0404396f4529f2b42dc02154feb508d3a0dc75335c1457c7ad",
             "source_structure_sha256": "39534a8fade2d975899db8c9884015ffd13d75bdedae5192689baba31661ffea",
             "target_path": "content/zh-Hans/smart/navigation/display-settings.md",
-            "target_sha256": "1363bfeb494be6091fab0413551aa8ba098780bd24722c02d36c1ce5903a2d4e",
+            "target_sha256": "03d8cca8a592d670dd7553ac7d5dcf476e200a6c6ba3076791c7554d9d900884",
             "target_structure_sha256": "39534a8fade2d975899db8c9884015ffd13d75bdedae5192689baba31661ffea"
         },
         {
@@ -86970,10 +86970,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/dropdown.md",
-            "source_sha256": "e9883c3b68f8170d818d53e260d256e557e64dc957404c6008b4016d236d97ec",
+            "source_sha256": "c22b475ad6190ddf9db45feb9c9b808fe944796bf56c12ebdd85a6cfb9ae0216",
             "source_structure_sha256": "b9d3972a5c9182c75975633fb2e46763091a08827440e38a7d464261935e31c5",
             "target_path": "content/zh-Hans/smart/navigation/dropdown.md",
-            "target_sha256": "249f10db18ab4cdbb706697cd7ffbfccbccfdf0397b798f94ed43166a853990a",
+            "target_sha256": "40cd5749a1b187a193b5bb645e28603d6c210dc754c2bb6dcf02b61da0c16f7f",
             "target_structure_sha256": "b9d3972a5c9182c75975633fb2e46763091a08827440e38a7d464261935e31c5"
         },
         {
@@ -86994,10 +86994,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/language.md",
-            "source_sha256": "7ac5c8ad3c269c95504f7a4d968a7f4c0a721904b287d1a9e7a135b53b01f1c7",
+            "source_sha256": "a303d56c4827e05d757bcd6a91ccbe554aa141e00d039bddeddac4034386cc4a",
             "source_structure_sha256": "3fb2b0085723045a2f5fd651fee9d602c2e5cac8918f1ed402fc1db3602742db",
             "target_path": "content/zh-Hans/smart/navigation/language.md",
-            "target_sha256": "ca151b57a4b33c681af2eb499b0cf3a1b4758ad851eaf82519b070b106387f8b",
+            "target_sha256": "15e245589bff167bea00e18094922e523c02832bece1900a76752f6520c51141",
             "target_structure_sha256": "3fb2b0085723045a2f5fd651fee9d602c2e5cac8918f1ed402fc1db3602742db"
         },
         {
@@ -87006,11 +87006,11 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/menu.md",
-            "source_sha256": "4c01214db18848aff59cc97e35dce81bb6399d2894cab6f049d5ce5a49d4fa30",
-            "source_structure_sha256": "79b58fe9f7db0fcfa627f7acf797da66ce45de4e585bd9381dc76dc52e1cc963",
+            "source_sha256": "898bed7aef0ff49b27c683e5c31ab53d0c07f460b6f6f686287446bbbde45313",
+            "source_structure_sha256": "6dac0caee8425353f9eed5d4b689075a24f594225d626ddce7630e4a185990ff",
             "target_path": "content/zh-Hans/smart/navigation/menu.md",
-            "target_sha256": "a552570bc172c970bca5f730908f3b1ea7dd53560023f3c94005d75f9ce3c695",
-            "target_structure_sha256": "79b58fe9f7db0fcfa627f7acf797da66ce45de4e585bd9381dc76dc52e1cc963"
+            "target_sha256": "2d1bf9fa88c005385cb47bc2a90d4d59c4c49f9aa19a85734173dd474852ea30",
+            "target_structure_sha256": "6dac0caee8425353f9eed5d4b689075a24f594225d626ddce7630e4a185990ff"
         },
         {
             "key": "smart/navigation/pager.md",
@@ -87018,10 +87018,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/pager.md",
-            "source_sha256": "7b61d33060ebb1c7c9fced7c5493782a87b14617dbe39efdce7be8518c848cc1",
+            "source_sha256": "87853062137f77a3581c20adcfa582d444655b1dc4f845a042262866db5355c1",
             "source_structure_sha256": "396cea74a1f48907f19b538fe49e90ab1d048b3b312e1670d99dab44545ccc40",
             "target_path": "content/zh-Hans/smart/navigation/pager.md",
-            "target_sha256": "59a29714246e16906845a478a691b329ef605367db2ff2b5b0fd3b38909fecfa",
+            "target_sha256": "feb8161ccba1255480a4ec6a4348e57e5a8a25283ff9c97a7ca8a72ddc55287f",
             "target_structure_sha256": "396cea74a1f48907f19b538fe49e90ab1d048b3b312e1670d99dab44545ccc40"
         },
         {
@@ -87030,10 +87030,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/pagination.md",
-            "source_sha256": "446d92042a9266e95b392583b1a355166f5acf17f9ad095c5ce1ef5329273b0b",
+            "source_sha256": "5285f24cb4e71ddfb41cbd3d2c0a421886fe7287bfd4c5b73c661f41220dd0fc",
             "source_structure_sha256": "666e2a1f2a0ffbbb426c5dea89982d0ee0151671912fa19621d92fed69b28d38",
             "target_path": "content/zh-Hans/smart/navigation/pagination.md",
-            "target_sha256": "9b4b2aecd014d7b3d4f640ae7af18328e9a7a0ea2c176b869dda47a69cad1609",
+            "target_sha256": "1667afe5e9ecbb4754ee4d32c1545219eb7e8fde5a2ebd5e70c6992234cc7003",
             "target_structure_sha256": "666e2a1f2a0ffbbb426c5dea89982d0ee0151671912fa19621d92fed69b28d38"
         },
         {
@@ -87042,10 +87042,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/settings.md",
-            "source_sha256": "15dda23efbb9ad2f678d9570ab991f8359366e864c3b73ece44dfc54284ff39f",
+            "source_sha256": "264661a36e86d50d7c7bb6b57cea22acbc4a56f68ba86f923720b0e687b4c9d4",
             "source_structure_sha256": "5af36e7a74d2a10136593779a238266b0182961e7e30479a2b07ae174bc51219",
             "target_path": "content/zh-Hans/smart/navigation/settings.md",
-            "target_sha256": "56d1db66a87bbcdef98eefa8b1ccde6068ad35686d40b551e419efc7f0e9cc53",
+            "target_sha256": "ba613e6c2e10c59cc40f6fe5a0119e29a8cf91337276440bfc77295a5b770fcc",
             "target_structure_sha256": "5af36e7a74d2a10136593779a238266b0182961e7e30479a2b07ae174bc51219"
         },
         {
@@ -87054,10 +87054,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/steps.md",
-            "source_sha256": "99e03224908ddbe9c63a633cad54b25524162986e6b3400fa916cd94b9bb07e5",
+            "source_sha256": "62c07cf4ac66e7d932bb689801b9aec3eaf8abb5245dde2e6039e265e995aab3",
             "source_structure_sha256": "8189f80f7b19e2f330f1b33c49cd98fff76653cf4f50674d94709d85674fc9cf",
             "target_path": "content/zh-Hans/smart/navigation/steps.md",
-            "target_sha256": "d0da83bdd88489776ea9672bc11ed27b818a2a001379562e64061c712606ed11",
+            "target_sha256": "0a6b81edddcb30f9c844b48151fd2b24cfe711e01a3a3331113273e4229f7f99",
             "target_structure_sha256": "8189f80f7b19e2f330f1b33c49cd98fff76653cf4f50674d94709d85674fc9cf"
         },
         {
@@ -87066,10 +87066,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/tabs.md",
-            "source_sha256": "e9a9916b8c51b4fe83819b1caeb9e9e34bdccabce86dfeedd0ed63c9289b4f91",
+            "source_sha256": "efe7c3b54d300b561fd1890ceacffb8a363e7595c0dda9c276ff22146e5dac6c",
             "source_structure_sha256": "c93290fd504b3d11be348f554d1620f7f4c9a10a24200eda6db2246589e90783",
             "target_path": "content/zh-Hans/smart/navigation/tabs.md",
-            "target_sha256": "3bb1bd9c129b950c139cd8807fcec636cbdc987d115fc2efcefd33d1ceb9056f",
+            "target_sha256": "8e4e290bc144d8370e6a757d6e1820d658098056e2055b30ffca7a80eda97719",
             "target_structure_sha256": "c93290fd504b3d11be348f554d1620f7f4c9a10a24200eda6db2246589e90783"
         },
         {
@@ -87078,10 +87078,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/navigation/tree.md",
-            "source_sha256": "22d6c41991b84e2ebea63ba5bb57f9f9481c96a13842b3b7a9eaed650ae4e835",
+            "source_sha256": "b9177911a9ef509fbedf0df6835ce3f8ea5d7cf2adc2b7a994f260726423f720",
             "source_structure_sha256": "c6319068fe85ea44cd4fe5534c73039110669dd8eb912a81f1673a63eeaa51b2",
             "target_path": "content/zh-Hans/smart/navigation/tree.md",
-            "target_sha256": "401456402f8c7071a917f6532505ac8815514723a0d968a97a4ca46858d3be6e",
+            "target_sha256": "ab2cc0984d5e99f1bd98efbd8a86731063fba92195d035877e678595c5572b0f",
             "target_structure_sha256": "c6319068fe85ea44cd4fe5534c73039110669dd8eb912a81f1673a63eeaa51b2"
         },
         {
@@ -87090,10 +87090,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/overlays/drawer.md",
-            "source_sha256": "3c90b4ace678ad70d7dbff716a835564fb49c657155ce05f2ea53cec86b69ec8",
+            "source_sha256": "c39d8875b7bfbe0e0dcaaf68506421a767ef443f9a6cff47363ef299157ff459",
             "source_structure_sha256": "4767e7142dea0764b2c5b9dc036d455ed378c685fb601f09519a1ad9854df898",
             "target_path": "content/zh-Hans/smart/overlays/drawer.md",
-            "target_sha256": "120c12c5a0b92cdbdbe0f1e8568850e38deda5db224e2a3bce9d59281af07672",
+            "target_sha256": "cd5a02bcba73e3094401982cbe3737a8d02181f37bd984d42d6323448eff11a8",
             "target_structure_sha256": "4767e7142dea0764b2c5b9dc036d455ed378c685fb601f09519a1ad9854df898"
         },
         {
@@ -87114,10 +87114,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/overlays/modal.md",
-            "source_sha256": "673d567e0cf219792c13bdbc7481e9a45a6b05c16d434971123b21f75cb3805a",
+            "source_sha256": "f8ad0ff9498591bdb04308c9e2f4a7021b697188a397ba84724efa29f2e59073",
             "source_structure_sha256": "5e2a9c109404c3cd59e6722881aef091f12d7a761c6398b5590be9bc98b42073",
             "target_path": "content/zh-Hans/smart/overlays/modal.md",
-            "target_sha256": "3cf83c8d01787a1e4c8a70a53d2a0b8683e2d83faf8920b5fdba65ea53cee142",
+            "target_sha256": "d1a80a7fb3f3f6b0d2506f857703667e156d77702c1be02737b05b2fbd14ade4",
             "target_structure_sha256": "5e2a9c109404c3cd59e6722881aef091f12d7a761c6398b5590be9bc98b42073"
         },
         {
@@ -87126,10 +87126,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/overlays/popover.md",
-            "source_sha256": "7047b0a01c67a90498071fdbeaa53e216a6c83b65ebcdc09d62a66ac087ccab4",
+            "source_sha256": "ef5c2ab89bef3b510d63263ffab9e975b1b2c78bdec853a30abfd6cebe156f02",
             "source_structure_sha256": "73d66218034f2c007f62494a6ece82e081a07eaac1faee57f050adb92551e766",
             "target_path": "content/zh-Hans/smart/overlays/popover.md",
-            "target_sha256": "8819fbe7cd190a0ab81e73d5861e7960645c14ad5026a63614a83c14300df910",
+            "target_sha256": "a14c832f36d84838343f13baddd34919a8d018b76d6e608333a06dc4035948a2",
             "target_structure_sha256": "73d66218034f2c007f62494a6ece82e081a07eaac1faee57f050adb92551e766"
         },
         {
@@ -87138,10 +87138,10 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/smart/overlays/resizer.md",
-            "source_sha256": "cda1cfc9cbf2e1676385c3fe67232e73777ba3091fea23b7152e8ddbeb8a8c90",
+            "source_sha256": "815aea60ab87012f7eaa095323fe22a628850fc31d420b183004bf311ac3c29c",
             "source_structure_sha256": "bd5d1089fbb24c2f0e4883f3167f12045a38f6e2d9dc1793e0e649d78a40058b",
             "target_path": "content/zh-Hans/smart/overlays/resizer.md",
-            "target_sha256": "43d0d61165ebb144dde5819ff8b24d450329f239d3832d3957b806e8bee9a3d0",
+            "target_sha256": "69fc7268e06d5d9e5fa9ebeb5e19b00ce2de40b6ed5f1ce5313193f531770524",
             "target_structure_sha256": "bd5d1089fbb24c2f0e4883f3167f12045a38f6e2d9dc1793e0e649d78a40058b"
         },
         {

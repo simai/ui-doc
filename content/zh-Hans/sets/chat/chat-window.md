@@ -5,9 +5,9 @@ description: "通过宿主端口连接完整的聊天窗口，包括会话列表
 
 # 聊天窗口
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.14.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-window>` 将会话列表、当前会话、消息输入框、联系人选择器和“我的文件”整合到同一个窗口中。加载器会自动加载所需组件：[会话列表](/zh-hans/sets/chat/chat-threads/)、[消息流](/zh-hans/smart/content/list-feed/)、[消息输入框](/zh-hans/sets/chat/chat-composer/)、[联系人选择器](/zh-hans/sets/chat/chat-interlocutor/)和[聊天消息](/zh-hans/sets/chat/chat-message/)。
+聊天窗口包含会话列表、当前会话、输入框、聊天对象选择器和“我的文件”。加载器会自动加载[会话列表](/zh-hans/sets/chat/chat-threads/)、[消息流](/zh-hans/smart/content/list-feed/)、[聊天输入框](/zh-hans/sets/chat/chat-composer/)、[聊天对象选择器](/zh-hans/sets/chat/chat-interlocutor/)和[聊天消息](/zh-hans/sets/chat/chat-message/)。需要一个完整的聊天界面时，可以直接使用聊天窗口。
 
 宿主应用提供数据、响应窗口发出的操作意图，并负责网络请求、权限、计费、记忆和消息投递。窗口仅保存当前页面内的状态，例如各会话的草稿、哪些失败的回复已重试，以及下一步的焦点位置。
 
@@ -128,7 +128,7 @@ chat.addEventListener('sf-chat-window-open', (event) => {
 
 ## API 参考
 
-本节根据 `chat` 包在 `chat-781e310b0302` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-da57c86bfa12`。本节随发行版更新。如需更正说明，请修改清单。
+本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-22467e65a6a9`。本节随发行版更新。如需更正说明，请修改清单。
 
 每个 HTML 属性都对应元素上的一个 camelCase 属性。例如，`search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 
@@ -136,7 +136,7 @@ chat.addEventListener('sf-chat-window-open', (event) => {
 |:---|:---|
 | 标签 | `<sf-chat-window>` |
 | 用途 | 通过应用端口 `simai.chat-port` 1.0.0 提供完整的聊天窗口。会话列表支持归档、分页、搜索和置顶。打开的会话可显示消息、修改建议、反馈和任务描述。输入框支持附件，可在等待回复时将问题排队。窗口还提供会话内搜索、联系人选择器和“我的文件”。应用负责与服务器通信、提供数据，并通过端口或 `settle` 动作响应每个操作意图。 |
-| 契约 | `smart.chat-window`，版本 `1.14.6` |
+| 契约 | `smart.chat-window`，版本 `1.15.0` |
 | 分发 | `chat` 包（`SF_BOOT_CONFIG.packages.chat`） |
 | [生命周期](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 实验性。不同发行版之间的 API 可能会发生变化。 |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | `host-required` |
@@ -246,8 +246,8 @@ chat.addEventListener('sf-chat-window-open', (event) => {
 
 ### 源码
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-window/rule.js#name=cl-chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-window/rule.js#name=cl-chat-window`
 
 ## 另请参阅
 

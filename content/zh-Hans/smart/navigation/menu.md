@@ -5,7 +5,7 @@ description: "从数据或链接列表生成站点导航，支持带可展开分
 
 # 菜单
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.16.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
 
 菜单用于在网站、栏目或用户中心中导航。它支持嵌套栏目、标记当前页及展开或折叠分支。可以通过数据或嵌套的链接列表定义项目，适用于页头、侧栏和目录。针对选中对象执行操作时使用[上下文菜单](/zh-hans/smart/navigation/context-menu/)；后台应用的导航使用[后台菜单](/zh-hans/sets/admin/admin-menu/)。
 
@@ -187,7 +187,13 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 | 属性 | 类型 | 默认值 | 值 | 作用 |
 | :--- | :--- | :--- | :--- | :--- |
 | `orientation` | 字符串 | `vertical` | `vertical`, `horizontal` | vertical 将菜单显示为纵向列表，分支在原位展开；horizontal 将顶层排成一行，分支在下方展开为面板，更深的层级在侧面展开，位置由 Framework 计算。 |
-| `appearance` | 字符串 | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | 基于 CSS 类的菜单外观。`default` 是站点导航菜单（C30）：行无边框，纵向菜单中以背景色标记当前页，页头的横向菜单用 2 px 标线（C23、C30）。`documentation-tree` 为无边框树形，按层级缩进；`rail` 仅显示顶层图标，链接名称仍包含文字，分支不展开。这两种均为纵向。`navigation` 用于页头栏目，默认无边框、无填充，悬停时显示状态色，当前页以底色突出；`orientation` 决定横排或纵排。`framed` 保留旧的默认行样式（每行 1 px 边框，无当前页标记），作为旧名称支持到 2027-01-01（C238：默认改为导航外观；其生成的 `sf-menu--framed` 类会记录在 `SF.deprecations`，日志条目为 `class-c238-menu-default-navigation`）。旧值 `compact` 是 `rail` 的别名，支持到 2027-01-01（C134：`compact` 仅用于密度；记录在 `SF.deprecations`，日志条目为 `value-menu-appearance-compact-to-rail`）。 |
+| `appearance` | 字符串 | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | `default` 将站点菜单显示为无边框的导航行。纵向菜单用底色标记当前页面，页头横向菜单用 2 px 线条标记。`documentation-tree` 显示无边框的树形菜单，并按层级缩进。`rail` 是 `first-level="rail"` 的旧名称，有效至 2027-01-01。它显示第一级图标和带名称的工具提示，并在浮动面板中打开分支。`SF.deprecations` 将其记为 `value-menu-appearance-rail-to-first-level`。`navigation` 根据 `orientation` 横向或纵向排列页头的站点分区。静止时无边框和底色，指针悬停时显示状态层底色，并标记当前页。`framed` 保留旧默认外观：每行带 1 px 边框，不标记当前页。该值有效至 2027-01-01，生成的 `sf-menu--framed` 类记为 `class-c238-menu-default-navigation`。旧值 `compact` 在 2027-01-01 前仍可作为 `rail` 的别名，记为 `value-menu-appearance-compact-to-rail`。现在 `compact` 只表示显示密度。 |
+| `first-level` | 字符串 | `expanded` | `expanded`, `overlay`, `rail` | 设置桌面端第一级菜单的外观。`expanded` 在正常布局中显示名称和图标。`overlay` 显示图标栏。指针悬停 300 毫秒或键盘焦点进入图标栏后，第一级菜单在内容上方的顶层展开。指针移出 150 毫秒后关闭。`rail` 只显示图标，名称和数量显示在工具提示中，第二级菜单在浮动面板中打开。平板在 md 到 xl 的宽度范围内，`adapt="auto"` 会将 `expanded` 显示为 `overlay`（R10）。手机上的纵向菜单由“菜单”按钮打开为抽屉，`collapse="none"` 时除外（R11）。触屏上，`overlay` 与 `rail` 的行为相同（R14）。`data-first-level` 表示实际模式（`expanded`、`overlay`、`rail` 或 `drawer`），`data-resolved` 列出改变配置的规则。 |
+| `panels` | 字符串 | `one` | `one`, `two` | `one` 将第一、第二级菜单放在同一个面板中。`two` 用于管理菜单 `sf-admin-menu`。在 `sf-menu` 中设置该值时，仍以 `one` 方式呈现（R1）。 |
+| `branches` | 字符串 | `inline` | `inline`, `flyout`, `drill` | 控制单面板中第二级及更深层级的展开方式。`inline` 像手风琴一样就地展开。`flyout` 在分支根项旁打开面板，仅适用于窄图标栏（R7），在 `expanded` 和 `overlay` 下会变为 `inline`（R8）。`drill` 进入分支内部，可通过“返回”行回到上一级。在手机上，`flyout` 会变为 `drill`（R12）。横向菜单忽略此属性（R6）。 |
+| `side` | 字符串 | `start` | `start`, `end` | 纵向菜单所在的页面逻辑边缘。从右向左书写时，位置会镜像。叠加层和浮动面板从该边缘朝页面内侧打开，手机抽屉从该边缘滑出。该值反映在 `data-side` 中，横向菜单忽略它（R6）。 |
+| `adapt` | 字符串 | `auto` | `auto`, `none` | `auto` 在 md 到 xl 宽度的平板上把 `expanded` 显示为 `overlay`，为内容留出空间（R10）。`none` 在切换到手机布局前保留指定模式。手机规则（R11）适用于两种取值。 |
+| `remember` | 字符串 | 空 | — | 用于保存当前用户通过 Cmd/Ctrl+B 或固定按钮设置的状态。SF.Preferences 键为 `sf-menu/<remember>`，值为 `{v: 1, collapsed, from}`。首次渲染前读取。如果 `from` 与设置的 `first-level` 不同，则丢弃保存的值。留空时，快捷键仍有效，但不会保存状态。 |
 | `current-from-location` | 是/否 | 否 | — | 省略 `current` 时，目标地址与当前页面匹配的项目视为当前项。对于页内链接（`#地址`），在相应分区打开时标记为当前项。浏览器历史跳转后也会更新。 |
 | `collapse` | 字符串 | `auto` | `auto`, `always`, `narrow`, `none` | `auto` 在横向空间不足时将整行替换为按钮，点击后纵向显示相同链接（默认配合 `overflow="collapse"`）；宽度恢复后重新显示整行。`always` 在任意方向均显示按钮。`narrow` 在页面窄于断点 `md`（手机）时显示按钮，并使用当前项的文字和图标作为选择器。`none` 禁止折叠。 |
 | `overflow` | 字符串 | `collapse` | `more`, `collapse`, `none` | 当横向菜单的顶层项目放不下时的行为。与 sf-tabs 的 overflow 含义一致时取值也相同。more 采用 priority+ 模式，从行尾开始将溢出项移入末尾的“更多”分支（more-label），只要空间允许就保留包含当前页的栏目。若所有项目均已收起，“更多”改用“菜单”的名称（toggle-label）。collapse（默认）在宽于 md 时使用“更多”，在窄于 md 的手机上使用“菜单”按钮（collapse auto）。none 保留完整的一行。sf-menu-overflow 报告哪些项目已被收起。 |
@@ -224,6 +230,7 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 | `toggle(args: object\|string)` | 对象 | 切换分支的展开状态。成功返回 `applied`，否则返回拒绝原因。 |
 | `closeAll()` | 对象 | 关闭横排中所有已打开的面板和折叠菜单的按钮面板。纵向菜单的组保留其状态。若关闭了任何面板，则返回 applied；否则返回 refused，原因为 already。 |
 | `isOpen(id: string)` | 是/否 | 返回指定 id 的分支是否展开。 |
+| `toggleCollapsed()` | 对象 | 执行与 Cmd/Ctrl+B 相同的操作。在 `expanded` 与 `rail` 之间切换，或将 `overlay` 展开后固定在文档流中，也可解除固定。通过 `remember` 保存状态。成功时返回 `applied`，拒绝时返回相应原因：手机抽屉为 `drawer`，横向菜单为 `row`，文档树为 `fixed`。 |
 
 ### 事件
 
@@ -232,21 +239,22 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 | 事件 | `detail` | 触发时机 |
 | :--- | :--- | :--- |
 | `sf-menu-navigate` | `{ id: any, href: string, item: object }` | 用户点击在当前浏览器标签页中打开本站页面的菜单链接时触发，携带该链接的 id、href 和 item。若页面自行处理跳转，可取消事件以阻止浏览器默认导航。打开新窗口或新标签页的点击不触发此事件。 |
-| `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method", item: object\|null }` | 分支展开或收起时触发，携带其 id、item（对于折叠菜单按钮的面板，两者为 null）、open 和 source。source为user 表示点击、按键、指针悬停到期或移出、焦点离开菜单等操作；为 method 表示调用了 open、close、toggle 或 close-all。每个状态有变化的分支触发一次。 |
+| `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method" \| "adapt", item: object\|null, layer?: "overlay" \| "drawer" \| "flyout" \| "panel" \| "inline" }` | 分支打开或关闭时触发。携带分支的 `id` 和 `item`（折叠菜单通过按钮打开面板时为 `null`）、`open` 和 `source`。`user` 表示由点击、按键、指针停留或移出、焦点离开菜单触发。`method` 表示调用了 `open`、`close`、`toggle` 或 `closeAll`。每个发生变化的分支触发一次。`layer` 表示打开的内容：`overlay` 和 `drawer` 的 `id` 与 `item` 均为 `null`，`flyout` 携带根项 ID，`panel` 是横向菜单面板或按钮打开的面板，`inline` 是纵向分支或在 `drill` 模式下进入的分支。 |
 | `sf-menu-overflow` | `{ hidden: array, fits: boolean }` | 启用 `overflow="more"` 的菜单行所显示的顶层项已变化。`hidden` 按顺序列出收入“更多”的项目标识，能全部放下时为空。若“更多”旁已没有其他项，则 `fits`为`false`，表示连一项和“更多”都无法并排，宿主区域可折叠（`sf-header-site` 配合 `collapse="auto"` 时即如此）。 |
 | `sf-menu-search` | `{ query: string, count: number }` | 搜索字段的文字已改变。`query` 是移除首尾空白的搜索文字，字段清空时为空；`count` 表示项目文字和组标题中的匹配数量。 |
+| `sf-menu-layout` | `{ firstLevel: "expanded" \| "overlay" \| "rail" \| "drawer", branches: "inline" \| "flyout" \| "drill" \| "column" \| "row", panels: "one" \| "two", side: "start" \| "end", collapsed: boolean, resolved: array, source: "user" \| "adapt" \| "method" }` | 菜单的实际布局改变时触发。携带 `firstLevel`、`branches`、`panels`、`side`、`collapsed` 和 `resolved`（改变配置值的规则 ID 数组）。`source` 为 `user` 时表示使用 Cmd/Ctrl+B 或固定按钮，为 `adapt` 时表示宽度级别或输入方式发生变化，为 `method` 时表示调用了 `toggleCollapsed()`。首次渲染时不触发。 |
 
 ### 组件信息
 
 | | |
 | :--- | :--- |
-| 标签 | `<sf-menu>`，契约 `smart.menu`，版本 `1.16.0` |
-| 发行版本 | Framework 发行版本 `ui-da57c86bfa12` |
+| 标签 | `<sf-menu>`，契约 `smart.menu`，版本 `1.17.2` |
+| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能调整。已在 Studio 中使用，尚待在产品中验证。 |
 | 脚本加载前 | 在加载代码时，智能组件位置显示为“块”模板（服务器输出 `data-sf-skeleton="block"`）。详情请参见 [代码加载前的盒装结构](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作导航，建议提供标签或 `aria-label`。支持 `Tab`、`Enter`、`空格`、`Esc`。 |
-| 源码 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/menu` |
-| CSS 类规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-menu` |
+| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu` |
+| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu` |
 
 ## 另请参阅
 

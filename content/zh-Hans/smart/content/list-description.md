@@ -165,12 +165,12 @@ facts.addEventListener('sf-list-description-navigate', (event) => {
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-list-description>`，契约 `smart.list-description`，版本 `1.4.1` |
-| 发行版本 | Framework 版本 `ui-da57c86bfa12` |
+| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为组，建议提供标签或 `aria-label`。按 Tab 按阅读顺序依次聚焦各区段操作、帮助标记、值链接、复制按钮和条目操作。设置 `overflow="truncate"` 后，截断的值也能获得焦点。按 Enter 打开链接、复制或执行操作。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/list-description` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-list-description` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-description` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-description` |
 
 ## 另请参阅
 

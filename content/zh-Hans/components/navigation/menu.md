@@ -6,7 +6,7 @@ profile: reference
 
 # 菜单
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
 
 菜单按网站板块、板块或个人中心的结构组织，并展开嵌套板块的分组。一个组件以垂直布局显示在侧边栏，或作为页面顶部的一行，或以文档树形式展示。对选定对象的操作请使用 [上下文菜单](/zh-hans/components/navigation/context-menu/)。由数据、当前页面及分支状态构成的菜单聚合为智能组件 [菜单](/zh-hans/smart/navigation/menu/)：其生成的结构标记不会被类菜单脚本修改。
 

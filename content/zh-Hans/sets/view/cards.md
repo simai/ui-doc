@@ -7,7 +7,7 @@ description: "view 组件集的 sf-view-cards 以网格展示记录，每张卡�
 
 :badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-view-cards>` 以网格展示记录。每张卡片包含封面（来自文件字段的图片）、标题和最多四个字段。列数随可用宽度调整。点击网格下方的“显示更多”后，应用返回下一批记录，网格将其追加到末尾。
+卡片视图将记录排成网格，列数随可用宽度变化。每张卡片包含文件字段中的封面图片、标题和最多四个字段。点击“显示更多”会向应用请求下一批记录，并追加到网格末尾。适合商品、照片和带封面的文档等容易通过图片识别的记录。
 
 **本组件属于 `view` 组件集，目前为预览版。** [SIMAI View](/zh-hans/sets/view/)（`simai/ui-view`，npm 包名为 `@simai-studio/view`）采用 [Pro 许可证](/zh-hans/sets/licence/)。组件版本见[组件集发行信息](/zh-hans/sets/view/#组件集发行信息)。
 
@@ -71,7 +71,7 @@ description: "view 组件集的 sf-view-cards 以网格展示记录，每张卡�
 
 ## API 参考
 
-本节根据组件集 `view` 的组件清单生成，对应发行版 `view-576ff3348e33` 和 Framework 发行版 `ui-da57c86bfa12`，随版本同步更新。如需修正说明，请修改清单。
+本节根据组件集 `view` 的组件清单生成，对应发行版 `view-b3726e054f88` 和 Framework 发行版 `ui-22467e65a6a9`，随版本同步更新。如需修正说明，请修改清单。
 
 每个 HTML 属性都对应元素上同名的 camelCase 属性。例如，`search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 
@@ -135,5 +135,5 @@ description: "view 组件集的 sf-view-cards 以网格展示记录，每张卡�
 
 ### 来源
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-cards/rule.js#name=cl-view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-cards/rule.js#name=cl-view-cards`

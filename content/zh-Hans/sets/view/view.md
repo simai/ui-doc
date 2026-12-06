@@ -5,7 +5,7 @@ description: "view 组件集中的 sf-view 通过数据端口连接应用，支�
 
 # 数据视图容器
 
-`<sf-view>` 将列表与应用连接起来。用户搜索、筛选、排序、翻页或执行操作时，组件向应用发送相应的意图，例如 `query.change`。网络请求与记录存储均由应用负责。组件将返回的数据交给表格、看板、卡片或日历，并更新分页控件。
+数据视图将记录列表连接到应用。用户搜索、筛选、排序、翻页或选择操作时，视图会向应用报告请求。应用负责存储和网络请求，并返回记录。数据视图将返回的数据交给表格、看板、卡片或日历以及分页控件。集成上述任一显示方式时，都可以用数据视图封装它。
 
 **所属组件集：`view`。** 该组件随 [SIMAI View](/zh-hans/sets/view/) 单独发行，源代码位于 `simai/ui-view`，npm 包名为 `@simai-studio/view`，采用 [Pro 许可证](/zh-hans/sets/licence/)。本页以表格为例。其他展示方式分别见[看板](/zh-hans/sets/view/board/)、[卡片](/zh-hans/sets/view/cards/)和[日历](/zh-hans/sets/view/calendar/)。本次发行包含的组件版本见[组件集发行信息](/zh-hans/sets/view/#组件集发行信息)。
 

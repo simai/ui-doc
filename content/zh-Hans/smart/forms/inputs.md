@@ -5,7 +5,7 @@ description: "接受一个字符串——名称、电子邮件、密码、电话
 
 # 单行文本框
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
 
 单行文本框可输入姓名、电子邮件、密码、电话、网址或搜索词，支持标签、提示和错误消息。字段值如同普通输入框一样随表单提交。
 
@@ -322,13 +322,13 @@ email.focus();
 
 | | |
 |:---|:---|
-| 标签 | `<sf-input>`，契约 `smart.input` 版本 `1.17.0` |
-| 发行版本 | Framework 发行版 `ui-da57c86bfa12` |
+| 标签 | `<sf-input>`，契约 `smart.input` 版本 `1.17.1` |
+| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，组件位置会显示块状占位元素（服务端输出 `data-sf-skeleton="block"`）。详见[代码加载前的占位框](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 通过屏幕阅读器读取为文本字段；需要标签或 `aria-label`；通过键盘：`Tab`；普通文本编辑。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input` |
 
 ## 另请参阅
 

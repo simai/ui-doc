@@ -5,7 +5,7 @@ description: "按分区和字段组查看、编辑一条记录。应用将同一
 
 # 记录详情
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
 
 记录详情用于展示单个对象，例如订单、商品、个人资料或网站设置。字段组成字段组，字段组归入分区。用户可以整组编辑，由应用一次保存。需要展示多条记录时，请使用[表格视图](/zh-hans/sets/view/table/)。
 
@@ -296,7 +296,7 @@ view: {
 
 ## API 参考
 
-本节来自组件集 `view` 的组件清单，对应基于 Framework `ui-da57c86bfa12` 的 `view-576ff3348e33` 发行版，随版本同步更新。要修正文档说明，请修改清单。
+本节来自组件集 `view` 的组件清单，对应基于 Framework `ui-22467e65a6a9` 的 `view-b3726e054f88` 发行版，随版本同步更新。要修正文档说明，请修改清单。
 
 每个 HTML 属性都对应元素上同名的小驼峰式属性，如 `search-placeholder` 对应 `searchPlaceholder`。例外是 `template`，对应 `templateName`。
 
@@ -304,7 +304,7 @@ view: {
 |:---|:---|
 | 标签 | `<sf-view-properties>` |
 | 用途 | 将一个对象按分区、字段组和字段展示。各类型由相应渲染器绘制，数据通过独立应用端口传输。点击保存按钮按组生成一个修订版本。引用字段从分页候选列表中选择值。与列表视图配合时，列表显示多条记录，详情显示单个对象。 |
-| 契约 | `smart.view-properties`，版本 `1.33.1` |
+| 契约 | `smart.view-properties`，版本 `1.33.2` |
 | 分发 | `view` 包（`SF_BOOT_CONFIG.packages.view`） |
 | [生命周期](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 实验性：发行版之间可能调整 API |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | `host-required` |
@@ -373,7 +373,7 @@ view: {
 - `save-text`：`string`。保存当前字段组的操作文案。点击一次生成一个修订版本。
 - `section-icon-text`：`string`。布局模式中分区图标选择器的名称。
 - `section-icons`：`string`，默认为空。可用分区图标的名称，以空格或逗号分隔，如 `star flag`。留空时提供 120 个常用图标。自定义列表将替换整个默认列表。
-- `sections-as`：`string`，默认 `list`，可选值： `list`，`tabs`。分区较多时可使用左侧列表，较少时可使用上方标签页。自 1.22.0 起，未显式设置时，侧面板（`panel`）默认使用列表，页内详情默认使用标签页；显式值优先。侧面板额外为纵向列表留出一列，字段区保持 `panel-size` 宽度。`full` 面板保留分区列，手机上显示逐行列表。
+- `sections-as`：`string`，默认 `list`，可选值： `list`，`tabs`。分区较多时可使用左侧列表，较少时可使用上方标签页。未显式设置时，侧面板（`panel`）默认使用列表，页内详情默认使用标签页；显式值优先。侧面板额外为纵向列表留出一列，字段区保持 `panel-size` 宽度。`full` 面板保留分区列，手机上显示逐行列表。
 - `sections-label`：`string`。分区列表的无障碍名称，可覆盖页面语言的默认值。
 - `shared-layer-text`：`string`。所有人可见的共享层名称。用户无权修改时，仍显示为禁用状态，并显示应用提供的原因。
 - `show-rare`：`boolean`，默认 `false`。显示应用标记为低频的分区、字段组和字段。此切换只影响展示，不写入或更改字段值。
@@ -435,7 +435,7 @@ view: {
 
 所有事件均在元素自身触发并冒泡。事件名称中动词的含义见[名称与通用术语](/zh-hans/guide/smart-components/names/)。基类事件见[组件模型中的基础接口](/zh-hans/guide/smart-components/model/#基础接口)。
 
-- `sf-view-properties-close`，`detail`：`{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`。通过关闭按钮、Esc、点击遮罩或“取消”请求关闭面板，同时报告会丢失的字段数，包括修改未保存的值及尚未构成完整值的输入。自 1.18.0 起，存在未保存输入时，详情会先询问用户。用户已选择“不保存并关闭”时，`asked` 为 `true`，宿主无需再次询问。
+- `sf-view-properties-close`，`detail`：`{ reason: "close" | "escape" | "outside" | "cancelled" | "deleted" | "api", record_id: any, unsaved_fields: array, asked: boolean }`。通过关闭按钮、Esc、点击遮罩或“取消”请求关闭面板，同时报告会丢失的字段数，包括修改未保存的值及尚未构成完整值的输入。存在未保存输入时，详情会先询问用户。用户已选择“不保存并关闭”时，`asked` 为 `true`，宿主无需再次询问。
 - `sf-view-properties-open-full`，`detail`：`{ id: any, address: string, record_id: any }`。用户请求根据应用提供的地址在完整页面中打开对象。
 - `sf-view-properties-saved`，`detail`：`{ id: any, revision?: string }`。`group.save` 或 `record.save` 成功后，报告 `{id, revision}`。
 - `sf-view-properties-failed`，`detail`：`{ reason: string, message?: string }`。读取记录失败后报告 `{reason, message}`：应用的错误码（过期链接为 record-unknown）及说明。
@@ -466,8 +466,8 @@ view: {
 
 ### 来源
 
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties`
-- `simai/ui-view@576ff3348e33e51861daa7d073d9f3bc42d10f19:package/src/smart/view-properties/rule.js#name=cl-view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties`
+- `simai/ui-view@b3726e054f88bcd01e33a4d5a9306b6e7b476f6c:package/src/smart/view-properties/rule.js#name=cl-view-properties`
 
 ## 另请参阅
 

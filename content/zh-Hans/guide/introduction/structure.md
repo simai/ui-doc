@@ -76,12 +76,12 @@ description: "SIMAI Framework 集中开发，以构建好的发行包交付给�
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "a3c7589a8d328ec67a2e7293aa83067c07e32c4a"
+      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
     }
   }
   ```
 
-  `schema` 必须与示例字符串完全相同，`source.repository` 始终为 `simai/ui-source`，`source.revision` 是构建所选框架版本的完整源码提交哈希，对应发布记录中的 `build_inputs.source.commit`（见[版本与发布记录](/zh-hans/guide/connection/delivery/)；此处为 `ui-da57c86bfa12` 的修订版本）。`package` 可省略；如提供，必须与构建使用的包名相同。构建不会读取其他字段。
+  `schema` 必须与示例字符串完全相同，`source.repository` 始终为 `simai/ui-source`，`source.revision` 是构建所选框架版本的完整源码提交哈希，对应发布记录中的 `build_inputs.source.commit`（见[版本与发布记录](/zh-hans/guide/connection/delivery/)；此处为 `ui-22467e65a6a9` 的修订版本）。`package` 可省略；如提供，必须与构建使用的包名相同。构建不会读取其他字段。
 - **组件规则。** `src/smart/<folder>/rule.js` 只声明一条名为 `cl-<folder>` 的规则。规则使用纯数据，不包含正则表达式、函数或 `package` 字段：
 
   ```js
@@ -326,7 +326,7 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 未安装 `gh` 时，可通过 `https://github.com/simai/ui-pro/releases/download/<release>/<file>` 下载相同文件。归档解压为 `smart/` 目录，在页面上声明其地址：`SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<package-commit>/smart'}`。如果 SHA-256 不匹配，不应解压归档。
 
-在相同运行条件下，通过 `sf-build package` 从源码可复现相同的构建。归档应逐字节相同，SHA-256 与已发布的归档一致。需要锁定三个公开仓库：`simai/ui-builder`（构建器，依赖安装和命令见其 [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)）、`simai/ui-source`（使用包的 `components/framework.lock.json` 指定的框架源码修订，本版本为 `a3c7589a8d328ec67a2e7293aa83067c07e32c4a`）及 `simai/ui-pro`（包源码）。下面以 `ui-da57c86bfa12` 为例；`<ui-builder>`、`<ui-source>` 和 `<ui>` 均为工作副本路径，其中 `<ui>` 位于当前 `main` 分支。
+在相同运行条件下，通过 `sf-build package` 从源码可复现相同的构建。归档应逐字节相同，SHA-256 与已发布的归档一致。需要锁定三个公开仓库：`simai/ui-builder`（构建器，依赖安装和命令见其 [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)）、`simai/ui-source`（使用包的 `components/framework.lock.json` 指定的框架源码修订，本版本为 `4b03a636dfc51e23d0976e230eca0d18730b031c`）及 `simai/ui-pro`（包源码）。下面以 `ui-22467e65a6a9` 为例；`<ui-builder>`、`<ui-source>` 和 `<ui>` 均为工作副本路径，其中 `<ui>` 位于当前 `main` 分支。
 
 1. **构建。** 包目录是 `simai/ui-pro` 仓库的 `components`。修订版本是为该框架版本构建的包提交，即最后一次修改 `components` 目录的提交，见凭据字段 `package_source.revision`（参见[版本与发布记录](/zh-hans/guide/connection/delivery/)）：
 
@@ -342,7 +342,7 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **检查凭据。** 命令应返回退出码 `0` 和 `status: "PASS"`。在 `build/pro/package-receipt.json` 中，`framework.release` 应为 `ui-da57c86bfa12`，`package_source.revision` 应等于第一步使用的提交，`package_reference.status` 应为 `agrees`。
+2. **检查凭据。** 命令应返回退出码 `0` 和 `status: "PASS"`。在 `build/pro/package-receipt.json` 中，`framework.release` 应为 `ui-22467e65a6a9`，`package_source.revision` 应等于第一步使用的提交，`package_reference.status` 应为 `agrees`。
 3. **引入。** 将 `build/pro/smart` 放入项目的公开目录，路径包含包提交，例如 `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`。在 `core.js` 之前声明：
 
    ```js

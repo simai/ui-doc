@@ -6,7 +6,7 @@ profile: reference
 
 # 复制
 
-:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
 
 任何按钮都可以把预设的值或另一元素的文字复制到剪贴板，例如命令、密钥或订单编号。将按钮放在读者要复制的文字旁，并保持文字可见，以便读者也能手动选中它。需要带标签和工具提示的现成组件时，请使用[复制按钮](/zh-hans/smart/actions/copy-button/)；本页介绍如何为自己的按钮添加复制功能。
 

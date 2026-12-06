@@ -202,12 +202,12 @@ pager.addEventListener('sf-pager-navigate', (event) => {
 | | |
 | :--- | :--- |
 | 标签 | `<sf-pager>`，契约 `smart.pager`，版本 `1.4.7` |
-| 发行版本 | Framework 发行版本 `ui-da57c86bfa12` |
+| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 在加载代码时，智能组件位置显示为“块”模板（服务器输出 `data-sf-skeleton="block"`）。详情请参见 [代码加载前的盒装结构](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作导航，组件自动提供名称。`Tab` 顺序访问链接和按钮，`Enter` 或 `空格` 激活按钮，`Enter` 打开链接。设置 `keys` 后，按 `←` 或 `→` 可切换到相邻记录。 |
-| 源码 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/pager` |
-| CSS 类规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-pager` |
+| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pager` |
+| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pager` |
 
 ## 另请参阅
 

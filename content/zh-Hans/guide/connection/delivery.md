@@ -25,17 +25,17 @@ Smart 组件通过普通组件的类渲染，并依赖 Core 中的基类（见[�
 
 一个发行版本对应 `ui` 中的一次构建提交。版本标识取自提交哈希的前 12 位：
 
-| 项目 | 发行版本 `ui-da57c86bfa12` 的值 |
+| 项目 | 发行版本 `ui-22467e65a6a9` 的值 |
 |:---|:---|
-| 发行版本标识 | `ui-da57c86bfa12` |
-| 完整 `ui` 提交（用于自托管和锁定项目版本） | `da57c86bfa12fe4449c50b5a412028220d5beb3b` |
-| npm 包 `@simai-studio/ui` 的版本（用于 CDN 地址） | `5.20261128.1600` |
-| `ui-source` 源码提交（产品包的 `framework.lock.json`） | `a3c7589a8d328ec67a2e7293aa83067c07e32c4a` |
+| 发行版本标识 | `ui-22467e65a6a9` |
+| 完整 `ui` 提交（用于自托管和锁定项目版本） | `22467e65a6a9c6995d5157fc0ae0c2a9856d2d04` |
+| npm 包 `@simai-studio/ui` 的版本（用于 CDN 地址） | `5.20261203.445` |
+| `ui-source` 源码提交（产品包的 `framework.lock.json`） | `4b03a636dfc51e23d0976e230eca0d18730b031c` |
 | `ui-builder` 构建器提交 | `58fc73027f3b40a9f6fcc82f67e89542e4f1fb05` |
-| 发行记录 | `ui` 仓库中的 `contracts/releases/ui-da57c86bfa12.lock.json`，由提交 `cd0a3bce4da73a3abcaa319add5a94bb8c5c3e11` 添加 |
+| 发行记录 | `ui` 仓库中的 `contracts/releases/ui-22467e65a6a9.lock.json`，由提交 `8bceaf3ebea5a82395242fffb14067a875cfcc43` 添加 |
 | 针对此版本构建的 `pro` 产品包 | 源码为 `simai/ui-pro`，提交为 `cfaab360bb397013e3eadec139b60b9d9b9f14e4`（见[产品组件包](/zh-hans/guide/introduction/structure/#产品组件包)） |
 
-**发行版本标识不能作为 Git 标签。** 发行记录的 `tag` 为 `null`，因此 `simai/ui@ui-da57c86bfa12` 这样的地址不存在。自托管时使用完整提交哈希，CDN 使用对应的 npm 包版本（见 [npm 包](#npm-包)）。
+**发行版本标识不能作为 Git 标签。** 发行记录的 `tag` 为 `null`，因此 `simai/ui@ui-22467e65a6a9` 这样的地址不存在。自托管时使用完整提交哈希，CDN 使用对应的 npm 包版本（见 [npm 包](#npm-包)）。
 
 每个版本在 `ui/contracts/releases/` 中都有**发行记录** `ui-<revision>.lock.json`，其模式为 `contracts/schema/framework-release-lock.v2.schema.json`。记录包含发行版本、最后写入分发包各部分（`distr` 和 `distr/smart`）的提交、构建使用的源码和构建器修订版本，以及归档校验和。可据此验证服务器文件确实来自已通过检查的发行版本。
 
@@ -63,9 +63,9 @@ git log --diff-filter=A --format='%cs %s' -- 'contracts/releases/ui-*.lock.json'
 **获取发行文件。** 按完整发行版提交从 `simai/ui` 获取 `distr/` 目录，并与发行记录比对：
 
 ```bash
-git archive --format=tar da57c86bfa12fe4449c50b5a412028220d5beb3b distr | shasum -a 256
+git archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
 # 应与以下字段相等： runtime_sources.core.archive_sha256
-git rev-parse da57c86bfa12fe4449c50b5a412028220d5beb3b:distr
+git rev-parse 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr
 # 应与以下字段相等： runtime_sources.core.runtime_tree
 ```
 
@@ -77,18 +77,18 @@ git rev-parse da57c86bfa12fe4449c50b5a412028220d5beb3b:distr
 
 每个发行版都以 npm 包 [`@simai-studio/ui`](https://www.npmjs.com/package/@simai-studio/ui) 发布。通过 CDN 接入时，jsDelivr 和 unpkg 可按包含版本号的地址提供包中的任意文件。
 
-| CDN | 发行版本 `ui-da57c86bfa12` 的 `distr/` 地址 |
+| CDN | 发行版本 `ui-22467e65a6a9` 的 `distr/` 地址 |
 |:---|:---|
-| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/` |
-| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261128.1600/distr/` |
+| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/` |
+| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` |
 
 将目录地址设为 `window.sfPath`。核心样式和脚本分别位于该目录下的 `core/css/core.css` 和 `core/js/core.js`（见[加载顺序](/zh-hans/guide/connection/project-setup/#加载顺序)）。
 
 **包版本。** 使用发行版提交的 UTC 时间按 `5.<年><月><日>.<小时><分钟>` 生成。最后一段去掉前导零：09:05 UTC 对应 `905`，15:59 对应 `1559`。提交唯一确定发行版本，npm 版本供寻址使用。包的 `package.json` 中的 `simai` 字段记录对应关系：
 
 ```bash
-npm view @simai-studio/ui@5.20261128.1600 simai
-# { release: 'ui-da57c86bfa12', commit: 'da57c86bfa12fe4449c50b5a412028220d5beb3b' }
+npm view @simai-studio/ui@5.20261203.445 simai
+# { release: 'ui-22467e65a6a9', commit: '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04' }
 ```
 
 **包内容。** npm 包包含发行版的 `distr/`。与 `ui` 仓库相比有两点区别：核心（`distr/core/`）保留可读和压缩两种形式，实用类、组件和 Smart 组件模块仅保留压缩形式（`<name>.min.css`、`<name>.min.js`）；同时省略所有 `.gz` 副本。Loader 默认使用压缩模块，调试模式找不到可读版时也会使用压缩版，因此两种模式下的页面行为一致。调试所需的可读模块见 `ui` 仓库的完整分发包（见[压缩文件](/zh-hans/guide/connection/loader/#压缩文件)）。`distr/` 旁的 `package-manifest.json` 列出发行版本、提交、npm 版本及每个文件的 SHA-256，哈希使用 `integrity` 属性支持的 `sha256-…` 格式。

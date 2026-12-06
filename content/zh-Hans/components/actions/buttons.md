@@ -6,7 +6,7 @@ profile: reference
 
 # 按钮
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.23.0]{variant=outline scheme=on-surface size=1/2}
 
 启动按钮在当前页面执行操作：保存更改、提交表单或确认选择。要跳转到其他页面，请使用链接，对于无确认的纯操作，请使用[带有图标按钮](/zh-hans/components/actions/icon-buttons/)。
 

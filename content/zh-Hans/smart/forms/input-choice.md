@@ -5,7 +5,7 @@ description: "在带名称、说明、图标和徽标的卡片中选择一项或
 
 # 选项卡片
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
 
 此表单字段允许用户从卡片中选择一项或多项。
 每张卡片都有名称和说明，也可以显示价格和期限、
@@ -158,7 +158,7 @@ field.addEventListener('change', (event) => {
 | `multiple` | 布尔值 | 否 | — | 允许选择多个选项，卡片用作复选框。省略该属性时只能选一项，卡片用作单选按钮。 |
 | `appearance` | 字符串 | `cards` | `cards`, `list` | `cards` 以 `tile`、`list` 或 `picture` 布局显示卡片（C28）。`list`（C165 (1)）显示完整的复选框或单选按钮组。标签作为标题（文字档位 `1`，中等字重）并带有自己的“*”和“?”，其下显示提示。每个选项使用与 sf-checkbox 或 sf-radio 相同的 CSS 类控件行：尺寸 `1` 时高 40，带说明时高 60；仅控件和文字可点击。错误消息及图标位于最后一行下方。此模式不显示选项图标、徽标、价格、时限和图片。两种外观使用相同的值、表单行为、键盘操作和事件。 |
 | `layout` | 字符串 | `tile` | `tile`, `list`, `picture` | 卡片布局（决策 C28）。tile 将卡片排列成网格，选择控件位于名称行末，名称、说明和价格左对齐，价格位于底部分隔线下方（如资费方案、模块）。list 将各行置于一个边框内，以分隔线划分，行首是选择控件，名称行末分列显示价格和时限（如配送、支付）；columns 无效。picture 在卡片上方铺满图片，下方显示标签，选择控件位于标签名称行末。字段窄于 30rem 时（手机），卡片变为图片在前的横向行。 |
-| `flow` | 字符串 | `auto` | `auto`, `row`, `column` | `list` 外观的行布局（C165 (3)），只在该外观生效。卡片使用 `layout`。`auto` 将不超过三个短选项（名称不超过 20 个字符且无说明）排在一行，否则排为一列。`row` 并排显示，间距为 `--sf-space-1`，空间不足时换行，字段窄于 24rem 时改为单列（容器断点 g2，可覆盖手机而保留半宽表单列的横排）。`column` 始终纵向排列。 |
+| `flow` | 字符串 | `auto` | `auto`, `row`, `column` | 控制 `list` 外观中选项的排列方式。卡片仍使用 `layout`。`auto` 在选项不超过三项、名称均不超过 20 个字符且无说明时横向排列，否则纵向排列。`row` 以 `--sf-space-1` 为间距并排显示，在空间不足时才换行，手机上也一样。`column` 始终纵向排列。 |
 | `columns` | 字符串 | `auto` | `auto`, `1`, `2`, `3`, `4` | tile 和 picture 使用网格。auto 以不窄于 --sf-choice-min-inline-size（15rem）的卡片填满可用宽度，数值指定最大列数。宽度不足时自动减少列数，手机上纵向排列。list 始终为单列。 |
 | `label` | 字符串 | 空 | — | 卡片上方的字段标签，也是选项组的名称。未设置时使用元素的 `aria-label`。 |
 | `hint` | 字符串 | 空 | — | 卡片下方的文字，用于描述选项组。 |
@@ -200,13 +200,13 @@ field.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| 标签 | `<sf-input-choice>`，契约 `smart.input-choice` 版本 `1.12.1` |
-| 发行版本 | Framework 发行版 `ui-da57c86bfa12` |
+| 标签 | `<sf-input-choice>`，契约 `smart.input-choice` 版本 `1.12.3` |
+| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 未提供占位内容。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作选项组，须提供标签或 `aria-label`。单选时，`Tab` 聚焦选中卡片（或第一张），方向键移动并选择相邻卡片，可从末尾循环到开头。多选时，`Tab` 依次聚焦各卡片，空格键切换选中状态。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/input-choice` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-input-choice` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
 
 ## 另请参阅
 

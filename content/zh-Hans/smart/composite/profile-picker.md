@@ -5,7 +5,7 @@ description: "在同一面板选择、新建、重命名、删除或重置配置
 
 # 配置方案选择器
 
-:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.3]{variant=outline scheme=on-surface size=1/2}
 
 配置方案选择器可统一管理菜单方案、记录视图等设置。收起时是一个类似输入框的按钮，显示“方案：常规”；展开后可在面板中完成所有操作。管理菜单和 Larena 的属性视图都使用这个组件。
 
@@ -139,13 +139,13 @@ HTML 属性对应同名的驼峰式 JavaScript 属性，例如 `icon-start` 对�
 
 | | |
 |:---|:---|
-| 标签 | `<sf-profile-picker>`，契约 `smart.profile-picker`，版本 `1.9.1` |
-| 分发 | Framework 版本 `ui-da57c86bfa12` |
+| 标签 | `<sf-profile-picker>`，契约 `smart.profile-picker`，版本 `1.9.3` |
+| 分发 | Framework 版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能变更。已在 Studio 中运行，尚未经产品验证。 |
 | 代码加载前 | 代码加载期间，服务器通过 `data-sf-skeleton="block"` 显示区块占位。见[代码加载前的占位](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 以菜单形式朗读。建议提供标签或 `aria-label`。支持 `↑`、`↓`、`Home`、`End`、`Enter`、空格、`F2`、`Delete` 和 `Esc`。 |
-| 源码 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/profile-picker` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-profile-picker` |
+| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/profile-picker` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-profile-picker` |
 
 ## 相关内容
 

@@ -159,12 +159,12 @@ crumbs.onItemClick((item) => {
 | | |
 | :--- | :--- |
 | 标签 | `<sf-breadcrumbs>`，契约 `smart.breadcrumbs`，版本 `1.2.11` |
-| 发行版本 | Framework 发行版本 `ui-da57c86bfa12` |
+| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 加载脚本期间，组件位置先显示行状占位元素（服务端输出 `data-sf-skeleton="line"`）。参见[脚本加载前的占位布局](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为导航区域。需要提供标签或 `aria-label`。用 `Tab` 导航，用 `Enter` 激活链接，用 `Enter` 或 `空格` 激活“…”按钮。 |
-| 源码 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/breadcrumbs` |
-| CSS 类规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-breadcrumbs` |
+| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/breadcrumbs` |
+| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-breadcrumbs` |
 
 ## 另请参阅
 

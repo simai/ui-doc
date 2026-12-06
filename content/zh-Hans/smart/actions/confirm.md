@@ -5,7 +5,7 @@ description: "在原处提出确认问题，说明操作后果并提供两种回
 
 # 确认操作
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.5.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
 
 确认组件在用户操作的位置直接提问，例如在文件行内确认删除、移除成员或恢复分区视图。它说明操作后果，提供两个回复按钮，并显示等待状态和结果。点击只会报告用户的答复，实际操作由页面执行。
 
@@ -164,7 +164,7 @@ confirm.addEventListener('sf-confirm-answer', (event) => {
 | 属性 | 类型 | 默认值 | 值 | 说明 |
 |:---|:---|:---|:---|:---|
 | `question` | 字符串 | 空 | — | 用一句话说明将要执行的操作，例如“删除文件‘报表.pdf’？”。如果省略，读屏软件将其称为“确认”。 |
-| `state` | 字符串 | `open` | `open`, `pending`, `accepted`, `declined`, `expired` | `open` 显示回复按钮。`pending` 表示正在发送答复，点击按钮后进入此状态。`accepted`、`declined` 和 `expired` 只显示结果。用户在卡片上拒绝时，卡片收起（`hidden`），带焦点环的焦点返回发起提问的元素。如果该元素不可用，焦点移到附近可聚焦的位置或页面中的下一个元素。应用直接设置 `declined` 时，卡片保持可见。 |
+| `state` | 字符串 | `open` | `open`, `pending`, `waiting`, `accepted`, `declined`, `expired` | `open` 显示可选回复。触发回复按钮后进入 `pending`，表示正在发送。`waiting` 表示回复已发送，正在等待其他人确认。此时隐藏回复按钮，在时钟图标下显示 `waiting-text`。应用设置 `waiting`，随后由应用将其转为 `accepted`、`declined` 或 `expired`。这三种状态只显示结果。在此处拒绝时，组件会隐藏（`hidden`），焦点及可见的焦点环返回触发问题的控件。如果无法返回，则跳到附近可聚焦的元素或页面中的下一个元素。如果应用直接设置 `declined`，而用户未在组件中作答，则组件仍然可见。 |
 | `expires-at` | 字符串 | 空 | — | ISO 8601 格式的答复期限，例如 `2026-12-01T18:00`。到期后问题视为已过期，并发送一次 `sf-confirm-expired` 事件。 |
 | `confirm-id` | 字符串 | 空 | — | 应用中的问题标识，例如行或记录的标识，每个事件都会返回。 |
 | `disabled` | 是/否 | 否 | — | 确认按钮可见但不可点击（例如另一项答复正在提交）。拒绝按钮、Escape 和关闭窗口仍可用，用户始终可以退出。 |
@@ -175,6 +175,7 @@ confirm.addEventListener('sf-confirm-answer', (event) => {
 | `size` | 字符串 | `1` | `1/3`, `1/2`, `1`, `2`, `3` | 两个回复按钮使用的控件尺寸档位。页面未指定其他值时使用 1，与常规输入框和按钮一致。紧凑区域（data-sf-density="compact"）内的按钮会自动缩小一档。 |
 | `accept-text` | 字符串 | — | — | 接受按钮的标签；为空时使用页面语言中的“确认”。 |
 | `decline-text` | 字符串 | — | — | 拒绝按钮的标签；空值时——页面语言中的“取消”。 |
+| `waiting-text` | 字符串 | — | — | `waiting` 状态下，问题等待其他人确认时显示的状态文字。为空时按页面语言显示“等待确认”。 |
 
 #### 所有组件共用的属性
 
@@ -229,13 +230,13 @@ confirm.addEventListener('sf-confirm-answer', (event) => {
 
 | | |
 |:---|:---|
-| 标签 | `<sf-confirm>`，契约 `smart.confirm`，版本 `1.5.7` |
-| 发行版本 | Framework 发行版 `ui-da57c86bfa12` |
+| 标签 | `<sf-confirm>`，契约 `smart.confirm`，版本 `1.6.0` |
+| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 实验性。需要通过端口连接宿主应用，后续发行版可能会发生变化。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读屏软件将其识别为组，名称由组件提供。支持 `Tab`、`Enter`、空格和 `Esc`。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/confirm` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-confirm` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
 
 ## 另请参阅
 

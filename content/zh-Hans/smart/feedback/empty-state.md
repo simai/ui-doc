@@ -5,7 +5,7 @@ description: "当列表、面板或整页没有内容时，说明原因：暂无
 
 # 空状态
 
-:badge[sf-empty-state]{variant=outline scheme=on-surface size=1/2} :badge[1.6.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-empty-state]{variant=outline scheme=on-surface size=1/2} :badge[1.6.10]{variant=outline scheme=on-surface size=1/2}
 
 空状态说明列表、面板或页面没有内容的原因。每种原因都有对应的图标、标题和说明，必要时还会提供操作。
 
@@ -137,13 +137,13 @@ description: "当列表、面板或整页没有内容时，说明原因：暂无
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-empty-state>`，契约 `smart.empty-state`，版本 `1.6.9` |
-| 发行版本 | Framework 版本 `ui-da57c86bfa12` |
+| 标签 | `<sf-empty-state>`，契约 `smart.empty-state`，版本 `1.6.10` |
+| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已用于 Studio，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载时，服务器通过 `data-sf-skeleton="block"` 为组件预留块状骨架。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为状态区域，名称由组件提供。键盘支持 `Tab`、`Enter` 和空格。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/empty-state` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-empty-state` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/empty-state` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-empty-state` |
 
 ## 另请参阅
 

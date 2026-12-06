@@ -5,9 +5,9 @@ description: "通过导航端口提供应用数据，在管理后台显示分区
 
 # 管理菜单
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-admin-menu>` 根据应用响应显示后台导航，包括分区图标栏、当前分区的侧栏、搜索、收藏夹、通知铃铛和个人菜单。应用通过导航端口 `simai.admin-navigation-port` 决定显示哪些内容、允许哪些操作。菜单负责发出请求并呈现结果。页面标题、记录数和页面操作由[页面标题栏](/zh-hans/smart/composite/page-header/)显示。
+管理菜单通过分区导航栏和当前分区栏组织管理界面的导航，并提供搜索、收藏、通知和个人资料入口。应用决定显示哪些内容、允许哪些操作，菜单负责请求并展示结果。可在管理界面或其他带侧边菜单的应用中使用。[页面页眉](/zh-hans/smart/composite/page-header/)显示页面标题、记录数和页面操作。
 
 **该组件由 `admin` 包提供。** 源码位于 `simai/ui-admin` 仓库，随 [`admin` 组件包](/zh-hans/sets/admin/)独立于 SIMAI Framework 发布，采用 [Pro 许可](/zh-hans/sets/licence/)。完整的组件包文档，以及后台页面框架与通知说明，见 [admin.simai.io（俄文）](https://admin.simai.io/ru/components/admin-menu/)。
 
@@ -102,7 +102,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 ## API 参考
 
-本节根据 `admin-dfdf718c8ae4` 版本的 `admin` 包组件清单整理，对应的框架版本为 `ui-da57c86bfa12`。参考内容随版本更新。如需修正说明，请修改清单。
+本节根据 `admin-5e9efe2d552a` 版本的 `admin` 包组件清单整理，对应的框架版本为 `ui-22467e65a6a9`。参考内容随版本更新。如需修正说明，请修改清单。
 
 每个属性都对应一个同名的驼峰式元素属性，例如 `search-placeholder` 对应 `searchPlaceholder`。`template` 对应的元素属性名为 `templateName`。
 
@@ -110,7 +110,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 |:---|:---|
 | 标签 | `<sf-admin-menu>` |
 | 用途 | 通过应用的导航端口显示分区图标栏、分区侧栏、搜索、收藏、通知和自定义模式。 |
-| 契约 | `smart.admin-menu`，版本 `1.17.2` |
+| 契约 | `smart.admin-menu`，版本 `1.18.0` |
 | 分发 | `admin` 组件包（`SF_BOOT_CONFIG.packages.admin`） |
 | [生命周期](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 实验阶段，API 可能随版本变化 |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | `host-required` |
@@ -124,7 +124,12 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 - `search-shortcut` — 类型为 `string`，默认为 `mod+k`。指定在页面任意位置打开搜索的快捷键；空值表示禁用。
 - `current` — 类型为 `string`，默认为空。通过键指定当前页面所属的菜单项。留空时按页面地址匹配。
 - `expected-columns` — 类型为 `integer`，默认值为 `2`，范围为 1 至 2。指定应用响应前宽屏占位菜单的列数：未打开分区时（例如在仪表板上）为 `1`，打开分区时为 `2`。列数正确可避免响应到达后改变宽度；该值并不限制最终菜单。
-- `open` — 类型为 `boolean`，默认值为 `false`。页面使用自己的按钮打开菜单时写入。窄屏下为 false 时菜单收起（`data-open`）。未写入时保持原状。
+- `open` — 类型为 `boolean`，默认值为 `false`。页面用自己的按钮打开菜单时设置此值。手机上，为 `false` 时菜单隐藏（`data-open`）。在 `sf-admin-shell` 之外省略此值时，菜单会显示自己的“菜单”按钮和抽屉。在 `sf-admin-shell` 内，由外壳顶部栏的按钮打开菜单。
+- `first-level` — 类型为 `string`，默认值为 `overlay`，可选值为 `expanded`、`overlay`、`rail`。在桌面端，`overlay` 显示图标栏。指针停留 300 毫秒或焦点移入图标栏后，一级菜单在内容上方展开。指针离开 150 毫秒后关闭。`expanded` 在正常文档流中显示名称和图标。`rail` 只显示图标，提示框会显示名称和数量。用户在个人资料中的“菜单外观”设置优先，按用户存入 `SF.Preferences` 的 `sf-admin-menu/main`，字段为 `firstLevel`。平板上启用 `adapt="auto"` 时，`expanded` 按 `overlay` 显示（R10）。手机上始终使用抽屉（R11）。使用触摸输入时，`overlay` 的行为与 `rail` 相同（R14）。最终状态反映在 `data-first-level`（`expanded`、`overlay`、`rail` 或 `drawer`）和 `data-resolved` 中。
+- `panels` — 类型为 `string`，默认值为 `two`，可选值为 `one`、`two`。`two` 并排显示一级菜单和分区栏。`one` 在同一面板中显示两级菜单。`branches` 决定根项的打开方式。隐藏分区栏的按钮会变成固定按钮，用来切换面板的展开和收起状态。此偏好按用户存入 `sf-admin-menu/main` 的 `collapsed` 字段。结果反映在 `data-panels` 中。
+- `branches` — 类型为 `string`，默认值为 `inline`，可选值为 `inline`、`flyout`、`drill`。只用于单面板布局，用来指定根项的打开方式。`inline` 在原位展开。`flyout` 在图标栏模式下于根项旁打开浮出面板（R7），在 `expanded` 和 `overlay` 模式下则在原位展开（R8）。`drill` 进入根项并提供“返回”行。在手机上，`flyout` 会转换为 `drill`（R12）。双面板布局不使用此属性。结果反映在 `data-branches` 中。
+- `side` — 类型为 `string`，默认值为 `start`，可选值为 `start`、`end`。决定菜单位于页面的哪一侧，使用逻辑方向，在从右向左书写的页面上镜像显示。叠层和浮出面板朝页面内部打开，手机抽屉从该侧滑出。设为 `side="end"` 时，`sf-admin-shell` 将菜单放在其行的末端。结果反映在 `data-side` 中。
+- `adapt` — 类型为 `string`，默认值为 `auto`，可选值为 `auto`、`none`。在 44rem 到 72rem 宽的平板上，`auto` 将 `expanded` 显示为 `overlay`，以便为内容留出空间（R10）。`none` 保留配置值，直到宽度缩小到手机范围。两种设置在手机上均使用抽屉。
 - `aria-label` — 类型为 `string`，默认值为 `Admin menu`，长度至少为 1。
 - `first-answer` — 类型为 `object`。随页面输出的 `navigation.load` 首次响应（`data-sf-settings` 中的 JSON）。菜单立即根据该对象渲染，随后再由端口响应。
 
@@ -132,7 +137,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 在[布局文档](/zh-hans/guide/layouts/building/smart-component/)（`simai.composition.document.v1`）中，`smart.admin-menu` 类型的节点支持：
 
-- 属性：`template`、`search-shortcut`、`current`、`expected-columns`、`open`、`aria-label`。
+- 属性：`template`、`search-shortcut`、`current`、`expected-columns`、`open`、`first-level`、`panels`、`branches`、`side`、`adapt`、`aria-label`。
 
 各属性的含义和类型与同名 HTML 属性一致。字符串值需写成字符串，例如 `"size": "1"`；传入数字 `1` 会得到 `schema_enum` 或 `schema_type` 诊断。布尔值使用 `true` 或 `false`。
 
@@ -155,7 +160,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 - `sf-admin-menu-navigate` — `detail`: `{ id: any, key: string, href: string|null, region?: boolean }`。应用已接受 `item.open`，当前页面对应此菜单项。应用可使用自己的路由器导航。页面尚未准备好离开时（例如有未保存的更改），调用 `preventDefault` 可保留当前菜单项、页面和焦点，并阻止打开对象菜单链接。用户稍后确认后，页面应自行导航，并通过 `current` 指定当前项。未取消事件时，该项成为当前项。
 - `sf-admin-menu-refresh` — `detail`: `{ kind: string, intent: string, payload: object, reason?: string|null, site?: any }`。已向应用请求 `navigation.load` 或 `notifications.load`。
 - `sf-admin-menu-open` — `detail`: `{ kind: string, intent: string, payload: object, id: any, href?: string|null, group?: string|null }`。已请求 `item.open`、`site.switch`、`view.profile` 或 `search.choose`。
-- `sf-admin-menu-toggle` — `detail`: `{ kind: string, intent: string, payload: object, id: any, on: boolean }`。已请求 `favourite.toggle`。
+- `sf-admin-menu-toggle` — `detail`: `{ kind: string, intent: string, payload: object, id: any, on: boolean, layer?: "overlay" | "drawer" | "flyout" | "inline", open?: boolean, source?: "user" | "method" | "adapt" }`. 以 `kind: "favourite"` 请求 `favourite.toggle`。显示层打开或关闭时，事件报告 `kind: "layer"`、层类型（`layer`）、开关状态（`open`）、触发来源（`source`），以及浮出面板或原位分支对应的根项 `id`。叠层和抽屉的 `id` 为 `null`。
 - `sf-admin-menu-save` — `detail`: `{ kind: string, intent: string, payload: object, values?: object, id?: any, revision?: number|null }`。已请求保存用户偏好或执行 `view.save`。
 - `sf-admin-menu-create` — `detail`: `{ kind: string, intent: string, payload: object }`。已请求 `view.create`。
 - `sf-admin-menu-rename` — `detail`: `{ kind: string, intent: string, payload: object, id: any, title: string }`。已请求 `view.rename`。
@@ -163,6 +168,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 - `sf-admin-menu-read` — `detail`: `{ kind: string, intent: string, payload: object, ids: array }`。已请求 `notifications.read`。`ids` 为已读通知的键（空数组表示全部），`payload` 为端口接收的 `{keys, all}`。
 - `sf-admin-menu-sign-out` — `detail`: `{ kind: string, intent: string, payload: object }`。已请求 `session.sign-out`。
 - `sf-admin-menu-column-change` — `detail`: `{ open: boolean }`。用户或页面更改了分区侧栏的显示状态，`open` 表示是否展开。设置由 `SF.Preferences` 按用户保存（`sf-admin-menu/main`、`second`）。
+- `sf-admin-menu-layout` — `detail`: `{ firstLevel: "expanded" | "overlay" | "rail" | "drawer", branches: "inline" | "flyout" | "drill" | "column", panels: "one" | "two", side: "start" | "end", collapsed: boolean, resolved: array, source: "user" | "adapt" | "method" }`. 菜单实际显示的布局发生变化。`resolved` 列出改变配置值的规则标识。若由个人资料中的“菜单外观”、Cmd/Ctrl+B 或固定按钮触发，`source` 为 `user`。宽度范围或输入方式变化时为 `adapt`。页面通过 `open` 改变抽屉状态时为 `method`。首次渲染时不触发此事件。
 - `sf-host-port-request` — `detail`: `{ component: object, context: object }`。组件连接时向页面请求应用端口。页面返回 `simai.admin-navigation-port` 后显示菜单；如果没有响应，则继续显示占位内容，直到端口连接。旧流程中，页面通过 `connectPort({port})` 提供端口；该事件发送至 2026 年 12 月 1 日。
 
 ### 无障碍信息
@@ -180,8 +186,8 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 ### 源码
 
-- `simai/ui-admin@dfdf718c8ae48bb95fbfb9483422225d7bedd0b1:package/src/smart/admin-menu`
-- `simai/ui-admin@dfdf718c8ae48bb95fbfb9483422225d7bedd0b1:package/src/smart/admin-menu/rule.js#name=cl-admin-menu`
+- `simai/ui-admin@5e9efe2d552a3e0ffd692814881143fc8066a95b:package/src/smart/admin-menu`
+- `simai/ui-admin@5e9efe2d552a3e0ffd692814881143fc8066a95b:package/src/smart/admin-menu/rule.js#name=cl-admin-menu`
 
 ## 相关内容
 

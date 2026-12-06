@@ -176,12 +176,12 @@ compact.addEventListener('change', async (event) => {
 | | |
 |:---|:---|
 | 标签 | `<sf-switch>`，契约 `smart.switch`，版本 `1.10.3` |
-| 发行版本 | Framework 发行版 `ui-da57c86bfa12` |
+| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 未提供占位内容。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为开关。需要标签或 `aria-label`。按 `Tab` 聚焦，按空格键切换。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/switch` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-switch` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/switch` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-switch` |
 
 ## 另请参阅
 

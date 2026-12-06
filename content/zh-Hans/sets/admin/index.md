@@ -23,8 +23,8 @@ description: "admin 组件包在 SIMAI Framework 上提供后台导航菜单、�
 
 以下信息来自 `@simai-studio/sets` 发布目录及组件包清单。
 
-- 版本为 **1.2.3**，发布标识为 `admin-dfdf718c8ae4`，发布于 2026 年 11 月 27 日，基于 SIMAI Framework `ui-4f5678e8c0ed` 构建（核心版本 `>=1.67.0`）。
-- 组件包括 `sf-admin-menu` 1.17.2、`sf-admin-shell` 1.0.1（预览版）、`sf-admin-notifications` 1.0.0（预览版）和 `sf-admin-activity` 1.0.0（预览版）。
+- 版本：**1.3.0**，发行标识 `admin-5e9efe2d552a`，发布于 2026 年 11 月 30 日，基于 SIMAI Framework `ui-23a7f858ed53`（核心版本 `>=1.67.0`）。
+- 组件包括 `sf-admin-menu` 1.18.0、`sf-admin-shell` 1.1.0（预览版）、`sf-admin-notifications` 1.0.0（预览版）和 `sf-admin-activity` 1.0.0（预览版）。
 - npm 包为 `@simai-studio/admin`。在页面中使用 `data-sf-sets="admin"` 引入。
 - 采用 Pro 许可。小型企业和非商业用途可免费使用，其他情形需购买 SIMAI 商业许可。
 - [admin 组件包网站](https://admin.simai.io/)

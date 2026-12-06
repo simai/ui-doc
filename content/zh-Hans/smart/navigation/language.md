@@ -5,7 +5,7 @@ description: "显示当前语言代码的按钮可打开语言菜单并切换站
 
 # 语言选择器
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
 
 使用语言选择器切换网站语言。页头通常使用一个带图标和当前语言代码的按钮，点击后打开菜单；当语言达到八种时，菜单中出现搜索框。在设置页可以横排展示各语言，在表单中也可作为字段使用。适合网站页头和个人资料设置。
 
@@ -282,13 +282,13 @@ picker.addEventListener('change', (event) => {
 
 | | |
 | :--- | :--- |
-| 标签 | `<sf-language>`，契约 `smart.language`，版本 `1.8.1` |
-| 发行版本 | Framework 发行版本 `ui-da57c86bfa12` |
+| 标签 | `<sf-language>`，契约 `smart.language`，版本 `1.9.0` |
+| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 在加载代码时，智能组件位置显示为“块”模板（服务器输出 `data-sf-skeleton="block"`）。详情请参见 [代码加载前的盒装结构](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为一组切换控件，组件自动设置名称。横排模式（mode="inline"）中，Tab 移到当前语言，方向键、Home 和 End 只移动焦点，Enter 或空格键确认选择。菜单模式（auto 从两种语言起）中，Tab 移到语言按钮，Enter 或空格键打开菜单。方向键移动，输入字母快速定位，Enter 选择，Escape 关闭并将焦点移回按钮。若提供搜索，打开时聚焦搜索字段，向下键进入结果。打开时当前语言始终可见；无搜索时，焦点落在当前语言行。在手机底部抽屉中（语言数量达到 search-from），初始焦点也是当前语言行。 |
-| 源码 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/language` |
-| CSS 类规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-language` |
+| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
+| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
 
 ## 另请参阅
 

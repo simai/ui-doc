@@ -184,12 +184,12 @@ overlay.addEventListener('sf-editor-overlay-apply', (event) => {
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-editor-overlay>`，契约 `smart.editor-overlay`，版本 `1.12.12` |
-| 发行版本 | Framework 发行版 `ui-da57c86bfa12` |
+| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能变更。已在 Studio 中运行，尚未经产品验证。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读屏软件将其识别为树。建议提供标签或 `aria-label`。支持的按键有 `↑`、`↓`、`←`、`→`、`Home`、`End`、`Enter`、空格和 `Esc`。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/editor-overlay` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-editor-overlay` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-overlay` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-overlay` |
 
 ## 另请参阅
 

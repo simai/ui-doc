@@ -5,7 +5,7 @@ description: "引导用户完成一次性多步骤流程，包含步骤导航、
 
 # 向导
 
-:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
 
 向导将一次性流程拆成多个步骤，产品在用户完成各步后执行相应操作。常见用途包括首次配置服务器、安装程序、导入 CSV、安装软件包和创建网站。`sf-wizard` 提供步骤导航、步骤标题和说明、步骤正文，以及一行按钮。每个步骤是一个 `sf-wizard-step` 子元素，其中可以放置由 Framework 字段组成的表单、图片、状态或变更计划。
 
@@ -245,12 +245,12 @@ HTML 属性对应同名的驼峰式 JavaScript 属性，例如 `icon-start` 对�
 | | |
 |:---|:---|
 | 标签 | `<sf-wizard>`，契约 `smart.wizard`，版本 `1.5.5` |
-| 分发 | Framework 版本 `ui-da57c86bfa12` |
+| 分发 | Framework 版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，服务器通过 `data-sf-skeleton="block"` 显示区块占位。见[代码加载前的占位](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读屏软件将向导读作页面区域，由组件命名。Tab 依次移至“稍后继续”、可访问的步骤、字段、“上一步”“跳过”和主按钮。在字段内按 Enter 可提交当前步骤。Escape 与 × 都可离开窗口（`modal`、`drawer`），保存草稿以便稍后继续，无需确认，触发 `close`，携带 `{reason: escape}`。 |
-| 源码 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/wizard` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-wizard` |
+| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard` |
 
 ### `<sf-wizard-step>`
 
@@ -291,13 +291,13 @@ HTML 属性对应同名的驼峰式 JavaScript 属性，例如 `icon-start` 对�
 
 | | |
 |:---|:---|
-| 标签 | `<sf-wizard-step>`，契约 `smart.wizard-step`，版本 `1.0.8` |
-| 分发 | Framework 版本 `ui-da57c86bfa12` |
+| 标签 | `<sf-wizard-step>`，契约 `smart.wizard-step`，版本 `1.0.9` |
+| 分发 | Framework 版本 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，服务器通过 `data-sf-skeleton="block"` 显示区块占位。见[代码加载前的占位](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 无专属读屏角色，由组件命名。支持 `Tab` 键。 |
-| 源码 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/wizard-step` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-wizard-step` |
+| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard-step` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard-step` |
 
 ## 相关内容
 

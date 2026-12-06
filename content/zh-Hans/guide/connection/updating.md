@@ -39,7 +39,7 @@ description: "将项目从一个 Framework 发行版本升级到另一个版本�
 
 `ui-source` 仓库的 `scripts/sf-upgrade.mjs` 读取日志并扫描项目源码，包括 HTML、PHP、Blade、Twig、Vue、JavaScript、TypeScript、CSS、SCSS、Markdown 和 JSON。工具与日志均在公开仓库 [`simai/ui-source`](https://github.com/simai/ui-source) 中，不随 `ui` 分发。发行记录的 `build_inputs.source.commit` 指明所用 `ui-source` 提交（见[发行版本与发行记录](/zh-hans/guide/connection/delivery/#发行版本与发行记录)）。
 
-请从**目标发行版**对应的 `ui-source` 修订版本读取工具和日志：`git checkout <build_inputs.source.commit>`。较新的日志可能给出目标发行版尚未支持的规范名称，`--apply` 会由此写入无法识别的名称。发行版 `ui-da57c86bfa12` 对应提交 `a3c7589a8d328ec67a2e7293aa83067c07e32c4a`。
+请从**目标发行版**对应的 `ui-source` 修订版本读取工具和日志：`git checkout <build_inputs.source.commit>`。较新的日志可能给出目标发行版尚未支持的规范名称，`--apply` 会由此写入无法识别的名称。发行版 `ui-22467e65a6a9` 对应提交 `4b03a636dfc51e23d0976e230eca0d18730b031c`。
 
 工具仅需要 Node.js，无需安装其他依赖。
 
@@ -167,7 +167,7 @@ AI 协作的通用规则见[与 AI 协作](/zh-hans/guide/standards/ai/#使用-a
 
 ## 新的标签名称
 
-从 `ui-da57c86bfa12`（`@simai-studio/ui` 5.20261128.1600）开始，部分 Smart 组件改用“类别在前、限定词在后”的名称，例如 `sf-datepicker` 更名为 `sf-input-date`。在 2027-01-01 前，Loader 将旧标签定义为新标签的别名，因此旧页面仍可使用。`SF.tags.list()` 列出当前有效的别名（见 [JavaScript API](/zh-hans/guide/connection/js-api/)）。文档示例暂时仍显示旧标签，各页的参考部分提供新名称。
+从 `ui-22467e65a6a9`（`@simai-studio/ui` 5.20261203.445）开始，部分 Smart 组件改用“类别在前、限定词在后”的名称，例如 `sf-datepicker` 更名为 `sf-input-date`。在 2027-01-01 前，Loader 将旧标签定义为新标签的别名，因此旧页面仍可使用。`SF.tags.list()` 列出当前有效的别名（见 [JavaScript API](/zh-hans/guide/connection/js-api/)）。文档示例暂时仍显示旧标签，各页的参考部分提供新名称。
 
 | 旧标签 | 新标签 |
 |:---|:---|

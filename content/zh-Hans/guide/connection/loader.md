@@ -128,7 +128,7 @@ Loader 使用三种不同的缓存机制。
 
 **地址版本标记。** 指定 `cacheVersion` 或 `pluginListVersion` 时，各文件地址会带上 `sf_v=<版本>`。更改标记会产生新地址，浏览器和 CDN 将获取新文件。Loader 也会清除已保存的模块列表。
 
-**选择标记值。** 标记可取任意非空字符串，Loader 按原值比较。对自托管分发包，两项均设为发行版本标识（如 `ui-da57c86bfa12`），使标记与发行版本同步变化（见[全局设置](/zh-hans/guide/connection/project-setup/#全局设置)）。
+**选择标记值。** 标记可取任意非空字符串，Loader 按原值比较。对自托管分发包，两项均设为发行版本标识（如 `ui-22467e65a6a9`），使标记与发行版本同步变化（见[全局设置](/zh-hans/guide/connection/project-setup/#全局设置)）。
 
 **缺失文件列表。** 找不到模块的 JavaScript 时，Loader 会记录结果，不再重复请求。失败的 CSS 则不会被缓存：未完成的引入会被移除，刷新后可以重试。
 

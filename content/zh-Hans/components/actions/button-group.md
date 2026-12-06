@@ -6,7 +6,7 @@ profile: reference
 
 # 按钮组
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
 
 按钮组将相近的操作放在同一个紧凑控件中。相邻按钮的边框合并，外侧保留圆角。适合对同一对象执行的一组相关操作。若要从多个值中选一项，请使用[分段选择器智能组件](/zh-hans/smart/actions/segmented/)，可采用按钮样式或带选中指示块的内凹轨道。
 
@@ -113,7 +113,7 @@ whenLoader(() => SF.Loader.ready('ButtonGroup', () => {
 | :--- | :--- | :--- |
 | `--sf-button-group-background-color` | 默认状态下分段轨道的填充色。 | `var(--sf-surface-container)`；取决于外观。 |
 | `--sf-button-group-padding` | 分段轨道四周的内边距，同时决定分段间距，使选中指示块的圆角与轨道保持同心。 | `var(--sf-a4)`；取决于外观和尺寸。 |
-| `--sf-button-group-radius` | 分段及其选中指示块的圆角。指示块与按钮大小相同；轨道的圆角在此基础上加上内边距，以保持同心。显式设置的 `radius` 属性优先。 | `var(--sf-button-radius, var(--sf-radius--ui))`；取决于外观和尺寸。 |
+| `--sf-button-group-radius` | 轨道的圆角半径。默认使用与相邻按钮相同的系统圆角。分段和选中指示块的圆角半径等于轨道的圆角半径减去内边距，最小为 `a2`，这样可以保持各层圆角同心。显式设置的 `radius` 属性优先。 | `var(--sf-button-radius, var(--sf-radius--ui))`；取决于外观和尺寸。 |
 | `--sf-button-group-color` | 未选分段在默认状态下的文字和图标颜色；悬停、按下和禁用状态仍使用各自的颜色。 | `var(--sf-on-surface-container-variant)`；取决于外观。 |
 | `--sf-button-group-plate-background-color` | 选中分段下方指示块的填充色；禁用状态保留自己的填充色。 | `var(--sf-place--plate, light-dark(var(--sf-surface-raised), var(--sf-surface-container-active)))`；取决于外观和配色方案。 |
 | `--sf-button-group-plate-color` | 选中分段指示块上文字、图标和数字的颜色。 | `var(--sf-place--on-plate, var(--sf-on-surface))`；取决于外观和配色方案。 |
@@ -132,12 +132,13 @@ whenLoader(() => SF.Loader.ready('ButtonGroup', () => {
 | 变量 | 默认值 | 设置项 |
 | :--- | :--- | :--- |
 | `--sf-button-group--count-gap` | 未指定，由修饰类设置，例如 `.sf-button-group.sf-button-group--segmented`：`var(--sf-ui-1--text-space-x)` | `margin-inline-start` |
-| `--sf-button-group--padding` | 未指定，由修饰类设置，例如 `.sf-button-group.sf-button-group--segmented`：`var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))` | `--sf-button-group--radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
+| `--sf-button-group--padding` | 未指定，由修饰类设置，例如 `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-padding, calc(var(--sf-ui-1--space-y-tightness-default) - var(--sf-ui-1--space-y-tightness-low)))` | `--sf-button-group--plate-inner-radius`, `gap`, `padding`, `--sf-button-group--segment-padding-block`, `--sf-button-group--segment-padding-inline-start`, `--sf-button-group--segment-padding-inline-end` |
 | `--sf-button-group--plate-fill` | 未指定，由修饰类设置，例如 `.sf-button-group--segmented.sf-button-group--primary`：`var(--sf-button-group-plate-background-color, var(--sf-primary))` | `--sf-button--background-color`, `background-color` |
-| `--sf-button-group--plate-radius` | 未指定，由修饰类设置，例如 `.sf-button-group.sf-button-group--segmented`：`var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))` | `--sf-button-group--radius`, `border-radius` |
+| `--sf-button-group--plate-inner-radius` | 未指定，由修饰类设置，例如 `.sf-button-group.sf-button-group--segmented`: `max(var(--sf-a2), calc(var(--sf-button-group--plate-radius) - var(--sf-button-group--padding)))` | `border-radius` |
+| `--sf-button-group--plate-radius` | 未指定，由修饰类设置，例如 `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group-radius, var(--sf-button-radius, var(--sf-radius--ui)))` | `--sf-button-group--radius`, `--sf-button-group--plate-inner-radius` |
 | `--sf-button-group--plate-shadow` | 未指定，由修饰类设置，例如 `.sf-button-group--segmented.sf-button-group--primary`：`none` | `--sf-button--box-shadow`, `box-shadow` |
 | `--sf-button-group--plate-variant` | 未指定，由修饰类设置，例如 `.sf-button-group--segmented.sf-button-group--plate-raised`：`var(--sf-on-surface-raised-variant)` | `--sf-on-surface-variant` |
-| `--sf-button-group--radius` | 未指定，由修饰类设置，例如 `.sf-button-group.sf-button-group--segmented`：`calc(var(--sf-button-group--plate-radius) + var(--sf-button-group--padding))` | `border-radius` |
+| `--sf-button-group--radius` | 未指定，由修饰类设置，例如 `.sf-button-group.sf-button-group--segmented`: `var(--sf-button-group--plate-radius)` | `border-radius` |
 | `--sf-button-group--segment-padding-block` | 未指定，由修饰类设置，例如 `.sf-button-group--segmented > .sf-button-group-segment`：`max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-top) - var(--sf-button-group--padding)))` | `padding-top`, `padding-bottom`, `padding-block`, `padding-left`, `padding-right`, `padding-inline` |
 | `--sf-button-group--segment-padding-inline-end` | 未指定，由修饰类设置，例如 `.sf-button-group--segmented > .sf-button-group-segment`：`max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-end) - var(--sf-button-group--padding)))` | `padding-inline-end` |
 | `--sf-button-group--segment-padding-inline-start` | 未指定，由修饰类设置，例如 `.sf-button-group--segmented > .sf-button-group-segment`：`max(calc(var(--sf-px) * 0), calc(var(--sf-button--padding-inline-start) - var(--sf-button-group--padding)))` | `padding-inline-start` |

@@ -6,7 +6,7 @@ profile: reference
 
 # 国家和地区代码
 
-:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
 
 国家代码字段接收带国际区号电话号码：旗帜显示国家，列表允许切换国家，掩码根据国家规则格式化号码。对于预先已知的单一国家电话，只需使用[文本字段](/zh-hans/components/forms/inputs/)并配以掩码。
 

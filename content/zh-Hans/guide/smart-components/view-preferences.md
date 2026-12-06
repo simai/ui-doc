@@ -20,7 +20,7 @@ description: "了解组件如何在浏览器和服务器端的用户账户中保
 
 ## 值的字段
 
-本节根据 `ui-da57c86bfa12` 和各软件包发行版的清单生成，随发行版同步更新。字段由 `persistence.view_preference` 声明。
+本节根据 `ui-22467e65a6a9` 和各软件包发行版的清单生成，随发行版同步更新。字段由 `persistence.view_preference` 声明。
 
 ### `<sf-resizer>`
 

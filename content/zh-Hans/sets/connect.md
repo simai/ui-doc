@@ -11,16 +11,16 @@ SIMAI Framework `5.20261103.2154`（`core.runtime` 1.25.0）及更高版本的 L
 
 ## 用一个属性引入组件包
 
-下面的示例为 SIMAI Framework `5.20261128.1600` 引入特效包，并在页面上显示一个特效：
+下面的示例为 SIMAI Framework `5.20261203.445` 引入特效包，并在页面上显示一个特效：
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/css/core.min.css">
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261128.1600/distr/core/js/core.min.js" data-sf-sets="effects"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js" data-sf-sets="effects"></script>
 
 <sf-effect effect="aurora-curtain" speed="200"></sf-effect>
 ```
 
-请将示例中的 `5.20261128.1600` 换成项目锁定的 `@simai-studio/ui` 版本，最低为 `5.20261103.2154`，详见[版本管理](/zh-hans/guide/connection/versions/)。未指定组件包版本时，Loader 从统一发布目录中选择与当前 SIMAI Framework 兼容的最新版本。在本例中，Loader 会找到 `effects` 1.0.0，并从 jsDelivr 加载它。
+请将示例中的 `5.20261203.445` 换成项目锁定的 `@simai-studio/ui` 版本，最低为 `5.20261103.2154`，详见[版本管理](/zh-hans/guide/connection/versions/)。未指定组件包版本时，Loader 从统一发布目录中选择与当前 SIMAI Framework 兼容的最新版本。在本例中，Loader 会找到 `effects` 1.0.0，并从 jsDelivr 加载它。
 
 ## 固定组件包版本
 

@@ -7,7 +7,7 @@ description: "显示带格式、来源和反馈的助手回复、用户附带文
 
 :badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
 
-`<sf-chat-message>` 显示单条消息。助手回复可以带有格式、来源、核验标记和反馈按钮，用户的问题可以带有附件。`person` 模板用于显示用户之间的消息。每次用户操作都会触发事件，由宿主应用决定如何处理并与服务器通信。
+聊天消息组件可以显示助手的回复，包括排版、来源、核验标记和评价，也可以显示用户的问题和附件。`person` 模板用于显示人与人之间的聊天消息。组件将用户操作告知应用，由应用决定如何处理并负责发送。自行组装消息流时可以使用这个组件。
 
 **此组件属于 `chat` 组件集。** [SIMAI Chat](/zh-hans/sets/chat/)（`simai/ui-chat`，npm 包 `@simai-studio/chat`）按 [Pro 许可证](/zh-hans/sets/licence/)单独发行，发行周期独立于 SIMAI Framework。本页的示例和 API 参考均基于本站加载的组件集版本。徽标标明该版本中此组件的版本号。各组件的版本见[组件集发行信息](/zh-hans/sets/chat/#组件集发行信息)。
 
@@ -114,7 +114,7 @@ log.renderMessage = (message, {view}) => {
 
 ## API 参考
 
-本节根据 `chat` 包在 `chat-781e310b0302` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-da57c86bfa12`。本节随发行版更新。如需更正说明，请修改清单。
+本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-22467e65a6a9`。本节随发行版更新。如需更正说明，请修改清单。
 
 每个 HTML 属性都对应元素上的一个 camelCase 属性。例如，`search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 
@@ -180,8 +180,8 @@ log.renderMessage = (message, {view}) => {
 
 ### 源码
 
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message`
-- `simai/ui-chat@781e310b0302b8ed7d459b5afc17e95be9c29276:package/src/smart/chat-message/rule.js#name=cl-chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message`
+- `simai/ui-chat@1b76c55e12c8a2d6804f580896e53319c7b86b0b:package/src/smart/chat-message/rule.js#name=cl-chat-message`
 
 ## 另请参阅
 

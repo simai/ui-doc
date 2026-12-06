@@ -5,7 +5,7 @@ description: "在列表中选中项目后显示操作栏，包含选中数量、
 
 # 批量操作
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
 
 当列表有选中项时，批量操作栏显示“已选择 N 项”、最多三个操作按钮以及“清除选择”叉号。其余操作收进“⋯”菜单。同一个操作栏可用于表格、卡片、图库、树和普通列表。列表管理选中项并执行操作，操作栏负责显示选择状态、在危险操作前请求确认，并报告结果。
 
@@ -143,9 +143,9 @@ bar.addEventListener('sf-bulk-actions-action', async (event) => {
 | `count` | 整数 | `0` | 从 0 开始 | 已选择的记录数。0 会隐藏操作栏，但保留实时区域并播报“已清除选择”。由应用维护选中状态，并在每次变化时更新此值。 |
 | `page-count` | 整数 | `0` | 从 0 开始 | 当前屏幕中的记录数（当前页的行数）。当 `count` 等于此值且 `total` 更大时，显示“选择全部 N 项”。0 表示数量未知，此时不显示该选项。 |
 | `total` | 数值 | — | 从 0 开始 | 符合筛选条件的记录总数。省略或设为 0 表示数量未知（例如使用游标分页的列表），不会提供“选择全部 N 项”。 |
-| `all-selected` | 是/否 | 否 | — | 表示已选中符合筛选条件的全部记录。计数显示“已选择全部 240 项”，切换操作变为“仅限本页（12）”，事件的 `scope` 为 `all`。点击“选择全部 N 项”时设置此属性；切换为“仅限本页”、清除选择或 `count` 不再等于 `page-count` 时移除。 |
+| `all-selected` | 是/否 | 否 | — | 已选中符合筛选条件的全部记录。计数显示“已选择全部 240 项”，选项变为“仅限本页（12 项）”，操作的 `scope` 为 `all`。在 `row` 布局中，“清除选择”会取消选中所有记录。选择“选中全部 N 项”时启用此状态，选择“仅限本页”、清除选择或 `count` 不再等于 `page-count` 时解除此状态。 |
 | `count-text` | 字符串 | 空 | — | 自定义计数文本，替换“已选择 N 项”。树形列表可显示“已选择 3 项（含子项共 48 项）”。为空时使用默认文案。 |
-| `place` | 字符串 | `dock` | `dock`, `top`, `float`, `inline` | 操作栏的位置。`dock` 占满列表底部宽度，滚动时吸附在底部；`top` 在主容器中取代工具栏；`float` 浮在窗口底部中央；`inline` 是普通文档流中的一行。由应用将 `dock` 和 `inline` 放在列表之后，将 `top` 放在列表之前。 |
+| `place` | 字符串 | `dock` | `dock`, `top`, `float`, `inline`, `row` | `dock` 横跨列表底部，滚动时固定在底部。`top` 取代主容器中的工具栏。`float` 浮在窗口底部中央。`inline` 是普通文档流中的一行。`row` 在视图行下方另起一行，高度与视图行相同，并使用独立背景。关闭按钮排在最前面，操作紧跟计数，选择选项始终可见。滚动时该行固定在应用页头下方，操作结果通过通知显示。使用 `dock` 或 `inline` 时将元素放在列表之后，使用 `top` 时放在列表之前，使用 `row` 时放在列表页头的视图行下方或紧挨列表之前。 |
 | `size` | 字符串 | `1` | `1/2`, `1`, `2` | 按钮和计数的尺寸档位。高度等于该档控件高度加上、下各 `space-1/4`：`1/2` 档为 42 px，`1` 档为 50 px。省略时继承最近的已设置尺寸的祖先（通常是列表），否则使用 `1`。 |
 | `label` | 字符串 | — | — | 区域名称。空值表示“对选定项的操作”。 |
 | `actions` | 列表 | `[]` | — | 对选中记录执行的操作。视宽度最多显示三个带边框和标签的按钮（手机上显示一个图标按钮），其余放入“⋯”（页面公共菜单，`SF.menu.open`）。危险操作始终排在菜单末尾。 |
@@ -184,13 +184,13 @@ bar.addEventListener('sf-bulk-actions-action', async (event) => {
 
 | | |
 |:---|:---|
-| 标签 | `<sf-bulk-actions>`，契约 `smart.bulk-actions`，版本 `1.3.2` |
-| 发行版本 | Framework 发行版 `ui-da57c86bfa12` |
+| 标签 | `<sf-bulk-actions>`，契约 `smart.bulk-actions`，版本 `1.4.1` |
+| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读屏软件将其识别为页面区域，需要标签或 `aria-label`。按 Tab 可依次聚焦全选选项、每个操作、“⋯”和叉号；按 Enter 或空格触发按钮。焦点在列表或操作栏中、且不在菜单、对话框或输入字段内时，按 Escape 会清除选择。 |
-| 源文件 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/smart/bulk-actions` |
-| 类名规则 | `simai/ui@da57c86bfa12fe4449c50b5a412028220d5beb3b:distr/rule/rule.json#name=cl-bulk-actions` |
+| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
+| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## 另请参阅
 
