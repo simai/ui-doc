@@ -147,7 +147,7 @@ document.addEventListener('sf-alert-action', (event) => {
 |:---|:---|
 | Блок | `sf-alert` |
 | Части | `sf-alert-buttons`, `sf-alert-content`, `sf-alert-supporting-text`, `sf-alert-text`, `sf-alert-wrap` |
-| Модификаторы | `sf-alert--actions-under`, `sf-alert--default`, `sf-alert--flat`, `sf-alert--info`, `sf-alert--outlined`, `sf-alert--success`, `sf-alert--warning` |
+| Модификаторы | `sf-alert--actions-under`, `sf-alert--default`, `sf-alert--error`, `sf-alert--flat`, `sf-alert--info`, `sf-alert--neutral`, `sf-alert--outlined`, `sf-alert--success`, `sf-alert--warning` |
 
 Классы и переменные собраны из CSS выпуска и обновляются вместе с ним.
 

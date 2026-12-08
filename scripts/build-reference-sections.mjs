@@ -536,9 +536,12 @@ const utilityVariables = (families) => {
 // block sf-clipboard and sf-clipboard-surface (C48, C217). A page names only
 // what to write today (D03), so they leave every row, and so does a class
 // that appears only in selectors beside a former one (sf-clipboard--inline
-// only undoes the old .btn-clipboard placement).
+// only undoes the old .btn-clipboard placement). The class a former name
+// moved to is not such a neighbour: the sheet writes the pair together
+// (`:is(.sf-badge--error, .sf-badge--danger)`), and the successor is the
+// name to write today, so it stays in its row.
 const formerClasses = (() => {
-  const out = new Set();
+  const out = new Map();
   const moves = new Map();
   journal.records.forEach((record, index) => {
     if (record.kind !== 'class') return;
@@ -549,7 +552,7 @@ const formerClasses = (() => {
     for (const item of record.items ?? []) {
       if (!item.from || !/^[a-z0-9_/-]+$/u.test(item.from)) continue;
       if (item.to && (moves.get(`${item.to}>${item.from}`) ?? -1) > index) continue;
-      out.add(item.from);
+      out.set(item.from, item.to ?? null);
     }
   });
   return out;
@@ -573,7 +576,7 @@ const componentClasses = (component, block, elsewhere = null, others = [], alias
           names.add(name);
           if (!elsewhere || !piece.includes(elsewhere.marker)) ownUse.add(name);
           const beside = [...piece.matchAll(/\.((?:[a-zA-Z0-9_-]|\\.)+)/gu)].map((other) => unescape(other[1]));
-          if (!beside.some((other) => other !== name && formerClasses.has(other))) currentUse.add(name);
+          if (!beside.some((other) => other !== name && formerClasses.has(other) && formerClasses.get(other) !== name)) currentUse.add(name);
         }
       }
     }
