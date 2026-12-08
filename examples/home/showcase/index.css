@@ -17,4 +17,4 @@ sf-tabs:not(:defined) > .showcase__panel ~ .showcase__panel { display: none; }
 .showcase__panel[data-panel="admin"] { position: relative; }
 .showcase__panel[data-panel="admin"] > .showcase__frame { position: relative; }
 .showcase__panel[data-panel="admin"]:not([data-drawn])::before { content: ""; position: absolute; inset-block: var(--sf-space-1) 0; inset-inline: 0; border-radius: var(--sf-radius--surface, 8px); background: var(--sf-surface-container); animation: sf-placeholder-pulse calc(var(--sf-duration-slow) * 3) var(--sf-animation) infinite; }
-@media (prefers-reduced-motion: reduce) { .showcase__panel[data-panel="admin"]::before { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .showcase__panel[data-panel="admin"]:not([data-drawn])::before { animation: none; } }

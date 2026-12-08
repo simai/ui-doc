@@ -25,3 +25,7 @@ sf-header-page:not(:defined) { flex: none; }
   body:not(:has(> .admin-navigation-toggle))::before { content: ""; display: block; block-size: calc(var(--sf-ui-1--control-height) + 2 * var(--sf-a8) + var(--sf-px)); }
   .admin-navigation-toggle { box-sizing: border-box; min-block-size: calc(var(--sf-ui-1--control-height) + 2 * var(--sf-a8) + var(--sf-px)); }
 }
+/* No pulse for a person who asked for less motion. Core has this rule for a
+   bare tag's placeholder, but the pulse of the block shape outweighs it (pair
+   ui-22467e65a6a9), so the page says it for its two tags. */
+@media (prefers-reduced-motion: reduce) { sf-admin-menu:not(:defined), sf-view:not(:defined) { animation: none; } }

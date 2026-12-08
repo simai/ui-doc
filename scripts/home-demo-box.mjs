@@ -33,7 +33,7 @@ const STYLE = '<style data-home-demo-box>'
   + '[data-home-demo]{position:relative}'
   + '.docara-example-preview[data-home-demo]>iframe{position:relative;background:none}'
   + '[data-home-demo]:not([data-home-demo="drawn"])::before{content:"";position:absolute;inset:0;background:var(--sf-surface-container);animation:sf-placeholder-pulse calc(var(--sf-duration-slow)*3) var(--sf-animation) infinite}'
-  + '@media (prefers-reduced-motion:reduce){[data-home-demo]::before{animation:none}}'
+  + '@media (prefers-reduced-motion:reduce){[data-home-demo]:not([data-home-demo="drawn"])::before{animation:none}}'
   + '</style>';
 
 let files = 0;
