@@ -1,7 +1,10 @@
 <!-- The home page showcase: what you can build, one tab each. The admin is its
      own page (/demos/home/admin/); the chat and the editor are created, and
      their components loaded, the first time their tab opens (index.js).
-     scripts/export-live-demonstrations.php publishes it as /demos/home/showcase/. -->
+     scripts/export-live-demonstrations.php publishes it as /demos/home/showcase/.
+     The page holds the box (owner C463): index.css keeps the tab bar's and the
+     admin frame's places from the first frame and fills the frame's place until
+     the admin has drawn its list. -->
 <sf-tabs type="pills" size="1/2" aria-label="Что можно собрать" items="Админка|Чат|Редактор" data-showcase>
   <div slot="panel-0" class="showcase__panel" data-panel="admin" data-panel-index="0">
     <iframe class="showcase__frame" data-src="../admin/" title="Административный интерфейс"></iframe>

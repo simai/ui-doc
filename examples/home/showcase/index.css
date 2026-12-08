@@ -4,3 +4,17 @@ body { box-sizing: border-box; padding: var(--sf-space-1); background: var(--sf-
 .showcase__panel { box-sizing: border-box; block-size: calc(100dvh - 4rem - var(--sf-space-1)); padding-block-start: var(--sf-space-1); }
 .showcase__frame { display: block; inline-size: 100%; block-size: 100%; border: 1px solid var(--sf-outline-variant); border-radius: var(--sf-radius--surface, 8px); box-sizing: border-box; }
 .showcase__frame--scroll { overflow: auto; }
+/* The page holds the box (owner C463). Until sf-tabs has its code the bar's place
+   is kept (core's own box formula for a tab row: the control height of the size,
+   then the gap above the panel) and only the first panel is laid out, so the
+   admin frame stands where it will stand. */
+sf-tabs:not(:defined) { display: block; padding-block-start: calc(var(--sf-ui-1\/2--control-height) + var(--sf-space-1)); }
+sf-tabs:not(:defined) > .showcase__panel ~ .showcase__panel { display: none; }
+/* The admin frame's place is filled with the fill every skeleton uses (core's
+   placeholder pulse) until the admin says its list is drawn (admin/demo.js sets
+   data-drawn). The frame has no background of its own, so the fill shows while
+   its document has painted nothing, and never over a painted document. */
+.showcase__panel[data-panel="admin"] { position: relative; }
+.showcase__panel[data-panel="admin"] > .showcase__frame { position: relative; }
+.showcase__panel[data-panel="admin"]:not([data-drawn])::before { content: ""; position: absolute; inset-block: var(--sf-space-1) 0; inset-inline: 0; border-radius: var(--sf-radius--surface, 8px); background: var(--sf-surface-container); animation: sf-placeholder-pulse calc(var(--sf-duration-slow) * 3) var(--sf-animation) infinite; }
+@media (prefers-reduced-motion: reduce) { .showcase__panel[data-panel="admin"]::before { animation: none; } }

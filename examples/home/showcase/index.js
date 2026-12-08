@@ -24,5 +24,21 @@ const show = (index) => {
   opened.add(panel);
   open[panel.dataset.panel](panel);
 };
-document.querySelector('[data-showcase]').addEventListener('sf-tabs-change', (event) => show(event.detail.current));
-show(0);
+const tabs = document.querySelector('[data-showcase]');
+tabs.addEventListener('sf-tabs-change', (event) => show(event.detail.current));
+// The home page fills this frame's place until its document paints (owner C463,
+// scripts/home-demo-box.mjs); this script runs after the first paint, so the
+// page's fill is done with.
+try { if (parent !== window) frameElement?.parentElement?.setAttribute('data-home-demo', 'drawn'); } catch {}
+// sf-tabs moves its panels into its own markup when it draws, and a frame that is
+// moved loads its page again: the admin frame used to load twice, the first load
+// thrown away. It gets its address once the tabs are drawn.
+const start = () => {
+  if (!tabs.querySelector('[role="tab"]')) return false;
+  show(0);
+  return true;
+};
+if (!start()) {
+  const watch = new MutationObserver(() => { if (start()) watch.disconnect(); });
+  watch.observe(tabs, {childList: true, subtree: true});
+}

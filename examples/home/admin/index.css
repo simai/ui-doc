@@ -2,3 +2,17 @@ html{overflow-x:hidden}body{min-width:0;overflow-x:hidden}aside{flex:0 0 min(320
 /*$vite$:1*/
 /* A menu row other than the catalogue (demo.js). */
 .admin-demo-section { padding: var(--sf-space-2) 0; color: var(--sf-on-surface-variant); }
+/* The page holds the box (owner C463). Core draws a bare tag that declares its
+   box (data-sf-skeleton="block") as one placeholder bar; the sizes below are the
+   final ones, measured on the drawn page (control/evidence/2026-12-08-home-box).
+   The menu: its rail and its panel. */
+sf-admin-menu:not(:defined) { inline-size: calc(var(--sf-d4) + var(--sf-f6)); }
+/* The list: its drawn height with the demonstration's data, as a table and, in a
+   narrow frame, as cards. It is kept until the rows are drawn (demo.js). */
+sf-view[data-home-hold] { --sf-skeleton-block-size: 62.75rem; display: block; min-block-size: var(--sf-skeleton-block-size); }
+/* The menu button's bar of a narrow frame: its place before index.js makes it,
+   and its height before the button has its code. */
+@media (width < 44rem) {
+  body:not(:has(> .admin-navigation-toggle))::before { content: ""; display: block; block-size: calc(var(--sf-ui-1--control-height) + 2 * var(--sf-a8) + var(--sf-px)); }
+  .admin-navigation-toggle { box-sizing: border-box; min-block-size: calc(var(--sf-ui-1--control-height) + 2 * var(--sf-a8) + var(--sf-px)); }
+}
