@@ -157,11 +157,8 @@ whenLoader(() => SF.Loader.ready('Radio', (Radio) => {
 ```
 
 Параметры: `title`, `description`, `help` (имя значка подсказки), `size`
-(`1/2`, `1`, `2`), `name`, `value`, `checked`, `disabled`. С `type: 'font'`
-класс собирает всю группу образцов: `count` — число плиток, `text` — образец,
-`value` и `description` — массивы значений и пояснений, `checked` — номер
-выбранной плитки. `attrs` переносятся на input, класс из `attrs.class` — на
-оболочку.
+(`1/2`, `1`, `2`), `name`, `value`, `checked`, `disabled`. `attrs`
+переносятся на input, класс из `attrs.class` — на оболочку.
 
 ## Классы
 
