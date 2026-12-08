@@ -342,8 +342,10 @@ const SHAPE_PLAIN = {rows: 'строки', record: 'запись', menu: 'мен
 // light-DOM author writes on the element, which the retired-class table of the
 // update guide does not hold. The other class records are attribute words
 // (`tightness-low`) and are read by valueMap below.
+// A record marked removed is a rename that was turned back or is gone: it is
+// not a former name a reader can still write, so no table lists it.
 const legacyFor = (tag, inputs) => journal.records
-  .filter((record) => ['attribute', 'value', 'class'].includes(record.kind))
+  .filter((record) => ['attribute', 'value', 'class'].includes(record.kind) && record.stage !== 'removed')
   .flatMap((record) => (record.items ?? [])
     .filter((item) => item.from && item.to
       && (record.kind === 'class'
@@ -523,7 +525,8 @@ const collectLegacy = (folder, manifest) => {
   const rows = new Set();
   for (const {record, item} of legacy) {
     const from = item.attribute ? `${item.attribute}="${item.from}"` : item.from;
-    const stage = `${STAGE[record.stage] ?? record.stage} | ${record.remove_after ?? '—'}`;
+    // The effective date is the extension when the journal wrote one.
+    const stage = `${STAGE[record.stage] ?? record.stage} | ${record.extended_to ?? record.remove_after ?? '—'}`;
     if (record.kind === 'attribute' && ownAxis.has(item.from)) {
       // Only the new axis's words moved; the old attribute keeps its own values.
       const words = (properties[item.to]?.enum ?? []).filter((value) => value !== '');
