@@ -11,6 +11,10 @@ sf-admin-menu:not(:defined) { inline-size: calc(var(--sf-d4) + var(--sf-f6)); }
    narrow frame, as cards. It is kept until the rows are drawn (demo.js). */
 sf-view[data-home-hold] { --sf-skeleton-block-size: 62.75rem; display: block; min-block-size: var(--sf-skeleton-block-size); }
 :lang(en) sf-view[data-home-hold] { --sf-skeleton-block-size: 56.75rem; }
+/* The list's own parts get their code before the list does (the pagination
+   wrote its count over the placeholder): they wait for the list, as core makes
+   the parts of a bare page header wait. */
+sf-view:not(:defined) > * { visibility: hidden; }
 /* Cards when the list is narrower than 600 px: a frame under 662 px, and one of
    704 to 973 px, where the menu column stands beside the list. */
 @media (width < 41.375rem), (44rem <= width < 60.875rem) { :root sf-view[data-home-hold] { --sf-skeleton-block-size: 143.5625rem; } }
