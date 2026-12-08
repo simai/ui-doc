@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e2d40e1339fceb426371e2d5c7e9951e",
+    "content-hash": "ad220e21eafea28ffe8aff8c43b604b5",
     "packages": [
         {
             "name": "carbonphp/carbon-doctrine-types",
@@ -1570,16 +1570,16 @@
         },
         {
             "name": "simai/docara",
-            "version": "v3.21.0",
+            "version": "v3.24.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/simai/docara.git",
-                "reference": "c9bcb92c2b33845e6be9ee418097aeb5cb01f80b"
+                "reference": "fdb12e5b85533908ed0b548a23efd32b3656d6dd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/simai/docara/zipball/c9bcb92c2b33845e6be9ee418097aeb5cb01f80b",
-                "reference": "c9bcb92c2b33845e6be9ee418097aeb5cb01f80b",
+                "url": "https://api.github.com/repos/simai/docara/zipball/fdb12e5b85533908ed0b548a23efd32b3656d6dd",
+                "reference": "fdb12e5b85533908ed0b548a23efd32b3656d6dd",
                 "shasum": ""
             },
             "require": {
@@ -1637,7 +1637,7 @@
                 "security": "https://github.com/simai/docara/security/policy",
                 "source": "https://github.com/simai/docara"
             },
-            "time": "2026-12-03T03:27:00+00:00"
+            "time": "2026-12-06T22:04:20+00:00"
         },
         {
             "name": "symfony/clock",
