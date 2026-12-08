@@ -99,7 +99,7 @@ As variáveis públicas incluem `--sf-display-settings-background` para a superf
 | `label` | string | — | — | Texto do botão e nome do painel. Padrão: "Configurações de exibição". Use um rótulo local familiar se os usuários esperam um. |
 | `layout` | string | `disclosure` | `disclosure`, `panel` | divulgação: um botão que abre o painel em seu lugar (aria-expandida), Escape fecha-o e o foco volta ao botão; painel: o painel fica aberto, sem botão (uma página própria, um pé de página) |
 | `open` | booleano | não | — | Se o painel de divulgação do layout está aberto; o botão o gira, Escape o fecha |
-| `show-font` | booleano | não | — | Ofereça o grupo de fontes: fonte do site, sem serif ou serif (o sistema -- sf-sans e -- sf-serif). Desativado por padrão: o autor do site o liga |
+| `show-font` | booleano | não | — | Mostra as opções de fonte do site, sem serifa e com serifa. As duas últimas usam `--sf-sans` e `--sf-serif`. A opção vem desativada e pode ser habilitada pelo autor do site. |
 | `show-links` | booleano | não | — | Oferecer “Sublinhar links”. O autor deve ativar essa opção. Os links em um esquema de cores são sempre sublinhados. |
 
 #### Comuns a todos os componentes

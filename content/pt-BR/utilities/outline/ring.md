@@ -57,39 +57,39 @@ Um anel sem prefixo marca um elemento selecionado. Use o `hover:` para mostrar o
 | `ring-offset-3` | `--sf-ring-offset-width: var(--sf-a3)` | — |
 | `ring-offset-4` | `--sf-ring-offset-width: var(--sf-a4)` | — |
 | `ring-offset-0` | `--sf-ring-offset-width: var(--sf-0)` | — |
-| `ring-1` | `-- sf- ring- width: var(-- sf-line-- border); -- sf- ring- shadow:
-        var(-- sf-ring- inset, ) 0 0 0
-        calc(var(-- sf-ring-width) + var(-- sf-ring-offset-width, 0px))
-        mistura de cores(
-            em srgb,
-            transparente,
-            var(-- sf-ring-color, var(-- sf-focus--color, var(-- sf-focus)))
-            calc(var(-- sf- ring--alpha, var(-- sf- ring-- alfa, 1)) * 100%)
+| `ring-1` | `--sf-ring-width: var(--sf-line--border); --sf-ring-shadow:
+        var(--sf-ring-inset, ) 0 0 0
+        calc(var(--sf-ring-width) + var(--sf-ring-offset-width, 0px))
+        color-mix(
+            in srgb,
+            transparent,
+            var(--sf-ring-color, var(--sf-focus--color, var(--sf-focus)))
+            calc(var(--sf-ring--alpha, var(--sf-ring--alfa, 1)) * 100%)
         ),
-        0 0 0 var(-- sf-ring-offset-width, 0px)
-        var(-- sf- ring- offset- cor, transparente); caixa- sombra: var(-- sf- ring- shadow), var(-- sf- place- shadow, 0 0 transparente)`
-| `ring-2` | `-- sf- ring- width: var(-- sf-line-- indicator); -- sf- ring- shadow:
-        var(-- sf-ring- inset, ) 0 0 0
-        calc(var(-- sf-ring-width) + var(-- sf-ring-offset-width, 0px))
-        mistura de cores(
-            em srgb,
-            transparente,
-            var(-- sf-ring-color, var(-- sf-focus--color, var(-- sf-focus)))
-            calc(var(-- sf- ring--alpha, var(-- sf- ring-- alfa, 1)) * 100%)
+        0 0 0 var(--sf-ring-offset-width, 0px)
+        var(--sf-ring-offset-color, transparent); box-shadow: var(--sf-ring-shadow), var(--sf-place-shadow, 0 0 transparent)` | — |
+| `ring-2` | `--sf-ring-width: var(--sf-line--indicator); --sf-ring-shadow:
+        var(--sf-ring-inset, ) 0 0 0
+        calc(var(--sf-ring-width) + var(--sf-ring-offset-width, 0px))
+        color-mix(
+            in srgb,
+            transparent,
+            var(--sf-ring-color, var(--sf-focus--color, var(--sf-focus)))
+            calc(var(--sf-ring--alpha, var(--sf-ring--alfa, 1)) * 100%)
         ),
-        0 0 0 var(-- sf-ring-offset-width, 0px)
-        var(-- sf- ring- offset- cor, transparente); caixa- sombra: var(-- sf- ring- shadow), var(-- sf- place- shadow, 0 0 transparente)`
-| `ring-0` | `-- sf- ring- width: var(-- sf- 0); -- sf- ring- shadow:
-        var(-- sf-ring- inset, ) 0 0 0
-        calc(var(-- sf-ring-width) + var(-- sf-ring-offset-width, 0px))
-        mistura de cores(
-            em srgb,
-            transparente,
-            var(-- sf-ring-color, var(-- sf-focus--color, var(-- sf-focus)))
-            calc(var(-- sf- ring--alpha, var(-- sf- ring-- alfa, 1)) * 100%)
+        0 0 0 var(--sf-ring-offset-width, 0px)
+        var(--sf-ring-offset-color, transparent); box-shadow: var(--sf-ring-shadow), var(--sf-place-shadow, 0 0 transparent)` | — |
+| `ring-0` | `--sf-ring-width: var(--sf-0); --sf-ring-shadow:
+        var(--sf-ring-inset, ) 0 0 0
+        calc(var(--sf-ring-width) + var(--sf-ring-offset-width, 0px))
+        color-mix(
+            in srgb,
+            transparent,
+            var(--sf-ring-color, var(--sf-focus--color, var(--sf-focus)))
+            calc(var(--sf-ring--alpha, var(--sf-ring--alfa, 1)) * 100%)
         ),
-        0 0 0 var(-- sf-ring-offset-width, 0px)
-        var(-- sf- ring- offset- cor, transparente); caixa- sombra: var(-- sf- ring- shadow), var(-- sf- place- shadow, 0 0 transparente)`
+        0 0 0 var(--sf-ring-offset-width, 0px)
+        var(--sf-ring-offset-color, transparent); box-shadow: var(--sf-ring-shadow), var(--sf-place-shadow, 0 0 transparent)` | — |
 
 Consulte [Nomes de classes anteriores](/pt-br/guide/connection/updating/#nomes-anteriores-de-classes) para ver as classes antigas e suas substitutas.
 

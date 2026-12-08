@@ -65,8 +65,8 @@ O elemento hospedeiro recebe seu nome e dica a partir do mais próximo `[lang]`,
 
 | Idioma | Nome | Dica | Valor | Colapsado | Botão |
 |:---|:---|:---|:---|:---|:---|
-| `ru` (gloss ingles) | Redimensionar | Arraste ou use as teclas de seta; clique duas vezes para restaurar a largura. | 27 % | Colapsado | Mostrar |
-| `en` | Redimensionar | Arraste, ou use as teclas de seta; um clique duplo restaura a largura. | 27% | Colapsado | Mostrar |
+| `ru` | Изменить ширину | Тяните или нажимайте стрелки; двойной щелчок возвращает ширину. | 27 % | Свёрнуто | Показать |
+| `en` | Resize | Drag, or use the arrow keys; a double click restores the width. | 27% | Collapsed | Show |
 
 As chaves de tradução são `label`, `hint`, `value` (`{n}` é o percentual), `folded` e `show`.
 

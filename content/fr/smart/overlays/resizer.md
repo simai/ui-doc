@@ -65,7 +65,7 @@ Le nom et l’aide de la poignée utilisent la langue du `[lang]` le plus proche
 
 | Langue | Nom | Infobulle | Valeur | Replié | Bouton |
 |:---|:---|:---|:---|:---|:---|
-| `ru` (traduction française) | Modifier la largeur | Faites glisser ou utilisez les flèches. Un double-clic rétablit la largeur. | 27 % | Replié | Afficher |
+| `ru` | Изменить ширину | Тяните или нажимайте стрелки; двойной щелчок возвращает ширину. | 27 % | Свёрнуто | Показать |
 | `en` | Resize | Drag, or use the arrow keys; a double click restores the width. | 27% | Collapsed | Show |
 
 Clés des libellés : `label`, `hint`, `value` (`{n}` représente la proportion), `folded` et `show`.

@@ -165,7 +165,7 @@ Um link com o `target="_blank"` anuncia que abre uma nova aba. O componente defi
 | `error-text` | string | vazio | — | Motivo da falha e próximo passo. Aparece na última linha do erro, um nível tipográfico abaixo do nome do arquivo. Exemplo: “O servidor não respondeu. O arquivo será gerado novamente”. |
 | `target` | string | vazio | — | Onde abrir o arquivo. Sem valor, o download ocorre na mesma aba. O valor _blank abre uma prévia em outra aba e mostra um ícone. O leitor de tela anuncia “abre em uma nova aba”. |
 | `value` | número | — | 0 a 100 | Percentual concluído na preparação, limitado a 0–100. Um anel substitui o ícone, e o texto informa o progresso, por exemplo “Preparando… 45%”. Sem valor, aparecem um indicador de carregamento e “Preparando arquivo…”. |
-| `cancelable` | booleano | falso | — | Mostrar Cancelar ao lado da linha durante a preparação. A ativação emite um evento cancelável. A menos que o gestor cancele o evento, a linha retorna pronta, como com o cancelamento no sf- progress- run. |
+| `cancelable` | booleano | falso | — | Mostra Cancelar ao lado da linha durante a preparação. Ao acionar o botão, o componente emite o evento cancelável `cancel`. Se o manipulador não cancelar o evento, a linha volta ao estado `ready`, como no cancelamento de `sf-progress-run`. |
 | `aria-label` | string | vazio | — | Nome acessível do link ou botão, substituindo o nome e tamanho do arquivo. Inclua o nome do arquivo. |
 
 #### Válido para todos os componentes
@@ -188,7 +188,7 @@ Os eventos são disparados no elemento e se propagam pela árvore do DOM. Seus n
 
 | Evento | `detail` | Quando ativa |
 |:---|:---|:---|
-| `sf-file-download-request` | `{ href: string, fileName: string, download: boolean }` | O usuário solicitou o arquivo (sf- file- download- request). Cancele o evento para assumir o download. Estabeleça estado="preparando" durante a geração, atualize o valor conforme progride o trabalho, então estabeleça pronto com o href ou o erro definido. O nome do evento anterior sf- file- download- download funciona até 2027-01-01. |
+| `sf-file-download-request` | `{ href: string, fileName: string, download: boolean }` | O usuário solicitou o arquivo (`sf-file-download-request`). Cancele o evento para assumir o download. Use `state="preparing"` durante a geração e atualize `value` conforme o trabalho avança. Em seguida, use `ready` com `href` ou indique `error`. O nome anterior do evento, `sf-file-download-download`, funciona até 2027-01-01. |
 | `sf-file-download-retry` | `{ href: string, fileName: string }` | O usuário clicou em Reexperimentar após a preparação falhou. Gere o arquivo novamente e defina o estado. Uma vez pronto, o arquivo baixa como faria após o clique inicial. |
 | `sf-file-download-cancel` | `{ href: string, fileName: string }` | O usuário clicou em Cancelar durante a preparação. Parar a operação. O evento é cancelável. A menos que o manipulador o cancele, a linha retorna imediatamente à lista. Um manipulador que cancela deve configurar-se. O cancelamento é anunciado em qualquer dos casos. |
 

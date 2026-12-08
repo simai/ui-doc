@@ -65,7 +65,7 @@ El idioma del nombre y la indicación del tirador procede del `[lang]` más cerc
 
 | Idioma | Nombre | Ayuda | Valor | Contraído | Botón |
 |:---|:---|:---|:---|:---|:---|
-| `ru` (traducción al español) | Cambiar tamaño | Arrastra el borde o usa las flechas. Haz doble clic para restablecer la anchura. | 27 % | Contraído | Mostrar |
+| `ru` | Изменить ширину | Тяните или нажимайте стрелки; двойной щелчок возвращает ширину. | 27 % | Свёрнуто | Показать |
 | `en` | Resize | Drag, or use the arrow keys; a double click restores the width. | 27% | Collapsed | Show |
 
 Las claves de traducción son `label`, `hint`, `value` (`{n}` es el porcentaje), `folded` y `show`.

@@ -65,7 +65,7 @@ Il nome e il suggerimento seguono la lingua dell’antenato più vicino con `[la
 
 | Lingua | Nome | Suggerimento | Valore | Compresso | Pulsante |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `it` | Ridimensiona | Trascina o usa le frecce; un doppio clic ripristina la larghezza. | 27% | Compresso | Mostra |
+| `ru` | Изменить ширину | Тяните или нажимайте стрелки; двойной щелчок возвращает ширину. | 27 % | Свёрнуто | Показать |
 | `en` | Resize | Drag, or use the arrow keys; a double click restores the width. | 27% | Collapsed | Show |
 
 Le chiavi del dizionario sono `label`, `hint`, `value` (`{n}` rappresenta la percentuale), `folded` e `show`.

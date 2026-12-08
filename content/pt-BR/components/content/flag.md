@@ -96,7 +96,7 @@ Estas variáveis fazem parte da interface pública de estilos do componente. Ass
 
 | Variável | Descrição | Padrão |
 |:---|:---|:---|
-| `--sf-flag-size` | A altura da bandeira como um comprimento da escala (var(-- sf- icon- tamanho- 3)). A largura segue a relação de aspecto. O padrão usa a própria altura da obra: 20 para um retângulo (28×20) e 24 para um círculo. | `var(--sf-icon-size-2)` |
+| `--sf-flag-size` | A altura da bandeira como um comprimento da escala (`var(--sf-icon-size-3)`). A largura segue a relação de aspecto. O padrão usa a própria altura da obra: 20 para um retângulo (28×20) e 24 para um círculo. | `var(--sf-icon-size-2)` |
 | `--sf-flag-radius` | Raio de canto do rectângulo. Um círculo permanece em volta quando a variável está desativada. | `var(--sf-radius--ui)` |
 | `--sf-flag-outline-color` | Borda fina que separa uma bandeira branca de uma página branca. | `var(--sf-outline-variant)` |
 | `--sf-flag-outline-width` | Largura da borda desenhada dentro da borda da imagem. | `var(--sf-px)` |

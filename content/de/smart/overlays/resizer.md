@@ -65,7 +65,7 @@ Name und Hinweis richten sich nach dem nächsten `[lang]`, ersatzweise nach der 
 
 | Sprache | Name | Hinweis | Wert | Eingeklappt | Schaltfläche |
 |:---|:---|:---|:---|:---|:---|
-| `ru` (sinngemäß) | Größe ändern | Ziehen oder Pfeiltasten verwenden. Ein Doppelklick stellt die Breite wieder her. | 27 % | Eingeklappt | Anzeigen |
+| `ru` | Изменить ширину | Тяните или нажимайте стрелки; двойной щелчок возвращает ширину. | 27 % | Свёрнуто | Показать |
 | `en` | Resize | Drag, or use the arrow keys; a double click restores the width. | 27% | Collapsed | Show |
 
 Die Übersetzungsschlüssel heißen `label`, `hint`, `value` (mit `{n}` für den Prozentwert), `folded` und `show`.

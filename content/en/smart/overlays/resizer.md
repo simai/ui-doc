@@ -65,7 +65,7 @@ The handle takes its name and hint from the nearest `[lang]`, then the document 
 
 | Language | Name | Hint | Value | Collapsed | Button |
 |:---|:---|:---|:---|:---|:---|
-| `ru` (English gloss) | Resize | Drag or use the arrow keys; double-click to restore the width. | 27 % | Collapsed | Show |
+| `ru` | Изменить ширину | Тяните или нажимайте стрелки; двойной щелчок возвращает ширину. | 27 % | Свёрнуто | Показать |
 | `en` | Resize | Drag, or use the arrow keys; a double click restores the width. | 27% | Collapsed | Show |
 
 The translation keys are `label`, `hint`, `value` (`{n}` is the percentage), `folded`, and `show`.

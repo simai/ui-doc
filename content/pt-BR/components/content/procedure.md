@@ -69,12 +69,12 @@ Estas variáveis fazem parte da interface pública de estilos do componente. Ass
 
 | Variável | Descrição | Padrão |
 |:---|:---|:---|
-| `--sf-procedure-marker-background-color` | Preenchimento do marcador de passo. O padrão é um círculo não preenchido como um marcador de passos sf. Concluído e os passos atuais têm seus próprios preenchimentos. O legado -- sf- processo- marcador- fundo permanece disponível como um retalho até 2027-01-01. | `transparent` |
-| `--sf-procedure-marker-color` | Número em um marcador de passos próximo, na mesma cor de texto de dica que um marcador de passos sf. Um passo completo mostra uma marca de seleção. O passo atual mostra o seu número na cor primária. | `var(--sf-on-surface-variant)` |
+| `--sf-procedure-marker-background-color` | Preenchimento do marcador de passo. O padrão é um círculo não preenchido como um marcador de `sf-steps`. Concluído e os passos atuais têm seus próprios preenchimentos. O nome anterior `--sf-procedure-marker-background` continua disponível como alternativa até 2027-01-01. | `transparent` |
+| `--sf-procedure-marker-color` | Número em um marcador de passos próximo, na mesma cor de texto de dica que um marcador de `sf-steps`. Um passo completo mostra uma marca de seleção. O passo atual mostra o seu número na cor primária. | `var(--sf-on-surface-variant)` |
 | `--sf-procedure-line-color` | Cor da linha para o próximo marcador. | `var(--sf-outline-variant)` |
 | `--sf-procedure-line-width` | Largura da linha entre os marcadores. | `var(--sf-px)` |
 | `--sf-procedure-gap` | Lacuna entre os passos. | `var(--sf-content--space-related)` |
-| `--sf-procedure-indent` | Lacuna entre o marcador e o conteúdo do passo: 12 em todas as larguras e densidades, combinando a lacuna entre o marcador e a etiqueta em sf- passos. | `calc(var(--sf-a8) + var(--sf-procedure--ring) * 2)` |
+| `--sf-procedure-indent` | Espaço entre o marcador e o conteúdo da etapa: 12 em qualquer largura e densidade, como entre o marcador e o rótulo em `sf-steps`. | `calc(var(--sf-a8) + var(--sf-procedure--ring) * 2)` |
 
 ```css
 .sf-procedure {
