@@ -32,9 +32,9 @@ tabs.addEventListener('sf-tabs-change', (event) => show(event.detail.current));
 try { if (parent !== window) frameElement?.parentElement?.setAttribute('data-home-demo', 'drawn'); } catch {}
 // sf-tabs moves its panels into its own markup when it draws, and a frame that is
 // moved loads its page again: the admin frame used to load twice, the first load
-// thrown away. It gets its address once the tabs are drawn.
+// thrown away. It gets its address once its panel stands in the drawn tabs.
 const start = () => {
-  if (!tabs.querySelector('[role="tab"]')) return false;
+  if (!document.querySelector('[data-panel-index="0"]')?.closest('[role="tabpanel"]')) return false;
   show(0);
   return true;
 };

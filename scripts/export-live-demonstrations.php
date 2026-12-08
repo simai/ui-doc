@@ -138,6 +138,30 @@ $boot='<script>window.sfPath='.json_encode($core,JSON_UNESCAPED_SLASHES).';windo
 // page moves to its English copy when the page around it is English, or when
 // it was opened from an English page.
 $toEnglish='<script>(function(){var l="";try{if(parent!==window)l=parent.document.documentElement.lang;}catch(e){}if(!l&&document.referrer)try{var r=new URL(document.referrer);if(r.origin===location.origin&&/^\\/en(\\/|$)/.test(r.pathname))l="en";}catch(e){}if(l==="en")location.replace(location.pathname.replace(/\\/demos\\/home\\//,"/demos/home/en/")+location.search+location.hash);})();</script>';
+// The page holds the box (owner C463). The utility classes of a page's own
+// markup (flex, h-full, p-4, gap-2 ...) are drawn by small sheets the Loader
+// fetches after core.js has run; until then the page stood without its layout
+// and took it in steps (the menu column full width, the list moving four times).
+// The sheets that hold those classes are linked in the head: the same files at
+// the same addresses the Loader asks for later, so nothing is fetched twice.
+$utilityRoot=$build.'/_docara/vendor/simai-framework/runtime/'.$lock['runtime']['ui']['commit'].'/distr/utility';
+$utilitySheets=static function(string $markup) use ($utilityRoot,$core): string {
+    preg_match_all('/\bclass="([^"]*)"/',$markup,$found);
+    $classes=array_values(array_filter(array_unique(preg_split('/\s+/',implode(' ',$found[1])))));
+    if ($classes===[]) return '';
+    $sheets=glob($utilityRoot.'/*/default/css/default.min.css');
+    if ($sheets===[] || $sheets===false) throw new RuntimeException('Home demonstrations: no utility sheets under '.$utilityRoot);
+    $links='';
+    foreach ($sheets as $sheet) {
+        $css=file_get_contents($sheet);
+        foreach ($classes as $class) {
+            if (preg_match('/\.'.preg_quote(str_replace('/','\\/',$class),'/').'[{,]/',$css)!==1) continue;
+            $links.='<link rel="stylesheet" href="'.$core.'utility/'.basename(dirname($sheet,3)).'/default/css/default.min.css">';
+            break;
+        }
+    }
+    return $links;
+};
 $homeDemos=[
     'admin'=>['html'=>'class="max-h-screen h-full" data-sf-density="compact"','title'=>'Административный интерфейс','modules'=>['index.js','demo.js'],'body'=>'class="flex h-full"'],
     'showcase'=>['html'=>'','title'=>'Что можно собрать','modules'=>['index.js'],'body'=>''],
@@ -160,7 +184,9 @@ foreach (['ru'=>'','en'=>'en/'] as $language=>$prefix) {
         $title=$language==='ru'?$demo['title']:$translate($demo['title']);
         $html='<!doctype html><html lang="'.$language.'"'.($demo['html']!==''?' '.$demo['html']:'').'><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>'.$title.'</title>'
             .($language==='ru'?$toEnglish:'')
-            .'<link rel="stylesheet" href="'.$css[1].'"><link rel="stylesheet" href="index.css">'
+            .'<link rel="stylesheet" href="'.$css[1].'">'
+            .$utilitySheets('<html '.$demo['html'].'><body '.$demo['body'].'>'.file_get_contents($source.'/index.html'))
+            .'<link rel="stylesheet" href="index.css">'
             .$themeFirst.$boot
             .'<script src="'.$core.'core/js/core.min.js" defer></script>'
             .implode('',array_map(static fn(string $module): string=>'<script type="module" src="'.$module.'"></script>',$demo['modules'])).'</head>'

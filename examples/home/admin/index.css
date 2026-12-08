@@ -10,6 +10,15 @@ sf-admin-menu:not(:defined) { inline-size: calc(var(--sf-d4) + var(--sf-f6)); }
 /* The list: its drawn height with the demonstration's data, as a table and, in a
    narrow frame, as cards. It is kept until the rows are drawn (demo.js). */
 sf-view[data-home-hold] { --sf-skeleton-block-size: 62.75rem; display: block; min-block-size: var(--sf-skeleton-block-size); }
+:lang(en) sf-view[data-home-hold] { --sf-skeleton-block-size: 56.75rem; }
+/* Cards when the list is narrower than 600 px: a frame under 662 px, and one of
+   704 to 973 px, where the menu column stands beside the list. */
+@media (width < 41.375rem), (44rem <= width < 60.875rem) { :root sf-view[data-home-hold] { --sf-skeleton-block-size: 143.5625rem; } }
+/* The phone layout (core: narrower than 600 px) draws the controls of a card taller. */
+@media (width < 37.5rem) { :root sf-view[data-home-hold] { --sf-skeleton-block-size: 144.0625rem; } }
+/* The page header keeps the box core gives its bare tag: the list is taller
+   than the frame, and a bare block would be squeezed by the column. */
+sf-header-page:not(:defined) { flex: none; }
 /* The menu button's bar of a narrow frame: its place before index.js makes it,
    and its height before the button has its code. */
 @media (width < 44rem) {

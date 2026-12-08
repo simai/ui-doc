@@ -4,8 +4,10 @@
      scripts/export-live-demonstrations.php publishes it as /demos/home/showcase/.
      The page holds the box (owner C463): index.css keeps the tab bar's and the
      admin frame's places from the first frame and fills the frame's place until
-     the admin has drawn its list. -->
-<sf-tabs type="pills" size="1/2" aria-label="Что можно собрать" items="Админка|Чат|Редактор" data-showcase>
+     the admin has drawn its list. data-sf-skeleton on the tabs tells core the
+     page holds this place itself: core then neither hides the bare tag nor
+     covers the page with its preloader. -->
+<sf-tabs type="pills" size="1/2" aria-label="Что можно собрать" items="Админка|Чат|Редактор" data-showcase data-sf-skeleton>
   <div slot="panel-0" class="showcase__panel" data-panel="admin" data-panel-index="0">
     <iframe class="showcase__frame" data-src="../admin/" title="Административный интерфейс"></iframe>
   </div>
