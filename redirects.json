@@ -4669,6 +4669,14 @@
     {
       "from": "en/start/quickstart",
       "to": "en/guide/introduction/quick-start"
+    },
+    {
+      "from": "en/fundamentals/abbreviations-of-properties",
+      "to": "en/guide/utilities/naming"
+    },
+    {
+      "from": "en/fundamentals/alignment",
+      "to": "en/guide/utilities/values"
     }
   ]
 }

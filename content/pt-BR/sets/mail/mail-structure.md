@@ -80,9 +80,7 @@ Uma fila com `family` é fixada. Um pino substitui a alça de arrasto e a linha 
 
 ## Acessibilidade
 
-Primeiro, uma linha de parâmetros, depois uma lista – uma parada “Tab” na linha selecionada. As setas, Home e End movem-se pelas linhas; Enter e espaço selecionam; Alt+setas movem; Delete apaga; Shift+F10 abre ⋯. O ⋯ tem o nome “Ações com o bloco:”.
-<Título>», Portanto, as duas linhas não soam iguais. A linha selecionada está marcada.
-`aria-current`, além da cor.
+Primeiro, uma linha de parâmetros, depois uma lista – uma parada “Tab” na linha selecionada. As setas, Home e End movem-se pelas linhas; Enter e espaço selecionam; Alt+setas movem; Delete apaga; Shift+F10 abre ⋯. O botão ⋯ tem o nome «Ações com o bloco: &lt;Título&gt;». Assim, os nomes distinguem as linhas. A linha selecionada é indicada por `aria-current` e pela cor.
 
 ## Referência
 

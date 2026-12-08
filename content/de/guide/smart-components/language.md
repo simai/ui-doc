@@ -1,6 +1,6 @@
 ---
 title: "Sprache"
-description: "Die Dateien lang/<Sprache>.json enthalten die Beschriftungen einer Smart-Komponente. Dieses Kapitel behandelt Texte für Regeln und feste Listen, Sprachwahl, Sprachwechsel, fehlende Übersetzungen und Pluralformen."
+description: "Die Dateien lang/&lt;Sprache&gt;.json enthalten die Beschriftungen einer Smart-Komponente. Dieses Kapitel behandelt Texte für Regeln und feste Listen, Sprachwahl, Sprachwechsel, fehlende Übersetzungen und Pluralformen."
 ---
 
 # Sprache

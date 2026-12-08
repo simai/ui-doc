@@ -50,14 +50,14 @@ A mesma distinção se aplica aos utilitários. Use `focus-visible:outline-*` pa
 - **Controles personalizados do projeto.** A regra global `:focus-visible { outline: … var(--sf-focus--*) }` de Core em `sf.base` desenha o anel em qualquer elemento com foco de teclado, inclusive um elemento do projeto que aceite foco com `tabindex="0"` ou `role="button"`. Forneça uma regra `:focus-visible` própria apenas para um tratamento diferente, como um anel interno. A classe `.focus-visible` desenha o mesmo anel.
 - **Qual elemento desenha o anel?** A regra global estiliza o elemento que recebe o foco. Se um componente desenhar o anel em um contêiner visível, como a borda do campo, a caixa de seleção ou a trilha de um interruptor, remova o contorno do elemento nativo interno enquanto o substituto estiver visível. Caso contrário, os dois anéis aparecerão:
 
-  `` ` css
-  .project-field:has(input:focus-visible).project-field-box {
-      contorno: var(-- sf- focus-- width) var(-- sf- focus-- style) var(-- sf- focus-- cor);
-      schema- offset: var(-- sf- focus-- offset);
+  ```css
+  .project-field:has(input:focus-visible) .project-field-box {
+      outline: var(--sf-focus--width) var(--sf-focus--style) var(--sf-focus--color);
+      outline-offset: var(--sf-focus--offset);
   }
 
-  Input. project-field:focus-visível {
-      contorno: nenhum;
+  .project-field input:focus-visible {
+      outline: none;
   }
   ```
 
