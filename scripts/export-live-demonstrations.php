@@ -123,9 +123,14 @@ foreach (array_keys($lock['package_projections'] ?? []) as $packageName) {
     if (!is_string($mount) || preg_match('~\A_docara/framework-packages/'.$packageName.'/[0-9a-f]{40}\z~', $mount) !== 1) throw new RuntimeException('Admin demonstration: package '.$packageName.' mount missing from the lock');
     $packageBoot[$packageName]=isset($lock['package_projections'][$packageName]['files']['set.json']) ? $base.$mount.'/smart' : ['base'=>$base.$mount.'/smart'];
 }
-// Icons from the runtime's own icon font: the menu and the list use many more
-// glyphs than the documentation's subset carries.
-$adminBoot=['theme'=>false,'icons'=>['enabled'=>true,'accumulate'=>false],'smart'=>['base'=>true],'minified'=>false,'packages'=>$packageBoot];
+// Icons through the Loader's own icon subset (about 100 KB for both pages):
+// the menu and the list use many more glyphs than the documentation's subset
+// carries, some of them filled, and the subset follows each icon's own axes.
+// The pages load the minified files, as the documentation pages do: with
+// minified off the Loader took core-loader.js, smart-base.js and every
+// component's plain script and stylesheet, more than half of the home page's
+// bytes.
+$adminBoot=['theme'=>false,'icons'=>['enabled'=>true,'accumulate'=>false],'smart'=>['base'=>true],'minified'=>true,'packages'=>$packageBoot];
 $themeFirst='<script>(function(){var d=window.matchMedia("(prefers-color-scheme: dark)").matches;try{if(parent!==window)d=parent.document.documentElement.classList.contains("theme-dark");}catch(e){}document.documentElement.classList.toggle("theme-dark",d);document.documentElement.classList.toggle("theme-light",!d);})();</script>';
 $themeSync='<script>function syncTheme(){if(parent===window)return;try{var d=parent.document.documentElement.classList.contains("theme-dark");document.documentElement.classList.toggle("theme-dark",d);document.documentElement.classList.toggle("theme-light",!d);}catch(e){}}try{if(parent!==window)new MutationObserver(syncTheme).observe(parent.document.documentElement,{attributes:true,attributeFilter:["class"]});}catch(e){}</script>';
 $boot='<script>window.sfPath='.json_encode($core,JSON_UNESCAPED_SLASHES).';window.sfSmartPath='.json_encode($base.'_docara/framework-runtime',JSON_UNESCAPED_SLASHES).';window.SF_BOOT_CONFIG='.json_encode($adminBoot,JSON_UNESCAPED_SLASHES).';</script>';
@@ -157,7 +162,7 @@ foreach (['ru'=>'','en'=>'en/'] as $language=>$prefix) {
             .($language==='ru'?$toEnglish:'')
             .'<link rel="stylesheet" href="'.$css[1].'"><link rel="stylesheet" href="index.css">'
             .$themeFirst.$boot
-            .'<script src="'.$core.'core/js/core.js" defer></script>'
+            .'<script src="'.$core.'core/js/core.min.js" defer></script>'
             .implode('',array_map(static fn(string $module): string=>'<script type="module" src="'.$module.'"></script>',$demo['modules'])).'</head>'
             .'<body'.($demo['body']!==''?' '.$demo['body']:'').'>'.$tr('index.html',file_get_contents($source.'/index.html'))
             .$themeSync
