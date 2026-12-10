@@ -125,7 +125,7 @@ handle.close();
 |:---|:---|
 | ブロック | `sf-toast` |
 | 構成要素 | `sf-toast-bottom`, `sf-toast-container`, `sf-toast-supporting-text`, `sf-toast-text`, `sf-toast-wrap` |
-| モディファイザー | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--success`, `sf-toast--warning` |
+| モディファイザー | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--info`, `sf-toast--neutral`, `sf-toast--success`, `sf-toast--warning` |
 
 クラスと変数はリリース版の CSS から取得し、リリースに合わせて更新しています。
 

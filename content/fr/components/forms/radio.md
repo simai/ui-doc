@@ -112,7 +112,7 @@ whenLoader(() => SF.Loader.ready('Radio', (Radio) => {
 }));
 ```
 
-Les paramètres sont `title`, `description`, `help` (nom de l’icône d’aide), `size` (`1/2`, `1` ou `2`), `name`, `value`, `checked` et `disabled`. Avec `type: 'font'`, la classe construit tout un groupe de vignettes d’exemple. `count` indique leur nombre, `text` l’exemple, `value` et `description` les tableaux de valeurs et de descriptions, et `checked` le numéro de la vignette sélectionnée. Le composant applique `attrs` au champ et la classe de `attrs.class` au conteneur.
+Les paramètres sont `title`, `description`, `help` (nom de l’icône d’aide), `size` (`1/2`, `1` ou `2`), `name`, `value`, `checked` et `disabled`. Le composant applique `attrs` au champ et la classe de `attrs.class` au conteneur.
 
 ## Classes
 

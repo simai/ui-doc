@@ -112,7 +112,7 @@ whenLoader(() => SF.Loader.ready('Radio', (Radio) => {
 }));
 ```
 
-パラメータ: `title`, `description`, `help` (ヒントアイコンの名前), `size` (`1/2`, `1`, `2`), `name`, `value`, `checked`, `disabled`。 `type: 'font'` クラスはすべてのサンプルを収集します: `count` はタイルの数、 `text` はサンプル、 `value` および `description` は値と説明の配列、 `checked` は選択されたタイルの番号です。 `attrs` は input に転送され、 `attrs.class` のクラスはコンテナーに適用されます。
+パラメータ: `title`, `description`, `help` (ヒントアイコンの名前), `size` (`1/2`, `1`, `2`), `name`, `value`, `checked`, `disabled`。`attrs` は input に転送され、 `attrs.class` のクラスはコンテナーに適用されます。
 
 ## クラス
 

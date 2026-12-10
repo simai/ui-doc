@@ -174,7 +174,7 @@ whenLoader(() => SF.Loader.ready('IconButtons', (IconButtons) => {
 |:---|:---|
 | ブロック | `sf-icon-button` |
 | 構成要素 | `sf-icon-button-spinner`, `sf-icon-button-state-loading` |
-| モディファイザー | `sf-icon-button--close`, `sf-icon-button--default`, `sf-icon-button--height-high`, `sf-icon-button--height-highest`, `sf-icon-button--height-low`, `sf-icon-button--icon`, `sf-icon-button--outline`, `sf-icon-button--plain`, `sf-icon-button--pressed`, `sf-icon-button--primary`, `sf-icon-button--toggle` |
+| モディファイザー | `sf-icon-button--close`, `sf-icon-button--danger`, `sf-icon-button--default`, `sf-icon-button--ghost`, `sf-icon-button--height-high`, `sf-icon-button--height-highest`, `sf-icon-button--height-low`, `sf-icon-button--icon`, `sf-icon-button--outline`, `sf-icon-button--plain`, `sf-icon-button--pressed`, `sf-icon-button--primary`, `sf-icon-button--toggle`, `sf-icon-button--tonal` |
 | サイズ | `sf-icon-button--size-1`, `sf-icon-button--size-1/2`, `sf-icon-button--size-1/3`, `sf-icon-button--size-2`, `sf-icon-button--size-3` |
 
 クラスと変数はリリース版の CSS から取得し、リリースに合わせて更新しています。

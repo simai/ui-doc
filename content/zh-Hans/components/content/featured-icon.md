@@ -29,7 +29,7 @@ profile: reference
 
 `sf-featured-icon--soft`、`sf-featured-icon--solid` · [参考](#类名)
 
-有两种外观。`sf-featured-icon--soft` 是默认的柔和色调，适合大部分卡片。`sf-featured-icon--solid` 用角色色完全填充背景，用于单一主强调点。旧名称 `--medium`、`--light`、`--mid`、`--modern` 和 `--elevated` 对应柔和色调，`--dark` 对应纯色填充。这些名称可使用至 2027-01-01，使用情况记录在 `SF.deprecations` 中。图标没有阴影。
+有两种外观。`sf-featured-icon--soft` 是默认的柔和色调，适合大部分卡片。`sf-featured-icon--solid` 用角色色完全填充背景，用于单一主强调点。图标没有阴影。
 
 :::example {id="components/featured-icon/tones" label="柔和色调与纯色填充"}
 :::

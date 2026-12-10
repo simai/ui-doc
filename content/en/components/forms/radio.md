@@ -112,7 +112,7 @@ whenLoader(() => SF.Loader.ready('Radio', (Radio) => {
 }));
 ```
 
-Parameters include `title`, `description`, `help` (hint icon name), `size` (`1/2`, `1`, or `2`), `name`, `value`, `checked`, and `disabled`. With `type: 'font'`, the class builds an entire group of sample tiles. Set `count` to the tile count, `text` to the sample, `value` and `description` to arrays of values and descriptions, and `checked` to the selected tile’s number. The component applies `attrs` to the input and the class from `attrs.class` to the wrapper.
+Parameters include `title`, `description`, `help` (hint icon name), `size` (`1/2`, `1`, or `2`), `name`, `value`, `checked`, and `disabled`. The component applies `attrs` to the input and the class from `attrs.class` to the wrapper.
 
 ## Classes
 

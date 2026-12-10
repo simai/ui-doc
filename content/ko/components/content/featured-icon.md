@@ -29,7 +29,7 @@ profile: reference
 
 `sf-featured-icon--soft`, `sf-featured-icon--solid` • [참조](#클래스)
 
-두 가지 스타일이 있습니다. 기본 `sf-featured-icon--soft`은 대부분의 카드에 적합한 옅은 배경, `sf-featured-icon--solid`는 한 가지 주제를 강조하는 역할 색상 채움입니다. 이전 이름 `--medium`, `--light`, `--mid`, `--modern`, `--elevated`은 옅은 배경을, `--dark`은 채움을 표시합니다. 이전 표기는 2027년 1월 1일까지 지원되며 `SF.deprecations`에 기록됩니다. 아이콘에는 그림자가 없습니다.
+두 가지 스타일이 있습니다. 기본 `sf-featured-icon--soft`은 대부분의 카드에 적합한 옅은 배경, `sf-featured-icon--solid`는 한 가지 주제를 강조하는 역할 색상 채움입니다. 아이콘에는 그림자가 없습니다.
 
 :::example {id="components/featured-icon/tones" label="옅은 배경과 채움"}
 :::

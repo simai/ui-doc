@@ -125,7 +125,7 @@ handle.close();
 |:---|:---|
 | بلوك | `sf-toast` |
 | أجزاء | `sf-toast-bottom`, `sf-toast-container`, `sf-toast-supporting-text`, `sf-toast-text`, `sf-toast-wrap` |
-| المعدّلات | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--success`, `sf-toast--warning` |
+| المعدّلات | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--info`, `sf-toast--neutral`, `sf-toast--success`, `sf-toast--warning` |
 
 هذه الأصناف والمتغيرات تأتي من الإصدار CSS ويتم تحديثها مع كل إصدار.
 

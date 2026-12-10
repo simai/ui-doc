@@ -29,7 +29,7 @@ Platzieren Sie das Symbol `<i class="sf-icon">` in `<span class="sf-featured-ico
 
 `sf-featured-icon--soft`, `sf-featured-icon--solid` • [Bezug](#css-klassen)
 
-Wählen Sie `sf-featured-icon--soft`, den Standard-Weichton, für die meisten Karten. Verwenden Sie `sf-featured-icon--solid`, eine solide Füllung in der Rollenfarbe, für einen einzigen primären Akzent. Legacy `--medium`, `--light`, `--mid`, `--modern`, und `--elevated` verwenden den weichen Ton, und `--dark` verwendet die feste Füllung. Sie arbeiten bis 2027-01-01 und werden in `SF.deprecations` aufgezeichnet.
+Wählen Sie `sf-featured-icon--soft`, den Standard-Weichton, für die meisten Karten. Verwenden Sie `sf-featured-icon--solid`, eine solide Füllung in der Rollenfarbe, für einen einzigen primären Akzent. Das Symbol hat keinen Schatten.
 
 :::example {id="components/featured-icon/tones" label="Dezente und kräftige Füllfarbe"}
 :::

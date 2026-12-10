@@ -125,7 +125,7 @@ handle.close();
 |:---|:---|
 | 블록 | `sf-toast` |
 | 구성 요소 | `sf-toast-bottom`, `sf-toast-container`, `sf-toast-supporting-text`, `sf-toast-text`, `sf-toast-wrap` |
-| 수정자 | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--success`, `sf-toast--warning` |
+| 수정자 | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--info`, `sf-toast--neutral`, `sf-toast--success`, `sf-toast--warning` |
 
 클래스와 변수는 배포 버전의 CSS에서 추출하며 해당 버전과 함께 갱신됩니다.
 

@@ -112,7 +112,7 @@ whenLoader(() => SF.Loader.ready('Radio', (Radio) => {
 }));
 ```
 
-参数：`title`, `description`, `help`（提示图标名称），`size`（`1/2`, `1`, `2`），`name`, `value`, `checked`, `disabled`。从 `type: 'font'` 类收集整个样本组：`count`为瓷片数量，`text`为样本，`value` 和 `description`为值与说明数组，`checked`为选中瓷片编号。`attrs` 被传递到 input，`attrs.class` 类被应用到外壳上。
+参数：`title`, `description`, `help`（提示图标名称），`size`（`1/2`, `1`, `2`），`name`, `value`, `checked`, `disabled`。`attrs` 被传递到 input，`attrs.class` 类被应用到外壳上。
 
 ## 类名
 

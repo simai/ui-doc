@@ -112,7 +112,7 @@ whenLoader(() => SF.Loader.ready('Radio', (Radio) => {
 }));
 ```
 
-Zu den Parametern gehören `title`, `description`, `help` (hint-Symbolname), `size` (`1/2`, `1`, oder `2`), `name`, `value`, `checked` und `disabled`. Mit `type: 'font'` baut die Klasse eine ganze Gruppe von Beispielfliesen auf. Setzt `count` auf die Kachelnzahl, `text` auf die Probe, `value` und `description` auf Arrays von Werten und Beschreibungen und `checked` auf die ausgewählte Kachelnzahl. Die Komponente wendet `attrs` auf die Eingabe und die Klasse von `attrs.class` auf den Wrapper an.
+Zu den Parametern gehören `title`, `description`, `help` (hint-Symbolname), `size` (`1/2`, `1`, oder `2`), `name`, `value`, `checked` und `disabled`. Die Komponente wendet `attrs` auf die Eingabe und die Klasse von `attrs.class` auf den Wrapper an.
 
 ## CSS-Klassen
 

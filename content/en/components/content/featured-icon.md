@@ -29,7 +29,7 @@ The example above shows the minimal markup: `<span class="sf-featured-icon">` co
 
 `sf-featured-icon--soft`, `sf-featured-icon--solid` • [Reference](#classes)
 
-Choose `sf-featured-icon--soft`, the default soft tone, for most cards. Use `sf-featured-icon--solid`, a solid fill in the role color, for a single primary accent. Legacy `--medium`, `--light`, `--mid`, `--modern`, and `--elevated` use the soft tone, and `--dark` uses the solid fill. They work until 2027-01-01 and are recorded in `SF.deprecations`. The icon has no shadow.
+Choose `sf-featured-icon--soft`, the default soft tone, for most cards. Use `sf-featured-icon--solid`, a solid fill in the role color, for a single primary accent. The icon has no shadow.
 
 :::example {id="components/featured-icon/tones" label="Soft tone and solid fill"}
 :::

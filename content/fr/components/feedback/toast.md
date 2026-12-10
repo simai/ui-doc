@@ -125,7 +125,7 @@ Le premier appel à `SF.notify` charge le composant toast.
 |:---|:---|
 | Bloc | `sf-toast` |
 | Éléments | `sf-toast-bottom`, `sf-toast-container`, `sf-toast-supporting-text`, `sf-toast-text`, `sf-toast-wrap` |
-| Modificateurs | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--success`, `sf-toast--warning` |
+| Modificateurs | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--info`, `sf-toast--neutral`, `sf-toast--success`, `sf-toast--warning` |
 
 Les classes et les variables sont extraites de la feuille CSS distribuée avec le framework. Les listes sont mises à jour à chaque version.
 

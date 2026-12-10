@@ -125,7 +125,7 @@ A primeira chamada a `SF.notify` carrega o componente de notificações temporá
 |:---|:---|
 | Bloco | `sf-toast` |
 | Peças | `sf-toast-bottom`, `sf-toast-container`, `sf-toast-supporting-text`, `sf-toast-text`, `sf-toast-wrap` |
-| Modificadores | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--success`, `sf-toast--warning` |
+| Modificadores | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--info`, `sf-toast--neutral`, `sf-toast--success`, `sf-toast--warning` |
 
 As classes e variáveis vêm do CSS distribuído com o Framework e são atualizadas a cada versão.
 

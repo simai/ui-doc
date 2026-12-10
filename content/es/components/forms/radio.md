@@ -112,7 +112,7 @@ whenLoader(() => SF.Loader.ready('Radio', (Radio) => {
 }));
 ```
 
-Parámetros: `title`, `description`, `help` (nombre del icono de ayuda), `size` (`1/2`, `1`, `2`), `name`, `value`, `checked` y `disabled`. Con `type: 'font'`, la clase crea el grupo completo de muestras: `count` es el número de fichas, `text` la muestra, `value` y `description` los arrays de valores y descripciones, y `checked` el número de la ficha seleccionada. Los atributos `attrs` se trasladan al input y la clase de `attrs.class` al contenedor.
+Parámetros: `title`, `description`, `help` (nombre del icono de ayuda), `size` (`1/2`, `1`, `2`), `name`, `value`, `checked` y `disabled`. Los atributos `attrs` se trasladan al input y la clase de `attrs.class` al contenedor.
 
 ## Clases
 

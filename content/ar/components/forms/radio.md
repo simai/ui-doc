@@ -112,7 +112,7 @@ whenLoader(() => SF.Loader.ready('Radio', (Radio) => {
 }));
 ```
 
-وتشمل المعلمات `title`, `description`, `help` (اسم رمز تلميح), `size` (`1/2`, `1`أو، أو `2`), `name`, `value`, `checked`—  و `disabled`. مع `type: 'font'`، الطبقة يبني مجموعة كاملة من البلاط عينة. مجموعة `count` إلى عدد البلاط, `text` إلى العينة، `value` و `description` إلى صفيفات من القيم والأوصاف، و `checked` إلى مُنتقى رقم عنصر `attrs` إلى المدخلات والصنف من `attrs.class` إلى الغلاف.
+تشمل المعلمات `title` و`description` و`help` (اسم أيقونة التلميح) و`size` (إحدى القيم `1/2` أو `1` أو `2`) و`name` و`value` و`checked` و`disabled`. تُطبَّق سمات `attrs` على عنصر الإدخال، وتُطبَّق الفئة الموجودة في `attrs.class` على العنصر الحاوي.
 
 ## الأصناف
 

@@ -125,7 +125,7 @@ El componente de mensajes se carga la primera vez que se llama a `SF.notify`.
 | :--- | :--- |
 | Bloque | `sf-toast` |
 | Partes | `sf-toast-bottom`, `sf-toast-container`, `sf-toast-supporting-text`, `sf-toast-text`, `sf-toast-wrap` |
-| Modificadores | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--success`, `sf-toast--warning` |
+| Modificadores | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--info`, `sf-toast--neutral`, `sf-toast--success`, `sf-toast--warning` |
 
 Las clases y las variables proceden del CSS de esta versión y se actualizan con él.
 

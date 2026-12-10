@@ -104,7 +104,7 @@ document.addEventListener('sf-alert-action', (event) => {
 |:---|:---|
 | Block | `sf-alert` |
 | Bestandteile | `sf-alert-buttons`, `sf-alert-content`, `sf-alert-supporting-text`, `sf-alert-text`, `sf-alert-wrap` |
-| Modifikatoren | `sf-alert--actions-under`, `sf-alert--default`, `sf-alert--flat`, `sf-alert--info`, `sf-alert--outlined`, `sf-alert--success`, `sf-alert--warning` |
+| Modifikatoren | `sf-alert--actions-under`, `sf-alert--default`, `sf-alert--error`, `sf-alert--flat`, `sf-alert--info`, `sf-alert--neutral`, `sf-alert--outlined`, `sf-alert--success`, `sf-alert--warning` |
 
 Die Klassen und Variablen stammen aus dem CSS der jeweiligen Version und werden mit ihr aktualisiert.
 

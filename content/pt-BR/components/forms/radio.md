@@ -112,7 +112,7 @@ whenLoader(() => SF.Loader.ready('Radio', (Radio) => {
 }));
 ```
 
-Os parâmetros incluem `title`, `description`, `help` (nome do ícone da dica), `size` (`1/2`, `1` ou `2`), `name`, `value`, `checked` e `disabled`. Com `type: 'font'`, a classe cria um grupo de cartões a partir de um modelo. Informe a quantidade em `count`, o modelo em `text`, as listas de valores e descrições em `value` e `description` e o número do cartão selecionado em `checked`. O componente aplica `attrs` ao campo e a classe de `attrs.class` ao contêiner.
+Os parâmetros incluem `title`, `description`, `help` (nome do ícone da dica), `size` (`1/2`, `1` ou `2`), `name`, `value`, `checked` e `disabled`. O componente aplica `attrs` ao campo e a classe de `attrs.class` ao contêiner.
 
 ## Classes
 

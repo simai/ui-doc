@@ -29,7 +29,7 @@ L'exemple ci-dessus montre le balisage minimal : `<span class="sf-featured-icon"
 
 `sf-featured-icon--soft`, `sf-featured-icon--solid` • [Référence](#classes)
 
-Pour la plupart des cartes, choisissez `sf-featured-icon--soft`, la teinte douce par défaut. Réservez `sf-featured-icon--solid`, un fond plein dans la couleur du rôle, à un seul accent principal. Les anciens noms `--medium`, `--light`, `--mid`, `--modern` et `--elevated` utilisent la teinte douce ; `--dark` utilise le fond plein. Ils restent disponibles jusqu’au 1ᵉʳ janvier 2027 et leur utilisation est consignée dans `SF.deprecations`. L’icône n’a pas d’ombre.
+Pour la plupart des cartes, choisissez `sf-featured-icon--soft`, la teinte douce par défaut. Réservez `sf-featured-icon--solid`, un fond plein dans la couleur du rôle, à un seul accent principal. L’icône n’a pas d’ombre.
 
 :::example {id="components/featured-icon/tones" label="Teinte douce et fond plein"}
 :::

@@ -112,7 +112,7 @@ whenLoader(() => SF.Loader.ready('Radio', (Radio) => {
 }));
 ```
 
-매개변수는 `title`, `description`, `help`(도움말 아이콘 이름), `size`(`1/2`, `1`, `2`), `name`, `value`, `checked`, `disabled`입니다. `type: 'font'`를 사용하면 전체 견본 그룹을 구성합니다. `count`은 타일 개수, `text`는 견본, `value`와 `description`은 값과 설명 배열, `checked`은 선택된 타일 번호입니다. `attrs`은 입력 요소에, `attrs.class`의 클래스는 래퍼에 적용됩니다.
+매개변수는 `title`, `description`, `help`(도움말 아이콘 이름), `size`(`1/2`, `1`, `2`), `name`, `value`, `checked`, `disabled`입니다. `attrs`은 입력 요소에, `attrs.class`의 클래스는 래퍼에 적용됩니다.
 
 ## 클래스
 

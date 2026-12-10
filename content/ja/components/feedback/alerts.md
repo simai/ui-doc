@@ -104,7 +104,7 @@ document.addEventListener('sf-alert-action', (event) => {
 |:---|:---|
 | ブロック | `sf-alert` |
 | 構成要素 | `sf-alert-buttons`, `sf-alert-content`, `sf-alert-supporting-text`, `sf-alert-text`, `sf-alert-wrap` |
-| モディファイザー | `sf-alert--actions-under`, `sf-alert--default`, `sf-alert--flat`, `sf-alert--info`, `sf-alert--outlined`, `sf-alert--success`, `sf-alert--warning` |
+| モディファイザー | `sf-alert--actions-under`, `sf-alert--default`, `sf-alert--error`, `sf-alert--flat`, `sf-alert--info`, `sf-alert--neutral`, `sf-alert--outlined`, `sf-alert--success`, `sf-alert--warning` |
 
 クラスと変数はリリース版の CSS から取得し、リリースに合わせて更新しています。
 

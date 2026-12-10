@@ -29,7 +29,7 @@ profile: reference
 
 `sf-featured-icon--soft`, `sf-featured-icon--solid` • [リファレンス](#クラス)
 
-2つのタイプがあります： `sf-featured-icon--soft` — デフォルトのソフトなトーン、ほとんどのカード用。 `sf-featured-icon--solid` — ロールの色で完全に塗りつぶす、1つの主要な強調用。以前の名前 `--medium`、 `--light`、 `--mid`、 `--modern` および `--elevated` はソフトなトーンを描きます。 `--dark` は塗りつぶしを表します。これらは2027-01-01まで有効で、 `SF.deprecations` で記録されています。サインの陰影は存在しません。
+2つのタイプがあります： `sf-featured-icon--soft` — デフォルトのソフトなトーン、ほとんどのカード用。 `sf-featured-icon--solid` — ロールの色で完全に塗りつぶす、1つの主要な強調用。アイコンに影は付きません。
 
 :::example {id="components/featured-icon/tones" label="ソフトなトーンとフェルト"}
 :::

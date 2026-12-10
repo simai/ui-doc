@@ -29,7 +29,7 @@ profile: reference
 
 `sf-featured-icon--soft`, `sf-featured-icon--solid` • [المرجع](#الأصناف)
 
-اختر `sf-featured-icon--soft`، النغمة اللينة الافتراضية، لمعظم البطاقات. استخدم `sf-featured-icon--solid`، ملء قوي في لون الدور، للكنة أساسية واحدة. يستخدم Legacy `--medium` و `--light` و `--mid` و `--modern` و `--elevated` النغمة الناعمة، ويستخدم `--dark` الملء الصلب. أنها تعمل حتى 2027-01-01 ويتم تسجيلها في `SF.deprecations`. الرمز ليس له ظل.
+اختر `sf-featured-icon--soft`، النغمة اللينة الافتراضية، لمعظم البطاقات. استخدم `sf-featured-icon--solid`، ملء قوي في لون الدور، للكنة أساسية واحدة. لا ظل للأيقونة.
 
 :::example {id="components/featured-icon/tones" label="لون هادئ وتعبئة مصمتة"}
 :::

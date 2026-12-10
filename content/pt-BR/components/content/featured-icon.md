@@ -29,7 +29,7 @@ O exemplo acima mostra a marcação mínima: `<span class="sf-featured-icon">` c
 
 `sf-featured-icon--soft`, `sf-featured-icon--solid` • [Referência](#classes)
 
-Para a maioria dos cartões, use o tom suave padrão `sf-featured-icon--soft`. Para um único destaque principal, use `sf-featured-icon--solid`, com preenchimento sólido na cor da função escolhida. Os nomes antigos `--medium`, `--light`, `--mid`, `--modern` e `--elevated` usam o tom suave, enquanto `--dark` usa preenchimento sólido. Todos constam em `SF.deprecations` e continuam disponíveis até 2027-01-01. O ícone não tem sombra.
+Para a maioria dos cartões, use o tom suave padrão `sf-featured-icon--soft`. Para um único destaque principal, use `sf-featured-icon--solid`, com preenchimento sólido na cor da função escolhida. O ícone não tem sombra.
 
 :::example {id="components/featured-icon/tones" label="Tom suave e preenchimento sólido"}
 :::

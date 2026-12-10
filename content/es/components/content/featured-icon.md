@@ -29,7 +29,7 @@ El marcado mínimo se muestra en el ejemplo anterior: `<span class="sf-featured-
 
 `sf-featured-icon--soft`, `sf-featured-icon--solid` · [Referencia](#clases)
 
-Hay dos variantes. `sf-featured-icon--soft` aplica el tono suave predeterminado, apropiado para la mayoría de las tarjetas. `sf-featured-icon--solid` rellena el fondo con el color del rol para destacar un único elemento principal. Los nombres anteriores `--medium`, `--light`, `--mid`, `--modern` y `--elevated` producen el tono suave, y `--dark` el relleno sólido. Funcionan hasta el 2027-01-01 y su uso se registra en `SF.deprecations`. El icono no tiene sombra.
+Hay dos variantes. `sf-featured-icon--soft` aplica el tono suave predeterminado, apropiado para la mayoría de las tarjetas. `sf-featured-icon--solid` rellena el fondo con el color del rol para destacar un único elemento principal. El icono no tiene sombra.
 
 :::example {id="components/featured-icon/tones" label="Tono suave y llenado"}
 :::

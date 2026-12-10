@@ -155,7 +155,7 @@ Ajoutez `open` à une branche pour étendre son sous-menu en charge. Le script l
 |:---|:---|
 | Bloc | `sf-menu` |
 | Éléments | `sf-menu-element`, `sf-menu-element--holds-current`, `sf-menu-element--level-1`, `sf-menu-element--level-2`, `sf-menu-element--level-3`, `sf-menu-element--level-4`, `sf-menu-element-external`, `sf-menu-element-icon`, `sf-menu-element-status`, `sf-menu-element-text`, `sf-menu-element-wrap`, `sf-menu-group-heading`, `sf-menu-group-label`, `sf-menu-item`, `sf-menu-item--group`, `sf-menu-item--has-submenu`, `sf-menu-region`, `sf-menu-region-column`, `sf-menu-region-columns`, `sf-menu-region-foot`, `sf-menu-region-head`, `sf-menu-region-link`, `sf-menu-region-list`, `sf-menu-region-list--small`, `sf-menu-region-small` |
-| Modificateurs | `sf-menu--documentation-tree`, `sf-menu--horizontal` |
+| Modificateurs | `sf-menu--documentation-tree`, `sf-menu--horizontal`, `sf-menu--rail` |
 
 Les listes de classes et de variables proviennent de la feuille de style distribuée avec le framework et sont mises à jour à chaque version.
 

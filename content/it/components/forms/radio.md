@@ -112,7 +112,7 @@ whenLoader(() => SF.Loader.ready('Radio', (Radio) => {
 }));
 ```
 
-I parametri sono `title`, `description`, `help` (nome dell’icona del suggerimento), `size` (`1/2`, `1`, `2`), `name`, `value`, `checked` e `disabled`. Con `type: 'font'` la classe genera un gruppo di riquadri. `count` stabilisce il numero di riquadri, `text` il modello, `value` e `description` gli array di valori e descrizioni, `checked` l’indice del riquadro selezionato. Gli attributi `attrs` si applicano all’input e la classe di `attrs.class` al contenitore.
+I parametri sono `title`, `description`, `help` (nome dell’icona del suggerimento), `size` (`1/2`, `1`, `2`), `name`, `value`, `checked` e `disabled`. Gli attributi `attrs` si applicano all’input e la classe di `attrs.class` al contenitore.
 
 ## Classi
 

@@ -125,7 +125,7 @@ handle.close();
 | :--- | :--- |
 | 区块 | `sf-toast` |
 | 组成部分 | `sf-toast-bottom`, `sf-toast-container`, `sf-toast-supporting-text`, `sf-toast-text`, `sf-toast-wrap` |
-| 修饰类 | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--success`, `sf-toast--warning` |
+| 修饰类 | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--info`, `sf-toast--neutral`, `sf-toast--success`, `sf-toast--warning` |
 
 类名和变量取自当前版本的 CSS，并随版本同步更新。
 

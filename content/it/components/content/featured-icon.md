@@ -29,7 +29,7 @@ L’esempio mostra il markup minimo: `<span class="sf-featured-icon">` con icona
 
 `sf-featured-icon--soft`, `sf-featured-icon--solid` • [riferimento](#classi)
 
-Sono disponibili due varianti. `sf-featured-icon--soft` — tonalità tenue predefinita, per la maggior parte delle schede; `sf-featured-icon--solid` — riempimento completo con il colore del ruolo, per un singolo accento principale. I nomi precedenti `--medium`, `--light`, `--mid`, `--modern` e `--elevated` disegnano il tono morbido, `--dark` il riempimento; sono validi fino al 2027-01-01 e sono indicati in `SF.deprecations`. Non ci sono ombre sul segno.
+Sono disponibili due varianti. `sf-featured-icon--soft` — tonalità tenue predefinita, per la maggior parte delle schede; `sf-featured-icon--solid` — riempimento completo con il colore del ruolo, per un singolo accento principale. L’icona non ha ombra.
 
 :::example {id="components/featured-icon/tones" label="Sfondo tenue e riempimento pieno"}
 :::

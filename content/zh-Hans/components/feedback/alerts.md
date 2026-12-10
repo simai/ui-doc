@@ -104,7 +104,7 @@ document.addEventListener('sf-alert-action', (event) => {
 | :--- | :--- |
 | 区块 | `sf-alert` |
 | 组成部分 | `sf-alert-buttons`, `sf-alert-content`, `sf-alert-supporting-text`, `sf-alert-text`, `sf-alert-wrap` |
-| 修饰类 | `sf-alert--actions-under`, `sf-alert--default`, `sf-alert--flat`, `sf-alert--info`, `sf-alert--outlined`, `sf-alert--success`, `sf-alert--warning` |
+| 修饰类 | `sf-alert--actions-under`, `sf-alert--default`, `sf-alert--error`, `sf-alert--flat`, `sf-alert--info`, `sf-alert--neutral`, `sf-alert--outlined`, `sf-alert--success`, `sf-alert--warning` |
 
 类名和变量取自当前版本的 CSS，并随版本同步更新。
 
