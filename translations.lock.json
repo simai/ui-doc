@@ -1074,11 +1074,12 @@
             "locale": "ar",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/buttons.md",
-            "source_sha256": "1c3f168b9c15f62dff914f9b37704ccc10ce958e8c52429ff0acf0878bc6f7bc",
+            "source_sha256": "de8c20afc5184fd5a1cbbd9b6b54292db45d1a5d9d0ca579765737e73c98bf0c",
             "source_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
             "target_path": "content/ar/components/actions/buttons.md",
-            "target_sha256": "62a063a0e51c7a058be5729451f01c7bed88966b5a285ad517ef9dfaec1af494",
-            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0"
+            "target_sha256": "1b680cdb5e9f30d8bc556a8b15f2b0e60a8be5afda93094af3fc86ef3caba1ae",
+            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/clipboard.md",
@@ -1134,11 +1135,12 @@
             "locale": "ar",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/icon-buttons.md",
-            "source_sha256": "e2494f28b375c61129a4d24b8b9cc7b1d3c9f04895827e2f1cbc1ff0f2a79aa7",
+            "source_sha256": "9bf9633b97f394fb8510c54bae0f7850e504cd5659cc439d1a4817640c75f56e",
             "source_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
             "target_path": "content/ar/components/actions/icon-buttons.md",
-            "target_sha256": "1bce808120576696544fc1747a45da858419fc10138294465bd8e2d2ed2a372d",
-            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee"
+            "target_sha256": "fd4a242844833507e0c93763e03b685f350bf34341cb2208f6fff7bfe867feb8",
+            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/index.md",
@@ -1230,11 +1232,12 @@
             "locale": "ar",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/featured-icon.md",
-            "source_sha256": "b79d246aac2c307b8607c053b32c1114f070a55c54c5c9a74c7307cff18882bc",
+            "source_sha256": "348573738d1b12216193e531b2da83e657a8f972602636b694b9db2a22fa0a68",
             "source_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
             "target_path": "content/ar/components/content/featured-icon.md",
-            "target_sha256": "d494e5accb27bf89fbd7a73067182e710e3d17214d721f4bb37384af67623894",
-            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176"
+            "target_sha256": "5b0f492f159ec6c6b734cff2d4e7540278542879659fe57bfcb427389c019b75",
+            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/content/figure.md",
@@ -1362,11 +1365,12 @@
             "locale": "ar",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/alerts.md",
-            "source_sha256": "40af9a8d17129afea2145ff29eddb710a44ace4eceb04a5cf0d11a1ca6b0bf3b",
+            "source_sha256": "c1afca6446484f4159e65bebc7e2dc80af5d82a406e747e6f3668eaa8d333f1f",
             "source_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
             "target_path": "content/ar/components/feedback/alerts.md",
-            "target_sha256": "ec1393e6f0ece8d8d22529e23c07377ed3a9f1d4b0d88f2f6d6f0c8874ea7cc0",
-            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c"
+            "target_sha256": "cefe8a14d6f9c027a839cd793573655bc14aa8cfd4ef46b66f9673d4d43154db",
+            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/badges.md",
@@ -1374,11 +1378,12 @@
             "locale": "ar",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/badges.md",
-            "source_sha256": "49bdab3dfee2819856ee79d4dfa922ed57f4f4db42542661f4f4427f7d4999bf",
+            "source_sha256": "c330fe307a7081dc258f46ca190a382c1e15aa0283914d7d542daa9a58d4c174",
             "source_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
             "target_path": "content/ar/components/feedback/badges.md",
-            "target_sha256": "d63aaefe04ee1301528c1b33a716c02110a37a2677003eea0b2bf2e424b86675",
-            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b"
+            "target_sha256": "85132a7914e07ea826d2b6484273163d3a71c0472b81cecf442aedde59e0708d",
+            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/dot.md",
@@ -1482,11 +1487,12 @@
             "locale": "ar",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/toast.md",
-            "source_sha256": "7d42a727fc33c992cf00eaebaa946b2b947cbd56b03b9c54233b174dfb98c751",
+            "source_sha256": "81d483d01e9568ecd03cc5de9d642dbacc660a4109451262a11a26eb57a327e3",
             "source_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
             "target_path": "content/ar/components/feedback/toast.md",
-            "target_sha256": "2c9c2d8ce411779af321de3f0c1dc7f2b13a9cc452a11d181f1b8f5de6026477",
-            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15"
+            "target_sha256": "15488b9e0403741deaae26211d6c88cdd316316ad348f29ae2e19e4500175e03",
+            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/checkbox.md",
@@ -1578,11 +1584,12 @@
             "locale": "ar",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/radio.md",
-            "source_sha256": "677c70f855861630bb668c2801370d11555f81a2137fce55c92595880956e35a",
+            "source_sha256": "8b157e82882c97578489b4f5a03b0e97eb5fd638c21180f4eb52ae17ab318416",
             "source_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
             "target_path": "content/ar/components/forms/radio.md",
-            "target_sha256": "777318e0b38ec43c60e381a7504441de268a17459c9e17448a35fcac9e2ac146",
-            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93"
+            "target_sha256": "a73649b1bb68d21f7607b15420dc8863e2597779a8c08566aae2319367529b2f",
+            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/range-slider.md",
@@ -1734,11 +1741,12 @@
             "locale": "ar",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/menu.md",
-            "source_sha256": "bc0d8cd6d90fd759420d5cc31ae8053a623cbfe5ef9b57ad6a7dc763732fbbce",
+            "source_sha256": "76bf01056af006473331008e0072a16f1f681d97ec959725b513b429738a2341",
             "source_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
             "target_path": "content/ar/components/navigation/menu.md",
-            "target_sha256": "7447ef613408e0f1e8c81bff0f1a4279f5cba2e62de533988ce07d694724f044",
-            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84"
+            "target_sha256": "0a0ed5f511357dbe839cf0b2122490ef7116a3024a9f6ba1c53b1797ff666e4e",
+            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/navigation/pagination.md",
@@ -3786,11 +3794,12 @@
             "locale": "ar",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/names.md",
-            "source_sha256": "e4e3f4e804d903d7fa91b206913f5622a69d6b72ed698ff69e53265494d899a4",
-            "source_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294",
+            "source_sha256": "bb1e80f7a12a7d8cbb59ab5eb8833dc3be11c8a01b5ca1fcb1306a82289f6933",
+            "source_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
             "target_path": "content/ar/guide/smart-components/names.md",
-            "target_sha256": "7cdc6722ee394b2bec9ec421d0a4b618bdd2df384ca593ff6ec000ee5944c06d",
-            "target_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294"
+            "target_sha256": "df645d816eb2bae0039623983b07d003a0baa7310c10be36a9b4da75176bb167",
+            "target_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "guide/smart-components/packages.md",
@@ -10074,11 +10083,12 @@
             "locale": "de",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/buttons.md",
-            "source_sha256": "1c3f168b9c15f62dff914f9b37704ccc10ce958e8c52429ff0acf0878bc6f7bc",
+            "source_sha256": "de8c20afc5184fd5a1cbbd9b6b54292db45d1a5d9d0ca579765737e73c98bf0c",
             "source_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
             "target_path": "content/de/components/actions/buttons.md",
-            "target_sha256": "31e0a37d2f7be959cbcf61fa963bd265cf493bc6f028341a046c8db1fb251396",
-            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0"
+            "target_sha256": "09df979015d0fc8b683e5e37428ed1ad5d55a644a885dc40087b14ed11bd404e",
+            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/clipboard.md",
@@ -10134,11 +10144,12 @@
             "locale": "de",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/icon-buttons.md",
-            "source_sha256": "e2494f28b375c61129a4d24b8b9cc7b1d3c9f04895827e2f1cbc1ff0f2a79aa7",
+            "source_sha256": "9bf9633b97f394fb8510c54bae0f7850e504cd5659cc439d1a4817640c75f56e",
             "source_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
             "target_path": "content/de/components/actions/icon-buttons.md",
-            "target_sha256": "40da27d9a25d1f8fbe3db4ffda8ff72e6bc75b7ce7581bbc0c3cbba0a56f9fd4",
-            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee"
+            "target_sha256": "4861075281b6de5bf69bf8f16ef57448110d7efd005ba2823627891431270553",
+            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/index.md",
@@ -10230,11 +10241,12 @@
             "locale": "de",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/featured-icon.md",
-            "source_sha256": "b79d246aac2c307b8607c053b32c1114f070a55c54c5c9a74c7307cff18882bc",
+            "source_sha256": "348573738d1b12216193e531b2da83e657a8f972602636b694b9db2a22fa0a68",
             "source_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
             "target_path": "content/de/components/content/featured-icon.md",
-            "target_sha256": "8cfb900f6ef2d7c599cf8d85772b6835a9bd609d273138ec198e10e8f666b55a",
-            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176"
+            "target_sha256": "bf4500bb83d248e3d064361b99e92e894d0461f181132adeae0cca27b4046028",
+            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/content/figure.md",
@@ -10362,11 +10374,12 @@
             "locale": "de",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/alerts.md",
-            "source_sha256": "40af9a8d17129afea2145ff29eddb710a44ace4eceb04a5cf0d11a1ca6b0bf3b",
+            "source_sha256": "c1afca6446484f4159e65bebc7e2dc80af5d82a406e747e6f3668eaa8d333f1f",
             "source_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
             "target_path": "content/de/components/feedback/alerts.md",
-            "target_sha256": "502d3cae3f1d211cbac41eb1c8649a6044ec8b14aa97afbc0fca07cf7c677ded",
-            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c"
+            "target_sha256": "8c91002efe3688ad3416dadb4c15129185551390215d023170df93ee6a75cf2a",
+            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/badges.md",
@@ -10374,11 +10387,12 @@
             "locale": "de",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/badges.md",
-            "source_sha256": "49bdab3dfee2819856ee79d4dfa922ed57f4f4db42542661f4f4427f7d4999bf",
+            "source_sha256": "c330fe307a7081dc258f46ca190a382c1e15aa0283914d7d542daa9a58d4c174",
             "source_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
             "target_path": "content/de/components/feedback/badges.md",
-            "target_sha256": "61fc9bff21674dc9f01f34dd49df541d1f73007db85de3c51c031cbb703534d1",
-            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b"
+            "target_sha256": "c2031adbec8a259e62daf358594aaca74a3837606a20b168202f55ce15678c7c",
+            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/dot.md",
@@ -10482,11 +10496,12 @@
             "locale": "de",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/toast.md",
-            "source_sha256": "7d42a727fc33c992cf00eaebaa946b2b947cbd56b03b9c54233b174dfb98c751",
+            "source_sha256": "81d483d01e9568ecd03cc5de9d642dbacc660a4109451262a11a26eb57a327e3",
             "source_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
             "target_path": "content/de/components/feedback/toast.md",
-            "target_sha256": "bc1a4648963f4cf540dc0b5f11896c3b4dd0ecde22b79c23f3ef652d0e92ab42",
-            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15"
+            "target_sha256": "63df78e56e15b30f4cb7567141f452dcf62453b4925badf60a369ffc9a4f426a",
+            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/checkbox.md",
@@ -10578,11 +10593,12 @@
             "locale": "de",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/radio.md",
-            "source_sha256": "677c70f855861630bb668c2801370d11555f81a2137fce55c92595880956e35a",
+            "source_sha256": "8b157e82882c97578489b4f5a03b0e97eb5fd638c21180f4eb52ae17ab318416",
             "source_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
             "target_path": "content/de/components/forms/radio.md",
-            "target_sha256": "a5f79de0f266ad2c2fadd7ac96a84d898cf4927c67450fe39225070c861c18f7",
-            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93"
+            "target_sha256": "baad4211e845ee65113f7d7d863f9abafd1616bdbe995638d058fe7a78a1027d",
+            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/range-slider.md",
@@ -10734,11 +10750,12 @@
             "locale": "de",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/menu.md",
-            "source_sha256": "bc0d8cd6d90fd759420d5cc31ae8053a623cbfe5ef9b57ad6a7dc763732fbbce",
+            "source_sha256": "76bf01056af006473331008e0072a16f1f681d97ec959725b513b429738a2341",
             "source_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
             "target_path": "content/de/components/navigation/menu.md",
-            "target_sha256": "2eb58d36ab3df6b4b798a33675a68bc1b3a17f09a8de244882b3f23933ab25e4",
-            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84"
+            "target_sha256": "c9089370a88dd2c747a95c7106a3fdb7898ea725187c364d4f378d5f9e222f98",
+            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/navigation/pagination.md",
@@ -12786,11 +12803,12 @@
             "locale": "de",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/names.md",
-            "source_sha256": "e4e3f4e804d903d7fa91b206913f5622a69d6b72ed698ff69e53265494d899a4",
-            "source_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294",
+            "source_sha256": "bb1e80f7a12a7d8cbb59ab5eb8833dc3be11c8a01b5ca1fcb1306a82289f6933",
+            "source_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
             "target_path": "content/de/guide/smart-components/names.md",
-            "target_sha256": "a7cb4fd1c59d8a148a3fcaee393850a7da15a61e1ad7316e2ebd704d331f1bc9",
-            "target_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294"
+            "target_sha256": "31899c8aeb3be6cd8f89f970688784b53fab5af262c5a6ed5584d186c5d4819f",
+            "target_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "guide/smart-components/packages.md",
@@ -19074,11 +19092,12 @@
             "locale": "en",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/buttons.md",
-            "source_sha256": "1c3f168b9c15f62dff914f9b37704ccc10ce958e8c52429ff0acf0878bc6f7bc",
+            "source_sha256": "de8c20afc5184fd5a1cbbd9b6b54292db45d1a5d9d0ca579765737e73c98bf0c",
             "source_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
             "target_path": "content/en/components/actions/buttons.md",
-            "target_sha256": "4b4b05d44f6ab7ea2c6df9748edbb171e105e30c46671959680b02b9c04894f8",
-            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0"
+            "target_sha256": "c641499bbaa31741d691639c9e930bfdda0e0ae9f575deb34a072ed368e74bbb",
+            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/clipboard.md",
@@ -19134,11 +19153,12 @@
             "locale": "en",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/icon-buttons.md",
-            "source_sha256": "e2494f28b375c61129a4d24b8b9cc7b1d3c9f04895827e2f1cbc1ff0f2a79aa7",
+            "source_sha256": "9bf9633b97f394fb8510c54bae0f7850e504cd5659cc439d1a4817640c75f56e",
             "source_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
             "target_path": "content/en/components/actions/icon-buttons.md",
-            "target_sha256": "966c72d848c93348aaac54b2d7a71d05c505375fac5d594b5ff035c1005edafb",
-            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee"
+            "target_sha256": "8b644371a5e64b7c7f4ff0096b50da82a6432aed617b1ca1ca69de609c97ca8c",
+            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/index.md",
@@ -19230,11 +19250,12 @@
             "locale": "en",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/featured-icon.md",
-            "source_sha256": "b79d246aac2c307b8607c053b32c1114f070a55c54c5c9a74c7307cff18882bc",
+            "source_sha256": "348573738d1b12216193e531b2da83e657a8f972602636b694b9db2a22fa0a68",
             "source_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
             "target_path": "content/en/components/content/featured-icon.md",
-            "target_sha256": "540b9b2f52d76a7294dd14a8fbfd368db362e6ed60846fde18c8a04bba848f45",
-            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176"
+            "target_sha256": "3c39549b42333bedcf93a367b222193205f56b10d5c8eec44750ee8540e803c0",
+            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/content/figure.md",
@@ -19362,11 +19383,12 @@
             "locale": "en",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/alerts.md",
-            "source_sha256": "40af9a8d17129afea2145ff29eddb710a44ace4eceb04a5cf0d11a1ca6b0bf3b",
+            "source_sha256": "c1afca6446484f4159e65bebc7e2dc80af5d82a406e747e6f3668eaa8d333f1f",
             "source_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
             "target_path": "content/en/components/feedback/alerts.md",
-            "target_sha256": "415095f3bfa3275f889af391cc4e473f32ca3358615140fe6db87c998e5fab63",
-            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c"
+            "target_sha256": "b27b8313827444b0fb03d0e32e05fce6fa1856b0a3e5ef9b0d2745d1c3b23f11",
+            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/badges.md",
@@ -19374,11 +19396,12 @@
             "locale": "en",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/badges.md",
-            "source_sha256": "49bdab3dfee2819856ee79d4dfa922ed57f4f4db42542661f4f4427f7d4999bf",
+            "source_sha256": "c330fe307a7081dc258f46ca190a382c1e15aa0283914d7d542daa9a58d4c174",
             "source_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
             "target_path": "content/en/components/feedback/badges.md",
-            "target_sha256": "c90fa83ca9c470ba66b79cdc9cc432c6bf812fc88be22060ea86fc781903c936",
-            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b"
+            "target_sha256": "9ca9b30f66b49bfec95b9b33e6081448ccd0eb2685a4f3e188922c097644bf2a",
+            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/dot.md",
@@ -19482,11 +19505,12 @@
             "locale": "en",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/toast.md",
-            "source_sha256": "7d42a727fc33c992cf00eaebaa946b2b947cbd56b03b9c54233b174dfb98c751",
+            "source_sha256": "81d483d01e9568ecd03cc5de9d642dbacc660a4109451262a11a26eb57a327e3",
             "source_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
             "target_path": "content/en/components/feedback/toast.md",
-            "target_sha256": "0545f2053afe0944a43b585dccb93fd31f22e130ea87a980adc7c942b375a327",
-            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15"
+            "target_sha256": "32cbef14f31cdc87dcb3219aef6d5fc89a2948633a28637ec30f07a79e1d5968",
+            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/checkbox.md",
@@ -19578,11 +19602,12 @@
             "locale": "en",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/radio.md",
-            "source_sha256": "677c70f855861630bb668c2801370d11555f81a2137fce55c92595880956e35a",
+            "source_sha256": "8b157e82882c97578489b4f5a03b0e97eb5fd638c21180f4eb52ae17ab318416",
             "source_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
             "target_path": "content/en/components/forms/radio.md",
-            "target_sha256": "10f31168049cc369fefb33d43c3e7cc2aa726eedcf1a250cde92c3a4a7109c6d",
-            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93"
+            "target_sha256": "1f524667112c2b942ffd8550d5aad736db5805603ff8542de1979e7a946d7d68",
+            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/range-slider.md",
@@ -19734,11 +19759,12 @@
             "locale": "en",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/menu.md",
-            "source_sha256": "bc0d8cd6d90fd759420d5cc31ae8053a623cbfe5ef9b57ad6a7dc763732fbbce",
+            "source_sha256": "76bf01056af006473331008e0072a16f1f681d97ec959725b513b429738a2341",
             "source_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
             "target_path": "content/en/components/navigation/menu.md",
-            "target_sha256": "5fae328a206bbeda9d12b6e4f582328b55732b6e66f5c39a74bcbcceb7a24ad0",
-            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84"
+            "target_sha256": "8409af67dbd8b8e97b39a2b522f0e45383d8504c235278adc0f0c3021d8be714",
+            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/navigation/pagination.md",
@@ -21786,11 +21812,12 @@
             "locale": "en",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/names.md",
-            "source_sha256": "e4e3f4e804d903d7fa91b206913f5622a69d6b72ed698ff69e53265494d899a4",
-            "source_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294",
+            "source_sha256": "bb1e80f7a12a7d8cbb59ab5eb8833dc3be11c8a01b5ca1fcb1306a82289f6933",
+            "source_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
             "target_path": "content/en/guide/smart-components/names.md",
-            "target_sha256": "9b33f12ce255e49c78f57c425a0c4a1639b8b28e94c98497be70ae5c5460da2b",
-            "target_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294"
+            "target_sha256": "27ca6e92565e44735d96640dd3194a3235cd7622d96a3adc21423ac1eb368db2",
+            "target_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "guide/smart-components/packages.md",
@@ -28074,11 +28101,12 @@
             "locale": "es",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/buttons.md",
-            "source_sha256": "1c3f168b9c15f62dff914f9b37704ccc10ce958e8c52429ff0acf0878bc6f7bc",
+            "source_sha256": "de8c20afc5184fd5a1cbbd9b6b54292db45d1a5d9d0ca579765737e73c98bf0c",
             "source_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
             "target_path": "content/es/components/actions/buttons.md",
-            "target_sha256": "700f02d53cacce86e57295f884fad124726dd80582f3e215a8e4fd3288d18fbe",
-            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0"
+            "target_sha256": "ebbb9a4b334792016a2a5bb217a8e115714004018281022296f2f08badef3567",
+            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/clipboard.md",
@@ -28134,11 +28162,12 @@
             "locale": "es",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/icon-buttons.md",
-            "source_sha256": "e2494f28b375c61129a4d24b8b9cc7b1d3c9f04895827e2f1cbc1ff0f2a79aa7",
+            "source_sha256": "9bf9633b97f394fb8510c54bae0f7850e504cd5659cc439d1a4817640c75f56e",
             "source_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
             "target_path": "content/es/components/actions/icon-buttons.md",
-            "target_sha256": "3fda8ca4412c23a69a3448edd73e4cc2577604b338dd5c6a6d944afda0724ddf",
-            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee"
+            "target_sha256": "772794528594287c8a13591820d79572f6e8321c3d525cb5cdb4065cfbe5f05b",
+            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/index.md",
@@ -28230,11 +28259,12 @@
             "locale": "es",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/featured-icon.md",
-            "source_sha256": "b79d246aac2c307b8607c053b32c1114f070a55c54c5c9a74c7307cff18882bc",
+            "source_sha256": "348573738d1b12216193e531b2da83e657a8f972602636b694b9db2a22fa0a68",
             "source_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
             "target_path": "content/es/components/content/featured-icon.md",
-            "target_sha256": "67d6848e7a73a5e06629e389aaddc3b27cde81da45b15e44cd57701646bb40dc",
-            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176"
+            "target_sha256": "fb860d2709a77116b1182de42931142533f4197a0c10b1a4e02ced1a7d5ce4bc",
+            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/content/figure.md",
@@ -28362,11 +28392,12 @@
             "locale": "es",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/alerts.md",
-            "source_sha256": "40af9a8d17129afea2145ff29eddb710a44ace4eceb04a5cf0d11a1ca6b0bf3b",
+            "source_sha256": "c1afca6446484f4159e65bebc7e2dc80af5d82a406e747e6f3668eaa8d333f1f",
             "source_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
             "target_path": "content/es/components/feedback/alerts.md",
-            "target_sha256": "7e16225371396fbeee715832a9ae20e331dfe8df85280a0c05faffcdeec23324",
-            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c"
+            "target_sha256": "3309c042ad32f3c2d1ab6bcf5ada3cb1af1d881d49beeef1015ba3f35ed35912",
+            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/badges.md",
@@ -28374,11 +28405,12 @@
             "locale": "es",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/badges.md",
-            "source_sha256": "49bdab3dfee2819856ee79d4dfa922ed57f4f4db42542661f4f4427f7d4999bf",
+            "source_sha256": "c330fe307a7081dc258f46ca190a382c1e15aa0283914d7d542daa9a58d4c174",
             "source_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
             "target_path": "content/es/components/feedback/badges.md",
-            "target_sha256": "ae4d2f026450b747dba17eed0592930e2ea7dd968c936a7d4868afde6427c6b3",
-            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b"
+            "target_sha256": "8090296c9dfa7dadd7ea0883db3b5141a53d8698cc031b0bf0c22a3e7332d90b",
+            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/dot.md",
@@ -28482,11 +28514,12 @@
             "locale": "es",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/toast.md",
-            "source_sha256": "7d42a727fc33c992cf00eaebaa946b2b947cbd56b03b9c54233b174dfb98c751",
+            "source_sha256": "81d483d01e9568ecd03cc5de9d642dbacc660a4109451262a11a26eb57a327e3",
             "source_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
             "target_path": "content/es/components/feedback/toast.md",
-            "target_sha256": "67182d742f480b3ff1b3588c1ce95c6c0926755a5e732c537845bee7e52660a2",
-            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15"
+            "target_sha256": "8eb07a635d339b3dc2580183d90c2bb3e97462da4d852dcab1b9ff47616e8cd6",
+            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/checkbox.md",
@@ -28578,11 +28611,12 @@
             "locale": "es",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/radio.md",
-            "source_sha256": "677c70f855861630bb668c2801370d11555f81a2137fce55c92595880956e35a",
+            "source_sha256": "8b157e82882c97578489b4f5a03b0e97eb5fd638c21180f4eb52ae17ab318416",
             "source_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
             "target_path": "content/es/components/forms/radio.md",
-            "target_sha256": "49b001e2591091197cdd5b6a63835f2529dc883e2e59cb74824ada5797043805",
-            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93"
+            "target_sha256": "8c6f0b4d857cfb28b1635e09ea63668128b74fd820988c6641d64f042e3db709",
+            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/range-slider.md",
@@ -28734,11 +28768,12 @@
             "locale": "es",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/menu.md",
-            "source_sha256": "bc0d8cd6d90fd759420d5cc31ae8053a623cbfe5ef9b57ad6a7dc763732fbbce",
+            "source_sha256": "76bf01056af006473331008e0072a16f1f681d97ec959725b513b429738a2341",
             "source_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
             "target_path": "content/es/components/navigation/menu.md",
-            "target_sha256": "9a82e7e8ae044b3a93f4fd2885a3391b6c7ed22df9f34216495246704ebfb469",
-            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84"
+            "target_sha256": "d12e9fec99620a7673ccd9e3e80b5b43d69e6e4317af7c74f841b4abcb1905c5",
+            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/navigation/pagination.md",
@@ -30786,11 +30821,12 @@
             "locale": "es",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/names.md",
-            "source_sha256": "e4e3f4e804d903d7fa91b206913f5622a69d6b72ed698ff69e53265494d899a4",
-            "source_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294",
+            "source_sha256": "bb1e80f7a12a7d8cbb59ab5eb8833dc3be11c8a01b5ca1fcb1306a82289f6933",
+            "source_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
             "target_path": "content/es/guide/smart-components/names.md",
-            "target_sha256": "8149e1c537385b9242be0a83b8644a681367e30ee9d920c73f238ae5d3dd2575",
-            "target_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294"
+            "target_sha256": "181a49737a0dadfaffa58d103ebd6759ee3be9fc595aa5dae3bea998ca5d619d",
+            "target_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "guide/smart-components/packages.md",
@@ -37074,11 +37110,12 @@
             "locale": "fr",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/buttons.md",
-            "source_sha256": "1c3f168b9c15f62dff914f9b37704ccc10ce958e8c52429ff0acf0878bc6f7bc",
+            "source_sha256": "de8c20afc5184fd5a1cbbd9b6b54292db45d1a5d9d0ca579765737e73c98bf0c",
             "source_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
             "target_path": "content/fr/components/actions/buttons.md",
-            "target_sha256": "5c17727450946388abbc9427a728748b6a3bd3a0f5e3c67760f7d27a4c9d8e55",
-            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0"
+            "target_sha256": "dfcc3c40e3a6d713105abeb07cda80fe8e1f03e7f37c156c0e6dbaf908569f55",
+            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/clipboard.md",
@@ -37134,11 +37171,12 @@
             "locale": "fr",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/icon-buttons.md",
-            "source_sha256": "e2494f28b375c61129a4d24b8b9cc7b1d3c9f04895827e2f1cbc1ff0f2a79aa7",
+            "source_sha256": "9bf9633b97f394fb8510c54bae0f7850e504cd5659cc439d1a4817640c75f56e",
             "source_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
             "target_path": "content/fr/components/actions/icon-buttons.md",
-            "target_sha256": "5315529e727e14e513c7f4dcd4d8fcd53cbf69ba8dd3ede2ca5894c3c6470b7f",
-            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee"
+            "target_sha256": "9d2d71935623b941fe914dbb273a40863c3d87ed36c1c7def795a27bebe6dadd",
+            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/index.md",
@@ -37230,11 +37268,12 @@
             "locale": "fr",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/featured-icon.md",
-            "source_sha256": "b79d246aac2c307b8607c053b32c1114f070a55c54c5c9a74c7307cff18882bc",
+            "source_sha256": "348573738d1b12216193e531b2da83e657a8f972602636b694b9db2a22fa0a68",
             "source_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
             "target_path": "content/fr/components/content/featured-icon.md",
-            "target_sha256": "dc9d21ebfae2ffbc2d3070c3824f9d84059b99deb66d6b40d09cc12c82291d51",
-            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176"
+            "target_sha256": "6374969c851a5352ac460aba9e9df21a2838971032adb23769d0aae0b8aadd73",
+            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/content/figure.md",
@@ -37362,11 +37401,12 @@
             "locale": "fr",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/alerts.md",
-            "source_sha256": "40af9a8d17129afea2145ff29eddb710a44ace4eceb04a5cf0d11a1ca6b0bf3b",
+            "source_sha256": "c1afca6446484f4159e65bebc7e2dc80af5d82a406e747e6f3668eaa8d333f1f",
             "source_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
             "target_path": "content/fr/components/feedback/alerts.md",
-            "target_sha256": "df8ede1511240be5824fa04c28fc72d27e6e9909535ae2bf02f3aaa72df2056e",
-            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c"
+            "target_sha256": "34b0c007cc78f8ff3378af7378aea9442581d5e1b6175690a9f0ce34304d7b33",
+            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/badges.md",
@@ -37374,11 +37414,12 @@
             "locale": "fr",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/badges.md",
-            "source_sha256": "49bdab3dfee2819856ee79d4dfa922ed57f4f4db42542661f4f4427f7d4999bf",
+            "source_sha256": "c330fe307a7081dc258f46ca190a382c1e15aa0283914d7d542daa9a58d4c174",
             "source_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
             "target_path": "content/fr/components/feedback/badges.md",
-            "target_sha256": "3c5d017dca5639cafe2252752ac8c8ead17bf527af80b154260073a15d54ba0f",
-            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b"
+            "target_sha256": "8e2d6ec577f0df616357f9981622643183f8969c696a829d71904776b8d16730",
+            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/dot.md",
@@ -37482,11 +37523,12 @@
             "locale": "fr",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/toast.md",
-            "source_sha256": "7d42a727fc33c992cf00eaebaa946b2b947cbd56b03b9c54233b174dfb98c751",
+            "source_sha256": "81d483d01e9568ecd03cc5de9d642dbacc660a4109451262a11a26eb57a327e3",
             "source_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
             "target_path": "content/fr/components/feedback/toast.md",
-            "target_sha256": "60c8598c1e8c9d58075866eed41b17280202e521342c2beaf7717d42b107c70b",
-            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15"
+            "target_sha256": "61bf8be5900b033bf3f1b26e7686f6b2ac141e8a7f37506ce35d8bd304592814",
+            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/checkbox.md",
@@ -37578,11 +37620,12 @@
             "locale": "fr",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/radio.md",
-            "source_sha256": "677c70f855861630bb668c2801370d11555f81a2137fce55c92595880956e35a",
+            "source_sha256": "8b157e82882c97578489b4f5a03b0e97eb5fd638c21180f4eb52ae17ab318416",
             "source_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
             "target_path": "content/fr/components/forms/radio.md",
-            "target_sha256": "3495bac5248df3a3934425ed25b0507b345108a84957a6a7225541b9767bc0d9",
-            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93"
+            "target_sha256": "70aeefdbf7a398262b7180067271c96953c4896e0613534e532d7b0cee864441",
+            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/range-slider.md",
@@ -37734,11 +37777,12 @@
             "locale": "fr",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/menu.md",
-            "source_sha256": "bc0d8cd6d90fd759420d5cc31ae8053a623cbfe5ef9b57ad6a7dc763732fbbce",
+            "source_sha256": "76bf01056af006473331008e0072a16f1f681d97ec959725b513b429738a2341",
             "source_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
             "target_path": "content/fr/components/navigation/menu.md",
-            "target_sha256": "64f044855ce705bad0d353a723a1cc05921186dd3f71b9c9886c517e166404f4",
-            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84"
+            "target_sha256": "7b39c39787d5664e0b2ffd717529b56f21b3ab49e2a658aa6da89c4bfc0101f0",
+            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/navigation/pagination.md",
@@ -39786,11 +39830,12 @@
             "locale": "fr",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/names.md",
-            "source_sha256": "e4e3f4e804d903d7fa91b206913f5622a69d6b72ed698ff69e53265494d899a4",
-            "source_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294",
+            "source_sha256": "bb1e80f7a12a7d8cbb59ab5eb8833dc3be11c8a01b5ca1fcb1306a82289f6933",
+            "source_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
             "target_path": "content/fr/guide/smart-components/names.md",
-            "target_sha256": "7d524e745ac8627018a6ee1d42e944b541c69b3171be422fd3a96a0e8a76d96d",
-            "target_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294"
+            "target_sha256": "c786b89df3453f715aee85d5e69f8bd73ed8b06da154f957b9f6efffd594d84d",
+            "target_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "guide/smart-components/packages.md",
@@ -46074,11 +46119,12 @@
             "locale": "it",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/buttons.md",
-            "source_sha256": "1c3f168b9c15f62dff914f9b37704ccc10ce958e8c52429ff0acf0878bc6f7bc",
+            "source_sha256": "de8c20afc5184fd5a1cbbd9b6b54292db45d1a5d9d0ca579765737e73c98bf0c",
             "source_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
             "target_path": "content/it/components/actions/buttons.md",
-            "target_sha256": "552e0681eea799bf4eb901fdc01360b26949adc238fe1a87ba55a1a5fd8b2161",
-            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0"
+            "target_sha256": "0023496e8f01b69eed00a82b428cc4f64e4194bd4f5d0a314aa25cf6a5ab0399",
+            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/clipboard.md",
@@ -46134,11 +46180,12 @@
             "locale": "it",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/icon-buttons.md",
-            "source_sha256": "e2494f28b375c61129a4d24b8b9cc7b1d3c9f04895827e2f1cbc1ff0f2a79aa7",
+            "source_sha256": "9bf9633b97f394fb8510c54bae0f7850e504cd5659cc439d1a4817640c75f56e",
             "source_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
             "target_path": "content/it/components/actions/icon-buttons.md",
-            "target_sha256": "4103b1ef55d1a8b27fddcc1f7364e00f2e53fc3fa66d9c7f098cf3d765e95c6d",
-            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee"
+            "target_sha256": "724911de4cabc59f2ee783cd4dec57b27df925d4b7269fd3bcc83d6d7e2e8881",
+            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/index.md",
@@ -46230,11 +46277,12 @@
             "locale": "it",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/featured-icon.md",
-            "source_sha256": "b79d246aac2c307b8607c053b32c1114f070a55c54c5c9a74c7307cff18882bc",
+            "source_sha256": "348573738d1b12216193e531b2da83e657a8f972602636b694b9db2a22fa0a68",
             "source_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
             "target_path": "content/it/components/content/featured-icon.md",
-            "target_sha256": "cce0294b230bb60f2bb23e7c97262bc1e8c45670c2c04e82db16e01b0ae19167",
-            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176"
+            "target_sha256": "0ff38200bbf82ab8ddd1850fbf78a96691b881362bf231ea0d6d89299423a4cf",
+            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/content/figure.md",
@@ -46362,11 +46410,12 @@
             "locale": "it",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/alerts.md",
-            "source_sha256": "40af9a8d17129afea2145ff29eddb710a44ace4eceb04a5cf0d11a1ca6b0bf3b",
+            "source_sha256": "c1afca6446484f4159e65bebc7e2dc80af5d82a406e747e6f3668eaa8d333f1f",
             "source_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
             "target_path": "content/it/components/feedback/alerts.md",
-            "target_sha256": "4340fcd0af43c8518b8133bebb9c4913fb13d34ccbe8bf36412b927d453a5ddf",
-            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c"
+            "target_sha256": "7f57f833622237f833906efe38c2b06016377b71b655a1b43c44464435f6a8e1",
+            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/badges.md",
@@ -46374,11 +46423,12 @@
             "locale": "it",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/badges.md",
-            "source_sha256": "49bdab3dfee2819856ee79d4dfa922ed57f4f4db42542661f4f4427f7d4999bf",
+            "source_sha256": "c330fe307a7081dc258f46ca190a382c1e15aa0283914d7d542daa9a58d4c174",
             "source_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
             "target_path": "content/it/components/feedback/badges.md",
-            "target_sha256": "f976e75ee750b68d5c9b6d8dd843fcd5902206dd1acc9fd1f4a9e4a66440570e",
-            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b"
+            "target_sha256": "28f2c4b519267febed68db21802cd45c016d3b8aef74b333588f7d77cc85ddee",
+            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/dot.md",
@@ -46482,11 +46532,12 @@
             "locale": "it",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/toast.md",
-            "source_sha256": "7d42a727fc33c992cf00eaebaa946b2b947cbd56b03b9c54233b174dfb98c751",
+            "source_sha256": "81d483d01e9568ecd03cc5de9d642dbacc660a4109451262a11a26eb57a327e3",
             "source_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
             "target_path": "content/it/components/feedback/toast.md",
-            "target_sha256": "145c096b7417b202a9c67ee66a59dd18633f906035a938aa5f117bf807260118",
-            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15"
+            "target_sha256": "2b5a758a83d7fd34a7d697699c161938817fa791fb1896b083df1dc71726bd56",
+            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/checkbox.md",
@@ -46578,11 +46629,12 @@
             "locale": "it",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/radio.md",
-            "source_sha256": "677c70f855861630bb668c2801370d11555f81a2137fce55c92595880956e35a",
+            "source_sha256": "8b157e82882c97578489b4f5a03b0e97eb5fd638c21180f4eb52ae17ab318416",
             "source_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
             "target_path": "content/it/components/forms/radio.md",
-            "target_sha256": "b4b30dcb53dd27debfae797bd8835af6f1d3f1ff3caaac0653453700a5e87087",
-            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93"
+            "target_sha256": "f07ebbb7816c74bbd30a3b026026d10ea99d4c436cb800bb4b9ccfb3458299c1",
+            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/range-slider.md",
@@ -46734,11 +46786,12 @@
             "locale": "it",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/menu.md",
-            "source_sha256": "bc0d8cd6d90fd759420d5cc31ae8053a623cbfe5ef9b57ad6a7dc763732fbbce",
+            "source_sha256": "76bf01056af006473331008e0072a16f1f681d97ec959725b513b429738a2341",
             "source_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
             "target_path": "content/it/components/navigation/menu.md",
-            "target_sha256": "53dfead6e43b667c6e4affb6bef0d3bf4d2061e6fed435208c4201ceb66ede90",
-            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84"
+            "target_sha256": "51fa71d8afd78b7f19134cf5663c9227ad002f3cb040d74666120243b28458fb",
+            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/navigation/pagination.md",
@@ -48786,11 +48839,12 @@
             "locale": "it",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/names.md",
-            "source_sha256": "e4e3f4e804d903d7fa91b206913f5622a69d6b72ed698ff69e53265494d899a4",
-            "source_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294",
+            "source_sha256": "bb1e80f7a12a7d8cbb59ab5eb8833dc3be11c8a01b5ca1fcb1306a82289f6933",
+            "source_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
             "target_path": "content/it/guide/smart-components/names.md",
-            "target_sha256": "fb2a34f23869f852028de1a6301a1a8bef2ed007743254782daa48abc1063ce1",
-            "target_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294"
+            "target_sha256": "ddad52863d7319f34c8370ce0aed625647be215709ea3aeef414f3dfc5c85950",
+            "target_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "guide/smart-components/packages.md",
@@ -55074,11 +55128,12 @@
             "locale": "ja",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/buttons.md",
-            "source_sha256": "1c3f168b9c15f62dff914f9b37704ccc10ce958e8c52429ff0acf0878bc6f7bc",
+            "source_sha256": "de8c20afc5184fd5a1cbbd9b6b54292db45d1a5d9d0ca579765737e73c98bf0c",
             "source_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
             "target_path": "content/ja/components/actions/buttons.md",
-            "target_sha256": "a676a6f4e081678b0975481c142c7e015a4d20d418eafebf3f1b3f18ed8fe4f5",
-            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0"
+            "target_sha256": "931a123484d63ae63b3f6f3bd64d6f0816d920b01fac6419938612ab9834d7a3",
+            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/clipboard.md",
@@ -55134,11 +55189,12 @@
             "locale": "ja",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/icon-buttons.md",
-            "source_sha256": "e2494f28b375c61129a4d24b8b9cc7b1d3c9f04895827e2f1cbc1ff0f2a79aa7",
+            "source_sha256": "9bf9633b97f394fb8510c54bae0f7850e504cd5659cc439d1a4817640c75f56e",
             "source_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
             "target_path": "content/ja/components/actions/icon-buttons.md",
-            "target_sha256": "ea54a1d751930efb81d147e3bd0488befeef0c34db25fa1fc8642c0d6f25cf9b",
-            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee"
+            "target_sha256": "c405be74439d8fbb2f5adb8c45ca4a55fea29ec7b74c37508e4291e0d66ac3d3",
+            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/index.md",
@@ -55230,11 +55286,12 @@
             "locale": "ja",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/featured-icon.md",
-            "source_sha256": "b79d246aac2c307b8607c053b32c1114f070a55c54c5c9a74c7307cff18882bc",
+            "source_sha256": "348573738d1b12216193e531b2da83e657a8f972602636b694b9db2a22fa0a68",
             "source_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
             "target_path": "content/ja/components/content/featured-icon.md",
-            "target_sha256": "624a28d0287b58f22166db0ab3c1bc2114425712187f619b9bee026204e3a382",
-            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176"
+            "target_sha256": "5eb6aab711b7c76ef534789a5b0c2b8be33992abff0551c622d6c33dc795cf75",
+            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/content/figure.md",
@@ -55362,11 +55419,12 @@
             "locale": "ja",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/alerts.md",
-            "source_sha256": "40af9a8d17129afea2145ff29eddb710a44ace4eceb04a5cf0d11a1ca6b0bf3b",
+            "source_sha256": "c1afca6446484f4159e65bebc7e2dc80af5d82a406e747e6f3668eaa8d333f1f",
             "source_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
             "target_path": "content/ja/components/feedback/alerts.md",
-            "target_sha256": "c6e58588a073f9eb2148036e5a139f10542ab7a75fd9141cec6ebb95948dc6b0",
-            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c"
+            "target_sha256": "2189957c7863ef05a4297059a6d5503d8b292e4ef4b7a6327902749b7eceb464",
+            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/badges.md",
@@ -55374,11 +55432,12 @@
             "locale": "ja",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/badges.md",
-            "source_sha256": "49bdab3dfee2819856ee79d4dfa922ed57f4f4db42542661f4f4427f7d4999bf",
+            "source_sha256": "c330fe307a7081dc258f46ca190a382c1e15aa0283914d7d542daa9a58d4c174",
             "source_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
             "target_path": "content/ja/components/feedback/badges.md",
-            "target_sha256": "66a895fb1ebaf51c90a93b3bc514437acb6bf5069953d88deee6d564225b75ac",
-            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b"
+            "target_sha256": "df810333c78e7cdd9518d3db62c8720fb0b258dd85e56bc30045984ec40572e2",
+            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/dot.md",
@@ -55482,11 +55541,12 @@
             "locale": "ja",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/toast.md",
-            "source_sha256": "7d42a727fc33c992cf00eaebaa946b2b947cbd56b03b9c54233b174dfb98c751",
+            "source_sha256": "81d483d01e9568ecd03cc5de9d642dbacc660a4109451262a11a26eb57a327e3",
             "source_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
             "target_path": "content/ja/components/feedback/toast.md",
-            "target_sha256": "fb7dd0c9aa6d40ffdaa3679c2fb274e1579984aebcb81fa619bcbe7bb653bf1a",
-            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15"
+            "target_sha256": "06ef194f9b7180383002aaa9f7435ff53e3913ee063ad0634bfd76ea1f771287",
+            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/checkbox.md",
@@ -55578,11 +55638,12 @@
             "locale": "ja",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/radio.md",
-            "source_sha256": "677c70f855861630bb668c2801370d11555f81a2137fce55c92595880956e35a",
+            "source_sha256": "8b157e82882c97578489b4f5a03b0e97eb5fd638c21180f4eb52ae17ab318416",
             "source_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
             "target_path": "content/ja/components/forms/radio.md",
-            "target_sha256": "36017f9db4bd81403135683a97e0f64def89f44faf5b01c20f1149072c3994f7",
-            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93"
+            "target_sha256": "eb32297232925e9652f475b0cc509acdbc27d2a4d7996b9f041b3c0bb61c706a",
+            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/range-slider.md",
@@ -55734,11 +55795,12 @@
             "locale": "ja",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/menu.md",
-            "source_sha256": "bc0d8cd6d90fd759420d5cc31ae8053a623cbfe5ef9b57ad6a7dc763732fbbce",
+            "source_sha256": "76bf01056af006473331008e0072a16f1f681d97ec959725b513b429738a2341",
             "source_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
             "target_path": "content/ja/components/navigation/menu.md",
-            "target_sha256": "00966dccd2010ef92642cd0aee7259d88d2b651eaca9626aeee13c36dec2d11c",
-            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84"
+            "target_sha256": "dbbd16e6e09702b83370d708da91acde192e3c457b2ed9f05b9dae4773ff2f07",
+            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/navigation/pagination.md",
@@ -57786,11 +57848,12 @@
             "locale": "ja",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/names.md",
-            "source_sha256": "e4e3f4e804d903d7fa91b206913f5622a69d6b72ed698ff69e53265494d899a4",
-            "source_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294",
+            "source_sha256": "bb1e80f7a12a7d8cbb59ab5eb8833dc3be11c8a01b5ca1fcb1306a82289f6933",
+            "source_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
             "target_path": "content/ja/guide/smart-components/names.md",
-            "target_sha256": "3fe83527cbf5e080d1f8d865e368dd2aef9626074d8f2acd2e92c581db3dbdb7",
-            "target_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294"
+            "target_sha256": "ce4c225689b0f07690739964d55f7d9af065b31c317797ed0491d9b05d5311e2",
+            "target_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "guide/smart-components/packages.md",
@@ -64074,11 +64137,12 @@
             "locale": "ko",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/buttons.md",
-            "source_sha256": "1c3f168b9c15f62dff914f9b37704ccc10ce958e8c52429ff0acf0878bc6f7bc",
+            "source_sha256": "de8c20afc5184fd5a1cbbd9b6b54292db45d1a5d9d0ca579765737e73c98bf0c",
             "source_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
             "target_path": "content/ko/components/actions/buttons.md",
-            "target_sha256": "8e1d80db6bc0d3e192bf1ec7e94a517ba8ad54bd60940cc67c1e52ad3de2f31b",
-            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0"
+            "target_sha256": "95c54b5794d04476587b49562cdadaae4ea15c51e0b20b03bedd6157b7ea190f",
+            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/clipboard.md",
@@ -64134,11 +64198,12 @@
             "locale": "ko",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/icon-buttons.md",
-            "source_sha256": "e2494f28b375c61129a4d24b8b9cc7b1d3c9f04895827e2f1cbc1ff0f2a79aa7",
+            "source_sha256": "9bf9633b97f394fb8510c54bae0f7850e504cd5659cc439d1a4817640c75f56e",
             "source_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
             "target_path": "content/ko/components/actions/icon-buttons.md",
-            "target_sha256": "af62d683334795a26bebbd8740230fa5318ba0578936920a728a4f7e49a26421",
-            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee"
+            "target_sha256": "ca4fb910f22ac84735a18c6526c9216f2e9e72b71b8c8f20fa1298de31bc1921",
+            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/index.md",
@@ -64230,11 +64295,12 @@
             "locale": "ko",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/featured-icon.md",
-            "source_sha256": "b79d246aac2c307b8607c053b32c1114f070a55c54c5c9a74c7307cff18882bc",
+            "source_sha256": "348573738d1b12216193e531b2da83e657a8f972602636b694b9db2a22fa0a68",
             "source_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
             "target_path": "content/ko/components/content/featured-icon.md",
-            "target_sha256": "c326418401b67de920c02b7a1ce1b34de3632b7bd854810b77fdc1455686847a",
-            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176"
+            "target_sha256": "cb31375d9b9ad75125b49fe97cd3f5be2365221817c128a56118f395d7067265",
+            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/content/figure.md",
@@ -64362,11 +64428,12 @@
             "locale": "ko",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/alerts.md",
-            "source_sha256": "40af9a8d17129afea2145ff29eddb710a44ace4eceb04a5cf0d11a1ca6b0bf3b",
+            "source_sha256": "c1afca6446484f4159e65bebc7e2dc80af5d82a406e747e6f3668eaa8d333f1f",
             "source_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
             "target_path": "content/ko/components/feedback/alerts.md",
-            "target_sha256": "94e3e4ced1194b898ffeee89a57db9d693f38907dbc545e8aaca13ff8e3d912c",
-            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c"
+            "target_sha256": "976a85cfd692316aab2385ee9ec6bda958a4a72332da7a8072d729004e914dec",
+            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/badges.md",
@@ -64374,11 +64441,12 @@
             "locale": "ko",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/badges.md",
-            "source_sha256": "49bdab3dfee2819856ee79d4dfa922ed57f4f4db42542661f4f4427f7d4999bf",
+            "source_sha256": "c330fe307a7081dc258f46ca190a382c1e15aa0283914d7d542daa9a58d4c174",
             "source_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
             "target_path": "content/ko/components/feedback/badges.md",
-            "target_sha256": "c23557b247d8b3fe79f226ced73a56499c0b975626ce91750510017190fc65ea",
-            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b"
+            "target_sha256": "5c8eeac86561b7ae4f6073d60ade4ddf56e44a72a7b5ef485226b60aad48faea",
+            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/dot.md",
@@ -64482,11 +64550,12 @@
             "locale": "ko",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/toast.md",
-            "source_sha256": "7d42a727fc33c992cf00eaebaa946b2b947cbd56b03b9c54233b174dfb98c751",
+            "source_sha256": "81d483d01e9568ecd03cc5de9d642dbacc660a4109451262a11a26eb57a327e3",
             "source_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
             "target_path": "content/ko/components/feedback/toast.md",
-            "target_sha256": "ff884c356af0d7e4287532feef9a92d0d99a7627496f4485f7d64ce859f5093b",
-            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15"
+            "target_sha256": "2d5c52a6aef7195d75eab3854ef566e4305dfc7f065d983b6b7e5ca13c22c36d",
+            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/checkbox.md",
@@ -64578,11 +64647,12 @@
             "locale": "ko",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/radio.md",
-            "source_sha256": "677c70f855861630bb668c2801370d11555f81a2137fce55c92595880956e35a",
+            "source_sha256": "8b157e82882c97578489b4f5a03b0e97eb5fd638c21180f4eb52ae17ab318416",
             "source_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
             "target_path": "content/ko/components/forms/radio.md",
-            "target_sha256": "a5353604440789aa9e5ebc082a0325f077d8bc333b6ac4ce7a4c07d176ecdae4",
-            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93"
+            "target_sha256": "970cbbb1c3aaa391ba0d462d16384a4ab222b75e2716cdc72f71d6b918b01e7e",
+            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/range-slider.md",
@@ -64734,11 +64804,12 @@
             "locale": "ko",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/menu.md",
-            "source_sha256": "bc0d8cd6d90fd759420d5cc31ae8053a623cbfe5ef9b57ad6a7dc763732fbbce",
+            "source_sha256": "76bf01056af006473331008e0072a16f1f681d97ec959725b513b429738a2341",
             "source_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
             "target_path": "content/ko/components/navigation/menu.md",
-            "target_sha256": "99362f380c6b8f2106fc1237c3fff6b973dc25163236d1e3f0bed0179b49e724",
-            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84"
+            "target_sha256": "2d9abc295d3c934f4885b1fd4402827881a5ca93b03ccb02f3499ac5d08b274a",
+            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/navigation/pagination.md",
@@ -66786,11 +66857,12 @@
             "locale": "ko",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/names.md",
-            "source_sha256": "e4e3f4e804d903d7fa91b206913f5622a69d6b72ed698ff69e53265494d899a4",
-            "source_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294",
+            "source_sha256": "bb1e80f7a12a7d8cbb59ab5eb8833dc3be11c8a01b5ca1fcb1306a82289f6933",
+            "source_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
             "target_path": "content/ko/guide/smart-components/names.md",
-            "target_sha256": "ccc7848008fb3987f652886fb11944b8befed35da774bb6d2a86ca7d5c8efbe7",
-            "target_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294"
+            "target_sha256": "d28e03941e1670d686b60b3376f72eef160683787be6568aec25a9e13bfb3f1e",
+            "target_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "guide/smart-components/packages.md",
@@ -73074,11 +73146,12 @@
             "locale": "pt-BR",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/buttons.md",
-            "source_sha256": "1c3f168b9c15f62dff914f9b37704ccc10ce958e8c52429ff0acf0878bc6f7bc",
+            "source_sha256": "de8c20afc5184fd5a1cbbd9b6b54292db45d1a5d9d0ca579765737e73c98bf0c",
             "source_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
             "target_path": "content/pt-BR/components/actions/buttons.md",
-            "target_sha256": "a70b5d7db300a3024b0ab46ccbf9bd9abca43af37546bdf6a3b1c76380bbc93a",
-            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0"
+            "target_sha256": "f5ca1a697c72af5ab9ed01e369d6bb7a1fd5c80deb89135e37f535443ea55646",
+            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/clipboard.md",
@@ -73134,11 +73207,12 @@
             "locale": "pt-BR",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/icon-buttons.md",
-            "source_sha256": "e2494f28b375c61129a4d24b8b9cc7b1d3c9f04895827e2f1cbc1ff0f2a79aa7",
+            "source_sha256": "9bf9633b97f394fb8510c54bae0f7850e504cd5659cc439d1a4817640c75f56e",
             "source_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
             "target_path": "content/pt-BR/components/actions/icon-buttons.md",
-            "target_sha256": "613871f5143a1feec8f85f12d9111bb604c287af229d22829e513ce4e50d0754",
-            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee"
+            "target_sha256": "904f277923e1c5dd39caf2b50fd88d04d0032ce7717107d08311a52be7eb1bb6",
+            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/index.md",
@@ -73230,11 +73304,12 @@
             "locale": "pt-BR",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/featured-icon.md",
-            "source_sha256": "b79d246aac2c307b8607c053b32c1114f070a55c54c5c9a74c7307cff18882bc",
+            "source_sha256": "348573738d1b12216193e531b2da83e657a8f972602636b694b9db2a22fa0a68",
             "source_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
             "target_path": "content/pt-BR/components/content/featured-icon.md",
-            "target_sha256": "67e73141cfbcba03158b5a82bbf1a155ecae33dc535e585de42a3091bd9f924a",
-            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176"
+            "target_sha256": "3e54f368abe29349f811a0adb358587a92b570782044d48a0bd625dcc620498a",
+            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/content/figure.md",
@@ -73362,11 +73437,12 @@
             "locale": "pt-BR",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/alerts.md",
-            "source_sha256": "40af9a8d17129afea2145ff29eddb710a44ace4eceb04a5cf0d11a1ca6b0bf3b",
+            "source_sha256": "c1afca6446484f4159e65bebc7e2dc80af5d82a406e747e6f3668eaa8d333f1f",
             "source_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
             "target_path": "content/pt-BR/components/feedback/alerts.md",
-            "target_sha256": "d76332820e09d14cf2fea7735c9c50b228d6ba3d0b16d0617772ebc69275e286",
-            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c"
+            "target_sha256": "e8120ab889cc14c6c0e920d5a052ab7231efd8642cb45a5f0b8317ce12a6d37f",
+            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/badges.md",
@@ -73374,11 +73450,12 @@
             "locale": "pt-BR",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/badges.md",
-            "source_sha256": "49bdab3dfee2819856ee79d4dfa922ed57f4f4db42542661f4f4427f7d4999bf",
+            "source_sha256": "c330fe307a7081dc258f46ca190a382c1e15aa0283914d7d542daa9a58d4c174",
             "source_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
             "target_path": "content/pt-BR/components/feedback/badges.md",
-            "target_sha256": "d04980206b7cb9072d7d4611a695754004731e05c8aabb27e2665a1defc95bcf",
-            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b"
+            "target_sha256": "3f432696f118745eb1cb890ac34d719aa0c477e4ee617db2683d13394344ec9d",
+            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/dot.md",
@@ -73482,11 +73559,12 @@
             "locale": "pt-BR",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/toast.md",
-            "source_sha256": "7d42a727fc33c992cf00eaebaa946b2b947cbd56b03b9c54233b174dfb98c751",
+            "source_sha256": "81d483d01e9568ecd03cc5de9d642dbacc660a4109451262a11a26eb57a327e3",
             "source_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
             "target_path": "content/pt-BR/components/feedback/toast.md",
-            "target_sha256": "e5b8553f1942f6213c40dee7be00648026073be78581653714c8cab1c5ed4d9f",
-            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15"
+            "target_sha256": "994227dffe79ff9cc437f2eefda19b958a8558cbd2a101c7b9b25fbd8732bca7",
+            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/checkbox.md",
@@ -73578,11 +73656,12 @@
             "locale": "pt-BR",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/radio.md",
-            "source_sha256": "677c70f855861630bb668c2801370d11555f81a2137fce55c92595880956e35a",
+            "source_sha256": "8b157e82882c97578489b4f5a03b0e97eb5fd638c21180f4eb52ae17ab318416",
             "source_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
             "target_path": "content/pt-BR/components/forms/radio.md",
-            "target_sha256": "1e059f4a7caded0b3943271d99f865482288667d6aa9d2310ddd41845dfe8b82",
-            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93"
+            "target_sha256": "a59bf71f33982a2961edfe7e648efe69ed2a634562ee6ecea915ac77be1b4aaf",
+            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/range-slider.md",
@@ -73734,11 +73813,12 @@
             "locale": "pt-BR",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/menu.md",
-            "source_sha256": "bc0d8cd6d90fd759420d5cc31ae8053a623cbfe5ef9b57ad6a7dc763732fbbce",
+            "source_sha256": "76bf01056af006473331008e0072a16f1f681d97ec959725b513b429738a2341",
             "source_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
             "target_path": "content/pt-BR/components/navigation/menu.md",
-            "target_sha256": "0f3dd294880cd7973ec4f944c356652303bfffb3346e23d633aa79f558123cad",
-            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84"
+            "target_sha256": "cbd3e1cbc4b77b615164a3b79d031c6c6fd71a5df81b3c24fd6f3a8b3e234d3b",
+            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/navigation/pagination.md",
@@ -75786,11 +75866,12 @@
             "locale": "pt-BR",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/names.md",
-            "source_sha256": "e4e3f4e804d903d7fa91b206913f5622a69d6b72ed698ff69e53265494d899a4",
-            "source_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294",
+            "source_sha256": "bb1e80f7a12a7d8cbb59ab5eb8833dc3be11c8a01b5ca1fcb1306a82289f6933",
+            "source_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
             "target_path": "content/pt-BR/guide/smart-components/names.md",
-            "target_sha256": "1e8387b760f73d0f6c3d75a8f1bd38d114a6af48476f5f72a9f54a0f2dffe585",
-            "target_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294"
+            "target_sha256": "a63f0c8a14f9a1e472777a13052f154086b7c04177d1da98d1412e931900f4a9",
+            "target_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "guide/smart-components/packages.md",
@@ -82074,11 +82155,12 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/buttons.md",
-            "source_sha256": "1c3f168b9c15f62dff914f9b37704ccc10ce958e8c52429ff0acf0878bc6f7bc",
+            "source_sha256": "de8c20afc5184fd5a1cbbd9b6b54292db45d1a5d9d0ca579765737e73c98bf0c",
             "source_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
             "target_path": "content/zh-Hans/components/actions/buttons.md",
-            "target_sha256": "876c180d71cf19b69a4094c737437b091f467ef6a357a1f6d67835c3c2cb46e2",
-            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0"
+            "target_sha256": "465d3441705bedc098cee36952c3cdcd4af48e46743b47103c7a4deb19b49cfd",
+            "target_structure_sha256": "a3a1decc482d3d7954ad2892c15e8e7f1b5c04cf65fbb651d2c6a82cebd97ca0",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/clipboard.md",
@@ -82134,11 +82216,12 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/actions/icon-buttons.md",
-            "source_sha256": "e2494f28b375c61129a4d24b8b9cc7b1d3c9f04895827e2f1cbc1ff0f2a79aa7",
+            "source_sha256": "9bf9633b97f394fb8510c54bae0f7850e504cd5659cc439d1a4817640c75f56e",
             "source_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
             "target_path": "content/zh-Hans/components/actions/icon-buttons.md",
-            "target_sha256": "e65d733f445c98e107e50707b294a1846406bb19b662119c2db41d5f273bab3e",
-            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee"
+            "target_sha256": "ca1ffe7447b0a86bdb0acc0ee96c83655dba5bc7b673d80a5e5c2c630baf366a",
+            "target_structure_sha256": "7deb29853c9f91669f4d33091c802361ce102d7170b478c6fad65c8eee38a3ee",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/actions/index.md",
@@ -82230,11 +82313,12 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/content/featured-icon.md",
-            "source_sha256": "b79d246aac2c307b8607c053b32c1114f070a55c54c5c9a74c7307cff18882bc",
+            "source_sha256": "348573738d1b12216193e531b2da83e657a8f972602636b694b9db2a22fa0a68",
             "source_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
             "target_path": "content/zh-Hans/components/content/featured-icon.md",
-            "target_sha256": "2b22bee5f10634a862bf8547ad8c442cfbee4c51b62a79415c79c815eea613b1",
-            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176"
+            "target_sha256": "789d0093b13bee7ae137ba4170c2e6d7dc10ad3fd416f341e60c8229246b975d",
+            "target_structure_sha256": "a723f91e3a8bf0e2c09d5fabbe924ebd8bc5dec3de1cf5bccb30dd1fc81bf176",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/content/figure.md",
@@ -82362,11 +82446,12 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/alerts.md",
-            "source_sha256": "40af9a8d17129afea2145ff29eddb710a44ace4eceb04a5cf0d11a1ca6b0bf3b",
+            "source_sha256": "c1afca6446484f4159e65bebc7e2dc80af5d82a406e747e6f3668eaa8d333f1f",
             "source_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
             "target_path": "content/zh-Hans/components/feedback/alerts.md",
-            "target_sha256": "75aab3ddad118365ba1aaa3ad0a5fba4107a1bb59d31f814107ce6e4cfef6203",
-            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c"
+            "target_sha256": "f5155daccfe7518e5db4ba6898f6e38a1ab17409ffbf398d4cd13211c73cccc6",
+            "target_structure_sha256": "dcf30f2e9e8b0a92e65d3a4013cfd5b9b5cc8c690c582be7003b28b6452f1c1c",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/badges.md",
@@ -82374,11 +82459,12 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/badges.md",
-            "source_sha256": "49bdab3dfee2819856ee79d4dfa922ed57f4f4db42542661f4f4427f7d4999bf",
+            "source_sha256": "c330fe307a7081dc258f46ca190a382c1e15aa0283914d7d542daa9a58d4c174",
             "source_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
             "target_path": "content/zh-Hans/components/feedback/badges.md",
-            "target_sha256": "d67b5c531f3386ab134a9f93002e1c3d8a3a04ee251529d6173a9c4fab824526",
-            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b"
+            "target_sha256": "2b1fd57f26f03a506c4365cc45044d0f9513ff0bf975719cfa39d3d1f59b8541",
+            "target_structure_sha256": "678f8b73571e8549cb2fc62eb557872aa16660adf7270e56a51ae78946de5c2b",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/feedback/dot.md",
@@ -82482,11 +82568,12 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/feedback/toast.md",
-            "source_sha256": "7d42a727fc33c992cf00eaebaa946b2b947cbd56b03b9c54233b174dfb98c751",
+            "source_sha256": "81d483d01e9568ecd03cc5de9d642dbacc660a4109451262a11a26eb57a327e3",
             "source_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
             "target_path": "content/zh-Hans/components/feedback/toast.md",
-            "target_sha256": "40a4abc4a4c1098744a71d87f6a8f90b9abc5d300ed60b32105d44e77f120956",
-            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15"
+            "target_sha256": "e689b33e74b7b2782c51f20d165509e5296ca22d6105265fb83c9ab7bf91fbcf",
+            "target_structure_sha256": "3c4729b3f1cdafededd99049ed16a9bf8004212cc553e3ab094ff1d90f1b7a15",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/checkbox.md",
@@ -82578,11 +82665,12 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/forms/radio.md",
-            "source_sha256": "677c70f855861630bb668c2801370d11555f81a2137fce55c92595880956e35a",
+            "source_sha256": "8b157e82882c97578489b4f5a03b0e97eb5fd638c21180f4eb52ae17ab318416",
             "source_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
             "target_path": "content/zh-Hans/components/forms/radio.md",
-            "target_sha256": "6dd05d2bcfadd5c184f3bd4f2d0906f4cfcb20d2c9dd9dcec8d63e2687d29123",
-            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93"
+            "target_sha256": "6c3fb3923ece184ffa0c496eddd4204302121c88e8734daefb04ae9fc2621872",
+            "target_structure_sha256": "d11f76bf098688f3efd51df6448d2803155f4c1f1ed5d27a56eec7d480478f93",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/forms/range-slider.md",
@@ -82734,11 +82822,12 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/components/navigation/menu.md",
-            "source_sha256": "bc0d8cd6d90fd759420d5cc31ae8053a623cbfe5ef9b57ad6a7dc763732fbbce",
+            "source_sha256": "76bf01056af006473331008e0072a16f1f681d97ec959725b513b429738a2341",
             "source_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
             "target_path": "content/zh-Hans/components/navigation/menu.md",
-            "target_sha256": "a713e4d7818e63468f732c43ee221563d0fccc3c6bea6f32d5346880648c8793",
-            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84"
+            "target_sha256": "c3e97baa5f75c2a20abd187fc4efcd0885ed51d78bf2e4f2c7324ceb9a9e7b56",
+            "target_structure_sha256": "5c13ead0a7a335d6e90d2befa9b893e0b4266c88c5ee449664b1964b1b5dad84",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "components/navigation/pagination.md",
@@ -84786,11 +84875,12 @@
             "locale": "zh-Hans",
             "review": "ai_verified",
             "source_path": "content/ru/guide/smart-components/names.md",
-            "source_sha256": "e4e3f4e804d903d7fa91b206913f5622a69d6b72ed698ff69e53265494d899a4",
-            "source_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294",
+            "source_sha256": "bb1e80f7a12a7d8cbb59ab5eb8833dc3be11c8a01b5ca1fcb1306a82289f6933",
+            "source_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
             "target_path": "content/zh-Hans/guide/smart-components/names.md",
-            "target_sha256": "fb3fc129fbfa8e7e163b58c24a608181f39a2bacda6e6676f8dfe17b86ae86a1",
-            "target_structure_sha256": "dbb7c52bc5e1351ffdd89244f4280e12d238e88c6c380d5eaa07874c8cf44294"
+            "target_sha256": "0bedb46781769921cfca135b78e2b229918dd8bd1cbfe427caf2a3de4943a275",
+            "target_structure_sha256": "7793eaa1eeb0de13fd0d081eda8d2c27110ed6c727d5f448f64dc14474f54bbd",
+            "translated_at": "2026-12-10"
         },
         {
             "key": "guide/smart-components/packages.md",
