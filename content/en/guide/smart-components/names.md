@@ -254,6 +254,8 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 | `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status="neutral"` | `status="clear"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-alert--error` | `sf-alert--danger` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-alert--neutral` | `sf-alert--clear` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `heading` | `title` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | method `dismiss()` | `close()` | Supported as an alias | — |
 
@@ -283,6 +285,9 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
+| `sf-avatar-group--size-1/4` | `sf-avatar-group--size-xs` | Supported, logged in `SF.deprecations` | 2027-01-01 |
+| `sf-avatar-group--size-1/3` | `sf-avatar-group--size-sm` | Supported, logged in `SF.deprecations` | 2027-01-01 |
+| `sf-avatar-group--size-1/2` | `sf-avatar-group--size-md` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `fields` | `data` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-badge>`
@@ -295,7 +300,9 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 | `icon-end` | `icon-right` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-badge--error` | `sf-badge--danger` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `icon-only` | `compact` | Supported, logged in `SF.deprecations` | 2027-01-01 |
+| `sf-badge--icon-only` | `sf-badge--compact` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal" (or no appearance: tonal is the default)` | `appearance="main" (with a colour other than error)` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-breadcrumbs>`
@@ -317,16 +324,21 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 | `spacing="spacious"` | `tightness="highest"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-button--link` | `sf-button--ghost` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `appearance="link"` | `appearance="ghost"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status="danger"` | `status="error"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `status="danger"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `height` | `spacing` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="on-surface-variant"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
+| `sf-button--danger` | `sf-button--error` | Supported, logged in `SF.deprecations` | 2027-01-01 |
+| `sf-button--ghost` | `sf-button--link` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="secondary"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="tonal"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
+| `sf-button--on-surface` | `sf-button--secondary` | Supported, logged in `SF.deprecations` | 2027-01-01 |
+| `sf-button--tonal sf-button--on-surface` | `sf-button--surface` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-button-copy>`
 
@@ -794,6 +806,7 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
+| `sf-menu--rail` | `sf-menu--compact` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `first-level="rail"` | `appearance="rail"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | event `sf-menu-navigate` | `sf-menu:navigate` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-menu-toggle` | `sf-menu:toggle` | Supported, logged in `SF.deprecations` | 2026-12-01 |
@@ -821,6 +834,13 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
+| `sf-modal--position-center` | `sf-modal--positon-center` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-left` | `sf-modal--positon-left` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-right` | `sf-modal--positon-right` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-top` | `sf-modal--positon-top` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-modal-closed` | `modal:after-close` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-modal-minimized` | `modal:after-hide` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-modal-opened` | `modal:after-open` | Supported, logged in `SF.deprecations` | 2026-12-01 |
@@ -1065,6 +1085,8 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 | `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status="neutral"` | `status="default"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `status="info"` | `status="primary"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-toast--neutral` | `sf-toast--default` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `sf-toast--info` | `sf-toast--primary` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `heading` | `title` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-tooltip>`

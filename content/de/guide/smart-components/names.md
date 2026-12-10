@@ -256,6 +256,8 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 | `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status="neutral"` | `status="clear"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-alert--error` | `sf-alert--danger` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-alert--neutral` | `sf-alert--clear` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `heading` | `title` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Methode `dismiss()` | `close()` | funktioniert als Pseudonym | — |
 
@@ -285,6 +287,9 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
+| `sf-avatar-group--size-1/4` | `sf-avatar-group--size-xs` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
+| `sf-avatar-group--size-1/3` | `sf-avatar-group--size-sm` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
+| `sf-avatar-group--size-1/2` | `sf-avatar-group--size-md` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `fields` | `data` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 
 #### `<sf-badge>`
@@ -297,7 +302,9 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 | `icon-end` | `icon-right` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-badge--error` | `sf-badge--danger` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `icon-only` | `compact` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
+| `sf-badge--icon-only` | `sf-badge--compact` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `appearance="tonal" (or no appearance: tonal is the default)` | `appearance="main" (with a colour other than error)` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 
 #### `<sf-breadcrumbs>`
@@ -319,16 +326,21 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 | `spacing="spacious"` | `tightness="highest"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-button--link` | `sf-button--ghost` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `appearance="link"` | `appearance="ghost"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status="danger"` | `status="error"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `status="danger"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `height` | `spacing` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="on-surface-variant"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
+| `sf-button--danger` | `sf-button--error` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
+| `sf-button--ghost` | `sf-button--link` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="secondary"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `appearance="outline"` | `appearance="tonal"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
+| `sf-button--on-surface` | `sf-button--secondary` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
+| `sf-button--tonal sf-button--on-surface` | `sf-button--surface` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 
 #### `<sf-button-copy>`
 
@@ -796,6 +808,7 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
 | `appearance="rail"` | `appearance="compact"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
+| `sf-menu--rail` | `sf-menu--compact` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `first-level="rail"` | `appearance="rail"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | Ereignis `sf-menu-navigate` | `sf-menu:navigate` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-menu-toggle` | `sf-menu:toggle` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
@@ -823,6 +836,13 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
+| `sf-modal--position-center` | `sf-modal--positon-center` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-modal--position-left` | `sf-modal--positon-left` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-modal--position-right` | `sf-modal--positon-right` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-modal--position-top` | `sf-modal--positon-top` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-modal-closed` | `modal:after-close` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-modal-minimized` | `modal:after-hide` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-modal-opened` | `modal:after-open` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
@@ -1067,6 +1087,8 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 | `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status="neutral"` | `status="default"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `status="info"` | `status="primary"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-toast--neutral` | `sf-toast--default` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `sf-toast--info` | `sf-toast--primary` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `heading` | `title` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 
 #### `<sf-tooltip>`

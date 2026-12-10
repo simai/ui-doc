@@ -256,6 +256,8 @@ description: "スマートコンポーネントとそのファミリーの命名
 | `status="error"` | `status="danger"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status="error"` | `status="critical"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status="neutral"` | `status="clear"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-alert--error` | `sf-alert--danger` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-alert--neutral` | `sf-alert--clear` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `heading` | `title` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | メソッド `dismiss()` | `close()` | 別名として機能します | — |
 
@@ -285,6 +287,9 @@ description: "スマートコンポーネントとそのファミリーの命名
 
 | 名前 | 旧名称 | 状態 | 使用後は削除されます。 |
 |:---|:---|:---|:---|
+| `sf-avatar-group--size-1/4` | `sf-avatar-group--size-xs` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
+| `sf-avatar-group--size-1/3` | `sf-avatar-group--size-sm` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
+| `sf-avatar-group--size-1/2` | `sf-avatar-group--size-md` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | `fields` | `data` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 
 #### `<sf-badge>`
@@ -297,7 +302,9 @@ description: "スマートコンポーネントとそのファミリーの命名
 | `icon-end` | `icon-right` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status="error"` | `status="danger"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status="error"` | `status="critical"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-badge--error` | `sf-badge--danger` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `icon-only` | `compact` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
+| `sf-badge--icon-only` | `sf-badge--compact` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | `appearance="tonal" (or no appearance: tonal is the default)` | `appearance="main" (with a colour other than error)` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 
 #### `<sf-breadcrumbs>`
@@ -319,16 +326,21 @@ description: "スマートコンポーネントとそのファミリーの命名
 | `spacing="spacious"` | `tightness="highest"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status="error"` | `status="danger"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status="error"` | `status="critical"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-button--link` | `sf-button--ghost` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `appearance="link"` | `appearance="ghost"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status="danger"` | `status="error"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | `status="danger"` | `status="critical"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | `height` | `spacing` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="on-surface-variant"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
+| `sf-button--danger` | `sf-button--error` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
+| `sf-button--ghost` | `sf-button--link` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="secondary"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | `appearance="outline"` | `appearance="tonal"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
+| `sf-button--on-surface` | `sf-button--secondary` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
+| `sf-button--tonal sf-button--on-surface` | `sf-button--surface` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 
 #### `<sf-button-copy>`
 
@@ -796,6 +808,7 @@ description: "スマートコンポーネントとそのファミリーの命名
 | 名前 | 旧名称 | 状態 | 使用後は削除されます。 |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
+| `sf-menu--rail` | `sf-menu--compact` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | `first-level="rail"` | `appearance="rail"` | 動作する。 `SF.deprecations` で記載されている。 | 2027-01-01 |
 | イベント `sf-menu-navigate` | `sf-menu:navigate` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | イベント `sf-menu-toggle` | `sf-menu:toggle` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
@@ -823,6 +836,13 @@ description: "スマートコンポーネントとそのファミリーの命名
 
 | 名前 | 旧名称 | 状態 | 使用後は削除されます。 |
 |:---|:---|:---|:---|
+| `sf-modal--position-center` | `sf-modal--positon-center` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-modal--position-left` | `sf-modal--positon-left` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-modal--position-right` | `sf-modal--positon-right` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-modal--position-top` | `sf-modal--positon-top` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | イベント `sf-modal-closed` | `modal:after-close` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | イベント `sf-modal-minimized` | `modal:after-hide` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | イベント `sf-modal-opened` | `modal:after-open` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
@@ -1067,6 +1087,8 @@ description: "スマートコンポーネントとそのファミリーの命名
 | `status="error"` | `status="critical"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status="neutral"` | `status="default"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `status="info"` | `status="primary"` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-toast--neutral` | `sf-toast--default` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
+| `sf-toast--info` | `sf-toast--primary` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 | `heading` | `title` | 動作する。 `SF.deprecations` で記載されている。 | 2026-12-01 |
 
 #### `<sf-tooltip>`

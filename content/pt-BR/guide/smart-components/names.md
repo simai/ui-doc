@@ -254,6 +254,8 @@ As tabelas abaixo vêm dos manifestos para a liberação do `ui-22467e65a6a9` e 
 | `status="error"` | `status="danger"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status="neutral"` | `status="clear"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-alert--error` | `sf-alert--danger` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-alert--neutral` | `sf-alert--clear` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `heading` | `title` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | método `dismiss()` | `close()` | Suportado como um pseudônimo | — |
 
@@ -283,6 +285,9 @@ As tabelas abaixo vêm dos manifestos para a liberação do `ui-22467e65a6a9` e 
 
 | Nome | Nome anterior | Estado | Remover depois |
 |:---|:---|:---|:---|
+| `sf-avatar-group--size-1/4` | `sf-avatar-group--size-xs` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
+| `sf-avatar-group--size-1/3` | `sf-avatar-group--size-sm` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
+| `sf-avatar-group--size-1/2` | `sf-avatar-group--size-md` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | `fields` | `data` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-badge>`
@@ -295,7 +300,9 @@ As tabelas abaixo vêm dos manifestos para a liberação do `ui-22467e65a6a9` e 
 | `icon-end` | `icon-right` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="danger"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-badge--error` | `sf-badge--danger` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `icon-only` | `compact` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
+| `sf-badge--icon-only` | `sf-badge--compact` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal" (ou sem o atributo: tonal é o padrão)` | `appearance="main" (com uma cor diferente de error)` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-breadcrumbs>`
@@ -317,16 +324,21 @@ As tabelas abaixo vêm dos manifestos para a liberação do `ui-22467e65a6a9` e 
 | `spacing="spacious"` | `tightness="highest"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="danger"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-button--link` | `sf-button--ghost` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `appearance="link"` | `appearance="ghost"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status="danger"` | `status="error"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | `status="danger"` | `status="critical"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | `height` | `spacing` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="on-surface-variant"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
+| `sf-button--danger` | `sf-button--error` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
+| `sf-button--ghost` | `sf-button--link` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="secondary"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="tonal"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
+| `sf-button--on-surface` | `sf-button--secondary` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
+| `sf-button--tonal sf-button--on-surface` | `sf-button--surface` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-button-copy>`
 
@@ -794,6 +806,7 @@ As tabelas abaixo vêm dos manifestos para a liberação do `ui-22467e65a6a9` e 
 | Nome | Nome anterior | Estado | Remover depois |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
+| `sf-menu--rail` | `sf-menu--compact` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | `first-level="rail"` | `appearance="rail"` | Aceito; o uso é registrado em `SF.deprecations` | 2027-01-01 |
 | evento `sf-menu-navigate` | `sf-menu:navigate` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | evento `sf-menu-toggle` | `sf-menu:toggle` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
@@ -821,6 +834,13 @@ As tabelas abaixo vêm dos manifestos para a liberação do `ui-22467e65a6a9` e 
 
 | Nome | Nome anterior | Estado | Remover depois |
 |:---|:---|:---|:---|
+| `sf-modal--position-center` | `sf-modal--positon-center` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-left` | `sf-modal--positon-left` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-right` | `sf-modal--positon-right` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-top` | `sf-modal--positon-top` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | evento `sf-modal-closed` | `modal:after-close` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | evento `sf-modal-minimized` | `modal:after-hide` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | evento `sf-modal-opened` | `modal:after-open` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
@@ -1065,6 +1085,8 @@ As tabelas abaixo vêm dos manifestos para a liberação do `ui-22467e65a6a9` e 
 | `status="error"` | `status="critical"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status="neutral"` | `status="default"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `status="info"` | `status="primary"` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-toast--neutral` | `sf-toast--default` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
+| `sf-toast--info` | `sf-toast--primary` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 | `heading` | `title` | Aceito; o uso é registrado em `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-tooltip>`

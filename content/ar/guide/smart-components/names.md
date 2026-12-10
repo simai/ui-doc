@@ -254,6 +254,8 @@ description: "Smart أسماء علامات المكوّنات والعائلا�
 | `status="error"` | `status="danger"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status="neutral"` | `status="clear"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-alert--error` | `sf-alert--danger` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-alert--neutral` | `sf-alert--clear` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `heading` | `title` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | طريقة `dismiss()` | `close()` | مدعمة كاسم مستعار | — |
 
@@ -283,6 +285,9 @@ description: "Smart أسماء علامات المكوّنات والعائلا�
 
 | الاسم | الاسم السابق | الحالة | احذف بعد |
 |:---|:---|:---|:---|
+| `sf-avatar-group--size-1/4` | `sf-avatar-group--size-xs` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
+| `sf-avatar-group--size-1/3` | `sf-avatar-group--size-sm` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
+| `sf-avatar-group--size-1/2` | `sf-avatar-group--size-md` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | `fields` | `data` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-badge>`
@@ -295,7 +300,9 @@ description: "Smart أسماء علامات المكوّنات والعائلا�
 | `icon-end` | `icon-right` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="danger"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-badge--error` | `sf-badge--danger` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `icon-only` | `compact` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
+| `sf-badge--icon-only` | `sf-badge--compact` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal" (or no appearance: tonal is the default)` | `appearance="main" (with a colour other than error)` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-breadcrumbs>`
@@ -317,16 +324,21 @@ description: "Smart أسماء علامات المكوّنات والعائلا�
 | `spacing="spacious"` | `tightness="highest"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="danger"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-button--link` | `sf-button--ghost` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `appearance="link"` | `appearance="ghost"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status="danger"` | `status="error"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | `status="danger"` | `status="critical"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | `height` | `spacing` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="on-surface-variant"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
+| `sf-button--danger` | `sf-button--error` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
+| `sf-button--ghost` | `sf-button--link` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="secondary"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="tonal"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
+| `sf-button--on-surface` | `sf-button--secondary` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
+| `sf-button--tonal sf-button--on-surface` | `sf-button--surface` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-button-copy>`
 
@@ -794,6 +806,7 @@ description: "Smart أسماء علامات المكوّنات والعائلا�
 | الاسم | الاسم السابق | الحالة | احذف بعد |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
+| `sf-menu--rail` | `sf-menu--compact` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | `first-level="rail"` | `appearance="rail"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2027-01-01 |
 | الحدث `sf-menu-navigate` | `sf-menu:navigate` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | الحدث `sf-menu-toggle` | `sf-menu:toggle` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
@@ -821,6 +834,13 @@ description: "Smart أسماء علامات المكوّنات والعائلا�
 
 | الاسم | الاسم السابق | الحالة | احذف بعد |
 |:---|:---|:---|:---|
+| `sf-modal--position-center` | `sf-modal--positon-center` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-left` | `sf-modal--positon-left` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-right` | `sf-modal--positon-right` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-top` | `sf-modal--positon-top` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | الحدث `sf-modal-closed` | `modal:after-close` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | الحدث `sf-modal-minimized` | `modal:after-hide` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | الحدث `sf-modal-opened` | `modal:after-open` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
@@ -1065,6 +1085,8 @@ description: "Smart أسماء علامات المكوّنات والعائلا�
 | `status="error"` | `status="critical"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status="neutral"` | `status="default"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `status="info"` | `status="primary"` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-toast--neutral` | `sf-toast--default` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
+| `sf-toast--info` | `sf-toast--primary` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 | `heading` | `title` | مدعوم ويُسجَّل استخدامه في `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-tooltip>`

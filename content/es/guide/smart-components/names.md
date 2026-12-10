@@ -254,6 +254,8 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 | `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status="neutral"` | `status="clear"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-alert--error` | `sf-alert--danger` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-alert--neutral` | `sf-alert--clear` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `heading` | `title` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | método `dismiss()` | `close()` | Se admite como alias | — |
 
@@ -283,6 +285,9 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
+| `sf-avatar-group--size-1/4` | `sf-avatar-group--size-xs` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
+| `sf-avatar-group--size-1/3` | `sf-avatar-group--size-sm` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
+| `sf-avatar-group--size-1/2` | `sf-avatar-group--size-md` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `fields` | `data` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-badge>`
@@ -295,7 +300,9 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 | `icon-end` | `icon-right` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-badge--error` | `sf-badge--danger` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `icon-only` | `compact` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
+| `sf-badge--icon-only` | `sf-badge--compact` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"`, o bien omitir el atributo (es el valor predeterminado) | `appearance="main"` con un color distinto de `error` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-breadcrumbs>`
@@ -317,16 +324,21 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 | `spacing="spacious"` | `tightness="highest"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-button--link` | `sf-button--ghost` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `appearance="link"` | `appearance="ghost"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status="danger"` | `status="error"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `status="danger"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `height` | `spacing` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="on-surface-variant"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
+| `sf-button--danger` | `sf-button--error` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
+| `sf-button--ghost` | `sf-button--link` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="secondary"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="tonal"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
+| `sf-button--on-surface` | `sf-button--secondary` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
+| `sf-button--tonal sf-button--on-surface` | `sf-button--surface` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-button-copy>`
 
@@ -794,6 +806,7 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
+| `sf-menu--rail` | `sf-menu--compact` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `first-level="rail"` | `appearance="rail"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | evento `sf-menu-navigate` | `sf-menu:navigate` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-menu-toggle` | `sf-menu:toggle` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
@@ -821,6 +834,13 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
+| `sf-modal--position-center` | `sf-modal--positon-center` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-left` | `sf-modal--positon-left` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-right` | `sf-modal--positon-right` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-top` | `sf-modal--positon-top` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-modal-closed` | `modal:after-close` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-modal-minimized` | `modal:after-hide` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-modal-opened` | `modal:after-open` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
@@ -1065,6 +1085,8 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 | `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status="neutral"` | `status="default"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `status="info"` | `status="primary"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-toast--neutral` | `sf-toast--default` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `sf-toast--info` | `sf-toast--primary` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `heading` | `title` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-tooltip>`

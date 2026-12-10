@@ -256,6 +256,8 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 | `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status="neutral"` | `status="clear"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-alert--error` | `sf-alert--danger` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-alert--neutral` | `sf-alert--clear` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `heading` | `title` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Metodo `dismiss()` | `close()` | Attivo come alias | — |
 
@@ -285,6 +287,9 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
+| `sf-avatar-group--size-1/4` | `sf-avatar-group--size-xs` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
+| `sf-avatar-group--size-1/3` | `sf-avatar-group--size-sm` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
+| `sf-avatar-group--size-1/2` | `sf-avatar-group--size-md` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `fields` | `data` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-badge>`
@@ -297,7 +302,9 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 | `icon-end` | `icon-right` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-badge--error` | `sf-badge--danger` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `icon-only` | `compact` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
+| `sf-badge--icon-only` | `sf-badge--compact` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal" (oppure senza appearance: tonal è il valore predefinito)` | `appearance="main" (con un colore diverso da error)` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-breadcrumbs>`
@@ -319,16 +326,21 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 | `spacing="spacious"` | `tightness="highest"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-button--link` | `sf-button--ghost` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `appearance="link"` | `appearance="ghost"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status="danger"` | `status="error"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `status="danger"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `height` | `spacing` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="on-surface-variant"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
+| `sf-button--danger` | `sf-button--error` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
+| `sf-button--ghost` | `sf-button--link` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `scheme="on-surface"` | `scheme="secondary"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="tonal"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
+| `sf-button--on-surface` | `sf-button--secondary` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
+| `sf-button--tonal sf-button--on-surface` | `sf-button--surface` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-button-copy>`
 
@@ -796,6 +808,7 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
 | `appearance="rail"` | `appearance="compact"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
+| `sf-menu--rail` | `sf-menu--compact` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `first-level="rail"` | `appearance="rail"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | Evento `sf-menu-navigate` | `sf-menu:navigate` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-menu-toggle` | `sf-menu:toggle` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
@@ -823,6 +836,13 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
+| `sf-modal--position-center` | `sf-modal--positon-center` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-left` | `sf-modal--positon-left` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-right` | `sf-modal--positon-right` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-top` | `sf-modal--positon-top` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-modal-closed` | `modal:after-close` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-modal-minimized` | `modal:after-hide` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-modal-opened` | `modal:after-open` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
@@ -1067,6 +1087,8 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 | `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status="neutral"` | `status="default"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `status="info"` | `status="primary"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-toast--neutral` | `sf-toast--default` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `sf-toast--info` | `sf-toast--primary` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `heading` | `title` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-tooltip>`
