@@ -337,11 +337,20 @@ const SHAPE_PLAIN = {rows: 'строки', record: 'запись', menu: 'мен
 
 // A journal item names its component, or names only an attribute when the rename
 // holds for every component that has it (`status="danger"` became `error`).
+// A class record joins the component's table only for the component's own
+// modifier classes (`sf-badge--danger` became `sf-badge--error`): the class a
+// light-DOM author writes on the element, which the retired-class table of the
+// update guide does not hold. The other class records are attribute words
+// (`tightness-low`) and are read by valueMap below.
+// A record marked removed is a rename that was turned back or is gone: it is
+// not a former name a reader can still write, so no table lists it.
 const legacyFor = (tag, inputs) => journal.records
-  .filter((record) => ['attribute', 'value'].includes(record.kind))
+  .filter((record) => ['attribute', 'value', 'class'].includes(record.kind) && record.stage !== 'removed')
   .flatMap((record) => (record.items ?? [])
     .filter((item) => item.from && item.to
-      && (item.component === tag || (!item.component && item.attribute && item.attribute in inputs)))
+      && (record.kind === 'class'
+        ? item.component === tag && item.from.startsWith(`${tag}--`) && item.to.startsWith(`${tag}--`)
+        : item.component === tag || (!item.component && item.attribute && item.attribute in inputs)))
     .map((item) => ({record, item})));
 // Properties whose name is not the attribute in camelCase (read from the
 // components' static props; `template` → `templateName` holds for all).
@@ -516,7 +525,8 @@ const collectLegacy = (folder, manifest) => {
   const rows = new Set();
   for (const {record, item} of legacy) {
     const from = item.attribute ? `${item.attribute}="${item.from}"` : item.from;
-    const stage = `${STAGE[record.stage] ?? record.stage} | ${record.remove_after ?? '—'}`;
+    // The effective date is the extension when the journal wrote one.
+    const stage = `${STAGE[record.stage] ?? record.stage} | ${record.extended_to ?? record.remove_after ?? '—'}`;
     if (record.kind === 'attribute' && ownAxis.has(item.from)) {
       // Only the new axis's words moved; the old attribute keeps its own values.
       const words = (properties[item.to]?.enum ?? []).filter((value) => value !== '');

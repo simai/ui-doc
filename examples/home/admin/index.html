@@ -4,9 +4,13 @@
      and data host, built into index.js from src/polygon.ts with the data
      paths under assets/, no address history, no stale-page notice, and
      links and forms kept on the page. scripts/export-live-demonstrations.php
-     publishes it as the standalone page /demos/home/admin/. -->
+     publishes it as the standalone page /demos/home/admin/.
+     The page holds the box (owner C463): the menu and the list declare their
+     final box to core (data-sf-skeleton="block", sizes in index.css), so core
+     draws each as one placeholder bar until the tag has its code; the list keeps
+     its height until its rows are drawn (data-home-hold, removed by demo.js). -->
 <aside class="admin-navigation h-full">
-      <sf-admin-menu class="h-full" aria-label="Разделы админки" data-sf-skeleton="menu"></sf-admin-menu>
+      <sf-admin-menu class="h-full" aria-label="Разделы админки" data-sf-skeleton="block"></sf-admin-menu>
     </aside>
     <main class="flex flex-col flex-1 min-w-0 min-h-0">
       <section id="list-section" class="flex flex-col gap-2 p-4 flex-1 min-w-0 min-h-0">
@@ -18,7 +22,8 @@
         </sf-header-page>
         <p id="state" class="color-on-surface-variant m-0 sf-text-1" role="status"></p>
         <sf-view
-          data-sf-skeleton="rows"
+          data-sf-skeleton="block"
+          data-home-hold
           preferences-key="polygon.solutions"
           size="1/2"
           id="solutions"

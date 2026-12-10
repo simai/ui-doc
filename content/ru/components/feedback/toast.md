@@ -191,7 +191,7 @@ handle.close();
 |:---|:---|
 | Блок | `sf-toast` |
 | Части | `sf-toast-bottom`, `sf-toast-container`, `sf-toast-supporting-text`, `sf-toast-text`, `sf-toast-wrap` |
-| Модификаторы | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--success`, `sf-toast--warning` |
+| Модификаторы | `sf-toast--actions-under`, `sf-toast--error`, `sf-toast--info`, `sf-toast--neutral`, `sf-toast--success`, `sf-toast--warning` |
 
 Классы и переменные собраны из CSS выпуска и обновляются вместе с ним.
 

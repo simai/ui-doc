@@ -14,6 +14,21 @@ const collect = (value) => {
 };
 fetch('assets/data/navigation.json').then((response) => response.json()).then(collect).catch(() => {});
 
+// The page holds the box (owner C463): the list keeps its final height
+// (data-home-hold, index.css) until its rows are drawn, and the showcase fills
+// this frame's place until then.
+const view = document.querySelector('#solutions');
+const drawn = () => {
+  if (view.getAttribute('aria-busy') !== 'false') return false;
+  view.removeAttribute('data-home-hold');
+  try { if (parent !== window) frameElement?.parentElement?.setAttribute('data-drawn', ''); } catch {}
+  return true;
+};
+if (view && !drawn()) {
+  const watch = new MutationObserver(() => { if (drawn()) watch.disconnect(); });
+  watch.observe(view, {attributes: true, attributeFilter: ['aria-busy']});
+}
+
 let star = null;
 const notice = document.createElement('div');
 notice.className = 'admin-demo-section';

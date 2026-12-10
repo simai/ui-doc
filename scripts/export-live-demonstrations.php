@@ -170,9 +170,14 @@ foreach (array_keys($lock['package_projections'] ?? []) as $packageName) {
     if (!is_string($mount) || preg_match('~\A_docara/framework-packages/'.$packageName.'/[0-9a-f]{40}\z~', $mount) !== 1) throw new RuntimeException('Admin demonstration: package '.$packageName.' mount missing from the lock');
     $packageBoot[$packageName]=isset($lock['package_projections'][$packageName]['files']['set.json']) ? $base.$mount.'/smart' : ['base'=>$base.$mount.'/smart'];
 }
-// Icons from the runtime's own icon font: the menu and the list use many more
-// glyphs than the documentation's subset carries.
-$adminBoot=['theme'=>false,'icons'=>['enabled'=>true,'accumulate'=>false],'smart'=>['base'=>true],'minified'=>false,'packages'=>$packageBoot];
+// Icons through the Loader's own icon subset (about 100 KB for both pages):
+// the menu and the list use many more glyphs than the documentation's subset
+// carries, some of them filled, and the subset follows each icon's own axes.
+// The pages load the minified files, as the documentation pages do: with
+// minified off the Loader took core-loader.js, smart-base.js and every
+// component's plain script and stylesheet, more than half of the home page's
+// bytes.
+$adminBoot=['theme'=>false,'icons'=>['enabled'=>true,'accumulate'=>false],'smart'=>['base'=>true],'minified'=>true,'packages'=>$packageBoot];
 $themeFirst='<script>(function(){var d=window.matchMedia("(prefers-color-scheme: dark)").matches;try{if(parent!==window)d=parent.document.documentElement.classList.contains("theme-dark");}catch(e){}document.documentElement.classList.toggle("theme-dark",d);document.documentElement.classList.toggle("theme-light",!d);})();</script>';
 $themeSync='<script>function syncTheme(){if(parent===window)return;try{var d=parent.document.documentElement.classList.contains("theme-dark");document.documentElement.classList.toggle("theme-dark",d);document.documentElement.classList.toggle("theme-light",!d);}catch(e){}}try{if(parent!==window)new MutationObserver(syncTheme).observe(parent.document.documentElement,{attributes:true,attributeFilter:["class"]});}catch(e){}</script>';
 $boot='<script>window.sfPath='.json_encode($core,JSON_UNESCAPED_SLASHES).';window.sfSmartPath='.json_encode($base.'_docara/framework-runtime',JSON_UNESCAPED_SLASHES).';window.SF_BOOT_CONFIG='.json_encode($adminBoot,JSON_UNESCAPED_SLASHES).';</script>';
@@ -188,6 +193,30 @@ if (!isset($homeLocales['en'])) throw new RuntimeException('Missing English home
 $routeMap = json_encode($homeLocales, JSON_THROW_ON_ERROR | JSON_UNESCAPED_SLASHES);
 $basePath = json_encode($base, JSON_THROW_ON_ERROR | JSON_UNESCAPED_SLASHES);
 $toLocalized = '<script>(()=>{const routes='.$routeMap.',base='.$basePath.';let prefix;try{if(parent!==window)prefix=routes[parent.document.documentElement.lang];}catch{}if(prefix===undefined&&document.referrer){const url=new URL(document.referrer);if(url.origin===location.origin&&url.pathname.startsWith(base))prefix=Object.values(routes).find(p=>p&&url.pathname.slice(base.length).startsWith(p));}const home=base+"demos/home/";if(prefix&&location.pathname.startsWith(home))location.replace(home+prefix+location.pathname.slice(home.length)+location.search+location.hash);})();</script>';
+// The page holds the box (owner C463). The utility classes of a page's own
+// markup (flex, h-full, p-4, gap-2 ...) are drawn by small sheets the Loader
+// fetches after core.js has run; until then the page stood without its layout
+// and took it in steps (the menu column full width, the list moving four times).
+// The sheets that hold those classes are linked in the head: the same files at
+// the same addresses the Loader asks for later, so nothing is fetched twice.
+$utilityRoot=$build.'/_docara/vendor/simai-framework/runtime/'.$lock['runtime']['ui']['commit'].'/distr/utility';
+$utilitySheets=static function(string $markup) use ($utilityRoot,$core): string {
+    preg_match_all('/\bclass="([^"]*)"/',$markup,$found);
+    $classes=array_values(array_filter(array_unique(preg_split('/\s+/',implode(' ',$found[1])))));
+    if ($classes===[]) return '';
+    $sheets=glob($utilityRoot.'/*/default/css/default.min.css');
+    if ($sheets===[] || $sheets===false) throw new RuntimeException('Home demonstrations: no utility sheets under '.$utilityRoot);
+    $links='';
+    foreach ($sheets as $sheet) {
+        $css=file_get_contents($sheet);
+        foreach ($classes as $class) {
+            if (preg_match('/\.'.preg_quote(str_replace('/','\\/',$class),'/').'[{,]/',$css)!==1) continue;
+            $links.='<link rel="stylesheet" href="'.$core.'utility/'.basename(dirname($sheet,3)).'/default/css/default.min.css">';
+            break;
+        }
+    }
+    return $links;
+};
 $homeDemos=[
     'admin'=>['html'=>'class="max-h-screen h-full" data-sf-density="compact"','title'=>'Административный интерфейс','modules'=>['index.js','demo.js'],'body'=>'class="flex h-full"'],
     'showcase'=>['html'=>'','title'=>'Что можно собрать','modules'=>['index.js'],'body'=>''],
@@ -223,9 +252,11 @@ foreach ($homeLocales as $language => $prefix) {
         $title=$language==='ru'?$demo['title']:$translate($demo['title']);
         $html='<!doctype html><html lang="'.$language.'" dir="'.$locales[$language]['direction'].'"'.($demo['html']!==''?' '.$demo['html']:'').'><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>'.$title.'</title>'
             .($language==='ru'?$toLocalized:'')
-            .'<link rel="stylesheet" href="'.$css[1].'"><link rel="stylesheet" href="index.css">'
+            .'<link rel="stylesheet" href="'.$css[1].'">'
+            .$utilitySheets('<html '.$demo['html'].'><body '.$demo['body'].'>'.file_get_contents($source.'/index.html'))
+            .'<link rel="stylesheet" href="index.css">'
             .$themeFirst.$boot.$languageScript($language).$registerWords
-            .'<script src="'.$core.'core/js/core.js" defer></script>'
+            .'<script src="'.$core.'core/js/core.min.js" defer></script>'
             .implode('',array_map(static fn(string $module): string=>'<script type="module" src="'.$module.'"></script>',$demo['modules'])).'</head>'
             .'<body'.($demo['body']!==''?' '.$demo['body']:'').'>'.$tr('index.html',file_get_contents($source.'/index.html'))
             .$themeSync

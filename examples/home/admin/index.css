@@ -2,3 +2,34 @@ html{overflow-x:hidden}body{min-width:0;overflow-x:hidden}aside{flex:0 0 min(320
 /*$vite$:1*/
 /* A menu row other than the catalogue (demo.js). */
 .admin-demo-section { padding: var(--sf-space-2) 0; color: var(--sf-on-surface-variant); }
+/* The page holds the box (owner C463). Core draws a bare tag that declares its
+   box (data-sf-skeleton="block") as one placeholder bar; the sizes below are the
+   final ones, measured on the drawn page (control/evidence/2026-12-08-home-box).
+   The menu: its rail and its panel. */
+sf-admin-menu:not(:defined) { inline-size: calc(var(--sf-d4) + var(--sf-f6)); }
+/* The list: its drawn height with the demonstration's data, as a table and, in a
+   narrow frame, as cards. It is kept until the rows are drawn (demo.js). */
+sf-view[data-home-hold] { --sf-skeleton-block-size: 62.75rem; display: block; min-block-size: var(--sf-skeleton-block-size); }
+:lang(en) sf-view[data-home-hold] { --sf-skeleton-block-size: 56.75rem; }
+/* The list's own parts get their code before the list does (the pagination
+   wrote its count over the placeholder): they wait for the list, as core makes
+   the parts of a bare page header wait. */
+sf-view:not(:defined) > * { visibility: hidden; }
+/* Cards when the list is narrower than 600 px: a frame under 662 px, and one of
+   704 to 973 px, where the menu column stands beside the list. */
+@media (width < 41.375rem), (44rem <= width < 60.875rem) { :root sf-view[data-home-hold] { --sf-skeleton-block-size: 143.5625rem; } }
+/* The phone layout (core: narrower than 600 px) draws the controls of a card taller. */
+@media (width < 37.5rem) { :root sf-view[data-home-hold] { --sf-skeleton-block-size: 144.0625rem; } }
+/* The page header keeps the box core gives its bare tag: the list is taller
+   than the frame, and a bare block would be squeezed by the column. */
+sf-header-page:not(:defined) { flex: none; }
+/* The menu button's bar of a narrow frame: its place before index.js makes it,
+   and its height before the button has its code. */
+@media (width < 44rem) {
+  body:not(:has(> .admin-navigation-toggle))::before { content: ""; display: block; block-size: calc(var(--sf-ui-1--control-height) + 2 * var(--sf-a8) + var(--sf-px)); }
+  .admin-navigation-toggle { box-sizing: border-box; min-block-size: calc(var(--sf-ui-1--control-height) + 2 * var(--sf-a8) + var(--sf-px)); }
+}
+/* No pulse for a person who asked for less motion. Core has this rule for a
+   bare tag's placeholder, but the pulse of the block shape outweighs it (pair
+   ui-22467e65a6a9), so the page says it for its two tags. */
+@media (prefers-reduced-motion: reduce) { sf-admin-menu:not(:defined), sf-view:not(:defined) { animation: none; } }
