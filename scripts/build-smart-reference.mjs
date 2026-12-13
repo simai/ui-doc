@@ -961,8 +961,9 @@ const rewrite = (text, entries, third) => {
   return `${body}\n\n${(third ? renderSection3 : renderSection)(entries)}${own ? `\n${own}` : ''}${tail ? `\n${tail.replace(/\n*$/u, '\n')}` : ''}`;
 };
 
-// The version a page describes stands under its title as two Framework badges
-// per component, the tag and its contract version (owner, 2026-11-06, R007):
+// The version a page describes stands under its title as one composite badge
+// per component, the tag with its contract version as value (owner, 2026-11-06,
+// R007; composite badge C317-C318):
 // the whole page is about that version, so its prose names none. The line is
 // the one right after the H1 and is rewritten with every release.
 const BADGE_LINE = /^\n:badge\[[^\n]*\n+/u;
@@ -970,8 +971,7 @@ const withBadges = (text, entries) => {
   const title = text.match(/^# .+\n/mu);
   if (!title) return text;
   const at = title.index + title[0].length;
-  const badges = entries.map(([, {manifest}]) => `:badge[${manifest.custom_element}]{variant=outline scheme=on-surface size=1/2}`
-    + ` :badge[${manifest.version}]{variant=outline scheme=on-surface size=1/2}`).join(' ');
+  const badges = entries.map(([, {manifest}]) => `:badge[${manifest.custom_element}]{value=${manifest.version} variant=outline scheme=on-surface size=1/2}`).join(' ');
   return `${text.slice(0, at)}\n${badges}\n${text.slice(at).replace(BADGE_LINE, '\n')}`;
 };
 

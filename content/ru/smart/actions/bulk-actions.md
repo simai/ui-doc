@@ -5,7 +5,7 @@ description: "Полоса у списка, пока в нём что-то вы�
 
 # Групповые действия
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{value=1.4.1 variant=outline scheme=on-surface size=1/2}
 
 Полоса групповых действий появляется у списка, пока в нём что-то выбрано:
 «Выбрано N», до трёх действий кнопками, остальные в «⋯» и крестик «Снять

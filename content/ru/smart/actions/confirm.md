@@ -5,7 +5,7 @@ description: "Вопрос человеку прямо на месте: что �
 
 # Подтверждение
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Подтверждение спрашивает человека прямо там, где он работает: удалить файл в
 его строке, убрать участника, вернуть вид раздела. Оно показывает, что

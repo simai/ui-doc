@@ -5,7 +5,7 @@ description: "Запускает действие компактной кноп�
 
 # Кнопки с иконкой
 
-:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-icon]{value=1.14.3 variant=outline scheme=on-surface size=1/2}
 
 Кнопка с иконкой запускает действие одной иконкой вместо подписи: изменить,
 поделиться, закрыть, открыть меню. Берите её в панелях инструментов и строках

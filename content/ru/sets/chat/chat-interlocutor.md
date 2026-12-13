@@ -5,7 +5,7 @@ description: "Кнопка с именем текущего собеседник
 
 # Выбор собеседника
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 Выбор собеседника показывает, с кем идёт разговор, и даёт выбрать другого
 собеседника. Список собеседников передаёт приложение; выбор только сообщает,

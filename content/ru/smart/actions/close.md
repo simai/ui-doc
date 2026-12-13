@@ -5,7 +5,7 @@ description: "Крестик, который закрывает окно, пан
 
 # Кнопка закрытия
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.7 variant=outline scheme=on-surface size=1/2}
 
 Кнопка закрытия — одна кнопка «Закрыть» для всех случаев: окно, боковая
 панель, уведомление, плашка, метка, очистка поля, просмотр фото.

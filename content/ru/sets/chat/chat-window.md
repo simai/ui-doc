@@ -5,7 +5,7 @@ description: "Окно чата целиком на порте хоста: сп�
 
 # Окно чата
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{value=1.15.0 variant=outline scheme=on-surface size=1/2}
 
 Окно чата — чат целиком: список разговоров, открытый разговор, поле ввода,
 выбор собеседника и «Мои файлы». Окно собрано из частей — [Список

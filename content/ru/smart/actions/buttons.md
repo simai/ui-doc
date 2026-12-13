@@ -5,7 +5,7 @@ description: "Запускает действие кнопкой с подпис
 
 # Кнопки
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.18.3 variant=outline scheme=on-surface size=1/2}
 
 Кнопка запускает действие: сохранить, отправить, открыть окно. Вид, цвет,
 размер, иконки и индикатор загрузки задаются атрибутами. Берите её там, где

@@ -5,7 +5,7 @@ description: "Ведёт на реальный адрес и показывае�
 
 # Справочная ссылка
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.3.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.3.6 variant=outline scheme=on-surface size=1/2}
 
 Справочная ссылка ведёт на реальный адрес и показывает рядом короткую справку:
 путь, источник, номер документа. Берите её, когда читателю важно видеть, куда

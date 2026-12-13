@@ -5,7 +5,7 @@ description: "Голова рабочей страницы приложения:
 
 # Шапка страницы
 
-:badge[sf-header-page]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-page]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 Шапка страницы — голова рабочей страницы приложения: путь, заголовок, звезда
 избранного, действия страницы и её вкладки. У приложения с боковым меню —

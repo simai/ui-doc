@@ -5,7 +5,7 @@ description: "sf-view-board набора view: записи колонками �
 
 # Доска
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Доска раскладывает записи по колонкам: колонки — значения одного поля
 (состояние заказа, выбор, ответственный, да или нет), карточки — записи.

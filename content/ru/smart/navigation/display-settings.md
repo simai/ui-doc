@@ -5,7 +5,7 @@ description: "Кнопка и панель, в которой человек в�
 
 # Настройки отображения
 
-:badge[sf-display-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-display-settings]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Настройки отображения дают посетителю сайта крупнее текст, другую цветовую
 схему, шире интервалы, картинки серыми или скрытыми и остановку движения —

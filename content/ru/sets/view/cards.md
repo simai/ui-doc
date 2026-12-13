@@ -5,7 +5,7 @@ description: "sf-view-cards набора view: записи сеткой кар�
 
 # Карточки
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 Карточки показывают записи сеткой: у каждой карточки — обложка (картинка из
 поля-файла), название и до четырёх полей. Колонок столько, сколько вмещает

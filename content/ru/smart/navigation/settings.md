@@ -5,7 +5,7 @@ description: "Компактная панель настроек: переклю
 
 # Настройки
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{value=1.13.4 variant=outline scheme=on-surface size=1/2}
 
 Настройки — компактная панель с несколькими настройками, которые человек
 меняет на месте: тема и размер текста у читалки, плотность таблицы, звук в

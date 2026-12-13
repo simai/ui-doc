@@ -6,7 +6,7 @@ profile: reference
 
 # Карусель
 
-:badge[sf-carousel]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-carousel]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-carousel` — прежнее имя [слайдера контента](/ru/components/overlays-media/slider/).
 Во Framework теперь один слайдер: `sf-slider`. Карусель работает до

@@ -5,7 +5,7 @@ description: "Ряд тегов с одним шагом Tab, стрелками
 
 # Группа тегов
 
-:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag-group]{value=1.2.2 variant=outline scheme=on-surface size=1/2}
 
 Группа тегов собирает ряд [тегов](/ru/smart/content/tags/): выбранные
 значения, которые можно убрать, фильтры над списком, теги в ячейке таблицы

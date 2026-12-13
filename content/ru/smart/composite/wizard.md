@@ -5,7 +5,7 @@ description: "Процесс из нескольких шагов, которы�
 
 # Мастер
 
-:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-wizard]{value=1.5.5 variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 Мастер — процесс из нескольких шагов, который человек проходит один раз, а
 продукт между шагами делает работу: первая настройка сервера, установщик,

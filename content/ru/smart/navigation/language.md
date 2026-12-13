@@ -5,7 +5,7 @@ description: "Переключает язык сайта: одна кнопка 
 
 # Выбор языка
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 Выбор языка — переключатель языка сайта. В шапке это одна кнопка со значком и
 кодом текущего языка — «RU ▾»; она открывает меню языков, а от восьми языков

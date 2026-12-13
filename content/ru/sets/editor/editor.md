@@ -5,7 +5,7 @@ description: "Единый редактор блоков страницы: ра�
 
 # Редактор страниц
 
-:badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 Редактор страниц — единый редактор блоков страницы SIMAI: раскладка и текст —
 один документ и один редактор. Режимов нет, есть глубина: щелчок по тексту —

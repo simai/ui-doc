@@ -6,7 +6,7 @@ profile: reference
 
 # Эмодзи
 
-:badge[sf-emoji]{variant=outline scheme=on-surface size=1/2} :badge[1.1.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-emoji]{value=1.1.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-emoji` уходит из SIMAI Framework (C187 (8)): он рисует, как рисовал, до
 2027-01-01, а первое использование на странице записывается в

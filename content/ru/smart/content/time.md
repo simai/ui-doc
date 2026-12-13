@@ -5,7 +5,7 @@ description: "Момент времени так, как удобно месту
 
 # Время
 
-:badge[sf-time]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-time]{value=1.8.4 variant=outline scheme=on-surface size=1/2}
 
 Время показывает момент так, как удобно месту: в первый час — «28 минут
 назад», сегодня — часы, вчера — «вчера, 19:40», в этом году — день и месяц,

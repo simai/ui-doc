@@ -5,7 +5,7 @@ description: "Одно важное число на панели: подпись
 
 # Плитка показателя
 
-:badge[sf-tile-metric]{variant=outline scheme=on-surface size=1/2} :badge[1.6.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tile-metric]{value=1.6.4 variant=outline scheme=on-surface size=1/2}
 
 Плитка показателя показывает одно число, которое важно на панели
 администратора или на сводной странице: нагрузку сервера, занятое место из

@@ -5,7 +5,7 @@ description: "Показывает и правит поля одного объ�
 
 # Карточка записи
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{value=1.33.2 variant=outline scheme=on-surface size=1/2}
 
 Представление свойств — карточка одного объекта: заказа, товара, профиля,
 настроек сайта. Поля сгруппированы в области, области — в разделы; человек

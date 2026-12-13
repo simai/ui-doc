@@ -5,7 +5,7 @@ description: "Заголовок с действиями, путь, вкладк
 
 # Панель свойств письма
 
-:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-inspector]{value=1.1.5 variant=outline scheme=on-surface size=1/2}
 
 Панель свойств — правая колонка редактора писем, где человек настраивает
 выбранный блок: заголовок с действиями, путь, вкладки, разделы и все виды

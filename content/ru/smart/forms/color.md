@@ -5,7 +5,7 @@ description: "Выбирает цвет из палитры SIMAI Framework, и�
 
 # Цвет
 
-:badge[sf-input-color]{variant=outline scheme=on-surface size=1/2} :badge[1.20.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-color]{value=1.20.4 variant=outline scheme=on-surface size=1/2}
 
 Поле цвета даёт выбрать цвет и показывает его образцом и кодом. По нажатию
 открывается окно цвета SIMAI Framework: палитра с названиями цветов, цвета,

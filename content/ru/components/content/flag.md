@@ -6,7 +6,7 @@ profile: reference
 
 # Флаг
 
-:badge[sf-flag]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-flag]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Флаг показывает страну картинкой: в телефонном поле, списке стран, рядом с
 ценой или адресом. Берите его вместо флага-эмодзи: эмодзи рисует системный

@@ -5,7 +5,7 @@ description: "Показывает выбранный или прикреплё�
 
 # Предпросмотр файла
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Предпросмотр файла показывает один уже выбранный или прикреплённый файл:
 значок или миниатюру, имя, размер и две кнопки — скачать и удалить. Выбирают и

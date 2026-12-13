@@ -6,7 +6,7 @@ profile: reference
 
 # Разделитель
 
-:badge[sf-divider]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-divider]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Разделитель отделяет соседние части содержимого или действий линией. Для
 простой границы между разделами достаточно `<hr>`; компонент нужен, когда

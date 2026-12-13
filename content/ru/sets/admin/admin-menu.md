@@ -5,7 +5,7 @@ description: "Навигация админки по ответам прилож
 
 # Меню администратора
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 Меню администратора — навигация админки: рейка разделов, колонка открытого
 раздела, поиск, избранное, колокол уведомлений и профиль. Что показать и что

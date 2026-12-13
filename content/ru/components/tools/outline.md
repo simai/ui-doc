@@ -6,7 +6,7 @@ profile: reference
 
 # Оглавление
 
-:badge[sf-outline]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-outline]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 `sf-outline` уходит из SIMAI Framework (его имя совпадает с цветовой ролью
 `--sf-outline`): классы рисуют, как рисовали, до 2027-01-01, а первое

@@ -5,7 +5,7 @@ description: "Ведёт на соседнюю страницу или шаг п
 
 # Листалка страниц
 
-:badge[sf-pager]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pager]{value=1.4.7 variant=outline scheme=on-surface size=1/2}
 
 Листалка страниц ведёт на соседнюю страницу по смыслу: предыдущая и
 следующая страница документации, запись блога или товар, следующая запись в

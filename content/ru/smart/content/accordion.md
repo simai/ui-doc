@@ -5,7 +5,7 @@ description: "Раскрывающиеся секции из данных или
 
 # Аккордеон
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.6 variant=outline scheme=on-surface size=1/2}
 
 Аккордеон делит одно содержание на секции, которые открываются и закрываются
 по нажатию на шапку: группы полей записи, разделы настроек, вопросы и ответы.

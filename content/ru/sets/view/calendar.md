@@ -5,7 +5,7 @@ description: "sf-view-calendar набора view: записи на днях и�
 
 # Календарь
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 Календарь показывает записи на днях их даты: месяц из шести недель, неделю или
 день по часам, список по дням. Запись переносят на другой день или время и

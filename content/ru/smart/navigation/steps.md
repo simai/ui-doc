@@ -5,7 +5,7 @@ description: "Показывает этапы последовательного
 
 # Шаги
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.5.1 variant=outline scheme=on-surface size=1/2}
 
 Шаги показывают этапы процесса, который человек проходит по порядку:
 оформление заказа, подключение домена, мастер настройки. Пройденные этапы

@@ -5,7 +5,7 @@ description: "Изменение поля текстом: «Собран → П�
 
 # Изменение
 
-:badge[sf-change]{variant=outline scheme=on-surface size=1/2} :badge[1.2.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-change]{value=1.2.5 variant=outline scheme=on-surface size=1/2}
 
 Изменение показывает, каким значение поля было и каким стало:
 «Собран → Передан в доставку». Старое значение набрано тихим цветом, новое —

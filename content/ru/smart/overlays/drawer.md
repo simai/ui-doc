@@ -6,7 +6,7 @@ profile: reference
 
 # Боковая панель
 
-:badge[sf-drawer]{variant=outline scheme=on-surface size=1/2} :badge[1.22.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-drawer]{value=1.22.2 variant=outline scheme=on-surface size=1/2}
 
 Боковая панель — всё, что выезжает от края экрана: панель поверх страницы
 с затемнением (по умолчанию), немодальная панель (`modal="false"`),

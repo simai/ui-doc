@@ -5,7 +5,7 @@ description: "Переключает страницы длинного спис�
 
 # Пагинация
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.10.3 variant=outline scheme=on-surface size=1/2}
 
 Пагинация ведёт по страницам одного длинного списка: каталога, результатов
 поиска, таблицы в админке. Она показывает, где читатель, и даёт перейти на

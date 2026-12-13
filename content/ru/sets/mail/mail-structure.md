@@ -5,7 +5,7 @@ description: "Параметры письма, строки блоков в по
 
 # Структура письма
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{value=1.1.2 variant=outline scheme=on-surface size=1/2}
 
 Структура показывает письмо в редакторе писем списком: параметры письма, по
 строке на блок в порядке письма и способ добавить блок. Структура не хранит

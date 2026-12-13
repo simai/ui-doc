@@ -5,7 +5,7 @@ description: "Принимает телефон с выбором страны: 
 
 # Код страны
 
-:badge[sf-input-country]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-country]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 Код страны — телефонное поле с кнопкой выбора страны: флаг и код страны стоят
 перед номером, а маска подстраивается под выбранную страну. Для телефона без

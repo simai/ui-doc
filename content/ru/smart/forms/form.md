@@ -5,7 +5,7 @@ description: "Форма из описаний полей: подписи, об�
 
 # Форма
 
-:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-form]{value=1.17.0 variant=outline scheme=on-surface size=1/2}
 
 Форма собирается из описаний полей: страница говорит, какие поля и какие
 значения, а форма рисует подпись, «*», «?», подсказку и ошибку у каждого

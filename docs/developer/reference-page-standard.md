@@ -24,7 +24,9 @@ here.
   carry the facts badges repeated. The one exception is generated: on a
   Smart page `scripts/build-smart-reference.mjs` writes one line under the
   H1 with the tag and the version of every component the page documents
-  (owner remark R007, 2026-11-07); both badges are outline on-surface
+  (owner remark R007, 2026-11-07): one composite badge per component, the
+  tag with the version as its value (`:badge[sf-button]{value=1.4.1 …}`,
+  owner decisions C317-C318), outline on-surface
   (`{variant=outline scheme=on-surface size=1/2}`, owner decision C140:
   a mark beside a title is outline). A class component page gets the same
   line from `scripts/build-reference-sections.mjs`: its `sf-` block and the
