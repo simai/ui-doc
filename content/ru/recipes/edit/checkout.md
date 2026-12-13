@@ -94,6 +94,7 @@ description: "Корзина, доставка, оплата и подтверж
 | Ход: строка шагов, вернуться к пройденным | [Шаги](/ru/smart/navigation/steps/) | `navigation="visited"`, `current`; на телефоне `layout="count"` |
 | Доставка и оплата строками в одной рамке, цена и срок в конце строки | [Выбор карточками](/ru/smart/forms/input-choice/) | `layout="list"`, `items[].price`, `term`, `caption`, `badge` |
 | День только из доступных | [Дата](/ru/smart/forms/datepicker/) | `min-date`, `max-date` |
+| Праздник или выходной склада в календаре | [Дата](/ru/smart/forms/datepicker/) | `holidays` — `{date, kind, name?}`: день отмечен точкой, его название — строкой под сеткой |
 | Телефон с флагом и кодом страны | [Телефон](/ru/smart/forms/country-code/) | `iso2="ru"`, `preferred` |
 | Поля одной колонкой | сетка страницы | `max-w-g8` |
 | «Назад» в начале, «Далее» в конце | [Кнопка](/ru/smart/actions/buttons/) | «Назад» — `appearance="ghost"` `scheme="on-surface"`; «Далее» — главная |

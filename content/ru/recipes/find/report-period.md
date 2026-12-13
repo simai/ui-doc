@@ -74,6 +74,7 @@ description: "Выбрать период отчёта одним полем —
 | Часть | Компонент | Как задано |
 |:---|:---|:---|
 | Период | [Выбор даты](/ru/smart/forms/datepicker/) | `range`; `start-value`, `end-value`; ввод по маске языка; выходные красным |
+| Праздники и переносы | [Выбор даты](/ru/smart/forms/datepicker/) | `holidays` — особые дни сайта `{date, kind, name?}`: `holiday` и `day-off` цветом выходного, `working-day` — будничного, у каждого точка под числом и название под сеткой; календарей стран Framework не поставляет |
 | Быстрые варианты | [Выбор даты](/ru/smart/forms/datepicker/) | свойство `presets` — записи `{id, label, relative}` с короткими подписями «7 дней», «30 дней»; `preset="last-7-days"` |
 | Шаг отчёта | [Сегментный переключатель](/ru/smart/actions/segmented/) | «По дням», «По неделям», «По месяцам»; той же высоты, что поле |
 | Предел | [Выбор даты](/ru/smart/forms/datepicker/) | `max-date` — сегодня; `invalid` и `error-message` для слишком длинного периода |

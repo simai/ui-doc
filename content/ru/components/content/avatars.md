@@ -173,7 +173,7 @@ unread" и "new". В имени всегда точное число: при `99
 `sf-avatar-card` показывает фотографию крупно с именем
 (`sf-avatar-card-title`) и строкой (`sf-avatar-card-row`) под ней.
 `sf-avatar-card--square` даёт изображению пропорции 1:1,
-`sf-avatar-card--portrait` — 9:16. Поверхность и отступы карточки задают
+`sf-avatar-card--portrait` — 3:4. Поверхность и отступы карточки задают
 утилиты.
 
 :::example {id="components/avatars/cards" label="Карточка"}
