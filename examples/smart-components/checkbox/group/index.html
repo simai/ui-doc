@@ -1,0 +1,11 @@
+<form id="checkbox-group-form" class="flex flex-col gap-3 items-cross-start">
+  <fieldset class="border-0 p-0 m-0">
+    <legend class="m-bottom-2 weight-medium">Какие уведомления получать?</legend>
+    <div class="flex flex-col gap-2">
+      <sf-checkbox name="notifications[]" value="product" label="Новости продукта" checked></sf-checkbox>
+      <sf-checkbox name="notifications[]" value="events" label="Приглашения на мероприятия"></sf-checkbox>
+      <sf-checkbox name="notifications[]" value="research" label="Новые исследования" checked></sf-checkbox>
+    </div>
+  </fieldset>
+  <sf-button id="checkbox-group-save" text="Сохранить"></sf-button>
+</form>

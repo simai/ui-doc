@@ -128,6 +128,14 @@ report.setAttribute('aria-busy', 'true');
 report.append(spinner);
 ```
 
+Нажмите «Подготовить отчёт»: область получает `aria-busy="true"`, спиннер с
+`announce` — `role="status"`, и экранный диктор один раз произносит
+«Готовим отчёт». Журнал показывает роль и подпись, через три секунды отчёт
+встаёт на место спиннера.
+
+:::example {id="smart-components/spinner/announce" label="Объявление ожидания" preview=sandbox log_console=true log_open=false}
+:::
+
 ## Доступность
 
 - Подпись читается как обычный текст. Чтобы экранный диктор объявил её при
