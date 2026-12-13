@@ -65,7 +65,7 @@ description: "Что показать, когда в разделе ещё ни�
 
 | Часть | Компонент | Как задано |
 |:---|:---|:---|
-| Заголовок раздела | [Заголовок страницы](/ru/smart/composite/page-header/) | пока записей нет — без `count` и без кнопки в `actions`: действие одно, в пустом экране |
+| Заголовок раздела | [Шапка страницы](/ru/smart/composite/page-header/) | пока записей нет — без `count` и без кнопки в `actions`: действие одно, в пустом экране |
 | Пустой экран | [Пустое состояние](/ru/smart/feedback/empty-state/) | `kind="no-data"` `size="2"` `heading-level="2"`, свои `heading` и `text` |
 | Первое действие | [Кнопка](/ru/smart/actions/buttons/) | в слоте `actions`, вид по умолчанию |
 | Место | рамка | `radius-surface border border-outline-variant` на месте будущего списка |

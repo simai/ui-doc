@@ -67,7 +67,7 @@ description: "Столбец разделов слева и шапка стра�
 | Столбец разделов | [Меню](/ru/smart/navigation/menu/) | `appearance="navigation"`; группы `{group: true, label, items}`; значки только на первом уровне; текущий — `current`; поиск — `search` |
 | Ширина столбца | правило страницы | `16rem` в обеих плотностях; уже 60rem — кнопка меню и панель |
 | Путь | [Хлебные крошки](/ru/smart/navigation/breadcrumbs/) | `slot="path"`, `current="none"` — только родители |
-| Заголовок, число, действие | [Заголовок страницы](/ru/smart/composite/page-header/) | `heading`, `count`, главная кнопка в слоте `actions` |
+| Заголовок, число, действие | [Шапка страницы](/ru/smart/composite/page-header/) | `heading`, `count`, главная кнопка в слоте `actions` |
 | Пусто и ошибка | [Пустой раздел](/ru/smart/feedback/empty-state/) | `kind="no-data"`, `kind="error"` |
 | Кнопка меню и панель | [Кнопка с иконкой](/ru/smart/actions/icon-buttons/), [Шторка](/ru/smart/overlays/drawer/) | `aria-controls` — id панели; `placement="inline-start"`, `controlled` |
 | Плотность | `data-sf-density="compact"` | на всём приложении |
@@ -148,5 +148,5 @@ description: "Столбец разделов слева и шапка стра�
 ## См. также
 
 - [Меню](/ru/smart/navigation/menu/) — группы, уровни, поиск
-- [Заголовок страницы](/ru/smart/composite/page-header/) — путь, число, действия
+- [Шапка страницы](/ru/smart/composite/page-header/) — путь, число, действия
 - [Шторка](/ru/smart/overlays/drawer/) — панель на телефоне

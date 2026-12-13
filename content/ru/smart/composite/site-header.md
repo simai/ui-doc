@@ -35,7 +35,7 @@ SIMAI: каталогу эффектов, сайтам документации 
     <a href="/docara/">Docara</a>
   </nav>
   <a slot="actions" href="https://github.com/simai">GitHub</a>
-  <sf-segmented slot="tools" appearance="track" theme-switch size="1/2" aria-label="Тема"></sf-segmented>
+  <sf-segmented slot="tools" appearance="track" theme-switch aria-label="Тема"></sf-segmented>
 </sf-header-site>
 ```
 
@@ -260,5 +260,5 @@ SIMAI: каталогу эффектов, сайтам документации 
 
 - [Меню](/ru/smart/navigation/menu/) — разделы сайта в строке и колонкой.
 - [Боковая панель](/ru/smart/overlays/drawer/) — тот же общий стек слоёв.
-- [Заголовок страницы](/ru/smart/composite/page-header/) — строка над содержимым страницы.
+- [Шапка страницы](/ru/smart/composite/page-header/) — строка над содержимым страницы.
 - Рецепты: [«Шапка сайта»](/ru/recipes/navigate/site-header/)

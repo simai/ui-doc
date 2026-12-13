@@ -61,7 +61,7 @@ description: "Первый экран админки: сначала то, чт�
 
 | Часть | Компонент | Как задано |
 |:---|:---|:---|
-| Заголовок | [Заголовок страницы](/ru/smart/composite/page-header/) | `heading="Обзор"` и путь к тому, что обозревают |
+| Заголовок | [Шапка страницы](/ru/smart/composite/page-header/) | `heading="Обзор"` и путь к тому, что обозревают |
 | Проблемы | [Требует внимания](/ru/smart/feedback/list-attention/) | на странице как есть, не в карточке: пустой список места не занимает; у проблемы `status`, `title`, одно `action` |
 | Числа | [Плитка показателя](/ru/smart/content/tile-metric/) | в `div.sf-tile-metric-grid`, ширина колонки — `--sf-tile-metric-min-width` (здесь `var(--sf-f6)`: четыре плитки встают по две, а не три и одна); `previous` и `period-text` — сравнение; `max`, `warning-at`, `error-at` — порог; `href` — отчёт |
 | События | [Хронология](/ru/smart/content/list-timeline/) в [Карточке](/ru/components/content/card/) | `size="1/2"` `density="compact"` `group="none"` |

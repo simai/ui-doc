@@ -91,7 +91,7 @@ description: "Раздел настроек сайта в админке: фор
 | Часть | Компонент | Как задано |
 |:---|:---|:---|
 | Рамка админки | `sf-admin-shell` (пакет SIMAI Admin) | `width="read"`; разделы настроек — строки колонки «Сайт» в `sf-admin-menu` |
-| Заголовок и путь | [Заголовок страницы](/ru/smart/composite/page-header/) | `heading` — название раздела; путь: сайт → «Настройки сайта» |
+| Заголовок и путь | [Шапка страницы](/ru/smart/composite/page-header/) | `heading` — название раздела; путь: сайт → «Настройки сайта» |
 | Форма | [Форма](/ru/smart/forms/form/) | `labels="start"`, `footer="sticky"`, `guard`; `origin` — слова строки; у поля `origin: {value}` или `{locked, reason}`; адрес почты — `propertyType: "email"` |
 | Опасное значение | [Модальное окно](/ru/smart/overlays/modal/), [Подтверждение](/ru/smart/actions/confirm/) | `size="question"`; `sf-confirm appearance="window" status="danger"` |
 | Публикация | [Полоса состояний](/ru/smart/feedback/alert-bar/), [Подтверждение изменения](/ru/smart/actions/confirm-change/) | пункт `level: "info"`, `action` «Посмотреть», `acknowledge` «Опубликовать» |

@@ -64,7 +64,7 @@ description: "Страница админки со списком сайтов, 
 
 | Часть | Компонент | Как задано |
 |:---|:---|:---|
-| Заголовок, путь и число | [Заголовок страницы](/ru/smart/composite/page-header/) | `heading`, `count`; путь — [Хлебные крошки](/ru/smart/navigation/breadcrumbs/) в слоте `path` |
+| Заголовок, путь и число | [Шапка страницы](/ru/smart/composite/page-header/) | `heading`, `count`; путь — [Хлебные крошки](/ru/smart/navigation/breadcrumbs/) в слоте `path` |
 | Главное действие | [Кнопка](/ru/smart/actions/buttons/) | в слоте `actions`, вид по умолчанию: залитая основного цвета, одна на экран |
 | Второе действие | [Кнопка](/ru/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"` |
 | Поиск | [Текстовое поле](/ru/smart/forms/inputs/) | `input-type="search"`, `icon-start="search"`, `aria-label` |

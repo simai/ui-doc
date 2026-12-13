@@ -59,7 +59,7 @@ description: "Страница одной записи: путь назад к �
 
 | Часть | Компонент | Как задано |
 |:---|:---|:---|
-| Путь и название | [Заголовок страницы](/ru/smart/composite/page-header/) | `heading` — название записи; путь — [Хлебные крошки](/ru/smart/navigation/breadcrumbs/) в слоте `path`, последний пункт без ссылки |
+| Путь и название | [Шапка страницы](/ru/smart/composite/page-header/) | `heading` — название записи; путь — [Хлебные крошки](/ru/smart/navigation/breadcrumbs/) в слоте `path`, последний пункт без ссылки |
 | Переход на сайт | [Кнопка](/ru/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"`, `href` |
 | Остальные действия | [Кнопка с иконкой](/ru/smart/actions/icon-buttons/) и [Контекстное меню](/ru/smart/navigation/context-menu/) | `icon="more_horiz"`, `aria-label`, `aria-haspopup="menu"`; опасный пункт — `danger: true`, последним |
 | Раздел | [Карточка](/ru/components/content/card/) | `section.sf-card` с заголовком `h2` и кнопкой «Изменить» `appearance="ghost"` `scheme="on-surface"` |
