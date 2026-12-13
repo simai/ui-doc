@@ -18,6 +18,7 @@ description: "Эта глава собирает справочные сведе
 ## Страницы раздела
 
 - [API сборки и отрисовки](/ru/guide/layouts/reference/api/)
+- [Перенос текста, правки и история](/ru/guide/layouts/reference/conversion-and-history/)
 - [Типы значений маршрутов](/ru/guide/layouts/reference/value-types/)
 - [Собственный тип](/ru/guide/layouts/reference/custom-type/)
 - [Манифест типа](/ru/guide/layouts/reference/type-manifest/)
