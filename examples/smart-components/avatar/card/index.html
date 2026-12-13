@@ -1,10 +1,20 @@
-<div class="grid grid-col-1 sm:grid-col-2 gap-3 max-w-sm">
-  <div class="flex flex-col gap-1 items-stretch">
-    <sf-avatar template="card" image-url="assets/person-01-1x1.svg" image-alt="Анна Белова" heading="Анна Белова" meta="Дизайнер продукта" meta-icon="work"></sf-avatar>
-    <code class="text-1/2 color-on-surface-variant">card-variant="square"</code>
-  </div>
-  <div class="flex flex-col gap-1 items-stretch">
-    <sf-avatar template="card" card-variant="portrait" image-url="assets/person-02-3x4.svg" image-alt="Иван Петров" heading="Иван Петров" meta="Руководитель проекта" meta-icon="work"></sf-avatar>
-    <code class="text-1/2 color-on-surface-variant">card-variant="portrait"</code>
+<div class="query-container">
+  <div class="grid grid-col-2 cq-md:grid-col-4 gap-4">
+    <div class="flex flex-col content-main-between gap-2 min-w-0">
+      <sf-avatar template="card" image-url="assets/person-01-1x1.svg" image-alt="Анна Белова" heading="Анна Белова" meta="Дизайнер продукта" meta-icon="work"></sf-avatar>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">square</span>
+    </div>
+    <div class="flex flex-col content-main-between gap-2 min-w-0">
+      <sf-avatar template="card" card-variant="portrait" image-url="assets/person-02-3x4.svg" image-alt="Иван Петров" heading="Иван Петров" meta="Руководитель проекта" meta-icon="work"></sf-avatar>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">portrait</span>
+    </div>
+    <div class="flex flex-col content-main-between gap-2 min-w-0">
+      <sf-avatar template="card" heading="Мария Соколова" meta="Аналитик" meta-icon="work"></sf-avatar>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">без фото</span>
+    </div>
+    <div class="flex flex-col content-main-between gap-2 min-w-0">
+      <sf-avatar template="card" meta="Место свободно" meta-icon="person_add"></sf-avatar>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">без фото и имени</span>
+    </div>
   </div>
 </div>

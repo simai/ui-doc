@@ -26,7 +26,7 @@ description: "Рисует поверхность короткой подска�
 Поверхности нужен текст:
 
 ```html
-<sf-tooltip appearance="dark" arrow="bottom-center" text="Сохранить изменения"
+<sf-tooltip appearance="dark" text="Сохранить изменения"
   supporting-text="Ctrl + S"></sf-tooltip>
 ```
 

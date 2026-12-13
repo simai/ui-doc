@@ -131,9 +131,11 @@ JavaScript.
 `template="card"` — карточка: изображение, `heading` и строка `meta` (или
 `description`) со значком `meta-icon`. `card-variant` задаёт пропорции
 изображения: `square` или `portrait`, а `image-alt` — его альтернативный
-текст.
+текст. Без фото карточка держит место изображения в той же пропорции: с
+именем в `heading` — инициалы на оттенке (`hue="auto"`, если `hue` пуст), без
+имени — значок человека на нейтральной заливке.
 
-:::example {id="smart-components/avatar/card" label="Карточки square и portrait"}
+:::example {id="smart-components/avatar/card" label="Карточки с фото и без фото" preview=sandbox}
 :::
 
 ### Цвет инициалов
