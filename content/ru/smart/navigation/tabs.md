@@ -91,6 +91,18 @@ profile: reference
 :::example {id="smart-components/tabs/sizes" label="Размер"}
 :::
 
+### Плотность
+
+`data-sf-density` • [плотность](/ru/guide/size-and-type/density/)
+
+В компактной плотности — `data-sf-density="compact"` на корне экрана или
+панели — вкладки опускаются на ступень вместе с кнопками и полями. Отдельного
+атрибута плотности нет; явный `size` сильнее плотности. На телефоне оба
+образца одинаковые: там плотность не действует.
+
+:::example {id="smart-components/tabs/density" label="Обычная и компактная" preview=inline}
+:::
+
 ### Расположение
 
 `type` • [справочник](#атрибуты)

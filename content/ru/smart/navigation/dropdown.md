@@ -87,6 +87,18 @@ description: "Выбирает одно или несколько значени
 :::example {id="smart-components/dropdown/sizes" label="Размеры 1/2, 1 и 2"}
 :::
 
+### Плотность
+
+`data-sf-density` • [плотность](/ru/guide/size-and-type/density/)
+
+В компактной плотности — `data-sf-density="compact"` на корне экрана или
+панели — поле и пункты списка опускаются на ступень вместе с кнопками и полями. Отдельного
+атрибута плотности нет; явный `size` сильнее плотности. На телефоне оба
+образца одинаковые: там плотность не действует.
+
+:::example {id="smart-components/dropdown/density" label="Обычная и компактная" preview=inline}
+:::
+
 ### Сетка пунктов
 
 `layout`, `columns` • [справочник](#атрибуты)

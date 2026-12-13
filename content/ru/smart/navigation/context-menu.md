@@ -89,6 +89,18 @@ description: "Показывает короткий список действи�
 :::example {id="smart-components/context-menu/sizes" label="Меню размеров 1/2 и 1"}
 :::
 
+### Плотность
+
+`data-sf-density` • [плотность](/ru/guide/size-and-type/density/)
+
+В компактной плотности — `data-sf-density="compact"` на корне экрана или
+панели — строки меню опускаются на ступень вместе с кнопками и полями. Отдельного
+атрибута плотности нет; явный `size` сильнее плотности. На телефоне оба
+образца одинаковые: там плотность не действует.
+
+:::example {id="smart-components/context-menu/density" label="Обычная и компактная" preview=inline}
+:::
+
 ## Состояния
 
 ### Недоступен
