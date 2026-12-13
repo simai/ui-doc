@@ -44,6 +44,10 @@
         "id": "simai-framework",
         "provider": "simai_framework",
         "framework_lock": "simai-framework.lock.json"
+      },
+      {
+        "id": "pages",
+        "provider": "page_sources"
       }
     ]
   },
@@ -90,6 +94,9 @@
     "size": "large",
     "logo": "assets/docara-mark.svg",
     "favicon": "assets/favicon.ico"
+  },
+  "header": {
+    "language": {"trigger": "icon"}
   },
   "layout": {
     "key": "docara.docs",
