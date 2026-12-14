@@ -44,10 +44,6 @@
         "id": "simai-framework",
         "provider": "simai_framework",
         "framework_lock": "simai-framework.lock.json"
-      },
-      {
-        "id": "pages",
-        "provider": "page_sources"
       }
     ]
   },
