@@ -190,12 +190,12 @@ report.append(spinner);
 | | |
 |:---|:---|
 | Тег | `<sf-spinner>`, контракт `smart.spinner` версии `1.5.4` |
-| Поставка | выпуск Framework `ui-22467e65a6a9` |
+| Поставка | выпуск Framework `ui-87018fb0417e` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как строка состояния; желательна подпись или `aria-label`. |
-| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/spinner` |
-| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-spinner` |
+| Источник | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/spinner` |
+| Правило классов | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-spinner` |
 
 ## См. также
 

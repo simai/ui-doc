@@ -5,7 +5,7 @@ description: "Выбирает ровно одно значение из нес�
 
 # Сегментный переключатель
 
-:badge[sf-segmented]{value=1.8.6 variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{value=1.8.7 variant=outline scheme=on-surface size=1/2}
 
 Сегментный переключатель даёт выбрать ровно одно значение из нескольких и
 сразу его применяет: период отчёта, вид списка, фильтр, тему оформления. У
@@ -459,13 +459,13 @@ Tab на выбранном варианте. Стрелки, Home и End пер
 
 | | |
 |:---|:---|
-| Тег | `<sf-segmented>`, контракт `smart.segmented` версии `1.8.6` |
-| Поставка | выпуск Framework `ui-22467e65a6a9` |
+| Тег | `<sf-segmented>`, контракт `smart.segmented` версии `1.8.7` |
+| Поставка | выпуск Framework `ui-87018fb0417e` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; работает в Студии, в продуктах ещё не проверен. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как группа переключателей; нужна подпись или `aria-label`; с клавиатуры: `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`. |
-| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
-| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
+| Источник | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/segmented` |
+| Правило классов | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-segmented` |
 
 ### Для разработчика
 

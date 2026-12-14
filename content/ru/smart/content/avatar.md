@@ -5,7 +5,7 @@ description: "Показывает человека или организаци�
 
 # Аватар
 
-:badge[sf-avatar]{value=1.8.7 variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.8.8 variant=outline scheme=on-surface size=1/2}
 
 Аватар показывает одного человека или одну организацию: фотографию, инициалы
 или значок-заполнитель, при необходимости — состояние в сети или отметку
@@ -276,13 +276,13 @@ avatar.addEventListener('click', () => openProfile('anna'));
 
 | | |
 |:---|:---|
-| Тег | `<sf-avatar>`, контракт `smart.avatar` версии `1.8.7` |
-| Поставка | выпуск Framework `ui-22467e65a6a9` |
+| Тег | `<sf-avatar>`, контракт `smart.avatar` версии `1.8.8` |
+| Поставка | выпуск Framework `ui-87018fb0417e` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как изображение; желательна подпись или `aria-label`; с клавиатуры: `Tab`. |
-| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar` |
-| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar` |
+| Источник | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar` |
+| Правило классов | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar` |
 
 ## См. также
 

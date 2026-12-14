@@ -5,7 +5,7 @@ description: "Ручка на краю панели: ширину меняют �
 
 # Изменение ширины
 
-:badge[sf-resizer]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
+:badge[sf-resizer]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 Изменение ширины — ручка на краю панели: ширину тянут мышью, пером или
 касанием, меняют стрелками с клавиатуры и возвращают двойным щелчком. Подходит
@@ -286,13 +286,13 @@ SF.Resizer.attach(table, {
 
 | | |
 |:---|:---|
-| Тег | `<sf-resizer>`, контракт `smart.resizer` версии `1.5.2` |
-| Поставка | выпуск Framework `ui-22467e65a6a9` |
+| Тег | `<sf-resizer>`, контракт `smart.resizer` версии `1.5.3` |
+| Поставка | выпуск Framework `ui-87018fb0417e` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; работает в Студии, в продуктах ещё не проверен. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как разделитель; желательна подпись или `aria-label`; с клавиатуры: `←`, `→`, `Home`, `End`, `PageUp`, `PageDown`, `Enter`. |
-| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
-| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
+| Источник | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/resizer` |
+| Правило классов | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-resizer` |
 
 ## См. также
 

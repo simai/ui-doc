@@ -158,12 +158,12 @@ picker.addEventListener('sf-profile-picker-select', (event) => openProfile(event
 | | |
 |:---|:---|
 | Тег | `<sf-profile-picker>`, контракт `smart.profile-picker` версии `1.9.3` |
-| Поставка | выпуск Framework `ui-22467e65a6a9` |
+| Поставка | выпуск Framework `ui-87018fb0417e` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; работает в Студии, в продуктах ещё не проверен. |
 | До прихода кода | Пока грузится код, на месте компонента видна заготовка «блок» (сервер пишет `data-sf-skeleton="block"`). Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как меню; желательна подпись или `aria-label`; с клавиатуры: `↑`, `↓`, `Home`, `End`, `Enter`, `Пробел`, `F2`, `Delete`, `Esc`. |
-| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/profile-picker` |
-| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-profile-picker` |
+| Источник | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/profile-picker` |
+| Правило классов | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-profile-picker` |
 
 ## См. также
 

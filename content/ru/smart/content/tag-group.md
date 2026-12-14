@@ -5,7 +5,7 @@ description: "Ряд тегов с одним шагом Tab, стрелками
 
 # Группа тегов
 
-:badge[sf-tag-group]{value=1.2.2 variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag-group]{value=1.2.3 variant=outline scheme=on-surface size=1/2}
 
 Группа тегов собирает ряд [тегов](/ru/smart/content/tags/): выбранные
 значения, которые можно убрать, фильтры над списком, теги в ячейке таблицы
@@ -142,13 +142,13 @@ group.addEventListener('sf-tag-close', (event) => event.target.remove());
 
 | | |
 |:---|:---|
-| Тег | `<sf-tag-group>`, контракт `smart.tag-group` версии `1.2.2` |
-| Поставка | выпуск Framework `ui-22467e65a6a9` |
+| Тег | `<sf-tag-group>`, контракт `smart.tag-group` версии `1.2.3` |
+| Поставка | выпуск Framework `ui-87018fb0417e` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как список; желательна подпись или `aria-label`; с клавиатуры: Tab попадает в ряд один раз; стрелки влево и вправо ходят по тегам и «+N», Home и End — к концам ряда; Delete или Backspace убирает тег, на котором стоит фокус, если его можно убрать; фокус переходит к соседу; Enter или пробел на «+N» открывает скрытые теги; Escape закрывает их. |
-| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag-group` |
-| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag-group` |
+| Источник | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag-group` |
+| Правило классов | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag-group` |
 
 ## См. также
 

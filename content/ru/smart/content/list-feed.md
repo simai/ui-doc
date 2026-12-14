@@ -5,7 +5,7 @@ description: "Прокручиваемая колонка записей, кот
 
 # Лента
 
-:badge[sf-list-feed]{value=1.5.5 variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-feed]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Лента — прокручиваемая колонка записей, которую читают от новой записи внизу:
 переписка, комментарии к задаче, история действий, журнал, ход выполнения
@@ -67,6 +67,16 @@ feed.setItems({items: await api.comments(taskId), options: {hasMore: true}});
 :::
 
 ## Поведение
+
+### Данные из источника
+
+`data-sf-source` • `data-sf-fields`
+
+С атрибутом `data-sf-source` лента сама читает источник на сервере. Пока первая страница в пути, вместо пустого состояния видна строка со спиннером «Загружаю записи». Если чтение не удалось — «Не удалось загрузить записи» с «Повторить» (событие `sf-list-feed-retry`), «Нет доступа» или фраза сервера; ответ без записей — обычное пустое состояние. Без источника то же включают настройка `loading` и метод `loadFailed()`. Подробнее — [Данные страницы](/ru/guide/smart-components/data/#данные-страницы-data-sf-source).
+
+```html
+<sf-list-feed label="История заказа" data-sf-source="order-events" data-sf-endpoint="/data"></sf-list-feed>
+```
 
 ### Ранняя история
 
@@ -161,6 +171,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 |:---|:---|:---|:---|:---|
 | `changes` | строка | `content` | `content`, `revision` | Как сравниваются две записи с одним `id`. |
 | `has-more` | да/нет | нет | — | Есть ранняя история: видна кнопка «Раньше», а достижение верха её просит. |
+| `loading` | да/нет | нет | — | Первая страница в пути: вместо пустого состояния — sf-empty-state processing inline, спиннер и «Загружаю записи» (`loading-text`), и никогда «Записей пока нет». Его завершают `set-items` и `load-failed`. |
 | `label` | строка | — | — | Доступное имя области; пустое — «Лента» на языке страницы. |
 | `live` | строка | `polite` | `polite`, `off` | polite — законченная чужая запись объявляется один раз. off — объявляет приложение через `announce()` или никто. |
 | `items` | список: объект | `[]` | — | Записи в порядке показа, сначала старые; обычные данные, у каждой есть `id`. |
@@ -188,6 +199,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 | `redraw(args?: object\|string)` | объект | Рисует заново одну запись или все, когда изменились собственные данные функции отрисовки. |
 | `requestEarlier()` | объект | Просит раннюю историю, как кнопка и достижение верха; пока запрос не завершён — ничего. |
 | `earlierFailed()` | объект | Приложение не смогло загрузить раннюю историю: кнопку снова можно нажать. |
+| `loadFailed(args: object)` | объект | Первое чтение не удалось, и показать нечего: вместо пустого состояния — ошибка, как у sf-search (sf-empty-state). `error`: источник недоступен, «Повторить» отправляет `retry`; `no-access`: нет доступа; `refused`: фраза хоста (`text`), нажимать нечего. Следующий `set-items` убирает её. Источник sf.data (`data-sf-source`) вызывает её сам. |
 | `scrollToLatest(args?: object)` | объект | Прокручивает к последней записи; с `focus` фокус переходит на неё. |
 | `announce(args: object\|string)` | объект | Говорит один раз через вежливую живую область ленты (обрезается до 240 символов). |
 | `isAtLatest()` | да/нет | Виден ли конец ленты. |
@@ -199,6 +211,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 | Событие | `detail` | Когда приходит |
 |:---|:---|:---|
 | `sf-list-feed-load-more` | `{ direction?: any, before: any }` | Запрошена более ранняя история: `{direction: before, before}`. Отмена события — то же, что `earlierFailed()`. |
+| `sf-list-feed-retry` | пустой объект | «Повторить» в ошибке (`load-failed error`; словарь §5, `retry`): компонент показывает знак загрузки, а хост повторяет тот же запрос (источник sf.data делает это сам). Отмена события оставляет ошибку. |
 | `sf-list-feed-begun` | `{ id: any }` | Пришла растущая запись. |
 | `sf-list-feed-chunk` | `{ id: any, revision?: string }` | Растущая запись изменилась и перерисована на месте. |
 | `sf-list-feed-completed` | `{ id: any }` | Сообщение перестало расти целиком. |
@@ -209,13 +222,13 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 
 | | |
 |:---|:---|
-| Тег | `<sf-list-feed>`, контракт `smart.list-feed` версии `1.5.5` |
-| Поставка | выпуск Framework `ui-22467e65a6a9` |
+| Тег | `<sf-list-feed>`, контракт `smart.list-feed` версии `1.6.0` |
+| Поставка | выпуск Framework `ui-87018fb0417e` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; работает только с приложением, подключённым через порт. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как область страницы; название компонент ставит сам; с клавиатуры: `Tab`, `Enter`, `Пробел`, `↑`, `↓`, `Home`, `End`. |
-| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-feed` |
-| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-feed` |
+| Источник | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-feed` |
+| Правило классов | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-feed` |
 
 ## См. также
 

@@ -36,11 +36,11 @@ declare(strict_types=1);
  * into a Docara checkout, which never carries package bytes.
  */
 
-const UI_METADATA_REVISION = '8bceaf3ebea5a82395242fffb14067a875cfcc43';
-const UI_RUNTIME_REVISION = '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04';
-const SOURCE_REVISION = '4b03a636dfc51e23d0976e230eca0d18730b031c';
-const BUILDER_REVISION = '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05';
-const RELEASE_LOCK = 'contracts/releases/ui-22467e65a6a9.lock.json';
+const UI_METADATA_REVISION = '27bb15097d45e54650b6782e134a3e1c380eafb2';
+const UI_RUNTIME_REVISION = '87018fb0417e44798c45131c1a679827e6b441eb';
+const SOURCE_REVISION = '39688984276b8cce34ef32fbf382f658c6909503';
+const BUILDER_REVISION = '3a4debeb5d0aed2d64b2f7821e8b8f5c522e76bc';
+const RELEASE_LOCK = 'contracts/releases/ui-87018fb0417e.lock.json';
 // The ui-builder CI checks out for the documentation's tools (reconcile of
 // the usage record); the packages are not rebuilt in CI, each set's receipt
 // names the builder that built it.
@@ -52,7 +52,7 @@ const TOOLS_BUILDER_REVISION = '58fc73027f3b40a9f6fcc82f67e89542e4f1fb05';
 // the commit. scripts/sync-framework-documentation-versions.php checks the
 // version against UI_RUNTIME_REVISION and moves the snippets with it.
 const NPM_PACKAGE = '@simai-studio/ui';
-const NPM_VERSION = '5.20261203.445';
+const NPM_VERSION = '5.20261213.2224';
 // Product component packages, each taken by its package receipt. Since
 // 2026-11-27 (owner decision) the site serves the component sets, each at the
 // release the compatibility index @simai-studio/sets names, and no longer the

@@ -50,16 +50,16 @@ v1, те же id, проверка, канонический вид и отпе�
 | `content.quote` | | | `default` | `blockquote` |
 | `content.code` | `code` | `lang`, `title`, `numbers` | | компонент `highlight` |
 | `content.divider` | | | | компонент [разделитель](/ru/components/content/content-divider/) |
-| `content.table` | `rows` (ячейки — текст), `caption` | `header` (row, column, both, none), `align` | | утилита `table-frame` |
+| `content.table` | `rows` (ячейки — текст), `caption` | `header` (row, column, both, none), `align` (start, center, end — по колонке), `widths` (относительный вес каждой колонки, для страничных выводов) | | утилита `table-frame` |
 | `content.figure` | `src`, `alt`, `width`, `height`, `caption` | `ratio` (auto, 1/1, 4/3, 3/2, 16/9, 21/9, 3/4), `fit` (cover, contain) | | компонент [рисунок](/ru/components/content/figure/) |
-| `content.file` | `href`, `label`, `mime`, `size` (байты), `value` (ключ хранилища) | | | строка [`sf-file-download`](/ru/smart/actions/download-file/): значок по типу, название, размер |
+| `content.file` | `href`, `label`, `mime`, `size` (байты), `value` (ключ хранилища) | | | строка [`sf-file-download`](/ru/smart/actions/download-file/): значок по типу, название, размер; без адреса и без названия — ничего |
 | `content.alert` | `title` (текст) | `status` (neutral, info, success, warning, error), `appearance` (default, outlined, flat) | `default` | классы `sf-alert` |
 | `content.details` | `summary` (текст) | `open`, `layout` (surface, lines) | `default` | `details`: раскрывается без скрипта |
 | `content.tabs` | `label` | | `tabs`: `content.tab` | компонент `tabs` |
 | `content.tab` | `label` | | `default` | панель вкладки |
 | `content.steps` | | `current`, `layout` (timeline, list) | `steps`: `content.step` | компонент [шаги инструкции](/ru/components/content/procedure/) |
 | `content.step` | `title` (текст) | | `default` | шаг процедуры |
-| `content.grid` | | `columns` (1–4), `gap` (0–4) | `default` | утилиты `grid`, на телефоне одна колонка |
+| `content.grid` | | `columns` (1–4), `gap` (0–4) | `default` | утилиты `grid`, на телефоне одна колонка; блок, который ничего не рисует, ячейки не получает |
 | `content.card` | `title` (текст), `action_icon`, `action_label`, `action_href` — шапка карточки: заголовок и одна кнопка-значок в конце; кнопка рисуется, когда заданы все три поля действия | `variant` (default, plain) | `default` | компонент [карточка](/ru/components/content/card/) |
 | `content.media` | `src`, `alt`, `width`, `height` | `side` (left, right), `ratio` | `default` | утилиты `grid` и компонент `figure` |
 | `content.html` | `markup` | | | подмножество html@1 |
@@ -71,6 +71,14 @@ v1, те же id, проверка, канонический вид и отпе�
 устроены как [структурированный текст](/ru/guide/layouts/content-and-data/structured-text/).
 Каждая ссылка и каждый адрес картинки подчиняются правилу адресов документа;
 остальное отклоняется с кодом `unsafe_url`.
+
+Блок без данных ничего не показывает. Файл без адреса и без названия на
+странице не рисуется, как пустой абзац: он не занимает места, не становится
+ячейкой сетки и не сдвигает отступы соседей. Адрес хранилища (`media:<id>`)
+никогда не выводится вместо названия. В редакторе такой файл остаётся строкой
+со значком и пустым названием, чтобы было видно, что заполнить. Сетки
+(`content.grid` и `layout.grid`) не дают ячейку блоку, который ничего не
+рисует.
 
 ## Правила сверх схемы типа
 
@@ -132,3 +140,12 @@ const { html } = await SF.Composition.render(layout, { content: pageDocument });
 `key`, `choices`, `default` и условием видимости, и каждое поле — один из
 опубликованных видов (выбор, целое число, текст, переключатель). Из него
 редактор содержимого строит форму параметров блока.
+
+У `content.table` выравнивание `align` и ширины `widths` задаются по
+колонкам: в манифесте это поля с `each: "column"`, и редактор правит их прямо
+в таблице. Одно значение вместо списка (`"align": "center"`, `"widths": 40`)
+читается как это значение для каждой колонки, а сам документ проверка не
+переписывает. Поля адресов картинки и файла помечены
+`property.format: "media"`: редактор может предложить там загрузку, а
+обычный адрес остаётся верным. Подробнее — в разделе
+[Манифест редактора](/ru/sets/editor/blocks/#манифест-редактора).

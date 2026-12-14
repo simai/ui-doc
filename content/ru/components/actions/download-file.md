@@ -6,7 +6,7 @@ profile: reference
 
 # Скачивание файла
 
-:badge[sf-download-file]{value=1.7.3 variant=outline scheme=on-surface size=1/2}
+:badge[sf-download-file]{value=1.7.4 variant=outline scheme=on-surface size=1/2}
 
 Компонент оформляет ссылку на файл как отдельное действие: иконка
 скачивания, название и размер в одной строке. Берите его для вложений,

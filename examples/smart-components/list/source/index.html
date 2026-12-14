@@ -1,0 +1,104 @@
+<div>
+  <sf-list label="Письма" data-sf-source="letters" data-sf-endpoint="/data">
+    <script type="application/json" data-sf-data>
+      {
+        "request_key": "sq1:2UKF4aANZZiKH61gVl6pI-JXLaF7xS2AN5XZES9BTds",
+        "request": {
+          "format": "sf.data/1.0",
+          "op": "read",
+          "source": "letters"
+        },
+        "response": {
+          "format": "sf.data/1.0",
+          "answer": "applied",
+          "locale": "ru",
+          "records": [
+            {
+              "id": "m1",
+              "subject": "Счёт за декабрь",
+              "from": "Бухгалтерия"
+            },
+            {
+              "id": "m2",
+              "subject": "План встречи",
+              "from": "Анна"
+            },
+            {
+              "id": "m3",
+              "subject": "Новый договор",
+              "from": "Юристы"
+            }
+          ],
+          "schema": {
+            "revision": "s1",
+            "fields": {
+              "subject": {
+                "type": "string",
+                "label": "Тема"
+              },
+              "from": {
+                "type": "string",
+                "label": "От кого"
+              }
+            }
+          },
+          "view": {
+            "title_field": "subject",
+            "columns": [
+              {
+                "field": "from",
+                "role": "caption"
+              }
+            ]
+          },
+          "page": {
+            "size": 20,
+            "has_more": false
+          },
+          "echo": {
+            "page": {
+              "size": 20
+            },
+            "sort": [
+              {
+                "field": "id",
+                "dir": "asc"
+              }
+            ]
+          },
+          "cache": {
+            "key": "sd1:letters",
+            "tags": [
+              "src:letters"
+            ],
+            "scope": "public"
+          }
+        },
+        "describe": {
+          "label": "letters",
+          "schema": {
+            "revision": "s1",
+            "fields": {
+              "subject": {
+                "type": "string",
+                "label": "Тема"
+              },
+              "from": {
+                "type": "string",
+                "label": "От кого"
+              }
+            }
+          },
+          "filter": {},
+          "sort": [],
+          "search": false,
+          "paging": [
+            "cursor"
+          ],
+          "max_page_size": 100,
+          "extensions": []
+        }
+      }
+    </script>
+  </sf-list>
+</div>

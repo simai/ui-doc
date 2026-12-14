@@ -6,7 +6,7 @@ profile: reference
 
 # Боковая панель
 
-:badge[sf-drawer]{value=1.22.2 variant=outline scheme=on-surface size=1/2}
+:badge[sf-drawer]{value=1.22.6 variant=outline scheme=on-surface size=1/2}
 
 Боковая панель — всё, что выезжает от края экрана: панель поверх страницы
 с затемнением (по умолчанию), немодальная панель (`modal="false"`),
@@ -443,13 +443,13 @@ profile: reference
 
 | | |
 |:---|:---|
-| Тег | `<sf-drawer>`, контракт `smart.drawer` версии `1.22.2` |
-| Поставка | выпуск Framework `ui-22467e65a6a9` |
+| Тег | `<sf-drawer>`, контракт `smart.drawer` версии `1.22.6` |
+| Поставка | выпуск Framework `ui-87018fb0417e` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; используется в продуктах. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как диалоговое окно; нужна подпись или `aria-label`; с клавиатуры: `Tab`, `Shift+Tab`, `Esc`. |
-| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/drawer` |
-| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-drawer` |
+| Источник | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/drawer` |
+| Правило классов | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-drawer` |
 
 ## См. также
 

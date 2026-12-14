@@ -6,7 +6,7 @@ profile: reference
 
 # Клавиши
 
-:badge[sf-kbd]{value=1.7.1 variant=outline scheme=on-surface size=1/2}
+:badge[sf-kbd]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 Показывает, какую клавишу или сочетание нажать, так, что это читается как
 надпись на клавише: «нажмите `Ctrl` + `S`». Берите его в инструкциях, подсказках и справке по

@@ -5,7 +5,7 @@ description: "Окно поиска по сайту: крупное поле, ф
 
 # Поиск по сайту
 
-:badge[sf-search]{value=1.13.0 variant=outline scheme=on-surface size=1/2}
+:badge[sf-search]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 Поиск по сайту открывается кнопкой в шапке или клавишами `Command/Control+K` и
 `/`: крупное скруглённое поле и карточка результатов под ним, над лёгким
@@ -169,6 +169,17 @@ document.querySelector('sf-search').provider = async (query, {scope, signal}) =>
 - Запись: `id`, `group`, `title`, `path`, `href` или `action`, `icon` (имя
   Material Symbols), `shortcut` (подсказка у действия), `text` (по нему ищет
   статический индекс, на экране его нет).
+
+### Поиск из источника данных
+
+`data-sf-source` • `data-sf-fields` • `data-sf-scope-field` • `data-sf-more`
+
+С атрибутом `data-sf-source` поиск сам спрашивает источник на сервере, если страница не подключила свой порт: слова уходят как запрос поиска, записи становятся результатами по ролям источника, `data-sf-scope-field` называет поле групп-фильтров (если источник умеет `aggregate`), а `data-sf-more` — адрес страницы всех результатов. Недавние запросы источник хранит в личных настройках, если умеет `settings`. Частых запросов, исправления опечаток, предпросмотра и команд у такого поиска нет. Подробнее — [Поиск из источника](/ru/guide/smart-components/data/#поиск-из-источника).
+
+```html
+<sf-search data-sf-source="site-search" data-sf-endpoint="/data"
+           data-sf-scope-field="section" data-sf-more="/search/"></sf-search>
+```
 
 ### Свой источник результатов
 
@@ -364,13 +375,13 @@ search.addEventListener('sf-search-navigate', (event) => {
 
 | | |
 |:---|:---|
-| Тег | `<sf-search>`, контракт `smart.search` версии `1.13.0` |
-| Поставка | выпуск Framework `ui-22467e65a6a9` |
+| Тег | `<sf-search>`, контракт `smart.search` версии `1.14.0` |
+| Поставка | выпуск Framework `ui-87018fb0417e` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; описан и проверен своим сценарием, в продуктах ещё не проверен. |
 | До прихода кода | Заготовки нет. Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Читается как диалоговое окно; название компонент ставит сам; с клавиатуры: `Ctrl/Cmd+K` или `/` вне текстового поля открывают окно; `↓` и `↑` двигают выбор по результатам, `Enter` открывает выбранный; `Esc` очищает поле, а в пустом поле закрывает окно и возвращает фокус. |
-| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
-| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
+| Источник | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/search` |
+| Правило классов | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-search` |
 
 ## См. также
 

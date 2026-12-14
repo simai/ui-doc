@@ -42,7 +42,7 @@ description: "Набор автора блока: шаблон, генерато
 лежат в `src/core/kits/block/` и входят в поставку целиком: `distr/core/kits/block/sample-quote/` и
 `distr/core/kits/block/sample-cards/` в пакете `@simai-studio/ui`. Хост может
 загрузить их с CDN, например
-`https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
+`https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/kits/block/sample-quote/type.json`.
 
 ## Быстрый старт
 
@@ -142,6 +142,19 @@ node kits/block/check.mjs ../acme-blocks/price-card
 | целое число | `integer` 1 | нет; нужны `min` и `max` | поле числа |
 | текст | `string` 2 | нет; нужен `max_length` (до 2000) | текстовое поле |
 | переключатель | `boolean` 1 | нет | переключатель; `false` не записывается |
+
+Два необязательных ключа поля:
+
+- `property.format: "media"` — в поле адрес, который хост может заполнить из
+  своего хранилища: загрузка даёт ссылку `media:<id>`. Обычный адрес в таком
+  поле тоже верен. Так объявлены `src` у `content.figure` и `content.media` и
+  `href` у `content.file`.
+- `each: "column"` — значение по колонке таблицы: массив, по записи на каждую
+  колонку табличного поля блока, каждая запись — вида поля. Так могут только
+  выбор и целое число (иначе — `editor_each_kind`), и табличное поле должно
+  стоять рядом, а не быть самим полем (`editor_each_no_table`). Такое поле
+  правится вместе с таблицей: у него нет запасного поля формы. Одно значение
+  вместо массива принимается и читается как это значение для каждой колонки.
 
 `owner` — собственный владелец блока (`<продукт>/<имя>`); встроенными полями
 владеет `simai/framework` (иначе — `editor_owner_foreign`). Подписи — это

@@ -19,7 +19,7 @@ Document композиции можно получить из Markdown или �
 | `history.mjs` | история правок `createHistory` |
 
 ```js
-const base = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/composition/';
+const base = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/composition/';
 const {fromMarkdown, toMarkdown} = await import(`${base}markdown.mjs`);
 ```
 

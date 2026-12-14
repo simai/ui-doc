@@ -3,8 +3,8 @@
   "component": "menu",
   "page": "content/ru/components/navigation/menu.md",
   "reviewed": {
-    "source_revision": "4b03a636dfc51e23d0976e230eca0d18730b031c",
-    "core_revision": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
+    "source_revision": "39688984276b8cce34ef32fbf382f658c6909503",
+    "core_revision": "87018fb0417e44798c45131c1a679827e6b441eb",
     "source_files": {
       "src/component/menu/js/_menu.js": "40c0d8e9b0f32e99758745f38c9869b1f62b2383f8d88f122663f30c78b345d8",
       "src/component/menu/scss/_css__menu.scss": "62ccfca5fd4a65ab2c2f5ce9125ce565f6fd2ec3b42d0bcebf8f5f5a8cb72421",

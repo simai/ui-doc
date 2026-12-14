@@ -383,6 +383,16 @@
       "text": "Обновляет один блок страницы по его ссылкам и формам, не загружая страницу целиком.",
       "page": "/ru/guide/layouts/building/block-refresh/",
       "label": "Обновление блока"
+    },
+    "SF.locales": {
+      "text": "Список языков SIMAI и выбор языка системы из них.",
+      "page": "/ru/guide/functions/text/language/",
+      "label": "Язык страницы"
+    },
+    "SF.shortcuts": {
+      "text": "Сочетания клавиш страницы: регистрация, конфликты и запись клавиш.",
+      "page": "/ru/smart/feedback/tooltip/",
+      "label": "Подсказка: сочетание клавиш"
     }
   }
 }

@@ -41,18 +41,18 @@ Loader загружает по умолчанию, и читаемая для о
 Выпуск — один коммит сборки в `ui`. Его идентификатор составлен из первых 12
 знаков этого коммита:
 
-| Что | Значение для выпуска `ui-22467e65a6a9` |
+| Что | Значение для выпуска `ui-87018fb0417e` |
 |:---|:---|
-| Идентификатор выпуска | `ui-22467e65a6a9` |
-| Полный коммит `ui` (своя копия поставки, закрепление проекта) | `22467e65a6a9c6995d5157fc0ae0c2a9856d2d04` |
-| Версия пакета npm `@simai-studio/ui` (адрес CDN) | `5.20261203.445` |
-| Коммит исходников `ui-source` (`framework.lock.json` пакета) | `4b03a636dfc51e23d0976e230eca0d18730b031c` |
-| Коммит сборщика `ui-builder` | `58fc73027f3b40a9f6fcc82f67e89542e4f1fb05` |
-| Запись о выпуске | `contracts/releases/ui-22467e65a6a9.lock.json` в репозитории `ui`, добавлена коммитом `8bceaf3ebea5a82395242fffb14067a875cfcc43` |
+| Идентификатор выпуска | `ui-87018fb0417e` |
+| Полный коммит `ui` (своя копия поставки, закрепление проекта) | `87018fb0417e44798c45131c1a679827e6b441eb` |
+| Версия пакета npm `@simai-studio/ui` (адрес CDN) | `5.20261213.2224` |
+| Коммит исходников `ui-source` (`framework.lock.json` пакета) | `39688984276b8cce34ef32fbf382f658c6909503` |
+| Коммит сборщика `ui-builder` | `3a4debeb5d0aed2d64b2f7821e8b8f5c522e76bc` |
+| Запись о выпуске | `contracts/releases/ui-87018fb0417e.lock.json` в репозитории `ui`, добавлена коммитом `27bb15097d45e54650b6782e134a3e1c380eafb2` |
 | Пакет продукта `pro`, собранный для этого выпуска | Исходник — `simai/ui-pro`, коммит `cfaab360bb397013e3eadec139b60b9d9b9f14e4` (см. [Пакеты компонентов продуктов](/ru/guide/introduction/structure/#пакеты-компонентов-продуктов)) |
 
 **Идентификатор выпуска — не тег git.** Тегов у выпусков нет (в записи о
-выпуске поле `tag` равно `null`), поэтому адрес вида `simai/ui@ui-22467e65a6a9`
+выпуске поле `tag` равно `null`), поэтому адрес вида `simai/ui@ui-87018fb0417e`
 не существует. Своя копия поставки берётся по полному коммиту, адрес CDN —
 по версии пакета npm этого выпуска (см. [Пакет npm](#пакет-npm)).
 
@@ -95,9 +95,9 @@ git log --diff-filter=A --format='%cs %s' -- 'contracts/releases/ui-*.lock.json'
 `simai/ui` по полному коммиту выпуска и сверяют с записью о выпуске:
 
 ```bash
-git archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
+git archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | shasum -a 256
 # равно runtime_sources.core.archive_sha256
-git rev-parse 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr
+git rev-parse 87018fb0417e44798c45131c1a679827e6b441eb:distr
 # равно runtime_sources.core.runtime_tree
 ```
 
@@ -117,10 +117,10 @@ git rev-parse 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr
 Framework подключают из этого пакета: jsDelivr и unpkg отдают любой файл
 пакета по адресу с его версией.
 
-| CDN | Адрес папки `distr/` выпуска `ui-22467e65a6a9` |
+| CDN | Адрес папки `distr/` выпуска `ui-87018fb0417e` |
 |:---|:---|
-| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/` |
-| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` |
+| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/` |
+| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261213.2224/distr/` |
 
 Адрес папки становится значением `window.sfPath`, а стиль и скрипт ядра
 лежат внутри неё: `core/css/core.css` и `core/js/core.js` (см. [Порядок подключения](/ru/guide/connection/project-setup/#порядок-подключения)).
@@ -133,8 +133,8 @@ Framework подключают из этого пакета: jsDelivr и unpkg �
 файла `package.json` пакета:
 
 ```bash
-npm view @simai-studio/ui@5.20261203.445 simai
-# { release: 'ui-22467e65a6a9', commit: '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04' }
+npm view @simai-studio/ui@5.20261213.2224 simai
+# { release: 'ui-87018fb0417e', commit: '87018fb0417e44798c45131c1a679827e6b441eb' }
 ```
 
 **Что в пакете.** Каталог `distr/` выпуска с двумя отличиями от репозитория

@@ -343,7 +343,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 ### Прежние имена по компонентам
 
-Раздел собран из манифестов выпуска `ui-22467e65a6a9` и пакетов и обновляется вместе с ними. Старое имя работает до даты в последнем столбце и отмечается в `SF.deprecations`; в новой разметке пишите имя из первого столбца.
+Раздел собран из манифестов выпуска `ui-87018fb0417e` и пакетов и обновляется вместе с ними. Старое имя работает до даты в последнем столбце и отмечается в `SF.deprecations`; в новой разметке пишите имя из первого столбца.
 
 #### `<sf-accordion>`
 
@@ -361,13 +361,13 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `appearance` | `variant` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="clear"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-alert--error` | `sf-alert--danger` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-alert--neutral` | `sf-alert--clear` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `appearance` | `variant` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="clear"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `sf-alert--error` | `sf-alert--danger` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `sf-alert--neutral` | `sf-alert--clear` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | метод `dismiss()` | `close()` | работает как псевдоним | — |
 
@@ -383,8 +383,8 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `hue` | `tone` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `tone="pink"` | `tone="rose"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `hue="pink"` | `hue="rose"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
@@ -406,13 +406,13 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status` | `scheme` — только значения `info`, `success`, `warning`, `error` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-badge--error` | `sf-badge--danger` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status` | `scheme` — только значения `info`, `success`, `warning`, `error` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `sf-badge--error` | `sf-badge--danger` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `icon-only` | `compact` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `sf-badge--icon-only` | `sf-badge--compact` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal" (or no appearance: tonal is the default)` | `appearance="main" (with a colour other than error)` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
@@ -427,17 +427,15 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-button--link` | `sf-button--ghost` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `appearance="link"` | `appearance="ghost"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `status="danger"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
@@ -466,14 +464,14 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `kind` | `variant` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `kind` | `variant` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
@@ -507,8 +505,8 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | событие `sf-chat-threads-open` | `sf-thread-list-select` | работает как псевдоним | — |
 | событие `sf-chat-threads-restore` | `sf-thread-list-unarchive` | работает как псевдоним | — |
 | событие `sf-chat-threads-apply` | `sf-thread-list-action` | работает как псевдоним | — |
@@ -561,8 +559,8 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `status` | `destructive` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `state="+ waiting (with waiting-text)"` | `state="open \| pending \| accepted \| declined \| expired"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 
@@ -570,8 +568,8 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `state="+ waiting (with waiting-text)"` | `state="open \| pending \| accepted \| declined \| expired"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | событие `sf-confirm-change-answer` | `sf-change-confirm-accept` | работает как псевдоним | — |
 | событие `sf-confirm-change-answer` | `sf-change-confirm-decline` | работает как псевдоним | — |
@@ -589,11 +587,11 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="small"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `size="1"` | `size="medium"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="large"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `placement="inline-start"` | `placement="left"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `placement="inline-end"` | `placement="right"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="small"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `size="1"` | `size="medium"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="large"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `placement="inline-start"` | `placement="left"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `placement="inline-end"` | `placement="right"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | событие `sf-drawer-open` | `drawer:before-open` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-drawer-opened` | `drawer:after-open` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-drawer-close` | `drawer:before-close` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
@@ -605,9 +603,9 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `appearance="bordered"` | `appearance="outlined"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `appearance=band fill="--sf-surface-container-low (8)"` | `appearance=band fill="--sf-surface-container (12)"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | событие `change` | `sf-dropdown:change` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
@@ -659,9 +657,9 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `kind` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `file-size` | `size` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `kind="auto"` | `kind="default"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `file-size` | `size` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `kind="auto"` | `kind="default"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `target=""" (default, same tab)"` | `target="_blank (default)"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | событие `sf-file-preview-download` | `sf-file-preview:download` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-file-preview-detach` | `sf-file-preview:remove` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
@@ -671,8 +669,8 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="1/3"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="1/3"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | событие `sf-file-upload-finished` | `sf-file-upload:complete` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-file-upload-attached` | `sf-file-upload:file-add` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-file-upload-completed` | `sf-file-upload:file-complete` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
@@ -694,7 +692,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `lightbox-class` | `root-class` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `lightbox-class` | `root-class` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `dots-type="primary-container"` | `dots-type="primary-dark"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `dots-type="primary"` | `dots-type="primary-light"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `dots-type="surface-container"` | `dots-type="light"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
@@ -787,9 +785,9 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | событие `sf-field-reset` | `sf-field:reset` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | `invalid` | `error` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | `icon-start` | `left-icon` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
@@ -898,7 +896,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `kind` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | событие `sf-list-item-open` | `sf-list-item-activate` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-list-timeline>`
@@ -946,13 +944,6 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `sf-modal--position-center` | `sf-modal--positon-center` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-left` | `sf-modal--positon-left` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-right` | `sf-modal--positon-right` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-top` | `sf-modal--positon-top` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-modal-closed` | `modal:after-close` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-modal-minimized` | `modal:after-hide` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-modal-opened` | `modal:after-open` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
@@ -1018,7 +1009,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `surface-role` | `role` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `surface-role` | `role` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-profile-picker>`
 
@@ -1034,10 +1025,10 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `status` | `tone` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `text-position="top"` | `text-position="bottom"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `text-position="inline-end"` | `text-position="right"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 
@@ -1045,8 +1036,8 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `status="(no status)"` | `status="primary"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-progress-run>`
@@ -1059,10 +1050,10 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `status` | `tone` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-radio>`
 
@@ -1096,7 +1087,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `kind` | `variant` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-slider>`
 
@@ -1130,11 +1121,11 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `kind` | `variant` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `size` | `width` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `size` | `height` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `size` | `stroke-width` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `size` | `dot-radius` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `size` | `width` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `size` | `height` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `size` | `stroke-width` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `size` | `dot-radius` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `kind="arc"` | `kind="breathing"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="comet"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="dots"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
@@ -1170,11 +1161,11 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `kind` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `kind="default"` | `kind="quantity"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `kind="default"` | `kind="quantity"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `height` | `spacing` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
 | `sf-tag--appearance-outline` | `sf-tag--appearance-surface` | работает, отмечается в `SF.deprecations` | 2027-01-01 |
@@ -1185,34 +1176,34 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-toast>`
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `status` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="default"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `status="info"` | `status="primary"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-toast--neutral` | `sf-toast--default` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `sf-toast--info` | `sf-toast--primary` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `status` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="default"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `status="info"` | `status="primary"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `sf-toast--neutral` | `sf-toast--default` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `sf-toast--info` | `sf-toast--primary` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-tooltip>`
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-tree>`
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `selection="one"` | `selection="single"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
-| `selection="many"` | `selection="multiple"` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `selection="one"` | `selection="single"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
+| `selection="many"` | `selection="multiple"` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | событие `sf-tree-select` | `sf-tree-selection-change` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-tree-move` | `sf-tree-records-drop` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | событие `sf-tree-attach` | `sf-tree-files-drop` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
@@ -1223,7 +1214,7 @@ id?}` значит «перестать ждать», а `wait` принимае
 
 | Имя | Прежнее имя | Состояние | Убирается после |
 |:---|:---|:---|:---|
-| `kind` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | работает, отмечается в `SF.deprecations` | 2026-12-31 |
 | событие `sf-tree-item-open` | `sf-tree-item-click` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 | `label` | `text` | работает, отмечается в `SF.deprecations` | 2026-12-01 |
 

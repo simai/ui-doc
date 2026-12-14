@@ -5,7 +5,7 @@ description: "Вариант выпадающего списка и общая �
 
 # Строка списка
 
-:badge[sf-list-item]{value=1.7.1 variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-item]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 Строка списка задаёт один вариант [выпадающего
 списка](/ru/smart/navigation/dropdown/): значение, подпись и вид строки —
@@ -214,13 +214,13 @@ description: "Вариант выпадающего списка и общая �
 
 | | |
 |:---|:---|
-| Тег | `<sf-list-item>`, контракт `smart.list-item` версии `1.7.1` |
-| Поставка | выпуск Framework `ui-22467e65a6a9` |
+| Тег | `<sf-list-item>`, контракт `smart.list-item` версии `1.7.2` |
+| Поставка | выпуск Framework `ui-87018fb0417e` |
 | [Готовность](/ru/guide/smart-components/quality/#готовность-компонента-к-использованию) | Пробный: может измениться в следующих выпусках; используется в продуктах. |
 | До прихода кода | Пока грузится код, на месте компонента видна заготовка «строка» (сервер пишет `data-sf-skeleton="line"`). Подробнее — [Коробка до кода](/ru/guide/smart-components/first-paint/#коробка-до-кода). |
 | Доступность | Своей роли для экранного диктора нет; нужна подпись или `aria-label`; с клавиатуры: `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Пробел`, `Esc`. |
-| Источник | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
-| Правило классов | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
+| Источник | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-item` |
+| Правило классов | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-item` |
 
 ## См. также
 

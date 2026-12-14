@@ -26,7 +26,7 @@ API компонента (`SF.Input`, `SF.Tabs` и другие) описан н
 
 ## Имена по уровням
 
-Раздел собран из контракта выпуска `ui-22467e65a6a9` (`core/contracts/public-js-api.json`) и обновляется вместе с выпуском.
+Раздел собран из контракта выпуска `ui-87018fb0417e` (`core/contracts/public-js-api.json`) и обновляется вместе с выпуском.
 
 ### Ядро
 
@@ -51,6 +51,7 @@ API компонента (`SF.Input`, `SF.Tabs` и другие) описан н
 | `SF.icons` | Список значков, из которых выбирает человек. | [Значки на выбор](/ru/guide/functions/person/icons/) |
 | `SF.language` | Язык всей страницы и слова, добавленные для компонентов. | [Язык страницы](/ru/guide/functions/text/language/) |
 | `SF.loadRuntime` | Загружает общую среду смарт-компонентов; её вызывает Loader. | [Загрузка и общая среда](/ru/guide/smart-components/runtime/) |
+| `SF.locales` | Список языков SIMAI и выбор языка системы из них. | [Язык страницы](/ru/guide/functions/text/language/) |
 | `SF.longPress` | Долгое нажатие пальцем, общее для списков, карточек и досок. | [Долгое нажатие](/ru/guide/functions/screen/long-press/) |
 | `SF.Mask` | Маска ввода у поля и форматирование значения по маске. | [Маска поля](/ru/guide/functions/text/mask/) |
 | `SF.menu` | Открывает одно меню действий страницы у кнопки или в точке и отвечает выбранной строкой. | [Контекстное меню](/ru/smart/navigation/context-menu/#одно-меню-страницы) |
@@ -69,6 +70,7 @@ API компонента (`SF.Input`, `SF.Tabs` и другие) описан н
 | `SF.runtimeModule` | Модуль общей среды для собранного смарт-компонента. | [Загрузка и общая среда](/ru/guide/smart-components/runtime/) |
 | `SF.safeHref` | Отвечает, можно ли оставить адрес ссылки. | [Чужой HTML](/ru/guide/functions/text/sanitize-html/) |
 | `SF.sanitizeHtml` | Очищает HTML из чужого источника перед вставкой на страницу. | [Чужой HTML](/ru/guide/functions/text/sanitize-html/) |
+| `SF.shortcuts` | Сочетания клавиш страницы: регистрация, конфликты и запись клавиш. | [Подсказка: сочетание клавиш](/ru/smart/feedback/tooltip/) |
 | `SF.tags` | Прежние теги переименованных смарт-компонентов. | [Имена и общие слова](/ru/guide/smart-components/names/) |
 | `SF.workspace` | Управляет рабочей областью: список, основная часть, панель. | [Рабочая область](/ru/guide/layouts/building/workspace/) |
 

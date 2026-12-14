@@ -6,7 +6,7 @@ profile: reference
 
 # Плавающая кнопка
 
-:badge[sf-fab]{value=1.3.2 variant=outline scheme=on-surface size=1/2}
+:badge[sf-fab]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 Плавающая кнопка (FAB) — круглая кнопка с иконкой для одного главного и
 частого действия экрана: создать запись, написать сообщение. Для обычного
