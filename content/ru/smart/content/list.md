@@ -152,11 +152,23 @@ disabled?, actions?}`: `text` — название, `supporting` — втора�
 `sf-pagination` с `data-sf-for` рядом листает тот же источник. Подробнее —
 [Данные страницы](/ru/guide/smart-components/data/#данные-страницы-data-sf-source).
 
-В примере первый ответ сервер напечатал в самом списке островом
-`data-sf-data`, поэтому список ничего не запрашивает.
+Сервер может напечатать первый ответ прямо в списке островом
+`data-sf-data`: тогда список показывает строки сразу и первого запроса не
+отправляет.
 
-:::example {id="smart-components/list/source" label="Список из источника"}
-:::
+```html
+<sf-list label="Письма" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "Счёт за декабрь", "from": "Бухгалтерия"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
 
 ### Открытая строка
 

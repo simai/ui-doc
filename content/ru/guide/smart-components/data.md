@@ -222,8 +222,22 @@ simai/ui-source.
 читается как JSON и никогда не выполняется; компонент читает лишь свой
 остров — внутри себя или тот, чей id назван в его `data-sf-data`.
 
-:::example {id="smart-components/list/source" label="Список из источника: первый ответ напечатан островом"}
-:::
+```html
+<sf-list label="Письма" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "Счёт за декабрь", "from": "Бухгалтерия"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
+
+`request_key` считает сервер по правилам формата; список, у которого ключ
+первого чтения другой, остров не берёт и спрашивает сервер.
 
 ### Какое поле что показывает
 
