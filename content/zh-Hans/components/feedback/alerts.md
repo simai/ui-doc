@@ -6,7 +6,7 @@ profile: reference
 
 # 通知
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.3.5 variant=outline scheme=on-surface size=1/2}
 
 通知会说明该页面或其部分的状态：提示、警告、错误或结果确认。它嵌入在页面流中。整个产品的状态由 [通知条](/zh-hans/smart/feedback/alert-bar/) 表示，对操作的简要响应由 [弹出消息](/zh-hans/components/feedback/toast/) 提供，带选择的提问则通过 [确认框](/zh-hans/smart/actions/confirm/) 实现。
 

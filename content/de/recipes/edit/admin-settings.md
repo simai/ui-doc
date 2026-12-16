@@ -57,7 +57,7 @@ Die Hinweisleiste zeigt „Schreibgeschützt: …“. Das Formular verwendet `re
 | Teil | Komponente | Einstellung |
 |:---|:---|:---|
 | Rahmen für den Adminbereich | `sf-admin-shell` (SIMAI Admin-Paket) | `width="read"`. Die Einstellungsabschnitte stehen in der Spalte „Website“ von `sf-admin-menu`. |
-| Titel und Pfad | [Seitenüberschrift](/de/smart/composite/page-header/) | `heading` enthält den Abschnittsnamen. Der Pfad führt von der Website zu „Website-Einstellungen“. |
+| Titel und Pfad | [Seitenkopf](/de/smart/composite/page-header/) | `heading` enthält den Abschnittsnamen. Der Pfad führt von der Website zu „Website-Einstellungen“. |
 | Formular | [Formular](/de/smart/forms/form/) | `labels="start"`, `footer="sticky"`, `guard`. `origin` liefert die Texte, am Feld `origin: {value}` oder `{locked, reason}`. Für E-Mail-Adressen `propertyType: "email"` verwenden. |
 | Kritische Änderung | [Modaldialog](/de/smart/overlays/modal/), [Bestätigung](/de/smart/actions/confirm/) | `size="question"`, `sf-confirm appearance="window" status="danger"` |
 | Veröffentlichung | [Hinweisleiste](/de/smart/feedback/alert-bar/), [Änderungsbestätigung](/de/smart/actions/confirm-change/) | Eintrag mit `level: "info"`, `action` „Ansehen“ und `acknowledge` „Veröffentlichen“ |

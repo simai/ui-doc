@@ -5,7 +5,7 @@ description: "変更前と変更後を示し、承認または却下の回答を
 
 # 変更の確認
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 準備済みの変更を確認するためのカードです。項目ごとに現在の値と変更後の値を並べ、承認は塗りつぶしの主ボタン、却下は控えめなボタンで示します。その下に回答期限を表示し、回答後は結果だけが残ります。アシスタントの提案、共同作業者の修正、インポート内容の保存前確認などに使えます。ボタンを押すとイベントが発生し、実際に変更を適用するのはアプリケーションです。
 
@@ -133,9 +133,9 @@ card.addEventListener('sf-confirm-change-answer', async (event) => {
 | | |
 |:---|:---|
 | タグ | `<sf-confirm-change>`、契約 `smart.confirm-change`、バージョン `1.11.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。ポートを通じてアプリケーションと接続すると動作します。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前が自動設定されたページの領域として読み上げられます。Tab、Enter、スペースキーで操作できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm-change` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm-change` |

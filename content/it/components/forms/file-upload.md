@@ -6,7 +6,7 @@ profile: reference
 
 # Caricamento di file
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 Gli utenti possono selezionare uno o più file nella finestra di sistema o trascinarli nell’area di caricamento. Il componente elenca i file e mostra l’avanzamento di ciascuno. L’applicazione si occupa del trasferimento con una propria richiesta.
 

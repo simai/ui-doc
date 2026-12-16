@@ -5,7 +5,7 @@ description: "スクリプトを実行しないフレームにメールを表示
 
 # メールのキャンバス
 
-:badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-canvas]{value=1.1.10 variant=outline scheme=on-surface size=1/2}
 
 キャンバスには、受信者に届くメールの見た目が表示されます。スクリプトの実行を無効にしたフレームにプレビューが表示され、上部には幅の切り替えと、プレビューが古い場合やメールの容量が大きい場合の通知が並びます。プレビューの上にはブロックの枠、操作バー、キーボードで操作できるツリーが表示されます。アプリケーションがレンダリング済みのHTMLと関連データを渡し、キャンバスは利用者の操作を通知します。メールエディターの中央に配置してください。
 

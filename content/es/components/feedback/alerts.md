@@ -6,7 +6,7 @@ profile: reference
 
 # Avisos
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.3.5 variant=outline scheme=on-surface size=1/2}
 
 Un aviso comunica información dentro de la página o de una sección: una sugerencia, una advertencia, un error o una confirmación. Para informar de un estado general del sitio, usa una [barra de avisos](/es/smart/feedback/alert-bar/). Para comunicar brevemente el resultado de una acción, usa un [mensaje emergente](/es/components/feedback/toast/). Cuando la persona deba elegir cómo continuar, usa una [ventana de confirmación](/es/smart/actions/confirm/).
 

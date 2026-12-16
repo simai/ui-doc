@@ -5,7 +5,7 @@ description: "Représente une personne ou une organisation par une photo, des in
 
 # Avatar
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.8.8 variant=outline scheme=on-surface size=1/2}
 
 Un avatar représente une personne ou une organisation par une photo, des initiales ou une icône de remplacement. Il peut indiquer un état de présence ou signaler un profil vérifié. Pour une personne accompagnée de sa source ou un groupe d’avatars, consultez [Avatars](/fr/smart/content/avatars/).
 
@@ -100,9 +100,9 @@ Le nom accessible du bouton comprend la mention et le nombre exact, par exemple 
 
 `heading`, `meta`, `description` • [référence](#attributs)
 
-`template="card"` affiche une carte avec une image, `heading` et une ligne `meta` (ou `description`) avec l’icône `meta-icon`. `card-variant` détermine les proportions de l’image (`square` ou `portrait`). `image-alt` fournit le texte alternatif.
+`template="card"` affiche une carte avec une image, `heading` et une ligne `meta` (ou `description`) avec l’icône `meta-icon`. `card-variant` détermine les proportions de l’image (`square` ou `portrait`). `image-alt` fournit le texte alternatif. Sans photo, la carte réserve la place de l’image dans la même proportion : avec un nom dans `heading`, des initiales sur une teinte (`hue="auto"` si `hue` est vide) ; sans nom, une icône de personne sur un fond neutre.
 
-:::example {id="smart-components/avatar/card" label="Cartes square et portrait"}
+:::example {id="smart-components/avatar/card" label="Cartes avec et sans photo" preview=sandbox}
 :::
 
 ### Couleur des initiales
@@ -220,13 +220,13 @@ Le composant ne définit pas d’événements spécifiques. Pour les événement
 
 | | |
 |:---|:---|
-| Balise | `<sf-avatar>`, contrat `smart.avatar`, version `1.8.7` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-avatar>`, contrat `smart.avatar`, version `1.8.8` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme une image. Un libellé ou `aria-label` est recommandé. Au clavier : `Tab`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar` |
 
 ## Voir aussi
 

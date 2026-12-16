@@ -5,7 +5,7 @@ description: "파일을 선택하거나 끌어 놓고 목록에서 전송 진행
 
 # 파일 업로드
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.6.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.6.5 variant=outline scheme=on-surface size=1/2}
 
 시스템 선택 창이나 드래그 앤 드롭으로 파일을 추가하면 목록에 진행률과 전송 상태가 나타납니다. 파일 전송과 검증은 애플리케이션이 담당합니다.
 
@@ -301,12 +301,12 @@ async function store(item) {
 | | |
 |:---|:---|
 | 태그 | `<sf-file-upload>`, 계약 `smart.file-upload` 버전 `1.6.5` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 버튼으로 읽습니다. 레이블 또는 `aria-label`을 제공하는 것이 좋습니다. 키보드: `Tab`, `Enter`, `스페이스`. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-upload` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-upload` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-upload` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-upload` |
 
 ## 함께 보기
 

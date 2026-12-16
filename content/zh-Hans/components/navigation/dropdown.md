@@ -6,7 +6,7 @@ profile: reference
 
 # 下拉菜单
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.18.5 variant=outline scheme=on-surface size=1/2}
 
 下拉列表节省空间，并可从一组选项中选择一个或多个值；选项的可见标签与其实际值相互分离。对于能完整显示在屏幕上的小规模选项集，使用[单选按钮](/zh-hans/components/forms/radio/)或[复选框](/zh-hans/components/forms/checkbox/)更为合适。
 

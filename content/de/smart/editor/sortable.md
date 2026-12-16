@@ -5,7 +5,7 @@ description: "Einträge mit Maus, Touch oder Tastatur umsortieren, zwischen List
 
 # Drag-and-drop
 
-:badge[sf-sortable]{variant=outline scheme=on-surface size=1/2} :badge[1.7.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-sortable]{value=1.7.6 variant=outline scheme=on-surface size=1/2}
 
 Mit Maus, Stift, Touch oder Tastatur können Sie Listeneinträge umsortieren, zwischen Listen derselben Gruppe verschieben oder aus einer Bibliothek kopieren. Die Komponente meldet die gewünschte Änderung. Die Anwendung aktualisiert Daten und Darstellung.
 
@@ -187,12 +187,12 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 | | |
 |:---|:---|
 | Tag | `<sf-sortable>`, Vertrag `smart.sortable` Version `1.7.6` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Kein Ladeplatzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Die Liste hat keine vordefinierte Screenreader-Rolle. Vergeben Sie einen Namen mit `label` oder `aria-label`. Tastatur: `Space`, `Enter`, `↑`, `↓`, `←`, `→`, `Esc`, `Tab`, `+`, `Home` und `Ende`. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/sortable` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-sortable` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/sortable` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-sortable` |
 
 ## Siehe auch
 

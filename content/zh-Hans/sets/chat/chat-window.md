@@ -5,7 +5,7 @@ description: "通过宿主端口连接完整的聊天窗口，包括会话列表
 
 # 聊天窗口
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{value=1.15.0 variant=outline scheme=on-surface size=1/2}
 
 聊天窗口包含会话列表、当前会话、输入框、聊天对象选择器和“我的文件”。加载器会自动加载[会话列表](/zh-hans/sets/chat/chat-threads/)、[消息流](/zh-hans/smart/content/list-feed/)、[聊天输入框](/zh-hans/sets/chat/chat-composer/)、[聊天对象选择器](/zh-hans/sets/chat/chat-interlocutor/)和[聊天消息](/zh-hans/sets/chat/chat-message/)。需要一个完整的聊天界面时，可以直接使用聊天窗口。
 
@@ -128,7 +128,7 @@ chat.addEventListener('sf-chat-window-open', (event) => {
 
 ## API 参考
 
-本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-22467e65a6a9`。本节随发行版更新。如需更正说明，请修改清单。
+本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-87018fb0417e`。本节随发行版更新。如需更正说明，请修改清单。
 
 每个 HTML 属性都对应元素上的一个 camelCase 属性。例如，`search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 

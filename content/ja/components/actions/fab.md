@@ -6,7 +6,7 @@ profile: reference
 
 # フローティングアクションボタン
 
-:badge[sf-fab]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-fab]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 フロートバーティック（FAB）— スクリーン上の主要かつ頻繁に使用される1つのアクションを表す丸いボタンで、アイコン付き。通常のアクション（ラベルなし）の場合、[アイコン付きボタン](/ja/components/actions/icon-buttons/)を使用します。
 

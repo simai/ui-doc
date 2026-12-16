@@ -5,7 +5,7 @@ description: "Affiche les images en grille ou avec des miniatures et ouvre l’i
 
 # Galerie
 
-:badge[sf-gallery]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-gallery]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 La galerie affiche des images sur la page. Sélectionnez une image pour l’ouvrir en plein écran. Pour un ruban de contenu défilant, utilisez le [carrousel de contenu](/fr/smart/content/slider/). Pour un formulaire ou un autre contenu personnalisé, utilisez une [fenêtre modale](/fr/smart/overlays/modal/).
 
@@ -41,6 +41,16 @@ Le contenu fournit les légendes et les textes alternatifs. Renseignez `alt` sur
 :::
 
 ## Comportement
+
+### Données d’une source
+
+`data-sf-source` • `data-sf-fields`
+
+Avec l’attribut `data-sf-source`, la galerie lit elle-même les photos depuis une source sur le serveur : le champ de rôle `image` devient l’image (sans rôles, le premier champ de type `file`). Tant que la première portion est en cours de chargement, une ligne avec un spinner « Chargement des photos » s’affiche. Si la lecture échoue : « Impossible de charger les photos » avec « Réessayer », « Accès refusé » ou la phrase du serveur. Avec `inline="false"`, la galerie n’affiche rien sur la page, donc ni le chargement ni l’erreur ne sont visibles. Sans source, le réglage `loading` et la méthode `loadFailed()` activent la même chose. Pour en savoir plus, voir [Données de la page](/fr/guide/smart-components/data/#données-de-la-page-data-sf-source).
+
+```html
+<sf-gallery data-sf-source="product-photos" data-sf-endpoint="/data"></sf-gallery>
+```
 
 ### Créer une galerie à partir de liens
 
@@ -102,6 +112,7 @@ Dans l’exemple, chaque lien ouvre la visionneuse sur le fichier correspondant 
 | Attribut | Type | Par défaut | Valeurs | Rôle |
 |:---|:---|:---|:---|:---|
 | `layout` | chaîne de caractères | `grid` | `grid`, `thumbnails`, `masonry` | Présentation des images (C150 (1), (11)). `grid` (par défaut) crée une grille de vignettes. `thumbnails` présente l’image entière dans un cadre, avec des miniatures et un compteur tel que « 3 / 12 » dessous. `masonry` répartit les images non recadrées dans au moins deux colonnes, en respectant leur format (`ratio` est ignoré). Chaque image rejoint dans l’ordre la colonne la plus courte, ce qui conserve un parcours visuel et au clavier de gauche à droite puis vers le bas. Le navigateur gère la disposition avec `display: grid-lanes` quand il le permet ; sinon la galerie utilise les dimensions fournies. Sans dimensions, une image réserve un carré jusqu’à son chargement. Pour une rangée défilante, utilisez sf-slider (C143). |
+| `loading` | oui/non | non | — | Première lecture en cours : à la place d’une galerie vide, sf-empty-state processing inline, un spinner et « Chargement des photos » (`loading-text`), avec `aria-busy`. Les images dans le slot `slide` et `load-failed` y mettent fin ; la source sf.data (`data-sf-source`) le pose elle-même. Avec `inline false`, la galerie n’affiche rien sur la page, donc ni le chargement ni l’erreur ne sont visibles. |
 | `tile-size` | chaîne de caractères | `m` | `s`, `m`, `l` | Taille minimale d’une vignette (C150 (2)) : `s` donne 6rem (96 px), `m` 10rem (160 px, par défaut) et `l` 15rem (240 px). La grille affiche autant de colonnes que possible, avec au minimum trois (`s`), deux (`m`) ou une (`l`, deux dans `masonry`). La grille reste ainsi présente sur téléphone. L’espacement utilise `--sf-space-1/3` : 8 px ou 4 px en densité compacte (C150 (3)). |
 | `ratio` | chaîne de caractères | `1/1` | `1/1`, `4/3`, `16/9`, `auto` | Format commun des vignettes (C150 (4)) : `1/1` (par défaut), `4/3` ou `16/9`. L’image couvre la vignette en respectant son point focal : `object-position` est fourni par le champ image à partir de `{x, y}` (C94 (3)). `auto` conserve le format naturel sans recadrer. Avec `layout` `thumbnails`, le rapport s’applique au cadre principal (4:3 à défaut) et l’image reste entièrement visible. |
 | `caption` | chaîne de caractères | `viewer` | `viewer`, `under` | Position des légendes (C150 (5)). Avec `viewer` (par défaut), elles figurent uniquement sous l’image dans la visionneuse. `under` les affiche aussi sous les vignettes, sur des lignes entières dans un texte discret, par exemple dans un portfolio. La légende vient de `figcaption` dans `figure` ou, à défaut, de `data-caption` ou `title` sur l’enfant. |
@@ -134,6 +145,7 @@ Dans l’exemple, chaque lien ouvre la visionneuse sur le fichier correspondant 
 | `next()` | objet | `goTo(current + 1)`. S’arrête à la dernière image en l’absence de `loop`. Renvoie le résultat. |
 | `prev()` | objet | `goTo(current - 1)`. S’arrête à la première image en l’absence de `loop`. Renvoie le résultat. |
 | `clearSelection()` | objet | Efface la sélection (`selection` `many`) et émet `select`. Renvoie le résultat. |
+| `loadFailed(args: object)` | objet | La première lecture a échoué et il n’y a rien à montrer : à la place d’une galerie vide, une erreur, comme pour sf-list (sf-empty-state). `error` : source indisponible, « Impossible de charger les photos » et « Réessayer », qui envoie `retry` ; `no-access` : accès refusé ; `refused` : phrase de l’hôte (`text`), rien à cliquer. Les images dans le slot `slide` l’effacent. La source sf.data (`data-sf-source`) l’appelle elle-même. |
 
 ### Événements
 
@@ -145,18 +157,19 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | `sf-gallery-opened` | `{ current: number, total: number }` | — |
 | `sf-gallery-closed` | `{ current: number, total: number }` | — |
 | `sf-gallery-select` | `{ selected: array, count: number, total: number }` | — |
+| `sf-gallery-retry` | objet vide | « Réessayer » dans l’erreur (`load-failed error` ; vocabulaire §5, `retry`) : le composant affiche l’indicateur de chargement et l’hôte relance la même requête (la source sf.data le fait elle-même). Annuler l’événement laisse l’erreur. |
 
 ### À propos du composant
 
 | | |
 |:---|:---|
-| Balise | `<sf-gallery>`, contrat `smart.gallery`, version `1.5.6` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-gallery>`, contrat `smart.gallery`, version `1.6.0` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme une liste. Un libellé ou `aria-label` est recommandé. Au clavier : `Tab`, `Enter`, `Espace`, `←`, `→`, `Home`, `End` et `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/gallery` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-gallery` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/gallery` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-gallery` |
 
 ## Voir aussi
 

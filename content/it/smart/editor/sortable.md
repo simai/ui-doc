@@ -5,7 +5,7 @@ description: "Permette di riordinare gli elementi, spostarli tra elenchi e copia
 
 # Trascinamento
 
-:badge[sf-sortable]{variant=outline scheme=on-surface size=1/2} :badge[1.7.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-sortable]{value=1.7.6 variant=outline scheme=on-surface size=1/2}
 
 Puoi riordinare le voci di un elenco, trasferirle in un altro elenco dello stesso gruppo e copiarle da una libreria con il mouse, la penna, il dito o la tastiera. Il componente comunica l’operazione richiesta. L’applicazione aggiorna la pagina e i dati.
 
@@ -187,12 +187,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-sortable>`, contratto `smart.sortable`, versione `1.7.6` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle versioni successive. Funziona in Studio e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il componente non dichiara un ruolo specifico per il lettore di schermo. Fornisci un’etichetta o `aria-label`. Comandi da tastiera: `Spazio`, `Enter`, `↑`, `↓`, `←`, `→`, `Esc`, `Tab`, `+`, `Home`, `End`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/sortable` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-sortable` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/sortable` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-sortable` |
 
 ## Vedi anche
 

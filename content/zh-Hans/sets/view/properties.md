@@ -5,7 +5,7 @@ description: "按分区和字段组查看、编辑一条记录。应用将同一
 
 # 记录详情
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{value=1.33.2 variant=outline scheme=on-surface size=1/2}
 
 记录详情用于展示单个对象，例如订单、商品、个人资料或网站设置。字段组成字段组，字段组归入分区。用户可以整组编辑，由应用一次保存。需要展示多条记录时，请使用[表格视图](/zh-hans/sets/view/table/)。
 
@@ -296,7 +296,7 @@ view: {
 
 ## API 参考
 
-本节来自组件集 `view` 的组件清单，对应基于 Framework `ui-22467e65a6a9` 的 `view-b3726e054f88` 发行版，随版本同步更新。要修正文档说明，请修改清单。
+本节来自组件集 `view` 的组件清单，对应基于 Framework `ui-87018fb0417e` 的 `view-b3726e054f88` 发行版，随版本同步更新。要修正文档说明，请修改清单。
 
 每个 HTML 属性都对应元素上同名的小驼峰式属性，如 `search-placeholder` 对应 `searchPlaceholder`。例外是 `template`，对应 `templateName`。
 

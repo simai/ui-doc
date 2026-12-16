@@ -20,7 +20,7 @@ SIMAI Framework는 사용자가 변경한 열 순서, 너비, 표시 여부, 고
 
 ## 값의 필드
 
-아래 표는 릴리스 `ui-22467e65a6a9`와 패키지의 매니페스트에서 가져왔으며 해당 매니페스트와 함께 갱신됩니다. 필드 선언 위치는 `persistence.view_preference`입니다.
+아래 표는 릴리스 `ui-87018fb0417e`와 패키지의 매니페스트에서 가져왔으며 해당 매니페스트와 함께 갱신됩니다. 필드 선언 위치는 `persistence.view_preference`입니다.
 
 ### `<sf-resizer>`
 

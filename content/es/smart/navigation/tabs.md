@@ -6,7 +6,7 @@ profile: reference
 
 # Pestañas
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.7.3 variant=outline scheme=on-surface size=1/2}
 
 Las pestañas alternan entre paneles del mismo nivel en un espacio común. Puedes proporcionar una cadena abreviada, elementos hijos en el marcado o datos estructurados. Admiten navegación con teclado y lectores de pantalla.
 
@@ -61,6 +61,18 @@ Elige entre dos estilos.
 Usa `size` de `1/2`, `1` (predeterminado), o `2`. Con `type="underline"`, la etiqueta tiene un subrayado y no hay padding lateral. Los espacios son de 20, 24 y 32 px respectivamente. La altura total del control de 32, 40 o 48 px es clickeable, y el subrayado tiene 2, 2 o 3 px de grosor.
 
 :::example {id="smart-components/tabs/sizes" label="Tamaño"}
+:::
+
+### Densidad
+
+`data-sf-density` • [densidad](/es/guide/size-and-type/density/)
+
+Con densidad compacta (`data-sf-density="compact"` en la raíz de la pantalla o
+del panel), las pestañas bajan un nivel junto con los botones y los campos. No hay un
+atributo de densidad propio; un `size` explícito prevalece sobre la densidad. En el
+móvil ambas muestras son iguales: allí la densidad no tiene efecto.
+
+:::example {id="smart-components/tabs/density" label="Normal y compacta" preview=inline}
 :::
 
 ### Orientación
@@ -287,13 +299,13 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 
 | | |
 |:---|:---|
-| Etiqueta | `<sf-tabs>`, contrato `smart.tabs` versión `1.7.0` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-tabs>`, contrato `smart.tabs` versión `1.7.3` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio mediante un bloque provisional (`data-sf-skeleton="block"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Exposto como pestañas. Proporciona una etiqueta o `aria-label`. Soporta `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `Enter` y `Space`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tabs` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tabs` |
 
 ## Véase también
 

@@ -5,7 +5,7 @@ description: "view 세트의 sf-view-cards는 표지, 제목과 최대 네 필�
 
 # 카드
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 카드 보기는 사용할 수 있는 너비에 맞춰 레코드를 여러 열로 표시합니다. 각 카드에는 파일 필드의 표지 이미지, 제목, 최대 4개의 필드가 표시됩니다. ‘더 보기’를 누르면 애플리케이션에 다음 묶음을 요청해 그리드 끝에 추가합니다. 상품, 사진, 표지가 있는 문서 등 이미지로 알아보기 쉬운 레코드에 사용하세요.
 
@@ -71,7 +71,7 @@ description: "view 세트의 sf-view-cards는 표지, 제목과 최대 네 필�
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-87018fb0417e`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Esqueleto de carga
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 El esqueleto de carga reserva el espacio y reproduce la forma de las líneas de texto, el avatar o la imagen que se están cargando. Así se evita que la interfaz se desplace cuando aparece el contenido. Para una operación breve cuya forma final se desconoce, usa un [indicador de carga](/es/components/feedback/spinner/). Para la ausencia de datos, usa un [marcador de posición](/es/components/feedback/placeholder/).
 

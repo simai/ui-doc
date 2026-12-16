@@ -5,7 +5,7 @@ description: "Superposez à la page des cadres, des libellés, une barre d’act
 
 # Calque de l’éditeur
 
-:badge[sf-editor-overlay]{variant=outline scheme=on-surface size=1/2} :badge[1.12.12]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor-overlay]{value=1.12.13 variant=outline scheme=on-surface size=1/2}
 
 La surcouche permet de modifier une page directement dans le rendu du Composition Document. Elle affiche des cadres au survol et à la sélection, le libellé et les icônes du bloc, une barre d’actions, un point d’insertion à la jonction des blocs et un arbre utilisable au clavier. La surcouche conserve le contenu de la page : avec ou sans éditeur ouvert, son rendu correspond à la page publiée.
 
@@ -183,13 +183,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-editor-overlay>`, contrat `smart.editor-overlay`, version `1.12.12` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-editor-overlay>`, contrat `smart.editor-overlay`, version `1.12.13` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant fonctionne dans Studio. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran annoncent un arbre. Indiquez de préférence un libellé ou `aria-label`. Commandes au clavier : `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `Espace` et `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-overlay` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-overlay` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/editor-overlay` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-editor-overlay` |
 
 ## Voir aussi
 

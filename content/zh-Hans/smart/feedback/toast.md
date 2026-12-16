@@ -5,7 +5,7 @@ description: "在界面上方短暂显示操作结果，不打断用户当前的
 
 # 浮动通知
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.4.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.4.11 variant=outline scheme=on-surface size=1/2}
 
 浮动通知简短地反馈用户操作的结果，例如“更改已保存”或“文件已删除 · 撤销”。它出现在屏幕角落，可在一段时间后自行消失。
 
@@ -155,13 +155,13 @@ toast.onClose(() => console.log('通知已关闭'));
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-toast>`，契约 `smart.toast`，版本 `1.4.10` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-toast>`，契约 `smart.toast`，版本 `1.4.11` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段，后续版本可能调整。已按组件自身的使用场景编写文档并完成测试，尚未在产品中验证。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为状态区域，名称由组件提供。键盘操作使用 `Tab`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/toast` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-toast` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/toast` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-toast` |
 
 ## 另请参阅
 

@@ -6,7 +6,7 @@ profile: reference
 
 # ファイルのアップロード
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 ファイルのアップロードは、システムウィンドウから1つ以上のファイルを選択またはドラッグアンドドロップで選択し、選択されたファイルの一覧と送信進捗を表示します。ファイル自体はコンポーネントが送信しません。アプリケーションが自らリクエストで送信します。
 

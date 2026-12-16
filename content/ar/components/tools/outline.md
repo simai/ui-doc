@@ -6,7 +6,7 @@ profile: reference
 
 # جدول المحتويات
 
-:badge[sf-outline]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-outline]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 SIMAI Framework يتقاعد `sf-outline` لأن اسمه يتداخل مع دور اللون `--sf-outline`. فئاته تبقي مظهرها الحالي حتى 2027-01-01. يتم تسجيل الاستخدام الأول في كل صفحة في `SF.deprecations`. بالنسبة لجدول محتويات الصفحة، استخدم [جدول المحتويات](/ar/smart/navigation/contents/) (`<sf-contents>`)، والذي يمثل القسم الحالي كملفات تمرير المستخدم.
 

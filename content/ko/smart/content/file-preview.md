@@ -5,7 +5,7 @@ description: "선택하거나 첨부한 파일을 이름, 크기, 미리보기, 
 
 # 파일 미리보기
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 이미 선택하거나 첨부한 파일 하나의 아이콘 또는 썸네일, 이름, 크기와 다운로드·삭제 버튼을 표시합니다. 파일 선택과 업로드는 [파일 업로드](/ko/smart/forms/file-upload/)에서 처리합니다.
 
@@ -188,12 +188,12 @@ file.onDownload((event) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-file-preview>`, 계약 `smart.file-preview` 버전 `1.6.1` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 그룹으로 읽힙니다. 레이블 또는 `aria-label`이 필요합니다. 키보드에서는 `Tab`, `Enter`, `스페이스`를 사용합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-preview` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-preview` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-preview` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-preview` |
 
 ## 함께 보기
 

@@ -72,6 +72,7 @@ description: "장바구니 확인부터 배송, 결제, 주문 확인까지 단�
 | 단계: 이전에 완료한 단계로 돌아가기 | [발걸음](/ko/smart/navigation/steps/) | `navigation="visited"`, `current`; 휴대폰에서 `layout="count"` |
 | 배송 및 결제 정보를 한 줄에 통합하고, 가격과 기간을 줄의 끝에 표시합니다. | [카드로 옵션 선택](/ko/smart/forms/input-choice/) | `layout="list"`, `items[].price`, `term`, `caption`, `badge` |
 | 단순히 가능한 것들로만 이루어진 날입니다. | [날짜](/ko/smart/forms/datepicker/) | `min-date`, `max-date` |
+| 달력의 공휴일 또는 창고 휴무일 | [날짜](/ko/smart/forms/datepicker/) | `holidays` — `{date, kind, name?}`: 해당 날짜에 점을 표시하고 이름은 그리드 아래 행에 표시 |
 | 전화기에 국가 코드와 함께 플래그가 있습니다. | [전화번호](/ko/smart/forms/country-code/) | `iso2="kr"`, `preferred` |
 | 입력 필드는 한 열에 배치 | 페이지 레이아웃 | `max-w-g8` |
 | 시작에서 "이전", 끝에서 "다음" | [버튼](/ko/smart/actions/buttons/) | “이전” – `appearance="ghost"` `scheme="on-surface"`; “다음” – 메인 |

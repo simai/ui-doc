@@ -6,7 +6,7 @@ profile: reference
 
 # Painel deslizante
 
-:badge[sf-drawer]{variant=outline scheme=on-surface size=1/2} :badge[1.22.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-drawer]{value=1.22.6 variant=outline scheme=on-surface size=1/2}
 
 Um painel desliza a partir de uma borda da tela. Use-o como um painel modal com fundo (padrão), um painel não modal (`modal="false"`), uma coluna de página anexada (`docked`), ou uma folha no fundo (`placement="bottom"`). Drawers funcionam bem para filtros, detalhes de registros, ajuda ao lado de um formulário, uma biblioteca de blocos ou propriedades de editor de página. A configuração `modal` pode ser combinada com as demais configurações.
 
@@ -292,13 +292,13 @@ Eventos são disparados no elemento e propagam. Os nomes dos eventos utilizam ve
 
 | | |
 |:---|:---|
-| Tag | `<sf-drawer>`, contrato `smart.drawer` versão `1.22.2` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-drawer>`, contrato `smart.drawer` versão `1.22.6` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Utilizado em produtos. Pode mudar em versões futuras. |
 | Antes do código carregar | No placeholder. Veja [Espaço reservado antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciado como um diálogo. Forneça um rótulo ou `aria-label`. Controles com teclado incluem `Tab`, `Shift+Tab` e `Esc`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/drawer` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-drawer` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/drawer` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-drawer` |
 
 ## Veja também
 

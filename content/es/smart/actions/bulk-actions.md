@@ -5,7 +5,7 @@ description: "Barra para una lista con elementos seleccionados. Indica cuántos 
 
 # Acciones en lote
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{value=1.4.1 variant=outline scheme=on-surface size=1/2}
 
 La barra de acciones en lote aparece cuando hay elementos seleccionados. Indica cuántos hay, muestra hasta tres acciones como botones y reúne las demás en «⋯». El aspa borra la selección. La misma barra sirve para tablas, tarjetas, galerías, árboles y listas. La lista gestiona los elementos seleccionados y ejecuta la acción. La barra muestra la selección, pide confirmación antes de una acción destructiva y comunica el resultado.
 
@@ -185,12 +185,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-bulk-actions>`, contrato `smart.bulk-actions` versión `1.4.1` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como una región de la página; se necesita una etiqueta o `aria-label`; mediante teclado: Tab llega al elemento, a cada acción, «⋯» y al signo de cruz; Enter o espacio activa el botón; Escape en la lista o en la barra quita la selección, si el foco no está ocupado por un menú, una ventana o un campo de entrada. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/bulk-actions` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## Véase también
 

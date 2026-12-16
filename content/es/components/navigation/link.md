@@ -6,7 +6,7 @@ profile: reference
 
 # Enlace
 
-:badge[sf-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-link]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Un enlace abre otra página, un recurso o una ubicación dentro de la página actual. Para ejecutar una acción como guardar, enviar o abrir una ventana, usa un [botón](/es/components/actions/buttons/).
 

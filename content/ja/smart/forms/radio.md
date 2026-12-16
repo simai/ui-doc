@@ -5,7 +5,7 @@ description: "表示中の候補から一つを選択し、選んだ値をフォ
 
 # ラジオボタン
 
-:badge[sf-radio]{variant=outline scheme=on-surface size=1/2} :badge[1.4.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio]{value=1.4.6 variant=outline scheme=on-surface size=1/2}
 
 互いに排他的な候補をすべて表示し、その中から一つを選びます。それぞれを独立して選べる場合は[チェックボックス](/ja/smart/forms/checkbox/)、候補が多い場合は[ドロップダウン](/ja/smart/navigation/dropdown/)を使います。
 
@@ -165,12 +165,12 @@ document.querySelector('sf-radio[value="draft"]').setChecked(true);
 | | |
 |:---|:---|
 | タグ | `<sf-radio>`、契約 `smart.radio`、バージョン `1.4.6` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ラジオボタンとして読み上げられます。名前を指定し、Tab、矢印、スペースキーで操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/radio` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-radio` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/radio` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-radio` |
 
 ## 関連項目
 

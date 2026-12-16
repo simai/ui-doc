@@ -6,7 +6,7 @@ profile: reference
 
 # Abas
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 As abas alternam entre seções relacionadas sem sair da página. Use rótulos curtos e agrupe as seções que descrevem o mesmo objeto. Para um processo com etapas em ordem definida, use [passos](/pt-br/components/navigation/step/).
 

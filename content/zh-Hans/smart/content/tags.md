@@ -5,7 +5,7 @@ description: "用短标签展示类别、筛选条件、选中值或状态，支
 
 # 标签
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{value=1.13.3 variant=outline scheme=on-surface size=1/2}
 
 标签显示简短的类别、已选值、筛选条件或状态。它可以是静态标签，也可以点击切换状态，或提供单独的移除按钮。如果只需在对象旁显示不可交互的标记，使用[徽标](/zh-hans/smart/feedback/badges/)更简单。
 
@@ -213,13 +213,13 @@ tags.addEventListener('sf-tag-close', (event) => {
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-tag>`，契约 `smart.tag`，版本 `1.13.2` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-tag>`，契约 `smart.tag`，版本 `1.13.3` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已用于产品，未来版本中可能调整。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 需要签名或 `aria-label`；通过键盘：`Tab`，`Enter`，`空格`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag` |
 
 ## 另请参阅
 

@@ -55,7 +55,7 @@ description: "左侧列出栏目，页面标题上方显示当前位置。用户
 | 栏目侧栏 | [菜单](/zh-hans/smart/navigation/menu/) | 使用 `appearance="navigation"`；分组格式为 `{group: true, label, items}`；仅在第一级显示图标。用 `current` 标识当前项，用 `search` 启用搜索 |
 | 侧栏宽度 | 页面样式 | 两种密度均为 `16rem`。视口窄至 60rem 时改为菜单按钮和面板 |
 | 路径 | [面包屑](/zh-hans/smart/navigation/breadcrumbs/) | `slot="path"` 和 `current="none"` 仅显示上级页面 |
-| 标题、数量和操作 | [页面标题](/zh-hans/smart/composite/page-header/) | 使用 `heading` 和 `count`，主按钮放入 `actions` 插槽 |
+| 标题、数量和操作 | [页面标题栏](/zh-hans/smart/composite/page-header/) | 使用 `heading` 和 `count`，主按钮放入 `actions` 插槽 |
 | 空状态和错误 | [空状态](/zh-hans/smart/feedback/empty-state/) | `kind="no-data"`、`kind="error"` |
 | 菜单按钮和面板 | [图标按钮](/zh-hans/smart/actions/icon-buttons/)、[抽屉](/zh-hans/smart/overlays/drawer/) | `aria-controls` 指向面板的 ID；抽屉使用 `placement="inline-start"` 和 `controlled` |
 | 密度 | `data-sf-density="compact"` | 应用于整个应用 |
@@ -128,5 +128,5 @@ description: "左侧列出栏目，页面标题上方显示当前位置。用户
 ## 另请参阅
 
 - [菜单](/zh-hans/smart/navigation/menu/)：分组、层级和搜索
-- [页面标题](/zh-hans/smart/composite/page-header/)：路径、数量和操作
+- [页面标题栏](/zh-hans/smart/composite/page-header/)：路径、数量和操作
 - [抽屉](/zh-hans/smart/overlays/drawer/)：手机上的导航面板

@@ -5,7 +5,7 @@ description: "view 세트의 sf-view-board는 레코드를 필드 하나의 값�
 
 # 보드
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 보드는 주문 상태, 선택 항목, 담당자, 예·아니요 등 하나의 필드 값에 따라 레코드를 열로 나눕니다. 카드 한 장이 레코드 하나에 해당합니다. 카드를 다른 열로 옮기면 애플리케이션이 변경된 값을 저장합니다. 열 머리글에는 이름, 레코드 수, 금액 합계가 표시됩니다. 인터페이스에서는 이 보드를 ‘칸반’이라고 부릅니다. 레코드가 여러 단계를 거치는 경우에 사용하세요.
 
@@ -94,7 +94,7 @@ board.addEventListener('sf-view-board-move', async (event) => {
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-87018fb0417e`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

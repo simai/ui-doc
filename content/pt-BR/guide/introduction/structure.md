@@ -76,12 +76,12 @@ Como se organiza um pacote de produto:
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
+      "revision": "39688984276b8cce34ef32fbf382f658c6909503"
     }
   }
   ```
 
-  Use em `schema` exatamente a string do exemplo. O valor de `source.repository` é sempre `simai/ui-source`. Em `source.revision`, informe o commit completo dos fontes da distribuição escolhida, disponível em `build_inputs.source.commit` no [registro de versão](/pt-br/guide/connection/delivery/#versão-e-registro-de-versão). O exemplo usa `ui-22467e65a6a9`. O campo opcional `package`, quando presente, deve corresponder ao nome usado na compilação. A ferramenta não lê outros campos.
+  Use em `schema` exatamente a string do exemplo. O valor de `source.repository` é sempre `simai/ui-source`. Em `source.revision`, informe o commit completo dos fontes da distribuição escolhida, disponível em `build_inputs.source.commit` no [registro de versão](/pt-br/guide/connection/delivery/#versão-e-registro-de-versão). O exemplo usa a revisão de `ui-87018fb0417e`. O campo opcional `package`, quando presente, deve corresponder ao nome usado na compilação. A ferramenta não lê outros campos.
 - **Regra do componente.** O arquivo `src/smart/<pasta>/rule.js` registra uma única regra `cl-<pasta>` com dados simples, sem expressões regulares, funções ou campo `package`:
 
   ```js
@@ -326,11 +326,11 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 Sem `gh`, baixe os mesmos arquivos em `https://github.com/simai/ui-pro/releases/download/<versão>/<arquivo>`. Antes de extrair, compare o SHA-256. Se houver divergência, descarte o arquivo. A extração gera a pasta `smart/`. Declare seu endereço na página: `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<commit do pacote>/smart'}`.
 
-Para reproduzir o arquivo tar com o SHA-256 publicado, execute `sf-build package` a partir dos fontes nas mesmas condições. São necessários três repositórios públicos em revisões fixas: `simai/ui-builder` (ferramenta de compilação, com instruções no [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)), `simai/ui-source` (revisão fixada em `components/framework.lock.json`, que neste caso é `4b03a636dfc51e23d0976e230eca0d18730b031c`) e `simai/ui-pro` (fontes do pacote). O exemplo reproduz a distribuição `ui-22467e65a6a9`. Substitua `<ui-builder>`, `<ui-source>` e `<ui>` pelos caminhos das cópias locais. Use a branch `main` atual na cópia de `ui`.
+Para reproduzir o arquivo tar byte a byte, com o mesmo SHA-256 publicado, execute `sf-build package` a partir dos fontes nas mesmas condições. São necessários três repositórios públicos em revisões fixas: `simai/ui-builder` (ferramenta de compilação; instalação das dependências e comando no seu [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)), `simai/ui-source` (fontes do Framework na revisão fixada em `components/framework.lock.json` do pacote, que nesta versão é `39688984276b8cce34ef32fbf382f658c6909503`) e `simai/ui-pro` (fontes do pacote). O exemplo reproduz a distribuição `ui-87018fb0417e`. Substitua `<ui-builder>`, `<ui-source>` e `<ui>` pelos caminhos das cópias locais. Use a branch `main` atual na cópia de `ui`.
 
 1. **Compilação.** A pasta do pacote é `components` em `simai/ui-pro`. Use o commit que gerou o pacote dessa versão: é o último que alterou `components` e está em `package_source.revision` no recibo. Veja [Versão e registro de versão](/pt-br/guide/connection/delivery/#versão-e-registro-de-versão).
 
-   Use o commit do compilador indicado no recibo do pacote. Ele pode ser posterior ao compilador da distribuição do Framework. Para este exemplo, execute `git -C <ui-builder> checkout 58fc73027f3b40a9f6fcc82f67e89542e4f1fb05`.
+   Use o commit do compilador indicado no recibo do pacote. Ele pode ser posterior ao compilador da distribuição do Framework. Para este exemplo, execute `git -C <ui-builder> checkout 3a4debeb5d0aed2d64b2f7821e8b8f5c522e76bc`.
 
    ```bash
    git clone https://github.com/simai/ui-pro.git
@@ -342,7 +342,7 @@ Para reproduzir o arquivo tar com o SHA-256 publicado, execute `sf-build package
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **Verificação do recibo.** O comando deve retornar código `0` e `status: "PASS"`. Em `build/pro/package-receipt.json`, confira se `framework.release` é `ui-22467e65a6a9`, `package_source.revision` é o commit do passo 1 e `package_reference.status` é `agrees`.
+2. **Verificação do recibo.** O comando deve retornar código `0` e `status: "PASS"`. Em `build/pro/package-receipt.json`, confira se `framework.release` é `ui-87018fb0417e`, `package_source.revision` é o commit do passo 1 e `package_reference.status` é `agrees`.
 3. **Integração.** Copie `build/pro/smart` para um caminho público do projeto que inclua o commit do pacote, como `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`. Declare-o antes de `core.js`:
 
    ```js

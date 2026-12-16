@@ -16,6 +16,7 @@ Questa sezione illustra l’API di composizione, i tipi dei valori delle route, 
 ## In questa sezione
 
 - [API di generazione e rendering](/it/guide/layouts/reference/api/)
+- [Trasferimento del testo, modifiche e cronologia](/it/guide/layouts/reference/conversion-and-history/)
 - [Tipi dei valori delle route](/it/guide/layouts/reference/value-types/)
 - [Tipi personalizzati](/it/guide/layouts/reference/custom-type/)
 - [Manifest del tipo](/it/guide/layouts/reference/type-manifest/)

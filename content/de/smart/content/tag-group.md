@@ -5,7 +5,7 @@ description: "Bündelt Tags in einer Zeile mit einem Tabstopp, Pfeiltasten, Entf
 
 # Tag-Gruppe
 
-:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag-group]{value=1.2.3 variant=outline scheme=on-surface size=1/2}
 
 Die Gruppe ordnet [Tags](/de/smart/content/tags/) in einer Reihe an, etwa abwählbare Werte, Filter über einer Liste oder Tags in einer Tabellenzelle, Karte oder einem Artikel. Sie übernimmt die Abstände, den Überlauf mit „+N“, die Tastatursteuerung und die Listenrolle für Screenreader. Die Seite gibt nur die Tags aus. Für eine Wahl aus zwei bis fünf Varianten verwenden Sie einen [Segmentschalter](/de/smart/actions/segmented/).
 
@@ -125,13 +125,13 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 
 | | |
 |:---|:---|
-| Tag | `<sf-tag-group>`, Vertrag `smart.tag-group`, Version `1.2.2` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-tag-group>`, Vertrag `smart.tag-group`, Version `1.2.3` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Die Komponente wird als Liste gelesen. Empfohlen ist eine Beschriftung oder `aria-label`. `Tab` hält einmal in der Reihe. Links- und Rechtspfeil wechseln zwischen Tags und „+N“, `Home` und `End` springen an die Enden. `Delete` oder Rücktaste entfernen das fokussierte Tag, wenn es entfernbar ist. Der Fokus wechselt zum Nachbarn. Eingabe oder Leertaste auf „+N“ öffnet die weiteren Tags. Escape schließt das Popup. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag-group` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag-group` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag-group` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag-group` |
 
 ## Siehe auch
 

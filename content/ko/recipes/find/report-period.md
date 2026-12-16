@@ -63,6 +63,7 @@ description: "보고서의 시작일과 종료일을 하나의 필드에서 선�
 | 요소 | 요소 | 설정 |
 |:---|:---|:---|
 | 기간 | [날짜 선택](/ko/smart/forms/datepicker/) | `range`; `start-value`, `end-value`붉은 언어의 마스크를 입고, 주말에 빨간색 |
+| 공휴일과 대체 근무일 | [날짜 선택](/ko/smart/forms/datepicker/) | `holidays` — 사이트의 특별한 날 `{date, kind, name?}`: `holiday`와 `day-off`는 휴일 색, `working-day`는 평일 색이며 각각 숫자 아래 점과 그리드 아래 이름을 표시. Framework는 국가별 달력을 제공하지 않음 |
 | 빠른 옵션 | [날짜 선택](/ko/smart/forms/datepicker/) | `presets` 속성에는 ‘7일’, ‘30일’처럼 짧은 이름을 가진 `{id, label, relative}` 항목을 넣습니다. `preset="last-7-days"` |
 | 보고서 집계 단위 | [세그먼트 스위치](/ko/smart/actions/segmented/) | “매일,” “매주,” “매달”; 그와 같은 높이로 |
 | 한계 | [날짜 선택](/ko/smart/forms/datepicker/) | `max-date` - 오늘; `invalid` 및 `error-message` 너무 긴 기간 |

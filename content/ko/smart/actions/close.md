@@ -5,7 +5,7 @@ description: "창, 패널 또는 메시지를 닫는 X 버튼입니다."
 
 # 닫기 버튼
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.8 variant=outline scheme=on-surface size=1/2}
 
 닫기 버튼 하나로 창, 사이드 패널, 알림, 배너, 태그, 검색 입력 및 사진 보기를 닫거나 지울 수 있습니다. `<sf-button-close>`은 실제 버튼으로 키보드 포커스, `Enter`와 스페이스를 지원하며 기본 이름은 페이지 언어의 ‘닫기’입니다. 페이지는 `click` 이벤트를 수신합니다. X 선 두께는 모든 크기에서 2px여서 작은 버튼에서도 잘 보입니다.
 
@@ -102,13 +102,13 @@ JavaScript가 필요 없는 정적 마크업에서는 클래스 기반 [닫기 �
 
 | | |
 |:---|:---|
-| 태그 | `<sf-button-close>`, 계약 `smart.button-close` 버전 `1.4.7` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-button-close>`, 계약 `smart.button-close` 버전 `1.4.8` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 버튼으로 읽습니다. 레이블 또는 `aria-label`을 제공하는 것이 좋습니다. 키보드: `Tab`, `Enter`, `스페이스`. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-close` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-close` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-close` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-close` |
 
 ## 함께 보기
 

@@ -46,7 +46,7 @@ description: "展示单条记录的详情页，包括返回列表的路径、带
 
 | 部分 | 组件 | 配置方式 |
 |:---|:---|:---|
-| 路径和标题 | [页头](/zh-hans/smart/composite/page-header/) | 用 `heading` 显示记录名称，在 `path` 插槽中放入[面包屑导航](/zh-hans/smart/navigation/breadcrumbs/)，最后一项不设链接 |
+| 路径和标题 | [页面标题栏](/zh-hans/smart/composite/page-header/) | 用 `heading` 显示记录名称，在 `path` 插槽中放入[面包屑导航](/zh-hans/smart/navigation/breadcrumbs/)，最后一项不设链接 |
 | 打开网站 | [按钮](/zh-hans/smart/actions/buttons/) | 设置 `appearance="outline"`、`scheme="on-surface"` 和 `href` |
 | 其他操作 | [图标按钮](/zh-hans/smart/actions/icon-buttons/)和[上下文菜单](/zh-hans/smart/navigation/context-menu/) | 设置 `icon="more_horiz"`、`aria-label` 和 `aria-haspopup="menu"`。危险操作设置 `danger: true` 并放在最后 |
 | 详情区块 | [卡片](/zh-hans/components/content/card/) | 使用带 `h2` 标题的 `section.sf-card`。“编辑”按钮使用 `appearance="ghost"` 和 `scheme="on-surface"` |

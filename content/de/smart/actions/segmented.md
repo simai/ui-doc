@@ -5,7 +5,7 @@ description: "Wählt einen Wert für Ansichten, Zeiträume oder Farbschemata und
 
 # Segmentierte Auswahl
 
-:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{value=1.8.7 variant=outline scheme=on-surface size=1/2}
 
 Mit einer segmentierten Auswahl wählen Sie genau einen Wert, der sofort angewendet wird, etwa den Berichtszeitraum, eine Listenansicht, einen Filter oder das Farbschema. Standardmäßig liegt die Auswahlmarkierung auf einer Schiene hinter dem aktiven Segment. Die alternative Darstellung besteht aus bündigen Schaltflächen, von denen die ausgewählte gefüllt ist. Auswahlverhalten, Tastatursteuerung, Ereignisse und Formularanbindung sind bei beiden Formen gleich.
 
@@ -389,13 +389,13 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 
 | | |
 |:---|:---|
-| Tag | `<sf-segmented>`, Vertrag `smart.segmented` in Version `1.8.6` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-segmented>`, Vertrag `smart.segmented` in Version `1.8.7` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: mit eigenem Testszenario dokumentiert und geprüft. Die Erprobung in Produkten steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Benannte Optionsgruppe. Verwenden Sie ein `aria-label`. Tastatur: Tabulator, Pfeiltasten, Pos1 und Ende. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/segmented` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-segmented` |
 
 ### Hinweise zur Implementierung
 

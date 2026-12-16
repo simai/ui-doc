@@ -6,7 +6,7 @@ profile: reference
 
 # 单选按钮
 
-:badge[sf-radio-button]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio-button]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 单选按钮在需要立即展示所有选项时，用于从一组中选择恰好一个选项。对于独立参数，请使用[复选框](/zh-hans/components/forms/checkbox/)，对于长列表，请使用下拉列表。
 

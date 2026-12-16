@@ -5,7 +5,7 @@ description: "Affichez les enregistrements avec sf-view-board dans une colonne p
 
 # Tableau de suivi
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Le tableau Kanban répartit les enregistrements en colonnes selon la valeur d’un champ, par exemple le statut d’une commande, une option, un responsable ou une valeur oui/non. Chaque carte correspond à un enregistrement. Déplacer la carte dans une autre colonne modifie la valeur que l’application enregistre. L’en-tête indique le nom de la colonne, le nombre d’enregistrements et les totaux monétaires. Utilisez cette vue lorsque les enregistrements passent par plusieurs étapes.
 
@@ -94,7 +94,7 @@ Le tableau a un arrêt d’onglet. Gauche et droite se déplacer entre les colon
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-b3726e054f88`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-b3726e054f88`, pour la version `ui-87018fb0417e` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

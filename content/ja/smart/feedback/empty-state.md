@@ -5,7 +5,7 @@ description: "データがない、検索結果がない、アクセス権がな
 
 # 空の状態
 
-:badge[sf-empty-state]{variant=outline scheme=on-surface size=1/2} :badge[1.6.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-empty-state]{value=1.6.10 variant=outline scheme=on-surface size=1/2}
 
 リスト、パネル、ページに表示できる内容がない理由を説明します。理由ごとにアイコン、見出し、説明文、必要に応じて操作を組み合わせます。
 
@@ -138,16 +138,17 @@ description: "データがない、検索結果がない、アクセス権がな
 | | |
 |:---|:---|
 | タグ | `<sf-empty-state>`、契約 `smart.empty-state`、バージョン `1.6.10` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。Studio で動作し、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力し、コードの読み込み中はブロック型のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ステータスとして読み上げられ、名前はコンポーネントが設定します。Tab、Enter、スペースキーで操作できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/empty-state` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-empty-state` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/empty-state` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-empty-state` |
 
 ## 関連項目
 
 - [複合コンポーネントの空の状態](/ja/guide/smart-components/data/#空の状態)
+
 - [スケルトン](/ja/smart/feedback/skeleton/)
 - [データビュー](/ja/sets/view/table/)
 - レシピ：[管理画面の構成](/ja/recipes/navigate/admin-frame/)、[リストの末尾](/ja/recipes/find/list-bottom/)、[はじめての操作](/ja/recipes/progress/onboarding-checklist/)、[ページの初期表示](/ja/recipes/progress/first-paint/)、[空のセクションと最初の操作](/ja/recipes/progress/empty-state/)、[レコード一覧](/ja/recipes/find/resource-list/)、[ドロワー内のフィルター](/ja/recipes/find/filter-drawer/)

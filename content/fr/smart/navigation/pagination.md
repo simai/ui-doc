@@ -5,7 +5,7 @@ description: "Parcourez les pages d’une longue liste à l’aide d’un numér
 
 # Pagination
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 La pagination parcourt les pages d’une même liste : catalogue, résultats de recherche ou tableau d’administration. Elle indique la position et permet de changer de page. L’application fournit les nombres et charge les données à réception des événements.
 
@@ -80,9 +80,21 @@ Fournissez les effectifs de la liste, la présentation et le nom du repère de n
 
 `size` • valeur par défaut : `1` • [référence](#attributs)
 
-`size` définit la taille des champs, boutons et numéros de page : `1` (par défaut) ou `1/2` pour une interface dense comme un écran d’administration.
+`size` définit le palier de taille des champs, boutons et numéros de page : `1` (par défaut) ou `1/2`. La densité d’une interface d’administration se définit par la zone, et non par `size` (voir « Densité » ci-dessous).
 
 :::example {id="smart-components/pagination/sizes" label="Deux tailles"}
+:::
+
+### Densité
+
+`data-sf-density` • [densité](/fr/guide/size-and-type/density/)
+
+En densité compacte (`data-sf-density="compact"` à la racine de l’écran ou
+du panneau), les champs, les boutons et les numéros de page descendent d’un palier avec les boutons et les champs. Il
+n’existe pas d’attribut de densité distinct ; un `size` explicite l’emporte sur la densité.
+Sur téléphone, les deux exemples sont identiques : la densité ne s’y applique pas.
+
+:::example {id="smart-components/pagination/density" label="Normale et compacte" preview=inline}
 :::
 
 ## États
@@ -113,6 +125,17 @@ Si l’application ne compte pas les éléments à chaque requête, elle défini
 :::
 
 ## Comportement
+
+### Données d’une source
+
+`data-sf-source` • `data-sf-for`
+
+La pagination lit la source elle-même (`data-sf-source`) ou suit une liste voisine : `data-sf-for="<id>"` prend la source de l’élément portant cet id et affiche ses pages, et la navigation, « Afficher plus » et le changement de taille lisent la même source. Son `page-size` et sa page courante définissent la première lecture de la liste, et une nouvelle requête la ramène à la première page. Tant qu’il n’y a pas de pages, la pagination ne les affiche pas et pose `aria-busy` ; l’erreur et « Réessayer » sont affichés par la liste qu’elle suit. Pour en savoir plus, voir [Données de la page](/fr/guide/smart-components/data/#données-de-la-page-data-sf-source).
+
+```html
+<sf-list id="orders" label="Commandes" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
 
 ### Navigation et événements
 
@@ -185,6 +208,7 @@ Les noms accessibles et les libellés, comme « Précédent », « Suivant �
 | `can-count` | oui/non | non | — | Indique si l’application peut calculer le total à la demande. Dans le cas contraire, le composant ne propose ni ne demande de comptage. |
 | `counting` | oui/non | non | — | Indique qu’un comptage est en cours et affiche un état d’attente à la place du nombre. |
 | `has-next` | oui/non | non | — | Indique la présence d’une page suivante. Détermine la disponibilité de Suivant et du chargement supplémentaire en l’absence de total. |
+| `loading` | oui/non | non | — | Première page en cours de chargement : la pagination n’affiche pas de pages, car elle ne les connaît pas, et une supposition (« 1 2 » d’après le total par défaut) afficherait une page inexistante ; elle pose `aria-busy`. Avec sa propre source, elle affiche l’indicateur de chargement ; quand elle suit un autre élément, c’est cet élément qui l’affiche. Toute valeur efface l’erreur (`load-failed`) ; la source sf.data (`data-sf-source` ou `data-sf-for`) le pose elle-même et le retire avec la première page. |
 | `show-count-label` | chaîne de caractères | — | — | Libellé de la commande de comptage. Par défaut, utilise la langue de la page. |
 | `counting-label` | chaîne de caractères | — | — | Nom accessible de l’indicateur de comptage. Par défaut, « Comptage » en français. |
 | `first-label` | chaîne de caractères | — | — | Nom accessible et infobulle de la commande de première page. Par défaut, « Première » en français. |
@@ -215,6 +239,7 @@ Les noms accessibles et les libellés, comme « Précédent », « Suivant �
 |:---|:---|:---|
 | `goToPage(args: object\|number)` | objet | Passe à la page indiquée. Convertit le numéro en entier et le borne de 1 à `pageCount` si le total est connu, ou à 1 au minimum sinon. Émet sf-pagination-change uniquement si la page change. Si la liste est vide et son total connu, ne fait rien. |
 | `showMore()` | objet | Émet sf-pagination-load-more avec les paramètres courants et l’élément fourni, sans effectuer de requête ni modifier l’état. |
+| `loadFailed(args: object)` | objet | La première lecture a échoué et il n’y a rien à montrer : la pagination n’affiche pas de pages et retire le chargement. Avec sa propre source, elle affiche l’erreur et, si la source est indisponible, « Réessayer ». L’élément qu’elle suit affiche sa propre erreur et son propre « Réessayer ». Elle est effacée par une page que l’hôte écrit (`total`, `has-next`, `count-known`, `current` ou `page-size` changent) ou par le réglage `loading`. La source sf.data (`data-sf-source` ou `data-sf-for`) l’appelle elle-même. |
 | `getTopSection()` | objet ou valeur vide | Renvoie l’élément de la section supérieure (.sf-pagination-top) ou `null` si elle n’est pas rendue. |
 | `getMainSection()` | objet ou valeur vide | Renvoie l’élément de la section principale (.sf-pagination-main) ou `null` si elle n’est pas rendue. |
 | `getBottomSection()` | objet ou valeur vide | Renvoie l’élément de la section inférieure (.sf-pagination-bottom) ou `null` si elle n’est pas rendue. |
@@ -231,6 +256,7 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | Événement | `detail` | Déclenchement |
 |:---|:---|:---|
+| `sf-pagination-retry` | objet vide | « Réessayer » dans l’erreur de la source propre de la pagination (`load-failed error` ; vocabulaire §5, `retry`) : la pagination affiche l’indicateur de chargement et l’hôte relance la même requête (la source sf.data le fait elle-même). Annuler l’événement laisse l’erreur. Une pagination qui suit un autre élément (`data-sf-for`) laisse l’erreur et son « Réessayer » à cet élément et n’envoie rien. |
 | `sf-pagination-change` | `{ previous: number, current: number, total: number, pageCount: number\|null, pageSize: number }` | — |
 | `sf-pagination-count` | `{ reason: "total" \| "last-page" \| "action-for-all", current: number, pageSize: number }` | — |
 | `sf-pagination-load-more` | `{ direction: any, current: number, total: number, pageSize: number, pageCount: number\|null, hasNext: boolean }` | — |
@@ -239,13 +265,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-pagination>`, contrat `smart.pagination`, version `1.10.3` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-pagination>`, contrat `smart.pagination`, version `1.11.0` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est déjà utilisé dans des produits et peut encore évoluer. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Repère de navigation à nommer par un libellé ou `aria-label`. Au clavier : `Tab`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pagination` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pagination` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pagination` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pagination` |
 
 ## Voir aussi
 

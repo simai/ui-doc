@@ -5,7 +5,7 @@ description: "한 패널에서 프로필을 선택하거나 만들고 이름을 
 
 # 프로필 선택
 
-:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-profile-picker]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 메뉴 프로필이나 레코드 보기처럼 여러 구성을 저장하는 곳에서 프로필 선택기를 사용합니다. 접혀 있을 때는 ‘프로필: 일반’처럼 필드 모양의 버튼으로 표시되며 버튼을 열면 패널 안에서 프로필을 관리할 수 있습니다. 관리자 메뉴와 Larena 속성 보기가 이 컴포넌트를 사용합니다.
 
@@ -140,12 +140,12 @@ picker.addEventListener('sf-profile-picker-select', (event) => openProfile(event
 | | |
 |:---|:---|
 | 태그 | `<sf-profile-picker>`, 계약 `smart.profile-picker` 버전 `1.9.3` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 메뉴로 읽습니다. 레이블 또는 `aria-label` 사용을 권장합니다. 키보드 조작은 `↑`, `↓`, `Home`, `End`, `Enter`, `스페이스`, `F2`, `Delete`, `Esc`를 지원합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/profile-picker` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-profile-picker` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/profile-picker` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-profile-picker` |
 
 ## 함께 보기
 

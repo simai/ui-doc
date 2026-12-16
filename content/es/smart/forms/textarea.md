@@ -5,7 +5,7 @@ description: "Recoge comentarios, descripciones o reseñas en varias líneas. In
 
 # Campo de texto multilínea
 
-:badge[sf-input-textarea]{variant=outline scheme=on-surface size=1/2} :badge[1.14.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-textarea]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 El campo multilínea recibe texto libre, como un comentario, la descripción de una tarea, una reseña o un mensaje. Su etiqueta, ayuda y mensaje de error funcionan igual que en un [campo de texto](/es/smart/forms/inputs/).
 
@@ -264,12 +264,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-input-textarea>`, contrato `smart.input-textarea` versión `1.14.0` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente se muestra una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`). Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se comporta como un campo de texto; se necesita una etiqueta o `aria-label`; desde teclado: `Tab`; edición habitual de texto multilínea. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-textarea` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-textarea` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-textarea` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-textarea` |
 
 ## Véase también
 

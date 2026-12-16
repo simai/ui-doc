@@ -6,7 +6,7 @@ profile: reference
 
 # الفاصل
 
-:badge[sf-divider]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-divider]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 يفصل المقسم المحتوى أو الإجراءات المجاورة مع سطر. استخدم `<hr>` لحدود بسيطة بين الأقسام. استخدم هذا المكوّن لمقسم عمودي أو خط به زر أو تسمية، مثل "أو" أو اسم المقطع.
 

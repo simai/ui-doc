@@ -5,7 +5,7 @@ description: "Oriente o usuário em um processo por etapas, com indicador de pro
 
 # Assistente por etapas
 
-:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-wizard]{value=1.5.5 variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 Use um assistente em tarefas pontuais nas quais o aplicativo executa operações entre as etapas, como a configuração inicial de um servidor, a instalação, a importação de um CSV, a inclusão de um pacote ou a criação de um site. `sf-wizard` exibe o progresso, o título, a descrição e o conteúdo da etapa atual, além de uma linha de botões. Cada elemento filho `sf-wizard-step` contém o corpo de uma etapa: campos de formulário Framework, uma imagem, um estado ou uma lista de alterações propostas.
 
@@ -245,12 +245,12 @@ Os eventos são disparados no elemento e se propagam pela árvore do DOM. Seus n
 | | |
 |:---|:---|
 | Tag | `<sf-wizard>`, contrato `smart.wizard` versão `1.5.5` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente de teste. Documentado e testado em sua própria cena. Ainda não foi testado em produtos e pode sofrer alterações em versões futuras. |
 | Antes do código carregar | Um bloco de carregamento reserva espaço enquanto o código é carregado. O servidor escreve `data-sf-skeleton="block"`. Consulte [Espaço reservado antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Os leitores de tela anunciam o assistente como uma região nomeada. Tab percorre “Continuar mais tarde”, as etapas disponíveis, os campos, “Voltar”, “Pular” e a ação principal. Enter em um campo envia a etapa. Escape em uma caixa de diálogo ou painel lateral salva o rascunho e fecha sem pedir confirmação, emitindo close com o motivo escape. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/wizard` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-wizard` |
 
 ### `<sf-wizard-step>`
 
@@ -292,12 +292,12 @@ O passo não emite eventos específicos de componente. Consulte [Modelo de compo
 | | |
 |:---|:---|
 | Tag | `<sf-wizard-step>`, contrato `smart.wizard-step` versão `1.0.9` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente de teste. Documentado e testado em sua própria cena. Ainda não foi testado em produtos e pode sofrer alterações em versões futuras. |
 | Antes do código carregar | Um bloco de carregamento reserva espaço enquanto o código é carregado. O servidor escreve `data-sf-skeleton="block"`. Consulte [Espaço reservado antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | O componente fornece o próprio nome e não tem função específica para leitores de tela. Navegação pelo teclado: Tab. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard-step` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard-step` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/wizard-step` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-wizard-step` |
 
 ## Veja também
 

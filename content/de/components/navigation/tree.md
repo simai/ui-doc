@@ -6,7 +6,7 @@ profile: reference
 
 # Baumansicht
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Ein Baum zeigt eine verschachtelte Hierarchie von Ordnern, Bereichen oder Kategorien. Seine Zweige lassen sich auf- und zuklappen. Für die Seitennavigation mit Untermenüs eignet sich ein [Menü](/de/components/navigation/menu/). Bei nur zwei Ebenen genügt meist eine [Liste](/de/smart/content/list-item/).
 

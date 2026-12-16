@@ -25,17 +25,17 @@ I componenti Smart utilizzano le classi CSS dei componenti ordinari e una classe
 
 Una release corrisponde a un commit di compilazione in `ui`. Il suo identificatore deriva dai primi 12 caratteri del commit:
 
-| Dato | Valore per la release `ui-22467e65a6a9` |
+| Dato | Valore per la release `ui-87018fb0417e` |
 | :--- | :--- |
-| Identificatore della release | `ui-22467e65a6a9` |
-| Commit completo di `ui` (per fissare la release e ottenere una copia locale) | `22467e65a6a9c6995d5157fc0ae0c2a9856d2d04` |
-| Versione del pacchetto npm `@simai-studio/ui` (per l’indirizzo CDN) | `5.20261203.445` |
-| Commit dei sorgenti di `ui-source` (`framework.lock.json` del pacchetto) | `4b03a636dfc51e23d0976e230eca0d18730b031c` |
-| Commit dello strumento di compilazione `ui-builder` | `58fc73027f3b40a9f6fcc82f67e89542e4f1fb05` |
-| Scheda di release | `contracts/releases/ui-22467e65a6a9.lock.json` nel repository `ui`, aggiunta dal commit `8bceaf3ebea5a82395242fffb14067a875cfcc43` |
+| Identificatore della release | `ui-87018fb0417e` |
+| Commit completo di `ui` (per fissare la release e ottenere una copia locale) | `87018fb0417e44798c45131c1a679827e6b441eb` |
+| Versione del pacchetto npm `@simai-studio/ui` (per l’indirizzo CDN) | `5.20261213.2224` |
+| Commit dei sorgenti di `ui-source` (`framework.lock.json` del pacchetto) | `39688984276b8cce34ef32fbf382f658c6909503` |
+| Commit dello strumento di compilazione `ui-builder` | `3a4debeb5d0aed2d64b2f7821e8b8f5c522e76bc` |
+| Scheda di release | `contracts/releases/ui-87018fb0417e.lock.json` nel repository `ui`, aggiunta dal commit `27bb15097d45e54650b6782e134a3e1c380eafb2` |
 | Pacchetto di prodotto `pro` compilato per questa release | Sorgenti: `simai/ui-pro`, commit `cfaab360bb397013e3eadec139b60b9d9b9f14e4` (vedi [Pacchetti di componenti dei prodotti](/it/guide/introduction/structure/#pacchetti-di-componenti-dei-prodotti)) |
 
-**L’identificatore della release non è un tag Git.** Le release non hanno tag: nella scheda il valore del campo `tag` è `null`. Un indirizzo del tipo `simai/ui@ui-22467e65a6a9` quindi non esiste. Per la copia locale usa il commit completo. Per il CDN usa la versione del pacchetto npm della release (vedi [Pacchetto npm](#pacchetto-npm)).
+**L’identificatore della release non è un tag Git.** Le release non hanno tag: nella scheda il valore del campo `tag` è `null`. Un indirizzo del tipo `simai/ui@ui-87018fb0417e` quindi non esiste. Per la copia locale usa il commit completo. Per il CDN usa la versione del pacchetto npm della release (vedi [Pacchetto npm](#pacchetto-npm)).
 
 Per ogni release, `ui/contracts/releases/` contiene una **scheda di release** in `ui-<revisione>.lock.json` (schema `contracts/schema/framework-release-lock.v2.schema.json`). La scheda riporta la revisione della release, l’ultimo commit che ha scritto ogni parte della distribuzione (`distr` e `distr/smart`), le revisioni dei sorgenti e dello strumento di compilazione e le somme di controllo degli archivi. Puoi usarla per verificare che i file sul server corrispondano alla release che ha superato i controlli.
 
@@ -63,9 +63,9 @@ Campi della scheda:
 **Ottenere i file della release.** Preleva la cartella `distr/` dal repository `simai/ui` al commit completo della release e confrontala con la scheda:
 
 ```bash
-git archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
+git archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | shasum -a 256
 # uguale a runtime_sources.core.archive_sha256
-git rev-parse 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr
+git rev-parse 87018fb0417e44798c45131c1a679827e6b441eb:distr
 # uguale a runtime_sources.core.runtime_tree
 ```
 
@@ -77,18 +77,18 @@ Ogni **compilazione di un pacchetto di prodotto** ha una ricevuta con le somme d
 
 Ogni release viene pubblicata come pacchetto npm [`@simai-studio/ui`](https://www.npmjs.com/package/@simai-studio/ui). Per caricare il Framework da un CDN, usa questo pacchetto: jsDelivr e unpkg servono ogni file a un indirizzo che include la versione.
 
-| CDN | Indirizzo della cartella `distr/` della release `ui-22467e65a6a9` |
+| CDN | Indirizzo della cartella `distr/` della release `ui-87018fb0417e` |
 | :--- | :--- |
-| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/` |
-| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` |
+| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/` |
+| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261213.2224/distr/` |
 
 Usa l’indirizzo della cartella come valore di `window.sfPath`. Al suo interno trovi lo stile e lo script del Core: `core/css/core.css` e `core/js/core.js` (vedi [Ordine di caricamento](/it/guide/connection/project-setup/#ordine-di-caricamento)).
 
 **Versione del pacchetto.** Si ricava dalla data e dall’ora UTC del commit di release secondo la regola `5.<anno><mese><giorno>.<ore><minuti>`. Nell’ultima parte si omettono gli zeri iniziali: un commit delle 09:05 UTC dà `905`; uno delle 15:59 dà `1559`. Il commit identifica la release, mentre la versione ne individua il pacchetto npm. Il campo `simai` nel file `package.json` del pacchetto indica la release corrispondente:
 
 ```bash
-npm view @simai-studio/ui@5.20261203.445 simai
-# { release: 'ui-22467e65a6a9', commit: '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04' }
+npm view @simai-studio/ui@5.20261213.2224 simai
+# { release: 'ui-87018fb0417e', commit: '87018fb0417e44798c45131c1a679827e6b441eb' }
 ```
 
 **Contenuto del pacchetto.** La cartella `distr/` della release differisce da quella del repository `ui` per due aspetti. Il Core (`distr/core/`) è completo, in versione leggibile e minimizzata, mentre i moduli di utilità, componenti e componenti Smart hanno solo i file minimizzati (`<nome>.min.css`, `<nome>.min.js`). Inoltre il pacchetto non contiene le copie `.gz`. Il Loader carica normalmente i moduli minimizzati e li usa anche in debug se manca la versione leggibile. Per i moduli leggibili usa la distribuzione completa dal repository `ui` (vedi [File minimizzati](/it/guide/connection/loader/#file-minimizzati)). Accanto a `distr/` trovi `package-manifest.json`, con release, commit, versione e SHA-256 di ogni file del pacchetto nel formato `sha256-…` accettato dall’attributo `integrity`.

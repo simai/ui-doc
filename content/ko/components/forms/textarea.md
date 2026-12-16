@@ -6,7 +6,7 @@ profile: reference
 
 # 여러 줄 입력 필드
 
-:badge[sf-textarea]{variant=outline scheme=on-surface size=1/2} :badge[1.9.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-textarea]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 댓글, 설명 등 줄바꿈을 포함한 자유 텍스트에는 여러 줄 입력란을 사용하세요. 짧은 한 줄 값에는 [한 줄 입력란](/ko/components/forms/inputs/)을 사용합니다.
 

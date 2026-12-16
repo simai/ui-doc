@@ -5,7 +5,7 @@ description: "允许从可见的一组选项中选择一项，并随表单提交
 
 # 单选按钮
 
-:badge[sf-radio]{variant=outline scheme=on-surface size=1/2} :badge[1.4.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio]{value=1.4.6 variant=outline scheme=on-surface size=1/2}
 
 单选按钮适合所有选项同时可见且互斥的情况。相互独立的选项应使用[复选框](/zh-hans/smart/forms/checkbox/)，较长的列表应使用[下拉列表](/zh-hans/smart/navigation/dropdown/)。
 
@@ -165,12 +165,12 @@ document.querySelector('sf-radio[value="draft"]').setChecked(true);
 | | |
 |:---|:---|
 | 标签 | `<sf-radio>`，契约 `smart.radio`，版本 `1.4.6` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 未提供占位内容。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为单选按钮，需要可访问的标签或 `aria-label`。可用 `Tab`、方向键和空格键操作。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/radio` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-radio` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/radio` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-radio` |
 
 ## 另请参阅
 

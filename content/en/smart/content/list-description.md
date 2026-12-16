@@ -5,7 +5,7 @@ description: "Present label–value pairs in a site overview, server summary, re
 
 # Description list
 
-:badge[sf-list-description]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-description]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 Use label–value pairs for a site overview, server details, record header, task parameters, or license details. A value can be a link or a monospaced path with a copy button. It can also include a status icon and a line of supporting text. The component displays data supplied by the page and does not fetch or save it.
 
@@ -90,7 +90,7 @@ Add thin lines between rows for a long list or a settings table.
 
 ### Empty value
 
-`empty-text` • default “—” • [reference](#attributes)
+`empty-text` • default “Not specified” • [reference](#attributes)
 
 A row with an empty value displays `empty-text` without a link or copy button.
 
@@ -164,13 +164,13 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-list-description>`, contract `smart.list-description`, version `1.4.1` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-list-description>`, contract `smart.list-description`, version `1.4.2` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product verification is pending, and future releases may change the component. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a group. Provide a label or `aria-label`. Tab follows reading order through section actions, help marks, value links, copy buttons, item actions, and, with `overflow="truncate"`, truncated values. Enter follows the link, copies, or runs the action. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-description` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-description` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-description` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-description` |
 
 ## See also
 

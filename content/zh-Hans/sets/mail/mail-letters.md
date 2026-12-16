@@ -5,7 +5,7 @@ description: "按标题搜索邮件、调整排序方式，或从列表中打开
 
 # 邮件列表
 
-:badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-letters]{value=1.1.3 variant=outline scheme=on-surface size=1/2}
 
 邮件列表显示用户的邮件，支持按标题搜索、更改排序和从对应行打开邮件。⋯ 菜单提供复制、重命名和删除操作。列表报告用户的选择，由应用提供、存储和更新邮件。请将列表放在邮件编辑器的首页。
 

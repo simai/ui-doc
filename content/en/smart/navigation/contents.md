@@ -5,7 +5,7 @@ description: "Link to sections on one page and highlight the current section whi
 
 # Table of contents
 
-:badge[sf-contents]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-contents]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 The table of contents links to sections on one page and marks the current section as the reader scrolls. Its four layouts suit documentation, help pages, long articles, and settings forms. Use [Pager](/en/smart/navigation/pager/) for neighboring pages and [Menu](/en/smart/navigation/menu/) for site sections.
 
@@ -251,12 +251,12 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-contents>`, contract `smart.contents` version `1.9.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a block skeleton (`data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Named navigation landmark. `Tab` moves between links. `Enter` scrolls to a section and focuses it. Enter or Space opens the sheet button. Escape closes it and restores focus to the button. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/contents` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-contents` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/contents` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-contents` |
 
 ## See also
 

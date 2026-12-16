@@ -5,7 +5,7 @@ description: "Display a short event history along a vertical line, grouped by da
 
 # Timeline
 
-:badge[sf-list-timeline]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-timeline]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 Use a timeline for a short history read from the top, such as server activity, an audit log, record history, notifications, or task history. Each event sits on a vertical line with a status marker, title, time, author, and description. Events from one day share a heading. A “Show more” button appears at the end.
 
@@ -172,9 +172,9 @@ Activating a linked title first dispatches `sf-list-timeline-navigate` with `{id
 | `size` | string | `1` | `1/2`, `1`, `2` | The ladder rung: the sentence is the rung's line and type, the meta line and the comment label the rung below's, the marker (.sf-featured-icon) and the avatar line the rung below's. 1/2 for a side panel |
 | `heading-level` | integer | `3` | 2 to 6 | The level of the day headings in the page's outline |
 | `has-more` | boolean | no | — | More events are available. A “Show more” button after the last event dispatches `sf-list-timeline-load-more`. |
-| `loading` | boolean | no | — | The next page is on its way: the button shows it is busy and asks nothing more |
+| `loading` | boolean | no | — | The next page is on its way: the button shows it is busy and asks nothing more. While there are no events yet (first page), the list shows three placeholder rows and announces “Loading…” instead of an empty row (1.7). |
 | `empty-text` | string | — | — | Muted line shown when the list is empty. The localized default is “No events yet” in English. |
-| `items` | list | `[]` | — | Events in display order, newest or oldest first: `{id, title, time?, text?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`. `sf-time` renders an ISO 8601 `time` with offset or milliseconds. `actor` is a name or `{name, avatar?, hue?, system?}`. Show an sf-avatar and bold name at the start, or just the name for system actors. `status` defaults to neutral. `success`, `warning`, and `error` color the marker. `info` is announced in words. The marker uses `icon` (`.sf-featured-icon`), otherwise the kind icon (`chat_bubble` for `comment`, `phone_iphone` for `sms`), otherwise a dot. A `comment` displays text in a box below the details. `state` renders stages (`done`, `current`, `upcoming`) with `aria-current=step` for the current stage. `change` (`{label, before, after}`) or a `changes` array renders sf-change. `href` links the title. Nested `items` have the same fields, IDs unique across the list, and up to three levels. A subdued control labeled with `summary` or “N more events” expands the children in place one size smaller, useful for route stops, parcel movements, or a long log. `slot` names host content below the details, such as a courier card or buttons. Supply a property or server-rendered JSON island and append subsequent pages. Entries without an ID or title, or with a duplicate ID, are skipped. |
+| `items` | list | `[]` | — | Events in display order (newest first, like a history, or oldest first, like a log): `{id, title, time?, text?, note?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`. `time` is an ISO 8601 date-time with offset or milliseconds, rendered by sf-time. `actor` is a name or `{name, avatar?, hue?, system?}`: an sf-avatar row and the name in bold at the start of the sentence (just the name for a system actor). `status` (success, warning, error, info; neutral by default) tints the marker: error, warning, and success color it, and info is announced in words. `icon` is the marker icon (`.sf-featured-icon`), otherwise the kind icon (chat_bubble for comment, phone_iphone for sms), otherwise a dot. The `comment` kind puts `text` in a box below the details row. `note` (1.7) is host text for any event (such as the reason a field changed) in the same box below the details row. `state` (done, current, upcoming) renders events as stages, with `aria-current=step` on current. `change {label, before, after}` (or a `changes` list) renders sf-change. `href` makes the title a link. `items` are nested events (same fields; ids unique across the whole list; up to three levels): collapsed under a subdued expand row labeled with `summary`, otherwise “N more events”, and when pressed they render in place one size smaller, useful for route stops, parcel movements, or the middle of a long log. `slot` names an element slot: host content below the event's details row (a courier card, buttons). Supply a property or a server-rendered JSON island; the host appends subsequent pages to it. An event without an id or title, or with an id already seen, is skipped. |
 
 #### Common to all components
 
@@ -204,13 +204,13 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-list-timeline>`, contract `smart.list-timeline`, version `1.6.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-list-timeline>`, contract `smart.list-timeline`, version `1.7.0` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product verification is pending, and future releases may change the component. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a list. Provide a label or `aria-label`. `Tab` follows linked titles, each `sf-time` with a tooltip, “N more” rows, and the “Show more” button in order. `Enter` follows a link. `Enter` or `Space` activates a button. `Escape` hides the time tooltip. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-timeline` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-timeline` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-timeline` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-timeline` |
 
 ## See also
 

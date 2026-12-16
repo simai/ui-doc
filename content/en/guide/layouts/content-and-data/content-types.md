@@ -42,16 +42,16 @@ Use the [page editor](/en/sets/editor/editor/) to author these pages.
 | `content.quote` | | | `default` | `blockquote` |
 | `content.code` | `code` | `lang`, `title`, `numbers` | | `highlight` component |
 | `content.divider` | | | | [Divider](/en/components/content/content-divider/) component |
-| `content.table` | `rows` (cells contain text), `caption` | `header` (row, column, both, none), `align` | | `table-frame` utility |
+| `content.table` | `rows` (cells contain text), `caption` | `header` (row, column, both, none), `align` (start, center, end, per column), `widths` (relative weight of each column, for page output) | | `table-frame` utility |
 | `content.figure` | `src`, `alt`, `width`, `height`, `caption` | `ratio` (auto, 1/1, 4/3, 3/2, 16/9, 21/9, 3/4), `fit` (cover, contain) | | [Figure](/en/components/content/figure/) component |
-| `content.file` | `href`, `label`, `mime`, `size` (bytes), `value` (storage key) | | | [`sf-file-download`](/en/smart/actions/download-file/) row with a file type icon, name, and size |
+| `content.file` | `href`, `label`, `mime`, `size` (bytes), `value` (storage key) | | | [`sf-file-download`](/en/smart/actions/download-file/) row with a file type icon, name, and size; nothing without a URL and a name |
 | `content.alert` | `title` (text) | `status` (neutral, info, success, warning, error), `appearance` (default, outlined, flat) | `default` | `sf-alert` classes |
 | `content.details` | `summary` (text) | `open`, `layout` (surface, lines) | `default` | `details`, expandable without JavaScript |
 | `content.tabs` | `label` | | `tabs`: `content.tab` | `tabs` component |
 | `content.tab` | `label` | | `default` | Tab panel |
 | `content.steps` | | `current`, `layout` (timeline, list) | `steps`: `content.step` | [Procedure](/en/components/content/procedure/) component |
 | `content.step` | `title` (text) | | `default` | Procedure step |
-| `content.grid` | | `columns` (1–4), `gap` (0–4) | `default` | `grid` utilities with one column on phones |
+| `content.grid` | | `columns` (1–4), `gap` (0–4) | `default` | `grid` utilities with one column on phones; a block that renders nothing gets no cell |
 | `content.card` | `title` (text), `action_icon`, `action_label`, `action_href`. The header shows the title and a trailing icon button when all three action fields are present. | `variant` (default, plain) | `default` | [Card](/en/components/content/card/) component |
 | `content.media` | `src`, `alt`, `width`, `height` | `side` (left, right), `ratio` | `default` | `grid` utilities and the `figure` component |
 | `content.html` | `markup` | | | html@1 subset |
@@ -60,6 +60,14 @@ Use the [page editor](/en/sets/editor/editor/) to author these pages.
 | `content.outlet` | | | | Insertion point for a page in a layout |
 
 Text fields (`content`, `title`, `summary`, `caption`, and table cells) use [structured text](/en/guide/layouts/content-and-data/structured-text/). Every link and image URL follows the Document's URL rules. Invalid URLs produce `unsafe_url`.
+
+A block without data shows nothing. A file with no URL and no name is not
+rendered on the page, just like an empty paragraph: it takes no space, does not
+become a grid cell, and does not shift the spacing of its neighbors. The storage
+reference (`media:<id>`) is never shown in place of the name. In the editor, such
+a file remains a row with an icon and an empty name so that it is clear what to
+fill in. Grids (`content.grid` and `layout.grid`) give no cell to a block that
+renders nothing.
 
 ## Rules beyond the type schema
 
@@ -98,3 +106,12 @@ The page Document must use the `structured-content` profile. Any other profile p
 ## Settings in the editor
 
 Each type with settings has an editor manifest with one field per setting. Each field defines `key`, `choices`, `default`, and a visibility condition, and uses a published field type: choice, integer, text, or switch. The content editor builds the block's settings form from this manifest.
+
+For `content.table`, `align` and `widths` are set per column: in the manifest
+these fields have `each: "column"`, and the editor edits them directly in the
+table. A single value instead of a list (`"align": "center"`, `"widths": 40`)
+is read as that value for every column, and validation does not rewrite the
+document itself. The image and file URL fields are marked
+`property.format: "media"`: the editor can offer an upload there, and a
+regular URL remains valid. See
+[Editor manifest](/en/sets/editor/blocks/#editor-manifest) for details.

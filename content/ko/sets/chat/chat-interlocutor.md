@@ -5,7 +5,7 @@ description: "현재 채팅 상대의 이름을 표시하고 다른 상대를 �
 
 # 대화 상대 선택
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 대화 상대 선택기는 현재 대화 중인 상대를 표시하고 다른 상대를 선택할 수 있게 합니다. 애플리케이션이 목록을 제공하고 선택기는 선택 결과를 알립니다. 각 대화는 한 상대에게 속하므로 다른 상대를 선택하면 애플리케이션에 새 대화를 시작하도록 요청합니다. 대화 상대가 여러 명인 경우 메시지 피드 위에 배치하세요.
 
@@ -78,7 +78,7 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-87018fb0417e`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

@@ -72,6 +72,7 @@ description: "カート、配送、支払い、確認を段階的に進めます
 | 進行状況と完了済みステップへの移動 | [ステップ](/ja/smart/navigation/steps/) | `navigation="visited"` と `current`。スマートフォンでは `layout="count"`。 |
 | 配送・支払い方法 | [選択カード](/ja/smart/forms/input-choice/) | `layout="list"` で各行の末尾に料金と所要日数を表示。指定は `items[].price`、`term`、`caption`、`badge`。 |
 | 利用可能な日 | [日付](/ja/smart/forms/datepicker/) | `min-date`, `max-date` |
+| カレンダー上の祝日や倉庫の休業日 | [日付](/ja/smart/forms/datepicker/) | `holidays` — `{date, kind, name?}`：その日に点を付け、名前をグリッドの下に一行で表示 |
 | 国旗と国番号 | [電話](/ja/smart/forms/country-code/) | `iso2="jp"`, `preferred` |
 | 一列の入力欄 | ページのグリッド | 最大幅 `max-w-g8` |
 | 左の「戻る」と右の「次へ」 | [ボタン](/ja/smart/actions/buttons/) | 「戻る」は `appearance="ghost"` と `scheme="on-surface"`、「次へ」は主ボタン。 |

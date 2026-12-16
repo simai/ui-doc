@@ -5,7 +5,7 @@ description: "メールエディターで利用者のメールを一覧表示し
 
 # メール一覧
 
-:badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-letters]{value=1.1.3 variant=outline scheme=on-surface size=1/2}
 
 メール一覧には利用者のメールが表示されます。件名で検索したり、並び順を変えたり、行からメールを開いたりできます。行の ⋯ メニューではコピー、名前の変更、削除ができます。一覧は選択内容を通知し、アプリケーションがメールの提供、保存、更新を行います。メールエディターのトップページに配置してください。
 

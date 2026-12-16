@@ -124,7 +124,7 @@ A placeholder appears only while the element is undefined (`:not(:defined)`) and
 
 ### Component shapes
 
-This list comes from the `ui-22467e65a6a9` release and package manifests and is updated with them. The `presentation.skeleton.shape` field declares the shape. A component with its own skeleton for loading data declares `while_loading: template`.
+This list comes from the `ui-87018fb0417e` release and package manifests and is updated with them. The `presentation.skeleton.shape` field declares the shape. A component with its own skeleton for loading data declares `while_loading: template`.
 
 | Shape | Components |
 |:---|:---|

@@ -6,7 +6,7 @@ profile: reference
 
 # 문서
 
-:badge[sf-doc]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-doc]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 기술 문서의 예제 영역, 그 아래 소스 코드, 도입 문단 및 투명도를 나타내는 배경에 스타일을 적용합니다. 문서 페이지와 컴포넌트 전시 페이지에 사용하세요. 애플리케이션에서 문서를 카드로 표시할 때는 일반 표면 및 동작 컴포넌트를 사용합니다.
 

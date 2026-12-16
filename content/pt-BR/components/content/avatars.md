@@ -6,7 +6,7 @@ profile: reference
 
 # Avatares
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.12.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.12.2 variant=outline scheme=on-surface size=1/2}
 
 Um avatar ajuda os usuários a reconhecer uma pessoa, organização ou objeto do sistema por meio de sua foto, inicial ou ícone. Ele representa uma identidade. Enrole-a em um link ou botão para torná-la interativa.
 
@@ -115,7 +115,7 @@ Use o `sf-avatar-group` para uma pilha de participantes. Os avatares sobrepõem-
 
 `sf-avatar-card--square`, `sf-avatar-card--portrait` • [Referência](#classes)
 
-Use o `sf-avatar-card` para mostrar uma foto grande com um nome (`sf-avatar-card-title`) e uma linha de texto (`sf-avatar-card-row`) abaixo dela. Use o `sf-avatar-card--square` para uma imagem 1:1 e o `sf-avatar-card--portrait` para 9: 16. Utilitários configuram a superfície e o espaçamento interno da placa.
+Use o `sf-avatar-card` para mostrar uma foto grande com um nome (`sf-avatar-card-title`) e uma linha de texto (`sf-avatar-card-row`) abaixo dela. Use o `sf-avatar-card--square` para uma imagem 1:1 e o `sf-avatar-card--portrait` para 3:4. Utilitários configuram a superfície e o espaçamento interno da placa.
 
 :::example {id="components/avatars/cards" label="Cartão"}
 :::

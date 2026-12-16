@@ -5,7 +5,7 @@ description: "以树形展示文件夹或栏目的层级关系，支持展开分
 
 # 树形导航
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[2.5.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=2.7.0 variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 树形导航显示文件夹和文件、站点栏目或目录分类等嵌套列表。用户可以展开或折叠分支，并用鼠标或键盘选择项目。每一项都是一个[树节点](#树节点) `<sf-tree-item>`。短的扁平列表直接使用普通列表；显示到当前页面的路径时使用[面包屑导航](/zh-hans/smart/navigation/breadcrumbs/)。
 
@@ -113,6 +113,15 @@ description: "以树形展示文件夹或栏目的层级关系，支持展开分
 :::example {id="smart-components/tree/sizes" label="三种尺寸"}
 :::
 
+### 密度
+
+`data-sf-density` · [密度](/zh-hans/guide/size-and-type/density/)
+
+在紧凑密度下（在屏幕或面板的根元素上设置 `data-sf-density="compact"`），树的行与按钮和字段一起降低一级。没有单独的密度属性；显式的 `size` 优先于密度。在手机上两个示例相同：那里密度不生效。
+
+:::example {id="smart-components/tree/density" label="常规与紧凑" preview=inline}
+:::
+
 ### 静态树
 
 `static` · [参考](#属性)
@@ -123,6 +132,16 @@ description: "以树形展示文件夹或栏目的层级关系，支持展开分
 :::
 
 ## 行为
+
+### 来自数据源的数据
+
+`data-sf-source` • `data-sf-fields`
+
+带 `data-sf-source` 属性时，树会自行读取服务器上的数据源，并通过新的读取展开分支。第一批数据加载期间，显示一行“正在加载……”并带 `aria-busy`。读取失败时显示“无法加载树”及“重试”（事件 `sf-tree-retry`，带 `{id: null}`）、“无访问权限”或服务器返回的文字；响应中没有记录时显示空树，而不是错误。没有数据源时，可通过 `loading` 设置和 `loadFailed()` 方法实现相同效果。详见[页面数据](/zh-hans/guide/smart-components/data/#页面数据-data-sf-source)。
+
+```html
+<sf-tree aria-label="分区" data-sf-source="sections" data-sf-endpoint="/data"></sf-tree>
+```
 
 ### 通过数据提供项目
 
@@ -220,6 +239,7 @@ tree.items = await fetchFolders();
 | `size` | 字符串 | `1` | `1/2`, `1`, `2` | 行尺寸档位同时决定箭头列和类型图标的大小、行高与名称字号。每级缩进为箭头列宽度加行内间距。 |
 | `static` | 是/否 | 否 | — | 用嵌套列表在文档正文中显示结构，不使用 role tree。所有层级可见，无箭头、Tab 停靠点和悬停效果。每行与正文等高，名称使用等宽字体，说明位于名称之后。对应的 CSS 类为 .sf-tree--static。 |
 | `reorder` | 是/否 | 否 | — | 允许将记录移到树内另一位置：某行之前或之后、文件夹或页面内部。树通过 move {ids, parent, before} 事件发出请求，由应用完成移动。 |
+| `loading` | 是/否 | 否 | — | 首次读取进行中：代替空树显示一行“正在加载……”（sf-empty-state processing inline，词条 `loading`）并带 `aria-busy`。`items` 和 `load-failed` 会结束该状态；sf.data 数据源（`data-sf-source`）会自行设置它。 |
 | `accept-records` | 是/否 | 否 | — | 接受从列表拖入的记录（application/x-sf-records+json）。 |
 | `accept-files` | 是/否 | 否 | — | 接受从计算机拖入的文件。 |
 | `selected` | 字符串 | 空 | — | 当前记录的 id；在 `selection`为many 时，它是最后一次点击的记录。 |
@@ -246,6 +266,7 @@ tree.items = await fetchFolders();
 | `focusEntry(args: object)` | 对象 | 将焦点移到记录。如果记录不在渲染范围内，会先绘制它。 |
 | `expandAll()` | 对象 | 展开所有未禁用的分支，每个新展开的分支触发一次 toggle。 |
 | `collapseAll()` | 对象 | 收起所有已展开的分支。 |
+| `loadFailed(args: object)` | 对象 | 首次读取失败且没有可显示的内容：代替空树显示错误，与 sf-list 相同（sf-empty-state）。`error`：数据源不可用，“重试”发送 `retry {id: null}`；`no-access`：无访问权限；`refused`：宿主的文字（`text`），没有可点击的按钮。后续的 `items` 会清除错误。sf.data 数据源（`data-sf-source`）会自行调用它。 |
 | `onToggle(handler: function, options?: object\|boolean)` | 对象 | 为任意树项目的 sf-tree-toggle 事件添加处理器，调用参数为 (item, detail, event)。 |
 
 #### 事件
@@ -257,7 +278,7 @@ tree.items = await fetchFolders();
 | `sf-tree-open` | `{ id: any, value: string }` | 点击记录名称，或在没有链接的叶节点上按 Enter。 |
 | `sf-tree-select` | `{ ids: array, id: any, selected: boolean }` | 选择发生变化。ids 表示全部选中项，id 是刚点击的记录，selected 表示它现在是否被选中。 |
 | `sf-tree-toggle` | `{ id: any, open: boolean, value: string }` | 分支已展开或收起。 |
-| `sf-tree-retry` | `{ id: any, value: string }` | 在延迟加载分支的错误行点击“重试”时，分支重新显示“正在加载…”，应用应重新加载子项并设置新的 items。 |
+| `sf-tree-retry` | `{ id: any, value: string }` | “重试”（词表 §5，`retry`）：在延迟加载分支的错误行中为 `{id, value}`，分支重新显示“正在加载……”，宿主重新加载其子项并传入新的 `items`；在整棵树的错误中（`load-failed error`）为 `{id: null, value: null}`，树显示加载行，宿主重新读取整棵树（sf.data 数据源会自行完成这两者）。取消该事件会保留错误行或错误。 |
 | `sf-tree-move` | `{ ids: array, parent: any, before: any, source: string }` | 当列表记录被拖放到树中某项或树内的记录被拖到新位置时，请求将其移入 parent（null 表示顶层），放在 before 指定的记录之前（null 表示末尾）。移动由应用执行。 |
 | `sf-tree-attach` | `{ files: array, parent: any }` | 有文件被拖放到记录上。此事件请求将文件附加在这里，实际上传由应用执行。 |
 | `sf-tree-window` | `{ first: number, last: number }` | 可见记录超过 300 条时，报告当前已渲染的记录。 |
@@ -266,13 +287,13 @@ tree.items = await fetchFolders();
 
 | | |
 | :--- | :--- |
-| 标签 | `<sf-tree>`，契约 `smart.tree`，版本 `2.5.0` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-tree>`，契约 `smart.tree`，版本 `2.7.0` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 脚本加载期间显示“菜单”占位元素（服务器输出 `data-sf-skeleton="menu"`）。详见[脚本加载前的占位](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作树，请提供标签或 `aria-label`。支持 `Tab`、`↑`、`↓`、`←`、`→`、`Home`、`End`、`Enter`、`空格` 和按首字母查找。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree` |
 
 ### `<sf-tree-item>`
 
@@ -338,13 +359,13 @@ tree.items = await fetchFolders();
 
 | | |
 | :--- | :--- |
-| 标签 | `<sf-tree-item>`，契约 `smart.tree-item`，版本 `1.3.5` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-tree-item>`，契约 `smart.tree-item`，版本 `1.4.0` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 加载脚本期间，组件位置先显示行状占位元素（服务端输出 `data-sf-skeleton="line"`）。参见[脚本加载前的占位布局](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作树项目，请提供标签或 `aria-label`。支持 `↑`、`↓`、`←`、`→`、`Home`、`End`、`Enter`、`空格`。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree-item` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree-item` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree-item` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree-item` |
 
 ## 另请参阅
 

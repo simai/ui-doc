@@ -6,7 +6,7 @@ profile: reference
 
 # Selos
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.15.1 variant=outline scheme=on-surface size=1/2}
 
 O selo exibe um status curto, uma categoria ou uma contagem ao lado de um item. Ele complementa o conteúdo principal. Para ações ou seleção, use um botão, filtro ou [alerta](/pt-br/components/feedback/alerts/). Para indicar um status sem texto, use [ponto de estado](/pt-br/components/feedback/dot/).
 
@@ -52,9 +52,9 @@ Escolha uma função do tema (`sf-badge--neutral`, `sf-badge--primary`, `sf-badg
 
 ### Cores da paleta
 
-`--sf-badge-background-color`, `--sf-badge-color` • [referência variável](#variáveis)
+`sf-badge--<matiz>` • [referência](#classes)
 
-Para categorias de catálogo ou rótulos de projeto cuja cor vem dos dados, escolha um matiz da paleta estática, como `teal`, `pink` ou `violet`. Defina duas variáveis públicas: no fundo, use o tom 50 com passo de preenchimento 24 (`--sf-teal-50--alfa-24`). Para o texto, use `--sf-on-surface`. O selo permanece legível nos dois temas. Evite códigos próprios como `#00838f`. Use classes de status quando a cor indicar sucesso ou erro. A aba HTML mostra a marcação.
+Para categorias de catálogo ou rótulos de projeto cuja cor vem dos dados, use apenas a [paleta estática](/pt-br/guide/colour/palettes/#paleta-estática), com a classe do matiz: `sf-badge--teal`, `sf-badge--pink`, `sf-badge--violet`, para qualquer um dos dezesseis nomes de `red` a `gray`. A classe define o fundo, o tom 50 com passo de preenchimento 24 (`--sf-teal-50--alfa-24`), e o texto `--sf-on-surface`, então o selo permanece legível nos temas claro e escuro. Evite códigos próprios como `#00838f`. Use classes de status quando a cor indicar sucesso ou erro: com uma classe de status, o matiz não tem efeito. A aba HTML mostra a marcação.
 
 :::example {id="components/badges/palette" label="Selos com cores da paleta"}
 :::

@@ -5,7 +5,7 @@ description: "可滚动的记录列，最新记录位于底部，适合阅读对
 
 # 信息流
 
-:badge[sf-list-feed]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-feed]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 信息流是一个可滚动的记录列，最新记录在底部，适合对话、任务评论、操作历史、日志或任务进度。组件会保持阅读位置，从上方插入历史记录不会移动正在阅读的内容。只有读者已经位于底部或新记录由读者本人创建时，才会随新记录滚动到底部。
 
@@ -54,6 +54,16 @@ feed.setItems({items: await api.comments(taskId), options: {hasMore: true}});
 :::
 
 ## 行为
+
+### 来自数据源的数据
+
+`data-sf-source` • `data-sf-fields`
+
+带 `data-sf-source` 属性时，信息流会自行读取服务器上的数据源。第一页加载期间，代替空状态显示带加载指示器的一行“正在加载记录”。读取失败时显示“无法加载记录”及“重试”（事件 `sf-list-feed-retry`）、“无访问权限”或服务器返回的文字；响应中没有记录时显示普通的空状态。没有数据源时，可通过 `loading` 设置和 `loadFailed()` 方法实现相同效果。详见[页面数据](/zh-hans/guide/smart-components/data/#页面数据-data-sf-source)。
+
+```html
+<sf-list-feed label="订单历史" data-sf-source="order-events" data-sf-endpoint="/data"></sf-list-feed>
+```
 
 ### 更早的记录
 
@@ -118,6 +128,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 | :--- | :--- | :--- | :--- | :--- |
 | `changes` | 字符串 | `content` | `content`, `revision` | 如何比较具有相同 `id` 的两条记录。 |
 | `has-more` | 是/否 | 否 | — | 有一个早期故事：可以看到“更早”按钮，而达到其顶端则需要请求。 |
+| `loading` | 是/否 | 否 | — | 第一页加载中：代替空状态显示 sf-empty-state processing inline、加载指示器和“正在加载记录”（`loading-text`），绝不会显示“暂无记录”。`set-items` 和 `load-failed` 会结束该状态。 |
 | `label` | 字符串 | — | — | 可用区域名称；为空时为页面语言的“信息流”。 |
 | `live` | 字符串 | `polite` | `polite`, `off` | polite：他人已完成的记录播报一次。off：由应用通过 `announce()` 播报，也可以不播报。 |
 | `items` | 对象数组 | `[]` | — | 按显示顺序排列，先显示较早的记录；每条记录都有普通数据，包含 `id`。 |
@@ -145,6 +156,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 | `redraw(args?: object\|string)` | 对象 | 重新绘制一条记录或所有记录，当渲染函数的自身数据发生更改时。 |
 | `requestEarlier()` | 对象 | 请求早期历史，如同按钮与巅峰成就；在请求未完成前——无任何内容。 |
 | `earlierFailed()` | 对象 | 应用无法加载早期历史：可以再次点击按钮。 |
+| `loadFailed(args: object)` | 对象 | 首次读取失败且没有可显示的内容：代替空状态显示错误，与 sf-search 相同（sf-empty-state）。`error`：数据源不可用，“重试”发送 `retry`；`no-access`：无访问权限；`refused`：宿主的文字（`text`），没有可点击的按钮。下一次 `set-items` 会清除错误。sf.data 数据源（`data-sf-source`）会自行调用它。 |
 | `scrollToLatest(args?: object)` | 对象 | 滚动到最新记录；当 `focus` 获得焦点时，焦点转移到它上面。 |
 | `announce(args: object\|string)` | 对象 | 一次通过信息流的礼貌性区域（截断至240个字符）。 |
 | `isAtLatest()` | 是/否 | 信息流的末尾是否可见。 |
@@ -156,6 +168,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 | 事件 | `detail` | 触发时机 |
 | :--- | :--- | :--- |
 | `sf-list-feed-load-more` | `{ direction?: any, before: any }` | 请求了更早的历史：`{direction: before, before}`。 取消事件——即同 `earlierFailed()`。 |
+| `sf-list-feed-retry` | 空对象 | 错误中的“重试”（`load-failed error`；词表 §5，`retry`）：组件显示加载标志，宿主重复同一请求（sf.data 数据源会自行完成）。取消该事件会保留错误。 |
 | `sf-list-feed-begun` | `{ id: any }` | 出现了增长的记录。 |
 | `sf-list-feed-chunk` | `{ id: any, revision?: string }` | 增长记录已更新并重新渲染。 |
 | `sf-list-feed-completed` | `{ id: any }` | 消息已停止完整增长。 |
@@ -166,13 +179,13 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-list-feed>`，契约 `smart.list-feed`，版本 `1.5.5` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-list-feed>`，契约 `smart.list-feed`，版本 `1.6.0` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 实验性。需要通过端口连接宿主应用，后续发行版可能会发生变化。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为页面区域。名称由组件设置。可用按键为 `Tab`、`Enter`、`空格`、`↑`、`↓`、`Home`、`End`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-feed` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-feed` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-feed` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-feed` |
 
 ## 另请参阅
 

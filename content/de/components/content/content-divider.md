@@ -6,7 +6,7 @@ profile: reference
 
 # Trennelement
 
-:badge[sf-divider]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-divider]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Ein Trennelement grenzt benachbarte Inhalte oder Aktionen mit einer Linie voneinander ab. Für eine einfache Abschnittsgrenze genügt `<hr>`. Verwenden Sie die Komponente, wenn die Linie eine Beschriftung wie „oder“ oder einen Abschnittsnamen, eine Schaltfläche oder eine vertikale Ausrichtung erhalten soll.
 

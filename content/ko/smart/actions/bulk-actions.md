@@ -5,7 +5,7 @@ description: "목록에서 항목을 선택하면 선택 수, 일괄 작업, 필
 
 # 일괄 액션
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{value=1.4.1 variant=outline scheme=on-surface size=1/2}
 
 항목을 선택하면 ‘N개 선택됨’, 최대 세 개의 작업 버튼, 나머지 작업을 담은 ⋯ 메뉴, 선택 해제 버튼이 나타납니다. 표, 카드, 갤러리, 트리, 일반 목록에 같은 막대를 사용합니다. 선택 관리와 작업 실행은 목록이 담당하고 막대는 선택 상태, 위험 작업 확인과 결과를 표시합니다.
 
@@ -185,12 +185,12 @@ bar.addEventListener('sf-bulk-actions-action', async (event) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-bulk-actions>`, 계약 `smart.bulk-actions` 버전 `1.4.1` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 페이지 영역으로 읽히며 레이블 또는 `aria-label`이 필요합니다. Tab은 전체 선택 제안, 각 작업, ⋯, 닫기 버튼을 순서대로 탐색하고 Enter 또는 스페이스바는 버튼을 누릅니다. 목록이나 막대 안의 Escape는 메뉴, 창 또는 입력 필드가 포커스를 사용 중이 아닐 때 선택을 해제합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/bulk-actions` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## 함께 보기
 

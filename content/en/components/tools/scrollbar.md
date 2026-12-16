@@ -6,7 +6,7 @@ profile: reference
 
 # Scrollbar
 
-:badge[sf-scrollbar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-scrollbar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Every scrollable region in SIMAI Framework automatically gets the same scrollbar. The scrollbar is 14 px wide: 4 px between the content and the thumb, a 6 px thumb, and 4 px to the region’s edge. The track is transparent, and the thumb has rounded ends. It uses the surface’s border color (`--sf-outline`) and takes the surface’s secondary text color while held. The region reserves space for the scrollbar so text stays in place when it appears or hides.
 

@@ -5,7 +5,7 @@ description: "اطلب تأكيد الإجراء في موضعه، ووضّح ع
 
 # التأكيد
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 اطلب تأكيدًا حيث يعمل المستخدم، على سبيل المثال قبل حذف ملف في صفه أو إزالة مشارك أو استعادة مظهر القسم. اعرض ما سيحدث، وقدم إجابتين، وأشر إلى التقدم والنتيجة. الصفحة تنفذ الإجراء. نقرة زر فقط تبلغ عن الاستجابة.
 
@@ -230,13 +230,13 @@ confirm.addEventListener('sf-confirm-answer', (event) => {
 
 | | |
 |:---|:---|
-| الوسم | `<sf-confirm>`، عقد `smart.confirm` الإصدار `1.6.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-confirm>`، عقد `smart.confirm` الإصدار `1.6.2` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. قد يتغيّر في الإصدارات اللاحقة ويتطلّب تطبيقًا متّصلًا عبر منفذ. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمجموعة. العنصر يوفر اسمها الخاص. عناصر التحكم في لوحة المفاتيح: `Tab` و `Enter` و `Space` و `Esc`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm` |
 
 ## انظر أيضًا
 

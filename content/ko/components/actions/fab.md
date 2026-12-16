@@ -6,7 +6,7 @@ profile: reference
 
 # 플로팅 버튼
 
-:badge[sf-fab]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-fab]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 플로팅 작업 버튼(FAB)은 콘텐츠 작성이나 메시지 보내기처럼 화면에서 자주 실행하는 주요 동작 하나에 사용하는 원형 아이콘 버튼입니다. 레이블 없는 일반 동작에는 [아이콘 버튼](/ko/components/actions/icon-buttons/)을 사용하세요.
 

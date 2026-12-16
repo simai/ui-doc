@@ -5,7 +5,7 @@ description: "Chiude una finestra, un pannello o un messaggio con un pulsante a 
 
 # Pulsante di chiusura
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.8 variant=outline scheme=on-surface size=1/2}
 
 Usa lo stesso pulsante «Chiudi» per finestre, pannelli laterali, notifiche, banner, tag, campi da svuotare e visualizzatori di foto. `<sf-button-close>` è un vero pulsante: riceve il focus da tastiera e si attiva con `Enter` o con la barra spaziatrice. Il nome predefinito è «Chiudi» nella lingua della pagina. La pagina ascolta il suo evento `click`. Il tratto della croce resta di 2 px a tutte le dimensioni, così il simbolo rimane leggibile anche nei pulsanti piccoli.
 
@@ -102,13 +102,13 @@ Il componente non emette eventi specifici. Per gli eventi dell’elemento di bas
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-button-close>`, contratto `smart.button-close`, versione `1.4.7` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-button-close>`, contratto `smart.button-close`, versione `1.4.8` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo riconosce un pulsante. Assegna un’etichetta o `aria-label`. Comandi da tastiera: `Tab`, `Enter`, `Spazio`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-close` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-close` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-close` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-close` |
 
 ## Vedi anche
 

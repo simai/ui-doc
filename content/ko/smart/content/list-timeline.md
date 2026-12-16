@@ -5,7 +5,7 @@ description: "최근 작업, 감사 로그, 레코드 이력 등 짧은 이벤�
 
 # 타임라인
 
-:badge[sf-list-timeline]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-timeline]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 서버의 최근 작업, 감사 로그, 레코드 이력, 알림, 작업 기록처럼 위에서부터 읽는 짧은 이력에 사용합니다. 세로선의 각 이벤트에는 상태 표시, 제목, 시각, 작성자와 한 줄 설명이 있으며 같은 날짜의 이벤트는 날짜 제목 아래 묶습니다. 끝에는 ‘더 보기’ 버튼이 있습니다.
 
@@ -172,9 +172,9 @@ timeline.addEventListener('sf-list-timeline-load-more', async (event) => {
 | `size` | 문자열 | `1` | `1/2`, `1`, `2` | 크기 단계입니다. 주 문구는 해당 단계의 글꼴과 줄 높이, 상세 정보와 댓글 레이블은 한 단계 작은 크기, 표시(`.sf-featured-icon`)와 아바타도 한 단계 작은 크기를 사용합니다. `1/2`는 사이드 패널용입니다. |
 | `heading-level` | 정수 | `3` | 2~6 | 페이지 구조에서 날짜 제목의 제목 수준입니다. |
 | `has-more` | 예/아니요 | 아니요 | — | 이벤트가 더 있으면 마지막에 ‘더 보기’ 버튼을 표시하고 누르면 `sf-list-timeline-load-more`을 보냅니다. |
-| `loading` | 예/아니요 | 아니요 | — | 다음 페이지 로딩 중에는 버튼이 로딩 상태를 표시하고 중복 요청을 보내지 않습니다. |
+| `loading` | 예/아니요 | 아니요 | — | 다음 페이지 진행 중: 버튼이 작업 중 상태를 표시하고 더 이상 요청하지 않습니다. 아직 이벤트가 없으면(첫 페이지) 목록에 자리 표시자 행 세 개를 두고 빈 행 대신 ‘불러오는 중…’을 알립니다(1.7). |
 | `empty-text` | 문자열 | — | — | 이벤트가 없을 때 표시할 보조 문구입니다. 속성이 없으면 러시아어 페이지에서는 러시아어 기본 문구, 다른 페이지에서는 ‘No events yet’를 표시합니다. |
-| `items` | 목록 | `[]` | — | 이벤트를 표시 순서대로 전달합니다(이력은 최신순, 로그는 오래된 순 등). 각 항목은 `{id, title, time?, text?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`입니다. `time`는 오프셋이 있는 ISO 8601 또는 밀리초이며 sf-time가 표시합니다. `actor`는 이름 또는 `{name, avatar?, hue?, system?}`이며 문장 시작에 sf-avatar 행과 굵은 이름을 표시합니다(시스템 작성자는 이름만). `status`은 `success`, `warning`, `error`, `info` 중 하나이며 기본은 중립입니다. `error`, `warning`, `success`는 표시 색을 바꾸고 `info`는 말로 전달합니다. `icon`은 표시 위의 아이콘(`.sf-featured-icon`)이며 없으면 유형 아이콘(`comment`은 `chat_bubble`, `sms`은 `phone_iphone`), 없으면 점을 표시합니다. `kind` `comment`은 상세 정보 아래의 프레임에 텍스트를 넣습니다. `state`(`done`, `current`, `upcoming`)는 이벤트를 단계로 표시하며 `current`는 `aria-current=step`입니다. `change` `{label, before, after}`(또는 목록 `changes`)은 sf-change를 표시합니다. `href`는 제목을 링크로 만듭니다. `items`는 같은 필드를 사용하는 최대 3단계 중첩 이벤트입니다. 전체 목록에서 ID가 고유해야 합니다. `summary` 또는 ‘이벤트 N개 더 보기’라고 적힌 보조 행에 접혀 있고 누르면 해당 자리에서 한 단계 작게 펼칩니다. 경로의 정거장, 소포 이동, 긴 로그 중간 구간에 적합합니다. `slot`은 이벤트 상세 아래에 호스트의 콘텐츠(배송 기사 카드, 작업 버튼 등)를 놓는 요소 슬롯 이름입니다. 서버가 출력한 JSON 블록 또는 프로퍼티로 전달하고 호스트가 다음 페이지를 덧붙입니다. ID나 제목이 없거나 ID가 중복된 항목은 건너뜁니다. |
+| `items` | 목록 | `[]` | — | 이벤트를 표시 순서대로 전달합니다(이력은 최신순, 로그는 오래된 순 등). 각 항목은 `{id, title, time?, text?, note?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`입니다. `time`는 오프셋이 있는 ISO 8601 날짜·시간 또는 밀리초이며 sf-time가 표시합니다. `actor`는 이름 또는 `{name, avatar?, hue?, system?}`이며 문장 시작에 sf-avatar 행과 굵은 이름을 표시합니다(시스템 작성자는 이름만). `status`(success, warning, error, info, 기본은 중립)는 표시의 색조를 정합니다. error, warning, success는 색을 바꾸고 info는 말로 전달합니다. `icon`은 표시 위의 아이콘(`.sf-featured-icon`)이며 없으면 유형 아이콘(comment는 chat_bubble, sms는 phone_iphone), 없으면 점을 표시합니다. `comment` 유형은 `text`를 상세 정보 행 아래의 프레임에 넣습니다. `note`(1.7)는 어떤 이벤트에든 붙이는 호스트의 설명(필드 변경 이유 등)이며 같은 프레임에 표시합니다. `state`(done, current, upcoming)는 이벤트를 단계로 표시하며 current에는 `aria-current=step`이 붙습니다. `change {label, before, after}`(또는 목록 `changes`)는 sf-change를 표시합니다. `href`는 제목을 링크로 만듭니다. `items`는 같은 필드를 사용하는 최대 3단계 중첩 이벤트입니다. 전체 목록에서 id가 고유해야 합니다. `summary` 또는 ‘이벤트 N개 더 보기’라고 적힌 차분한 펼치기 행 아래에 접혀 있고 누르면 해당 자리에서 한 단계 작게 펼칩니다. 경로의 정거장, 소포 이동, 긴 로그 중간 구간에 적합합니다. `slot`은 이벤트 상세 아래에 호스트의 콘텐츠(배송 기사 카드, 버튼 등)를 놓는 요소 슬롯 이름입니다. 서버가 출력한 JSON 아일랜드 또는 프로퍼티로 전달하고 호스트가 다음 페이지를 덧붙입니다. id나 제목이 없거나 id가 중복된 이벤트는 건너뜁니다. |
 
 #### 모든 컴포넌트의 공통 항목
 
@@ -204,13 +204,13 @@ timeline.addEventListener('sf-list-timeline-load-more', async (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-list-timeline>`, 계약 `smart.list-timeline` 버전 `1.6.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-list-timeline>`, 계약 `smart.list-timeline` 버전 `1.7.0` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 목록으로 읽힙니다. 레이블 또는 `aria-label` 사용을 권장합니다. `Tab`으로 제목 링크, 도움말이 있는 각 `sf-time`, ‘N개 더 보기’ 행과 ‘더 보기’ 버튼을 순서대로 탐색합니다. `Enter`로 링크를 열고 `Enter` 또는 `스페이스`으로 버튼을 누르며 `Escape`로 시간 도움말을 닫습니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-timeline` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-timeline` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-timeline` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-timeline` |
 
 ## 함께 보기
 

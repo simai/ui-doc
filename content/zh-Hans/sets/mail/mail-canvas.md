@@ -5,7 +5,7 @@ description: "在禁用脚本的内嵌框架中预览邮件、切换宽度、查
 
 # 邮件画布
 
-:badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-canvas]{value=1.1.10 variant=outline scheme=on-surface size=1/2}
 
 邮件画布展示收件人看到的邮件效果。邮件预览在禁止执行脚本的框架内显示，上方提供宽度选择，以及预览过期或邮件体积过大时的提示。预览上还会显示区块边框、操作栏和支持键盘操作的树。应用提供已渲染的 HTML 和关联数据，画布将用户操作报告给应用。请将画布放在邮件编辑器的中间。
 

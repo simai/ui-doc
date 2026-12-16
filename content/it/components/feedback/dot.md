@@ -6,7 +6,7 @@ profile: reference
 
 # Indicatore di stato
 
-:badge[sf-dot]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dot]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 L’indicatore di stato usa un punto colorato per segnalare la disponibilità di una persona o di un servizio, un’operazione in corso o il suo esito. È adatto alle righe di un elenco e agli spazi in cui un [badge](/it/components/feedback/badges/) con testo occuperebbe troppo spazio.
 

@@ -5,7 +5,7 @@ description: "1 枚の画像を選んでサムネイル、名前、サイズを�
 
 # 画像入力
 
-:badge[sf-input-image]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-image]{value=1.10.8 variant=outline scheme=on-surface size=1/2}
 
 ロゴ、カバー、商品やスタッフの写真をフォームで 1 枚選ぶときに使います。サムネイル、ファイル名、サイズ、差し替え・削除ボタンを表示し、ドロップや貼り付けも受け付けます。トリミング範囲、焦点、代替テキストをその場で編集できます。複数ファイルは[ファイルアップロード](/ja/smart/forms/file-upload/)を使います。
 
@@ -242,12 +242,12 @@ logo.addEventListener('sf-input-image-attach', async (event) => {
 | | |
 |:---|:---|
 | タグ | `<sf-input-image>`、契約 `smart.input-image`、バージョン `1.10.8` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。Studio で使用しています。他の製品での検証はこれからで、今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると初期領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ラベルまたは aria-label を付けたグループです。Tab、Enter、スペースで操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-image` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-image` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-image` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-image` |
 
 ## 関連項目
 

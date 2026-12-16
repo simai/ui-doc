@@ -5,7 +5,7 @@ description: "提供选择或拖放文件并显示其列表、传输进度和传
 
 # 正在上传文件
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.6.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.6.5 variant=outline scheme=on-surface size=1/2}
 
 加载文件可选择系统窗口中的文件或拖放文件，并显示所选文件的列表，包含进度和传输状态。应用程序本身负责发送和验证文件。
 
@@ -304,12 +304,12 @@ await put(item.id, item.file); // 写入 IndexedDB
 | | |
 |:---|:---|
 | 标签 | `<sf-file-upload>`，契约 `smart.file-upload` 版本 `1.6.5` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，组件位置会显示块状占位元素（服务端输出 `data-sf-skeleton="block"`）。详见[代码加载前的占位框](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作按钮。建议提供标签或 `aria-label`，支持 `Tab`、`Enter` 和空格键。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-upload` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-upload` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-upload` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-upload` |
 
 ## 另请参阅
 

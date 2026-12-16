@@ -5,7 +5,7 @@ description: "채팅 메시지 하나를 표시합니다. 서식과 출처, 평�
 
 # 채팅 메시지
 
-:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-message]{value=1.8.2 variant=outline scheme=on-surface size=1/2}
 
 서식, 출처, 검증 표시, 평가가 있는 어시스턴트의 답변이나 첨부 파일이 있는 사용자의 질문을 표시합니다. `person` 템플릿은 사람 간 대화의 메시지를 표시합니다. 컴포넌트는 사용자의 작업을 애플리케이션에 알리고, 애플리케이션이 처리 방식과 전송을 담당합니다. 직접 구성하는 채팅 피드에 사용하세요.
 
@@ -114,7 +114,7 @@ log.renderMessage = (message, {view}) => {
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-87018fb0417e`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

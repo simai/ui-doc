@@ -5,7 +5,7 @@ description: "ابحث عن الأشخاص أو العناصر بالاسم في
 
 # حقل البحث والاختيار
 
-:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-lookup]{value=1.19.2 variant=outline scheme=on-surface size=1/2}
 
 يتيح البحث للمستخدمين كتابة اسم وتصفح النتائج باستخدام الصورة الرمزية والاسم والتسمية التوضيحية وتحديد قيمة واحدة أو أكثر. تظهر كل قيمة محددة كرقاقة قابلة للإزالة. يعالج الموقع البحث، وبالتالي يمكن أن تكون القائمة الأساسية أي طول.
 
@@ -269,12 +269,12 @@ members.addEventListener('change', (event) => {
 |  |  |
 |:--- |:--- |
 | الوسم | `<sf-input-lookup>`، عقد `smart.input-lookup` الإصدار `1.19.2` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بمساحة المكون أثناء تحميل الكود. يكتب الخادم `data-sf-skeleton="block"`. انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن عن علبة التحرير والسرد. توريد تسمية أو `aria-label`. كتابة عمليات البحث. `↓` يفتح القائمة ويتحرك لأسفل، `↑` يتحرك صعودا، و `Home` و `End` انتقل إلى بداية ونهاية القائمة المفتوحة. `Enter` يختار صفاً ويغلق القائمة في وضع التحديد الفردي. `Esc` يغلق القائمة، والثاني `Esc` مسح الاستعلام. `Backspace` في حقل بحث فارغ، يتم إزالة الشريحة الأخيرة. `Tab` يتحرك من خلال أزرار إزالة رقاقة وخارج الميدان. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-lookup` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-lookup` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-lookup` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-lookup` |
 
 ## انظر أيضًا
 

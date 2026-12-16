@@ -6,7 +6,7 @@ profile: reference
 
 # 按钮组
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 按钮组将相近的操作放在同一个紧凑控件中。相邻按钮的边框合并，外侧保留圆角。适合对同一对象执行的一组相关操作。若要从多个值中选一项，请使用[分段选择器智能组件](/zh-hans/smart/actions/segmented/)，可采用按钮样式或带选中指示块的内凹轨道。
 

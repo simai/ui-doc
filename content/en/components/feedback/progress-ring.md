@@ -6,7 +6,7 @@ profile: reference
 
 # Progress ring
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 A progress ring displays a value from 0 to 100 within the footprint of a control in a toolbar, list row, or around an avatar. The component uses CSS alone. Set the value with a variable on the block. For a ring that changes as work progresses, use the [Progress ring smart component](/en/smart/feedback/progress-ring/). It generates the same markup and manages the value, role, and name. For a long-running task in the page body, use a [progress bar](/en/components/feedback/progress-bar/).
 

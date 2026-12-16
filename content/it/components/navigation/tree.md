@@ -6,7 +6,7 @@ profile: reference
 
 # Albero
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 L’albero rappresenta una gerarchia di cartelle, sezioni o categorie e consente di espanderne e comprimerne i rami. Per navigare tra pagine del sito con sottomenu usa il [menu](/it/components/navigation/menu/). Per una gerarchia di soli due livelli in genere basta un [elenco](/it/smart/content/list-item/).
 

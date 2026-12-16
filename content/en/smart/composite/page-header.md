@@ -5,7 +5,7 @@ description: "Give an application page a title, breadcrumb trail, back button, f
 
 # Page header
 
-:badge[sf-header-page]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-page]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 The page header identifies the current application page and holds its breadcrumb trail, title, favorite star, actions, and tabs. Applications with a side menu, such as an admin console, SIMAI Pro, or a mail app, have no separate top bar. Each page begins with this header in the workspace beside the [admin menu](/en/sets/admin/admin-menu/). The menu locates the section. The header identifies the page and shows what users can do there. For a website, use the [site header](/en/smart/composite/site-header/).
 
@@ -176,12 +176,12 @@ Events fire on the element itself and bubble. Event names use verbs from the [sh
 | | |
 |:---|:---|
 | Tag | `<sf-header-page>`, contract `smart.header-page` version `1.12.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Trial component. It has been documented and tested in its own scenario. It has yet to be tested in products and may change in future releases. |
 | Before the code loads | A block skeleton reserves space while the component code loads (the server writes `data-sf-skeleton="block"`). See [The box before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | The component supplies its own name and has no dedicated screen reader role. Use `Tab` to reach the star and actions, and `Enter` or `Space` to toggle the star. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-page` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-page` |
 
 ## See also
 

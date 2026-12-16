@@ -5,7 +5,7 @@ description: "Briefly report the result of an action above the interface without
 
 # Toast
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.4.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.4.11 variant=outline scheme=on-surface size=1/2}
 
 A toast gives short feedback on a user action, such as “Changes saved” or “File deleted — Undo.” It appears in a corner of the screen and can disappear automatically.
 
@@ -155,13 +155,13 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-toast>`, contract `smart.toast` version `1.4.10` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-toast>`, contract `smart.toast` version `1.4.11` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a status region. The component supplies its name. Keyboard: `Tab`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/toast` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-toast` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/toast` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-toast` |
 
 ## See also
 

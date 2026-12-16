@@ -5,7 +5,7 @@ description: "Open site search from a header button or keyboard shortcut. Filter
 
 # Site search
 
-:badge[sf-search]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-search]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 Open site search from a header button, with `Command/Control+K`, or with `/`. A large rounded search field and a results card appear over a light backdrop. On phones, search fills the screen, with the field and a back arrow at the top. The site supplies results through a static JSON index, a function, or a connected source.
 
@@ -84,6 +84,14 @@ An empty field shows recent searches, popular search buttons, and quick actions.
 
 While a request is pending, the existing rows remain visible at lower contrast. After one second, a “Searching…” row with a spinner appears above them. A quick response replaces the rows immediately. If no results match, the dialog shows “No results for ‘…’” followed by popular searches. An unavailable source shows an error with a Retry action. A denied request shows an access-denied state.
 
+Open the search in the example and type a word: “slow” responds after three
+seconds, “empty” finds nothing, “error” shows an unavailable source with
+“Retry”, and “closed” shows the no-access state. The log shows each
+request to the source and its response.
+
+:::example {id="smart-components/search/states" label="Waiting, empty response, and error" preview=sandbox log="sf-search-intent" log_console=true log_open=false}
+:::
+
 Below 60rem, on a phone or in a narrow container, the dialog fills the screen and a Back button appears at the start of the field.
 
 ### Data
@@ -121,6 +129,17 @@ document.querySelector('sf-search').provider = async (query, {scope, signal}) =>
 - After the user stops typing, the function runs with a 120 ms delay. The previous call is canceled through `signal`.
 - `scope` identifies the selected filter and serves as a hint. Return all groups so the counts remain accurate. The component filters the results locally.
 - A record has `id`, `group`, `title`, `path`, `href` or `action`, `icon` (a Material Symbols name), `shortcut` (an action’s shortcut hint), and `text` (searchable by the static index, hidden in the dialog).
+
+### Search from a data source
+
+`data-sf-source` • `data-sf-fields` • `data-sf-scope-field` • `data-sf-more`
+
+With the `data-sf-source` attribute, search queries the source on the server itself if the page has not connected its own port: words are sent as a search query, records become results by the source's roles, `data-sf-scope-field` names the filter group field (if the source supports `aggregate`), and `data-sf-more` is the URL of the all-results page. The source stores recent queries in personal settings if it supports `settings`. This search has no popular queries, typo correction, preview, or commands. See [Search from a source](/en/guide/smart-components/data/#search-from-a-source) for details.
+
+```html
+<sf-search data-sf-source="site-search" data-sf-endpoint="/data"
+           data-sf-scope-field="section" data-sf-more="/search/"></sf-search>
+```
 
 ### Custom results source
 
@@ -275,13 +294,13 @@ Events fire on the element and bubble. Event names use verbs from the [shared vo
 
 | | |
 |:---|:---|
-| Tag | `<sf-search>`, contract `smart.search` version `1.13.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-search>`, contract `smart.search` version `1.14.0` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Trial component. Documented and tested in its own scenario. It has yet to be tested in products and may change in future releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a dialog. The component supplies its own name. Use `Ctrl/Cmd+K` or `/` outside a text field to open it. Use ↑ and ↓ to select a result and Enter to open it. Esc clears the query or closes an empty dialog and restores focus. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/search` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-search` |
 
 ## See also
 

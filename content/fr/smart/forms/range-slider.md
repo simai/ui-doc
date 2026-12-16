@@ -5,7 +5,7 @@ description: "Permet de choisir une valeur ou les deux bornes d’un intervalle 
 
 # Curseur de plage
 
-:badge[sf-slider-range]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider-range]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 Ce curseur offre une ou deux poignées pour régler approximativement un prix, un volume ou une distance. Lorsqu’une valeur précise est importante, ajoutez un [champ de saisie](/fr/smart/forms/inputs/) à côté.
 
@@ -227,12 +227,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-slider-range>`, contrat `smart.slider-range`, version `1.8.1` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un curseur. Fournissez un libellé ou `aria-label`. Commandes clavier : `Tab`, `←`, `→`, `↑`, `↓`, `PageUp`, `PageDown`, `Home` et `End`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/slider-range` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-slider-range` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/slider-range` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-slider-range` |
 
 ## Voir aussi
 

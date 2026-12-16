@@ -5,7 +5,7 @@ description: "Mostra a quantidade de itens selecionados, as ações disponíveis
 
 # Ações em lote
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{value=1.4.1 variant=outline scheme=on-surface size=1/2}
 
 A barra de ações aparece quando há itens selecionados. Ela exibe a contagem “N selecionados”, até três botões de ação, um menu para as demais ações e um botão de fechar que limpa a seleção. A mesma barra atende a tabelas, cartões, galerias, árvores e listas simples. A lista controla a seleção e executa as ações. A barra mostra a seleção, pede confirmação antes de ações destrutivas e informa o resultado.
 
@@ -185,12 +185,12 @@ Os eventos são disparados no elemento e se propagam pela árvore do DOM. Seus n
 | | |
 |:---|:---|
 | Tag | `<sf-bulk-actions>`, contrato `smart.bulk-actions` versão `1.4.1` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, sujeito a mudanças nas próximas versões. Seu comportamento foi documentado e testado no cenário próprio do componente. A integração em produtos ainda precisa ser verificada. |
 | Antes do código carregar | No placeholder. Veja [Layout antes do carregamento do código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciado como região de página. Forneça um rótulo ou `aria-label`. O botão de aba atinge a opção marcar tudo, cada ação, o botão de overflow e o ícone de fechar. Aperte Enter ou Space para ativar um botão. Escape limpa a seleção quando o foco está na lista ou na barra e fora de um menu, diálogo ou campo de entrada. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/bulk-actions` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## Veja também
 

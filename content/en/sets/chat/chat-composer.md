@@ -5,7 +5,7 @@ description: "Compose a question and attach files. Enter sends the message. A ch
 
 # Chat composer
 
-:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-composer]{value=1.3.1 variant=outline scheme=on-surface size=1/2}
 
 The chat composer lets users ask a question and attach files. The input grows to eight lines. Enter sends the message and Shift+Enter inserts a line break. The composer validates files and reports the selection. The application uploads them and decides which files to accept. Use this component to assemble a custom chat. The chat window already includes it.
 
@@ -95,7 +95,7 @@ Public variables: `--sf-chat-composer-background-color`, `--sf-chat-composer-bor
 
 ## API reference
 
-This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-22467e65a6a9`. It updates with each release. To correct a description, edit the manifest.
+This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-87018fb0417e`. It updates with each release. To correct a description, edit the manifest.
 
 Each attribute has a corresponding camelCase property on the element, for example `search-placeholder` becomes `searchPlaceholder`. The property for `template` is `templateName`.
 

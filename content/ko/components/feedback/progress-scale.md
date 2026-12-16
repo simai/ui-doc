@@ -6,7 +6,7 @@ profile: reference
 
 # 구간별 진행률 표시줄
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 전체 진행률을 10%씩 열 구간으로 나눕니다. 프로필 완성도나 설정 단계처럼 일반 막대보다 구간을 표시하는 것이 이해하기 쉬운 경우에 적합합니다. 값이 연속적으로 변하면 [진행 막대](/ko/components/feedback/progress-bar/)를 사용하세요. `data-steps` 속성을 지정하면 ‘5단계 중 4’처럼 2~10개 구간의 수준 표시기가 됩니다.
 

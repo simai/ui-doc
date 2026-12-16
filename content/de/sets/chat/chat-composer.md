@@ -5,7 +5,7 @@ description: "Eingabe von Chatnachrichten und Anhängen mit Senden per Enter, Ze
 
 # Chat-Eingabefeld
 
-:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-composer]{value=1.3.1 variant=outline scheme=on-surface size=1/2}
 
 Im Chat-Eingabefeld schreiben Sie Fragen und hängen Dateien an. Das Textfeld wächst auf bis zu acht Zeilen. Enter sendet die Nachricht, Umschalt+Enter fügt einen Zeilenumbruch ein. Die Komponente prüft die Dateien und meldet die Auswahl. Die Anwendung lädt die Dateien hoch und entscheidet, welche sie annimmt. Verwenden Sie das Eingabefeld für einen individuell aufgebauten Chat. Im Chatfenster ist es bereits enthalten.
 
@@ -118,7 +118,7 @@ Die öffentlichen Variablen sind `--sf-chat-composer-background-color`,
 ## API-Referenz
 
 Dieser Abschnitt stammt aus dem Manifest der Komponente in `chat-1b76c55e12c8`
-für Framework `ui-22467e65a6a9`. Er wird mit der Paketausgabe aktualisiert.
+für Framework `ui-87018fb0417e`. Er wird mit der Paketausgabe aktualisiert.
 Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine Eigenschaft in camelCase, etwa

@@ -6,7 +6,7 @@ profile: reference
 
 # Lien de référence
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.4.3 variant=outline scheme=on-surface size=1/2}
 
 Un lien de référence combine un lien avec une brève explication, comme un chemin, une source ou un ID d'enregistrement. La carte entière est cliquant. Utilisez un [lien](/fr/components/navigation/link/) régulier pour le texte en ligne sans explication.
 

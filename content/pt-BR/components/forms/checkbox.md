@@ -6,7 +6,7 @@ profile: reference
 
 # Caixa de seleção
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 A caixa de seleção permite marcar uma opção independente ou várias opções de uma lista. Para escolhas mutuamente exclusivas, use [botões de opção](/pt-br/components/forms/radio/). Para aplicar uma configuração imediatamente, use um [interruptor](/pt-br/components/forms/switch/).
 

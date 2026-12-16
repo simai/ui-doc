@@ -5,7 +5,7 @@ description: "Navigationsleiste und Bereichsspalte mit Suche, Favoriten, Benachr
 
 # Administrationsmenü
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 Das Administrationsmenü bietet eine Bereichsleiste und eine Spalte für den geöffneten Bereich. Es umfasst Suche, Favoriten, Benachrichtigungen und Profil. Die Anwendung entscheidet, welche Inhalte und Aktionen verfügbar sind. Das Menü fordert die Informationen an und zeigt sie an. Verwenden Sie es in Administrationsoberflächen und anderen Anwendungen mit Seitennavigation. Die [Seitenkopfleiste](/de/smart/composite/page-header/) zeigt den Titel, die Anzahl der Datensätze und die Seitenaktionen.
 
@@ -157,7 +157,7 @@ Auf schmalen Bildschirmen ist das Menü eingeklappt, bis die Seite
 ## API-Referenz
 
 Dieser Abschnitt stammt aus dem Manifest der Komponente in
-`admin-5e9efe2d552a` für Framework `ui-22467e65a6a9`. Er wird mit der
+`admin-5e9efe2d552a` für Framework `ui-87018fb0417e`. Er wird mit der
 Paketausgabe aktualisiert. Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine Eigenschaft in camelCase, etwa

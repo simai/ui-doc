@@ -63,6 +63,7 @@ La administración utiliza densidad compacta para los informes. El sitio de rese
 | Elemento | Componente | Configuración |
 | :--- | :--- | :--- |
 | Período | [Selector de fecha](/es/smart/forms/datepicker/) | `range` con `start-value` y `end-value`. Se puede escribir con el formato de fecha del idioma. Los fines de semana aparecen en rojo |
+| Festivos y traslados | [Calendario](/es/smart/forms/datepicker/) | `holidays` son los días especiales del sitio `{date, kind, name?}`: `holiday` y `day-off` con el color de día libre, `working-day` con el de día laborable; cada uno con un punto bajo el número y su nombre bajo la cuadrícula; Framework no incluye calendarios de países |
 | Opciones rápidas | [Selector de fecha](/es/smart/forms/datepicker/) | La propiedad `presets` contiene elementos `{id, label, relative}` con etiquetas breves como «7 días» y «30 días». `preset="last-7-days"` |
 | Agrupación del informe | [Control segmentado](/es/smart/actions/segmented/) | «Por días», «Por semanas» y «Por meses», a la misma altura que el campo |
 | Límite | [Selector de fecha](/es/smart/forms/datepicker/) | `max-date` indica el día de hoy. Usa `invalid` y `error-message` cuando el período sea demasiado largo |

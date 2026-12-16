@@ -6,7 +6,7 @@ profile: reference
 
 # Figure
 
-:badge[sf-figure]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-figure]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 A figure displays an image, video, or illustration at a chosen aspect ratio with a caption below. Use it when an image needs a caption or when items in an article or gallery share a frame ratio. It uses native `figure` and `figcaption` elements and has no JavaScript of its own.
 

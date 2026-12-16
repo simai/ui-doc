@@ -6,7 +6,7 @@ profile: reference
 
 # 목차
 
-:badge[sf-outline]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-outline]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 `sf-outline`은 이름이 색상 역할 `--sf-outline`와 겹쳐 SIMAI Framework에서 지원 종료 예정입니다. 해당 클래스는 2027년 1월 1일까지 기존 스타일을 유지하며, 페이지에서 처음 사용하면 `SF.deprecations`에 기록됩니다. 페이지 목차에는 [목차](/ko/smart/navigation/contents/) `<sf-contents>`를 사용하세요. 스크롤할 때 현재 섹션을 자동으로 표시합니다.
 

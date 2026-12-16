@@ -6,7 +6,7 @@ profile: reference
 
 # Figura
 
-:badge[sf-figure]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-figure]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 La figura presenta un’immagine, un video o un’illustrazione con determinate proporzioni e una didascalia sottostante. Usala per aggiungere una didascalia in un articolo o per dare alle immagini di una galleria cornici con proporzioni uniformi. Il componente usa gli elementi nativi `figure` e `figcaption` e non richiede JavaScript.
 

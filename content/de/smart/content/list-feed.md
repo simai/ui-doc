@@ -5,7 +5,7 @@ description: "Zeigt Nachrichten, Kommentare, Aktivitäten und Protokolle in eine
 
 # Feed
 
-:badge[sf-list-feed]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-feed]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Der Feed zeigt Nachrichten, Aufgabenkommentare, Aktivitäten, Protokolle oder den Fortschritt einer Aufgabe in einer scrollbaren Spalte mit dem neuesten Eintrag unten. Die Leseposition bleibt erhalten, wenn ältere Einträge oben hinzukommen. Ein neuer Eintrag scrollt nur dann nach unten, wenn die Person bereits am Ende liest oder wenn sie ihn selbst geschrieben hat.
 
@@ -54,6 +54,16 @@ Eine stückweise eintreffende Antwort ist ein Strom. Der Eintrag trägt `growing
 :::
 
 ## Verhalten
+
+### Daten aus einer Quelle
+
+`data-sf-source` • `data-sf-fields`
+
+Mit dem Attribut `data-sf-source` liest der Feed selbst eine Quelle auf dem Server. Solange die erste Seite unterwegs ist, erscheint statt des Leerzustands eine Zeile mit Spinner „Einträge werden geladen“. Schlägt das Lesen fehl, erscheint „Einträge konnten nicht geladen werden“ mit „Wiederholen“ (Ereignis `sf-list-feed-retry`), „Kein Zugriff“ oder der Satz des Servers; eine Antwort ohne Einträge ist ein normaler Leerzustand. Ohne Quelle schalten die Einstellung `loading` und die Methode `loadFailed()` dasselbe ein. Mehr dazu unter [Seitendaten](/de/guide/smart-components/data/#seitendaten-data-sf-source).
+
+```html
+<sf-list-feed label="Bestellhistorie" data-sf-source="order-events" data-sf-endpoint="/data"></sf-list-feed>
+```
 
 ### Ältere Einträge
 
@@ -118,6 +128,7 @@ Alle Methoden außer `isAtLatest()` liefern `{outcome: 'applied'}` oder `{outcom
 |:---|:---|:---|:---|:---|
 | `changes` | Zeichenfolge | `content` | `content`, `revision` | Bestimmt, wie zwei Einträge mit derselben `id` verglichen werden. |
 | `has-more` | Ja/Nein | nein | — | Es gibt ältere Einträge. Die Schaltfläche ist sichtbar, und das Erreichen des oberen Rands fordert sie an. |
+| `loading` | boolesch | nein | — | Erste Seite unterwegs: statt des Leerzustands sf-empty-state processing inline, Spinner und „Einträge werden geladen“ (`loading-text`), nie „Noch keine Einträge“. Beendet wird es durch `set-items` und `load-failed`. |
 | `label` | Zeichenfolge | — | — | Zugänglicher Name der Region, standardmäßig „Feed“ in der Seitensprache. |
 | `live` | Zeichenfolge | `polite` | `polite`, `off` | Mit `polite` wird ein abgeschlossener fremder Eintrag einmal angekündigt. Bei `off` kann die Anwendung über `announce()` selbst eine Ansage auslösen. |
 | `items` | Liste von Objekten | `[]` | — | Einträge in Anzeigereihenfolge, älteste zuerst. Jedes Objekt enthält eine `id`. |
@@ -145,6 +156,7 @@ Zu jedem Attribut gehört eine Eigenschaft des Elements mit demselben Namen in c
 | `redraw(args?: object\|string)` | Objekt | Rendert einen oder alle Einträge erneut, wenn sich Daten der Renderfunktion geändert haben. |
 | `requestEarlier()` | Objekt | Fordert wie die Schaltfläche oder das Scrollen an den oberen Rand ältere Einträge an. Während einer laufenden Anfrage geschieht nichts. |
 | `earlierFailed()` | Objekt | Aktiviert nach einer fehlgeschlagenen Anfrage die Schaltfläche erneut. |
+| `loadFailed(args: object)` | Objekt | Das erste Lesen ist fehlgeschlagen, und es gibt nichts anzuzeigen: statt des Leerzustands ein Fehler wie bei sf-search (sf-empty-state). `error`: Quelle nicht verfügbar, „Wiederholen“ sendet `retry`; `no-access`: kein Zugriff; `refused`: Satz des Hosts (`text`), nichts zu klicken. Das nächste `set-items` entfernt den Fehler. Die sf.data-Quelle (`data-sf-source`) ruft die Methode selbst auf. |
 | `scrollToLatest(args?: object)` | Objekt | Scrollt zum letzten Eintrag und setzt mit `focus` den Fokus darauf. |
 | `announce(args: object\|string)` | Objekt | Liest Text einmal höflich über die Live-Region des Feeds vor, gekürzt auf 240 Zeichen. |
 | `isAtLatest()` | Ja/Nein | Gibt an, ob das Ende des Feeds sichtbar ist. |
@@ -156,6 +168,7 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | Ereignis | `detail` | Auslöser |
 |:---|:---|:---|
 | `sf-list-feed-load-more` | `{ direction?: any, before: any }` | Ältere Einträge werden mit `{direction: 'before', before}` angefordert. Das Abbrechen des Ereignisses wirkt wie `earlierFailed()`. |
+| `sf-list-feed-retry` | leeres Objekt | „Wiederholen“ im Fehler (`load-failed error`; Wörterbuch §5, `retry`): Die Komponente zeigt die Ladeanzeige, und der Host wiederholt dieselbe Anfrage (die sf.data-Quelle tut das selbst). Ein Abbrechen des Ereignisses lässt den Fehler stehen. |
 | `sf-list-feed-begun` | `{ id: any }` | Ein wachsender Eintrag ist eingetroffen. |
 | `sf-list-feed-chunk` | `{ id: any, revision?: string }` | Ein wachsender Eintrag wurde an Ort und Stelle aktualisiert und neu gerendert. |
 | `sf-list-feed-completed` | `{ id: any }` | Der Eintrag ist vollständig und wächst nicht weiter. |
@@ -166,13 +179,13 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 
 | | |
 |:---|:---|
-| Tag | `<sf-list-feed>`, Vertrag `smart.list-feed`, Version `1.5.5` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-list-feed>`, Vertrag `smart.list-feed`, Version `1.6.0` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert nur mit einer über einen Port verbundenen Anwendung und kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Seitenregion gelesen. Die Komponente vergibt den Namen. Tastatur: `Tab`, Eingabe, Leertaste, Aufwärts- und Abwärtspfeil, Pos1 und Ende. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-feed` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-feed` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-feed` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-feed` |
 
 ## Siehe auch
 

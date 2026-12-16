@@ -5,7 +5,7 @@ description: "메일 설정, 메일에 표시되는 순서에 따른 블록 행�
 
 # 메일 구조
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{value=1.1.2 variant=outline scheme=on-surface size=1/2}
 
 구조 패널에는 이메일 설정, 이메일 순서대로 배치한 블록별 행, 블록 추가 도구가 표시됩니다. 패널은 사용자의 요청을 알리고 애플리케이션이 이메일을 갱신한 뒤 행을 다시 제공합니다. 편집기 왼쪽 열의 라이브러리 옆에 배치하세요.
 

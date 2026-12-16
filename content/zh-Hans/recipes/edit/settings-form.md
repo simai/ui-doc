@@ -46,7 +46,7 @@ description: "记录或应用的设置页：用卡片划分分区，给字段加
 
 | 部分 | 组件 | 设置 |
 |:---|:---|:---|
-| 标题和路径 | [页面标题](/zh-hans/smart/composite/page-header/) | 用 `heading` 指定标题，面包屑路径包含这些设置所属的记录 |
+| 标题和路径 | [页面标题栏](/zh-hans/smart/composite/page-header/) | 用 `heading` 指定标题，路径包含这些设置所属的记录 |
 | 分区 | [卡片](/zh-hans/components/content/card/) | 使用带有 `h2` 标题的 `section.sf-card`。卡片间距为 `gap-3`，内部使用卡片自带的内边距。表单列不超过 `max-w-h0` |
 | 文本字段 | [文本输入框](/zh-hans/smart/forms/inputs/)、[多行输入框](/zh-hans/smart/forms/textarea/) | `label` 位于字段上方，`hint` 提供说明，必填字段设置 `required` 和 `error-message` |
 | 单项选择 | [单选按钮](/zh-hans/smart/forms/radio/) | 放在带有 `legend` 的 `fieldset` 中，使用 `description` 说明选项 |

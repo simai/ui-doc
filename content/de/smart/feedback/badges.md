@@ -5,7 +5,7 @@ description: "Kennzeichnet Status, Kategorie, Version oder Anzahl mit einem kurz
 
 # Badges
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.9.1 variant=outline scheme=on-surface size=1/2}
 
 Ein Badge kennzeichnet den Status eines Datensatzes, eine Kategorie, eine Version oder die Zahl neuer Ereignisse. Badges dienen als Beschriftung. Für auswählbare oder entfernbare Markierungen verwenden Sie [Tags](/de/smart/content/tags/).
 
@@ -165,13 +165,13 @@ Keine komponentenspezifischen Ereignisse. Die gemeinsamen Ereignisse erläutert 
 
 | | |
 |:---|:---|
-| Tag | `<sf-badge>`, Vertrag `smart.badge` in Version `1.9.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-badge>`, Vertrag `smart.badge` in Version `1.9.1` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: eigenes Szenario dokumentiert und geprüft, Produkterprobung steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Keine eigene Screenreader-Rolle. Beschriftung oder `aria-label` empfohlen. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/badge` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-badge` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/badge` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-badge` |
 
 ## Siehe auch
 

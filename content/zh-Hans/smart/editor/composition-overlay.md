@@ -5,7 +5,7 @@ description: "在已渲染的页面上方显示边框、标签、操作栏、插
 
 # 编辑器覆盖层
 
-:badge[sf-editor-overlay]{variant=outline scheme=on-surface size=1/2} :badge[1.12.12]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor-overlay]{value=1.12.13 variant=outline scheme=on-surface size=1/2}
 
 编辑器覆盖层支持直接在页面上编辑。它在根据 Composition Document 渲染的页面上显示悬停和选中边框、区块名称和徽标、操作栏、区块之间的插入点，以及可用键盘操作的结构树。覆盖层不会修改页面，打开和关闭编辑器时发布内容一致。
 
@@ -183,13 +183,13 @@ overlay.addEventListener('sf-editor-overlay-apply', (event) => {
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-editor-overlay>`，契约 `smart.editor-overlay`，版本 `1.12.12` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 标签 | `<sf-editor-overlay>`，契约 `smart.editor-overlay`，版本 `1.12.13` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能变更。已在 Studio 中运行，尚未经产品验证。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读屏软件将其识别为树。建议提供标签或 `aria-label`。支持的按键有 `↑`、`↓`、`←`、`→`、`Home`、`End`、`Enter`、空格和 `Esc`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-overlay` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-overlay` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/editor-overlay` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-editor-overlay` |
 
 ## 另请参阅
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Indicador de carga
 
-:badge[sf-loader]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-loader]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 El indicador de carga muestra que una operación sigue en curso cuando se desconoce su porcentaje de avance. Si conoces ese porcentaje, usa una [barra de progreso](/es/components/feedback/progress-bar/). Para un formulario o una tarjeta cuya estructura se conoce de antemano, usa un [esqueleto de carga](/es/components/feedback/skeleton/).
 

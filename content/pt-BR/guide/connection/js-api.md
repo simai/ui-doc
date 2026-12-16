@@ -13,7 +13,7 @@ Os conjuntos de componentes (pro, view, chat, mail, editor, effects e chart) dis
 
 ## API por camada
 
-Este índice acompanha `core/contracts/public-js-api.json` da versão `ui-22467e65a6a9` e é atualizado junto com a distribuição.
+Este índice acompanha `core/contracts/public-js-api.json` da versão `ui-87018fb0417e` e é atualizado junto com a distribuição.
 
 ### Core
 
@@ -38,6 +38,7 @@ Estes nomes ficam disponíveis assim que `core.js` é executado.
 | `SF.icons` | Fornece uma lista de ícones para seleção. | [Seleção de ícones](/pt-br/guide/functions/person/icons/) |
 | `SF.language` | Fornece o idioma da página e traduções adicionais dos componentes. | [Idioma da página](/pt-br/guide/functions/text/language/) |
 | `SF.loadRuntime` | Carrega o runtime compartilhado dos componentes inteligentes. O Loader chama esta função. | [Carregamento e runtime compartilhado](/pt-br/guide/smart-components/runtime/) |
+| `SF.locales` | Lista de idiomas do SIMAI e escolha do idioma do sistema entre eles. | [Idioma da página](/pt-br/guide/functions/text/language/) |
 | `SF.longPress` | Trata o gesto de manter pressionado em listas, cartões e quadros. | [Pressão prolongada](/pt-br/guide/functions/screen/long-press/) |
 | `SF.Mask` | Aplica uma máscara ao campo e formata valores conforme essa máscara. | [Máscaras de entrada](/pt-br/guide/functions/text/mask/) |
 | `SF.menu` | Abre o menu de ações da página junto a um botão ou ponto e retorna o item selecionado. | [Menu de contexto](/pt-br/smart/navigation/context-menu/#um-menu-para-a-página) |
@@ -56,6 +57,7 @@ Estes nomes ficam disponíveis assim que `core.js` é executado.
 | `SF.runtimeModule` | Disponibiliza um módulo compartilhado do runtime para um componente inteligente compilado. | [Carregamento e runtime compartilhado](/pt-br/guide/smart-components/runtime/) |
 | `SF.safeHref` | Verifica se uma URL pode ser mantida no link. | [HTML externo](/pt-br/guide/functions/text/sanitize-html/) |
 | `SF.sanitizeHtml` | Higieniza o HTML externo antes de inseri-lo na página. | [HTML externo](/pt-br/guide/functions/text/sanitize-html/) |
+| `SF.shortcuts` | Atalhos de teclado da página: registro, conflitos e gravação de teclas. | [Dica: atalho de teclado](/pt-br/smart/feedback/tooltip/) |
 | `SF.tags` | Lista as tags legadas dos componentes inteligentes renomeados. | [Nomes e termos comuns](/pt-br/guide/smart-components/names/) |
 | `SF.workspace` | Controla a lista, a área principal e o painel do espaço de trabalho. | [Espaço de trabalho](/pt-br/guide/layouts/building/workspace/) |
 

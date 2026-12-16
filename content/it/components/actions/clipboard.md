@@ -6,7 +6,7 @@ profile: reference
 
 # Copia negli appunti
 
-:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-clipboard]{value=1.7.1 variant=outline scheme=on-surface size=1/2}
 
 Un pulsante può copiare negli appunti un valore già definito o il testo di un altro elemento, ad esempio un comando, una chiave o il codice di un ordine. Posizionalo accanto al testo da copiare e lascia il testo visibile e selezionabile anche a mano. Per un controllo completo di etichetta e suggerimento usa il [pulsante di copia](/it/smart/actions/copy-button/). Qui trovi gli attributi da applicare al tuo pulsante.
 

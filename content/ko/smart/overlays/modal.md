@@ -6,7 +6,7 @@ profile: reference
 
 # 모달 창
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.11.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.11.6 variant=outline scheme=on-surface size=1/2}
 
 확인, 짧은 폼, 상세 정보처럼 범위가 명확한 작업 하나를 페이지 위에 표시합니다. 열려 있는 동안 뒤의 페이지는 사용할 수 없고 포커스는 대화상자 안에 머물다가 닫으면 원래 위치로 돌아갑니다. 작업의 의미와 데이터는 앱이 정합니다. 독립적이고 긴 절차에는 별도 페이지가 적합합니다.
 
@@ -264,13 +264,13 @@ modal.open();
 
 | | |
 |:---|:---|
-| 태그 | `<sf-modal>`, 계약 `smart.modal` 버전 `1.11.4` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-modal>`, 계약 `smart.modal` 버전 `1.11.6` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 대화상자로 읽힙니다. 레이블 또는 `aria-label`이 필요합니다. 키보드에서는 `Tab`, `Shift+Tab`, `Esc`를 사용합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/modal` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-modal` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/modal` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-modal` |
 
 ## 함께 보기
 

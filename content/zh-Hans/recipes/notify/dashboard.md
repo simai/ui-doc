@@ -48,7 +48,7 @@ description: "在管理后台首屏先列出需要关注的问题，再用三到
 
 | 部分 | 组件 | 实现方式 |
 |:---|:---|:---|
-| 标题 | [页面标题](/zh-hans/smart/composite/page-header/) | 设置 `heading="概览"`，用面包屑说明当前查看的对象 |
+| 标题 | [页面标题栏](/zh-hans/smart/composite/page-header/) | 设置 `heading="概览"`，并给出所查看对象的路径 |
 | 问题 | [待关注列表](/zh-hans/smart/feedback/list-attention/) | 直接放在页面中，不加卡片容器。空列表不占空间。每个问题包含 `status`、`title` 和一个 `action` |
 | 指标 | [指标卡](/zh-hans/smart/content/tile-metric/) | 放入 `div.sf-tile-metric-grid`。通过 `--sf-tile-metric-min-width` 控制列宽，此处设为 `var(--sf-f6)`，使四张卡两两排列，避免排成三张加一张。用 `previous` 和 `period-text` 提供比较基准，用 `max`、`warning-at` 和 `error-at` 设置阈值，用 `href` 指向报告 |
 | 事件 | [时间线](/zh-hans/smart/content/list-timeline/)，放在[卡片](/zh-hans/components/content/card/)中 | `size="1/2"`、`density="compact"`、`group="none"` |

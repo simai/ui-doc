@@ -55,7 +55,7 @@ description: "관리자 화면의 왼쪽 탐색 메뉴와 페이지 제목 위�
 | 분류 섹션 열 | [메뉴](/ko/smart/navigation/menu/) | `appearance="navigation"`를 사용하고 그룹에는 `{group: true, label, items}`를 지정합니다. 아이콘은 첫 번째 수준에만 표시합니다. 현재 항목에는 `current`, 검색에는 `search`를 사용합니다. |
 | 열 너비 | 페이지 규칙 | `16rem` 두 덩어리; 이미 60rem - 메뉴 및 패널 버튼 |
 | 길 | [빵 부스러기](/ko/smart/navigation/breadcrumbs/) | `slot="path"`, `current="none"` – 부모님들 |
-| 제목, 숫자, 행동 | [페이지 제목](/ko/smart/composite/page-header/) | `heading`, `count`, 주요 버튼 슬롯 `actions` |
+| 제목, 개수, 작업 | [페이지 헤더](/ko/smart/composite/page-header/) | `heading`, `count`, `actions` 슬롯의 주요 버튼 |
 | 공백과 오류 | [비어있는 공간](/ko/smart/feedback/empty-state/) | `kind="no-data"`, `kind="error"` |
 | 메뉴 버튼과 패널 | [아이콘이 있는 버튼](/ko/smart/actions/icon-buttons/), [슬라이드 패널](/ko/smart/overlays/drawer/) | `aria-controls` – 패널의 ID; `placement="inline-start"`, `controlled` |
 | 밀도 | `data-sf-density="compact"` | 전 앱 전체에 적용 |
@@ -128,5 +128,5 @@ description: "관리자 화면의 왼쪽 탐색 메뉴와 페이지 제목 위�
 ## 관련 문서
 
 - [메뉴](/ko/smart/navigation/menu/) - 그룹, 수준, 검색
-- [페이지 제목](/ko/smart/composite/page-header/) 길, 숫자, 행동
+- [페이지 헤더](/ko/smart/composite/page-header/) — 경로, 개수, 작업
 - [슬라이드 패널](/ko/smart/overlays/drawer/) — 휴대폰의 패널

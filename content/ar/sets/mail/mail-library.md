@@ -5,7 +5,7 @@ description: "اختر كتلًا لإضافتها إلى الرسالة، أو 
 
 # مكتبة كتل الرسائل
 
-:badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-library]{value=1.0.8 variant=outline scheme=on-surface size=1/2}
 
 تجمّع المكتبة الكتل المتاحة حسب الغرض. وتوفّر تصفيةً بالفئة وبحثًا بالعنوان والوصف وبدائل للرأس والتذييل. يبلّغ كل صف التطبيق بما اختاره المستخدم. ويقرّر التطبيق أين يدرج الكتلة ويحدّث الرسالة. ضع المكتبة في العمود الأيسر من محرّر البريد الإلكتروني.
 

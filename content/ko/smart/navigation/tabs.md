@@ -6,7 +6,7 @@ profile: reference
 
 # 탭
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.7.3 variant=outline scheme=on-surface size=1/2}
 
 여러 패널이 한 곳에 모여 표시되며, 사용자는 이 패널들을 번갈아 보게 됩니다. 이러한 패널들은 문자, 레이아웃 또는 데이터로 정의되며, 키보드 또는 화면 안내 기능을 통해 작업할 수 있습니다.
 
@@ -61,6 +61,15 @@ profile: reference
 `size` 값은 `1/2`, `1`(기본값), `2` 중 하나입니다. `type="underline"` 탭은 좌우 여백 없이 레이블 아래에 선을 표시합니다. 탭 사이 간격은 `size="1/2"`에서 20px, `size="1"`에서 24px, `size="2"`에서 32px입니다. 탭 높이는 해당 크기의 컨트롤과 같은 32, 40, 48px이며 높이 전체가 클릭 영역입니다. 선 두께는 각각 2, 2, 3px입니다.
 
 :::example {id="smart-components/tabs/sizes" label="크기"}
+:::
+
+### 밀도
+
+`data-sf-density` • [밀도](/ko/guide/size-and-type/density/)
+
+조밀한 밀도(화면 또는 패널의 루트에 `data-sf-density="compact"`)에서는 탭이 버튼, 필드와 함께 한 단계 내려갑니다. 별도의 밀도 속성은 없으며, 명시한 `size`가 밀도보다 우선합니다. 휴대전화에서는 밀도가 적용되지 않으므로 두 예시가 같습니다.
+
+:::example {id="smart-components/tabs/density" label="기본과 조밀" preview=inline}
 :::
 
 ### 위치
@@ -287,13 +296,13 @@ window.addEventListener('popstate', () => tabs.goTo(fromAddress()));
 
 | | |
 |:---|:---|
-| 태그 | `<sf-tabs>`, 계약 `smart.tabs` 버전 `1.7.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-tabs>`, 계약 `smart.tabs` 버전 `1.7.3` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 이것은 탭 형식으로 읽어지는 내용입니다. 설명이나 `aria-label`이 필요하며, 키보드에서 `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `Enter`, `스페이스`을 사용해야 합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tabs` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tabs` |
 
 ## 함께 보기
 

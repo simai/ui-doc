@@ -5,7 +5,7 @@ description: "メールに追加できるブロックをグループごとに表
 
 # メールのブロックライブラリ
 
-:badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-library]{value=1.0.8 variant=outline scheme=on-surface size=1/2}
 
 ライブラリでは、メールに追加できるブロックが用途別に並びます。カテゴリで絞り込んだり、名前や説明で検索したり、ヘッダーやフッターの種類を選んだりできます。各行は選択内容を通知します。挿入先を決めてメールを更新するのはアプリケーションです。エディターの左列に配置してください。
 

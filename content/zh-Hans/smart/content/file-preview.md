@@ -5,7 +5,7 @@ description: "以单行展示选中或附加文件的名称、大小、预览，
 
 # 文件预览
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 文件预览显示一个已选择或已附加的文件，包括图标或缩略图、文件名、大小，以及下载和删除两个按钮。选择和上传文件请使用[文件上传](/zh-hans/smart/forms/file-upload/)。
 
@@ -188,12 +188,12 @@ file.onDownload((event) => {
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-file-preview>`，契约 `smart.file-preview`，版本 `1.6.1` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载时，服务器通过 `data-sf-skeleton="block"` 为组件预留块状骨架。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为组；须提供标签或 `aria-label`。可用按键为 `Tab`、`Enter`、`空格`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-preview` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-preview` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-preview` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-preview` |
 
 ## 另请参阅
 

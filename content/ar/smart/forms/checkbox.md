@@ -5,7 +5,7 @@ description: "أتح تحديد قيمة مستقلة أو عدّة قيم وأ�
 
 # مربّع الاختيار
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 يمكن تحديد كل خانة اختيار أو مسحها بشكل مستقل. استخدم [أزرار الراديو](/ar/smart/forms/radio/) لتحديد خيار واحد من مجموعة أو [التبديل التبديل](/ar/smart/forms/switch/) لإعداد يسري مفعوله على الفور.
 
@@ -99,7 +99,13 @@ description: "أتح تحديد قيمة مستقلة أو عدّة قيم وأ�
 
 ### مجموعة خيارات
 
-خانات الاختيار ذات الصلة بالمجموعة في `<fieldset>`. ضع السؤال المشترك في `<legend>` واعط كل خانة علامة خاصة بها. باستخدام نفس `name` للمجموعة (`notifications[]` في المثال)، يتم إرسال القيم المحددة كقائمة واحدة.
+اجمع مربعات الاختيار المترابطة في `<fieldset>`: يُكتب السؤال المشترك في
+`<legend>`، ويحتفظ كل مربع باسمه. الاسم `name` نفسه لمربعات المجموعة
+(`notifications[]` في المثال) يجمع القيم المحددة في قائمة واحدة عند إرسال
+النموذج. حدّد خيارات وانقر «حفظ»: سيعرض السجل القائمة التي ستُرسل مع النموذج.
+
+:::example {id="smart-components/checkbox/group" label="مجموعة في نموذج" preview=sandbox log_console=true log_open=false}
+:::
 
 ### قيمة النموذج
 
@@ -194,12 +200,12 @@ terms.setChecked(false);
 |  |  |
 |:--- |:--- |
 | الوسم | `<sf-checkbox>`، عقد `smart.checkbox` الإصدار `1.6.2` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب أولي. انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كصندوق اختيار. قم بتزويد ملصق أو `aria-label`. دعم لوحة المفاتيح: `Tab`، `Space`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/checkbox` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-checkbox` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/checkbox` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-checkbox` |
 
 ## انظر أيضًا
 

@@ -42,7 +42,7 @@ description: "注文や申請の現在位置を日付付きのステップで示
 
 ### 注文リストのステータス
 
-注文一覧では状態を[トーナルバッジ](/ja/components/feedback/badges/)で示します。8 種類の段階を意味に応じて 4 色に分けます。利用者の対応待ちは警告、通常の進行中は情報、配達済みは成功、キャンセルはエラーです。色だけに頼らず、段階名も表示します。商品カテゴリの色は状態の色と分け、[パレットの色](/ja/components/feedback/badges/#パレットの色)を `--sf-badge-background-color` に指定します。
+注文一覧では状態を[トーナルバッジ](/ja/components/feedback/badges/)で示します。8 種類の段階を意味に応じて 4 色に分けます。利用者の対応待ちは警告、通常の進行中は情報、配達済みは成功、キャンセルはエラーです。色だけに頼らず、段階名も表示します。商品カテゴリには、[パレットの色のバッジ](/ja/components/feedback/badges/#パレットの色)と同じく、静的パレットの色名クラス `sf-badge--<色名>` で独自の色を付け、状態の色とは混ぜません。
 
 | ステージ | 色 |
 |:---|:---|
@@ -93,7 +93,7 @@ description: "注文や申請の現在位置を日付付きのステップで示
 | コンパクトなカード内のドット | [ステップ](/ja/smart/navigation/steps/) | `marker="dot"`、`size="1/2"` |
 | 誰がいつ何を変更したかの履歴。変更前後を示し、連続した項目は折りたたむ | [イベントタイムライン](/ja/smart/content/list-timeline/) | `items[].actor`、`change`、`collapse` |
 | ステップの上に遅延やキャンセルの通知を表示 | [通知](/ja/smart/feedback/alert/) | `status="warning"` または `"error"`。理由は `supporting-text` に指定 |
-| 注文一覧のステータスと商品カテゴリ | [バッジ](/ja/components/feedback/badges/) | `sf-badge--tonal` と状態クラス。カテゴリには `--sf-badge-background-color: var(--sf-<色相>-50--alfa-24)` を指定 |
+| 注文一覧のステータスと商品カテゴリ | [バッジ](/ja/components/feedback/badges/) | `sf-badge--tonal` と状態クラス。カテゴリには色名クラス `sf-badge--<色名>` を指定 |
 
 ## アクセシビリティ
 
@@ -116,10 +116,10 @@ description: "注文や申請の現在位置を日付付きのステップで示
 1. sf-steps に layout="column" を設定し、navigation は指定しない。items[].text には完了日または「○月○日予定」を入れる。
 2. current は現在の段階のインデックス。全段階が完了したら段階数を指定する。
 3. 遅延時は items[current].state = 'error' とし、ステップの上に sf-alert status="warning" で新しい予定日と理由を示す。
-4. キャンセルされた段階には state: 'error' と理由の text を、以降の段階には state: 'skipped' を指定する。上部の sf-alert status="error" にキャンセル日、理由、返金の扱いを記す。新たな状態は定義しない。
+4. キャンセルされた段階には state: 'error' と理由の text を、以降の段階には state: 'skipped'（破線）を指定する。上部の sf-alert status="error" にキャンセル日、理由、返金の扱いを記す。新たな状態は定義しない。
 5. コンパクトなカードには marker="dot" size="1/2" を使う。
 6. sf-list-timeline に actor、time、title と、text または change {label, before, after} を渡す。連続した項目は collapse で折りたたむ。
-7. 注文一覧は sf-badge sf-badge--tonal に意味別の状態クラスを付ける。対応待ちは warning、進行中は info、配達済みは success、キャンセルは error。商品カテゴリには --sf-badge-background-color: var(--sf-<色相>-50--alfa-24) と --sf-badge-color: var(--sf-on-surface) を使い、色コードを直接指定しない。 -->
+7. 注文一覧は sf-badge sf-badge--tonal に意味別の状態クラスを付ける。対応待ちは warning、進行中は info、配達済みは success、キャンセルは error。商品カテゴリにはパレットの色名クラス sf-badge--<色名>（sf-badge--sky、sf-badge--pink）を使い、色コードを直接指定しない。 -->
 <sf-alert status="error" heading="11月12日に注文をキャンセルしました"
   supporting-text="ご注文の急須は在庫切れです。3日以内にカードに返金します。"></sf-alert>
 <sf-steps layout="column" aria-label="注文のステータス" current="1" items='[

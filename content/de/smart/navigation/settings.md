@@ -5,7 +5,7 @@ description: "Kompaktes Panel für Schalter, Optionen und Schieberegler direkt a
 
 # Einstellungen
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{value=1.13.4 variant=outline scheme=on-surface size=1/2}
 
 Das Einstellungspanel bündelt Werte, die direkt am Einsatzort geändert werden, etwa Theme und Textgröße in einem Reader, Tabellendichte oder Chat-Ton. Die Daten definieren seine Einstellungen, das Panel hält die Werte, und die Seite setzt das Ergebnis um. Für ein oder zwei Einstellungen in einem allgemeinen Aktionsmenü eignen sich Einträge des [Kontextmenüs](/de/smart/navigation/context-menu/).
 
@@ -95,9 +95,21 @@ Name am Anfang der Zeile, Steuerung am Ende: kurze Varianten in Folge, Schalter,
 
 `size` • Standardwert: `1` • [Referenz](#attribute)
 
-Die Stufe der Größe des Menüs: `1` (nach Standard) gibt eine Linien von 40 px, `1/2` - 32 px für die dicke Bildschirme.
+Die Stufe der Größenleiter des Menüs: `1` (Standard) ergibt Zeilen mit 40 px Höhe, `1/2` 32 px. Einen dichten Bildschirm legt der Bereich fest (siehe „Dichte“ unten), nicht `size`. Die Breite des Bereichs hängt nicht von der Größe ab.
 
 :::example {id="smart-components/settings/sizes" label="Größen 1/2 und 1" preview=sandbox}
+:::
+
+### Dichte
+
+`data-sf-density` • [Dichte](/de/guide/size-and-type/density/)
+
+Bei kompakter Dichte – `data-sf-density="compact"` an der Wurzel des Bildschirms oder des
+Bereichs – sinken die Zeilen des Bereichs zusammen mit Schaltflächen und Feldern um eine Stufe. Ein eigenes
+Dichteattribut gibt es nicht; ein ausdrückliches `size` hat Vorrang vor der Dichte. Auf dem Telefon sind beide
+Muster gleich: Dort wirkt die Dichte nicht.
+
+:::example {id="smart-components/settings/density" label="Normal und kompakt" preview=inline}
 :::
 
 ## Zustände
@@ -291,12 +303,12 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 | | |
 |:---|:---|
 | Tag | `<sf-settings>`, Vertrag `smart.settings` Version `1.13.4` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Es wird als Menü gelesen; der Name der Komponente selbst legt; von der Tastatur: `Tab` setzt den Fokus auf das Panel (eine Haltestelle), die Schildkröten über die Zeilen, `Home` und `End` - zum ersten und letzten; `Enter` oder `Leerzeichen` wechseln, wählen die Option oder öffnen die eingebettete Liste, `→` geht in, `←` und `Esc` zurück; der Schall bewegt `←` und `→`, `Esc` auf der oberen Ebene schließt das Panel und kehrt den Fokus auf den Button zurück. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/settings` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-settings` |
 
 ## Siehe auch
 

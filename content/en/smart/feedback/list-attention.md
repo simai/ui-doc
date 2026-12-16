@@ -5,7 +5,7 @@ description: "List issues that need attention, most severe first, each with a st
 
 # Needs attention
 
-:badge[sf-list-attention]{variant=outline scheme=on-surface size=1/2} :badge[1.4.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-attention]{value=1.4.5 variant=outline scheme=on-surface size=1/2}
 
 Use this list on an overview screen for server health, site checks, import or migration errors, upgrade readiness, storage integrity, or a summary of form errors. The heading gives the issue count. Each row shows a status, title, brief explanation, and one action, with the most severe issues first. The list can disappear entirely when there are no issues.
 
@@ -158,12 +158,12 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-list-attention>`, contract `smart.list-attention` version `1.4.5` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a named page region. Tab visits each item’s object link, action, and “⋯” button, then Check again and All issues in the footer. Enter follows links. Enter or Space activates buttons. In the menu, arrow keys move selection, Enter selects, and Escape closes it and restores focus. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-attention` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-attention` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-attention` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-attention` |
 
 ## See also
 

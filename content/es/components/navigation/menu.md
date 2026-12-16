@@ -6,7 +6,7 @@ profile: reference
 
 # Menú
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{value=1.10.8 variant=outline scheme=on-surface size=1/2}
 
 El menú navega por secciones del sitio, por secciones o por el área de panel personal. Desarrolla grupos de secciones anidadas. Un componente se muestra verticalmente en la barra lateral, como línea en la cabecera o como árbol de documentación. Para acciones sobre el objeto seleccionado, utilice el [menú contextual](/es/components/navigation/context-menu/). El menú de datos, con la página actual y el estado de las ramas, reúne un componente Smart [Menú](/es/smart/navigation/menu/): su marcado, que él mismo dibuja, no es tocado por el script del menú de clase.
 

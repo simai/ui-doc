@@ -5,7 +5,7 @@ description: "Destaca una cifra en un panel con su etiqueta, valor, variación d
 
 # Tarjeta de indicador
 
-:badge[sf-tile-metric]{variant=outline scheme=on-surface size=1/2} :badge[1.6.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tile-metric]{value=1.6.4 variant=outline scheme=on-surface size=1/2}
 
 Esta tarjeta destaca una cifra en un panel de administración o una página de resumen: carga del servidor, espacio ocupado respecto de la cuota, visitas en comparación con la semana anterior, longitud de una cola o puestos de una licencia. Incluye la etiqueta, el valor y su unidad, la variación durante un periodo, un límite con su escala y un estado con una explicación breve.
 
@@ -172,12 +172,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-tile-metric>`, contrato `smart.tile-metric` versión `1.6.4` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente se muestra una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`). Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como grupo; se necesita una firma o `aria-label`; desde el teclado: pizarra-relacionada o plaqueta-búsqueda--una parada `Tab`: `Enter` abre un enlace, `Enter` o `Barra espaciadora` pulsa el botón. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tile-metric` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tile-metric` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tile-metric` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tile-metric` |
 
 ## Véase también
 

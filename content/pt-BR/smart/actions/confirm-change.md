@@ -5,7 +5,7 @@ description: "Apresente os valores anterior e proposto, a ação principal de co
 
 # Confirmação de alterações
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 A confirmação de alteração mostra o que muda antes de pedir aprovação: os valores anterior e proposto, um botão preenchido “Confirmar”, um botão discreto “Recusar” e o prazo para responder. Depois da resposta, fica visível apenas o resultado. Use-a para sugestões de um assistente, edições de um colega ou importações que exigem aprovação. Os botões emitem um evento; cabe ao aplicativo aplicar a alteração.
 
@@ -133,9 +133,9 @@ Os eventos são disparados no elemento e se propagam pela árvore do DOM. Seus n
 | | |
 |:---|:---|
 | Tag | `<sf-confirm-change>`, contrato `smart.confirm-change` versão `1.11.0` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, sujeito a mudanças nas próximas versões. Requer um aplicativo conectado por uma porta. |
 | Antes do código carregar | No placeholder. Veja [Layout antes do carregamento do código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Os leitores de tela anunciam o componente como uma região de página. O componente fornece o seu próprio nome. Teclas de navegação: `Tab`, `Enter` e `Space`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm-change` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm-change` |

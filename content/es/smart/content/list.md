@@ -5,7 +5,7 @@ description: "Crea filas a partir de datos y las agrupa por día o clave. Permit
 
 # Lista
 
-:badge[sf-list]{variant=outline scheme=on-surface size=1/2} :badge[1.26.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list]{value=1.27.0 variant=outline scheme=on-surface size=1/2}
 
 Usa la lista para objetos sobre los que el lector puede actuar, como conversaciones, mensajes, plantillas, archivos, participantes o versiones. El componente genera cada fila a partir de los datos, con un título y una segunda línea de texto secundario. Indica qué fila está abierta, reúne sus acciones en un menú, permite cambiar el nombre en la propia fila y solicita la siguiente página. El sitio carga y ordena los datos. La lista respeta ese orden y emite un evento con cada solicitud.
 
@@ -102,7 +102,50 @@ Sin líneas, la lista muestra [estado vacío](/es/smart/feedback/empty-state/); 
 :::example {id="smart-components/list/state-empty" label="Aún no hay correos."}
 :::
 
+### Error de carga
+
+`loadFailed()` • `sf-list-retry` • [Referencia](#métodos)
+
+Si la primera página no llega, la lista no muestra el estado vacío, sino un
+error: «No se pudo cargar la lista» con el botón «Reintentar» (`kind: 'error'`),
+«Acceso denegado» sin reintento (`no-access`) o el mensaje del anfitrión
+(`refused`). «Reintentar» vuelve a mostrar la carga y envía `sf-list-retry`;
+el siguiente `setItems` quita el error.
+
+:::example {id="smart-components/list/state-failed" label="Error con reintento y sin acceso"}
+:::
+
 ## Comportamiento
+
+### Datos desde un origen
+
+`data-sf-source` • `data-sf-fields`
+
+Con el atributo `data-sf-source`, la lista lee por sí misma un origen en el
+servidor: muestra la carga, las filas, el estado vacío o un error con
+«Reintentar», y repite la lectura por sí misma. Qué campo del registro será el
+nombre, la dirección y la imagen lo deciden los roles del origen, y
+`data-sf-fields` los redefine. `sf-pagination` con `data-sf-for` al lado pasa
+las páginas del mismo origen. Más información en
+[Datos de la página](/es/guide/smart-components/data/#datos-de-la-página-data-sf-source).
+
+El servidor puede imprimir la primera respuesta directamente en la lista con
+un islote `data-sf-data`: entonces la lista muestra las filas de inmediato y no
+envía la primera petición.
+
+```html
+<sf-list label="Correos" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "Factura de diciembre", "from": "Contabilidad"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
 
 ### Fila abierta
 
@@ -216,6 +259,7 @@ Cada atributo corresponde a una propiedad del elemento con el mismo nombre en ca
 | `detach(args: object\|string)` | objeto | Elimina una línea; el foco se traslada a la vecina. |
 | `rename(args: object\|string)` | objeto | Comienza a renombrar la cadena en el lugar, como F2. |
 | `openMenu(args: object\|string)` | objeto | Abre las acciones de la línea, como su «⋯» y Shift+F10. |
+| `loadFailed(args: object)` | objeto | La primera lectura falló y no hay nada que mostrar: en lugar del estado vacío, un error como en sf-search (sf-empty-state). `error`: origen no disponible, «Reintentar» envía `retry`; `no-access`: sin acceso; `refused`: mensaje del anfitrión (`text`), sin nada que pulsar. El siguiente `set-items` lo quita. El origen sf.data (`data-sf-source`) lo llama por sí mismo. |
 | `clearSelection()` | objeto | Quita la selección de todas las filas (`selection` `many`) y envía `select`. Rechazo (`empty`) si nada se ha seleccionado. |
 | `toggleChosen(args: object)` | objeto | Selecciona o quita la selección de una fila, como un clic, cuando ya esté seleccionada; `range` selecciona todas las filas desde la última pulsada (Shift). Rechazo si `selection` no `many`, la fila es desconocida o no accesible. |
 
@@ -228,6 +272,7 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | `sf-list-open` | `{ id: any, trigger: "pointer" \| "keyboard" }` | Solicitado el despliegue de la línea: presionar o Enter; la aplicación la despliega y registra `selected`. |
 | `sf-list-apply` | `{ action: string, scope: "entry" \| "selection", ids: array }` | Se ha seleccionado una de las acciones de la fila: `{action, scope: entry, ids}`; o una acción del panel de selección (`selection` `many`): `{action, scope: selection, ids}` con filas seleccionadas. |
 | `sf-list-rename` | `{ id: any, text: string }` | La fila se renombró en el lugar; el nuevo nombre es visible inmediatamente. Anule el evento para restaurar el anterior. |
+| `sf-list-retry` | objeto vacío | «Reintentar» en el error (`load-failed error`; vocabulario §5, `retry`): el componente muestra el indicador de carga y el anfitrión repite la misma petición (el origen sf.data lo hace por sí mismo). Cancelar el evento deja el error. |
 | `sf-list-attach` | `{ files: array, skipped: array }` | Se arrastraron archivos al lista (`accept-files`): se pide adjuntarlos aquí; `skipped` indica las carpetas omitidas. La lista misma no realiza la carga. |
 | `sf-list-select` | `{ chosen: array, count: number, total: number }` | El selector cambió (`selection` `many`): identificadores de las filas seleccionadas, su cantidad y el número de filas. El nombre del evento en el DOM — `sf-list-select`. |
 
@@ -235,13 +280,13 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-list>`, contrato `smart.list` versión `1.26.0` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-list>`, contrato `smart.list` versión `1.27.0` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | De prueba: puede cambiar en las siguientes versiones; funciona solo con la aplicación conectada a través del puerto. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente aparece una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`); mientras espera datos, el componente muestra su apariencia. Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como una lista; el nombre del componente lo establece él mismo; desde teclado: `Tab`, `↑`, `↓`, `Home`, `End`, `Enter`, `F2`, `Shift+F10`, `Tecla de menú`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list` |
 
 ## Véase también
 

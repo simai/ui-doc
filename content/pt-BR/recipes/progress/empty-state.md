@@ -53,7 +53,7 @@ Use densidade compacta para administrar estados vazios. Configuração `data-sf-
 
 | Parte | Componente | Configuração |
 |:---|:---|:---|
-| Rub | [Cabeçalho de página](/pt-br/smart/composite/page-header/) | Omit `count` e a `actions` Coloque a única ação no estado vazio, enquanto não houver registros. |
+| Título da seção | [Cabeçalho da página](/pt-br/smart/composite/page-header/) | Enquanto não houver registros, sem `count` e sem botão em `actions`: a única ação fica na tela vazia |
 | Estado vazio | [Estado vazio](/pt-br/smart/feedback/empty-state/) | `kind="no-data"`, `size="2"`, `heading-level="2"` e costume `heading` e `text` |
 | Primeira acção | [Botão](/pt-br/smart/actions/buttons/) | Lugar na `actions` slot usando o estilo padrão. |
 | Fenda | Fronteira | `radius-surface border border-outline-variant` espaço reservado para a lista |

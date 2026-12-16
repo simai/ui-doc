@@ -5,7 +5,7 @@ description: "業務画面の先頭に、パンくず、見出し、戻るボタ
 
 # ページヘッダー
 
-:badge[sf-header-page]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-page]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 業務画面の上部にパンくず、見出し、お気に入りの星、ページ操作、タブをまとめます。管理画面、SIMAI Pro、メールなど、サイドメニューのあるアプリでは共通の上部バーを置かず、[管理メニュー](/ja/sets/admin/admin-menu/)の横にある作業領域をこのヘッダーから始めます。メニューはセクションの位置を、ヘッダーは開いているページとそこで実行できる操作を示します。一般のサイトには[サイトヘッダー](/ja/smart/composite/site-header/)を使います。
 
@@ -176,12 +176,12 @@ description: "業務画面の先頭に、パンくず、見出し、戻るボタ
 | | |
 |:---|:---|
 | タグ | `<sf-header-page>`、契約 `smart.header-page`、バージョン `1.12.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると、読み込み中にブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ヘッダー全体に独自の ARIA ロールはありません。名前は要素が設定します。Tab で星と操作に移動し、Enter またはスペースで星を切り替えます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-page` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-page` |
 
 ## 関連項目
 

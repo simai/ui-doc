@@ -16,6 +16,7 @@ Dieses Kapitel enthält die Referenz zur Komposition: API, Werttypen von Routen,
 ## Kapitelübersicht
 
 - [API der Zusammenstellung und Darstellung](/de/guide/layouts/reference/api/)
+- [Textumbruch, Änderungen und Verlauf](/de/guide/layouts/reference/conversion-and-history/)
 - [Typen von Routenwerten](/de/guide/layouts/reference/value-types/)
 - [Eigener Typ](/de/guide/layouts/reference/custom-type/)
 - [Manifest Typ](/de/guide/layouts/reference/type-manifest/)

@@ -42,16 +42,16 @@ description: "기사 페이지의 structured-content 문서에 사용할 블록 
 | `content.quote` | | | `default` | `blockquote` |
 | `content.code` | `code` | `lang`, `title`, `numbers` | | `highlight` 컴포넌트 |
 | `content.divider` | | | | [구분선 컴포넌트](/ko/components/content/content-divider/) |
-| `content.table` | `rows`(셀은 텍스트), `caption` | `header`(row, column, both, none), `align` | | `table-frame` 유틸리티 |
+| `content.table` | `rows`(셀은 텍스트), `caption` | `header`(row, column, both, none), `align`(start, center, end, 열별), `widths`(각 열의 상대 비중, 페이지 출력용) | | `table-frame` 유틸리티 |
 | `content.figure` | `src`, `alt`, `width`, `height`, `caption` | `ratio`(auto, 1/1, 4/3, 3/2, 16/9, 21/9, 3/4), `fit`(cover, contain) | | [그림 컴포넌트](/ko/components/content/figure/) |
-| `content.file` | `href`, `label`, `mime`, `size`(바이트), `value`(저장소 키) | | | [`sf-file-download`](/ko/smart/actions/download-file/) 행에 파일 유형별 아이콘, 이름, 크기 표시 |
+| `content.file` | `href`, `label`, `mime`, `size`(바이트), `value`(저장소 키) | | | [`sf-file-download`](/ko/smart/actions/download-file/) 행에 파일 유형별 아이콘, 이름, 크기 표시. 주소와 이름이 모두 없으면 아무것도 표시하지 않음 |
 | `content.alert` | `title`(텍스트) | `status`(neutral, info, success, warning, error), `appearance`(default, outlined, flat) | `default` | `sf-alert` 클래스 |
 | `content.details` | `summary`(텍스트) | `open`, `layout`(surface, lines) | `default` | 스크립트 없이 펼칠 수 있는 `details` |
 | `content.tabs` | `label` | | `tabs`: `content.tab` | `tabs` 컴포넌트 |
 | `content.tab` | `label` | | `default` | 탭 패널 |
 | `content.steps` | | `current`, `layout`(timeline, list) | `steps`: `content.step` | [절차 단계 컴포넌트](/ko/components/content/procedure/) |
 | `content.step` | `title`(텍스트) | | `default` | 절차의 한 단계 |
-| `content.grid` | | `columns`(1~4), `gap`(0~4) | `default` | `grid` 유틸리티, 휴대전화에서는 열 하나 |
+| `content.grid` | | `columns`(1~4), `gap`(0~4) | `default` | `grid` 유틸리티, 휴대전화에서는 열 하나. 아무것도 그리지 않는 블록은 셀을 받지 않음 |
 | `content.card` | `title`(텍스트), `action_icon`, `action_label`, `action_href`. 카드 머리글에 제목과 끝쪽의 아이콘 버튼 하나를 표시합니다. 버튼은 동작 필드 세 개를 모두 지정해야 나타납니다. | `variant`(default, plain) | `default` | [카드 컴포넌트](/ko/components/content/card/) |
 | `content.media` | `src`, `alt`, `width`, `height` | `side`(left, right), `ratio` | `default` | `grid` 유틸리티와 `figure` 컴포넌트 |
 | `content.html` | `markup` | | | html@1의 허용된 부분집합 |
@@ -60,6 +60,8 @@ description: "기사 페이지의 structured-content 문서에 사용할 블록 
 | `content.outlet` | | | | 레이아웃에서 페이지를 그릴 위치 |
 
 텍스트 필드(`content`, `title`, `summary`, `caption`, 표의 셀)는 [구조화된 텍스트](/ko/guide/layouts/content-and-data/structured-text/) 형식입니다. 모든 링크와 이미지 주소에는 문서의 URL 규칙이 적용됩니다. 허용되지 않은 주소는 `unsafe_url` 오류로 거부합니다.
+
+데이터가 없는 블록은 아무것도 표시하지 않습니다. 주소와 이름이 모두 없는 파일은 빈 문단처럼 페이지에 그려지지 않습니다. 공간을 차지하지 않고 그리드 셀이 되지 않으며 이웃 블록의 여백도 바꾸지 않습니다. 저장소 주소(`media:<id>`)는 이름 대신 표시되지 않습니다. 편집기에서는 이런 파일이 아이콘과 빈 이름이 있는 행으로 남아 무엇을 채워야 하는지 보여 줍니다. 그리드(`content.grid`와 `layout.grid`)는 아무것도 그리지 않는 블록에 셀을 주지 않습니다.
 
 ## 유형 스키마 외의 규칙
 
@@ -98,3 +100,5 @@ const { html } = await SF.Composition.render(layout, { content: pageDocument });
 ## 편집기 매개변수
 
 매개변수를 지원하는 각 유형에는 편집기 매니페스트가 있습니다. 매개변수마다 `key`, `choices`, `default`, 표시 조건을 갖는 필드 하나를 정의합니다. 각 필드는 공개된 종류(선택, 정수, 텍스트, 토글) 중 하나입니다. 콘텐츠 편집기는 이 정의로 블록의 설정 폼을 생성합니다.
+
+`content.table`의 정렬 `align`과 너비 `widths`는 열별로 지정합니다. 매니페스트에서는 `each: "column"`이 있는 필드이며 편집기는 표 안에서 바로 이 값을 수정합니다. 목록 대신 값 하나(`"align": "center"`, `"widths": 40`)를 쓰면 모든 열에 같은 값을 적용한 것으로 읽고, 검증 과정에서 문서 자체를 다시 쓰지 않습니다. 이미지와 파일의 주소 필드에는 `property.format: "media"`가 지정되어 있어 편집기가 업로드를 제안할 수 있으며, 일반 주소도 그대로 유효합니다. 자세한 내용은 [편집기 매니페스트](/ko/sets/editor/blocks/#편집기-매니페스트)를 참고하세요.

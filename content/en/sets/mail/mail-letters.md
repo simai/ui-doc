@@ -5,7 +5,7 @@ description: "Search the user’s emails by title, sort them, and open, copy, re
 
 # Email list
 
-:badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-letters]{value=1.1.3 variant=outline scheme=on-surface size=1/2}
 
 The email list shows the user’s messages in the editor. Users can search by title, choose a sort order, open an email, or choose Copy, Rename, or Delete from the row’s ⋯ menu. The component reports the user’s choice. The application supplies, stores, and updates the emails. Use the list on the first page of the email editor.
 

@@ -5,7 +5,7 @@ description: "ドロップダウンの選択肢や汎用のリスト行を表示
 
 # リスト項目
 
-:badge[sf-list-item]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-item]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 [ドロップダウン](/ja/smart/navigation/dropdown/)の選択肢として、値、ラベル、外観（テキスト、アイコン、チェック、アバター、色マーカー）を指定します。一覧、フォーカス、選択、フォームの値はドロップダウンが管理します。管理画面、チャット、エディターでは独立した[一覧の行](#一覧の行)としても使え、補足行、選択、キーボード操作、`sf-sortable` による並べ替えに対応します。
 
@@ -168,13 +168,13 @@ description: "ドロップダウンの選択肢や汎用のリスト行を表示
 
 | | |
 |:---|:---|
-| タグ | `<sf-list-item>`、契約 `smart.list-item`、バージョン `1.7.1` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-list-item>`、契約 `smart.list-item`、バージョン `1.7.2` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。製品で使用されていますが、今後のリリースで変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="line"` を出力し、コード読み込み中は 1 行分のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 独自の読み上げロールはありません。ラベルまたは `aria-label` が必要です。上下左右の矢印キー、`Home`、`End`、`Enter`、スペースキー、`Escape` が使えます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-item` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-item` |
 
 ## 関連項目
 

@@ -5,7 +5,7 @@ description: "اعرض المجلّدات أو الأقسام في شجرة قا
 
 # العرض الشجري
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[2.5.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=2.7.0 variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 تقدم الشجرة قائمة متداخلة، مثل المجلدات والملفات أو أقسام الموقع أو فئات الكتالوج. يمكن للمستخدمين توسيع الفروع وتحديد العناصر باستخدام الماوس أو لوحة المفاتيح. كل إدخال هو [عقدة شجرة](#عقدة-شجرية)، `<sf-tree-item>`. للحصول على مجموعة مسطحة قصيرة، استخدم قائمة عادية. لمسار الصفحة الحالية، استخدم [مسار التنقّل](/ar/smart/navigation/breadcrumbs/).
 
@@ -113,6 +113,18 @@ description: "اعرض المجلّدات أو الأقسام في شجرة قا
 :::example {id="smart-components/tree/sizes" label="ثلاثة أحجام"}
 :::
 
+### الكثافة
+
+`data-sf-density` • [الكثافة](/ar/guide/size-and-type/density/)
+
+في الكثافة المضغوطة (`data-sf-density="compact"` على جذر الشاشة أو
+اللوحة) تنزل أسطر الشجرة درجة واحدة مع الأزرار والحقول. لا توجد سمة كثافة
+منفصلة؛ و`size` الصريح أقوى من الكثافة. على الهاتف النموذجان متطابقان: الكثافة
+لا تعمل هناك.
+
+:::example {id="smart-components/tree/density" label="عادية ومضغوطة" preview=inline}
+:::
+
 ### عرض شجري ثابت
 
 `static` • [مرجع السمة](#السمات)
@@ -123,6 +135,16 @@ description: "اعرض المجلّدات أو الأقسام في شجرة قا
 :::
 
 ## السلوك
+
+### البيانات من مصدر
+
+`data-sf-source` • `data-sf-fields`
+
+مع السمة `data-sf-source` تقرأ الشجرة المصدر على الخادم بنفسها وتفتح الفروع بقراءات جديدة. ما دامت الدفعة الأولى قيد التحميل يظهر سطر «جارٍ التحميل…» و`aria-busy`. إذا فشلت القراءة: «تعذّر تحميل الشجرة» مع «إعادة المحاولة» (الحدث `sf-tree-retry` مع `{id: null}`)، أو «لا صلاحية وصول»، أو عبارة الخادم؛ والاستجابة بلا سجلات شجرة فارغة، لا خطأ. من دون مصدر يشغّل الشيءَ نفسه الإعدادُ `loading` والطريقة `loadFailed()`. التفاصيل في [بيانات الصفحة](/ar/guide/smart-components/data/#بيانات-الصفحة-data-sf-source).
+
+```html
+<sf-tree aria-label="الأقسام" data-sf-source="sections" data-sf-endpoint="/data"></sf-tree>
+```
 
 ### بنود تُنشأ من البيانات
 
@@ -220,6 +242,7 @@ tree.items = await fetchFolders();
 | `size` | string | `1` | `1/2`, `1`, `2` | خطوة الصفوف على سلم الحجم: عمود شيفرون وأيقونة النوع هي رمز الخطوة، الصف ارتفاع التحكم، اسم النص ؛ الخطوة المستوى يتبع (العمود  —  فجوة الصف) |
 | `static` | boolean | false | — | هيكل يظهر في النص، للوثائق: قائمة متداخلة (وليس شجرة دور)، كل مستوى يظهر، لا شيفرون، لا توقف علامة التبويب، لا تحوم، صفوف ارتفاع سطر نصي، أسماء في وجه الرمز، ملاحظات بعدهم. ترميز الصنف هو.sf-tree-static |
 | `reorder` | boolean | false | — | يمكن سحب الإدخال إلى مكان آخر في الشجرة: قبل أو بعد صف، أو في مجلد أو صفحة ؛ تسأل الشجرة مع نقل "الرموز، الوالد، من قبل" ولا تحرك أي شيء بنفسها |
+| `loading` | نعم/لا | لا | — | القراءة الأولى قيد التنفيذ: بدل الشجرة الفارغة سطر «جارٍ التحميل…» (sf-empty-state processing inline، الكلمة `loading`) و`aria-busy`. تنهيه `items` و`load-failed`؛ ويضبطه مصدر sf.data (`data-sf-source`) بنفسه. |
 | `accept-records` | boolean | false | — | يأخذ الإدخال سجلات تم سحبها من قائمة (التطبيق / x-sf-records — son) |
 | `accept-files` | boolean | false | — | إدخال يأخذ الملفات المسحوبة من الكمبيوتر |
 | `selected` | string | فارغ | — | معرف الإدخال الحالي ( — 18.2) ؛ مع اختيار العديد، ضغط واحد الماضي |
@@ -246,6 +269,7 @@ tree.items = await fetchFolders();
 | `focusEntry(args: object)` | object | يحرك التركيز إلى إدخال، ويرسمه أولا عندما تمسكه النافذة خارجا. |
 | `expandAll()` | object | فتح كل فرع غير معطل؛ تبديل لكل فتح |
 | `collapseAll()` | object | يغلق كل فرع مفتوح |
+| `loadFailed(args: object)` | كائن | فشلت القراءة الأولى ولا شيء للعرض: بدل الشجرة الفارغة يظهر خطأ كما في sf-list (sf-empty-state). `error`: المصدر غير متاح، و«إعادة المحاولة» ترسل `retry {id: null}`؛ `no-access`: لا صلاحية وصول؛ `refused`: عبارة المضيف (`text`)، ولا شيء للنقر. تزيله `items` التالية. يستدعيه مصدر sf.data (`data-sf-source`) بنفسه. |
 | `onToggle(handler: function, options?: object\|boolean)` | object | يضيف مستمعًا لـ sf-tree-toggle من أي عنصر في الشجرة ؛ يتم استدعاء المعالج مع (البند، التفاصيل، الحدث). |
 
 #### الأحداث
@@ -257,7 +281,7 @@ tree.items = await fetchFolders();
 | `sf-tree-open` | `{ id: any, value: string }` | اضغط على اسم الإدخال أو أدخل على ورقة بدون رابط (المفردات 1.1.5  —  5 مفتوحة) |
 | `sf-tree-select` | `{ ids: array, id: any, selected: boolean }` | تم تغيير التحديد: معرفات هو التحديد كله، معرف إدخال الضغط وتحديد ما إذا كان يتم تحديده الآن (المفردات  —  5 حدد) |
 | `sf-tree-toggle` | `{ id: any, open: boolean, value: string }` | فتح أو إغلاق فرع (المفردات  — 5 تبديل) |
-| `sf-tree-retry` | `{ id: any, value: string }` | أعد المحاولة في صف خطأ فرع كسول لإعادته إلى التحميل. يقوم المضيف بتحميل أطفاله مرة أخرى ويزود عناصر جديدة. |
+| `sf-tree-retry` | `{ id: any, value: string }` | «إعادة المحاولة» (القاموس §5، `retry`): في سطر خطأ فرع كسول `{id, value}`، فيعرض الفرع مجددًا «جارٍ التحميل…»، ويحمّل المضيف أبناءه مرة أخرى ويمرّر `items` جديدة؛ وفي خطأ الشجرة كلها (`load-failed error`) `{id: null, value: null}`، فتعرض الشجرة سطر التحميل، ويقرأ المضيف الشجرة من جديد (ويفعل مصدر sf.data الأمرين بنفسه). إلغاء الحدث يُبقي سطر الخطأ أو الخطأ. |
 | `sf-tree-move` | `{ ids: array, parent: any, before: any, source: string }` | تم إسقاط السجلات المسحوبة من قائمة على مدخل، أو تم سحب إدخال الشجرة إلى مكان آخر (إعادة الترتيب): طلب نقلها - إلى الأصل (صفر: المستوى الأعلى)، قبل الإدخال قبل (صفر: في النهاية) (المفردات  — 5 الخطوة) ؛ الشجرة لا تتحرك أي شيء في حد ذاته |
 | `sf-tree-attach` | `{ files: array, parent: any }` | تم إسقاط الملفات على إدخال: طلب إرفاقها هناك (المفردات  — 5 مرفق)؛ الشجرة لا يحمل أي شيء في حد ذاته |
 | `sf-tree-window` | `{ first: number, last: number }` | مع أكثر من 300 إدخالات مرئية، يتم رسم أي منها ( — 18.4) |
@@ -266,13 +290,13 @@ tree.items = await fetchFolders();
 
 | | |
 |:---|:---|
-| الوسم | `<sf-tree>`، عقد `smart.tree` الإصدار `2.5.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-tree>`، عقد `smart.tree` الإصدار `2.7.0` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | الخادم يحتفظ بمساحة مع هيكل عظمي القائمة (`data-sf-skeleton="menu"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | شجرة اسمه. توريد تسمية أو `aria-label`. يدعم `Tab`، `↑`، `↓`، `←`، `→`، `Home`، `End`، `Enter`، `Space`، ونوع رأس. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree` |
 
 ### `<sf-tree-item>`
 
@@ -338,13 +362,13 @@ tree.items = await fetchFolders();
 
 | | |
 |:---|:---|
-| الوسم | `<sf-tree-item>`، عقد `smart.tree-item` الإصدار `1.3.5` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-tree-item>`، عقد `smart.tree-item` الإصدار `1.4.0` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | الخادم يحتفظ بمساحة مع هيكل عظمي خط (`data-sf-skeleton="line"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | البند شجرة. توفير تسمية أو `aria-label`. يدعم `↑`، `↓`، `←`، `→`، `Home`، `End`، `Enter`، و`Space`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree-item` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree-item` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree-item` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree-item` |
 
 ## انظر أيضًا
 

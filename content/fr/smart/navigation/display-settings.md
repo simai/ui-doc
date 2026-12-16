@@ -5,7 +5,7 @@ description: "Un bouton ouvre un panneau pour régler la taille du texte, les co
 
 # Réglages d’affichage
 
-:badge[sf-display-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-display-settings]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Les visiteurs peuvent agrandir le texte, choisir des couleurs plus contrastées, augmenter les espacements, afficher les images en niveaux de gris, les masquer ou arrêter les animations. Le panneau enregistre ces préférences. Le noyau de SIMAI Framework les applique sur toutes les pages, même si le panneau n’y figure pas. Utilisez-le sur le site d’une bibliothèque, d’une école ou d’une administration dont les visiteurs demandent des réglages visuels. Le guide [Réglages d’affichage](/fr/guide/accessibility/display-settings/) explique comment ces réglages complètent les exigences d’accessibilité du site.
 
@@ -131,12 +131,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-display-settings>`, contrat `smart.display-settings`, version `1.3.0` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Groupe à nommer par un libellé ou `aria-label`. Tab parcourt les boutons, Entrée ou Espace les active. En mode `disclosure`, Échap ferme le panneau et redonne le focus à son bouton. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/display-settings` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-display-settings` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/display-settings` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-display-settings` |
 
 ## Voir aussi
 

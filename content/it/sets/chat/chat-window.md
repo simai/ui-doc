@@ -5,7 +5,7 @@ description: "La finestra riunisce elenco delle conversazioni, conversazione ape
 
 # Finestra di chat
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{value=1.15.0 variant=outline scheme=on-surface size=1/2}
 
 La finestra della chat comprende l’elenco delle conversazioni, la conversazione aperta, il campo di composizione, il selettore dell’interlocutore e I miei file. Il Loader ne carica automaticamente le parti: [Elenco delle conversazioni](/it/sets/chat/chat-threads/), [Flusso](/it/smart/content/list-feed/), [Campo di composizione](/it/sets/chat/chat-composer/), [Selettore dell’interlocutore](/it/sets/chat/chat-interlocutor/) e [Messaggio della chat](/it/sets/chat/chat-message/). Usala quando ti serve una chat completa.
 
@@ -128,7 +128,7 @@ Le richieste sono `member.add`, `member.remove`, `member.role`, `member.transfer
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-87018fb0417e`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

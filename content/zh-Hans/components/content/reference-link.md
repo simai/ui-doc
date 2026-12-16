@@ -6,7 +6,7 @@ profile: reference
 
 # 参考链接
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.4.3 variant=outline scheme=on-surface size=1/2}
 
 参考链接会显示带简要说明的跳转：路径、来源、记录标识符。整个卡片是可点击区域。对于无说明的普通文本链接，请使用 [链接](/zh-hans/components/navigation/link/)。
 

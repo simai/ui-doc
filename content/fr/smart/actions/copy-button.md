@@ -5,7 +5,7 @@ description: "Copiez une valeur ou le texte d’un élément. Une coche indique 
 
 # Bouton de copie
 
-:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-copy]{value=1.7.9 variant=outline scheme=on-surface size=1/2}
 
 Le bouton place une clé, une commande ou un lien dans le presse-papiers. Son icône devient brièvement une coche et les lecteurs d’écran annoncent « Copié ». Si le presse-papiers est indisponible, le bouton sélectionne le texte pour permettre une copie manuelle.
 
@@ -246,12 +246,12 @@ Les noms des variables publiques sont stables. Définissez-les sur le composant 
 | | |
 |:---|:---|
 | Balise | `<sf-button-copy>`, contrat `smart.button-copy`, version `1.7.9` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant fonctionne dans Studio. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran l’annoncent comme un bouton. Indiquez de préférence un libellé ou `aria-label`. Commandes au clavier : `Tab`, `Enter`, `Espace`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-copy` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-copy` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-copy` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-copy` |
 
 ## Voir aussi
 

@@ -5,7 +5,7 @@ description: "Build collapsible sections from data or markup for field groups, s
 
 # Accordion
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.6 variant=outline scheme=on-surface size=1/2}
 
 An accordion divides content into sections that open and close when their headings are activated. Use it for record fields, settings, or FAQs. Define sections with data or `<details>` elements. Sizes, variants, markers, and single-open behavior match the class-based accordion. To switch between views of the same object, use [tabs](/en/smart/navigation/tabs/).
 
@@ -177,12 +177,12 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-accordion>`, contract `smart.accordion`, version `1.2.6` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Works in Studio and may change in future releases. Verification in products is pending. |
 | Before the code loads | While the code loads, a block skeleton occupies the component’s space. The server sets `data-sf-skeleton="block"`. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | The component sets its own accessible name. Keyboard controls: `Tab`, `Enter`, `Space`, `↓`, `↑`, `Home`, `End`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/accordion` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-accordion` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/accordion` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-accordion` |
 
 ## See also
 

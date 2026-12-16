@@ -5,7 +5,7 @@ description: "A complete chat window using a host port, with a conversation list
 
 # Chat window
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{value=1.15.0 variant=outline scheme=on-surface size=1/2}
 
 The chat window includes the conversation list, open conversation, composer, chat partner selector, and My Files. The Loader fetches its parts automatically: [Conversation list](/en/sets/chat/chat-threads/), [Feed](/en/smart/content/list-feed/), [Chat composer](/en/sets/chat/chat-composer/), [Chat partner selector](/en/sets/chat/chat-interlocutor/), and [Chat message](/en/sets/chat/chat-message/). Use this component for a complete chat interface.
 
@@ -128,7 +128,7 @@ The `member.add`, `member.remove`, `member.role`, `member.transfer`, and `member
 
 ## API reference
 
-This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-22467e65a6a9`. It updates with each release. To correct a description, edit the manifest.
+This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-87018fb0417e`. It updates with each release. To correct a description, edit the manifest.
 
 Each attribute has a corresponding camelCase property on the element, for example `search-placeholder` becomes `searchPlaceholder`. The property for `template` is `templateName`.
 

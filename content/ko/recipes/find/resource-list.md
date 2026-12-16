@@ -46,7 +46,7 @@ description: "사이트, 주문, 사용자 등 같은 유형의 레코드를 제
 
 | 요소 | 요소 | 설정 |
 |:---|:---|:---|
-| 제목, 경로 및 숫자 | [페이지 제목](/ko/smart/composite/page-header/) | `heading`, `count`; 길은 [빵 부스러기](/ko/smart/navigation/breadcrumbs/) 슬롯 `path` 안에서 이루어집니다. |
+| 제목, 경로 및 개수 | [페이지 헤더](/ko/smart/composite/page-header/) | `heading`, `count`; 경로는 `path` 슬롯의 [브레드크럼](/ko/smart/navigation/breadcrumbs/) |
 | 핵심 행동 | [버튼](/ko/smart/actions/buttons/) | `actions` 슬롯에서 기본적으로, 기본 색상으로 채워진 이미지가 한 장 표시됩니다. |
 | 두 번째 단계 | [버튼](/ko/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"` |
 | 검색 | [텍스트 상자](/ko/smart/forms/inputs/) | `input-type="search"`, `icon-start="search"`, `aria-label` |

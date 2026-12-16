@@ -6,7 +6,7 @@ profile: reference
 
 # الشكل التوضيحي
 
-:badge[sf-figure]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-figure]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 يعرض الشكل صورة أو فيديو أو رسم توضيحي بنسبة عرض إلى ارتفاع تم اختيارها مع تعليق أدناه. استخدمه عندما تحتاج الصورة إلى تعليق توضيحي أو عندما تشارك العناصر الموجودة في مقالة أو معرض نسبة إطار. يستخدم عناصر `figure` و `figcaption` الأصلية وليس لديه JavaScript من تلقاء نفسه.
 

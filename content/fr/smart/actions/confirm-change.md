@@ -5,7 +5,7 @@ description: "Présentez les valeurs actuelles et proposées, le délai de répo
 
 # Confirmation d’une modification
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 La carte présente chaque valeur avant et après la modification proposée, puis attend une décision. « Confirmer » est le bouton principal, sur fond plein ; « Refuser » est plus discret. Le délai de réponse figure sous les boutons. Après la réponse, seul le résultat reste affiché. Utilisez cette carte pour examiner la suggestion d’un assistant, la modification d’un collègue ou un import avant son enregistrement. La carte émet un événement : c’est l’application qui applique la décision.
 
@@ -133,9 +133,9 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-confirm-change>`, contrat `smart.confirm-change`, version `1.11.0` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Prototype susceptible d’évoluer dans les prochaines versions. Son fonctionnement exige une application connectée via le port. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran annoncent une région de la page. Le composant fournit lui-même son nom accessible. Commandes au clavier : `Tab`, `Enter`, `Espace`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm-change` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm-change` |

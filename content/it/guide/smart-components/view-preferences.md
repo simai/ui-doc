@@ -20,7 +20,7 @@ Il componente gestisce il valore, un semplice oggetto JSON. Legge solo i campi c
 
 ## Campi del valore
 
-Questi campi provengono da `persistence.view_preference` nei manifesti per la versione `ui-22467e65a6a9` e i relativi pacchetti. Questo riferimento viene aggiornato con i manifesti.
+Questi campi provengono da `persistence.view_preference` nei manifesti per la versione `ui-87018fb0417e` e i relativi pacchetti. Questo riferimento viene aggiornato con i manifesti.
 
 ### `<sf-resizer>`
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Figure
 
-:badge[sf-figure]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-figure]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 Une illustration affiche une image, une vidéo ou un dessin aux proportions choisies et peut recevoir une légende en dessous. Utilisez-la lorsqu’une image a besoin d’une légende ou lorsque les éléments d’un article ou d’une galerie doivent partager le même format. Le composant utilise les éléments natifs `figure` et `figcaption` et ne possède pas de script JavaScript propre.
 

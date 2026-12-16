@@ -5,7 +5,7 @@ description: "Muestra una columna desplazable con las entradas recientes abajo, 
 
 # Secuencia de publicaciones
 
-:badge[sf-list-feed]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-feed]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 El feed es una columna desplazable que muestra las entradas más recientes al final. Sirve para conversaciones, comentarios de tareas, historiales, registros de actividad o mensajes de progreso. Al cargar entradas anteriores por arriba, conserva la posición de lectura. Una entrada nueva desplaza la columna hasta el final solo si el lector ya estaba allí o si se trata de una entrada suya.
 
@@ -54,6 +54,16 @@ La respuesta que llega en partes es un flujo: en el registro `growing: true`, mi
 :::
 
 ## Comportamiento
+
+### Datos desde un origen
+
+`data-sf-source` • `data-sf-fields`
+
+Con el atributo `data-sf-source`, el feed lee por sí mismo un origen en el servidor. Mientras llega la primera página, en lugar del estado vacío se ve una fila con spinner «Cargando entradas». Si la lectura falla, se muestra «No se pudieron cargar las entradas» con «Reintentar» (evento `sf-list-feed-retry`), «Acceso denegado» o el mensaje del servidor; una respuesta sin registros muestra el estado vacío habitual. Sin origen, lo mismo se activa con el ajuste `loading` y el método `loadFailed()`. Más información en [Datos de la página](/es/guide/smart-components/data/#datos-de-la-página-data-sf-source).
+
+```html
+<sf-list-feed label="Historial del pedido" data-sf-source="order-events" data-sf-endpoint="/data"></sf-list-feed>
+```
 
 ### Historia temprana
 
@@ -118,6 +128,7 @@ Cada método, excepto `isAtLatest()`, devuelve un resultado: `{outcome: 'applied
 | :--- | :--- | :--- | :--- | :--- |
 | `changes` | cadena | `content` | `content`, `revision` | ¿Cómo se comparan dos registros con un `id`? |
 | `has-more` | sí/no | ninguno | — | Hay una historia antigua: se ve el botón «Antes», y alcanzar su cima lo pide. |
+| `loading` | sí/no | no | — | Primera página en camino: en lugar del estado vacío, sf-empty-state processing inline, spinner y «Cargando entradas» (`loading-text`), y nunca «Aún no hay entradas». Lo terminan `set-items` y `load-failed`. |
 | `label` | cadena | — | — | Nombre accesible del área; vacío — «Pista» en el idioma de la página. |
 | `live` | cadena | `polite` | `polite`, `off` | polite — la grabación ajena completa se indica una vez. off — indica la aplicación mediante `announce()` o nadie. |
 | `items` | lista: objeto | `[]` | — | Registros en orden de presentación, primero los antiguos; datos normales, cada uno tiene `id`. |
@@ -145,6 +156,7 @@ Cada atributo corresponde a una propiedad del elemento con el mismo nombre en ca
 | `redraw(args?: object\|string)` | objeto | Dibuja de nuevo un registro o todos los registros cuando cambian los datos propios de la función de dibujo. |
 | `requestEarlier()` | objeto | Pide una historia temprana, como un botón y el logro del tope; mientras el pedido no se complete, nada. |
 | `earlierFailed()` | objeto | La aplicación no pudo cargar la historia anterior: se puede presionar nuevamente el botón. |
+| `loadFailed(args: object)` | objeto | La primera lectura falló y no hay nada que mostrar: en lugar del estado vacío, un error como en sf-search (sf-empty-state). `error`: origen no disponible, «Reintentar» envía `retry`; `no-access`: sin acceso; `refused`: mensaje del anfitrión (`text`), sin nada que pulsar. El siguiente `set-items` lo quita. El origen sf.data (`data-sf-source`) lo llama por sí mismo. |
 | `scrollToLatest(args?: object)` | objeto | Scrolla hasta el último registro; con `focus` el foco se traslada a él. |
 | `announce(args: object\|string)` | objeto | Habla una vez a través de la área amable de la cinta (se recorta hasta 240 caracteres). |
 | `isAtLatest()` | sí/no | ¿Se ve el final de la cinta? |
@@ -156,6 +168,7 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | Evento | `detail` | Cuándo se emite |
 | :--- | :--- | :--- |
 | `sf-list-feed-load-more` | `{ direction?: any, before: any }` | Se solicitó una historia anterior: `{direction: before, before}`. Anulación del evento — lo mismo que `earlierFailed()`. |
+| `sf-list-feed-retry` | objeto vacío | «Reintentar» en el error (`load-failed error`; vocabulario §5, `retry`): el componente muestra el indicador de carga y el anfitrión repite la misma petición (el origen sf.data lo hace por sí mismo). Cancelar el evento deja el error. |
 | `sf-list-feed-begun` | `{ id: any }` | Llegó un registro creciente. |
 | `sf-list-feed-chunk` | `{ id: any, revision?: string }` | La entrada creciente cambió y se rehacerá en el lugar. |
 | `sf-list-feed-completed` | `{ id: any }` | El mensaje dejó de crecer enteramente. |
@@ -166,13 +179,13 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-list-feed>`, contrato `smart.list-feed` versión `1.5.5` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-list-feed>`, contrato `smart.list-feed` versión `1.6.0` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | De prueba: puede cambiar en las siguientes versiones; funciona solo con la aplicación conectada a través del puerto. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como una región de la página; el nombre del componente lo establece él mismo; desde el teclado: `Tab`, `Enter`, `Barra espaciadora`, `↑`, `↓`, `Home`, `End`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-feed` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-feed` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-feed` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-feed` |
 
 ## Véase también
 

@@ -5,7 +5,7 @@ description: "显示当前语言代码的按钮可打开语言菜单并切换站
 
 # 语言选择器
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{value=1.10.4 variant=outline scheme=on-surface size=1/2}
 
 使用语言选择器切换网站语言。页头通常使用一个带图标和当前语言代码的按钮，点击后打开菜单；当语言达到八种时，菜单中出现搜索框。在设置页可以横排展示各语言，在表单中也可作为字段使用。适合网站页头和个人资料设置。
 
@@ -88,6 +88,15 @@ description: "显示当前语言代码的按钮可打开语言菜单并切换站
 `size` 使用统一尺寸档位：`1/3`、`1/2`、`1`（默认）、`2`、`3`。按钮和分段控件与同档的[按钮](/zh-hans/smart/actions/buttons/)等高。菜单行有两档：截至 `1/2` 使用较低的行高，从 `1` 起使用较高的行高。站点页头建议用 `1/2`，与旁边的主题切换按钮等高。
 
 :::example {id="smart-components/language/sizes" label="从 1/3 到 3 的尺寸档位" preview=inline}
+:::
+
+### 密度
+
+`data-sf-density` · [密度](/zh-hans/guide/size-and-type/density/)
+
+在紧凑密度下（在屏幕或面板的根元素上设置 `data-sf-density="compact"`），语言切换器与按钮和字段一起降低一级。没有单独的密度属性；显式的 `size` 优先于密度。在手机上两个示例相同：那里密度不生效。
+
+:::example {id="smart-components/language/density" label="常规与紧凑" preview=inline}
 :::
 
 ## 状态
@@ -211,7 +220,7 @@ picker.addEventListener('change', (event) => {
 
 ### 在地下室
 
-页脚可将语言与其他链接并排放置。`trigger="name"` 将当前语言名显示为链接，沿用所在位置的颜色和字号；`size="1/2"` 与页脚的小号文字匹配。打开的菜单与页头按钮相同。
+页脚中语言与其他链接并排放置：`trigger="name"` 将当前语言名显示为链接，沿用所在位置的颜色和字号，因此页脚的小号文字也决定了它的大小。打开的菜单与页头按钮相同。
 
 :::example {id="smart-components/language/footer" label="页脚中的语言" preview=sandbox log="change" log_console=true log_open=false}
 :::
@@ -235,10 +244,11 @@ picker.addEventListener('change', (event) => {
 
 | 属性 | 类型 | 默认值 | 值 | 作用 |
 | :--- | :--- | :--- | :--- | :--- |
-| `languages` | 字符串 | 空 | — | 以空格或逗号分隔的 BCP 47 语言代码，如“ru en de ar”或“pt-BR”。每种语言有本名及英文名。支持的语言名称随组件提供（data/names.json、CLDR），其他名称由浏览器的 Intl.DisplayNames 提供。设置 items 会覆盖本属性。 |
-| `href` | 字符串 | 空 | — | 各语言的站点地址模板，包含 `{code}`。例如“/{code}/”可生成 `/zh-hans/` 和 `/en/`。语言记录自身的 `href` 优先。选中带地址的语言时将跳转到该地址。 |
+| `languages` | 字符串 | 空 | — | 语言为以空格或逗号分隔的 BCP 47 代码：“ru en de ar”、“pt-BR”。每种语言以其自身语言和英语命名：56 种受支持语言的名称随组件提供（`data/names.json`，CLDR），其他语言由浏览器命名（`Intl.DisplayNames`）。设置了 `published` 时由它取代，设置了 `items` 时取代两者。 |
+| `published` | 字符串 | 空 | — | 网站已发布语言的代码（“en ru ar”；每个为 SIMAI 语言注册表中的区域设置、slug 或别名）：本地化标准 §6 的切换器（1.10.0）。列表取自注册表（`SF.locales`，核心）：已发布语言按注册表顺序排列，每种语言使用注册表中以其自身语言书写的名称，以注册表 slug 作为地址段（zh-Hans 为 zh-hans），并使用注册表中的书写方向；注册表中没有的代码会被跳过（所有者决定 C278）。它取代 `languages`；设置了 `items` 时取代两者。如果核心不发布注册表，这些代码按 `languages` 读取。 |
+| `href` | 字符串 | 空 | — | 网站各语言地址的模板：`{code}` 为 BCP 47 语言代码，`{slug}` 为其地址段（注册表 slug，`zh-hans`；否则为小写代码），`{path}` 为本页路径的其余部分。“/{code}/”生成 /ru/ 和 /en/；“/{slug}/{path}”是本地化标准 §6 的规则（1.10.0）：在 /ru/framework/button/?tab=api#props 上，英语行指向 /en/framework/button/?tab=api#props——语言段被替换，路径其余部分、查询和锚点保留（如果页面路径不以语言开头，则不保留任何内容）。具有自己 `href` 的语言保留该地址。带地址的语言通过跳转切换，而不是在页面上应用，其菜单行是真正的链接：带此 `href` 和 `hreflang` 的锚点，当前页面语言带 `aria-current="page"`。 |
 | `missing` | 字符串 | 空 | — | 当前页面没有译文的语言代码（如“de fr”）。这些语言仍出现在列表中，名称下方显示“暂无译文，将打开首页”，选中后进入相应语言的首页。 |
-| `home` | 字符串 | 空 | — | 各语言首页地址的模板，使用 {code}（如“/{code}/”），作为 missing 中所列语言的目标。省略后使用该语言的 href。 |
+| `home` | 字符串 | 空 | — | 各语言首页地址的模板，使用 `{code}` 或 `{slug}`（“/{slug}/”），作为 `missing` 中所列语言的目标。未设置时，缺失的语言使用自己的 `href`。 |
 | `mode` | 字符串 | `auto` | `auto`, `inline`, `menu`, `search`, `field` | 视图。auto 在至少有两种语言时显示带当前代码的按钮（如“DE ▾”）和菜单（menu）；从八种语言起菜单带搜索（search），手机上显示底部面板。无论多少种语言，触发按钮都只有一个。inline 在设置页以分段控件列出所有语言，方向键移动，Enter 或 Space 选择。field 为表单字段（sf-dropdown，标签在上方）。menu 和 search 强制使用相应的视图。只有一种语言时，所有模式均不显示控件。 |
 | `inline-max` | 整数 | `1` | 从 1 起 | auto 模式中允许使用分段控件的最大语言数。默认值为 1，表示 auto 从两种语言起就显示菜单按钮，不会显示分段控件。要在设置页使用分段控件，请设置 mode="inline"。 |
 | `search-from` | 整数 | `8` | 2个 | `auto` 模式中，达到此语言数量后菜单启用搜索。 |
@@ -276,19 +286,19 @@ picker.addEventListener('change', (event) => {
 
 | 事件 | `detail` | 触发时机 |
 | :--- | :--- | :--- |
-| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | 选中语言后，在任何状态变化前发送此请求。取消后还原控件，语言保持不变。使用自有路由器或需保留路径的 Docara 页面可取消请求并自行跳转。若获准，值会更新为所选代码，`remember` 保存它，随后组件打开 `href`，或在 `apply="page"` 模式将语言应用到页面。请监听此事件来处理选择。 |
+| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | 选中语言后，在任何变化之前发送此请求。取消后不发生任何变化（切换器还原）；自行跳转的网站（路由器、保留路径的 Docara 页面）会取消请求并自行跳转。未取消时，值变为所选代码，`remember` 保存它，元素按 `href` 跳转（在新标签页中打开的菜单链接行不发送 change），或在 `apply page` 模式下将语言应用到页面。用于绑定的名称。 |
 
 ### 组件信息
 
 | | |
 | :--- | :--- |
-| 标签 | `<sf-language>`，契约 `smart.language`，版本 `1.9.0` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-language>`，契约 `smart.language`，版本 `1.10.4` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 在加载代码时，智能组件位置显示为“块”模板（服务器输出 `data-sf-skeleton="block"`）。详情请参见 [代码加载前的盒装结构](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为一组切换控件，组件自动设置名称。横排模式（mode="inline"）中，Tab 移到当前语言，方向键、Home 和 End 只移动焦点，Enter 或空格键确认选择。菜单模式（auto 从两种语言起）中，Tab 移到语言按钮，Enter 或空格键打开菜单。方向键移动，输入字母快速定位，Enter 选择，Escape 关闭并将焦点移回按钮。若提供搜索，打开时聚焦搜索字段，向下键进入结果。打开时当前语言始终可见；无搜索时，焦点落在当前语言行。在手机底部抽屉中（语言数量达到 search-from），初始焦点也是当前语言行。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/language` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-language` |
 
 ## 另请参阅
 

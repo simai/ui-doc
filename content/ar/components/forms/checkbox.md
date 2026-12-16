@@ -6,7 +6,7 @@ profile: reference
 
 # مربّع الاختيار
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 استخدم مربع اختيار لتبديل خيار مستقل أو تحديد قيم متعددة من قائمة. للخيارات الحصرية المتبادلة، استخدم [أزرار الراديو](/ar/components/forms/radio/). لتطبيق الإعداد على الفور، استخدم [مفتاح التبديل](/ar/components/forms/switch/).
 

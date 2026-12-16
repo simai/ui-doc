@@ -48,7 +48,7 @@ description: "관리자 첫 화면에는 확인이 필요한 항목을 먼저 �
 
 | 요소 | 요소 | 설정 |
 |:---|:---|:---|
-| 제목 | [페이지 제목](/ko/smart/composite/page-header/) | `heading="개요"` 그리고 그들이 관찰하는 것의 길 |
+| 제목 | [페이지 헤더](/ko/smart/composite/page-header/) | `heading="개요"`와 개요 대상으로 가는 경로 |
 | 문제 | [확인 필요](/ko/smart/feedback/list-attention/) | 페이지에 그대로 표시, 목록 카드에 표시되지 않음: 빈 목록은 공간을 차지하지 않음; 문제 `status`, `title`, 하나의 `action` |
 | 숫자 | [지표 블록](/ko/smart/content/tile-metric/) | `div.sf-tile-metric-grid`에서 열 너비는 `--sf-tile-metric-min-width` (여기서 `var(--sf-f6)`: 네 개의 타일이 두 개씩, 세 개가 아닌, 한 개로 배열됨); `previous`와 `period-text`는 비교; `max`, `warning-at`, `error-at`는 진입구; `href`는 보고서 |
 | 이러한 사건들 | [시간 순서](/ko/smart/content/list-timeline/) 및 [카드](/ko/components/content/card/) | `size="1/2"` `density="compact"` `group="none"` |

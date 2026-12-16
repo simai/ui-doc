@@ -5,7 +5,7 @@ description: "sf-view-board agrupa los registros del conjunto view en columnas s
 
 # Tablero
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 El tablero distribuye los registros en columnas según el valor de un campo, como el estado de un pedido, una opción, la persona responsable o un valor de sí o no. Cada tarjeta representa un registro. Al moverla a otra columna, cambia el valor del campo y la aplicación guarda el cambio. La cabecera de cada columna muestra su nombre, el número de registros y los importes totales. Este modo se llama «Kanban» en la interfaz. Úsalo si los registros pasan por distintas etapas.
 
@@ -94,7 +94,7 @@ El tablero tiene una sola parada de tabulación. Las flechas izquierda y derecha
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-87018fb0417e`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 

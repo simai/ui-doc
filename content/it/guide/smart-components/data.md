@@ -1,6 +1,6 @@
 ---
 title: "Dati del server"
-description: "Come un componente smart legge e modifica i dati dell’host. Porte e adattatori generati, porte nelle composizioni e negli elementi, prima risposta e riconvalida, dati inviati spontaneamente, sorgente e paginazione, risposte e annullamento, stati dei dati, modifiche, versioni, flussi e conteggi approssimativi."
+description: "Come un componente smart legge e modifica i dati dell’host. Porte e adattatori generati, porte nelle composizioni e negli elementi, prima risposta e riconvalida, dati inviati spontaneamente, sorgente e paginazione, dati di pagina tramite data-sf-source, risposte e annullamento, stati dei dati, modifiche, versioni, flussi e conteggi approssimativi."
 ---
 
 # Dati del server
@@ -120,6 +120,129 @@ In una composizione i dati provengono dalla parte con ruolo `source`. Negli esem
 - Una nuova richiesta non cambia automaticamente la pagina. Una regola la riporta alla prima.
 
 Un componente privo dell’effetto collaterale `network` non accede alla rete. Riceve i dati soltanto dalla sorgente o dalla porta dell’host.
+
+## Dati di pagina: `data-sf-source`
+
+Elenchi e ricerca possono caricare i dati da soli, senza codice nella pagina:
+l’attributo `data-sf-source` indica una sorgente sul server, e il componente la
+legge nel Formato dati di SIMAI Framework (`sf.data` 1.0). Lo supportano
+[`sf-list`](/it/smart/content/list/), [`sf-list-feed`](/it/smart/content/list-feed/),
+[`sf-pagination`](/it/smart/navigation/pagination/), [`sf-tree`](/it/smart/navigation/tree/),
+[`sf-menu`](/it/smart/navigation/menu/), [`sf-gallery`](/it/smart/content/gallery/)
+e [`sf-search`](/it/smart/composite/search/).
+
+```html
+<meta name="sf-data-endpoint" content="/data">
+
+<sf-list id="orders" label="Ordini" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
+
+- **Indirizzo del server**: l’attributo `data-sf-endpoint` dell’elemento,
+  altrimenti `<meta name="sf-data-endpoint">` della pagina. Le richieste
+  vengono inviate con `POST` a questo indirizzo.
+- **Il codice dei dati si carica solo con l’attributo.** Una pagina senza
+  `data-sf-source` non lo scarica e viene disegnata come prima; i dati passati
+  tramite proprietà e metodi funzionano come prima.
+
+### Primo blocco di dati nella pagina
+
+Il server può stampare la prima risposta direttamente nell’elemento, come isola
+`<script type="application/json" data-sf-data>`. L’isola contiene la richiesta,
+la sua chiave `request_key`, la risposta e la descrizione della sorgente. Il
+componente usa l’isola una sola volta, al posto della prima richiesta con la
+stessa chiave, e non invia nulla. L’isola viene solo letta come JSON e mai
+eseguita; il componente legge soltanto la propria isola, al suo interno oppure
+quella il cui id è indicato nel suo `data-sf-data`.
+
+```html
+<sf-list label="Messaggi" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "Fattura di dicembre", "from": "Contabilità"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
+
+Il server calcola `request_key` secondo le regole del formato; un elenco la cui
+chiave di prima lettura è diversa non usa l’isola e interroga il server.
+
+### Quale campo mostra cosa
+
+Un record della sorgente diventa una riga, una voce di menu, un nodo
+dell’albero o un riquadro in base ai ruoli: `title` è il titolo, `link`
+l’indirizzo, `image` l’immagine, poi `caption`, `icon`, `badge`, `description`.
+
+- I ruoli sono definiti dalla sorgente stessa nella propria vista
+  (`view.title_field`, `view.columns[].role`).
+- Senza vista, l’indirizzo è il primo campo di tipo `url`, l’immagine il
+  primo campo di tipo `file`, il titolo il primo campo di tipo `string`.
+- La pagina può ridefinire qualsiasi ruolo con l’attributo
+  `data-sf-fields="title:name link:url image:photo"`. Un ruolo associato a un
+  campo che non esiste nello schema viene ignorato.
+
+### Paginazione accanto all’elenco
+
+`sf-pagination` con `data-sf-for="<id>"` segue la sorgente dell’elemento con
+quell’id: ne mostra le pagine, mentre il cambio di pagina, «Mostra altri» e il
+cambio di dimensione della pagina leggono la stessa sorgente. La prima lettura
+di questo elenco è la pagina della paginazione: il suo `page-size` e la sua
+pagina corrente. Una nuova richiesta riporta la paginazione alla prima pagina.
+Un elemento con un proprio `data-sf-source` non legge l’attributo
+`data-sf-for`.
+
+### Stati della prima lettura
+
+| Stato della sorgente | Cosa si vede |
+|:---|:---|
+| prima pagina in arrivo | indicatore di caricamento al posto dello stato vuoto: skeleton delle righe in `sf-list`, riga con spinner in feed, menu, albero e galleria; il componente ha `aria-busy` |
+| risposta senza record | normale [stato vuoto](#stato-vuoto), non un errore |
+| sorgente non disponibile (`unavailable`, errore di rete) | errore «Impossibile caricare …» con il pulsante «Riprova» |
+| accesso negato (`forbidden`) | «Accesso negato», senza nuovo tentativo |
+| altro rifiuto | frase del server, senza nuovo tentativo |
+| errore quando i record sono già mostrati | i record restano, i nuovi non vengono mostrati |
+
+«Riprova» mostra di nuovo il caricamento e legge la stessa richiesta. Il
+componente segnala il clic con l’evento `<tag>-retry`; la sorgente
+`data-sf-source` ripete la lettura da sola, altrimenti la richiesta viene
+ripetuta dall’host. Annullare l’evento lascia l’errore.
+
+Gli stessi stati sono disponibili anche senza sorgente: l’host attiva il
+caricamento con l’impostazione `loading` e l’errore con il metodo
+`loadFailed({kind, text})`, dove `kind` è `error` (con «Riprova»), `no-access`
+o `refused` (frase `text`). I dati successivi (`setItems`, `items`) rimuovono
+l’errore.
+
+`sf-pagination` senza dati delle pagine non disegna nulla: non li conosce, e
+un’ipotesi mostrerebbe una pagina inesistente. Se segue un altro elemento,
+l’errore e «Riprova» vengono mostrati da quell’elemento.
+
+### Ricerca dalla sorgente
+
+`sf-search` con `data-sf-source` risponde da sé usando la sorgente, se la
+pagina non ha collegato una propria porta:
+
+- le parole digitate vengono inviate come `query.search`, una risposta tardiva viene scartata;
+- un record diventa un risultato secondo gli stessi ruoli: `title`, `link`, `image`,
+  `caption` come percorso, `description` come frammento di testo, `icon`, `badge`;
+- il tipo di risultato è il campo del ruolo `kind` (`data-sf-fields="kind:type"` o un
+  ruolo nella vista della sorgente), altrimenti il campo `kind` di tipo `string` o `enum`;
+- se la sorgente indica che ci sono altri record, la riga «Tutti i risultati» porta
+  all’indirizzo `data-sf-more` con la query `q=`;
+- i gruppi filtro compaiono solo quando la sorgente supporta `aggregate` e la
+  pagina ha indicato il campo del gruppo con l’attributo `data-sf-scope-field`;
+- le ricerche recenti sono salvate nelle impostazioni personali della sorgente
+  (`search_recent`), se la sorgente supporta `settings`; altrimenti nello
+  stesso posto delle sorgenti di ricerca integrate.
+
+La ricerca dalla sorgente non offre ricerche frequenti, correzione dei refusi,
+anteprima e comandi: per questi serve una propria porta di ricerca
+([Sorgente dei risultati personalizzata](/it/smart/composite/search/#collegare-una-sorgente-di-risultati)).
 
 ## Risposte dell’host
 

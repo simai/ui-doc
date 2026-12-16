@@ -6,7 +6,7 @@ profile: reference
 
 # Admin Menu foundation
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 The side navigation in an admin application lets users browse sections by icon, open nested panels, find an item by name, collapse the menu to a narrow strip, and reveal items that do not fit on screen. For a complete menu with search and settings, use the [Admin menu smart component](/en/sets/admin/admin-menu/). For site navigation, use [Menu](/en/components/navigation/menu/).
 

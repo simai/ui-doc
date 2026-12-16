@@ -5,7 +5,7 @@ description: "ホストのポートを通じて、会話一覧、現在の会話
 
 # チャットウィンドウ
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{value=1.15.0 variant=outline scheme=on-surface size=1/2}
 
 チャットウィンドウには、会話一覧、開いている会話、入力欄、相手の選択欄、「マイファイル」が含まれます。ローダーは必要な部品を自動で読み込みます。[会話一覧](/ja/sets/chat/chat-threads/)、[フィード](/ja/smart/content/list-feed/)、[チャット入力欄](/ja/sets/chat/chat-composer/)、[相手の選択欄](/ja/sets/chat/chat-interlocutor/)、[チャットメッセージ](/ja/sets/chat/chat-message/)が読み込まれます。ひととおりの機能を備えたチャットが必要なときに使用してください。
 
@@ -128,7 +128,7 @@ SIMAI Framework: ウィンドウ - ワークスペース `.sf-workspace` コア�
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-1b76c55e12c8` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-1b76c55e12c8` フレームワークの発行について `ui-87018fb0417e` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

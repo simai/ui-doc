@@ -5,7 +5,7 @@ description: "Une croix pour fermer une fenêtre, un panneau ou un message."
 
 # Bouton de fermeture
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.8 variant=outline scheme=on-surface size=1/2}
 
 Le même bouton « Fermer » convient aux fenêtres, aux panneaux latéraux, aux notifications, aux bandeaux, aux étiquettes, aux champs à effacer et aux visionneuses. `<sf-button-close>` est un véritable bouton : il reçoit le focus au clavier et s’active avec `Enter` ou Espace. Son nom par défaut est « Fermer » dans la langue de la page. La page écoute son événement `click`. Le trait de la croix mesure toujours 2 px et reste lisible même sur les petits boutons.
 
@@ -102,13 +102,13 @@ Le composant ne définit pas d’événements spécifiques. Pour les événement
 
 | | |
 |:---|:---|
-| Balise | `<sf-button-close>`, contrat `smart.button-close`, version `1.4.7` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-button-close>`, contrat `smart.button-close`, version `1.4.8` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran l’annoncent comme un bouton. Indiquez de préférence un libellé ou `aria-label`. Commandes au clavier : `Tab`, `Enter`, `Espace`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-close` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-close` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-close` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-close` |
 
 ## Voir aussi
 

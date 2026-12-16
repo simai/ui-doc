@@ -5,7 +5,7 @@ description: "L’editor a blocchi permette di comporre la struttura e i contenu
 
 # Editor di pagine
 
-:badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 L’editor delle pagine SIMAI riunisce layout e testo nello stesso documento. Fai clic sul testo per scrivere o accanto al testo per selezionare il blocco. Premi `Esc` per salire di un livello o `Enter` per scendere.
 
@@ -130,7 +130,7 @@ La notazione corrisponde all’attributo  `data-sf-shortcut`  per  [tasti](/it/c
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `editor`  manifesto nella versione  `editor-bf638d73f3ea`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `editor`  manifesto nella versione  `editor-bf638d73f3ea`, costruito contro la versione di Framework  `ui-87018fb0417e`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

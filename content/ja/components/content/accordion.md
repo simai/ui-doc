@@ -6,7 +6,7 @@ profile: reference
 
 # アコーディオン
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 アコーディオンは、それぞれのヘッダーのもとにあるコンテンツのセクションを展開・収縮させます。長いページに独立したセクション（質問と回答、詳細、設定など）がある場合に、構造を失わずページを簡素にできます。重要な通知および次のステップは、アコーディオン内で隠してはなりません。
 

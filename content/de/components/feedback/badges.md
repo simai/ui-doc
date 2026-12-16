@@ -6,7 +6,7 @@ profile: reference
 
 # Badges
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.15.1 variant=outline scheme=on-surface size=1/2}
 
 Ein Badge zeigt neben einem Objekt einen kurzen Status, eine Kategorie oder einen Zähler. Es ergänzt den Hauptinhalt. Verwenden Sie für Aktionen, Filter oder [Benachrichtigungen](/de/components/feedback/alerts/) die entsprechenden Bedienelemente. Für einen Status ohne Text eignet sich der [Statuspunkt](/de/components/feedback/dot/).
 
@@ -52,9 +52,9 @@ Verwenden Sie eine Themenrolle (`sf-badge--neutral`, `sf-badge--primary`, `sf-ba
 
 ### Farbe aus der Palette
 
-`--sf-badge-background-color`, `--sf-badge-color` • [Variable Referenz](#css-variablen)
+`sf-badge--<farbton>` • [Klassenreferenz](#css-klassen)
 
-Datenabhängige Farben, etwa für Katalogbereiche oder Projektkennzeichnungen, wählen Sie nach Namen aus der statischen Palette, beispielsweise `teal`, `pink` oder `violet`. Das Badge erhält die Farbe über zwei öffentliche Variablen: für die Fläche Ton 50 auf Füllstufe 24 (`--sf-teal-50--alfa-24`), für den Text `--sf-on-surface`. Dadurch bleibt es in beiden Farbschemata lesbar. Verwenden Sie keinen eigenen Farbcode (`#00838f`). Für Erfolg oder Fehler verwenden Sie die Statusklassen. Das HTML finden Sie im gleichnamigen Tab.
+Datenabhängige Farben, etwa für Katalogbereiche oder Projektkennzeichnungen, wählen Sie ausschließlich aus der [statischen Palette](/de/guide/colour/palettes/#statische-palette), über eine Tonklasse: `sf-badge--teal`, `sf-badge--pink`, `sf-badge--violet` – für jeden der sechzehn Namen von `red` bis `gray`. Die Klasse setzt selbst die Fläche (Ton 50 auf Füllstufe 24, `--sf-teal-50--alfa-24`) und den Text `--sf-on-surface`. Dadurch ist das Badge in hellem und dunklem Farbschema gleich gut lesbar. Verwenden Sie keinen eigenen Farbcode (`#00838f`). Für Erfolg oder Fehler verwenden Sie die Statusklassen: Mit einer Statusklasse wirkt der Ton nicht. Das HTML finden Sie im gleichnamigen Tab.
 
 :::example {id="components/badges/palette" label="Badges in Palettenfarben"}
 :::

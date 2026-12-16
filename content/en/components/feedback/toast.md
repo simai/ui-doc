@@ -6,7 +6,7 @@ profile: reference
 
 # Toast
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.9.2 variant=outline scheme=on-surface size=1/2}
 
 A toast briefly reports the result of an action above the interface without interrupting the user. For a persistent message in the page flow, use an [alert](/en/components/feedback/alerts/). If the user must make a choice before proceeding, use a [modal dialog](/en/components/overlays-media/modal/).
 

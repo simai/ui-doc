@@ -56,6 +56,8 @@ Na camada `sf.base`, a folha de estilo define o fundo de `body` como `--sf-surfa
 
 O Loader carrega os demais arquivos CSS e JavaScript do framework.
 
+O SIMAI Framework oferece suporte apenas a páginas com codificação UTF-8 (`<meta charset="utf-8">`); outras codificações, como windows-1251, não são suportadas.
+
 ### Configurações globais
 
 | Configuração | Finalidade | Valor padrão |
@@ -72,14 +74,14 @@ Os detalhes a seguir determinam de onde os recursos são carregados e como o Loa
 
 **O Core carrega suas partes do mesmo local de `core.js`.** O pequeno script de entrada carrega do próprio diretório as regras, o Loader e a base comum dos componentes inteligentes. A entrada minificada carrega as partes minificadas, e a legível carrega as partes legíveis. Para os módulos de utilitários e componentes, o Loader usa `sfPath`. Aponte as duas URLs para o mesmo diretório `distr/` para não misturar duas versões do framework na página.
 
-**Em hospedagem própria, use o ID da versão nas duas chaves de cache.** O Loader aceita strings não vazias em `cacheVersion` e `pluginListVersion` e as compara diretamente com os valores em `localStorage`. Atribua a ambos o ID da versão, por exemplo `ui-22467e65a6a9`. Ao atualizar, altere os dois. O Loader limpa as listas de módulos salvas e acrescenta um novo parâmetro `sf_v` às URLs dos módulos. Veja [Cache e versões nas URLs](/pt-br/guide/connection/loader/#cache-e-versões-nas-urls).
+**Em hospedagem própria, use o ID da versão nas duas chaves de cache.** O Loader aceita strings não vazias em `cacheVersion` e `pluginListVersion` e as compara diretamente com os valores em `localStorage`. Atribua a ambos o ID da versão, por exemplo `ui-87018fb0417e`. Ao atualizar, altere os dois. O Loader limpa as listas de módulos salvas e acrescenta um novo parâmetro `sf_v` às URLs dos módulos. Veja [Cache e versões nas URLs](/pt-br/guide/connection/loader/#cache-e-versões-nas-urls).
 
 ```html
 <script>
   window.sfPath = '/assets/simai-framework/ui/distr/';
   window.SF_BOOT_CONFIG = {
-    cacheVersion: 'ui-22467e65a6a9',
-    pluginListVersion: 'ui-22467e65a6a9',
+    cacheVersion: 'ui-87018fb0417e',
+    pluginListVersion: 'ui-87018fb0417e',
   };
 </script>
 ```
@@ -109,11 +111,11 @@ Obtenha os arquivos de `simai/ui` no commit completo da versão. Antes de extrai
 
 ```bash
 git clone https://github.com/simai/ui.git simai-ui
-git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
-# corresponde a runtime_sources.core.archive_sha256 em simai-ui/contracts/releases/ui-22467e65a6a9.lock.json
+git -C simai-ui archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | shasum -a 256
+# corresponde a runtime_sources.core.archive_sha256 em simai-ui/contracts/releases/ui-87018fb0417e.lock.json
 # e a runtime.ui.sha256 em /ai/framework-lock.json deste site
 mkdir -p public/assets/simai-framework/ui
-git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | tar -x -C public/assets/simai-framework/ui
+git -C simai-ui archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | tar -x -C public/assets/simai-framework/ui
 ```
 
 O diretório resultante é `public/assets/simai-framework/ui/distr/`.
@@ -121,12 +123,12 @@ O diretório resultante é `public/assets/simai-framework/ui/distr/`.
 Para usar uma CDN, informe a mesma versão de `@simai-studio/ui` nas três URLs:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.js"></script>
 ```
 
-A versão `5.20261203.445` corresponde à distribuição `ui-22467e65a6a9`. Veja em [Pacote npm](/pt-br/guide/connection/delivery/#pacote-npm) como o commit determina a versão. O unpkg também oferece o pacote em URLs como `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/`. O [guia de início rápido](/pt-br/guide/introduction/quick-start/#uma-página-com-o-core) inclui uma página completa.
+A versão `5.20261213.2224` corresponde à distribuição `ui-87018fb0417e`. Veja em [Pacote npm](/pt-br/guide/connection/delivery/#pacote-npm) como o commit determina a versão. O unpkg também oferece o pacote em URLs como `https://unpkg.com/@simai-studio/ui@5.20261213.2224/distr/`. O [guia de início rápido](/pt-br/guide/introduction/quick-start/#uma-página-com-o-core) inclui uma página completa.
 
 O pacote npm contém somente os módulos minificados de utilitários, componentes e componentes inteligentes e omite as cópias `.gz`. A CDN oferece as duas versões do Core. O modo de depuração (`?sf-debug`, `data-sf-debug` ou `minified: false`) também funciona com a URL do pacote. Quando o arquivo legível não está disponível, o Loader usa o minificado. Para ter [módulos legíveis](/pt-br/guide/connection/loader/#arquivos-minificados), hospede a distribuição completa. Os pacotes de produto acompanham o produto e são declarados como [pacotes de componentes](/pt-br/guide/connection/loader/#pacotes-de-componentes).
 
@@ -147,6 +149,8 @@ O servidor pode manter os arquivos locais da distribuição em cache por bastant
 O framework fornece a base para componentes personalizados. **O projeto mantém os arquivos de seus próprios componentes.**
 
 O Loader reconhece as regras do framework e as dos [pacotes de componentes](/pt-br/guide/connection/loader/#pacotes-de-componentes) declarados. Só procura arquivos na distribuição e nos diretórios desses pacotes. Mantenha os arquivos do projeto fora de [`distr/`](/pt-br/guide/connection/delivery/#código-fonte-e-arquivos-compilados) e escolha uma das abordagens:
+
+O que o projeto tem à disposição:
 
 - **Componente inteligente personalizado.** Carregue o script do projeto, aguarde `SF.ready`, chame `SF.loadSmartBase()`, estenda `SF.smart.SfBaseElement` e registre uma tag como `ProjectGreeting.define('project-greeting')`. Use um prefixo próprio para evitar colisões com futuras tags `sf-` do framework. Para nomes ausentes das [regras de pacotes](/pt-br/guide/connection/loader/#pacotes-de-componentes), `SF.whenDefined()` e `SF.create()` acrescentam `sf-`. Para aguardar uma tag do projeto, use `customElements.whenDefined('project-greeting')`. Para carregar o componente pela tag com o Loader, distribua-o como [pacote de componentes de produto](/pt-br/guide/introduction/structure/#pacotes-de-componentes-de-produtos).
 - **Modelo externo de componente inteligente do framework.** Para alterar a aparência preservando o comportamento, coloque o modelo em um diretório do projeto e defina `window.SF_SMART_TEMPLATE_PATH` com esse caminho. Assim, `<sf-button template="compact">` carrega `<directory>/button/compact/index.js`. O modelo é executado como código confiável do projeto.

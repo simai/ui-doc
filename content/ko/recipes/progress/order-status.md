@@ -42,7 +42,7 @@ description: "주문이나 신청이 어디까지 진행되었는지, 이전 단
 
 ### 주문 목록의 상태 표시
 
-주문 목록에는 상태를 나타내는 [배지](/ko/components/feedback/badges/)를 표시합니다. 여덟 가지 주문 단계를 의미에 따라 네 가지 상태 색으로 묶습니다. 사용자 조치가 필요하면 경고, 정상적으로 진행 중이면 정보, 배송이 끝나면 성공, 취소되면 오류 색을 사용합니다. 색상은 보조 수단이므로 단계 이름만 읽어도 상태를 알 수 있어야 합니다. 카탈로그 분류에는 상태 색과 구분되는 고정 팔레트 색을 사용합니다. `--sf-badge-background-color`로 색을 지정하는 방법은 [팔레트 색상을 적용한 배지](/ko/components/feedback/badges/#팔레트-색상)를 참고하세요.
+주문 목록에는 상태를 나타내는 토널 [배지](/ko/components/feedback/badges/)를 표시합니다. 여덟 가지 주문 단계를 의미에 따라 네 가지 상태 색으로 묶습니다. 사용자 조치가 필요하면 경고, 정상적으로 진행 중이면 정보, 배송이 끝나면 성공, 취소되면 오류 색을 사용합니다. 색상은 보조 수단이므로 단계 이름만 읽어도 상태를 알 수 있어야 합니다. 카탈로그 분류에는 상태 색과 섞이지 않는 정적 팔레트 색을 색조 클래스 `sf-badge--<hue>`로 지정합니다. [팔레트 색상을 적용한 배지](/ko/components/feedback/badges/#팔레트-색상)를 참고하세요.
 
 | 단계 | 색상 |
 |:---|:---|
@@ -93,7 +93,7 @@ description: "주문이나 신청이 어디까지 진행되었는지, 이전 단
 | 공간이 좁은 카드에서는 단계를 점으로 표시 | [발걸음](/ko/smart/navigation/steps/) | `marker="dot"`, `size="1/2"` |
 | 변경 이력에는 담당자, 변경 내용, 시각과 변경 전후 값을 표시하고 긴 연속 기록은 접어 둠 | [이벤트 타임라인](/ko/smart/content/list-timeline/) | `items[].actor`, `change`, `collapse` |
 | 단계 목록 위에 지연 또는 취소 알림 표시 | [알림](/ko/smart/feedback/alert/) | `status="warning"` 또는 `"error"`를 사용하고 `supporting-text`에 사유 표시 |
-| 주문 목록에는 상태 색을, 상품 분류에는 별도 색을 적용 | [배지](/ko/components/feedback/badges/) | `sf-badge--tonal`와 상태 클래스 조합. 분류에는 `--sf-badge-background-color: var(--sf-<망가진>-50--alfa-24)` 적용 |
+| 주문 목록의 상태, 분류별 고유 색 | [배지](/ko/components/feedback/badges/) | `sf-badge--tonal`와 상태 클래스 조합. 분류에는 색조 클래스 `sf-badge--<hue>` |
 
 ## 접근성
 
@@ -111,20 +111,20 @@ description: "주문이나 신청이 어디까지 진행되었는지, 이전 단
 ## AI에 전달하기
 
 ```html
-<!-- 레시피 SIMAI Framework ‘주문 또는 신청 상태’, 버전 ui-1ed6b6c9a040.
+<!-- SIMAI Framework 레시피 ‘주문 또는 신청 상태’, 릴리스 ui-1ed6b6c9a040.
 규칙:
-1. 단계 — sf-steps layout="column" 없이는 navigation; items[].text — 날짜가 지나거나 ‘예상’이 <날짜>».
-2. current — 현재의 인덱스; 모든 통과 — current 단계의 숫자.
-3. 지연: items[current].state = 'error', 단계 위에 sf-alert status="warning" 새로운 날짜와 이유.
-4. 취소: 취소 단계 state: 'error' 이유로 text, 다음과 같이 state: 'skipped' (단계 : 단계 위 sf-alert status="error" ‘주문 취소됨 <날짜>» 이유와 돈과 관련된 내용, 그리고 그 결과에 대해 설명합니다. 하지만 새로운 상태는 추가하지 않습니다..
-5. 얇은 카드에 — marker="dot" size="1/2".
-6. 기록 — sf-list-timeline: actor, time, title, text 또는 change {label, before, after}; collapse 시리즈에 대하여.
-7. 주문 목록 상태 - 베이지 sf-badge sf-badge--tonal 인생의 의미를 바라보며, 인간은 — warning, 그들의 길을 따라 — info, 배송 완료 — success, 취소 — error. 색상 - 색상 - 색상 - 색상 - 색상 - 색상 - 색상 - 색상 - 색상 - 색상 - 색상 - 색상 - 색상 - 색상 - 색상 - 색상 - 색상: --sf-badge-background-color: var(--sf-<망가진>-50--alfa-24); --sf-badge-color: var(--sf-on-surface); 색상 코드를 입력하지 마십시오.. -->
-<sf-alert status="error" heading="주문 취소됨 12 11월"
-  supporting-text="도자기 주전자가 품절되었습니다. 카드 결제 금액은 다음 기간 내 환불됩니다 3 일."></sf-alert>
+1. 단계는 navigation 없는 sf-steps layout="column". items[].text는 지난 단계의 날짜 또는 ‘<날짜> 예정’.
+2. current는 현재 단계의 인덱스. 모든 단계가 끝나면 current는 단계 수와 같음.
+3. 지연: items[current].state = 'error', 단계 위에 새 날짜와 이유를 담은 sf-alert status="warning".
+4. 취소: 취소된 단계는 state: 'error'이고 text에 이유, 이후 단계는 state: 'skipped'(점선). 단계 위에 sf-alert status="error" ‘<날짜>에 주문 취소됨’과 이유, 결제 금액 처리 방법. 새 상태는 만들지 않음.
+5. 조밀한 카드에서는 marker="dot" size="1/2".
+6. 기록은 sf-list-timeline: actor, time, title, text 또는 change {label, before, after}. 연속 이벤트에는 collapse.
+7. 주문 목록의 상태는 의미에 맞는 상태 클래스를 붙인 sf-badge sf-badge--tonal 배지: 사람의 조치 대기는 warning, 정상 진행은 info, 배송 완료는 success, 취소는 error. 분류는 팔레트 색조 클래스 sf-badge--<hue>(sf-badge--sky, sf-badge--pink). 직접 색상 코드를 넣지 않음. -->
+<sf-alert status="error" heading="11월 12일 주문 취소됨"
+  supporting-text="‘도자기 주전자’의 재고가 없습니다. 결제 금액은 3일 안에 카드로 환불됩니다."></sf-alert>
 <sf-steps layout="column" aria-label="주문 상태" current="1" items='[
-  {"label":"주문 접수","text":"12 11월, 10:14"},
-  {"label":"포장 완료","text":"재고 부족으로 취소","state":"error"},
+  {"label":"주문 접수","text":"11월 12일, 10:14"},
+  {"label":"창고에서 포장","text":"취소됨: 재고 없음","state":"error"},
   {"label":"배송사에 인계","state":"skipped"},
   {"label":"수령 완료","state":"skipped"}]'></sf-steps>
 <sf-list-timeline id="history" label="주문 기록" collapse="3"></sf-list-timeline>

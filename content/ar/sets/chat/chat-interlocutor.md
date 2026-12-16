@@ -5,7 +5,7 @@ description: "يعرض الزرّ اسم المحاوَر الحالي ويفت�
 
 # اختيار المحاوَر
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 يعرض محدِّد الطرف الآخر اسم الطرف الحالي ويتيح اختيار طرف آخر. يقدّم التطبيق القائمة، ويبلّغه المكوّن بالاختيار. ترتبط كل محادثة بطرف واحد. عند اختيار طرف آخر، يطلب المكوّن من التطبيق بدء محادثة جديدة. ضع المحدِّد أعلى موجز الرسائل عندما يكون الاختيار بين عدة أطراف ممكنًا.
 
@@ -78,7 +78,7 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ## مرجع API
 
-يُستخرج هذا القسم من ملف تعريف المكوّن في إصدار `chat-1b76c55e12c8` من حزمة `chat`، المبني على إصدار Framework `ui-22467e65a6a9`. يُحدَّث المرجع مع الإصدار. لتصحيح وصف، عدّل ملف التعريف.
+يُستخرج هذا القسم من ملف تعريف المكوّن في إصدار `chat-1b76c55e12c8` من حزمة `chat`، المبني على إصدار Framework `ui-87018fb0417e`. يُحدَّث المرجع مع الإصدار. لتصحيح وصف، عدّل ملف التعريف.
 
 لكل سمة خاصية مقابلة بصيغة camelCase. مثلًا، تقابل `search-placeholder` الخاصية `searchPlaceholder`. وتُسمّى الخاصية المقابلة للسمة `template` باسم `templateName`.
 

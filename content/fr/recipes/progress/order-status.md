@@ -42,7 +42,7 @@ Lorsque le statut est l’une des nombreuses parties d’une carte de requête, 
 
 ### État dans une liste d’ordres
 
-Dans une liste d’ordres, affichez le statut en tant que tonal [Badges](/fr/components/feedback/badges/). Cartez huit étapes à quatre couleurs d’état par sens : avertissement pour une action que l’utilisateur doit prendre, info pour un progrès normal, succès pour la livraison, et erreur pour l’annulation. Utilisez des noms de stade explicites de sorte que la couleur sert seulement de repère. Assignez une couleur de palette statique séparée à la section du catalogue avec `--sf-badge-background-color`, comme dans [Les badges, avec les couleurs extraites de la palette.](/fr/components/feedback/badges/#couleurs-de-la-palette). Gardez des couleurs de section séparées des couleurs d’état.
+Dans une liste de commandes, affichez le statut sous forme de [badge](/fr/components/feedback/badges/) tonal. Associez huit étapes à quatre couleurs d’état selon leur sens : avertissement pour une action que l’utilisateur doit prendre, info pour un progrès normal, succès pour la livraison, et erreur pour l’annulation. Utilisez des noms d’étape explicites, de sorte que la couleur ne serve que de repère. Assignez une couleur de palette statique séparée à la section du catalogue avec la classe de teinte `sf-badge--<hue>`, comme dans [Badges avec une couleur de la palette](/fr/components/feedback/badges/#couleurs-de-la-palette). Gardez les couleurs de section séparées des couleurs d’état.
 
 | Étape | Couleur |
 |:---|:---|
@@ -93,7 +93,7 @@ Utilisez la densité compacte pour une carte de commande d’administration. Dé
 | Marqueurs point pour statut dans une carte compacte | [Étapes](/fr/smart/navigation/steps/) | `marker="dot"`, `size="1/2"` |
 | L’histoire avec qui a changé quoi et quand, les valeurs avant et après, et les longues séries s’est effondrée | [Chronologie](/fr/smart/content/list-timeline/) | `items[].actor`, `change`, `collapse` |
 | Retard ou annulation au-dessus des étapes | [Alerte](/fr/smart/feedback/alert/) | `status="warning"` ou `"error"`, avec la raison au `supporting-text` |
-| Statut de commande dans une liste et une couleur séparée pour la section catalogue | [Badges](/fr/components/feedback/badges/) | `sf-badge--tonal` et une classe de statut. Pour la section, définir `--sf-badge-background-color: var(--sf-<nuance>-50--alfa-24)`. |
+| Statut de commande dans une liste et une couleur séparée pour la section catalogue | [Badges](/fr/components/feedback/badges/) | `sf-badge--tonal` et une classe de statut. Pour la section, la classe de teinte `sf-badge--<hue>`. |
 
 ## Accessibilité
 
@@ -119,9 +119,9 @@ Règles
 4. Pour une annulation, appliquez state: 'error' à l’étape concernée et expliquez pourquoi. Marquez les suivantes state: 'skipped' pour obtenir des pointillés. Affichez sf-alert status="error" au-dessus des étapes avec « Commande annulée le <date> », le motif et les conséquences sur le paiement. Utilisez les états existants.
 5. Pour une carte compacte, utilisez marker="dot" size="1/2".
 6. Pour l’historique, utilisez sf-list-timeline. Renseignez actor, time, title et text ou change {label, before, after}. Utilisez collapse pour regrouper les séries d’événements.
-7. Dans une liste de commandes, utilisez sf-badge sf-badge--tonal avec une classe de statut : warning pour une attente d’action, info pour le traitement normal, success pour une livraison, error pour une annulation. Pour les catégories du catalogue, utilisez --sf-badge-background-color: var(--sf-<hue>-50--alfa-24) et --sf-badge-color: var(--sf-on-surface). Évitez les couleurs codées en dur. -->
+7. Dans une liste de commandes, utilisez sf-badge sf-badge--tonal avec une classe de statut : warning pour une attente d’action, info pour le traitement normal, success pour une livraison, error pour une annulation. Pour les catégories du catalogue, utilisez la classe de teinte de la palette sf-badge--<hue> (sf-badge--sky, sf-badge--pink). Évitez les couleurs codées en dur. -->
 <sf-alert status="error" heading="La commande a été annulée. 12 novembre"
-  supporting-text="Le produit « bouilloire en terre » n’a pas été trouvé sur le stock. Les fonds seront remboursés sur la carte dans 3 jours."></sf-alert>
+  supporting-text="Le produit « bouilloire en terre » n’a pas été trouvé sur le stock. Les fonds seront remboursés sur la carte dans 3 jours."></sf-alert>
 <sf-steps layout="column" aria-label="Statut de commande" current="1" items='[
   {"label":"La commande a été prise.","text":"12 novembre, 10:14"},
   {"label":"Fabriqué sur site.","text":"Annulé : aucun article disponible.","state":"error"},

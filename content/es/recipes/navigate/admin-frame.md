@@ -55,7 +55,7 @@ Los paneles de administración usan densidad compacta, con filas y botones de 32
 | Barra lateral de secciones | [Menú](/es/smart/navigation/menu/) | `appearance="navigation"` con grupos `{group: true, label, items}`. Usa iconos solo en el primer nivel, `current` para la sección actual y `search` para la búsqueda. |
 | Ancho de la barra lateral | Estilo de la página | `16rem` en ambas densidades. Por debajo de 60 rem usa el botón de menú y el panel lateral. |
 | Ruta | [Ruta de navegación](/es/smart/navigation/breadcrumbs/) | `slot="path"` y `current="none"` muestran solo las secciones superiores |
-| Título, recuento y acción | [Cabecera de página](/es/smart/composite/page-header/) | `heading` y `count`. Coloca la acción principal en el slot `actions`. |
+| Título, recuento y acción | [Encabezado de página](/es/smart/composite/page-header/) | `heading` y `count`. Coloca la acción principal en el slot `actions`. |
 | Sin datos y error | [Estado vacío](/es/smart/feedback/empty-state/) | `kind="no-data"`, `kind="error"` |
 | Botón de menú y panel | [Botón con icono](/es/smart/actions/icon-buttons/) y [Panel lateral](/es/smart/overlays/drawer/) | `aria-controls` identifica el panel. Configura `placement="inline-start"` y `controlled`. |
 | Densidad | `data-sf-density="compact"` | En toda la aplicación |
@@ -128,5 +128,5 @@ En el móvil, el botón de cierre queda en el extremo opuesto del panel. Usa `ap
 ## Véase también
 
 - [Menú](/es/smart/navigation/menu/): grupos, niveles y búsqueda
-- [Cabecera de página](/es/smart/composite/page-header/): ruta, recuento y acciones
+- [Encabezado de página](/es/smart/composite/page-header/): ruta, recuento y acciones
 - [Panel lateral](/es/smart/overlays/drawer/) para el menú móvil

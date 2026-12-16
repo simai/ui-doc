@@ -6,7 +6,7 @@ profile: reference
 
 # 区切り線
 
-:badge[sf-divider]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-divider]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 セパレータは、コンテンツまたは操作の隣接する部分間に線で区切る。単純な区切り線を表示するには `<hr>` で十分です。線にサブテキスト（「または」、セクション名）またはボタンが表示される場合、または縦方向の境界線が必要な場合に、このコンポーネントを使用します。
 

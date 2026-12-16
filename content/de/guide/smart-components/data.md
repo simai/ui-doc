@@ -1,6 +1,6 @@
 ---
 title: "Daten vom Server"
-description: "Daten über einen Host-Port laden und ändern: Adapter, erste Antwort, erneute Abfragen im Hintergrund, Fehlerzustände, Konflikte und Datenströme."
+description: "Wie eine Smart-Komponente Host-Daten erhält und ändert: Port und generierter Adapter, Port innerhalb einer Komposition, im Element deklarierter Port, erste Antwort und stille Neuprüfung, Daten ohne Anfrage, Datenquelle und Seiten, Seitendaten über data-sf-source, Host-Antworten und Abbruch, sieben Datenzustände, Änderungen und Versionen, Datenströme und ungefähre Anzahl von Einträgen „~N“."
 ---
 
 # Daten vom Server
@@ -120,6 +120,96 @@ In der Komposition bringt die Komponente die Daten auf der Rolle `source` (in de
 - Neuer Anfrage wird die Seite nicht verschoben: Das Regelung bringt sie auf die erste Seite zurück.
 
 Komponente mit Nebenwirkungen `network` geht nicht durch das Netzwerk: Die Daten kommen ausschließlich über die Quelle oder den Host-Port.
+
+## Seitendaten: `data-sf-source`
+
+Listen und Suche können Daten selbst laden, ohne Code auf der Seite: Das Attribut `data-sf-source` benennt eine Quelle auf dem Server, und die Komponente liest sie im Datenformat von SIMAI Framework (`sf.data` 1.0). Das können [`sf-list`](/de/smart/content/list/), [`sf-list-feed`](/de/smart/content/list-feed/), [`sf-pagination`](/de/smart/navigation/pagination/), [`sf-tree`](/de/smart/navigation/tree/), [`sf-menu`](/de/smart/navigation/menu/), [`sf-gallery`](/de/smart/content/gallery/) und [`sf-search`](/de/smart/composite/search/).
+
+```html
+<meta name="sf-data-endpoint" content="/data">
+
+<sf-list id="orders" label="Bestellungen" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
+
+- **Serveradresse** – das Attribut `data-sf-endpoint` am Element, sonst
+  `<meta name="sf-data-endpoint">` der Seite. Anfragen gehen per `POST` an diese
+  Adresse.
+- **Der Datencode wird nur bei gesetztem Attribut geladen.** Eine Seite ohne `data-sf-source`
+  lädt ihn nicht herunter und wird wie bisher dargestellt; Daten, die über Eigenschaften und
+  Methoden übergeben werden, funktionieren wie bisher.
+
+### Erste Portion in der Seite
+
+Der Server kann die erste Antwort direkt in das Element schreiben – als Insel `<script type="application/json" data-sf-data>`. Sie enthält die Anfrage, ihren Schlüssel `request_key`, die Antwort und die Beschreibung der Quelle. Die Komponente übernimmt die Insel einmal anstelle der ersten Anfrage mit demselben Schlüssel und sendet nichts. Die Insel wird nur als JSON gelesen und nie ausgeführt; die Komponente liest nur ihre eigene Insel – in sich selbst oder die, deren id in ihrem `data-sf-data` genannt ist.
+
+```html
+<sf-list label="Briefe" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "Rechnung für Dezember", "from": "Buchhaltung"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
+
+`request_key` berechnet der Server nach den Regeln des Formats; eine Liste, deren Schlüssel für das erste Lesen abweicht, übernimmt die Insel nicht und fragt den Server.
+
+### Welches Feld was anzeigt
+
+Ein Eintrag der Quelle wird nach Rollen zu einer Zeile, einem Menüpunkt, einem Baumknoten oder einer Kachel: `title` – Name, `link` – Adresse, `image` – Bild, `caption`, `icon`, `badge`, `description`.
+
+- Die Rollen legt die Quelle selbst in ihrer Ansicht fest (`view.title_field`,
+  `view.columns[].role`).
+- Ohne Ansicht wird das erste Feld vom Typ `url` zur Adresse, das erste Feld vom Typ
+  `file` zum Bild und das erste Feld vom Typ `string` zum Namen.
+- Die Seite überschreibt jede Rolle mit dem Attribut
+  `data-sf-fields="title:name link:url image:photo"`. Eine Rolle mit einem Feld, das
+  im Schema fehlt, wird übersprungen.
+
+### Paginierung neben der Liste
+
+`sf-pagination` mit `data-sf-for="<id>"` folgt der Quelle des Elements mit dieser id: Sie zeigt dessen Seiten, und Seitenwechsel, „Mehr anzeigen“ und Änderung der Seitengröße lesen dieselbe Quelle. Das erste Lesen einer solchen Liste ist die Seite der Paginierung: ihre `page-size` und ihre aktuelle Seite. Eine neue Anfrage setzt die Paginierung auf die erste Seite zurück. Ein Element mit eigenem `data-sf-source` liest das Attribut `data-sf-for` nicht.
+
+### Zustände beim ersten Lesen
+
+| Was mit der Quelle ist | Was zu sehen ist |
+|:---|:---|
+| erste Seite unterwegs | Ladeanzeige anstelle des Leerzustands: Zeilen-Skeleton bei `sf-list`, Zeile mit Spinner bei Feed, Menü, Baum und Galerie; an der Komponente `aria-busy` |
+| Antwort ohne Einträge | normaler [Leerzustand](#leerzustand), kein Fehler |
+| Quelle nicht verfügbar (`unavailable`, Netzwerkfehler) | Fehler „… konnte nicht geladen werden“ mit Schaltfläche „Wiederholen“ |
+| kein Zugriff (`forbidden`) | „Kein Zugriff“, ohne Wiederholung |
+| andere Ablehnung | Satz des Servers, ohne Wiederholung |
+| Fehler, wenn Einträge bereits angezeigt werden | Einträge bleiben, Neues wird nicht angezeigt |
+
+„Wiederholen“ zeigt erneut die Ladeanzeige und liest dieselbe Anfrage. Die Komponente meldet den Klick mit dem Ereignis `<tag>-retry`; die Quelle `data-sf-source` wiederholt das Lesen selbst, ohne sie wiederholt der Host die Anfrage. Ein Abbrechen des Ereignisses lässt den Fehler stehen.
+
+Dieselben Zustände gibt es auch ohne Quelle: Der Host schaltet das Laden mit der Einstellung `loading` ein und den Fehler mit der Methode `loadFailed({kind, text})`, wobei `kind` `error` (mit „Wiederholen“), `no-access` oder `refused` (Satz `text`) ist. Die nächsten Daten (`setItems`, `items`) entfernen den Fehler.
+
+`sf-pagination` zeichnet ohne Seitendaten keine Seiten: Sie kennt sie nicht, und eine Vermutung würde eine nicht existierende Seite zeigen. Folgt sie einem anderen Element, zeigt dieses Element den Fehler und „Wiederholen“.
+
+### Suche aus einer Quelle
+
+`sf-search` mit `data-sf-source` beantwortet Suchanfragen selbst aus der Quelle, wenn die Seite keinen eigenen Port angebunden hat:
+
+- eingegebene Wörter gehen als `query.search`, eine verspätete Antwort wird verworfen;
+- ein Eintrag wird nach denselben Rollen zum Ergebnis: `title`, `link`, `image`,
+  `caption` – Pfad, `description` – Textausschnitt, `icon`, `badge`;
+- die Art des Ergebnisses ist das Feld der Rolle `kind` (`data-sf-fields="kind:type"` oder Rolle in
+  der Ansicht der Quelle), sonst das Feld `kind` vom Typ `string` oder `enum`;
+- meldet die Quelle, dass es mehr Einträge gibt, führt die Zeile „Alle Ergebnisse“ zur
+  Adresse `data-sf-more` mit der Anfrage `q=`;
+- Filtergruppen erscheinen nur, wenn die Quelle `aggregate` beherrscht und die
+  Seite das Gruppenfeld mit dem Attribut `data-sf-scope-field` benannt hat;
+- letzte Suchanfragen werden in den persönlichen Einstellungen der Quelle (`search_recent`) gespeichert,
+  wenn die Quelle `settings` beherrscht; sonst dort, wo auch die eingebauten
+  Suchquellen sie speichern.
+
+Häufige Anfragen, Tippfehlerkorrektur, Vorschau und Befehle gibt es bei der Suche aus einer Quelle nicht: Dafür ist ein eigener Such-Port nötig ([Eigene Ergebnisquelle](/de/smart/composite/search/#eigene-suchquelle)).
 
 ## Antworten des Hosts
 

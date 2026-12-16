@@ -5,7 +5,7 @@ description: "Zeigt dringende Fehler, Warnungen und Informationen in einer Leist
 
 # Hinweisleiste
 
-:badge[sf-alert-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert-bar]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 Die Hinweisleiste erstreckt sich über die gesamte Breite oberhalb der Kopfzeile einer Website oder Verwaltungsoberfläche. Sie zeigt an, dass eine Reaktion nötig ist: Ein Datenträger ist fast voll, eine Sicherung ist fehlgeschlagen, eine Website antwortet nicht oder ein Update steht bereit. Alle Meldungen teilen sich eine Leiste. Die schwerwiegendste steht an erster Stelle und bestimmt die Farbe.
 
@@ -169,12 +169,12 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 | | |
 |:---|:---|
 | Tag | `<sf-alert-bar>`, Vertrag `smart.alert-bar` in Version `1.8.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: mit eigenem Testszenario dokumentiert und geprüft. Die Erprobung in Produkten steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Beim Laden des Codes erscheint ein Blockplatzhalter. Der Server gibt `data-sf-skeleton="block"` aus. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Die Leiste ist eine benannte Region. Mit Tab erreichen Sie Aktionslink, Bestätigung, Zeitangabe mit Tooltip, die Schaltfläche für weitere Meldungen und die Schaltfläche zum Ausblenden oder Einklappen. Bei geöffneter Liste folgen Aktion, Bestätigung und Schließen jeder Zeile. Zeitangaben in Listenzeilen sind einfacher Text. Eingabe aktiviert einen Link, Eingabe oder Leertaste eine Schaltfläche. Escape schließt die Liste von überall innerhalb der Leiste oder Liste und setzt den Fokus zurück auf die Schaltfläche für weitere Meldungen. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert-bar` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert-bar` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/alert-bar` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-alert-bar` |
 
 ## Siehe auch
 

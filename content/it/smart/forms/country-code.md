@@ -5,7 +5,7 @@ description: "Acquisisce il numero di telefono con bandiera, prefisso e maschera
 
 # Prefisso internazionale
 
-:badge[sf-input-country]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-country]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 Il campo telefonico mostra la bandiera e il prefisso prima del numero. Il pulsante consente di cambiare paese e la maschera si adatta alla selezione. Se il paese è fisso, può bastare un [campo di testo](/it/smart/forms/inputs/) con maschera.
 
@@ -214,12 +214,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-input-country>`, contratto `smart.input-country` versione `1.11.1` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento compare un segnaposto a blocco. Il server imposta `data-sf-skeleton="block"`. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Annunciato come campo di testo. Fornisci un’etichetta o `aria-label`. Da tastiera usa `Tab`, `Enter`, `Spazio`, `Esc`, `↓`, `↑`, `Home` e `End`. Le prime lettere cercano il paese. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-country` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-country` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-country` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-country` |
 
 ## Vedi anche
 

@@ -5,7 +5,7 @@ description: "Acione uma operação com um botão que pode exibir texto, ícones
 
 # Botões
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.20.0 variant=outline scheme=on-surface size=1/2}
 
 Use um botão para executar uma ação, como salvar, enviar ou abrir uma janela. Os atributos definem estilo, cor, tamanho, ícones e indicador de carregamento. Use o componente Smart quando o botão for criado por um modelo ou script e seu estado mudar durante a execução.
 
@@ -463,8 +463,8 @@ As teclas visuais estão escondidas dos leitores de tela. O botão expõe o atal
 | `href` | string | vazio | — | URL de navegação. Uma URL suportada torna o botão um link regular, estilizado como um botão e permite a abertura em uma nova aba. Os formulários suportados são caminhos relativos, identificações de fragmentos, `http(s)`, `mailto` e `tel`. Outros esquemas deixam o elemento um botão. As ligações ignoram o `native-type`, `expanded` e `pressed`. Desabilitado ou carregando links não podem navegar. |
 | `target` | string | vazio | — | Alvo do link, como em um link nativo. O `_blank` abre uma nova aba. Ignorou nos botões. |
 | `rel` | string | vazio | — | Relação de ligação, como em um link nativo. Um link com `target="_blank"` e nenhum `rel` obtém o `noopener noreferrer` para evitar que a nova página controle o atual. Ignorou nos botões. |
-| `shortcut` | string | vazio | — | Atalho do teclado mostrado no final do botão como teclados sutis na cor do rótulo. Separe as teclas com o `+`, por exemplo `mod+k` (enviando K no Mac, Ctrl K em outros lugares), `shift+mod+p`, `shift+/`, `/` ou `escape`. `mod` significa Cmd no Mac e Ctrl em outros lugares. A página não precisa de estilor os teclados. O componente também define o `aria-keyshortcuts`. Deixe vazio para nenhum atalho. |
-| `shortcut-listen` | booleano | falso | — | Escuta o `shortcut` em qualquer lugar da página. Os atalhos sem `mod`, `ctrl`, `alt` ou `meta` não se ativam enquanto o usuário digita em um campo. |
+| `shortcut` | string | vazio | — | Atalho de teclado no final do botão, como teclas discretas do componente kbd na cor do rótulo. Separe as palavras com +, por exemplo `mod+k` (⌘K no Mac, Ctrl K em outros sistemas), `shift+mod+p` (⇧⌘P, Ctrl Shift P), `shift+/`, `/` ou `escape`. `mod` significa Cmd nas plataformas Apple e Ctrl nas demais. Esta é a única entrada: a página não estiliza as teclas. O atalho também é gravado em `aria-keyshortcuts` do botão interno. O id de uma ação registrada em `SF.shortcuts` (`block.duplicate`) exibe as teclas dessa ação. Vazio: sem teclas. |
+| `shortcut-listen` | booleano | não | — | O botão escuta o próprio atalho na página e é acionado por ele como por um clique, pelo registro único da página (`SF.shortcuts`): de dois botões com o mesmo atalho, só o mais recente entre os que podem ser acionados responde. Um atalho que digita um caractere não é ouvido enquanto o foco está em um campo editável; um id de ação é exibido, mas não escutado. |
 | `shrink` | string | `none` | `none`, `icon` | Define como o botão libera espaço quando a barra que o contém solicita. `icon` o reduz a um botão quadrado `ghost`, com apenas um ícone e a mesma altura do original. Ele conserva o nome acessível (o rótulo, salvo se `aria-label` o substituir), `aria-keyshortcuts` e uma dica Framework com o rótulo e o atalho, como “Buscar ⌘K”. `none` impede essa redução. Um `sf-header-site` com `collapse="auto"` solicita a redução pelo estado `data-shrunk` do elemento hospedeiro antes de recolher a navegação. É necessário ter um ícone. |
 | `expanded` | booleano | falso | — | Se um painel ou menu controlado pelo botão está aberto. `true` anuncia expandido e `false` desmoronou. Sem o atributo, nenhum estado expandido é anunciado. |
 | `pressed` | booleano | falso | — | Comuta o estado, exposto como `aria-pressed` no botão interno. Um controle `outline` ou `ghost` com pressão neutra usa o preenchimento do `primary-container` e a sua cor correspondente, com um ícone preenchido. O estilo delineado mantém a sua borda. O Ghost não tem nenhum. Um botão preenchido (`default`) de qualquer esquema usa esse esquema é o passo pressionado, a cor e um ícone preenchido. Outros estilos mantêm a aparência com o `aria-pressed` e registram um aviso de que o estilo não é adequado para uma comutação. Use `sf-segmented` para escolher uma entre várias opções. O `pressed="false"` significa desativar. Sem o atributo não há nenhum estado de comutação a anunciar. |
@@ -510,14 +510,14 @@ Os eventos são disparados no elemento e se propagam pela árvore do DOM. Seus n
 
 | | |
 |:---|:---|
-| Tag | `<sf-button>`, contrato `smart.button` versão `1.18.3` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-button>`, contrato `smart.button` versão `1.20.0` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, sujeito a mudanças nas próximas versões. Seu comportamento foi documentado e testado no cenário próprio do componente. A integração em produtos ainda precisa ser verificada. |
 | Antes do código carregar | No placeholder. Veja [Layout antes do carregamento do código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Os leitores de tela anunciam o componente como um botão. Forneça um rótulo ou `aria-label` sempre que possível. Teclas de navegação: `Tab`, `Enter`, `Space`, `↓`, `↑`, e `Esc`. |
 | [Documento de layout](/pt-br/guide/layouts/building/smart-component/#contrato-declarativo) | Nodo `smart.button`. As propriedades são os atributos listados acima, exceto `root-class`, `root-style`, `cycle` e `menu`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button` |
 
 ### Notas do desenvolvedor
 

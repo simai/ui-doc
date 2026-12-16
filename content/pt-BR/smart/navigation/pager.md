@@ -5,7 +5,7 @@ description: "Leve o usuário à página, ao registro ou à etapa adjacente em d
 
 # Controle de página anterior e seguinte
 
-:badge[sf-pager]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pager]{value=1.4.7 variant=outline scheme=on-surface size=1/2}
 
 Este componente leva ao item adjacente de uma sequência, como uma página de documentação, artigo, produto ou registro administrativo. Para uma lista numerada (1, 2, 3…), use [Paginação](/pt-br/smart/navigation/pagination/). Para etapas de um processo, use [Etapas](/pt-br/smart/navigation/steps/). Para seções da mesma página, use [Sumário](/pt-br/smart/navigation/contents/).
 
@@ -202,12 +202,12 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 | | |
 |:---|:---|
 | Marca | `<sf-pager>`, contrato `smart.pager` versão `1.4.7` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de blocos (`data-sf-skeleton="block"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Marca de navegação nomeada. O `Tab` passa por links e botões. O `Enter` ou o `Space` ativa um botão. O `Enter` segue um link. Com o `keys`, `←` e `→` navegar para registros adjacentes. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pager` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pager` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pager` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pager` |
 
 ## Veja também
 

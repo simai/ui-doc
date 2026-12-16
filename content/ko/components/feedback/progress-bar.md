@@ -6,7 +6,7 @@ profile: reference
 
 # 진행률 표시줄
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 진행 막대는 완료한 양을 0~100%로 표현할 수 있는 작업에 사용합니다. 백분율을 알 수 없는 작업에는 [스피너](/ko/components/feedback/spinner/)를, 단계를 구분할 때는 [단계별 진행 표시기](/ko/components/feedback/progress-scale/)를 사용하세요.
 

@@ -5,7 +5,7 @@ description: "Mostre brevemente o resultado de uma ação sobre a interface, sem
 
 # Mensagens temporárias
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.4.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.4.11 variant=outline scheme=on-surface size=1/2}
 
 Uma mensagem temporária confirma o resultado de uma ação, por exemplo, “Alterações salvas” ou “Arquivo excluído — Restaurar”. Ela aparece em um canto da tela e pode desaparecer automaticamente.
 
@@ -155,13 +155,13 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-toast>`, contrato `smart.toast`, versão `1.4.10` |
-| Distribuição | versão `ui-22467e65a6a9` do Framework |
+| Tag | `<sf-toast>`, contrato `smart.toast`, versão `1.4.11` |
+| Distribuição | versão `ui-87018fb0417e` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Lê-se como uma string de estado; o nome do componente define ele mesmo; com teclado: `Tab`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/toast` |
-| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-toast` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/toast` |
+| Regra das classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-toast` |
 
 ## Veja também
 

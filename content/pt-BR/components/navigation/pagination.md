@@ -6,7 +6,7 @@ profile: reference
 
 # Paginação
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 A paginação divide uma longa lista de resultados em páginas, identifica a página atual e fornece links para páginas adjacentes ou específicas. Coloque-a imediatamente após a lista que controla.
 

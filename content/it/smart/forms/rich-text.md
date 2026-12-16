@@ -5,7 +5,7 @@ description: "Permette di scrivere titoli, elenchi, collegamenti e citazioni. Il
 
 # Testo formattato
 
-:badge[sf-input-rich]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-rich]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 Il campo di testo formattato supporta paragrafi, titoli di livello 2–4, grassetto, corsivo, collegamenti, elenchi e citazioni. La barra degli strumenti consente anche di annullare e ripetere le modifiche. Il valore è HTML limitato agli elementi supportati. Per il testo semplice usa un [campo di testo multilinea](/it/smart/forms/textarea/).
 
@@ -223,12 +223,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-input-rich>`, contratto `smart.input-rich` versione `1.11.1` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento compare un segnaposto a blocco. Il server imposta `data-sf-skeleton="block"`. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo annuncia un campo di testo. Assegna un’etichetta o `aria-label`. `Tab` porta alla barra (un’unica tappa), poi al testo e infine fuori dal campo. `←`, `→`, `Home` e `End` spostano il focus tra i pulsanti. `Ctrl/Cmd+B` e `Ctrl/Cmd+I` attivano e disattivano grassetto e corsivo; `Ctrl/Cmd+K` apre il campo dell’indirizzo. `Ctrl/Cmd+Z` annulla, `Ctrl/Cmd+Shift+Z` e `Ctrl/Cmd+Y` ripetono. Nel campo del collegamento `Enter` applica l’indirizzo e `Esc` chiude. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-rich` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-rich` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-rich` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-rich` |
 
 ## Vedi anche
 

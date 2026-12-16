@@ -5,7 +5,7 @@ description: "Vista previa del correo en un marco sin ejecución de scripts, sel
 
 # Lienzo del correo
 
-:badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-canvas]{value=1.1.10 variant=outline scheme=on-surface size=1/2}
 
 El lienzo muestra el correo tal como lo recibirá el destinatario. Incluye una vista en un marco que impide la ejecución de scripts, un selector de anchura y avisos si la vista está desactualizada o el correo pesa demasiado. Sobre la vista aparecen los contornos de los bloques, una barra de acciones y un árbol para navegar con el teclado. La aplicación proporciona el HTML ya generado y sus datos. El lienzo comunica las acciones del usuario. Colócalo en el centro del editor de correos.
 

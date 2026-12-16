@@ -5,7 +5,7 @@ description: "Abre la búsqueda desde la cabecera o el teclado. Incluye un campo
 
 # Búsqueda en el sitio
 
-:badge[sf-search]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-search]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 La búsqueda en el sitio web se abre con un botón en el sombrero o teclas `Command/Control+K` y `/`: un campo redondeado y una tarjeta de resultados bajo él, sobre el oscuro ligero; en el teléfono, esta pantalla está completa con un campo de arriba y una flecha de regreso. Los resultados son un índice de JSON estático, una función o una fuente conectada.
 
@@ -84,6 +84,14 @@ En el campo vacío de búsquedas recientes, búsquedas frecuentes con botones y 
 
 Mientras esperamos la respuesta, las líneas de la pantalla se quedan, pero en el escalón pálido, y en un segundo, se levanta la línea "Poseer..." con el indicador de carga; la respuesta rápida simplemente las sustituye. La respuesta vacía . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
+Abre la búsqueda del ejemplo y escribe una palabra: «медленно» responde a los
+tres segundos, «пусто» no encuentra nada, «ошибка» muestra un origen no
+disponible con «Reintentar» y «закрыто», el estado «sin acceso». El registro
+muestra cada consulta al origen y su respuesta.
+
+:::example {id="smart-components/search/states" label="Espera, respuesta vacía y error" preview=sandbox log="sf-search-intent" log_console=true log_open=false}
+:::
+
 Ya hay 60rem ○ en el teléfono o en el contenedor estrecho ○ la ventana completa, y al principio del campo está ♪ Atrás.
 
 ### Datos
@@ -121,6 +129,17 @@ document.querySelector('sf-search').provider = async (query, {scope, signal}) =>
 - Luego se llama cuando la persona deja de imprimir (a 120 ms) y la llamada anterior se cancela a través de `signal`.
 - `scope` es un filtro pulsado, sólo una pista: responda a todos los grupos para que los números de los filtros permanezcan correctos. El filtro selecciona el componente por su cuenta.
 - Grabando: `id` , `group` , `title` , `path` , `href` o `action` , `icon` (nombre de los Symbols), `shortcut` (consejo de acción), `text` (con el que busca un índice estático, no está en la pantalla).
+
+### Búsqueda desde un origen de datos
+
+`data-sf-source` • `data-sf-fields` • `data-sf-scope-field` • `data-sf-more`
+
+Con el atributo `data-sf-source`, la búsqueda consulta por sí misma un origen en el servidor si la página no ha conectado su propio puerto: las palabras se envían como consulta de búsqueda, los registros se convierten en resultados según los roles del origen, `data-sf-scope-field` nombra el campo de los grupos de filtro (si el origen admite `aggregate`) y `data-sf-more` es la dirección de la página con todos los resultados. El origen guarda las consultas recientes en los ajustes personales si admite `settings`. Esta búsqueda no tiene consultas frecuentes, corrección de erratas, vista previa ni comandos. Más información en [Búsqueda desde un origen](/es/guide/smart-components/data/#búsqueda-desde-un-origen).
+
+```html
+<sf-search data-sf-source="site-search" data-sf-endpoint="/data"
+           data-sf-scope-field="section" data-sf-more="/search/"></sf-search>
+```
 
 ### Su fuente de resultados
 
@@ -275,13 +294,13 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-search>`, contrato `smart.search` versión `1.13.0` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-search>`, contrato `smart.search` versión `1.14.0` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un diálogo; el nombre del componente se coloca en el mismo; desde el teclado: `Ctrl/Cmd+K` o `/` abre una ventana fuera del campo de texto; `↓` y `↑` mueven la selección de los resultados; `Enter` abre el campo seleccionado; `Esc` limpia el campo, y en un campo vacío cierra la ventana y devuelve el foco. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/search` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-search` |
 
 ## Véase también
 

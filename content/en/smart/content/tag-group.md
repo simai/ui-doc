@@ -5,7 +5,7 @@ description: "Group tags with one Tab stop, arrow-key navigation, Delete, an ove
 
 # Tag group
 
-:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag-group]{value=1.2.3 variant=outline scheme=on-surface size=1/2}
 
 A tag group arranges [tags](/en/smart/content/tags/) for removable selections, list filters, table cells, cards, or articles. The group handles spacing, single-row overflow with “+N,” keyboard controls, and list semantics. The page supplies the tags. For a choice between two to five options, use a [segmented control](/en/smart/actions/segmented/).
 
@@ -125,13 +125,13 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-tag-group>`, contract `smart.tag-group`, version `1.2.2` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-tag-group>`, contract `smart.tag-group`, version `1.2.3` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product verification is pending, and future releases may change the component. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a list. Provide a label or `aria-label`. Tab enters the row once. Left and Right navigate tags and “+N.” Home and End reach either end. Delete or Backspace removes a removable focused tag and focuses its neighbor. Enter or Space opens “+N,” and Escape closes it. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag-group` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag-group` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag-group` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag-group` |
 
 ## See also
 

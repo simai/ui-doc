@@ -5,7 +5,7 @@ description: "Il componente mostra la gerarchia delle sezioni e dei blocchi di u
 
 # Struttura dell’email
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{value=1.1.2 variant=outline scheme=on-surface size=1/2}
 
 Il pannello mostra le impostazioni dell’e-mail, una riga per ogni blocco nell’ordine del messaggio e un controllo per aggiungere blocchi. Comunica le richieste dell’utente. L’applicazione aggiorna l’e-mail e restituisce le righe. Posiziona il pannello nella colonna sinistra dell’editor, accanto alla libreria.
 

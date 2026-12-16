@@ -42,7 +42,7 @@ Si el estado es uno de varios elementos de una tarjeta de solicitud, muestra las
 
 ### Estados en la lista de pedidos
 
-En la lista de pedidos, una [insignia](/es/components/feedback/badges/) tonal indica el estado. Las ocho etapas se agrupan por significado en cuatro colores. Usa advertencia cuando se requiera intervención, información durante el trámite, éxito tras la entrega y error para la cancelación. El texto identifica la etapa y el color lo refuerza. Para una categoría del catálogo, elige un color distinto de la paleta estática mediante `--sf-badge-background-color`, como en las [insignias con colores de la paleta](/es/components/feedback/badges/#color-de-la-paleta). Reserva los colores de estado para su función.
+En la lista de pedidos, una [insignia](/es/components/feedback/badges/) tonal indica el estado. Las ocho etapas se agrupan por significado en cuatro colores. Usa advertencia cuando se requiera intervención, información durante el trámite, éxito tras la entrega y error para la cancelación. El texto identifica la etapa y el color lo refuerza. Para una categoría del catálogo, elige un color propio de la paleta estática con la clase de tono `sf-badge--<tono>`, como en las [insignias con colores de la paleta](/es/components/feedback/badges/#color-de-la-paleta). Reserva los colores de estado para su función.
 
 | Etapa | Color |
 | :--- | :--- |
@@ -93,7 +93,7 @@ La ficha del pedido en administración usa densidad compacta. `data-sf-density="
 | Estado representado por puntos en una tarjeta compacta | [Pasos](/es/smart/navigation/steps/) | `marker="dot"`, `size="1/2"` |
 | Historial con autor, acción y fecha. Indica «antes → después» y contrae las series largas | [Cronología de eventos](/es/smart/content/list-timeline/) | `items[].actor`, `change`, `collapse` |
 | Aviso de retraso o cancelación encima de las etapas | [Notificación](/es/smart/feedback/alert/) | `status="warning"` o `"error"`, con el motivo en `supporting-text` |
-| Estado en la lista de pedidos y color propio para la categoría | [Insignias](/es/components/feedback/badges/) | `sf-badge--tonal` y la clase de estado. Para la categoría usa `--sf-badge-background-color: var(--sf-<tono>-50--alfa-24)` |
+| Estado en la lista de pedidos y color propio para la categoría | [Insignias](/es/components/feedback/badges/) | `sf-badge--tonal` y la clase de estado. Para la categoría usa la clase de tono `sf-badge--<tono>` |
 
 ## Accesibilidad
 
@@ -113,15 +113,15 @@ La ficha del pedido en administración usa densidad compacta. `data-sf-density="
 ```html
 <!-- Receta SIMAI Framework «Estado de un pedido o una solicitud», versión ui-1ed6b6c9a040.
 Reglas:
-1. Etapas — sf-steps layout="column" evita navigation; items[].text — fecha de finalización o «pendiente <fecha>».
+1. Etapas — sf-steps layout="column" sin navigation; items[].text — fecha de finalización o «pendiente <fecha>».
 2. current — índice de la etapa actual; todas completadas — current equivale al número de etapas.
 3. Retraso: items[current].state = 'error', encima de las etapas sf-alert status="warning" con nueva fecha y motivo.
-4. Cancelar: etapa de cancelación state: 'error' con el motivo en text, las siguientes state: 'skipped' (línea discontinua); encima de las etapas sf-alert status="error" «Pedido cancelado <fecha>» con el motivo y una explicación de, qué ocurrirá con el pago. Conserva los estados existentes.
+4. Cancelación: etapa de cancelación state: 'error' con el motivo en text, las siguientes state: 'skipped' (línea discontinua); encima de las etapas sf-alert status="error" «Pedido cancelado <fecha>» con el motivo y lo que ocurrirá con el dinero. No introducir un estado nuevo.
 5. En una tarjeta compacta — marker="dot" size="1/2".
 6. Historial — sf-list-timeline: actor, time, title, text o change {label, before, after}; collapse para series.
-7. En la lista de pedidos, el estado — insignia sf-badge sf-badge--tonal con una clase acorde con el significado del estado: requiere intervención — warning, en curso — info, entregado — success, cancelado — error. Sección — color de la paleta: --sf-badge-background-color: var(--sf-<tono>-50--alfa-24); --sf-badge-color: var(--sf-on-surface); evita códigos de color personalizados. -->
+7. En la lista de pedidos, el estado — insignia sf-badge sf-badge--tonal con una clase de estado acorde con el significado: requiere intervención — warning, en curso — info, entregado — success, cancelado — error. Sección — clase de tono de la paleta sf-badge--<tono> (sf-badge--sky, sf-badge--pink); no usar códigos de color propios. -->
 <sf-alert status="error" heading="Pedido cancelado el 12 de noviembre"
-  supporting-text="Productos «Tetera de barro» se agotó en el almacén. Recibirás el reembolso en tu tarjeta en 3 días."></sf-alert>
+  supporting-text="El producto «Tetera de barro» se agotó en el almacén. Recibirás el reembolso en tu tarjeta en 3 días."></sf-alert>
 <sf-steps layout="column" aria-label="Estado del pedido" current="1" items='[
   {"label":"Pedido recibido","text":"12 de noviembre, 10:14"},
   {"label":"Preparado en el almacén","text":"cancelado: producto agotado","state":"error"},

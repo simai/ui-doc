@@ -5,7 +5,7 @@ description: "Um arco giratório com um rótulo indica que há uma operação em
 
 # Indicador de carregamento
 
-:badge[sf-spinner]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-spinner]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 O indicador giratório sinaliza que há trabalho em andamento, como uma requisição ao servidor ou a preparação de um relatório, sem prever a duração. Quando a fração concluída for conhecida, use [Barra de progresso](/pt-br/smart/feedback/progress-bar/). Se já souber como o conteúdo será disposto, use [Esqueleto de carregamento](/pt-br/smart/feedback/skeleton/). Os componentes [Botões](/pt-br/smart/actions/buttons/#carregamento) e [Botões com ícones](/pt-br/smart/actions/icon-buttons/#carregamento) também usam esse indicador no estado `loading`.
 
@@ -92,6 +92,11 @@ report.setAttribute('aria-busy', 'true');
 report.append(spinner);
 ```
 
+Clique em "Preparar relatório": a área recebe `aria-busy="true"`, o spinner com `announce` recebe `role="status"`, e o leitor de tela anuncia uma vez "Preparando o relatório". O registro mostra o papel e o rótulo; após três segundos, o relatório ocupa o lugar do spinner.
+
+:::example {id="smart-components/spinner/announce" label="Anúncio de espera" preview=sandbox log_console=true log_open=false}
+:::
+
 ## Acessibilidade
 
 - A "subscrição" é lida como texto normal. Para que o leitor de tela anuncie a "subscrição" ao aparecer o spin, defina `announce`: o elemento receberá `role="status"` e `aria-live="polite"`. Anuncie uma espera para a área, e não cada spin no lista.
@@ -139,12 +144,12 @@ O componente usa os eventos comuns do elemento base. Consulte [Modelo do compone
 | | |
 | :--- | :--- |
 | Tag | `<sf-spinner>`, contrato `smart.spinner`, versão `1.5.4` |
-| Distribuição | versão `ui-22467e65a6a9` do Framework |
+| Distribuição | versão `ui-87018fb0417e` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Lê-se como uma string de estado; recomendável a presença de uma sublinha ou `aria-label`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/spinner` |
-| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-spinner` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/spinner` |
+| Regra das classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-spinner` |
 
 ## Veja também
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Registerkarten
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.7.3 variant=outline scheme=on-surface size=1/2}
 
 Registerkarten zeigen jeweils einen von mehreren gleichrangigen Inhaltsbereichen an derselben Stelle. Übergeben Sie die Einträge als Kurzschreibweise, Kindelemente oder strukturierte Daten. Die Gruppe lässt sich mit Tastatur und Screenreader bedienen.
 
@@ -61,6 +61,18 @@ Zur Auswahl stehen zwei Darstellungen.
 Die Größenstufen sind `1/2`, `1` (Standard) und `2`. Bei `type="underline"` hat die unterstrichene Beschriftung keine seitlichen Innenabstände. Die Abstände zwischen den Einträgen betragen 20, 24 bzw. 32 px. Die gesamte Höhe von 32, 40 bzw. 48 px ist anklickbar, die Linie ist 2, 2 bzw. 3 px stark.
 
 :::example {id="smart-components/tabs/sizes" label="Größe"}
+:::
+
+### Dichte
+
+`data-sf-density` • [Dichte](/de/guide/size-and-type/density/)
+
+Bei kompakter Dichte – `data-sf-density="compact"` an der Wurzel des Bildschirms oder des
+Bereichs – sinken die Registerkarten zusammen mit Schaltflächen und Feldern um eine Stufe. Ein eigenes
+Dichteattribut gibt es nicht; ein ausdrückliches `size` hat Vorrang vor der Dichte. Auf dem Telefon sind beide
+Muster gleich: Dort wirkt die Dichte nicht.
+
+:::example {id="smart-components/tabs/density" label="Normal und kompakt" preview=inline}
 :::
 
 ### Ausrichtung
@@ -287,13 +299,13 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-tabs>`, Vertrag `smart.tabs`, Version `1.7.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-tabs>`, Vertrag `smart.tabs`, Version `1.7.3` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Registerkartengruppe. Benennen Sie sie mit einer Beschriftung oder `aria-label`. Unterstützt Tab, Pfeiltasten, Pos1, Ende, Eingabe und Leertaste. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tabs` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tabs` |
 
 ## Siehe auch
 

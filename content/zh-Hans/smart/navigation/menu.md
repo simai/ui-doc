@@ -5,7 +5,7 @@ description: "从数据或链接列表生成站点导航，支持带可展开分
 
 # 菜单
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 菜单用于在网站、栏目或用户中心中导航。它支持嵌套栏目、标记当前页及展开或折叠分支。可以通过数据或嵌套的链接列表定义项目，适用于页头、侧栏和目录。针对选中对象执行操作时使用[上下文菜单](/zh-hans/smart/navigation/context-menu/)；后台应用的导航使用[后台菜单](/zh-hans/sets/admin/admin-menu/)。
 
@@ -155,6 +155,16 @@ description: "从数据或链接列表生成站点导航，支持带可展开分
 
 ## 行为
 
+### 来自数据源的数据
+
+`data-sf-source` • `data-sf-fields`
+
+带 `data-sf-source` 属性时，菜单会自行从服务器上的数据源读取菜单项。加载期间，菜单位置显示带加载指示器的一行“正在加载菜单”并带 `aria-busy`；折叠为按钮的菜单将这一行显示在按钮的面板中。读取失败时显示“无法加载菜单”及“重试”、“无访问权限”或服务器返回的文字。没有数据源时，可通过 `loading` 设置和 `loadFailed()` 方法实现相同效果。详见[页面数据](/zh-hans/guide/smart-components/data/#页面数据-data-sf-source)。
+
+```html
+<sf-menu label="分区" data-sf-source="navigation" data-sf-endpoint="/data"></sf-menu>
+```
+
 ### 过渡与事件
 
 打开链接前会发出 `sf-menu-navigate`，携带 `id`、`href` 和 `item`。可调用 `preventDefault()` 取消浏览器跳转，由应用自行显示目标页。按住修饰键点击或使用鼠标中键不会触发此事件。`sf-menu-toggle` 报告分支已展开或收起。
@@ -186,6 +196,7 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 
 | 属性 | 类型 | 默认值 | 值 | 作用 |
 | :--- | :--- | :--- | :--- | :--- |
+| `loading` | 是/否 | 否 | — | 首次读取进行中：代替空菜单显示一行加载指示器和“正在加载菜单”（sf-empty-state processing inline，`loading-text`），并带 `aria-busy`。`items` 和 `load-failed` 会结束该状态；sf.data 数据源（`data-sf-source`）会自行设置它。菜单折叠为按钮时，这一行显示在按钮打开的面板中。 |
 | `orientation` | 字符串 | `vertical` | `vertical`, `horizontal` | vertical 将菜单显示为纵向列表，分支在原位展开；horizontal 将顶层排成一行，分支在下方展开为面板，更深的层级在侧面展开，位置由 Framework 计算。 |
 | `appearance` | 字符串 | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | `default` 将站点菜单显示为无边框的导航行。纵向菜单用底色标记当前页面，页头横向菜单用 2 px 线条标记。`documentation-tree` 显示无边框的树形菜单，并按层级缩进。`rail` 是 `first-level="rail"` 的旧名称，有效至 2027-01-01。它显示第一级图标和带名称的工具提示，并在浮动面板中打开分支。`SF.deprecations` 将其记为 `value-menu-appearance-rail-to-first-level`。`navigation` 根据 `orientation` 横向或纵向排列页头的站点分区。静止时无边框和底色，指针悬停时显示状态层底色，并标记当前页。`framed` 保留旧默认外观：每行带 1 px 边框，不标记当前页。该值有效至 2027-01-01，生成的 `sf-menu--framed` 类记为 `class-c238-menu-default-navigation`。旧值 `compact` 在 2027-01-01 前仍可作为 `rail` 的别名，记为 `value-menu-appearance-compact-to-rail`。现在 `compact` 只表示显示密度。 |
 | `first-level` | 字符串 | `expanded` | `expanded`, `overlay`, `rail` | 设置桌面端第一级菜单的外观。`expanded` 在正常布局中显示名称和图标。`overlay` 显示图标栏。指针悬停 300 毫秒或键盘焦点进入图标栏后，第一级菜单在内容上方的顶层展开。指针移出 150 毫秒后关闭。`rail` 只显示图标，名称和数量显示在工具提示中，第二级菜单在浮动面板中打开。平板在 md 到 xl 的宽度范围内，`adapt="auto"` 会将 `expanded` 显示为 `overlay`（R10）。手机上的纵向菜单由“菜单”按钮打开为抽屉，`collapse="none"` 时除外（R11）。触屏上，`overlay` 与 `rail` 的行为相同（R14）。`data-first-level` 表示实际模式（`expanded`、`overlay`、`rail` 或 `drawer`），`data-resolved` 列出改变配置的规则。 |
@@ -230,6 +241,7 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 | `toggle(args: object\|string)` | 对象 | 切换分支的展开状态。成功返回 `applied`，否则返回拒绝原因。 |
 | `closeAll()` | 对象 | 关闭横排中所有已打开的面板和折叠菜单的按钮面板。纵向菜单的组保留其状态。若关闭了任何面板，则返回 applied；否则返回 refused，原因为 already。 |
 | `isOpen(id: string)` | 是/否 | 返回指定 id 的分支是否展开。 |
+| `loadFailed(args: object)` | 对象 | 首次读取失败且没有可显示的内容：代替空菜单显示一行错误，与 sf-search 相同（sf-empty-state inline）。`error`：数据源不可用，显示“无法加载菜单”和发送 `retry` 的“重试”；`no-access`：无访问权限；`refused`：宿主的文字（`text`），没有可点击的按钮。后续的 `items` 会清除错误。sf.data 数据源（`data-sf-source`）会自行调用它。 |
 | `toggleCollapsed()` | 对象 | 执行与 Cmd/Ctrl+B 相同的操作。在 `expanded` 与 `rail` 之间切换，或将 `overlay` 展开后固定在文档流中，也可解除固定。通过 `remember` 保存状态。成功时返回 `applied`，拒绝时返回相应原因：手机抽屉为 `drawer`，横向菜单为 `row`，文档树为 `fixed`。 |
 
 ### 事件
@@ -240,6 +252,7 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 | :--- | :--- | :--- |
 | `sf-menu-navigate` | `{ id: any, href: string, item: object }` | 用户点击在当前浏览器标签页中打开本站页面的菜单链接时触发，携带该链接的 id、href 和 item。若页面自行处理跳转，可取消事件以阻止浏览器默认导航。打开新窗口或新标签页的点击不触发此事件。 |
 | `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method" \| "adapt", item: object\|null, layer?: "overlay" \| "drawer" \| "flyout" \| "panel" \| "inline" }` | 分支打开或关闭时触发。携带分支的 `id` 和 `item`（折叠菜单通过按钮打开面板时为 `null`）、`open` 和 `source`。`user` 表示由点击、按键、指针停留或移出、焦点离开菜单触发。`method` 表示调用了 `open`、`close`、`toggle` 或 `closeAll`。每个发生变化的分支触发一次。`layer` 表示打开的内容：`overlay` 和 `drawer` 的 `id` 与 `item` 均为 `null`，`flyout` 携带根项 ID，`panel` 是横向菜单面板或按钮打开的面板，`inline` 是纵向分支或在 `drill` 模式下进入的分支。 |
+| `sf-menu-retry` | 空对象 | 错误中的“重试”（`load-failed error`；词表 §5，`retry`）：组件显示加载标志，宿主重复同一请求（sf.data 数据源会自行完成）。取消该事件会保留错误。 |
 | `sf-menu-overflow` | `{ hidden: array, fits: boolean }` | 启用 `overflow="more"` 的菜单行所显示的顶层项已变化。`hidden` 按顺序列出收入“更多”的项目标识，能全部放下时为空。若“更多”旁已没有其他项，则 `fits`为`false`，表示连一项和“更多”都无法并排，宿主区域可折叠（`sf-header-site` 配合 `collapse="auto"` 时即如此）。 |
 | `sf-menu-search` | `{ query: string, count: number }` | 搜索字段的文字已改变。`query` 是移除首尾空白的搜索文字，字段清空时为空；`count` 表示项目文字和组标题中的匹配数量。 |
 | `sf-menu-layout` | `{ firstLevel: "expanded" \| "overlay" \| "rail" \| "drawer", branches: "inline" \| "flyout" \| "drill" \| "column" \| "row", panels: "one" \| "two", side: "start" \| "end", collapsed: boolean, resolved: array, source: "user" \| "adapt" \| "method" }` | 菜单的实际布局改变时触发。携带 `firstLevel`、`branches`、`panels`、`side`、`collapsed` 和 `resolved`（改变配置值的规则 ID 数组）。`source` 为 `user` 时表示使用 Cmd/Ctrl+B 或固定按钮，为 `adapt` 时表示宽度级别或输入方式发生变化，为 `method` 时表示调用了 `toggleCollapsed()`。首次渲染时不触发。 |
@@ -248,13 +261,13 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 
 | | |
 | :--- | :--- |
-| 标签 | `<sf-menu>`，契约 `smart.menu`，版本 `1.17.2` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-menu>`，契约 `smart.menu`，版本 `1.18.0` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能调整。已在 Studio 中使用，尚待在产品中验证。 |
 | 脚本加载前 | 在加载代码时，智能组件位置显示为“块”模板（服务器输出 `data-sf-skeleton="block"`）。详情请参见 [代码加载前的盒装结构](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作导航，建议提供标签或 `aria-label`。支持 `Tab`、`Enter`、`空格`、`Esc`。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu` |
 
 ## 另请参阅
 

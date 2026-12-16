@@ -5,7 +5,7 @@ description: "أنشئ خيارًا لقائمة منسدلة أو بندًا ل
 
 # بند القائمة
 
-:badge[sf-list-item]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-item]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 يحدد عنصر القائمة خيار [القائمة المنسدلة](/ar/smart/navigation/dropdown/) واحدًا بقيمة أو تسمية أو عرض تقديمي: نص أو رمز أو مربع اختيار أو صورة شخصية أو شاشة ملونة. تمتلك القائمة المنسدلة القائمة والتركيز والاختيار وقيمة النموذج. يمكن لصفحات المشرف والدردشة والمحررين استخدام نفس المكون كصف مع دعم النص والاختيار وتفاعل لوحة المفاتيح وإعادة الطلب داخل `sf-sortable`. انظر [قائمة قائمة بذاتها صف](#بند-قائمة-مستقلّ).
 
@@ -168,13 +168,13 @@ description: "أنشئ خيارًا لقائمة منسدلة أو بندًا ل
 
 | | |
 |:---|:---|
-| الوسم | `<sf-list-item>`، عقد `smart.list-item`، الإصدار `1.7.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-list-item>`، عقد `smart.list-item`، الإصدار `1.7.2` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | أثناء تحميل الكود، يشغل الهيكل العظمي للخط مساحة المكون. يحدد الخادم `data-sf-skeleton="line"`. انظر [تخطيط قبل تحميل التعليمات البرمجية](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | لا دور قارئ الشاشة الصريح. توفير تسمية أو `aria-label`. لوحة المفاتيح: `↓`، `↑`، `Home`، `End`، `→`، `←`، `Enter`، `Space`، `Esc`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-item` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-item` |
 
 ## انظر أيضًا
 

@@ -5,7 +5,7 @@ description: "Présente des avatars selon plusieurs modèles : personne avec so
 
 # Avatars
 
-:badge[sf-avatar-group]{variant=outline scheme=on-surface size=1/2} :badge[1.5.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar-group]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 Choisissez une composition pour afficher une personne et sa source, un groupe et le nombre de membres restants, une légende sur deux lignes ou un profil. Pour un avatar individuel, un avatar avec libellé ou une carte, utilisez [Avatar](/fr/smart/content/avatar/) : ce composant dispose d’un nom accessible et de toute l’échelle de tailles.
 
@@ -96,12 +96,12 @@ Le composant ne définit pas d’événements spécifiques. Pour les événement
 | | |
 |:---|:---|
 | Balise | `<sf-avatar-group>`, contrat `smart.avatar-group`, version `1.5.3` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un groupe, avec un nom fourni par le composant. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar-group` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar-group` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar-group` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar-group` |
 
 ## Voir aussi
 

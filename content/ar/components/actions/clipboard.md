@@ -6,7 +6,7 @@ profile: reference
 
 # النسخ إلى الحافظة
 
-:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-clipboard]{value=1.7.1 variant=outline scheme=on-surface size=1/2}
 
 يمكن لأي زر نسخ قيمة تم توفيرها أو نص عنصر آخر، مثل رمز الأمر أو المفتاح أو الأمر. ضعه بجوار النص واجعل النص مرئيًا حتى يتمكن القراء أيضًا من تحديده يدويًا. للحصول على زر جاهز مع تسمية وتلميح الأدوات، راجع [زرّ النسخ](/ar/smart/actions/copy-button/). تضيف السمات أدناه النسخ إلى الزر الخاص بك.
 

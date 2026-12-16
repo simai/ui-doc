@@ -5,13 +5,13 @@ description: "创建第一个页面，无需安装软件包、使用打包工具
 
 # 快速入门
 
-准备浏览器、编辑器和任意本地 HTTP 服务器即可。第一个页面从 CDN 获取框架文件，无需安装软件包、使用打包工具或编写后端。
+第一个页面无需安装软件包、使用打包工具或编写后端。准备浏览器、编辑器和任意本地 HTTP 服务器即可：页面从 CDN 获取 Framework 文件。页面必须使用 UTF-8 编码：SIMAI Framework 仅支持这种编码，不支持其他编码（例如 windows-1251）。
 
 ## 使用 Core 创建页面
 
 这个最小示例使用了样式、设计令牌、工具类，以及由 CSS 类构成的组件。
 
-新建一个空目录，将以下内容保存为 `index.html`。页面通过 CDN 引入 npm 包 `@simai-studio/ui`，锁定的发布版本是 `ui-22467e65a6a9`，因此三个地址中都使用对应的包版本 `5.20261203.445`。如需切换版本，请同时更新这三个地址，见[如何锁定发布版本](/zh-hans/guide/connection/versions/)。
+新建一个空目录，将以下内容保存为 `index.html`。Framework 通过 CDN 从 npm 包 `@simai-studio/ui` 引入。示例锁定在发行版 `ui-87018fb0417e`，因此三个地址中都使用对应的包版本 `5.20261213.2224`。如需切换发行版，请同时更新这三个地址中的版本（见[版本：如何锁定发行版](/zh-hans/guide/connection/versions/)）：
 
 ```html
 <!doctype html>
@@ -21,7 +21,7 @@ description: "创建第一个页面，无需安装软件包、使用打包工具
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>第一个 SIMAI Framework 页面</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +37,8 @@ description: "创建第一个页面，无需安装软件包、使用打包工具
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

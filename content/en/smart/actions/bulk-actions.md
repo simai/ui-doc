@@ -5,7 +5,7 @@ description: "Display a selection count, actions, a Select all option, confirmat
 
 # Bulk actions
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{value=1.4.1 variant=outline scheme=on-surface size=1/2}
 
 The bulk action bar appears when a list has selected items. It shows “N selected,” up to three action buttons, an overflow menu (⋯) for the remaining actions, and a cross to clear the selection. Use the same bar for tables, cards, galleries, trees, and plain lists. The list owns the selection and executes actions. The bar displays the selection, asks for confirmation before destructive actions, and reports the outcome.
 
@@ -185,12 +185,12 @@ Events fire on the element and bubble. Event names use verbs from the [shared vo
 | | |
 |:---|:---|
 | Tag | `<sf-bulk-actions>`, contract `smart.bulk-actions` version `1.4.1` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. The component may change in future releases. Its behavior is documented and tested in its own scenario. Product integration has yet to be verified. |
 | Before the code loads | No placeholder. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a page region. Provide a label or `aria-label`. Tab reaches the select-all option, each action, the overflow button, and the cross. Enter or Space activates a button. Escape clears the selection when focus is in the list or bar and outside a menu, dialog, or input. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/bulk-actions` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## See also
 

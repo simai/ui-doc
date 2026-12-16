@@ -6,6 +6,8 @@ profile: reference
 
 # Thème
 
+:badge[sf-theme-button]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
+
 :badge[sf-theme-button]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
 
 ## Exemple
@@ -54,6 +56,8 @@ Utilisez un seul bouton dans un en-tête lorsque la sélection du thème est une
 ## JavaScript
 
 `SF.Loader.setTheme(preference)` accepte `system`, `light` ou `dark` et renvoie `false` pour toute autre valeur. Un choix explicite est mémorisé pendant 30 jours dans le cookie `sf-theme`, avec le chemin `/` et sans attribut de domaine. Les pages de l’hôte courant se partagent ainsi la préférence, indépendamment des sous-domaines. `setTheme('system')` supprime le cookie.
+
+Après un changement de thème, l’événement `sf-theme-change` est émis sur `window`, avec dans `detail` les champs `theme` (`light` ou `dark`, le thème appliqué) et `preference` (`system`, `light` ou `dark`, le mode choisi).
 
 ```js
 window.addEventListener('sf-theme-change', (event) => {

@@ -63,6 +63,7 @@ Os relatórios de administração usam densidade compacta. O site de reservas us
 | Parte | Componente | Configuração |
 |:---|:---|:---|
 | Período | [Seletor de datas](/pt-br/smart/forms/datepicker/) | `range`, `start-value`, e `end-value`. Use a máscara de entrada do locale e mostre fins de semana em vermelho. |
+| Feriados e dias transferidos | [Seletor de data](/pt-br/smart/forms/datepicker/) | `holidays`: dias especiais do site `{date, kind, name?}`; `holiday` e `day-off` com a cor de dia de folga, `working-day` com a de dia útil, cada um com um ponto abaixo do número e o nome abaixo da grade; o Framework não fornece calendários de países |
 | Presets | [Seletor de datas](/pt-br/smart/forms/datepicker/) | Defina `presets` como uma lista de objetos `{id, label, relative}` com pequenos rótulos como “7 dias” e “30 dias”. Defina `preset="last-7-days"`. |
 | Intervalo de comunicação | [Controle segmentado](/pt-br/smart/actions/segmented/) | Diariamente, semanalmente e mensalmente. Corresponder à altura do campo. |
 | Limite | [Seletor de datas](/pt-br/smart/forms/datepicker/) | Defina `max-date` até hoje. Uso `invalid` e `error-message` para um intervalo que é muito longo. |

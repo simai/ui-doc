@@ -6,7 +6,7 @@ profile: reference
 
 # 国番号
 
-:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-country-code]{value=1.13.3 variant=outline scheme=on-surface size=1/2}
 
 国番号フィールドには国際電話番号を入力します。国旗が選択中の国を示し、リストから国を変更すると、入力マスクがその国の形式を適用します。対象の国があらかじめ決まっている場合は、マスク付きの[テキストフィールド](/ja/components/forms/inputs/)で十分です。
 

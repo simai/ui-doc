@@ -6,7 +6,7 @@ profile: reference
 
 # 닫기 버튼
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 닫기 버튼은 창, 패널 또는 알림을 닫거나 태그를 제거합니다. 이 문서는 직접 마크업을 구성할 때 사용하는 클래스를 설명합니다. 일반적으로는 동일한 마크업을 생성하고 버튼에 ‘닫기’라는 이름을 지정하는 [닫기 버튼](/ko/smart/actions/close/) Smart 컴포넌트를 사용하세요.
 

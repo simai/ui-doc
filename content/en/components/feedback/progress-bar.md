@@ -6,7 +6,7 @@ profile: reference
 
 # Progress bar
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 A progress bar shows how much of an operation is complete on a scale of 0 to 100 percent. Use a [spinner](/en/components/feedback/spinner/) for an operation with no known percentage or a [progress scale](/en/components/feedback/progress-scale/) to divide progress into stages.
 

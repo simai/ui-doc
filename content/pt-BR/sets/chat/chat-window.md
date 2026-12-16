@@ -5,7 +5,7 @@ description: "Reúna a conversa, a lista de conversas, o campo de mensagem, o se
 
 # Janela de conversa
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{value=1.15.0 variant=outline scheme=on-surface size=1/2}
 
 A janela de chat reúne a lista de conversas, a conversa aberta, o campo de mensagem, o seletor de interlocutor e Meus arquivos. O Loader carrega automaticamente os componentes da janela: [Lista de conversas](/pt-br/sets/chat/chat-threads/), [Feed](/pt-br/smart/content/list-feed/), [Campo de mensagem](/pt-br/sets/chat/chat-composer/), [Seletor de interlocutor](/pt-br/sets/chat/chat-interlocutor/) e [Mensagem do chat](/pt-br/sets/chat/chat-message/). Use-a quando precisar de um chat pronto para uso.
 
@@ -128,7 +128,7 @@ A `member.add`, `member.remove`, `member.role`, `member.transfer`, e `member.lea
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-87018fb0417e`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

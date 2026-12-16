@@ -5,14 +5,14 @@ description: "Record the framework release ID, each product package receipt, and
 
 # Versions
 
-Keep the framework release ID, the receipt for each product package, and the URLs used to load them alongside your other dependencies. A convenient place is a project lockfile, such as `simai-framework.lock.json` in the repository root. The project chooses the format and manages the file itself. If you have no lockfile, identify the release from the source of `distr/`. For a CDN URL, look up the npm package version: the package's `simai` field identifies the release and commit (see [npm package](/en/guide/connection/delivery/#npm-package)). For a self-hosted copy, use the full commit from which it was taken. Record the result in the lockfile. The number in `VERSION` is insufficient to identify the release. The example shows the minimum information for release `ui-22467e65a6a9` and a `pro` package built for that release:
+Keep the framework release ID, the receipt for each product package, and the URLs used to load them alongside your other dependencies. A convenient place is a project lockfile, such as `simai-framework.lock.json` in the repository root. The project chooses the format and manages the file itself. If you have no lockfile, identify the release from the source of `distr/`. For a CDN URL, look up the npm package version: the package's `simai` field identifies the release and commit (see [npm package](/en/guide/connection/delivery/#npm-package)). For a self-hosted copy, use the full commit from which it was taken. Record the result in the lockfile. The number in `VERSION` is insufficient to identify the release. The example shows the minimum information for release `ui-87018fb0417e` and a `pro` package built for that release:
 
 ```json
 {
   "framework": {
-    "release": "ui-22467e65a6a9",
-    "commit": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
-    "npm": "@simai-studio/ui@5.20261203.445",
+    "release": "ui-87018fb0417e",
+    "commit": "87018fb0417e44798c45131c1a679827e6b441eb",
+    "npm": "@simai-studio/ui@5.20261213.2224",
     "distr_archive_sha256": "<runtime_sources.core.archive_sha256 from the release record>",
     "distr_tree": "<runtime_sources.core.runtime_tree from the release record>"
   },
@@ -20,7 +20,7 @@ Keep the framework release ID, the receipt for each product package, and the URL
     "pro": {
       "receipt": "<path to package receipt>",
       "source_revision": "cfaab360bb397013e3eadec139b60b9d9b9f14e4",
-      "framework": "ui-22467e65a6a9",
+      "framework": "ui-87018fb0417e",
       "manifest_sha256": "<output.manifest_sha256 from the receipt>"
     }
   }

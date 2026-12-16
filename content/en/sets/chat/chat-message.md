@@ -5,7 +5,7 @@ description: "A single chat message: an assistant reply with formatting, sources
 
 # Chat message
 
-:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-message]{value=1.8.2 variant=outline scheme=on-surface size=1/2}
 
 A chat message displays an assistant reply with formatting, sources, a verification indicator, and feedback, or a user question with attachments. The `person` template displays a message in a conversation between people. The component reports each user action to the application, which handles decisions and delivery. Use it in a chat feed you assemble yourself.
 
@@ -114,7 +114,7 @@ The component reads these public variables without setting them: `--sf-chat-mess
 
 ## API reference
 
-This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-22467e65a6a9`. It updates with each release. To correct a description, edit the manifest.
+This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-87018fb0417e`. It updates with each release. To correct a description, edit the manifest.
 
 Each attribute has a corresponding camelCase property on the element, for example `search-placeholder` becomes `searchPlaceholder`. The property for `template` is `templateName`.
 

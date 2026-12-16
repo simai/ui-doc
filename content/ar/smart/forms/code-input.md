@@ -5,7 +5,7 @@ description: "استقبل رمز التحقّق في مواضع منفصلة و
 
 # رمز التحقّق
 
-:badge[sf-input-code]{variant=outline scheme=on-surface size=1/2} :badge[1.9.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-code]{value=1.9.5 variant=outline scheme=on-surface size=1/2}
 
 استخدم هذا الحقل للحصول على رمز لمرة واحدة تم استلامه في رسالة أو تطبيق مصادقة أو بريد إلكتروني. يعرض حرفًا واحدًا لكل خلية ولكنه يقدم قيمة واحدة. يمكن للمستخدمين كتابة الرمز أو لصقه. للحصول على رقم تعريف شخصي أو كلمة مرور ينشئها المستخدم، استخدم [حقل نص](/ar/smart/forms/inputs/) مع `input-type="password"`.
 
@@ -206,12 +206,12 @@ code.addEventListener('sf-input-code-completed', async (event) => {
 |  |  |
 |:--- |:--- |
 | الوسم | `<sf-input-code>`، عقد `smart.input-code` الإصدار `1.9.5` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بمساحة المكون أثناء تحميل الكود. يكتب الخادم `data-sf-skeleton="block"`. انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمجموعة. توفير تسمية أو `aria-label`. دعم لوحة المفاتيح: `Tab`، `Backspace`، `Delete`، `←`، `→`، `Home`، و `End`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-code` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-code` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-code` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-code` |
 
 ## انظر أيضًا
 

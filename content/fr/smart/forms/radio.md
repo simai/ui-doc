@@ -5,7 +5,7 @@ description: "Permet de choisir une option parmi plusieurs options visibles et d
 
 # Boutons radio
 
-:badge[sf-radio]{variant=outline scheme=on-surface size=1/2} :badge[1.4.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio]{value=1.4.6 variant=outline scheme=on-surface size=1/2}
 
 Les boutons radio permettent de choisir une seule option dans un groupe dont toutes les options sont visibles. Pour des choix indépendants, consultez [Case à cocher](/fr/smart/forms/checkbox/). Pour une longue liste, consultez [Liste déroulante](/fr/smart/navigation/dropdown/).
 
@@ -165,12 +165,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-radio>`, contrat `smart.radio`, version `1.4.6` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un bouton radio. Fournissez un libellé ou `aria-label`. Commandes clavier : `Tab`, les flèches et `Espace`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/radio` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-radio` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/radio` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-radio` |
 
 ## Voir aussi
 

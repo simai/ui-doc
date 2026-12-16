@@ -6,7 +6,7 @@ profile: reference
 
 # 強調アイコン
 
-:badge[sf-featured-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-featured-icon]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 強調アイコンは、[アイコン](/ja/components/content/icons/)をカラフルな背景に配置し、カード、セクション、ステータス、または空の状態のテーマを強調します。コンテンツを展開する際には使用します。テキスト内またはボタンの背景にアイコンを配置する場合は必要ありません。
 

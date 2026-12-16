@@ -6,7 +6,7 @@ profile: reference
 
 # Grundlage des Administrationsmenüs
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Über die seitliche Navigation einer Verwaltungsanwendung können Benutzer Bereiche anhand ihrer Symbole erkennen, Untermenüs öffnen und Einträge nach Namen suchen. Das Menü lässt sich auf einen schmalen Streifen reduzieren. Bei begrenzter Höhe bleiben weitere Einträge über eine Schaltfläche erreichbar. Das vollständige [Administrationsmenü](/de/sets/admin/admin-menu/) bietet auch Suche und Einstellungen. Für die gewöhnliche Navigation auf einer Website verwenden Sie das [Menü](/de/components/navigation/menu/).
 

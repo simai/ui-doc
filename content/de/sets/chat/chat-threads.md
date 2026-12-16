@@ -5,7 +5,7 @@ description: "Gespräche nach Tagen gruppiert und mit den neuesten zuerst, mit g
 
 # Gesprächsliste
 
-:badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-threads]{value=2.0.5 variant=outline scheme=on-surface size=1/2}
 
 Die Gesprächsliste zeigt Unterhaltungen mit Assistenten oder anderen Personen, die neuesten zuerst. Sie gruppiert sie nach dem Datum der letzten Änderung, kennzeichnet das offene Gespräch und bietet Umbenennen und Archivieren direkt in der Liste an. Sobald das Ende sichtbar ist, fordert sie die nächste Seite an. Die Anwendung liefert die Gespräche. Platzieren Sie die Liste in der Seitenspalte des Chats.
 
@@ -125,7 +125,7 @@ nur archivierte, sonst die übrigen. Beim Umbenennen werden Titel auf
 ## API-Referenz
 
 Dieser Abschnitt stammt aus dem Manifest der Komponente in `chat-1b76c55e12c8`
-für Framework `ui-22467e65a6a9`. Er wird mit der Paketausgabe aktualisiert.
+für Framework `ui-87018fb0417e`. Er wird mit der Paketausgabe aktualisiert.
 Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine Eigenschaft in camelCase, etwa

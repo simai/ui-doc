@@ -5,7 +5,7 @@ description: "Listet E-Mails im Editor mit Titelsuche, Sortierung und Zeilenakti
 
 # E-Mail-Liste
 
-:badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-letters]{value=1.1.3 variant=outline scheme=on-surface size=1/2}
 
 Die Liste zeigt die E-Mails der Person an. Sie können nach dem Titel suchen, die Sortierung ändern und eine E-Mail über ihre Zeile öffnen. Das Menü ⋯ bietet Kopieren, Umbenennen und Löschen an. Die Liste meldet die Auswahl. Die Anwendung liefert, speichert und aktualisiert die E-Mails. Verwenden Sie die Liste auf der Startseite des E-Mail-Editors.
 

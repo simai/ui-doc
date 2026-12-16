@@ -76,12 +76,12 @@ Framework は一元管理されたソースから開発し、利用するプロ�
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
+      "revision": "39688984276b8cce34ef32fbf382f658c6909503"
     }
   }
   ```
 
-  `schema` は例と完全に一致する文字列、`source.repository` は常に `simai/ui-source` です。`source.revision` には対象リリースをビルドしたソースの完全なコミットハッシュを指定します（リリース記録の `build_inputs.source.commit`。[リリースとリリース記録](/ja/guide/connection/delivery/#リリースとリリース記録)を参照。例はリリース `ui-22467e65a6a9`）。`package` は任意です。指定する場合はビルドのパッケージ名に合わせます。その他のフィールドは読み取られません。
+  `schema` は例と完全に一致する文字列、`source.repository` は常に `simai/ui-source` です。`source.revision` には対象リリースをビルドしたソースの完全なコミットハッシュを指定します（リリース記録の `build_inputs.source.commit`。[リリースとリリース記録](/ja/guide/connection/delivery/#リリースとリリース記録)を参照。例はリリース `ui-87018fb0417e`）。`package` は任意です。指定する場合はビルドのパッケージ名に合わせます。その他のフィールドは読み取られません。
 - **コンポーネントのルール。** `src/smart/<folder>/rule.js` には `cl-<folder>` というルールを一つだけ、データとして記述します。正規表現、関数、`package` フィールドは使いません。
 
   ```js
@@ -326,11 +326,11 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 `gh` を使わない場合は `https://github.com/simai/ui-pro/releases/download/<release>/<file>` から同じファイルを取得できます。アーカイブを展開すると `smart/` ディレクトリが作成されるので、その URL をページ側で `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<package-commit>/smart'}` のように宣言します。SHA-256 が一致しない場合は展開しないでください。
 
-同じ条件で `sf-build package` を実行すると、公開版とバイト単位で一致し、SHA-256 も同じアーカイブが得られます。公開リポジトリは三つともリビジョンを固定します。ビルダーは `simai/ui-builder`（依存関係とコマンドは [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)）、Framework ソースは `simai/ui-source`（パッケージの `components/framework.lock.json` に記されたリビジョン。この例では `4b03a636dfc51e23d0976e230eca0d18730b031c`）、パッケージソースは `simai/ui-pro` です。以下は `ui-22467e65a6a9` の再現例です。`<ui-builder>`、`<ui-source>`、`<ui>` は各作業コピーのパスで、`<ui>` には現在の `main` ブランチを使います。
+同じ条件で `sf-build package` を実行すると、公開版とバイト単位で一致し、SHA-256 も同じアーカイブが得られます。公開リポジトリは三つともリビジョンを固定します。ビルダーは `simai/ui-builder`（依存関係とコマンドは [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)）、Framework ソースは `simai/ui-source`（パッケージの `components/framework.lock.json` に記されたリビジョン。このリリースでは `39688984276b8cce34ef32fbf382f658c6909503`）、パッケージソースは `simai/ui-pro` です。以下は `ui-87018fb0417e` の再現例です。`<ui-builder>`、`<ui-source>`、`<ui>` は各作業コピーのパスで、`<ui>` には現在の `main` ブランチを使います。
 
 1. **ビルド。** パッケージのフォルダーはリポジトリ `simai/ui-pro` の `components` です。対象リリース用のパッケージをビルドしたコミットを指定します。これは `components` を最後に変更したコミットで、パッケージ証明書の `package_source.revision` に記録されています（[リリースとリリース記録](/ja/guide/connection/delivery/#リリースとリリース記録)）。
 
-   ビルダーは証明書のビルダー欄に記録されたコミットに固定します。Framework リリースに使用したビルダーより新しい場合もあります。このパッケージでは `git -C <ui-builder> checkout 58fc73027f3b40a9f6fcc82f67e89542e4f1fb05` を実行します。
+   ビルダーは証明書のビルダー欄に記録されたコミットに固定します。Framework リリースに使用したビルダーより新しい場合もあります。このパッケージでは `git -C <ui-builder> checkout 3a4debeb5d0aed2d64b2f7821e8b8f5c522e76bc` を実行します。
 
    ```bash
    git clone https://github.com/simai/ui-pro.git
@@ -342,7 +342,7 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **証明書の確認。** コマンドが終了コード `0` と `status: "PASS"` を返すことを確認します。`build/pro/package-receipt.json` の `framework.release` が `ui-22467e65a6a9`、`package_source.revision` が手順 1 のコミット、`package_reference.status` が `agrees` であることを確認します。
+2. **証明書の確認。** コマンドが終了コード `0` と `status: "PASS"` を返すことを確認します。`build/pro/package-receipt.json` の `framework.release` が `ui-87018fb0417e`、`package_source.revision` が手順 1 のコミット、`package_reference.status` が `agrees` であることを確認します。
 3. **読み込み。** `build/pro/smart` ディレクトリをプロジェクトの公開フォルダー内に、コミットを含むパス（例： `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`）で配置し、`core.js` より前に次のように宣言します。
 
    ```js

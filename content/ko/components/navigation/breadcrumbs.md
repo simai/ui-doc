@@ -6,7 +6,7 @@ profile: reference
 
 # 이동 경로
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.3.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.3.7 variant=outline scheme=on-surface size=1/2}
 
 탐색 경로는 홈에서 현재 페이지까지의 사이트 계층을 보여 주며 상위 단계로 이동할 수 있게 합니다. [메뉴](/ko/components/navigation/menu/)를 보완하는 보조 탐색으로, 사용자가 방문한 순서와는 관계가 없습니다.
 

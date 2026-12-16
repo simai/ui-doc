@@ -5,7 +5,7 @@ description: "Mostre o caminho da página inicial até a atual e recolha os nív
 
 # Trilha de navegação
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.2.11]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.2.11 variant=outline scheme=on-surface size=1/2}
 
 A trilha mostra a posição da página na hierarquia do site, com links para os níveis superiores e o nome da página atual no fim. Caminhos longos são recolhidos automaticamente. Forneça o caminho como texto ou dados estruturados. Use a trilha a partir do terceiro nível quando o usuário precisar retornar a uma seção.
 
@@ -159,12 +159,12 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 | | |
 |:---|:---|
 | Marca | `<sf-breadcrumbs>`, contrato `smart.breadcrumbs` versão `1.2.11` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de linha (`data-sf-skeleton="line"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Marcação de navegação. Forneça uma etiqueta ou `aria-label`. Use o `Tab` para navegar, `Enter` nos links e `Enter` ou `Space` no botão elipse. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/breadcrumbs` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-breadcrumbs` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/breadcrumbs` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-breadcrumbs` |
 
 ## Veja também
 

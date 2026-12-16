@@ -5,7 +5,7 @@ description: "Trigger an action with a labeled button that supports icons and a 
 
 # Buttons
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.20.0 variant=outline scheme=on-surface size=1/2}
 
 A button runs an action such as saving, sending, or opening a dialog. Set its style, color, size, icons, and loading indicator with attributes. Use the smart component when a template or script creates the button and its state changes at runtime.
 
@@ -463,8 +463,8 @@ Visual keycaps are hidden from screen readers. The button exposes the shortcut t
 | `href` | string | empty | — | Navigation URL. A supported URL makes the button a regular link styled as a button and allows opening in a new tab. Supported forms are relative paths, fragment IDs, `http(s)`, `mailto`, and `tel`. Other schemes leave the element a button. Links ignore `native-type`, `expanded`, and `pressed`. Disabled or loading links cannot navigate. |
 | `target` | string | empty | — | Link target, as on a native link. `_blank` opens a new tab. Ignored on buttons. |
 | `rel` | string | empty | — | Link relationship, as on a native link. A link with `target="_blank"` and no `rel` gets `noopener noreferrer` to prevent the new page from controlling the current one. Ignored on buttons. |
-| `shortcut` | string | empty | — | Keyboard shortcut displayed at the end of the button as subtle keycaps in the label color. Separate keys with `+`, for example `mod+k` (⌘K on Mac, Ctrl K elsewhere), `shift+mod+p`, `shift+/`, `/`, or `escape`. `mod` means Cmd on Mac and Ctrl elsewhere. The page does not need to style the keycaps. The component also sets `aria-keyshortcuts`. Leave empty for no shortcut. |
-| `shortcut-listen` | boolean | false | — | Listen for `shortcut` anywhere on the page. Shortcuts without `mod`, `ctrl`, `alt`, or `meta` do not activate while the user types in a field. |
+| `shortcut` | string | empty | — | Keyboard shortcut at the end of the button, drawn as subtle keys of the kbd component in the label color. Separate keys with +, for example `mod+k` (⌘K on Mac, Ctrl K elsewhere), `shift+mod+p` (⇧⌘P, Ctrl Shift P), `shift+/`, `/`, or `escape`. `mod` means Cmd on Apple platforms and Ctrl elsewhere. This is the only input: the page does not style the keys. The value is also written to `aria-keyshortcuts` of the inner button. The id of an action registered in `SF.shortcuts` (`block.duplicate`) draws that action's keys. Leave empty for no keys. |
+| `shortcut-listen` | boolean | false | — | The button listens for its shortcut on the page and is pressed by it like a click, through the page's single registry (`SF.shortcuts`): of two buttons with the same shortcut, only the later one that can be pressed is pressed. A shortcut that types a character is not heard while focus is in an editable field; an action id is drawn but not listened for. |
 | `shrink` | string | `none` | `none`, `icon` | How the button makes room when its parent bar requests it. `icon` collapses it to a square `ghost` icon button as tall as the original. It keeps its accessible name (the label unless `aria-label` overrides it), `aria-keyshortcuts`, and a Framework tooltip with the label and shortcut, such as “Search ⌘K.” `none` prevents collapsing. An `sf-header-site` with `collapse="auto"` requests this via the host’s `data-shrunk` state before collapsing navigation. An icon is required. |
 | `expanded` | boolean | false | — | Whether a panel or menu controlled by the button is open. `true` announces expanded and `false` announces collapsed. Without the attribute, no expanded state is announced. |
 | `pressed` | boolean | false | — | Toggle state, exposed as `aria-pressed` on the inner button. A pressed neutral `outline` or `ghost` control uses `primary-container` fill and its matching color, with a filled icon. The outlined style keeps its border. Ghost has none. A filled (`default`) button of any scheme uses that scheme’s pressed step, color, and a filled icon. Other styles keep their appearance with `aria-pressed` and log one warning that the style is unsuitable for a toggle. Use sf-segmented for one choice among several. `pressed="false"` means off. Without the attribute there is no toggle state to announce. |
@@ -510,14 +510,14 @@ Events fire on the element and bubble. Event names use verbs from the [shared vo
 
 | | |
 |:---|:---|
-| Tag | `<sf-button>`, contract `smart.button` version `1.18.3` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-button>`, contract `smart.button` version `1.20.0` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. The component may change in future releases. Its behavior is documented and tested in its own scenario. Product integration has yet to be verified. |
 | Before the code loads | No placeholder. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a button. Provide a label or `aria-label` where possible. Keyboard controls: `Tab`, `Enter`, `Space`, `↓`, `↑`, and `Esc`. |
 | [Layout document](/en/guide/layouts/building/smart-component/#declarative-contract) | `smart.button` node. Properties are the attributes listed above except `root-class`, `root-style`, `cycle`, and `menu`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button` |
 
 ### Developer notes
 

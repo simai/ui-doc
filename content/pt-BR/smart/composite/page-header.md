@@ -5,7 +5,7 @@ description: "Identifica a página do aplicativo e reúne a trilha de navegaçã
 
 # Cabeçalho da página
 
-:badge[sf-header-page]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-page]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 O cabeçalho identifica a página atual e reúne sua trilha de navegação, título, estrela de favoritos, ações e abas. Em aplicativos com menu lateral, como um painel administrativo, o SIMAI Pro ou um aplicativo de e-mail, não há uma barra superior separada. Cada página começa com esse cabeçalho na área de trabalho ao lado do [menu de administração](/pt-br/sets/admin/admin-menu/). O menu indica a seção; o cabeçalho indica qual página está aberta e quais ações estão disponíveis. Para sites, use o [cabeçalho do site](/pt-br/smart/composite/site-header/).
 
@@ -176,12 +176,12 @@ Os eventos são disparados no próprio elemento e se propagam pela árvore do DO
 | | |
 |:---|:---|
 | Tag | `<sf-header-page>`, contrato `smart.header-page` versão `1.12.0` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, documentado e testado em seu cenário de uso. Ainda não foi testado em produtos e pode mudar nas próximas versões. |
 | Antes do código carregar | Um bloco de carregamento reserva espaço enquanto o código do componente é carregado. O servidor escreve `data-sf-skeleton="block"`. Consulte [A caixa antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | O componente fornece seu próprio nome e não possui papel dedicado para leitores de tela. Use `Tab` para acessar a estrela e as ações, e `Enter` ou `Space` para alternar a estrela. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-page` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-page` |
 
 ## Veja também
 

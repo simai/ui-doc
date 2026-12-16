@@ -5,7 +5,7 @@ description: "Nimmt einen Einmalcode aus einer Nachricht, einer App oder einer E
 
 # Bestätigungscode
 
-:badge[sf-input-code]{variant=outline scheme=on-surface size=1/2} :badge[1.9.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-code]{value=1.9.5 variant=outline scheme=on-surface size=1/2}
 
 Das Bestätigungscodefeld nimmt einen Einmalcode aus einer Nachricht, einer Authenticator-App oder einer E-Mail an. Es zeigt den Code in einzelnen Zellen an und übermittelt ihn mit dem Formular als einen Wert. Verwenden Sie dieses Feld für einen zugesandten Code, den eine Person eingibt oder einfügt. Selbst gewählte PINs und Passwörter gehören in ein [Textfeld](/de/smart/forms/inputs/) mit `input-type="password"`.
 
@@ -206,12 +206,12 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 | | |
 |:---|:---|
 | Tag | `<sf-input-code>`, Vertrag `smart.input-code` Version `1.9.5` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Der Screenreader liest die Komponente als Gruppe. Geben Sie eine Beschriftung oder `aria-label` an. Tastatur: `Tab`, `Backspace`, `Delete`, `←`, `→`, `Home`, `End`. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-code` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-code` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-code` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-code` |
 
 ## Siehe auch
 

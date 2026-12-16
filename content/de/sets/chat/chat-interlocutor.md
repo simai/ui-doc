@@ -5,7 +5,7 @@ description: "Eine Schaltfläche zeigt den Namen des aktuellen Gesprächspartner
 
 # Gesprächspartnerwahl
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 Die Auswahl zeigt den aktuellen Gesprächspartner und ermöglicht einen Wechsel. Die Anwendung liefert die Liste. Die Komponente meldet die Auswahl. Jedes Gespräch gehört zu einem Gesprächspartner. Wenn jemand einen anderen auswählt, bittet die Komponente die Anwendung, ein neues Gespräch zu starten. Platzieren Sie die Auswahl über dem Nachrichtenverlauf, wenn mehrere Gesprächspartner zur Verfügung stehen.
 
@@ -97,7 +97,7 @@ Die öffentlichen Variablen sind `--sf-chat-interlocutor-color`,
 ## API-Referenz
 
 Dieser Abschnitt stammt aus dem Manifest der Komponente in `chat-1b76c55e12c8`
-für Framework `ui-22467e65a6a9`. Er wird mit der Paketausgabe aktualisiert.
+für Framework `ui-87018fb0417e`. Er wird mit der Paketausgabe aktualisiert.
 Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine Eigenschaft in camelCase, etwa

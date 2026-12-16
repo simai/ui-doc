@@ -6,7 +6,7 @@ profile: reference
 
 # Carrusel
 
-:badge[sf-carousel]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-carousel]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-carousel` es el nombre anterior del [deslizador de contenido](/es/components/overlays-media/slider/). El framework utiliza ahora un único deslizador, `sf-slider`. El carrusel funciona hasta el 2027-01-01 y registra su primer uso en `SF.deprecations` una sola vez. Para el marcado nuevo, usa el deslizador.
 

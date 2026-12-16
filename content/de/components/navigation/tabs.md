@@ -6,7 +6,7 @@ profile: reference
 
 # Registerkarten
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Registerkarten zeigen jeweils einen von mehreren zusammengehörigen Inhaltsbereichen. Der Wechsel erfolgt auf derselben Seite. Die kurzen Bezeichnungen beziehen sich auf dasselbe Objekt. Für Abläufe mit fester Reihenfolge verwenden Sie eine [Schrittanzeige](/de/components/navigation/step/).
 

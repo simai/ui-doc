@@ -5,7 +5,7 @@ description: "준비된 변경의 이전 값과 예정 값, 기본 ‘확인’ 
 
 # 변경 확인
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 변경 확인 카드는 준비된 변경을 보여 주고 사용자가 승인하거나 거절할 때까지 기다립니다. 각 값의 변경 전후를 나란히 표시하며 채움 스타일의 기본 ‘확인’과 덜 강조된 ‘거절’ 버튼 아래에 응답 기한이 나옵니다. 응답 뒤에는 결과만 표시합니다. 어시스턴트의 제안, 동료의 수정, 저장 전 가져오기 등을 확인받을 때 사용하세요. 버튼을 누르면 이벤트만 발생하며 카드 자체는 변경을 적용하지 않습니다.
 
@@ -133,9 +133,9 @@ card.addEventListener('sf-confirm-change-answer', async (event) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-confirm-change>`, 계약 `smart.confirm-change` 버전 `1.11.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 기능으로 향후 버전에서 변경될 수 있습니다. 포트를 통해 연결된 앱에서만 작동합니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 페이지 영역으로 읽고 컴포넌트가 이름을 지정합니다. 키보드 조작은 `Tab`, `Enter`, `스페이스`를 지원합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm-change` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm-change` |

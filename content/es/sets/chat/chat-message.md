@@ -5,7 +5,7 @@ description: "Un mensaje puede ser una respuesta del asistente con formato, fuen
 
 # Mensaje de chat
 
-:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-message]{value=1.8.2 variant=outline scheme=on-surface size=1/2}
 
 El componente muestra un solo mensaje. Puede ser la respuesta del asistente con formato, fuentes, una marca de verificación y una valoración, o una pregunta de la persona con archivos adjuntos. La plantilla `person` permite mostrar mensajes entre personas. El componente comunica las acciones del usuario a la aplicación, que decide cómo gestionarlas y se encarga del envío. Úsalo en una lista de mensajes que construyas a medida.
 
@@ -114,7 +114,7 @@ Las variables abiertas se leen pero no se definen el componente: `--sf-chat-mess
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `chat` en la versión `chat-1b76c55e12c8`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `chat` en la versión `chat-1b76c55e12c8`, que usa SIMAI Framework `ui-87018fb0417e`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 

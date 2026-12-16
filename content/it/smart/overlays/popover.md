@@ -5,7 +5,7 @@ description: "Apre accanto a un pulsante un pannello con filtri, impostazioni o 
 
 # Pannello a comparsa
 
-:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-popover]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 Un pannello a comparsa si apre accanto a un pulsante per mostrare un filtro, le impostazioni di un campo o un elenco di elementi da aggiungere. Si chiude con `Esc` o con un clic all’esterno, riportando il focus sul pulsante. Per le azioni su un oggetto usa un [menu contestuale](/it/smart/navigation/context-menu/), per scegliere un valore in un modulo un [elenco a discesa](/it/smart/navigation/dropdown/) e per un’attività che richiede tutta l’attenzione dell’utente una [finestra modale](/it/smart/overlays/modal/).
 
@@ -145,11 +145,11 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | | |
 |:---|:---|
 | Tag | `<sf-popover>`, contratto `smart.popover`, versione `1.12.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/popover` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-popover` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/popover` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-popover` |
 
 ## Vedi anche
 

@@ -72,6 +72,7 @@ Il checkout del negozio utilizza la densità standard. Usa la densità compatta 
 | Mostra i progressi e rivisita i passaggi completati | [Passi](/it/smart/navigation/steps/) | `navigation="visited"` e `current`. Sui telefoni, utilizzare `layout="count"`. |
 | Opzioni di consegna e pagamento in un unico frame, con prezzo e tempo alla fine di ogni riga | [Schede di scelta](/it/smart/forms/input-choice/) | `layout="list"`, `items[].price`, `term`, `caption`, `badge` |
 | Scegli solo una data disponibile | [Selezione data](/it/smart/forms/datepicker/) | `min-date`, `max-date` |
+| Festività o giorno di chiusura del magazzino nel calendario | [Data](/it/smart/forms/datepicker/) | `holidays` con `{date, kind, name?}`: il giorno è segnato da un punto e il suo nome compare in una riga sotto la griglia |
 | Campo telefonico con bandiera del paese e codice di chiamata | [Telefono](/it/smart/forms/country-code/) | `iso2="it"`, `preferred` |
 | Campi a colonna singola | Griglia pagina | `max-w-g8` |
 | Torna all’inizio, il prossimo alla fine | [Pulsante](/it/smart/actions/buttons/) | Indietro utilizza `appearance="ghost"` e `scheme="on-surface"`. Il prossimo è primario. |

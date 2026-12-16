@@ -6,7 +6,7 @@ profile: reference
 
 # رمز التحقّق
 
-:badge[sf-verification]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-verification]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 يقبل عنصر التحكم في رمز التحقق رمزًا لمرة واحدة من رسالة أو تطبيق ويعرض كل حرف في خليته الخاصة. يعمل الإدخال الأصلي الوحيد على الخلايا، لذا فإن الصق، وملء تلقائي للرسائل القصيرة، ومديري كلمات المرور، وقارئات الشاشة تعمل مع الكود بأكمله.
 

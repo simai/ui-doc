@@ -5,7 +5,7 @@ description: "Zeigt Bilder in einem Raster oder mit Miniaturansichten und öffne
 
 # Galerie
 
-:badge[sf-gallery]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-gallery]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Die Galerie zeigt Bilder auf der Seite. Wählen Sie ein Bild aus, um es im Vollbild zu öffnen. Für eine scrollbare Reihe verwenden Sie den [Inhaltsslider](/de/smart/content/slider/), für ein Formular oder andere frei wählbare Inhalte einen [Modaldialog](/de/smart/overlays/modal/).
 
@@ -41,6 +41,16 @@ Beschriftung und Alternativtext gehören zum Inhalt. Die Komponente erzeugt sie 
 :::
 
 ## Verhalten
+
+### Daten aus einer Quelle
+
+`data-sf-source` • `data-sf-fields`
+
+Mit dem Attribut `data-sf-source` liest die Galerie Fotos selbst aus einer Quelle auf dem Server: Zum Bild wird das Feld der Rolle `image` (ohne Rollen das erste Feld vom Typ `file`). Solange die erste Portion unterwegs ist, erscheint eine Zeile mit Spinner „Fotos werden geladen“. Schlägt das Lesen fehl, erscheint „Fotos konnten nicht geladen werden“ mit „Wiederholen“, „Kein Zugriff“ oder der Satz des Servers. Mit `inline="false"` zeichnet die Galerie nichts auf der Seite, daher sind weder Laden noch Fehler zu sehen. Ohne Quelle schalten die Einstellung `loading` und die Methode `loadFailed()` dasselbe ein. Mehr dazu unter [Seitendaten](/de/guide/smart-components/data/#seitendaten-data-sf-source).
+
+```html
+<sf-gallery data-sf-source="product-photos" data-sf-endpoint="/data"></sf-gallery>
+```
 
 ### Galerie aus Links
 
@@ -102,6 +112,7 @@ Im Beispiel öffnet der Dateilink die Ansicht bei der gewählten Datei. Nach dem
 | Attribut | Typ | Standardwert | Werte | Wirkung |
 |:---|:---|:---|:---|:---|
 | `layout` | Zeichenfolge | `grid` | `grid`, `thumbnails`, `masonry` | Anordnung der Bilder (C150 (1), (11)). `grid` ist standardmäßig ein Kachelraster. `thumbnails` zeigt das Hauptbild vollständig in einem Rahmen und darunter Miniaturansichten mit der Position „3 / 12“, etwa für ein Produkt. `masonry` verwendet Rasterspalten mit Zwischenraum und mindestens zwei Spalten. Bilder behalten ihre Form, ohne Beschnitt; `ratio` gilt hier nicht. Jede Kachel kommt der Reihe nach in die kürzeste Spalte. Lese- und Tab-Reihenfolge laufen so von links nach rechts und nach unten. Wo verfügbar, setzt der Browser `display: grid-lanes` ein. Andernfalls arbeitet das Skript mit Breite und Höhe der Bilder. Geben Sie beides an, damit die Kacheln vor dem Laden nicht quadratisch angezeigt werden. Für eine scrollbare Reihe verwenden Sie `sf-slider` (C143). |
+| `loading` | boolesch | nein | — | Erstes Lesen unterwegs: statt einer leeren Galerie sf-empty-state processing inline, Spinner und „Fotos werden geladen“ (`loading-text`), mit `aria-busy`. Beendet wird es durch Bilder im Slot `slide` und `load-failed`; die sf.data-Quelle (`data-sf-source`) setzt es selbst. Mit `inline false` zeichnet die Galerie nichts auf der Seite, daher sind weder Laden noch Fehler zu sehen. |
 | `tile-size` | Zeichenfolge | `m` | `s`, `m`, `l` | Mindestgröße einer Kachel (C150 (2)): `s` 6rem (96 px), `m` 10rem (160 px, Standard) und `l` 15rem (240 px). Es passen so viele Spalten wie bei dieser Mindestgröße möglich, mindestens aber drei (`s`), zwei (`m`) oder eine (`l`, bei `masonry` zwei). Das Raster bleibt damit auch mobil erhalten. Der Abstand ist `--sf-space-1/3` (8 px, kompakt 4 px, C150 (3)). |
 | `ratio` | Zeichenfolge | `1/1` | `1/1`, `4/3`, `16/9`, `auto` | Seitenverhältnis aller Kacheln (C150 (4)), standardmäßig `1/1`. Bei `1/1`, `4/3` und `16/9` füllt das Bild die Kachel um seinen Fokuspunkt. Das Bildfeld schreibt `object-position` aus `{x, y}` (C94 (3)). `auto` erhält das Originalformat ohne Beschnitt. Bei `layout="thumbnails"` gilt das Verhältnis für den Hauptrahmen, standardmäßig 4/3. Das Hauptbild bleibt vollständig sichtbar. |
 | `caption` | Zeichenfolge | `viewer` | `viewer`, `under` | Ort der Bildunterschrift (C150 (5)). `viewer` zeigt sie nur in der Ansicht unter dem Bild. `under` ergänzt sie in kleiner, dezenter Schrift und ganzen Zeilen unter jeder Kachel, etwa für Nachrichten und Portfolios. Die Beschriftung stammt aus `figcaption` im `figure`, sonst aus `data-caption` oder `title` des Kindes. |
@@ -134,6 +145,7 @@ Zu jedem Attribut gehört eine Eigenschaft des Elements mit demselben Namen in c
 | `next()` | Objekt | `goTo(current + 1)`. Ohne `loop` stoppt die Navigation am letzten Bild. Liefert das Ergebnis. |
 | `prev()` | Objekt | `goTo(current - 1)`. Ohne `loop` stoppt die Navigation am ersten Bild. Liefert das Ergebnis. |
 | `clearSelection()` | Objekt | Hebt bei `selection="many"` die Auswahl auf und löst `select` aus. Liefert das Ergebnis. |
+| `loadFailed(args: object)` | Objekt | Das erste Lesen ist fehlgeschlagen, und es gibt nichts anzuzeigen: statt einer leeren Galerie ein Fehler wie bei sf-list (sf-empty-state). `error`: Quelle nicht verfügbar, „Fotos konnten nicht geladen werden“ und „Wiederholen“, das `retry` sendet; `no-access`: kein Zugriff; `refused`: Satz des Hosts (`text`), nichts zu klicken. Bilder im Slot `slide` entfernen den Fehler. Die sf.data-Quelle (`data-sf-source`) ruft die Methode selbst auf. |
 
 ### Ereignisse
 
@@ -145,18 +157,19 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | `sf-gallery-opened` | `{ current: number, total: number }` | — |
 | `sf-gallery-closed` | `{ current: number, total: number }` | — |
 | `sf-gallery-select` | `{ selected: array, count: number, total: number }` | — |
+| `sf-gallery-retry` | leeres Objekt | „Wiederholen“ im Fehler (`load-failed error`; Wörterbuch §5, `retry`): Die Komponente zeigt die Ladeanzeige, und der Host wiederholt dieselbe Anfrage (die sf.data-Quelle tut das selbst). Ein Abbrechen des Ereignisses lässt den Fehler stehen. |
 
 ### Komponentendaten
 
 | | |
 |:---|:---|
-| Tag | `<sf-gallery>`, Vertrag `smart.gallery`, Version `1.5.6` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-gallery>`, Vertrag `smart.gallery`, Version `1.6.0` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Beim Laden des Codes erscheint ein blockförmiger Platzhalter (der Server setzt `data-sf-skeleton="block"`). Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Liste gelesen. Empfohlen ist eine Beschriftung oder `aria-label`. Tastatur: `Tab`, Eingabe, Leertaste, `←`, `→`, Pos1, Ende und Escape. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/gallery` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-gallery` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/gallery` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-gallery` |
 
 ## Siehe auch
 

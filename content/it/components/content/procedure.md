@@ -6,7 +6,7 @@ profile: reference
 
 # Procedura
 
-:badge[sf-procedure]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-procedure]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Una procedura presenta in ordine, dall’alto verso il basso, le azioni per installare, configurare o migrare qualcosa. Ogni passaggio può contenere paragrafi, elenchi e codice. Sulla prima riga il numero appare in un cerchio, collegato con una linea al passaggio successivo. Il componente usa un contatore CSS per i numeri e uno pseudoelemento per la linea. Non richiede JavaScript.
 

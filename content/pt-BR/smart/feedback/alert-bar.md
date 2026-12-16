@@ -5,7 +5,7 @@ description: "Exiba um aviso acima do cabeçalho, em toda a largura da página, 
 
 # Barra de avisos
 
-:badge[sf-alert-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert-bar]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 A barra ocupa toda a largura acima do cabeçalho da página ou do painel administrativo. Use-a quando algo exigir atenção imediata, como disco quase cheio, falha no backup, site fora do ar ou atualização disponível. Uma única barra reúne os avisos, mostra primeiro o mais grave e usa a cor correspondente.
 
@@ -169,12 +169,12 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 | | |
 | :--- | :--- |
 | Tag | `<sf-alert-bar>`, contrato `smart.alert-bar`, versão `1.8.0` |
-| Distribuição | versão `ui-22467e65a6a9` do Framework |
+| Distribuição | versão `ui-87018fb0417e` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | Enquanto o código carrega, um bloco reserva o espaço do componente. O servidor inclui `data-sf-skeleton="block"` na marcação. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Lê-se como uma área da página; o nome do componente é definido pelo próprio componente; com teclado: Tab chega até o link de ação, botão de confirmação, tempo exibido do item (sua dica), «Mais N», fechamento ou colapso, em seguida, na ordem, até as linhas do lista aberta: ação da linha, confirmação e fechamento; o tempo da linha — texto, não há parada Tab; `Enter` ou `Barra de espaço` pressionam o botão, `Enter` abre o link de ação; Escape em qualquer lugar da barra ou da lista aberta fecha a lista e retorna o foco para «Mais N». |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert-bar` |
-| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert-bar` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/alert-bar` |
+| Regra das classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-alert-bar` |
 
 ## Veja também
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Barre segmentée
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 Une échelle de progression divise une opération en dix segments, un pour dix points de pourcentage. Utilisez-la lorsqu'une barre continue serait trop abstraite, comme pour l'achèvement du profil ou les étapes de configuration. Pour une valeur changeante en douceur, utilisez un [barre de progression](/fr/components/feedback/progress-bar/). Avec `data-steps`, l'échelle affiche un niveau dans 2 à 10 segments, comme.
 

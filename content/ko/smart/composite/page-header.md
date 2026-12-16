@@ -5,7 +5,7 @@ description: "앱 작업 페이지의 경로, 제목, 뒤로 가기, 즐겨찾�
 
 # 페이지 헤더
 
-:badge[sf-header-page]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-page]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 앱의 작업 페이지 머리글은 경로, 제목, 즐겨찾기 별표, 페이지 작업과 탭을 표시합니다. 관리자 화면, SIMAI Pro, 메일처럼 사이드 메뉴가 있는 앱에서는 별도 상단 바 없이 [관리자 메뉴](/ko/sets/admin/admin-menu/) 옆 작업 영역의 머리글로 각 페이지를 시작합니다. 메뉴는 현재 섹션의 위치를, 머리글은 열린 페이지와 가능한 작업을 보여 줍니다. 일반 웹사이트에는 [사이트 머리글](/ko/smart/composite/site-header/)을 사용합니다.
 
@@ -176,12 +176,12 @@ description: "앱 작업 페이지의 경로, 제목, 뒤로 가기, 즐겨찾�
 | | |
 |:---|:---|
 | 태그 | `<sf-header-page>`, 계약 `smart.header-page` 버전 `1.12.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 별도 스크린 리더 역할은 없고 이름은 컴포넌트가 지정합니다. `Tab`으로 별표와 작업에 이동하고 `Enter` 또는 `스페이스`으로 별표를 설정하거나 해제합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-page` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-page` |
 
 ## 함께 보기
 

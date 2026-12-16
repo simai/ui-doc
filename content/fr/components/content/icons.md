@@ -6,7 +6,7 @@ profile: reference
 
 # Icônes
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 Une icône aide les utilisateurs à reconnaître une action ou une section, comme une poubelle pour Supprimer ou un équipement pour Paramètres. Placez-la à côté d'une étiquette ou dans un bouton avec un symbole familier. Utilisez un [icône en vedette](/fr/components/content/featured-icon/) pour ajouter un fond coloré.
 

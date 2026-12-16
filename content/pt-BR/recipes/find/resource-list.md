@@ -46,7 +46,7 @@ telas de administração usar densidade compacta. Put `data-sf-density="compact"
 
 | Parte | Componente | Configuração |
 |:---|:---|:---|
-| Cabeça, caminho e contagem | [Cabeçalho de página](/pt-br/smart/composite/page-header/) | `heading` e `count`. Put [breadcrumbs](/pt-br/smart/navigation/breadcrumbs/) na `path` slot. |
+| Título, caminho e contagem | [Cabeçalho da página](/pt-br/smart/composite/page-header/) | `heading`, `count`; o caminho é a [trilha de navegação](/pt-br/smart/navigation/breadcrumbs/) no slot `path` |
 | Acção primária | [Botão](/pt-br/smart/actions/buttons/) | Na `actions` Use o slot padrão primary-filled Variante uma vez na tela. |
 | Acção secundária | [Botão](/pt-br/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"` |
 | Buscar | [Campo de texto](/pt-br/smart/forms/inputs/) | `input-type="search"`, `icon-start="search"`, `aria-label` |

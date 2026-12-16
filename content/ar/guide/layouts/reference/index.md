@@ -16,6 +16,7 @@ description: "مرجع لتكوين API، أنواع قيمة الطريق، أ�
 ## في هذا القسم
 
 - [واجهة البناء والعرض البرمجية](/ar/guide/layouts/reference/api/)
+- [نقل النص والتعديلات والسجل](/ar/guide/layouts/reference/conversion-and-history/)
 - [أنواع القيم في المسارات](/ar/guide/layouts/reference/value-types/)
 - [الأنواع المخصّصة](/ar/guide/layouts/reference/custom-type/)
 - [بيان النوع](/ar/guide/layouts/reference/type-manifest/)

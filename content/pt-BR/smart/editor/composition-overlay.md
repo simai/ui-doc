@@ -5,7 +5,7 @@ description: "Mostre os contornos dos blocos, os rótulos, a barra de ações, o
 
 # Camada do editor
 
-:badge[sf-editor-overlay]{variant=outline scheme=on-surface size=1/2} :badge[1.12.12]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor-overlay]{value=1.12.13 variant=outline scheme=on-surface size=1/2}
 
 O overlay de editor permite que os usuários editem uma página no local. Sobre uma página renderizada a partir de uma composição Document, exibe linhas de hover e seleção, rótulo de bloco e marcadores, barra de ferramentas de ação, ponto de inserção entre blocos e uma árvore de estrutura para navegação por teclado. O overlay deixa a página renderizada inalterada, portanto, a página publicada é a mesma, seja o editor aberto ou fechado.
 
@@ -47,12 +47,6 @@ A barra de ferramentas começa com o ícone e o nome do bloco selecionado do `de
 - `disabled` dims a button in place and disables its shortcut. Adjacent buttons keep their positions.
 - `tone: 'danger'` altera a cor de hover apenas.
 - Uma ação com o ícone `drag_indicator` atua como a alça do bloco (veja “Inserção e movimentação”).
-
-Em celulares (abaixo de `sm`, 32rem), a barra de ferramentas torna-se uma faixa no fundo da tela com botões de 44 px e um “+” que adiciona um bloco após a seleção. Essa faixa não possui alça de arraste.
-
-Ativar um botão envia `sf-editor-overlay-apply` com `{action, scope: 'entry', ids}`. A aplicação decide como aplicar a ação ao nó. A barra de ferramentas atualiza os botões no local por `id`. Chamadas repetidas de `setActions` preservam o foco e o tooltip, assim você pode chamá-la após cada mudança.
-
-O atributo `placement` posiciona a barra de ferramentas. Com `top` (padrão), ela fica acima do bloco, alinhada à direita. Isso funciona em qualquer largura e mantém o bloco visível. Para deixar espaço acima do primeiro bloco, adicione preenchimento superior à região scrollável no mínimo igual à altura da barra de ferramentas (40 px) mais o espaçamento. Caso contrário, a barra de ferramentas fica abaixo desse bloco. Use `side` quando o aplicativo geralmente possui espaço ao lado do bloco. Se a barra de ferramentas não caber lá, ela se move acima do bloco. Para um bloco mais alto que a tela, a barra de ferramentas fica aderida à borda da região, enquanto o bloco permanece visível.
 
 Selecione um parágrafo e use a barra de ferramentas para movê-lo, duplicá-lo ou excluí-lo. Os atalhos de teclado correspondentes são `⌥↑`, `⌥↓`, `⌘D` e `⌫`. O botão de movimentação fica opaco no local quando o parágrafo não pode ser movido mais naquele sentido.
 
@@ -189,13 +183,13 @@ Os eventos se propagam a partir do elemento. Os nomes dos eventos usam verbos do
 
 | | |
 |:---|:---|
-| Tag | `<sf-editor-overlay>`, contrato `smart.editor-overlay` versão `1.12.12` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-editor-overlay>`, contrato `smart.editor-overlay` versão `1.12.13` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Funciona no Studio e pode mudar em versões futuras. O uso do produto ainda não foi verificado. |
 | Antes do código carregar | No esqueleto. Veja [Espaço reservado antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciado como uma árvore. Forneça um rótulo ou `aria-label`. Controles de teclado: `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `Space`, e `Esc`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-overlay` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-overlay` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/editor-overlay` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-editor-overlay` |
 
 ## Veja também
 

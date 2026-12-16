@@ -6,7 +6,7 @@ profile: reference
 
 # Brotkrumennavigation
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.3.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.3.7 variant=outline scheme=on-surface size=1/2}
 
 Die Brotkrumennavigation führt von der Startseite zur aktuellen Seite. Alle übergeordneten Ebenen sind direkt erreichbar. Sie ergänzt das [Menü](/de/components/navigation/menu/) und zeigt die Struktur der Website unabhängig vom bisherigen Navigationsverlauf.
 

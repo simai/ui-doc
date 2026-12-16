@@ -5,7 +5,7 @@ description: "Give visitors a panel for choosing site-wide text size, color sche
 
 # Display settings
 
-:badge[sf-display-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-display-settings]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Visitors can enlarge text, switch color schemes, increase spacing, show images in grayscale or hide them, and stop motion when device settings do not meet their needs. The panel saves each choice. The SIMAI Framework core applies it across the site, including pages without the panel. Use it on school, library, or government sites that offer a low-vision display mode, or wherever visitors would benefit from control over text size and contrast. See [Display settings](/en/guide/accessibility/display-settings/) for its role in site accessibility.
 
@@ -131,12 +131,12 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-display-settings>`, contract `smart.display-settings` version `1.3.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Exposed as a group. Supply a label or `aria-label`. Tab reaches the trigger and each panel button. Enter or Space activates it. In `disclosure` mode, Escape closes the open panel and restores focus to its trigger. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/display-settings` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-display-settings` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/display-settings` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-display-settings` |
 
 ## See also
 

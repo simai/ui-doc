@@ -6,7 +6,7 @@ profile: reference
 
 # Floating action button
 
-:badge[sf-fab]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-fab]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 Use a floating action button (FAB) for a screen’s most important frequent action, such as creating a record or composing a message. For other unlabeled actions, use an [icon button](/en/components/actions/icon-buttons/).
 

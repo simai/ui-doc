@@ -6,7 +6,7 @@ profile: reference
 
 # Touches de clavier
 
-:badge[sf-kbd]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-kbd]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 Afficher la touche ou la combinaison à appuyer en utilisant des étiquettes qui ressemblent à des touches, par exemple.Appuyez sur `Ctrl` + `S`.. Utilisez-les dans les instructions, les infobulles et les raccourcis clavier.
 

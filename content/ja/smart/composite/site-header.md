@@ -5,7 +5,7 @@ description: "ブランド、ナビゲーション、リンク、ツールを上
 
 # サイトヘッダー
 
-:badge[sf-header-site]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-site]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 サイト上部にブランド、セクション、リンク、ツールをコンテナ幅に合わせて 1 行で表示します。幅が狭くなるとセクションとリンクはメニューボタンから開くパネルに移動します。エフェクトカタログ、ドキュメント、ポータルなど SIMAI の各サイトで共有するヘッダーです。
 
@@ -28,7 +28,7 @@ brand にブランド、名前のないスロットにナビゲーション、ac
     <a href="/docara/">Docara</a>
   </nav>
   <a slot="actions" href="https://github.com/simai">GitHub</a>
-  <sf-segmented slot="tools" appearance="track" theme-switch size="1/2" aria-label="テーマ"></sf-segmented>
+  <sf-segmented slot="tools" appearance="track" theme-switch aria-label="テーマ"></sf-segmented>
 </sf-header-site>
 ```
 
@@ -174,16 +174,16 @@ open()、close({reason})、toggle() はメニューボタンと同じ開閉を�
 | | |
 |:---|:---|
 | タグ | `<sf-header-site>`、契約 `smart.header-site`、バージョン `1.17.1` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると、読み込み中にブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | サイトヘッダーとして読み上げられます。Tab でロゴ、セクション、リンク、ツールを移り、メニューの開閉とパネル内の移動はキーボードだけで操作できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-site` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-site` |
 
 ## 関連項目
 
 - [メニュー](/ja/smart/navigation/menu/) — サイトのセクションを横または縦に表示。
 - [ドロワー](/ja/smart/overlays/drawer/) — 共通のレイヤー管理を使うパネル。
-- [ページヘッダー](/ja/smart/composite/page-header/) — 個々のページの内容を示すヘッダー。
+- [ページヘッダー](/ja/smart/composite/page-header/) — ページの内容の上に置く行。
 - レシピ「[サイトヘッダー](/ja/recipes/navigate/site-header/)」。

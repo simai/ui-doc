@@ -6,7 +6,7 @@ profile: reference
 
 # Accordéon
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 Un accordion s'élargit et s'effondre sous leurs titres. Utilisez-le pour raccourcir une longue page de sections indépendantes, telles que FAQs, détails ou paramètres, tout en préservant la hiérarchie des titres. Gardez les messages critiques et la seule étape suivante disponible visible.
 

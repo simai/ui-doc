@@ -18,7 +18,7 @@ I blocchi personalizzati utilizzano i formati SIMAI Framework esistenti:
 
 Il set è disponibile nel repository di SIMAI Framework, nella cartella [`kits/block/`](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block): un modello di partenza, un generatore e un controllo che lo sviluppatore esegue sul proprio blocco. Il link conduce alla fonte del rilascio `ui-1ed6b6c9a040`, dove è contenuta questa documentazione. Questi strumenti si trovano al di fuori dei sorgenti del SIMAI Framework (`src/`) e non vengono inclusi nelle distribuzioni, né modificano le versioni dei moduli.
 
-Esempi di blocchi creati esclusivamente tramite l’interfaccia – `sample.quote` (citazione dell’autore) e `sample.cards` (blocco con dati: posizione nel catalogo, opzioni, parametri di layout, posizione denominata e collegamento all’host). Si trovano in `src/core/kits/block/` e sono inclusi nella fornitura completa: `distr/core/kits/block/sample-quote/` e `distr/core/kits/block/sample-cards/` all’interno del pacchetto `@simai-studio/ui`. L’host può scaricarli dal CDN, ad esempio `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
+Esempi di blocchi creati esclusivamente tramite l’interfaccia – `sample.quote` (citazione dell’autore) e `sample.cards` (blocco con dati: posizione nel catalogo, opzioni, parametri di layout, posizione denominata e collegamento all’host). Si trovano in `src/core/kits/block/` e sono inclusi nella fornitura completa: `distr/core/kits/block/sample-quote/` e `distr/core/kits/block/sample-cards/` all’interno del pacchetto `@simai-studio/ui`. L’host può scaricarli dal CDN, ad esempio `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/kits/block/sample-quote/type.json`.
 
 ## Avvio rapido
 
@@ -87,6 +87,21 @@ Fornire un campo per ogni parametro e ogni chiave dati scalare che il nodo richi
 | intero | `integer` 1 | Nessuno. Richiede  `min`  e  `max`. | Campo numero |
 | Testo | `string` 2 | Nessuno. Richiede  `max_length`  (fino al 2000). | Campo testo |
 | Interruttore | `boolean` 1 | no | Interruttore. Omettere  `false`  quando si scrive il valore. |
+
+Due chiavi facoltative del campo:
+
+- `property.format: "media"`: il campo contiene un indirizzo che l’host può
+  compilare dal proprio storage; il caricamento produce un riferimento
+  `media:<id>`. Anche un indirizzo normale in questo campo è valido. Così sono
+  dichiarati `src` di `content.figure` e `content.media` e `href` di
+  `content.file`.
+- `each: "column"`: valore per colonna della tabella, cioè un array con una
+  voce per ogni colonna del campo tabella del blocco, e ogni voce ha il tipo
+  del campo. Lo supportano solo la scelta e il numero intero (altrimenti
+  `editor_each_kind`), e il campo tabella deve trovarsi accanto, non essere il
+  campo stesso (`editor_each_no_table`). Un campo così si modifica insieme alla
+  tabella: non ha un campo di riserva nel modulo. Un singolo valore al posto
+  dell’array è accettato e vale per ogni colonna.
 
 Impostare  `owner`  sul proprietario del blocco ( `<prodotto>/<nome>` ). I campi incorporati appartengono a  `simai/framework`. Un proprietario errato produce  `editor_owner_foreign`. Memorizza le etichette in  `words.json`. Per ogni lingua, fornire  `label_key`,  `help_key`  e  `<label_key>.<choice>`  per ogni scelta. L’host le registra come stringhe localizzate di qualsiasi componente:
 

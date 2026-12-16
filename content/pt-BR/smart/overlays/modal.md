@@ -6,7 +6,7 @@ profile: reference
 
 # Caixa de diálogo modal
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.11.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.11.6 variant=outline scheme=on-surface size=1/2}
 
 O diálogo modal apresenta uma tarefa única, limitada, como confirmar uma ação, preencher um formulário curto ou visualizar detalhes. Enquanto estiver aberto, a página subjacente fica indisponível e o foco permanece no diálogo. Ao fechá-lo, o foco é retornado à localização anterior. A aplicação fornece os dados e define o que as ações fazem. Utilize uma página separada para um fluxo longo e independente.
 
@@ -264,13 +264,13 @@ Eventos são disparados no elemento e propagam. Os nomes dos eventos utilizam ve
 
 | | |
 |:---|:---|
-| Tag | `<sf-modal>`, contrato `smart.modal` versão `1.11.4` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-modal>`, contrato `smart.modal` versão `1.11.6` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A validação do produto está pendente, e o componente pode mudar em versões futuras. |
 | Antes do código carregar | No placeholder. Veja [Espaço reservado antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciado como um diálogo. Forneça um rótulo ou `aria-label`. Controles com teclado incluem `Tab`, `Shift+Tab` e `Esc`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/modal` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-modal` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/modal` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-modal` |
 
 ## Veja também
 

@@ -42,16 +42,16 @@ Utilizzare [editor di pagina](/it/sets/editor/editor/) per scrivere queste pagin
 | `content.quote` | | | `default` | `blockquote` |
 | `content.code` | `code` | `lang`, `title`, `numbers` | | Componente `highlight` |
 | `content.divider` | | | | Componente [Divisore](/it/components/content/content-divider/) |
-| `content.table` | `rows` (cellule contenenti testo), `caption` | `header` (row, column, both, none), `align` | | Utilità `table-frame` |
+| `content.table` | `rows` (cellule contenenti testo), `caption` | `header` (row, column, both, none), `align` (start, center, end, per colonna), `widths` (peso relativo di ogni colonna, per gli output di pagina) | | Utilità `table-frame` |
 | `content.figure` | `src`, `alt`, `width`, `height`, `caption` | `ratio` (auto, 1/1, 4/3, 3/2, 16/9, 21/9, 3/4), `fit` (cover, contain) | | Componente [Figura](/it/components/content/figure/) |
-| `content.file` | `href`, `label`, `mime`, `size` (byte), `value` (chiave di storage) | | | Riga [`sf-file-download`](/it/smart/actions/download-file/) con icona di tipo di file, nome e dimensione |
+| `content.file` | `href`, `label`, `mime`, `size` (byte), `value` (chiave di storage) | | | Riga [`sf-file-download`](/it/smart/actions/download-file/) con icona di tipo di file, nome e dimensione; senza indirizzo e senza nome non mostra nulla |
 | `content.alert` | `title` (testo) | `status` (neutral, info, success, warning, error), `appearance` (default, outlined, flat) | `default` | Classi `sf-alert` |
 | `content.details` | `summary` (testo) | `open`, `layout` (surface, lines) | `default` | `details`, espandibile senza JavaScript |
 | `content.tabs` | `label` | | `tabs`: `content.tab` | Componente `tabs` |
 | `content.tab` | `label` | | `default` | Pannello schede |
 | `content.steps` | | `current`, `layout` (timeline, list) | `steps`: `content.step` | Componente [Procedura](/it/components/content/procedure/) |
 | `content.step` | `title` (testo) | | `default` | Fase di procedura |
-| `content.grid` | | `columns` (1–4), `gap` (0–4) | `default` | Utilità `grid` con una colonna sui telefoni |
+| `content.grid` | | `columns` (1–4), `gap` (0–4) | `default` | Utilità `grid` con una colonna sui telefoni; un blocco che non disegna nulla non riceve una cella |
 | `content.card` | `title` (testo), `action_icon`, `action_label`, `action_href`. L’intestazione mostra il titolo e, se sono presenti tutti e tre i campi dell’azione, un pulsante con icona alla fine della riga. | `variant` (default, plain) | `default` | Componente [Scheda](/it/components/content/card/) |
 | `content.media` | `src`, `alt`, `width`, `height` | `side` (left, right), `ratio` | `default` | Utilità `grid` e componente `figure` |
 | `content.html` | `markup` | | | html@1 sottoinsieme |
@@ -60,6 +60,14 @@ Utilizzare [editor di pagina](/it/sets/editor/editor/) per scrivere queste pagin
 | `content.outlet` | | | | Punto di inserimento per una pagina in un layout |
 
 I campi di testo (`content`, `title`, `summary`, `caption`, e celle della tabella) utilizzano [testo strutturato](/it/guide/layouts/content-and-data/structured-text/). Ogni collegamento e URL dell'immagine segue le regole URL di Document. URL non validi producono `unsafe_url`.
+
+Un blocco senza dati non mostra nulla. Un file senza indirizzo e senza nome non
+viene disegnato sulla pagina, come un paragrafo vuoto: non occupa spazio, non
+diventa una cella della griglia e non sposta i margini dei blocchi vicini.
+L’indirizzo di storage (`media:<id>`) non viene mai mostrato al posto del nome.
+Nell’editor un file di questo tipo resta una riga con l’icona e un nome vuoto,
+così si vede che cosa compilare. Le griglie (`content.grid` e `layout.grid`)
+non assegnano una cella a un blocco che non disegna nulla.
 
 ## Regole oltre lo schema di tipo
 
@@ -98,3 +106,13 @@ Il Document della pagina deve usare il profilo `structured-content`. Qualsiasi a
 ## Impostazioni nell'editor
 
 Ogni tipo configurabile dispone di un manifest dell’editor con un campo per impostazione. Ciascun campo definisce `key`, `choices`, `default` e una condizione di visibilità e usa uno dei tipi pubblicati per i campi (scelta, intero, testo o interruttore). L’editor dei contenuti usa il manifest per generare il modulo delle impostazioni del blocco.
+
+In `content.table` l’allineamento `align` e le larghezze `widths` si
+impostano per colonna: nel manifesto sono campi con `each: "column"` e
+l’editor li modifica direttamente nella tabella. Un singolo valore al posto di
+un elenco (`"align": "center"`, `"widths": 40`) vale per ogni colonna, e la
+verifica non riscrive il documento. I campi con l’indirizzo dell’immagine e
+del file sono contrassegnati con `property.format: "media"`: l’editor può
+proporre lì un caricamento, e un indirizzo normale resta valido. Per i
+dettagli vedi la sezione
+[Manifesto dell’editor](/it/sets/editor/blocks/#manifesto-dell-editor).

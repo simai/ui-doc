@@ -6,7 +6,7 @@ profile: reference
 
 # 자리 표시자
 
-:badge[sf-placeholder]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-placeholder]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 빈 상태는 데이터가 없거나 검색 결과가 없거나 아직 작성하지 않은 섹션을 설명합니다. 데이터를 기다리는 중에는 [스켈레톤](/ko/components/feedback/skeleton/)을 사용하세요. 아이콘 원 안에 로딩 표시나 백분율 링이 있는 준비 중 상태와 원인별 안내 및 버튼은 [빈 상태 Smart 컴포넌트](/ko/smart/feedback/empty-state/)(`kind="processing"`, `value`)가 제공합니다.
 

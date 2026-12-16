@@ -6,7 +6,7 @@ profile: reference
 
 # 라디오 버튼
 
-:badge[sf-radio-button]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio-button]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 모든 옵션을 한눈에 보여 주고 하나만 선택하게 할 때 라디오 버튼을 사용하세요. 독립적인 설정에는 [체크박스](/ko/components/forms/checkbox/)를, 긴 목록에는 드롭다운 목록을 사용합니다.
 

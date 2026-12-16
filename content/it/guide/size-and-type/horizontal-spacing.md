@@ -112,16 +112,9 @@ Alcuni componenti implementano ancora valori diversi. Per scegliere la spaziatur
 
 | Componente | Comportamento attuale | Standard |
 |:---|:---|:---|
-| [Elenco](/it/smart/content/list/) `sf-list` | La distanza tra icona e testo è 28 px a densità normale, 23 px a densità compatta e 22 px sui telefoni, a ogni dimensione. Negli elenchi con bordo l’icona inizia a 25 px dal bordo. Le intestazioni dei gruppi sono disallineate sia rispetto alle icone sia rispetto al testo. | H2: 12 · 8 · 8 px. H4 con 4 px prima dello sfondo. Allinea le intestazioni alle icone. |
-| [Menu](/it/smart/navigation/menu/) `sf-menu`, verticale | La distanza tra icona e testo è 8 px a densità normale e 4 px a densità compatta. | H2: 12 · 8 · 8 px. |
-| [Menu a discesa](/it/smart/navigation/dropdown/) `sf-dropdown` | Il valore inizia a 25 px dal bordo del campo. Le opzioni iniziano a 16 px a ogni dimensione, lungo un asse diverso. | H4: 12 · 16 · 20 px per il campo e le opzioni. |
-| [Campi di immissione](/it/smart/forms/inputs/) `sf-input` | Il valore inizia a 22 · 25 · 31 px dal bordo, che resta escluso dalla misura. Tra icona e valore ci sono 8 px. | H4: 12 · 16 · 20 px. H2: 12 px. |
-| [Schede](/it/smart/navigation/tabs/) `sf-tabs`, con indicatore a linea | Le schede distano 20 · 24 · 32 px tra loro. La scheda è priva di spazio interno, che viene invece applicato all’etichetta. | Le schede si toccano e hanno la spaziatura interna dei pulsanti. L’indicatore si trova sotto il testo. |
-| [Controllo segmentato](/it/smart/actions/segmented/), con binario | Un segmento di 32 px usa la spaziatura del livello 1 e colloca il testo a 28 px dal bordo del binario. | Per un segmento dentro un binario usa la spaziatura del livello più compatto di un gradino. |
+| [Elenco a discesa](/it/smart/navigation/dropdown/) `sf-dropdown` | valore nel campo a 12 · 16 · 20 dal bordo secondo la dimensione, mentre le voci dell’elenco sono a 16 dal bordo in tutte le dimensioni | H4: 12 · 16 · 20 sia per il campo sia per le voci |
 | [Sommario](/it/smart/navigation/contents/) `sf-contents`, dimensione `1/2` | Sui telefoni il testo inizia a 8 px dal bordo. Il rientro è di 8 px sui telefoni e a densità compatta. | H4: 12 px in tutti e tre i casi. |
-| [Albero](/it/smart/navigation/tree/) `sf-tree` | Il rientro usa `--sf-space-3` indipendentemente dalle colonne. Sui telefoni la freccia del figlio si sovrappone a quella del genitore. Le dimensioni `1/2` e `2` sono assenti. | Applica un rientro pari a una colonna più H2. Usa le dimensioni della scala comune. |
 | Menu multilivello | Il testo si allinea con quello del genitore solo al secondo livello. | Allinea il testo a ogni livello. |
-| Barre di scorrimento dei menu contestuali e dei pannelli a discesa | Cursore di 4 px, binario di 12 px. | Usa `--sf-scroll-thumb-width` (6 px) per il cursore e 14 px per il binario. |
 
 Alcuni esempi della documentazione usano inoltre `gap-2` (20 px) tra pulsanti o tag.
 

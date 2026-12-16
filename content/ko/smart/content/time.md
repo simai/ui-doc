@@ -5,7 +5,7 @@ description: "시점에 따라 첫 한 시간은 ‘28분 전’, 오늘은 시�
 
 # 시간
 
-:badge[sf-time]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-time]{value=1.8.4 variant=outline scheme=on-surface size=1/2}
 
 첫 한 시간 동안은 ‘28분 전’, 오늘은 시각, 어제는 ‘어제 19:40’, 올해는 월과 일, 그 이전은 연도를 포함한 날짜로 표시합니다. 마우스를 올리거나 `Tab` 키로 이동하면 정확한 일시가 도움말에 나타납니다. 메시지 전송 시각, 레코드 머리글의 ‘수정됨’ 날짜, 로그의 일시 열, 파일 버전, 알림처럼 ‘언제’인지 알려 주는 곳에 사용하세요. SIMAI Framework 공통 형식이 페이지 언어를 따르므로 같은 시각은 어디서나 일관되게 표시됩니다.
 
@@ -134,12 +134,12 @@ description: "시점에 따라 첫 한 시간은 ‘28분 전’, 오늘은 시�
 | | |
 |:---|:---|
 | 태그 | `<sf-time>`, 계약 `smart.time` 버전 `1.8.4` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 역할은 `time`입니다. 레이블 또는 `aria-label` 사용을 권장합니다. 링크나 버튼 밖에서는 `Tab`으로 도움말이 있는 시간에 이동하여 정확한 일시를 확인하고 `Escape`로 도움말을 닫습니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/time` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-time` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/time` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-time` |
 
 ## 함께 보기
 

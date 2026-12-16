@@ -6,7 +6,7 @@ profile: reference
 
 # علامات التبويب
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 تظهر الألسنة أحد الأقسام العديدة ذات الصلة في مكانها. حافظ على المقاطع القصيرة والجماعية التي تصف نفس الكائن. لعملية ذات مراحل مرتبة، استخدم [خطوات](/ar/components/navigation/step/).
 

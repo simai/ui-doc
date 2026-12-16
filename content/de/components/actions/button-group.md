@@ -6,7 +6,7 @@ profile: reference
 
 # Schaltflächengruppe
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 Eine Schaltflächengruppe fasst verwandte Aktionen für dasselbe Objekt zusammen. Benachbarte Rahmen gehen ineinander über, die äußeren Ecken behalten ihren Radius. Soll genau ein Wert gewählt werden, verwenden Sie den [segmentierten Umschalter](/de/smart/actions/segmented/). Er kann als Schaltflächengruppe oder als vertiefte Leiste mit hervorgehobener Auswahl dargestellt werden.
 

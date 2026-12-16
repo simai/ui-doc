@@ -57,7 +57,7 @@ description: "نظّم إعدادات الموقع في لوحة الإدارة 
 | العنصر | المكوّن | الإعداد |
 |:---|:---|:---|
 | هيكل لوحة الإدارة | `sf-admin-shell` من حزمة SIMAI Admin | `width="read"`؛ تظهر أقسام الإعدادات في عمود «الموقع» ضمن `sf-admin-menu` |
-| العنوان ومسار التنقّل | [عنوان الصفحة](/ar/smart/composite/page-header/) | تحتوي `heading` على اسم القسم، ويصل مسار التنقّل من الموقع إلى «إعدادات الموقع» |
+| العنوان ومسار التنقّل | [ترويسة الصفحة](/ar/smart/composite/page-header/) | `heading` اسم القسم؛ المسار: الموقع ← «إعدادات الموقع» |
 | النموذج | [النموذج](/ar/smart/forms/form/) | `labels="start"` و`footer="sticky"` و`guard`؛ يحدد `origin` نص السطر. استخدم `origin: {value}` أو `{locked, reason}` للحقل، و`propertyType: "email"` لعنوان البريد. |
 | قيمة تتطلب الحذر | [نافذة حوار](/ar/smart/overlays/modal/), [تأكيد الإجراء](/ar/smart/actions/confirm/) | `size="question"`; `sf-confirm appearance="window" status="danger"` |
 | النشر | [شريط الحالة](/ar/smart/feedback/alert-bar/), [تأكيد التغيير](/ar/smart/actions/confirm-change/) | عنصر `level: "info"` يتضمن `action` للمعاينة و`acknowledge` للنشر |

@@ -5,7 +5,7 @@ description: "在邮件编辑器中查看邮件设置、按顺序排列的内容
 
 # 邮件结构
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{value=1.1.2 variant=outline scheme=on-surface size=1/2}
 
 邮件结构面板显示邮件设置、按邮件顺序列出的区块行，以及添加区块的控件。面板负责报告用户请求。应用更新邮件，并返回更新后的区块行。请将面板放在编辑器左栏，紧邻区块库。
 

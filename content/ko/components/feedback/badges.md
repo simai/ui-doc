@@ -6,7 +6,7 @@ profile: reference
 
 # 배지
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.15.1 variant=outline scheme=on-surface size=1/2}
 
 배지는 항목 옆에 짧은 상태, 분류 또는 개수를 표시하는 보조 정보입니다. 버튼, 필터 또는 [알림](/ko/components/feedback/alerts/) 용도로 쓰지 마세요. 텍스트 없이 상태만 표시할 때는 [상태 점](/ko/components/feedback/dot/)를 사용하세요.
 
@@ -52,9 +52,9 @@ profile: reference
 
 ### 팔레트 색상
 
-`--sf-badge-background-color`, `--sf-badge-color` • [참조](#변수)
+`sf-badge--<hue>` • [참조](#클래스)
 
-카탈로그 분류나 프로젝트 태그처럼 데이터에서 정하는 색상은 정적 팔레트의 색상 이름(`teal`, `pink`, `violet`)으로 지정하세요. 배지는 두 공개 변수를 사용합니다. 배경은 채우기 단계 24의 색조 50(`--sf-teal-50--alfa-24`), 텍스트는 `--sf-on-surface`입니다. 밝은 테마와 어두운 테마 모두에서 텍스트를 읽을 수 있습니다. 배지에 직접 색상 코드(`#00838f`)를 넣지 마세요. 성공이나 오류는 상태 클래스로 나타냅니다. HTML 탭에서 마크업을 확인하세요.
+카탈로그 분류나 프로젝트 태그처럼 데이터에서 정하는 색상은 [정적 팔레트](/ko/guide/colour/palettes/#고정-팔레트)에서만 가져오고, 색조 클래스 `sf-badge--teal`, `sf-badge--pink`, `sf-badge--violet`로 지정하세요. `red`부터 `gray`까지 열여섯 이름 모두 사용할 수 있습니다. 클래스가 배경(채우기 단계 24의 색조 50, `--sf-teal-50--alfa-24`)과 텍스트 색 `--sf-on-surface`를 직접 지정하므로 배지는 밝은 테마와 어두운 테마에서 똑같이 읽힙니다. 배지에 직접 색상 코드(`#00838f`)를 넣지 마세요. 성공이나 오류 같은 상태는 상태 클래스로 나타냅니다. 상태 클래스가 있으면 색조는 적용되지 않습니다. HTML 탭에서 마크업을 확인하세요.
 
 :::example {id="components/badges/palette" label="팔레트 색상을 사용한 배지"}
 :::

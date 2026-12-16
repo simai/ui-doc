@@ -5,7 +5,7 @@ description: "Mostre as etapas de uma tarefa demorada, o status e a duração de
 
 # Andamento da tarefa
 
-:badge[sf-progress-run]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-run]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Mostre o andamento de uma tarefa demorada, como criar um site, atualizar o sistema, restaurar um backup, importar dados, publicar ou instalar um pacote. O componente reúne etapas com seus estados e tempos de execução, um painel recolhível de saída, o resultado e as ações de cancelar, tentar novamente ou ocultar.
 
@@ -200,12 +200,12 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 | | |
 | :--- | :--- |
 | Tag | `<sf-progress-run>`, contrato `smart.progress-run`, versão `1.6.1` |
-| Distribuição | versão `ui-22467e65a6a9` do Framework |
+| Distribuição | versão `ui-87018fb0417e` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Lê-se como uma região da página; o nome do componente é definido pelo próprio componente; com teclado: Tab navega por links para erros, logs de etapas, interruptor de saída, saída, cópia, download e ações, na sequência; Enter ou espaço pressiona o botão; Enter navega por links para erros. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
-| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-run` |
+| Regra das classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-run` |
 
 ## Veja também
 

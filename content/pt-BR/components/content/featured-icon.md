@@ -6,7 +6,7 @@ profile: reference
 
 # Ícone de destaque
 
-:badge[sf-featured-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-featured-icon]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Um ícone de destaque coloca um [ícone](/pt-br/components/content/icons/) em um fundo colorido para introduzir um cartão, seção, estado ou estado vazio. Use um no início de um bloco de conteúdo. Um ícone dentro de uma linha de texto ou botão não precisa de fundo separado.
 

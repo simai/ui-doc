@@ -1,6 +1,6 @@
 ---
 title: "服务器数据"
-description: "智能组件如何获取并更新宿主数据：端口和生成的适配器、组合组件内的端口、声明在元素中的端口、首次响应和静默重验证、无请求的数据、数据源及页面、宿主响应与取消、七种数据状态、变更与版本、数据流及约数记录「~N」。"
+description: "Smart 组件如何获取并更新宿主数据：端口和生成的适配器、组合组件内的端口、声明在元素中的端口、首次响应和静默重验证、无请求的数据、数据源及页面、通过 data-sf-source 获取页面数据、宿主响应与取消、七种数据状态、变更与版本、数据流及约数记录「~N」。"
 ---
 
 # 服务器数据
@@ -120,6 +120,82 @@ const answer = (early && await early) || await post(intent, payload);
 - 新请求不会移动页面：它会将其返回到第一页面。
 
 无副作用的智能组件 `network` 不会进入网络：数据仅通过源或宿主端口到达。
+
+## 页面数据：`data-sf-source`
+
+列表和搜索可以自行获取数据，无需在页面上编写代码：`data-sf-source` 属性指定服务器上的数据源，组件以 SIMAI Framework 数据格式（`sf.data` 1.0）读取它。支持此功能的有 [`sf-list`](/zh-hans/smart/content/list/)、[`sf-list-feed`](/zh-hans/smart/content/list-feed/)、[`sf-pagination`](/zh-hans/smart/navigation/pagination/)、[`sf-tree`](/zh-hans/smart/navigation/tree/)、[`sf-menu`](/zh-hans/smart/navigation/menu/)、[`sf-gallery`](/zh-hans/smart/content/gallery/) 和 [`sf-search`](/zh-hans/smart/composite/search/)。
+
+```html
+<meta name="sf-data-endpoint" content="/data">
+
+<sf-list id="orders" label="订单" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
+
+- **服务器地址**：元素的 `data-sf-endpoint` 属性，否则取页面的 `<meta name="sf-data-endpoint">`。请求以 `POST` 发送到该地址。
+- **数据代码仅在有该属性时加载。** 没有 `data-sf-source` 的页面不会下载它，渲染方式不变；通过属性和方法传入的数据照常工作。
+
+### 页面中的第一批数据
+
+服务器可以将第一个响应直接输出到元素中，形式为数据岛 `<script type="application/json" data-sf-data>`。其中包含请求、请求键 `request_key`、响应和数据源描述。组件只读取一次数据岛，用它代替具有相同键的第一个请求，不发送任何请求。数据岛只作为 JSON 读取，绝不会执行；组件只读取自己的数据岛——位于自身内部，或由其 `data-sf-data` 指定 id 的那个。
+
+```html
+<sf-list label="邮件" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "12 月账单", "from": "财务部"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
+
+`request_key` 由服务器按格式规则计算；如果列表首次读取的键不同，它不会使用数据岛，而是向服务器请求。
+
+### 哪个字段显示什么
+
+数据源的记录按角色变为行、菜单项、树节点或图块：`title` 为名称，`link` 为地址，`image` 为图片，以及 `caption`、`icon`、`badge`、`description`。
+
+- 角色由数据源在其视图中设置（`view.title_field`、`view.columns[].role`）。
+- 没有视图时，第一个 `url` 类型字段作为地址，第一个 `file` 类型字段作为图片，第一个 `string` 类型字段作为名称。
+- 页面可以通过属性 `data-sf-fields="title:name link:url image:photo"` 覆盖任意角色。指向架构中不存在字段的角色会被跳过。
+
+### 列表旁的分页
+
+带 `data-sf-for="<id>"` 的 `sf-pagination` 跟随具有该 id 的元素的数据源：显示其页面，翻页、“显示更多”和更改每页条数都读取同一数据源。此类列表的首次读取即为分页的页面：使用分页的 `page-size` 和当前页。新的查询会让分页回到第一页。具有自己 `data-sf-source` 的元素不读取 `data-sf-for` 属性。
+
+### 首次读取的状态
+
+| 数据源情况 | 显示内容 |
+|:---|:---|
+| 第一页正在加载 | 在空状态的位置显示加载标志：`sf-list` 为行骨架屏，信息流、菜单、树和图库为带加载指示器的一行；组件带 `aria-busy` |
+| 响应中没有记录 | 普通的[空状态](#空状态)，而不是错误 |
+| 数据源不可用（`unavailable`、网络故障） | 错误“无法加载……”及“重试”按钮 |
+| 无访问权限（`forbidden`） | “无访问权限”，不提供重试 |
+| 其他拒绝 | 服务器返回的文字，不提供重试 |
+| 记录已显示后发生故障 | 记录保留，不显示新内容 |
+
+“重试”会再次显示加载状态并读取同一请求。组件通过事件 `<tag>-retry` 报告点击；有 `data-sf-source` 数据源时由其自行重新读取，没有时由宿主重复请求。取消该事件会保留错误。
+
+没有数据源时也可使用这些状态：宿主通过 `loading` 设置开启加载，通过方法 `loadFailed({kind, text})` 显示错误，其中 `kind` 为 `error`（带“重试”）、`no-access` 或 `refused`（显示 `text` 文字）。后续数据（`setItems`、`items`）会清除错误。
+
+没有页面数据时 `sf-pagination` 不渲染：它不知道页数，猜测会显示并不存在的页面。如果它跟随另一个元素，错误和“重试”由该元素显示。
+
+### 从数据源搜索
+
+如果页面没有连接自己的端口，带 `data-sf-source` 的 `sf-search` 会自行从数据源获取结果：
+
+- 输入的词以 `query.search` 发送，迟到的响应会被丢弃；
+- 记录按相同角色变为结果：`title`、`link`、`image`、`caption`（路径）、`description`（文本片段）、`icon`、`badge`；
+- 结果类型取自 `kind` 角色的字段（`data-sf-fields="kind:type"` 或数据源视图中的角色），否则取 `string` 或 `enum` 类型的 `kind` 字段；
+- 如果数据源表示还有更多记录，“全部结果”行会链接到地址 `data-sf-more` 并附带查询 `q=`；
+- 只有数据源支持 `aggregate`，且页面通过 `data-sf-scope-field` 属性指定分组字段时，才会出现分组筛选；
+- 如果数据源支持 `settings`，最近的查询保存在数据源的个人设置中（`search_recent`）；否则保存在与内置搜索源相同的位置。
+
+从数据源搜索不提供热门查询、拼写纠正、预览和命令：这些需要自己的搜索端口（[自定义结果来源](/zh-hans/smart/composite/search/#自定义结果来源)）。
 
 ## 宿主响应
 

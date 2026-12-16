@@ -5,7 +5,7 @@ description: "Display a full-width bar above the page header for errors, warning
 
 # Alert bar
 
-:badge[sf-alert-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert-bar]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 An alert bar spans the page above the site or admin header. Use it for conditions requiring action now, such as a nearly full disk, a failed backup, an unresponsive site, or an available update. One bar holds all such notices, adopts the color of the most severe, and shows that notice first.
 
@@ -169,12 +169,12 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-alert-bar>`, contract `smart.alert-bar` version `1.8.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | A block skeleton occupies the component’s space while its code loads (the server writes `data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a region with a name supplied by the component. Tab reaches the action link, acknowledgment, displayed item’s timestamp tooltip, “More N,” and the close or minimize button. In the expanded list it then reaches each row’s action, acknowledgment, and close button. Row timestamps are plain text without a tab stop. `Enter` or `Space` activates buttons and `Enter` follows an action link. Escape anywhere in the bar or list closes the list and returns focus to “More N.” |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert-bar` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert-bar` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/alert-bar` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-alert-bar` |
 
 ## See also
 

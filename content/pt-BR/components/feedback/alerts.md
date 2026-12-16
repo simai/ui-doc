@@ -6,7 +6,7 @@ profile: reference
 
 # Avisos
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.3.5 variant=outline scheme=on-surface size=1/2}
 
 O aviso aparece no fluxo da página para dar uma dica, alertar sobre um problema, informar um erro ou confirmar um resultado relativo à página ou à seção. Para informar o estado do produto inteiro, use [Barra de alerta](/pt-br/smart/feedback/alert-bar/). Para uma resposta breve a uma ação, use [tostada](/pt-br/components/feedback/toast/). Para solicitar uma decisão, use [diálogo de confirmação](/pt-br/smart/actions/confirm/).
 

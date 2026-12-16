@@ -5,7 +5,7 @@ description: "버튼 옆에 필터, 설정, 목록 등의 작은 패널을 열�
 
 # 팝오버
 
-:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-popover]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 팝오버는 필터, 필드 설정, 추가할 항목 목록 등을 버튼 옆에 표시합니다. `Escape`를 누르거나 바깥을 클릭하면 닫히고 버튼으로 포커스가 돌아갑니다. 객체 작업 메뉴에는 [컨텍스트 메뉴](/ko/smart/navigation/context-menu/)를, 폼 값 선택에는 [드롭다운 목록](/ko/smart/navigation/dropdown/)를, 사용자의 집중을 요구하는 작업에는 [모달 창](/ko/smart/overlays/modal/)를 사용하세요.
 
@@ -145,11 +145,11 @@ popover.addEventListener('sf-popover-closed', () => {
 | | |
 |:---|:---|
 | 태그 | `<sf-popover>`, 계약 `smart.popover` 버전 `1.12.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/popover` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-popover` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/popover` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-popover` |
 
 ## 함께 보기
 

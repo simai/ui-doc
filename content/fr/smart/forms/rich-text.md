@@ -5,7 +5,7 @@ description: "Permet de composer du texte avec des titres, des listes, des liens
 
 # Texte enrichi
 
-:badge[sf-input-rich]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-rich]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 Ce champ de formulaire permet de mettre en forme du texte : paragraphes, titres de niveaux 2 à 4, gras, italique, liens, listes et citations. Sa barre d’outils permet aussi d’annuler ou de rétablir une modification. La valeur du champ est du HTML limité aux balises autorisées. Pour du texte sans mise en forme, utilisez un [champ multiligne](/fr/smart/forms/textarea/).
 
@@ -223,12 +223,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-input-rich>`, contrat `smart.input-rich`, version `1.11.1` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un champ de texte. Fournissez un libellé ou `aria-label`. `Tab` passe de la barre d’outils au texte, puis quitte le composant. `←`, `→`, `Home` et `End` parcourent les boutons. `Ctrl/Cmd+B` et `Ctrl/Cmd+I` activent ou désactivent le gras et l’italique. `Ctrl/Cmd+K` ouvre le champ de lien. `Ctrl/Cmd+Z` annule ; `Ctrl/Cmd+Shift+Z` et `Ctrl/Cmd+Y` rétablissent. Dans le champ de lien, `Enter` applique l’adresse et `Esc` ferme la fenêtre. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-rich` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-rich` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-rich` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-rich` |
 
 ## Voir aussi
 

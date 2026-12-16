@@ -5,7 +5,7 @@ description: "Colección del servidor en forma de tabla con búsqueda, filtros, 
 
 # Tabla
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{value=1.42.0 variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{value=1.41.0 variant=outline scheme=on-surface size=1/2}
 
 Usa esta vista de datos para comparar muchos registros en una tabla de administración. Sobre la tabla aparecen la búsqueda y los filtros. Cada fila ofrece selección y acciones, y debajo están los controles de paginación. Los usuarios pueden personalizar las columnas. La aplicación gestiona los datos, los permisos y las acciones. La tabla muestra los datos que recibe y comunica las solicitudes del usuario.
 
@@ -384,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## Referencia de la API
 
-La sección se ha recogido de un manifiesto de componentes de `view` de `view-b3726e054f88` sobre la edición de Framework `ui-22467e65a6a9` y se actualiza con la edición. Para corregir la descripción, rectifique el manifiesto.
+La sección se ha recogido de un manifiesto de componentes de `view` de `view-b3726e054f88` sobre la edición de Framework `ui-87018fb0417e` y se actualiza con la edición. Para corregir la descripción, rectifique el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 

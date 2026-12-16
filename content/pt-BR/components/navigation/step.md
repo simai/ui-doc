@@ -6,7 +6,7 @@ profile: reference
 
 # Etapas
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 O componente de etapas mostra o progresso em uma compra, publicação, configuração ou outro processo, distinguindo as etapas concluídas, a atual e as próximas. Use-o para três ou mais etapas em ordem fixa. Para seções sem ordem obrigatória, use [abas](/pt-br/components/navigation/tabs/). Para instruções numeradas como “1. Abra as configurações, 2. Clique em…”, use [procedimento](/pt-br/components/content/procedure/). Os números têm a aparência dos marcadores sem exigir a marcação de `sf-steps`.
 

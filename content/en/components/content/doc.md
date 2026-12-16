@@ -6,7 +6,7 @@ profile: reference
 
 # Document
 
-:badge[sf-doc]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-doc]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 This component styles documentation surfaces: an example area, its source code, a lead paragraph, and backgrounds that reveal transparency. Use it on documentation pages and in component galleries. Use standard surfaces and action components for document cards in application interfaces.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Statuspunkt
 
-:badge[sf-dot]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dot]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Der Statuspunkt zeigt durch seine Farbe, ob eine Person oder ein Dienst verfügbar ist, ob ein Vorgang läuft oder wie er ausgegangen ist. Er eignet sich für Listenzeilen und andere Stellen, an denen ein beschriftetes [Badge](/de/components/feedback/badges/) zu viel Platz beansprucht.
 

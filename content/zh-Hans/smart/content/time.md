@@ -5,7 +5,7 @@ description: "根据上下文显示时间：一小时内显示“28 分钟前”
 
 # 时间
 
-:badge[sf-time]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-time]{value=1.8.4 variant=outline scheme=on-surface size=1/2}
 
 根据上下文显示时间：一小时内用“28 分钟前”，当天用时分，昨天用“昨天 19:40”，今年用月日，更早则包含年份。悬停或按 `Tab` 聚焦时可查看精确日期和时间。适用于消息时间、记录标题中的“修改于……”、日志的“时间”列、文件版本和通知。组件使用 SIMAI Framework 统一的页面语言格式，同一时刻在各处的显示方式一致。
 
@@ -134,12 +134,12 @@ description: "根据上下文显示时间：一小时内显示“28 分钟前”
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-time>`，契约 `smart.time`，版本 `1.8.4` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 角色为 `time`。建议提供标签或 `aria-label`。按 `Tab` 可移至带提示的独立时间并显示完整时间（位于按钮或链接内时除外）。按 `Escape` 隐藏提示。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/time` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-time` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/time` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-time` |
 
 ## 另请参阅
 

@@ -5,7 +5,7 @@ description: "Mostra una persona con la fonte, un gruppo di partecipanti, un ava
 
 # Gruppo di avatar
 
-:badge[sf-avatar-group]{variant=outline scheme=on-surface size=1/2} :badge[1.5.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar-group]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 Il componente offre composizioni predefinite: una persona con la fonte, un gruppo con il conteggio dei membri rimanenti, un avatar con due righe di testo o un profilo. Per un singolo avatar con nome accessibile, descrizione o scheda usa [Avatar](/it/smart/content/avatar/), che supporta l’intera scala delle dimensioni.
 
@@ -96,12 +96,12 @@ Il componente non emette eventi propri. Per gli eventi comuni vedi [Modello del 
 | | |
 |:---|:---|
 | Tag | `<sf-avatar-group>`, contratto `smart.avatar-group`, versione `1.5.3` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il modello di gruppo assegna il ruolo di gruppo e un nome che include il totale dei partecipanti. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar-group` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar-group` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar-group` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar-group` |
 
 ## Vedi anche
 

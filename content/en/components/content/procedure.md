@@ -6,7 +6,7 @@ profile: reference
 
 # Procedure
 
-:badge[sf-procedure]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-procedure]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 A procedure shows a sequence of actions from top to bottom, such as installation, configuration, or migration. Each step can contain paragraphs, lists, code, or other content. A circular number marker aligns with the first line of each step, with a line connecting it to the next marker. A CSS counter supplies the numbers and a pseudo-element draws the line. No JavaScript is required.
 

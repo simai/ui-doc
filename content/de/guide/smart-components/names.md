@@ -233,7 +233,7 @@ Jedes Ereignis der Liste wird mit dem alten Namen und dem gleichen `detail` abge
 
 ### Frühere Namen nach Komponente
 
-Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Paketdateien zusammengesetzt und wird gemeinsam mit ihnen aktualisiert. Der alte Name bleibt bis zum Datum im letzten Spalte und wird in `SF.deprecations` markiert; in der neuen Struktur verwenden Sie den Namen aus dem ersten Spalte.
+Der Abschnitt wird aus den Manifest-Dateien der Version `ui-87018fb0417e` und Paketdateien zusammengesetzt und wird gemeinsam mit ihnen aktualisiert. Der alte Name bleibt bis zum Datum im letzten Spalte und wird in `SF.deprecations` markiert; in der neuen Struktur verwenden Sie den Namen aus dem ersten Spalte.
 
 #### `<sf-accordion>`
 
@@ -251,13 +251,13 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `appearance` | `variant` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="neutral"` | `status="clear"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-alert--error` | `sf-alert--danger` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-alert--neutral` | `sf-alert--clear` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `appearance` | `variant` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="neutral"` | `status="clear"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `sf-alert--error` | `sf-alert--danger` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `sf-alert--neutral` | `sf-alert--clear` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `heading` | `title` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Methode `dismiss()` | `close()` | funktioniert als Pseudonym | — |
 
@@ -273,8 +273,8 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `hue` | `tone` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `tone="pink"` | `tone="rose"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `hue="pink"` | `hue="rose"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
@@ -296,13 +296,13 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `appearance` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status` | `scheme` — nur die Werte `info`, `success`, `warning`, `error` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `icon-start` | `icon-left` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `icon-end` | `icon-right` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-badge--error` | `sf-badge--danger` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `appearance` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status` | `scheme` — nur die Werte `info`, `success`, `warning`, `error` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `icon-start` | `icon-left` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `icon-end` | `icon-right` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `sf-badge--error` | `sf-badge--danger` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `icon-only` | `compact` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `sf-badge--icon-only` | `sf-badge--compact` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `appearance="tonal" (or no appearance: tonal is the default)` | `appearance="main" (with a colour other than error)` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
@@ -317,17 +317,15 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `appearance` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `icon-start` | `icon-left` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `icon-end` | `icon-right` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `spacing` | `tightness` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-button--link` | `sf-button--ghost` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `appearance="link"` | `appearance="ghost"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `appearance` | `type` | funktioniert, wird in `SF.deprecations` vermerkt | 2026-12-31 |
+| `icon-start` | `icon-left` | funktioniert, wird in `SF.deprecations` vermerkt | 2026-12-31 |
+| `icon-end` | `icon-right` | funktioniert, wird in `SF.deprecations` vermerkt | 2026-12-31 |
+| `spacing` | `tightness` | funktioniert, wird in `SF.deprecations` vermerkt | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | funktioniert, wird in `SF.deprecations` vermerkt | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | funktioniert, wird in `SF.deprecations` vermerkt | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | funktioniert, wird in `SF.deprecations` vermerkt | 2026-12-31 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` vermerkt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` vermerkt | 2026-12-31 |
 | `status="danger"` | `status="error"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `status="danger"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
@@ -356,14 +354,14 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `appearance` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `kind` | `variant` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `spacing` | `tightness` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `appearance` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `kind` | `variant` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `spacing` | `tightness` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `status="danger"` | `status="error"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
@@ -397,8 +395,8 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | Ereignis `sf-chat-threads-open` | `sf-thread-list-select` | funktioniert als Pseudonym | — |
 | Ereignis `sf-chat-threads-restore` | `sf-thread-list-unarchive` | funktioniert als Pseudonym | — |
 | Ereignis `sf-chat-threads-apply` | `sf-thread-list-action` | funktioniert als Pseudonym | — |
@@ -451,8 +449,8 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `status` | `destructive` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | Neu: `state="waiting"` und das Attribut `waiting-text` | Vorhandene Zustände: `open`, `pending`, `accepted`, `declined`, `expired` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 
@@ -460,8 +458,8 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | Neu: `state="waiting"` und das Attribut `waiting-text` | Vorhandene Zustände: `open`, `pending`, `accepted`, `declined`, `expired` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | Ereignis `sf-confirm-change-answer` | `sf-change-confirm-accept` | funktioniert als Pseudonym | — |
 | Ereignis `sf-confirm-change-answer` | `sf-change-confirm-decline` | funktioniert als Pseudonym | — |
@@ -479,11 +477,11 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `size="1/2"` | `size="small"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `size="1"` | `size="medium"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `size="2"` | `size="large"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `placement="inline-start"` | `placement="left"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `placement="inline-end"` | `placement="right"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `size="1/2"` | `size="small"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `size="1"` | `size="medium"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `size="2"` | `size="large"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `placement="inline-start"` | `placement="left"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `placement="inline-end"` | `placement="right"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | Ereignis `sf-drawer-open` | `drawer:before-open` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-drawer-opened` | `drawer:after-open` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-drawer-close` | `drawer:before-close` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
@@ -495,9 +493,9 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `appearance` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `size="2"` | `size="3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `appearance` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `size="2"` | `size="3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `appearance="bordered"` | `appearance="outlined"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `appearance=band fill="--sf-surface-container-low (8)"` | `appearance=band fill="--sf-surface-container (12)"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | Ereignis `change` | `sf-dropdown:change` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
@@ -549,9 +547,9 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `kind` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `file-size` | `size` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `kind="auto"` | `kind="default"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `kind` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `file-size` | `size` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `kind="auto"` | `kind="default"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `target=""" (default, same tab)"` | `target="_blank (default)"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | Ereignis `sf-file-preview-download` | `sf-file-preview:download` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-file-preview-detach` | `sf-file-preview:remove` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
@@ -561,8 +559,8 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `size="1/2"` | `size="1/3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `size="2"` | `size="3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `size="1/2"` | `size="1/3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `size="2"` | `size="3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | Ereignis `sf-file-upload-finished` | `sf-file-upload:complete` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-file-upload-attached` | `sf-file-upload:file-add` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-file-upload-completed` | `sf-file-upload:file-complete` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
@@ -584,7 +582,7 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `lightbox-class` | `root-class` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `lightbox-class` | `root-class` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `dots-type="primary-container"` | `dots-type="primary-dark"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `dots-type="primary"` | `dots-type="primary-light"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `dots-type="surface-container"` | `dots-type="light"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
@@ -677,9 +675,9 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `appearance` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `size="2"` | `size="3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `appearance` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `size="2"` | `size="3"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | Ereignis `sf-field-reset` | `sf-field:reset` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `invalid` | `error` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `icon-start` | `left-icon` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
@@ -788,7 +786,7 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `kind` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `kind` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | Ereignis `sf-list-item-open` | `sf-list-item-activate` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 
 #### `<sf-list-timeline>`
@@ -836,13 +834,6 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `sf-modal--position-center` | `sf-modal--positon-center` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-modal--position-left` | `sf-modal--positon-left` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-modal--position-right` | `sf-modal--positon-right` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-modal--position-top` | `sf-modal--positon-top` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-modal-closed` | `modal:after-close` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-modal-minimized` | `modal:after-hide` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-modal-opened` | `modal:after-open` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
@@ -908,7 +899,7 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `surface-role` | `role` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `surface-role` | `role` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 
 #### `<sf-profile-picker>`
 
@@ -924,10 +915,10 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `status` | `tone` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `status` | `tone` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `text-position="top"` | `text-position="bottom"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `text-position="inline-end"` | `text-position="right"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 
@@ -935,8 +926,8 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `status="(no status)"` | `status="primary"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 
 #### `<sf-progress-run>`
@@ -949,10 +940,10 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `status` | `tone` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `status` | `tone` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 
 #### `<sf-radio>`
 
@@ -986,7 +977,7 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `kind` | `variant` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `kind` | `variant` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 
 #### `<sf-slider>`
 
@@ -1020,11 +1011,11 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `kind` | `variant` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `size` | `width` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `size` | `height` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `size` | `stroke-width` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `size` | `dot-radius` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `kind` | `variant` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `size` | `width` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `size` | `height` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `size` | `stroke-width` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `size` | `dot-radius` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `kind="arc"` | `kind="breathing"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `kind="arc"` | `kind="comet"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `kind="arc"` | `kind="dots"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
@@ -1060,11 +1051,11 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `kind` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `kind="default"` | `kind="quantity"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `kind` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `kind="default"` | `kind="quantity"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `height` | `spacing` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
 | `sf-tag--appearance-outline` | `sf-tag--appearance-surface` | funktioniert, wird in `SF.deprecations` erwähnt | 2027-01-01 |
@@ -1075,34 +1066,34 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 
 #### `<sf-toast>`
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `status` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="neutral"` | `status="default"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `status="info"` | `status="primary"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-toast--neutral` | `sf-toast--default` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `sf-toast--info` | `sf-toast--primary` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `status` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="danger"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="error"` | `status="critical"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="neutral"` | `status="default"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `status="info"` | `status="primary"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `sf-toast--neutral` | `sf-toast--default` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `sf-toast--info` | `sf-toast--primary` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | `heading` | `title` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 
 #### `<sf-tooltip>`
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `appearance` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `appearance` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 
 #### `<sf-tree>`
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `selection="one"` | `selection="single"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
-| `selection="many"` | `selection="multiple"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `selection="one"` | `selection="single"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
+| `selection="many"` | `selection="multiple"` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | Ereignis `sf-tree-select` | `sf-tree-selection-change` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-tree-move` | `sf-tree-records-drop` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | Ereignis `sf-tree-attach` | `sf-tree-files-drop` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
@@ -1113,7 +1104,7 @@ Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Pa
 
 | Name | Früherer Name | Status | Wird nach dem Eingang entfernt |
 | :--- | :--- | :--- | :--- |
-| `kind` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
+| `kind` | `type` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-31 |
 | Ereignis `sf-tree-item-open` | `sf-tree-item-click` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 | `label` | `text` | funktioniert, wird in `SF.deprecations` erwähnt | 2026-12-01 |
 

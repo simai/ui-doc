@@ -6,7 +6,7 @@ profile: reference
 
 # Ladeindikator
 
-:badge[sf-loader]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-loader]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Der Ladeindikator zeigt einen laufenden Vorgang an, dessen Fortschritt in Prozent unbekannt ist. Ist der Anteil bekannt, verwenden Sie einen [Fortschrittsbalken](/de/components/feedback/progress-bar/). Für ein Formular oder eine Karte mit vorhersehbarem Aufbau eignet sich ein [Ladeplatzhalter](/de/components/feedback/skeleton/).
 

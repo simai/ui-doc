@@ -16,6 +16,7 @@ Esta seção reúne a API de composição, os tipos de valor das rotas, os tipos
 ## Páginas desta seção
 
 - [API de montagem e renderização](/pt-br/guide/layouts/reference/api/)
+- [Conversão de texto, edições e histórico](/pt-br/guide/layouts/reference/conversion-and-history/)
 - [Tipos de valor das rotas](/pt-br/guide/layouts/reference/value-types/)
 - [Tipos personalizados](/pt-br/guide/layouts/reference/custom-type/)
 - [Manifesto de tipo](/pt-br/guide/layouts/reference/type-manifest/)

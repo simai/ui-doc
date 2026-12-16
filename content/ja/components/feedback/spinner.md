@@ -6,7 +6,7 @@ profile: reference
 
 # スピナー
 
-:badge[sf-loader]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-loader]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 スピナーは、完了割合が不明な場合に操作が進行中であることを示します。完了割合がわかっている場合は、[進行インジケータ](/ja/components/feedback/progress-bar/)を使用してください。形式またはカードのような予測可能な幾何学を持つ要素には、[スケレトン](/ja/components/feedback/skeleton/)が適しています。
 

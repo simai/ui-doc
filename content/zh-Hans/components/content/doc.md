@@ -6,7 +6,7 @@ profile: reference
 
 # 文档
 
-:badge[sf-doc]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-doc]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 组件用于技术文档中的示例区域、示例下方的源代码、开头的导语以及用于展示透明度的背景。适合文档页面和组件展示页。业务界面中的文档卡片应使用常规表面样式和操作组件。
 

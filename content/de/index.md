@@ -25,9 +25,9 @@ Verwaltung, Chat und Editor lassen sich direkt bedienen. Klicken Sie auf die Bed
 3. Öffnen Sie die Seite. Der Loader erkennt die verwendeten Komponenten und lädt sie automatisch.
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.min.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.min.js"></script>
 
 <sf-button text="Speichern"></sf-button>
 ```
@@ -71,4 +71,4 @@ Das bisherige Paket `pro` bleibt für Projekte mit festgeschriebener Version bis
 
 ---
 
-**SIMAI Framework** · Version `ui-22467e65a6a9` · [GitHub](https://github.com/simai/ui-source) · [Problem melden](https://github.com/simai/ui-source/issues) · [Versionen](/de/guide/connection/versions/) · [Apache-2.0](https://github.com/simai/ui-source/blob/main/LICENSE)
+**SIMAI Framework** · Version `ui-87018fb0417e` · [GitHub](https://github.com/simai/ui-source) · [Problem melden](https://github.com/simai/ui-source/issues) · [Versionen](/de/guide/connection/versions/) · [Apache-2.0](https://github.com/simai/ui-source/blob/main/LICENSE)

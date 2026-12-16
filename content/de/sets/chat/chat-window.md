@@ -5,7 +5,7 @@ description: "Vollständiges Chatfenster an der Schnittstelle des Hosts mit Gesp
 
 # Chatfenster
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{value=1.15.0 variant=outline scheme=on-surface size=1/2}
 
 Das Chatfenster vereint Gesprächsliste, geöffnetes Gespräch, Eingabefeld, Auswahl des Gesprächspartners und „Meine Dateien“. Der Loader lädt die nötigen Komponenten automatisch: [Gesprächsliste](/de/sets/chat/chat-threads/), [Nachrichtenverlauf](/de/smart/content/list-feed/), [Chat-Eingabefeld](/de/sets/chat/chat-composer/), [Auswahl des Gesprächspartners](/de/sets/chat/chat-interlocutor/) und [Chatnachricht](/de/sets/chat/chat-message/). Verwenden Sie das Fenster für einen vollständigen Chat.
 
@@ -128,7 +128,7 @@ Mit `x-members-manage` kann der Benutzer die Gruppe verwalten. Der Kopfbereich z
 
 ## API-Referenz
 
-Dieser Abschnitt stammt aus dem Komponentenmanifest des Pakets `chat` der Ausgabe `chat-1b76c55e12c8` auf Basis der Framework-Ausgabe `ui-22467e65a6a9`. Er wird mit der Ausgabe aktualisiert. Ändern Sie Beschreibungen im Manifest.
+Dieser Abschnitt stammt aus dem Komponentenmanifest des Pakets `chat` der Ausgabe `chat-1b76c55e12c8` auf Basis der Framework-Ausgabe `ui-87018fb0417e`. Er wird mit der Ausgabe aktualisiert. Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine gleichnamige Eigenschaft in camelCase, etwa `searchPlaceholder` für `search-placeholder`. Die Eigenschaft zu `template` heißt `templateName`.
 

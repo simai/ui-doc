@@ -5,7 +5,7 @@ description: "Presenta una sequenza di slide con frecce, indicatori di posizione
 
 # Carosello di contenuti
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 Il carosello presenta una slide alla volta. Per scorrere la sequenza puoi usare le frecce, gli indicatori, le miniature o un gesto. È adatto ai contenuti da consultare in successione. Per confrontare più elementi, disponili uno accanto all’altro sulla pagina.
 
@@ -188,12 +188,12 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | | |
 |:---|:---|
 | Tag | `<sf-slider>`, contratto `smart.slider`, versione `1.5.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva un blocco con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Regione identificabile con un’etichetta o con `aria-label`. I controlli si raggiungono con Tab. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/slider` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-slider` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/slider` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-slider` |
 
 ## Vedi anche
 

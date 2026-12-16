@@ -6,7 +6,7 @@ profile: reference
 
 # Descarga de archivos
 
-:badge[sf-download-file]{variant=outline scheme=on-surface size=1/2} :badge[1.7.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-download-file]{value=1.7.4 variant=outline scheme=on-surface size=1/2}
 
 Este componente reúne el icono de descarga, el nombre del archivo y su tamaño en un enlace independiente. Úsalo para adjuntos, informes y documentos que el lector puede descargar.
 

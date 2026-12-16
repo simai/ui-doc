@@ -5,7 +5,7 @@ description: "Erfasst eine Zahl oder ändert sie mit „−“ und „+“ in vo
 
 # Menge
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{value=1.13.2 variant=outline scheme=on-surface size=1/2}
 
 Das Mengenfeld ist für kleine Zahlen gedacht, die sich in Schritten ändern, etwa Artikel im Warenkorb, Gäste oder Einträge pro Seite. Sie können die Zahl eingeben oder „−“ und „+“ verwenden. Die gesetzten Grenzen bleiben dabei wirksam.
 
@@ -13,7 +13,7 @@ Die Variante mit CSS-Klassen für statisches Markup ohne JavaScript beschreibt [
 
 ## Beispiel
 
-Ändern Sie eine Menge im Warenkorb. Einzel- und Gesamtsumme werden neu berechnet. Der Lagerbestand ist die Obergrenze; dort ist „+“ deaktiviert. Das Protokoll unter dem Beispiel zeigt die Ereignisse.
+Ändern Sie eine Menge im Warenkorb. Zeilen- und Gesamtsumme werden neu berechnet. Der Lagerbestand ist die Obergrenze; dort ist „+“ deaktiviert. An der Untergrenze wird „−“ zu einem Papierkorb (`removable`): Klicken Sie darauf, verschwindet die Zeile aus dem Warenkorb, und eine Meldung bietet „Rückgängig“ an. Das Protokoll unter dem Beispiel zeigt die Ereignisse.
 
 :::example {id="smart-components/quantity/overview" label="Warenkorb" preview=sandbox log_console=true log_open=false}
 :::
@@ -235,13 +235,13 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 
 | | |
 |:---|:---|
-| Tag | `<sf-input-quantity>`, Vertrag `smart.input-quantity` Version `1.13.1` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-input-quantity>`, Vertrag `smart.input-quantity` Version `1.13.2` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Liest sich als Zahlenfeld; eine Beschriftung oder `aria-label` erforderlich; mit der Tastatur: `Tab`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, `End`, `Enter`, `Esc`. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-quantity` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## Siehe auch
 

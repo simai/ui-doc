@@ -5,7 +5,7 @@ description: "Chiede di confermare una modifica mostrando il valore precedente e
 
 # Conferma di una modifica
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 La scheda mostra ogni valore prima e dopo la modifica proposta e chiede all’utente di scegliere. «Conferma» è il pulsante principale, mentre «Rifiuta» ha un’enfasi minore. Sotto i pulsanti compare la scadenza. Dopo la risposta rimane visibile soltanto l’esito. Usa la scheda per una proposta dell’assistente, una correzione di un collega o un’importazione da approvare prima del salvataggio. Il clic genera un evento. Spetta all’applicazione eseguire la modifica.
 
@@ -133,9 +133,9 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-confirm-change>`, contratto `smart.confirm-change` versione `1.11.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle prossime versioni e richiede un’applicazione collegata tramite una porta. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo lo annuncia come regione della pagina. Il componente assegna da sé il nome accessibile. Tasti supportati: `Tab`, `Enter`, `Spazio`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm-change` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm-change` |

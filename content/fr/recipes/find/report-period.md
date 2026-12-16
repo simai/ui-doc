@@ -63,6 +63,7 @@ Les rapports d’administration utilisent la densité compacte. Le site de rése
 | Élément | Composante | Réglages |
 |:---|:---|:---|
 | Période | [Sélecteur de date](/fr/smart/forms/datepicker/) | `range`, `start-value` et `end-value`. Utilisez le masque d’entrée de la localité et affichez le week-end en rouge. |
+| Jours fériés et reports | [Choix de date](/fr/smart/forms/datepicker/) | `holidays` : jours particuliers du site `{date, kind, name?}` ; `holiday` et `day-off` prennent la couleur d’un jour de repos, `working-day` celle d’un jour ouvré, chacun avec un point sous le chiffre et son nom sous la grille ; le Framework ne fournit pas de calendriers nationaux |
 | Préréglage | [Sélecteur de date](/fr/smart/forms/datepicker/) | La propriété `presets` contient des entrées `{id, label, relative}` avec des libellés courts, par exemple « 7 jours » et « 30 jours » ; `preset="last-7-days"` |
 | Intervalle de déclaration | [Sélecteur segmenté](/fr/smart/actions/segmented/) | Tous les jours, tous les semaines et tous les mois. |
 | Limite atteinte | [Sélecteur de date](/fr/smart/forms/datepicker/) | Réglez `max-date` à aujourd’hui. Utilisez `invalid` et `error-message` pour une plage trop longue. |

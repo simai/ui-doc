@@ -6,7 +6,7 @@ profile: reference
 
 # Groupe de boutons
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 Un groupe de boutons réunit dans un contrôle compact plusieurs actions portant sur le même objet. Les bordures voisines se confondent et les angles extérieurs gardent l’arrondi des boutons. Pour sélectionner une valeur parmi plusieurs, utilisez [Composant Smart de commande segmentée](/fr/smart/actions/segmented/) : il peut présenter des boutons ou une piste en creux avec un indicateur de sélection.
 

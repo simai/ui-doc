@@ -5,7 +5,7 @@ description: "SMS、認証アプリ、メールで受け取ったワンタイム
 
 # 確認コード
 
-:badge[sf-input-code]{variant=outline scheme=on-surface size=1/2} :badge[1.9.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-code]{value=1.9.5 variant=outline scheme=on-surface size=1/2}
 
 SMS、認証アプリ、メールなどで受け取ったワンタイムコードを入力または貼り付けるためのフィールドです。1 文字ずつ別々のセルに見えますが、フォームには一つの値として送信します。利用者が自分で決める PIN やパスワードには、`input-type="password"` を指定した[テキスト入力](/ja/smart/forms/inputs/)を使います。
 
@@ -206,12 +206,12 @@ code.addEventListener('sf-input-code-completed', async (event) => {
 | | |
 |:---|:---|
 | タグ | `<sf-input-code>`、契約 `smart.input-code`、バージョン `1.9.5` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。Studio で動作します。製品での検証はこれからで、今後変更される場合があります。 |
 | コードの読み込み前 | コードの読み込み中は、サーバーが `data-sf-skeleton="block"` を出力してブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | グループとして読み上げられます。ラベルまたは `aria-label` を付けます。`Tab`、`Backspace`、`Delete`、左右矢印キー、`Home`、`End` で操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-code` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-code` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-code` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-code` |
 
 ## 関連項目
 

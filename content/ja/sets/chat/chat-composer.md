@@ -5,7 +5,7 @@ description: "Enter で質問を送信するチャット入力欄です。文字
 
 # メッセージ入力欄
 
-:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-composer]{value=1.3.1 variant=outline scheme=on-surface size=1/2}
 
 チャットの入力欄では質問を書いたりファイルを添付したりできます。入力欄は最大8行まで広がります。Enterキーで送信し、Shift+Enterキーで改行します。コンポーネントはファイルを検証し、選択内容を通知します。アップロードと受け付けの判断はアプリケーションが行います。チャットを個別の部品から組み立てるときに使います。チャットウィンドウにはこの入力欄が含まれています。
 
@@ -95,7 +95,7 @@ composer.files = [{id: 'att_1', name: '契約.pdf', bytes: 48213}];
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-1b76c55e12c8` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-1b76c55e12c8` フレームワークの発行について `ui-87018fb0417e` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

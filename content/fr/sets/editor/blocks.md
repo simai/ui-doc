@@ -18,7 +18,7 @@ Les blocs personnalisés utilisent les formats de SIMAI Framework existants :
 
 L’ensemble est disponible dans le dépôt SIMAI Framework, dans le dossier [`kits/block/`](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block) : un modèle de départ, un générateur et une vérification que le développeur lance sur son bloc. Le lien pointe vers la source du document `ui-1ed6b6c9a040`, où cette documentation est rassemblée. Ces outils se trouvent en dehors des sources du SIMAI Framework (`src/`) et ne sont pas inclus dans la livraison, ni ne modifient les versions des modules.
 
-Voici quelques exemples de blocs créés uniquement à partir des outils de configuration : `sample.quote` (citation de l’auteur) et `sample.cards` (bloc de données : position dans le catalogue, options, paramètres de disposition, emplacement nommé et association avec l’hôte). Ils se trouvent dans `src/core/kits/block/` et font partie de la livraison complète : `distr/core/kits/block/sample-quote/` et `distr/core/kits/block/sample-cards/` dans le paquet `@simai-studio/ui`. L’hôte peut les télécharger depuis un CDN, par exemple `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
+Voici quelques exemples de blocs créés uniquement à partir des outils de configuration : `sample.quote` (citation de l’auteur) et `sample.cards` (bloc de données : position dans le catalogue, options, paramètres de disposition, emplacement nommé et association avec l’hôte). Ils se trouvent dans `src/core/kits/block/` et font partie de la livraison complète : `distr/core/kits/block/sample-quote/` et `distr/core/kits/block/sample-cards/` dans le paquet `@simai-studio/ui`. L’hôte peut les télécharger depuis un CDN, par exemple `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/kits/block/sample-quote/type.json`.
 
 ## Démarrage rapide
 
@@ -87,6 +87,21 @@ Fournir un champ pour chaque paramètre et chaque clé de données scalaires que
 | entier | `integer` 1 | Néant. Nécessite `min` et `max`. | Champ numéro |
 | texte | `string` 2 | Néant. Nécessite `max_length` (jusqu’en 2000). | champ de texte |
 | Commutateur | `boolean` 1 | non | Changer. Omettre `false` lors de l’écriture de la valeur. |
+
+Deux clés de champ facultatives :
+
+- `property.format: "media"` : le champ contient une adresse que l’hôte peut
+  remplir depuis son stockage ; un téléversement donne une référence
+  `media:<id>`. Une adresse ordinaire dans ce champ est également valide. C’est
+  ainsi que sont déclarés `src` de `content.figure` et `content.media` et
+  `href` de `content.file`.
+- `each: "column"` : une valeur par colonne du tableau ; un tableau avec une
+  entrée pour chaque colonne du champ tabulaire du bloc, chaque entrée ayant le
+  type du champ. Seuls le choix et l’entier le permettent (sinon
+  `editor_each_kind`), et le champ tabulaire doit être à côté, et non être le
+  champ lui-même (`editor_each_no_table`). Un tel champ se modifie avec le
+  tableau : il n’a pas de champ de formulaire de secours. Une seule valeur au
+  lieu d’un tableau est acceptée et lue comme cette valeur pour chaque colonne.
 
 Définir `owner` au propriétaire du bloc (`<Produit>/<nom>`). Les champs intégrés appartiennent à `simai/framework`. Un propriétaire incorrect produit `editor_owner_foreign`. Stocker les étiquettes dans `words.json`. Pour chaque langue, fournir `label_key`, `help_key` et `<label_key>.<choice>` pour chaque choix. L’hôte les enregistre comme n’importe quel composant des chaînes localisées:
 

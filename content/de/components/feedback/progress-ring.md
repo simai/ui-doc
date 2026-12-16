@@ -6,7 +6,7 @@ profile: reference
 
 # Fortschrittsring
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 Ein Fortschrittsring zeigt Werte von 0 bis 100 in der Größe eines Bedienelements, etwa in einer Werkzeugleiste, in einer Listenzeile oder um einen Avatar. Eine CSS-Variable am Block bestimmt den Wert, ein Skript ist nicht erforderlich. Für dynamische Werte eignet sich der [Smart-Fortschrittsring](/de/smart/feedback/progress-ring/): Er erzeugt dasselbe HTML und verwaltet Wert, Rolle und Namen. Für längere Aufgaben im Seiteninhalt eignet sich ein [Fortschrittsbalken](/de/components/feedback/progress-bar/).
 

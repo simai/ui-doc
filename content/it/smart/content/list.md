@@ -5,7 +5,7 @@ description: "Presenta righe interattive con raggruppamento per giorno o chiave,
 
 # Elenco
 
-:badge[sf-list]{variant=outline scheme=on-surface size=1/2} :badge[1.26.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list]{value=1.27.0 variant=outline scheme=on-surface size=1/2}
 
 Usa un elenco per gli elementi su cui si può agire: conversazioni, messaggi, modelli, file, partecipanti o versioni. Ogni riga contiene un titolo e può avere un testo secondario. L’elenco indica la riga aperta, riunisce le azioni in un menu e permette di cambiare nome sul posto. L’applicazione carica e ordina le righe e risponde alle richieste ricevute tramite eventi.
 
@@ -102,7 +102,50 @@ Senza righe compare lo [stato vuoto](/it/smart/feedback/empty-state/). Il titolo
 :::example {id="smart-components/list/state-empty" label="Nessun messaggio"}
 :::
 
+### Errore di caricamento
+
+`loadFailed()` • `sf-list-retry` • [riferimento](#metodi)
+
+Se la prima pagina non arriva, l’elenco non mostra lo stato vuoto ma un
+errore: «Impossibile caricare l’elenco» con il pulsante «Riprova» (`kind: 'error'`),
+«Accesso negato» senza nuovo tentativo (`no-access`) oppure la frase dell’host
+(`refused`). «Riprova» mostra di nuovo il caricamento e invia `sf-list-retry`;
+il successivo `setItems` rimuove l’errore.
+
+:::example {id="smart-components/list/state-failed" label="Errore con nuovo tentativo e accesso negato"}
+:::
+
 ## Comportamento
+
+### Dati da una sorgente
+
+`data-sf-source` • `data-sf-fields`
+
+Con l’attributo `data-sf-source` l’elenco legge da solo una sorgente sul
+server: mostra il caricamento, le righe, lo stato vuoto o un errore con
+«Riprova» e ripete la lettura da solo. Quale campo del record diventa titolo,
+indirizzo e immagine lo decidono i ruoli della sorgente, e `data-sf-fields` li
+ridefinisce. `sf-pagination` con `data-sf-for` accanto sfoglia la stessa
+sorgente. Per i dettagli vedi
+[Dati di pagina](/it/guide/smart-components/data/#dati-di-pagina-data-sf-source).
+
+Il server può stampare la prima risposta direttamente nell’elenco con
+un’isola `data-sf-data`: in questo caso l’elenco mostra subito le righe e non
+invia la prima richiesta.
+
+```html
+<sf-list label="Messaggi" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "Fattura di dicembre", "from": "Contabilità"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
 
 ### Riga aperta
 
@@ -216,6 +259,7 @@ A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per es
 | `detach(args: object\|string)` | oggetto | Rimuove una riga e sposta il focus su quella adiacente. |
 | `rename(args: object\|string)` | oggetto | Avvia la modifica del nome come F2. |
 | `openMenu(args: object\|string)` | oggetto | Apre il menu della riga come ⋯ o Maiusc+F10. |
+| `loadFailed(args: object)` | oggetto | La prima lettura non è riuscita e non c’è nulla da mostrare: al posto dello stato vuoto compare un errore, come in sf-search (sf-empty-state). `error`: sorgente non disponibile, «Riprova» invia `retry`; `no-access`: accesso negato; `refused`: frase dell’host (`text`), nulla da premere. Il successivo `set-items` lo rimuove. La sorgente sf.data (`data-sf-source`) lo chiama da sola. |
 | `clearSelection()` | oggetto | Annulla la selezione multipla ed emette sf-list-select. Restituisce empty se non c’erano righe selezionate. |
 | `toggleChosen(args: object)` | oggetto | Alterna la selezione di una riga. Con range seleziona l’intervallo dall’ultima riga attivata. Rifiuta la richiesta se selection è diverso da many o se la riga è sconosciuta o disabilitata. |
 
@@ -228,6 +272,7 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | `sf-list-open` | `{ id: any, trigger: "pointer" \| "keyboard" }` | Alla richiesta di apertura tramite clic o Invio. L’applicazione apre la riga e aggiorna selected. |
 | `sf-list-apply` | `{ action: string, scope: "entry" \| "selection", ids: array }` | Alla scelta di un’azione della riga (scope entry) o della selezione multipla (scope selection). ids identifica i destinatari. |
 | `sf-list-rename` | `{ id: any, text: string }` | Appena la riga viene rinominata. Annulla l’evento per ripristinare il nome precedente. |
+| `sf-list-retry` | oggetto vuoto | «Riprova» nell’errore (`load-failed error`; vocabolario §5, `retry`): il componente mostra l’indicatore di caricamento e l’host ripete la stessa richiesta (la sorgente sf.data lo fa da sola). Annullare l’evento lascia l’errore. |
 | `sf-list-attach` | `{ files: array, skipped: array }` | Quando vengono rilasciati file sopra l’elenco con accept-files. files contiene i file e skipped le cartelle ignorate. L’applicazione gestisce il caricamento. |
 | `sf-list-select` | `{ chosen: array, count: number, total: number }` | Al cambio della selezione multipla: identificatori selezionati, conteggio della selezione e numero complessivo di righe. |
 
@@ -235,13 +280,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-list>`, contratto `smart.list`, versione `1.26.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-list>`, contratto `smart.list`, versione `1.27.0` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva un blocco con `data-sf-skeleton="block"`; il componente mostra i propri segnaposto durante il caricamento dei dati. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Elenco con nome accessibile. Usa Tab, frecce verticali, Home, Fine, Invio, F2, Maiusc+F10 o il tasto Menu. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list` |
 
 ## Vedi anche
 

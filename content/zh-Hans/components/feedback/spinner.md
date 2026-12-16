@@ -6,7 +6,7 @@ profile: reference
 
 # 加载指示器
 
-:badge[sf-loader]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-loader]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 旋加载器在完成百分比未知时显示操作正在进行。如果百分比已知，请使用[进度指示器](/zh-hans/components/feedback/progress-bar/)；对于具有可预测几何形状的表单或卡片，建议使用[骨架屏](/zh-hans/components/feedback/skeleton/)。
 

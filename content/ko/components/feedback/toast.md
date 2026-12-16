@@ -6,7 +6,7 @@ profile: reference
 
 # 토스트 알림
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.9.2 variant=outline scheme=on-surface size=1/2}
 
 토스트는 작업 결과를 인터페이스 위에 짧게 표시합니다. 사용자는 계속 작업할 수 있습니다. 페이지에 계속 남길 안내에는 [알림](/ko/components/feedback/alerts/)를, 응답이 필요한 확인에는 [모달 대화상자](/ko/components/overlays-media/modal/)를 사용하세요.
 

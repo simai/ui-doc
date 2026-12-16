@@ -5,7 +5,7 @@ description: "Apresente uma sequência de slides com setas, pontos de paginaçã
 
 # Controle deslizante de conteúdo
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 O componente mostra um slide de cada vez. O usuário pode avançar ou voltar com setas, pontos de paginação, miniaturas ou um gesto de arraste. Use-o para conteúdo que deve ser visto em sequência. Para comparar itens, coloque-os lado a lado.
 
@@ -188,12 +188,12 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 | | |
 |:---|:---|
 | Marca | `<sf-slider>`, contrato `smart.slider`, versão `1.5.0` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Enquanto o código carrega, um esqueleto de blocos ocupa o espaço do componente. O servidor define o `data-sf-skeleton="block"`. Veja o [Disposição antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciou como uma região de página. Forneça um rótulo ou `aria-label`. Teclado: `Tab`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/slider` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-slider` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/slider` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-slider` |
 
 ## Veja também
 

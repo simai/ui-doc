@@ -5,7 +5,7 @@ description: "Exibe o nome e o tamanho de um arquivo para download e informa qua
 
 # Download de arquivo
 
-:badge[sf-file-download]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-download]{value=1.6.4 variant=outline scheme=on-surface size=1/2}
 
 O componente exibe um ícone de download e o nome, o tipo e o tamanho do arquivo. Com uma URL, funciona como link para baixar o arquivo. Sem URL, funciona como botão que solicita ao aplicativo a preparação do arquivo.
 
@@ -210,13 +210,13 @@ Os nomes das variáveis públicas estão estáveis. Defina os seus valores no el
 
 | | |
 |:---|:---|
-| Tag | `<sf-file-download>`, contrato `smart.file-download` versão `1.6.3` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-file-download>`, contrato `smart.file-download` versão `1.6.4` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, sujeito a mudanças nas próximas versões. Seu comportamento foi documentado e testado no cenário próprio do componente. A integração em produtos ainda precisa ser verificada. |
 | Antes do código carregar | No placeholder. Veja [Layout antes do carregamento do código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Os leitores de tela anunciam o componente como um link. Forneça um rótulo ou `aria-label` sempre que possível. Teclas de navegação: `Tab`, `Enter` e `Space`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-download` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-download` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-download` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-download` |
 
 ## Veja também
 

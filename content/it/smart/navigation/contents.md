@@ -5,7 +5,7 @@ description: "Collega le sezioni di una pagina e indica quella corrente durante 
 
 # Sommario
 
-:badge[sf-contents]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-contents]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 Il sommario collega le sezioni di una singola pagina e segnala quella corrente mentre il lettore scorre. Le quattro disposizioni si adattano alla documentazione, alle pagine di aiuto, agli articoli lunghi e ai moduli di impostazioni. Per passare a una pagina adiacente usa [Navigazione tra pagine](/it/smart/navigation/pager/). Per le sezioni del sito usa il [Menu](/it/smart/navigation/menu/).
 
@@ -251,12 +251,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-contents>`, contratto `smart.contents` versione `1.9.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento compare un segnaposto a blocco. Il server imposta `data-sf-skeleton="block"`. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il componente imposta il nome accessibile dell’area di navigazione. `Tab` percorre in ordine i link delle sezioni. `Enter` su un link porta il focus alla sezione e la visualizza. Invio o Spazio sul pulsante aprono l’elenco. Esc lo chiude e riporta il focus sul pulsante. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/contents` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-contents` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/contents` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-contents` |
 
 ## Vedi anche
 

@@ -5,7 +5,7 @@ description: "在面板边缘拖动手柄或按方向键调整宽度，双击即
 
 # 宽度调节手柄
 
-:badge[sf-resizer]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-resizer]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 这个手柄位于面板边缘。用户可以使用鼠标、触控笔、手指拖动，也可以按方向键调整宽度，双击恢复。适用于菜单栏、侧栏，以及与详情并排的列表区。
 
@@ -214,13 +214,13 @@ HTML 属性对应同名的驼峰式 JavaScript 属性，例如 `icon-start` 对�
 
 | | |
 |:---|:---|
-| 标签 | `<sf-resizer>`，契约 `smart.resizer`，版本 `1.5.2` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-resizer>`，契约 `smart.resizer`，版本 `1.5.3` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已用于 Studio，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 作为分隔符朗读，建议提供标签或 `aria-label`。支持 `←`、`→`、`Home`、`End`、`PageUp`、`PageDown` 和 `Enter`。 |
-| 来源 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
-| CSS 类命名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
+| 来源 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/resizer` |
+| CSS 类命名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-resizer` |
 
 ## 另请参阅
 

@@ -5,7 +5,7 @@ description: "見出し、リスト、リンク、引用を含む文章を編集
 
 # リッチテキスト入力
 
-:badge[sf-input-rich]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-rich]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 段落、レベル 2～4 の見出し、太字、斜体、リンク、リスト、引用を扱えるフォーム入力です。ツールバーで書式を適用し、取り消しややり直しもできます。値は対応するタグだけで表した HTML です。書式が不要なら[複数行入力](/ja/smart/forms/textarea/)を使います。
 
@@ -223,12 +223,12 @@ field.addEventListener('change', () => save(field.value));
 | | |
 |:---|:---|
 | タグ | `<sf-input-rich>`、契約 `smart.input-rich`、バージョン `1.11.1` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると、読み込み中にブロック状のプレースホルダーが表示されます。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ラベルまたは aria-label を持つテキスト入力として読み上げます。Tab でツールバー、本文、次のフィールドへ移動します。左右矢印と Home・End でボタンを選べます。太字、斜体、リンク、取り消し、やり直しには上記のショートカットを使えます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-rich` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-rich` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-rich` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-rich` |
 
 ## 関連項目
 

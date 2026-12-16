@@ -6,7 +6,7 @@ profile: reference
 
 # Documento
 
-:badge[sf-doc]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-doc]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 Il componente definisce le aree di una documentazione tecnica: anteprima di un esempio, codice sorgente sottostante, paragrafo introduttivo e sfondi che mostrano la trasparenza. Usalo nelle pagine di documentazione o nei cataloghi di componenti. Per rappresentare un documento nell’interfaccia di un’applicazione, usa le normali superfici e i componenti per le azioni.
 

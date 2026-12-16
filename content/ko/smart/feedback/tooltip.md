@@ -5,7 +5,7 @@ description: "표시 여부를 직접 제어하는 컴포넌트를 위해 텍스
 
 # 도구 설명
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.5.6 variant=outline scheme=on-surface size=1/2}
 
 요소 옆에 슬라이더 손잡이 값, 수치에 대한 설명, 단축키 같은 짧은 텍스트를 표시합니다. 도구 설명 자체는 포인터 위치를 감시하지 않습니다. [범위 슬라이더](/ko/smart/forms/range-slider/) 같은 다른 컴포넌트가 표시 시점과 위치를 제어합니다.
 
@@ -21,7 +21,7 @@ description: "표시 여부를 직접 제어하는 컴포넌트를 위해 텍스
 표면에 표시할 텍스트를 지정합니다.
 
 ```html
-<sf-tooltip appearance="dark" arrow="bottom-center" text="변경 사항 저장"
+<sf-tooltip appearance="dark" text="변경 사항 저장"
   supporting-text="Ctrl + S"></sf-tooltip>
 ```
 
@@ -99,12 +99,12 @@ description: "표시 여부를 직접 제어하는 컴포넌트를 위해 텍스
 | | |
 |:---|:---|
 | 태그 | `<sf-tooltip>`, 계약 `smart.tooltip` 버전 `1.5.6` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 출시되어 제품에서 사용 중입니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 도구 설명으로 읽으며 이름은 컴포넌트가 지정합니다. `Esc`로 열린 설명을 닫아도 포커스는 기존 위치에 남습니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tooltip` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tooltip` |
 
 ## 함께 보기
 

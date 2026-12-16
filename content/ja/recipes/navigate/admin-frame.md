@@ -128,5 +128,5 @@ Larena のショップの管理者画面です。列の項目を選択すると�
 ## 関連項目
 
 - [メニュー](/ja/smart/navigation/menu/) - グループ、レベル、検索
-- [ページのタイトル](/ja/smart/composite/page-header/) 道、数、行動
+- [ページヘッダー](/ja/smart/composite/page-header/) — 経路、件数、操作
 - [ドロワー](/ja/smart/overlays/drawer/) スマートフォン用のパネル

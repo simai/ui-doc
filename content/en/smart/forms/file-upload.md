@@ -5,7 +5,7 @@ description: "Select or drop files and display their upload progress and errors 
 
 # File upload
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.6.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.6.5 variant=outline scheme=on-surface size=1/2}
 
 The file upload control accepts files from the system picker or by drag and drop. It lists the selected files with their progress and transfer state. The application uploads and validates the files.
 
@@ -301,12 +301,12 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 |  |  |
 | :--- | :--- |
 | Tag | `<sf-file-upload>`, contract `smart.file-upload` version `1.6.5` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | A block skeleton reserves the component’s space while its code loads. The server writes `data-sf-skeleton="block"`. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a button. Provide a label or `aria-label`. Keyboard support: `Tab`, `Enter`, and `Space`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-upload` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-upload` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-upload` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-upload` |
 
 ## See also
 

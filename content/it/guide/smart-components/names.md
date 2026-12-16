@@ -233,7 +233,7 @@ Ogni evento del feed viene emesso anche con il nome precedente e lo stesso `deta
 
 ### Nomi precedenti per componente
 
-Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei pacchetti e viene aggiornata insieme a essi. Il nome precedente funziona fino alla data indicata nell’ultima colonna ed è segnalato in `SF.deprecations`. Nel nuovo markup usa il nome della prima colonna.
+Questa sezione deriva dai manifest della distribuzione `ui-87018fb0417e` e dei pacchetti e viene aggiornata insieme a essi. Il nome precedente funziona fino alla data indicata nell’ultima colonna ed è segnalato in `SF.deprecations`. Nel nuovo markup usa il nome della prima colonna.
 
 #### `<sf-accordion>`
 
@@ -251,13 +251,13 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `appearance` | `variant` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="clear"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-alert--error` | `sf-alert--danger` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-alert--neutral` | `sf-alert--clear` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `variant` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="clear"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `sf-alert--error` | `sf-alert--danger` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `sf-alert--neutral` | `sf-alert--clear` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Metodo `dismiss()` | `close()` | Attivo come alias | — |
 
@@ -273,8 +273,8 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `hue` | `tone` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `tone="pink"` | `tone="rose"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `hue="pink"` | `hue="rose"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
@@ -296,13 +296,13 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status` | `scheme` — solo i valori `info`, `success`, `warning`, `error` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-badge--error` | `sf-badge--danger` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status` | `scheme` — solo i valori `info`, `success`, `warning`, `error` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `sf-badge--error` | `sf-badge--danger` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `icon-only` | `compact` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `sf-badge--icon-only` | `sf-badge--compact` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal" (oppure senza appearance: tonal è il valore predefinito)` | `appearance="main" (con un colore diverso da error)` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
@@ -317,17 +317,15 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-button--link` | `sf-button--ghost` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `appearance="link"` | `appearance="ghost"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `status="danger"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
@@ -356,14 +354,14 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `kind` | `variant` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `kind` | `variant` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
@@ -397,8 +395,8 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | Evento `sf-chat-threads-open` | `sf-thread-list-select` | Attivo come alias | — |
 | Evento `sf-chat-threads-restore` | `sf-thread-list-unarchive` | Attivo come alias | — |
 | Evento `sf-chat-threads-apply` | `sf-thread-list-action` | Attivo come alias | — |
@@ -451,8 +449,8 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `status` | `destructive` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | Si aggiungono `state="waiting"` e l’attributo `waiting-text` | Stati esistenti: `open`, `pending`, `accepted`, `declined`, `expired` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 
@@ -460,8 +458,8 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | Si aggiungono `state="waiting"` e l’attributo `waiting-text` | Stati esistenti: `open`, `pending`, `accepted`, `declined`, `expired` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | Evento `sf-confirm-change-answer` | `sf-change-confirm-accept` | Attivo come alias | — |
 | Evento `sf-confirm-change-answer` | `sf-change-confirm-decline` | Attivo come alias | — |
@@ -479,11 +477,11 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="small"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `size="1"` | `size="medium"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="large"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `placement="inline-start"` | `placement="left"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `placement="inline-end"` | `placement="right"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="small"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `size="1"` | `size="medium"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="large"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `placement="inline-start"` | `placement="left"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `placement="inline-end"` | `placement="right"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | Evento `sf-drawer-open` | `drawer:before-open` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-drawer-opened` | `drawer:after-open` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-drawer-close` | `drawer:before-close` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
@@ -495,9 +493,9 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `appearance="bordered"` | `appearance="outlined"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `appearance=band fill="--sf-surface-container-low (8)"` | `appearance=band fill="--sf-surface-container (12)"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | Evento `change` | `sf-dropdown:change` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
@@ -549,9 +547,9 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `kind` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `file-size` | `size` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `kind="auto"` | `kind="default"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `file-size` | `size` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `kind="auto"` | `kind="default"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `target=""" (default, same tab)"` | `target="_blank (default)"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | Evento `sf-file-preview-download` | `sf-file-preview:download` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-file-preview-detach` | `sf-file-preview:remove` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
@@ -561,8 +559,8 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="1/3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="1/3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | Evento `sf-file-upload-finished` | `sf-file-upload:complete` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-file-upload-attached` | `sf-file-upload:file-add` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-file-upload-completed` | `sf-file-upload:file-complete` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
@@ -584,7 +582,7 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `lightbox-class` | `root-class` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `lightbox-class` | `root-class` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `dots-type="primary-container"` | `dots-type="primary-dark"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `dots-type="primary"` | `dots-type="primary-light"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `dots-type="surface-container"` | `dots-type="light"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
@@ -677,9 +675,9 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | Evento `sf-field-reset` | `sf-field:reset` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `invalid` | `error` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `icon-start` | `left-icon` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
@@ -788,7 +786,7 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `kind` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | Evento `sf-list-item-open` | `sf-list-item-activate` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-list-timeline>`
@@ -836,13 +834,6 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `sf-modal--position-center` | `sf-modal--positon-center` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-left` | `sf-modal--positon-left` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-right` | `sf-modal--positon-right` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-top` | `sf-modal--positon-top` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-modal-closed` | `modal:after-close` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-modal-minimized` | `modal:after-hide` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-modal-opened` | `modal:after-open` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
@@ -908,7 +899,7 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `surface-role` | `role` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `surface-role` | `role` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-profile-picker>`
 
@@ -924,10 +915,10 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `status` | `tone` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `text-position="top"` | `text-position="bottom"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `text-position="inline-end"` | `text-position="right"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 
@@ -935,8 +926,8 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `status="(no status)"` | `status="primary"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-progress-run>`
@@ -949,10 +940,10 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `status` | `tone` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-radio>`
 
@@ -986,7 +977,7 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `kind` | `variant` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-slider>`
 
@@ -1020,11 +1011,11 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `kind` | `variant` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `size` | `width` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `size` | `height` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `size` | `stroke-width` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `size` | `dot-radius` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `size` | `width` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `size` | `height` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `size` | `stroke-width` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `size` | `dot-radius` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `kind="arc"` | `kind="breathing"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="comet"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="dots"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
@@ -1060,11 +1051,11 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `kind` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `kind="default"` | `kind="quantity"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `kind="default"` | `kind="quantity"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `height` | `spacing` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
 | `sf-tag--appearance-outline` | `sf-tag--appearance-surface` | Attivo, segnalato in `SF.deprecations` | 2027-01-01 |
@@ -1075,34 +1066,34 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-toast>`
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `status` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="default"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `status="info"` | `status="primary"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-toast--neutral` | `sf-toast--default` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `sf-toast--info` | `sf-toast--primary` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `status` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="default"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `status="info"` | `status="primary"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `sf-toast--neutral` | `sf-toast--default` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `sf-toast--info` | `sf-toast--primary` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-tooltip>`
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-tree>`
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `selection="one"` | `selection="single"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
-| `selection="many"` | `selection="multiple"` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `selection="one"` | `selection="single"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
+| `selection="many"` | `selection="multiple"` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | Evento `sf-tree-select` | `sf-tree-selection-change` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-tree-move` | `sf-tree-records-drop` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | Evento `sf-tree-attach` | `sf-tree-files-drop` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
@@ -1113,7 +1104,7 @@ Questa sezione deriva dai manifest della distribuzione `ui-22467e65a6a9` e dei p
 
 | Nome | Nome precedente | Stato | Scadenza |
 |:---|:---|:---|:---|
-| `kind` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Attivo, segnalato in `SF.deprecations` | 2026-12-31 |
 | Evento `sf-tree-item-open` | `sf-tree-item-click` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 | `label` | `text` | Attivo, segnalato in `SF.deprecations` | 2026-12-01 |
 

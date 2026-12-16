@@ -5,7 +5,7 @@ description: "Show email settings, list the blocks in email order, and request a
 
 # Email structure
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{value=1.1.2 variant=outline scheme=on-surface size=1/2}
 
 The structure panel lists email settings, one row per block in email order, and an action for adding a block. The panel reports what the user requests. The application updates the email and returns the rows. Place the panel in the left column of the email editor next to the block library.
 

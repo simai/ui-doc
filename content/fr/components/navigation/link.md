@@ -6,7 +6,7 @@ profile: reference
 
 # Lien
 
-:badge[sf-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-link]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Un lien mène à une autre page, une section de la page courante ou un fichier. Utilisez un [bouton](/fr/components/actions/buttons/) pour effectuer une action sur la page courante, comme enregistrer, soumettre ou ouvrir une boîte de dialogue.
 

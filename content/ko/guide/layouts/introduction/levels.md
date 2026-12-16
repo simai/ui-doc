@@ -47,7 +47,7 @@ description: "페이지와 섹션, 컴포넌트가 각각 맡는 역할과 SIMAI
 | `layout.section` | 의미 단위인 섹션. 슬롯은 `default` | `<section>` |
 | `layout.columns` | 열 배치. 슬롯은 `columns`, `columns` 설정값은 1~12 | 열 그리드 |
 | `layout.container` | 독립적인 너비를 갖는 섹션 내부 영역. 슬롯은 `default` | 컨테이너 역할의 `<div>` |
-| `layout.grid` | 크기가 같은 셀의 그리드. 슬롯은 `default`. 기본값은 모든 화면에서 열 3개, 간격 5 | 그리드가 적용된 `<div>` |
+| `layout.grid` | 블록 그리드(카탈로그에서의 이름): 크기가 같은 셀, 슬롯은 `default`, 기본값은 모든 화면에서 열 3개, 간격 5. 아무것도 그리지 않는 블록은 셀을 받지 않음 | 그리드가 적용된 `<div>` |
 | `layout.spacer` | 세로 여백. `size`는 1~8 | 빈 `<div>` |
 | `layout.area` | 레이아웃 안에서 작성자가 내용을 입력하는 영역 | `<div>` |
 | `content.heading` | 구조화된 텍스트를 담는 1~6단계 제목 | `<h1>`~`<h6>` |
@@ -56,6 +56,8 @@ description: "페이지와 섹션, 컴포넌트가 각각 맡는 역할과 SIMAI
 | `layout.scope` | 라우트로 컴포넌트를 연결하는 공통 부모. [레이아웃의 복합 컴포넌트](/ko/guide/layouts/building/composite-smart-component/) | `<sf-composition-scope>` |
 | `element.button`, `element.button-icon`, `element.badge`, `element.icon` | 버튼(`href`가 있으면 버튼 모양의 링크), 아이콘 버튼, 배지, 아이콘 | `<sf-button>`, `<sf-button-icon>`, `<sf-badge>`, `<sf-icon>` |
 | `form.form`, `form.input`, `form.textarea`, `form.checkbox`, `form.switch`, `form.select`, `form.button-submit` | 블록을 감싸는 폼(`method`는 `post` 또는 `get`)과 입력 요소. 레이블이 없으면 필드 이름(`name`, `phone`, `email`, `message`)에 해당하는 단어나 문서 언어의 ‘필드’를 사용합니다. | `<form>`, `<sf-input>`, `<sf-input-textarea>`, `<sf-checkbox>`, `<sf-switch>`, `<sf-dropdown>`, 제출용 `<sf-button>` |
+
+편집기 카탈로그에서는 두 블록이 같은 이름을 갖지 않으므로 이름으로 검색하면 정확히 그 블록이 삽입됩니다. `layout.grid`는 ‘블록 그리드’, `form.select`는 ‘드롭다운 목록’, `form.textarea`는 ‘여러 줄 입력란’입니다.
 
 섹션(`layout.section`)의 `accent` 변형은 `accent` 배경에 `bg-primary color-on-primary`를 적용합니다. 내부 텍스트는 `on-primary` 색상 역할을 사용합니다.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Tooltip
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.8.3 variant=outline scheme=on-surface size=1/2}
 
 A tooltip gives a short explanation when a user hovers over an element or focuses it with the keyboard. Keep information needed to complete the action visible on the page. On touchscreens, users must press and hold to see a tooltip.
 

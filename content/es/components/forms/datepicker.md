@@ -6,7 +6,7 @@ profile: reference
 
 # Calendario
 
-:badge[sf-datepicker]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-datepicker]{value=1.12.1 variant=outline scheme=on-surface size=1/2}
 
 El calendario muestra los días de un mes y permite representar una fecha o un intervalo seleccionado. Las clases definen el aspecto. La navegación entre meses, la selección y el manejo con el teclado corresponden a la aplicación o al [componente Smart Calendario](/es/smart/forms/datepicker/).
 

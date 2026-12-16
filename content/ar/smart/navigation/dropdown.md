@@ -5,7 +5,7 @@ description: "اختر قيمة واحدة أو عدّة قيم من قائمة 
 
 # القائمة المنسدلة
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.25.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.25.3 variant=outline scheme=on-surface size=1/2}
 
 استخدم القائمة المنسدلة لتحديد قيمة واحدة أو أكثر من قائمة قابلة للبحث. تناسب خيارات أكثر مما يتناسب بشكل مريح في [أزرار الراديو](/ar/smart/forms/radio/) أو [خانات الاختيار](/ar/smart/forms/checkbox/)، أو عندما يجب أن تظهر القيم المحددة كعلامات.
 
@@ -64,6 +64,18 @@ description: "اختر قيمة واحدة أو عدّة قيم من قائمة 
 اختر `size` من `1/2` أو `1` (افتراضي) أو `2` لمطابقة حقول النماذج الأخرى.
 
 :::example {id="smart-components/dropdown/sizes" label="المقاسات 1/2 و1 و2"}
+:::
+
+### الكثافة
+
+`data-sf-density` • [الكثافة](/ar/guide/size-and-type/density/)
+
+في الكثافة المضغوطة (`data-sf-density="compact"` على جذر الشاشة أو
+اللوحة) ينزل الحقل وبنود القائمة درجة واحدة مع الأزرار والحقول. لا توجد سمة كثافة
+منفصلة؛ و`size` الصريح أقوى من الكثافة. على الهاتف النموذجان متطابقان: الكثافة
+لا تعمل هناك.
+
+:::example {id="smart-components/dropdown/density" label="عادية ومضغوطة" preview=inline}
 :::
 
 ### شبكة البنود
@@ -267,12 +279,12 @@ view.value = 'archived';
 | | |
 |:---|:---|
 | الوسم | `<sf-dropdown>`، عقد `smart.dropdown` الإصدار `1.25.3` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | تعرض كصندوق تجميع. قم بتزويد ملصق أو `aria-label`. يدعم `Tab` و `↓` و `↑` و `Home` و `End` و `PageDown` و `PageUp` و `Enter` و `Space` و `Esc`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/dropdown` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-dropdown` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/dropdown` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-dropdown` |
 
 ## انظر أيضًا
 

@@ -5,7 +5,7 @@ description: "Apresente uma resposta do assistente com formatação, fontes e av
 
 # Mensagem do chat
 
-:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-message]{value=1.8.2 variant=outline scheme=on-surface size=1/2}
 
 O componente exibe uma mensagem. Pode ser a resposta do assistente com formatação, fontes, marca de verificação e avaliação ou a pergunta de uma pessoa com anexos. O modelo `person` exibe mensagens de conversas entre pessoas. O componente informa as ações do usuário ao aplicativo, que toma as decisões e cuida do envio. Use-o no feed de um chat que você estiver montando.
 
@@ -114,7 +114,7 @@ As variáveis abertas são lidas, mas não atribuídas pelo componente: `--sf-ch
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-87018fb0417e`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

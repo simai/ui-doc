@@ -6,7 +6,7 @@ profile: reference
 
 # Quantità
 
-:badge[sf-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-quantity]{value=1.10.2 variant=outline scheme=on-surface size=1/2}
 
 Il campo quantità accetta numeri da tastiera e offre i pulsanti «meno» e «più» per regolarli a incrementi prestabiliti. È adatto a quantità limitate come articoli, posti o partecipanti. Per il testo libero usa un [campo di testo](/it/components/forms/inputs/). Per un campo numerico senza pulsanti, con l’unità dopo il numero, usa le classi `sf-quantity--steppers-none` (riga `sf-quantity-row` e unità `sf-quantity-unit`). Il [campo quantità smart](/it/smart/forms/quantity/) può generare questa variante (`steppers="none"`). Nella modalità riga del carrello `removable`, raggiunto il minimo, al posto del «−» compare il cestino e la pagina propone l’azione «Ripristina».
 

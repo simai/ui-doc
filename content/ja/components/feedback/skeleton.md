@@ -6,7 +6,7 @@ profile: reference
 
 # スケルトン
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 スケレトンはロードされるコンテンツを事前に占有し、その形状を再現します。テキスト行、アバター、画像などを含み、インターフェイスが移動することなく置き換えられます。不明な幾何学を持つ短い操作では[スパインナー](/ja/components/feedback/spinner/)、データの欠如時には[フィルラー](/ja/components/feedback/placeholder/)を使用します。
 

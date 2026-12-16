@@ -6,7 +6,7 @@ profile: reference
 
 # Squelette de chargement
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Un squelette réserve de l'espace pour le contenu et imite sa forme, comme des lignes de texte, un avatar ou une image. Le remplacement de celui-ci maintient la mise en page stable. Pour une opération courte sans mise en page prévisible, utilisez un [lanceur](/fr/components/feedback/spinner/). Quand aucune donnée n'est disponible, utilisez un [Désignateur de place](/fr/components/feedback/placeholder/).
 

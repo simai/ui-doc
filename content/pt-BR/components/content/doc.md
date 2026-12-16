@@ -6,7 +6,7 @@ profile: reference
 
 # Documento
 
-:badge[sf-doc]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-doc]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 Este componente define a apresentação das páginas de documentação: a área do exemplo, o código-fonte, o parágrafo de abertura e os fundos que evidenciam a transparência. Use-o em páginas de documentação e galerias de componentes. Para cartões de documentos em aplicativos, use superfícies comuns e componentes de ação.
 

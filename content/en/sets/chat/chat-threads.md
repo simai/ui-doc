@@ -5,7 +5,7 @@ description: "List conversations newest first, group them by day, mark the open 
 
 # Conversation list
 
-:badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-threads]{value=2.0.5 variant=outline scheme=on-surface size=1/2}
 
 The conversation list shows a person’s chats with assistants or other people, newest first. It groups them by the date of the last change, marks the open conversation, supports inline renaming and archiving, and requests another page when the end becomes visible. The application supplies the conversations. Use the list in the chat sidebar.
 
@@ -92,7 +92,7 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ## API reference
 
-This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-22467e65a6a9`. It updates with each release. To correct a description, edit the manifest.
+This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-87018fb0417e`. It updates with each release. To correct a description, edit the manifest.
 
 Each attribute has a corresponding camelCase property on the element, for example `search-placeholder` becomes `searchPlaceholder`. The property for `template` is `templateName`.
 

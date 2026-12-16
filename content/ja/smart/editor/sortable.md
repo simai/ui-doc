@@ -5,7 +5,7 @@ description: "要素の並べ替え、リスト間の移動、およびライブ
 
 # ドラッグ＆ドロップ
 
-:badge[sf-sortable]{variant=outline scheme=on-surface size=1/2} :badge[1.7.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-sortable]{value=1.7.6 variant=outline scheme=on-surface size=1/2}
 
 ドラッグ操作では、リスト内の要素を並べ替えたり、同じグループ内の他のリストに移動したり、ライブラリからコピーしたりできます。マウス、ペン、タッチ、キーボードで実行可能です。コンポーネントは、ユーザーがどのような操作をしたいかを通知するだけです。ページやデータの変更はアプリケーションが行います。
 
@@ -187,12 +187,12 @@ const detach = SF.Sortable.attach(table.tHead.rows[0], {
 | | |
 |:---|:---|
 | タグ | `<sf-sortable>`、契約 `smart.sortable`、バージョン `1.7.6` |
-| 提供バージョン | Framework リリース `ui-22467e65a6a9` |
+| 提供バージョン | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。今後のリリースで仕様が変わる場合があります。Studio で動作確認済みです。製品への組み込みは未検証です。 |
 | コードの読み込み前 | 読み込み前のプレースホルダーはありません。詳しくは[読み込み前の領域の確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | スクリーンリーダー用のロールは存在しません；署名または `aria-label` が望ましいです；キーボードから：`スペース`, `Enter`, `↑`, `↓`, `←`, `→`, `Esc`, `Tab`, `+`, `Home`, `End`. |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/sortable` |
-| クラスの定義 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-sortable` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/sortable` |
+| クラスの定義 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-sortable` |
 
 ## 関連項目
 

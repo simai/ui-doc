@@ -5,7 +5,7 @@ description: "Umrisse, Blocknamen, Aktionsleiste, Einfügepunkte und Strukturbau
 
 # Editor-Overlay
 
-:badge[sf-editor-overlay]{variant=outline scheme=on-surface size=1/2} :badge[1.12.12]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor-overlay]{value=1.12.13 variant=outline scheme=on-surface size=1/2}
 
 Mit dem Editor-Overlay bearbeiten Sie die aus einem Composition Document gerenderte Seite direkt. Es zeichnet Umrisse für Auswahl und Zeigerposition, Blocknamen und Abzeichen, eine Aktionsleiste und Einfügepunkte zwischen Blöcken. Ein Strukturbaum ermöglicht die Tastaturbedienung. Die gerenderte Seite bleibt dabei erhalten und sieht nach dem Veröffentlichen genauso aus wie bei geschlossenem Editor.
 
@@ -183,13 +183,13 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-editor-overlay>`, Vertrag `smart.editor-overlay` Version `1.12.12` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-editor-overlay>`, Vertrag `smart.editor-overlay` Version `1.12.13` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Kein Ladeplatzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Wird als Baum angekündigt. Vergeben Sie einen Namen mit `label` oder `aria-label`. Tastatur: Pfeiltasten, Pos1, Ende, Eingabe, Leertaste und Escape. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-overlay` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-overlay` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/editor-overlay` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-editor-overlay` |
 
 ## Siehe auch
 

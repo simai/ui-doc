@@ -48,7 +48,7 @@ Per un dashboard di amministrazione, impostare `data-sf-density="compact"` per r
 
 | Parte | Componente | Configurazione |
 |:---|:---|:---|
-| Denominazione | [Intestazione pagina](/it/smart/composite/page-header/) | Impostare `heading="Panoramica"` e fornire il percorso per l'area in fase di revisione. |
+| Titolo | [Intestazione della pagina](/it/smart/composite/page-header/) | `heading="Panoramica"` e il percorso verso ciò che viene esaminato |
 | Questioni | [Ha bisogno di attenzione](/it/smart/feedback/list-attention/) | Posizionare direttamente sulla pagina in modo che una lista vuota non occupi spazio. Dare a ciascun problema un `status`, un `title` e uno `action`. |
 | Metriche | [Indicatore](/it/smart/content/tile-metric/) | Posizionare in `div.sf-tile-metric-grid` con larghezza della colonna `--sf-tile-metric-min-width`. L'esempio utilizza `var(--sf-f6)` in modo che quattro piastrelle avvolgano in due coppie piuttosto che tre più uno. Utilizzare `previous` e `period-text` per il confronto, `max`, `warning-at` e `error-at` per le soglie e `href` per il rapporto. |
 | Eventi | [Timeline](/it/smart/content/list-timeline/) all'interno di una [scheda](/it/components/content/card/) | `size="1/2"` `density="compact"` `group="none"` |

@@ -5,7 +5,7 @@ description: "Hechos en pares «etiqueta — valor»: resumen del sitio, informa
 
 # Lista de datos
 
-:badge[sf-list-description]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-description]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 Muestra información como pares de etiqueta y valor: el resumen de un sitio, los datos de un servidor, la cabecera de un registro, los parámetros de una tarea o una licencia. Un valor puede incluir un enlace, una ruta en tipografía monoespaciada con un botón para copiarla, un icono de estado o una línea explicativa. La lista presenta datos que ya tiene la página. La obtención y el almacenamiento de los datos corresponden a la aplicación.
 
@@ -90,7 +90,7 @@ Una línea delgada entre filas — para una lista larga o para una lista en una 
 
 ### Valor vacío
 
-`empty-text` • por defecto «—» • [guía](#atributos)
+`empty-text` • por defecto «No indicado» • [guía](#atributos)
 
 La línea con valor vacío muestra `empty-text`; no tiene enlace ni botón de copia.
 
@@ -164,13 +164,13 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-list-description>`, contrato `smart.list-description` versión `1.4.1` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-list-description>`, contrato `smart.list-description` versión `1.4.2` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un grupo; se recomienda una etiqueta o `aria-label`; mediante teclado: Tab avanza según el orden de lectura según la acción de cada sección, cada marcado de ayuda, cada enlace de valor, cada botón de copia, la acción de cada punto y, con `overflow="truncate"`, según cada valor recortado; Enter avanza al enlace, copia o ejecuta la acción. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-description` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-description` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-description` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-description` |
 
 ## Véase también
 

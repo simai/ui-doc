@@ -6,7 +6,7 @@ profile: reference
 
 # قائمة السياق
 
-:badge[sf-context-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.19.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-context-menu]{value=1.19.1 variant=outline scheme=on-surface size=1/2}
 
 تعرض قائمة السياق قائمة قصيرة بالإجراءات لصف جدول أو ملف أو بطاقة محددة في لوحة مرتفعة. يتم ضبط عرضها لتناسب العنصر الأطول. لتحديد قيمة نموذج، استخدم [القائمة المنسدلة](/ar/components/navigation/dropdown/).
 

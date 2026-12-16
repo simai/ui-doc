@@ -5,7 +5,7 @@ description: "Ouvrez près d’un bouton un panneau compact contenant un filtre,
 
 # Panneau contextuel
 
-:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-popover]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 Le panneau flottant présente près du bouton un filtre, des réglages ou une liste d’éléments à ajouter. `Escape` et un clic extérieur le ferment et rendent le focus au bouton. Pour des actions sur un objet, utilisez [Menu contextuel](/fr/smart/navigation/context-menu/) ; pour choisir une valeur de formulaire, [Liste déroulante](/fr/smart/navigation/dropdown/) ; pour une tâche qui demande toute l’attention, [une boîte de dialogue modale](/fr/smart/overlays/modal/).
 
@@ -145,11 +145,11 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-popover>`, contrat `smart.popover`, version `1.12.0` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/popover` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-popover` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/popover` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-popover` |
 
 ## Voir aussi
 

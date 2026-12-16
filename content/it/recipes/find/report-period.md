@@ -63,6 +63,7 @@ I rapporti di amministrazione utilizzano densità compatta. Il sito di prenotazi
 | Parte | Componente | Configurazione |
 |:---|:---|:---|
 | Periodo | [Selezione data](/it/smart/forms/datepicker/) | `range`, `start-value` e `end-value`. Utilizzare la maschera di inserimento della lingua attiva e mostrare i fine settimana in rosso. |
+| Festività e giorni spostati | [Selezione della data](/it/smart/forms/datepicker/) | `holidays` con i giorni speciali del sito `{date, kind, name?}`: `holiday` e `day-off` con il colore del giorno festivo, `working-day` con quello del giorno feriale, ognuno con un punto sotto il numero e il nome sotto la griglia; SIMAI Framework non fornisce calendari nazionali |
 | Preset | [Selezione data](/it/smart/forms/datepicker/) | Imposta `presets` a `{id, label, relative}` voci con etichette brevi come «7 giorni» e «30 giorni». `preset="last-7-days"`. |
 | Intervallo di segnalazione | [Controllo segmentato](/it/smart/actions/segmented/) | Giornaliero, settimanale e mensile. Abbina l’altezza del campo. |
 | Limite | [Selezione data](/it/smart/forms/datepicker/) | Impostare `max-date` su oggi. Utilizzare `invalid` e `error-message` per una gamma troppo lunga. |

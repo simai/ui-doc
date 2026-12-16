@@ -5,7 +5,7 @@ description: "sf-view-cards zeigt Datensätze in einem Raster mit Titelbild, Nam
 
 # Karten
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 Die Kartenansicht ordnet Datensätze in einem Raster an, dessen Spaltenzahl sich nach der verfügbaren Breite richtet. Jede Karte enthält ein Titelbild aus einem Dateifeld, einen Titel und bis zu vier Felder. Mehr anzeigen fordert weitere Datensätze von der Anwendung an und hängt sie an. Verwenden Sie diese Ansicht, wenn sich Datensätze wie Produkte, Fotos oder Dokumente anhand ihrer Bilder erkennen lassen.
 
@@ -87,7 +87,7 @@ Fokus an seiner Position.
 ## API-Referenz
 
 Dieser Abschnitt stammt aus dem Manifest der Komponente für die Ausgabe
-`view-b3726e054f88` des Pakets `view` und Framework `ui-22467e65a6a9`. Er
+`view-b3726e054f88` des Pakets `view` und Framework `ui-87018fb0417e`. Er
 wird mit der Ausgabe aktualisiert. Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine Eigenschaft in camelCase, etwa

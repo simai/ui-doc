@@ -5,7 +5,7 @@ description: "Presenta interruptores, opciones y controles deslizantes en un pan
 
 # Ajustes
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{value=1.13.4 variant=outline scheme=on-surface size=1/2}
 
 Usa un panel de ajustes dedicado para opciones que se modifican en el momento, como el tema y el tamaño del texto de un lector, la densidad de una tabla o los sonidos de un chat. Cada opción se representa con una entrada que contiene su valor. La página aplica la elección, por ejemplo, activa el tema oscuro o compacta la tabla. Si solo hay una o dos opciones junto a otros comandos, usa filas con valor en un [Menú contextual](/es/smart/navigation/context-menu/).
 
@@ -95,9 +95,21 @@ Usa `look="panel"` para filtros, columnas y ordenación en una lista o tabla. Co
 
 `size` • valor predeterminado `1` • [referencia de atributos](#atributos)
 
-Usa el tamaño del menú `1` (predeterminado) para filas de 40 px o `1/2` para compacto con filas de 32 px. El ancho del panel no depende del tamaño.
+Nivel de la escala de tamaños del menú: `1` (predeterminado) da filas de 40 px y `1/2`, de 32 px. Una pantalla densa la define la región (consulta «Densidad» más abajo), no `size`. El ancho del panel no depende del tamaño.
 
 :::example {id="smart-components/settings/sizes" label="Tamaños 1/2 y 1" preview=sandbox}
+:::
+
+### Densidad
+
+`data-sf-density` • [densidad](/es/guide/size-and-type/density/)
+
+Con densidad compacta (`data-sf-density="compact"` en la raíz de la pantalla o
+del panel), las filas del panel bajan un nivel junto con los botones y los campos. No hay un
+atributo de densidad propio; un `size` explícito prevalece sobre la densidad. En el
+móvil ambas muestras son iguales: allí la densidad no tiene efecto.
+
+:::example {id="smart-components/settings/density" label="Normal y compacta" preview=inline}
 :::
 
 ## Estados
@@ -291,12 +303,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 | | |
 |:---|:---|
 | Etiqueta | `<sf-settings>`, contrato `smart.settings` versión `1.13.4` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio mediante un bloque provisional (`data-sf-skeleton="block"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Menú con nombre y un punto de enfoque. Las flechas, Home y End desplazan entre filas. Enter o Space alternan, seleccionan o abren una lista anidada. Derecha introduce y izquierda o Esc regresa. Izquierda y derecha ajustan los deslizadores. En la parte superior, Esc cierra el panel y restablece el foco en el control de apertura. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/settings` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-settings` |
 
 ## Véase también
 

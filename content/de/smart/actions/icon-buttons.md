@@ -5,7 +5,7 @@ description: "Führt eine Aktion über ein benanntes Symbol aus, mit optionalem 
 
 # Symbolschaltflächen
 
-:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-icon]{value=1.14.3 variant=outline scheme=on-surface size=1/2}
 
 Eine Symbolschaltfläche verwendet ein einzelnes Symbol für eine Aktion wie Bearbeiten, Teilen, Schließen oder das Öffnen eines Menüs. Sie eignet sich für Werkzeugleisten und Tabellenzeilen mit wenig Platz und einem vertrauten Symbol. Ist die Bedeutung unklar, verwenden Sie eine [beschriftete Schaltfläche](/de/smart/actions/buttons/).
 
@@ -352,12 +352,12 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 | | |
 |:---|:---|
 | Tag | `<sf-button-icon>`, Vertrag `smart.button-icon` in Version `1.14.3` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: mit eigenem Testszenario dokumentiert und geprüft. Die Erprobung in Produkten steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Als Schaltfläche erkennbar. Beschriftung oder `aria-label` empfohlen. Tastatur: Tabulator, Eingabe, Leertaste und Escape. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-icon` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-icon` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-icon` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-icon` |
 
 ### Hinweise zur Implementierung
 

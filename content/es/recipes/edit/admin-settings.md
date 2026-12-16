@@ -57,7 +57,7 @@ Muestra «Solo lectura: …» en la barra y usa `readonly` en el formulario con 
 | Elemento | Componente | Configuración |
 | :--- | :--- | :--- |
 | Estructura del panel de administración | `sf-admin-shell` (paquete SIMAI Admin) | `width="read"`. Las secciones de configuración son entradas de la columna «Sitio» en `sf-admin-menu`. |
-| Título y ruta | [Cabecera de página](/es/smart/composite/page-header/) | `heading` indica el nombre de la sección. Ruta: sitio → «Configuración del sitio». |
+| Título y ruta | [Encabezado de página](/es/smart/composite/page-header/) | `heading` indica el nombre de la sección. Ruta: sitio → «Configuración del sitio». |
 | Formulario | [Formulario](/es/smart/forms/form/) | `labels="start"`, `footer="sticky"` y `guard`. `origin` da el texto de la indicación. En el campo, usa `origin: {value}` o `{locked, reason}`. Para el correo electrónico, `propertyType: "email"`. |
 | Valor de riesgo | [Diálogo modal](/es/smart/overlays/modal/) y [confirmación](/es/smart/actions/confirm/) | `size="question"`; `sf-confirm appearance="window" status="danger"` |
 | Publicación | [Barra de estado](/es/smart/feedback/alert-bar/) y [confirmación de cambios](/es/smart/actions/confirm-change/) | Elemento `level: "info"`, `action` «Vista previa» y `acknowledge` «Publicar» |

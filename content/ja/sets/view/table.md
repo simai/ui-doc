@@ -5,7 +5,7 @@ description: "サーバーのコレクションをテーブルで表示します
 
 # テーブル
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{value=1.42.0 variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{value=1.41.0 variant=outline scheme=on-surface size=1/2}
 
 管理画面で多数のレコードを比較する場合は、テーブルビューを使用してください。上部に検索とフィルター、行に選択や操作、下部にページ切り替えが表示されます。列は利用者が調整できます。データ、権限、操作の処理はアプリケーションが管理します。テーブルは受け取ったデータを表示し、利用者の要求を通知します。
 
@@ -384,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## API リファレンス
 
-パッケージのコンポーネントマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージのコンポーネントマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-87018fb0417e` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

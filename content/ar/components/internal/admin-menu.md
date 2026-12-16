@@ -6,7 +6,7 @@ profile: reference
 
 # أساس قائمة الإدارة
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 يتيح التنقل الجانبي في تطبيق المشرف للمستخدمين تصفح الأقسام حسب الأيقونة، وفتح اللوحات المتداخلة، والعثور على عنصر بالاسم، وانهيار القائمة إلى شريط ضيق، وكشف العناصر التي لا تناسب الشاشة. للحصول على قائمة كاملة مع البحث والإعدادات، استخدم [قائمة المشرف مكون ذكي](/ar/sets/admin/admin-menu/). للتنقل في الموقع، استخدم [القائمة](/ar/components/navigation/menu/).
 

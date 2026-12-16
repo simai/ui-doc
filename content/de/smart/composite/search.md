@@ -5,7 +5,7 @@ description: "Suche per Schaltfläche oder Tastenkürzel öffnen, Treffer nach G
 
 # Website-Suche
 
-:badge[sf-search]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-search]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 Die Website-Suche öffnen Sie über eine Schaltfläche im Kopfbereich, mit `Strg/Cmd+K` oder mit `/`. Über einem leicht abgedunkelten Hintergrund erscheinen ein großes abgerundetes Suchfeld und eine Ergebniskarte. Auf Smartphones füllt die Suche den Bildschirm. Suchfeld und Zurück-Pfeil stehen oben. Die Website liefert Ergebnisse aus einem statischen JSON-Index, über eine Funktion oder über eine angebundene Suchquelle.
 
@@ -84,6 +84,11 @@ Ein leeres Feld zeigt letzte Suchanfragen, Schaltflächen für beliebte Suchbegr
 
 Während einer Anfrage bleiben die bisherigen Treffer mit geringerem Kontrast sichtbar. Nach einer Sekunde erscheint darüber „Suche läuft …“ mit einem Ladeindikator. Eine schnelle Antwort ersetzt die Treffer sofort. Ohne Treffer zeigt der Dialog „Keine Ergebnisse für ‚…‘“ und beliebte Suchbegriffe. Bei nicht erreichbarer Quelle erscheinen eine Fehlermeldung und die Aktion „Erneut versuchen“. Verweigert die Quelle den Zugriff, erscheint der entsprechende Hinweis.
 
+Öffnen Sie die Suche im Beispiel und geben Sie ein Wort ein: „медленно“ antwortet nach drei Sekunden, „пусто“ findet nichts, „ошибка“ zeigt eine nicht verfügbare Quelle mit „Wiederholen“, „закрыто“ den Zustand „kein Zugriff“. Das Protokoll zeigt jeden Zugriff auf die Quelle und seine Antwort.
+
+:::example {id="smart-components/search/states" label="Warten, leere Antwort und Fehler" preview=sandbox log="sf-search-intent" log_console=true log_open=false}
+:::
+
 Unter 60 rem, etwa auf einem Smartphone oder in einem schmalen Container, füllt der Dialog die Ansicht. Am Anfang des Suchfelds erscheint die Zurück-Schaltfläche.
 
 ### Daten
@@ -121,6 +126,17 @@ document.querySelector('sf-search').provider = async (query, {scope, signal}) =>
 - Nach der letzten Eingabe wartet die Komponente 120 ms bis zum Aufruf. Den vorherigen Aufruf bricht sie über `signal` ab.
 - `scope` bezeichnet den ausgewählten Filter und dient der Quelle als Hinweis. Geben Sie alle Gruppen zurück, damit die Trefferzahlen stimmen. Die Komponente filtert lokal.
 - Ein Datensatz enthält `id`, `group`, `title`, `path`, `href` oder `action`, `icon` (Name aus Material Symbols), `shortcut` (Tastenkürzel einer Aktion) und `text` (vom statischen Index durchsuchbar, im Dialog ausgeblendet).
+
+### Suche aus einer Datenquelle
+
+`data-sf-source` • `data-sf-fields` • `data-sf-scope-field` • `data-sf-more`
+
+Mit dem Attribut `data-sf-source` fragt die Suche selbst eine Quelle auf dem Server ab, wenn die Seite keinen eigenen Port angebunden hat: Wörter gehen als Suchanfrage, Einträge werden nach den Rollen der Quelle zu Ergebnissen, `data-sf-scope-field` benennt das Feld der Filtergruppen (wenn die Quelle `aggregate` beherrscht) und `data-sf-more` die Adresse der Seite mit allen Ergebnissen. Letzte Suchanfragen speichert die Quelle in den persönlichen Einstellungen, wenn sie `settings` beherrscht. Häufige Anfragen, Tippfehlerkorrektur, Vorschau und Befehle gibt es bei einer solchen Suche nicht. Mehr dazu unter [Suche aus einer Quelle](/de/guide/smart-components/data/#suche-aus-einer-quelle).
+
+```html
+<sf-search data-sf-source="site-search" data-sf-endpoint="/data"
+           data-sf-scope-field="section" data-sf-more="/search/"></sf-search>
+```
 
 ### Eigene Suchquelle
 
@@ -275,13 +291,13 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-search>`, Vertrag `smart.search`, Version `1.13.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-search>`, Vertrag `smart.search`, Version `1.14.0` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Für das eigene Szenario dokumentiert und geprüft, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Kein Ladeplatzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Der Dialog setzt seinen zugänglichen Namen selbst. Strg/Cmd+K oder / außerhalb eines Textfeldes öffnet ihn. Pfeiltasten wählen einen Treffer, Eingabe öffnet ihn. Escape leert das Feld oder schließt den leeren Dialog und stellt den Fokus wieder her. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/search` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-search` |
 
 ## Siehe auch
 

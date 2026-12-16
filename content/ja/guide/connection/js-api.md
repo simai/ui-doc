@@ -13,7 +13,7 @@ Framework は関数とオブジェクトを `window.SF` に公開します。こ
 
 ## レイヤー別の API
 
-この一覧はリリース契約 `ui-22467e65a6a9`（`core/contracts/public-js-api.json`）に基づき、リリースとともに更新されます。
+この一覧はリリース契約 `ui-87018fb0417e`（`core/contracts/public-js-api.json`）に基づき、リリースとともに更新されます。
 
 ### コア
 
@@ -38,6 +38,7 @@ Framework は関数とオブジェクトを `window.SF` に公開します。こ
 | `SF.icons` |利用者が選択できるアイコンの一覧。|[アイコンの選択](/ja/guide/functions/person/icons/)|
 | `SF.language` |ページ全体の言語と、コンポーネント用に追加した文言。|[ページの言語](/ja/guide/functions/text/language/)|
 | `SF.loadRuntime` |Loader が呼び出し、スマートコンポーネントの共通実行環境を読み込みます。|[読み込みと共有環境](/ja/guide/smart-components/runtime/)|
+| `SF.locales` | SIMAI の言語一覧と、その中からのシステム言語の選択。 | [ページの言語](/ja/guide/functions/text/language/) |
 | `SF.longPress` |リスト、カード、ボードで共通のタッチ長押し処理。|[長押し](/ja/guide/functions/screen/long-press/)|
 | `SF.Mask` |入力マスクを設定し、マスクに従って値の書式を整えます。|[入力マスク](/ja/guide/functions/text/mask/)|
 | `SF.menu` |ボタンまたは指定位置にページ共通の操作メニューを開き、選ばれた項目を返します。|[コンテキストメニュー](/ja/smart/navigation/context-menu/#ページ共通のメニュー)|
@@ -56,6 +57,7 @@ Framework は関数とオブジェクトを `window.SF` に公開します。こ
 | `SF.runtimeModule` |ビルド済みスマートコンポーネントが使用する共通の実行環境モジュール。|[読み込みと共有環境](/ja/guide/smart-components/runtime/)|
 | `SF.safeHref` |リンク先の URL をそのまま使用できるか判定します。|[外部の HTML](/ja/guide/functions/text/sanitize-html/)|
 | `SF.sanitizeHtml` |外部から受け取った HTML をページへの挿入前にサニタイズします。|[外部の HTML](/ja/guide/functions/text/sanitize-html/)|
+| `SF.shortcuts` | ページのキーボードショートカット：登録、競合、キーの記録。 | [ツールチップ：キーボードショートカット](/ja/smart/feedback/tooltip/) |
 | `SF.tags` |改名されたスマートコンポーネントの旧タグ。|[名前と共通の文言](/ja/guide/smart-components/names/)|
 | `SF.workspace` |一覧、メイン領域、パネルを含む作業領域を管理します。|[作業領域](/ja/guide/layouts/building/workspace/)|
 

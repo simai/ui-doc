@@ -6,7 +6,7 @@ profile: reference
 
 # Accordion
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 An accordion expands and collapses sections beneath their headings. Use it to shorten a long page of independent sections, such as FAQs, details, or settings, while preserving the heading hierarchy. Keep critical messages and the only available next step visible.
 

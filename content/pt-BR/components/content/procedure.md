@@ -6,7 +6,7 @@ profile: reference
 
 # Etapas de uma instrução
 
-:badge[sf-procedure]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-procedure]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Um procedimento mostra uma sequência de ações de cima para baixo, como instalação, configuração ou migração. Cada passo pode conter parágrafos, listas, código ou outro conteúdo. Um marcador de número circular alinha-se com a primeira linha de cada passo, com uma linha conectando-o ao marcador seguinte. Um contador CSS fornece os números e um pseudo- elemento desenhe a linha. Não é necessário o JavaScript.
 

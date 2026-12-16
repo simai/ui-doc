@@ -6,7 +6,7 @@ profile: reference
 
 # Menu de contexto
 
-:badge[sf-context-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.19.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-context-menu]{value=1.19.1 variant=outline scheme=on-surface size=1/2}
 
 O menu de contexto mostra, em um painel elevado, ações relativas à linha da tabela, ao arquivo ou ao cartão selecionado. Sua largura se ajusta ao item mais longo. Para escolher um valor em um formulário, use o [menu suspenso](/pt-br/components/navigation/dropdown/).
 

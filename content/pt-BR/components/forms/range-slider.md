@@ -6,7 +6,7 @@ profile: reference
 
 # Controle deslizante
 
-:badge[sf-range-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-range-slider]{value=1.10.0 variant=outline scheme=on-surface size=1/2}
 
 Arraste o seletor pela escala para escolher um valor ou as extremidades de um intervalo. O controle serve para ajustes aproximados, como preço, volume ou distância entre limites conhecidos. Se a precisão for importante, inclua um [campo de quantidade](/pt-br/components/forms/quantity/) ou um [campo de texto](/pt-br/components/forms/inputs/) ao lado.
 

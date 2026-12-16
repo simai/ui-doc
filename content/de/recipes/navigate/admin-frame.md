@@ -55,7 +55,7 @@ Im Adminbereich sind Menüzeilen und Schaltflächen 32 Pixel hoch, die Schriftgr
 | Seitliche Bereichsnavigation | [Menü](/de/smart/navigation/menu/) | `appearance="navigation"`. Gruppen als `{group: true, label, items}`, Symbole nur auf der ersten Ebene, aktueller Bereich per `current` und Suche per `search`. |
 | Breite der Menüspalte | Seitengestaltung | `16rem` in beiden Dichten. Unter 60rem übernimmt ein Panel mit Menüschaltfläche. |
 | Seitenpfad | [Breadcrumb-Navigation](/de/smart/navigation/breadcrumbs/) | `slot="path"`, `current="none"` für ausschließlich übergeordnete Einträge |
-| Überschrift, Anzahl und Aktion | [Seitenüberschrift](/de/smart/composite/page-header/) | `heading`, `count`, Hauptaktion im Slot `actions` |
+| Überschrift, Anzahl und Aktion | [Seitenkopf](/de/smart/composite/page-header/) | `heading`, `count`, Hauptaktion im Slot `actions` |
 | Leere Ansicht und Fehler | [Leerer Zustand](/de/smart/feedback/empty-state/) | `kind="no-data"`, `kind="error"` |
 | Menüschaltfläche und Panel | [Symbolschaltfläche](/de/smart/actions/icon-buttons/), [Seitenpanel](/de/smart/overlays/drawer/) | `aria-controls` verweist auf die Panel-ID. Dazu `placement="inline-start"` und `controlled` verwenden. |
 | Dichte | `data-sf-density="compact"` | An der gesamten Anwendung |
@@ -128,5 +128,5 @@ Auf dem Smartphone sitzt das Schließsymbol in der äußeren Ecke des Panels. Mi
 ## Siehe auch
 
 - [Menü](/de/smart/navigation/menu/) für Gruppen, Ebenen und Suche
-- [Seitenüberschrift](/de/smart/composite/page-header/) für Pfad, Anzahl und Aktionen
+- [Seitenkopf](/de/smart/composite/page-header/) für Pfad, Anzahl und Aktionen
 - [Seitenpanel](/de/smart/overlays/drawer/) für das Panel auf dem Smartphone

@@ -6,7 +6,7 @@ profile: reference
 
 # Notificação temporária
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.9.2 variant=outline scheme=on-surface size=1/2}
 
 A notificação temporária informa o resultado de uma ação sobre a interface, sem interromper o trabalho. Para manter uma mensagem no fluxo da página, use [alerta](/pt-br/components/feedback/alerts/). Se o usuário precisar tomar uma decisão antes de continuar, use [diálogo modal](/pt-br/components/overlays-media/modal/).
 

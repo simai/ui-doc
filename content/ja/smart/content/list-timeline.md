@@ -5,7 +5,7 @@ description: "操作履歴、監査ログ、レコードの更新履歴を、縦
 
 # タイムライン
 
-:badge[sf-list-timeline]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-timeline]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 サーバーの直近の操作、監査ログ、記録の変更、通知、ジョブの履歴など、上から読む短い履歴に使います。縦の線に沿って各イベントの状態、時刻、内容を表示します。
 
@@ -172,9 +172,9 @@ timeline.addEventListener('sf-list-timeline-load-more', async (event) => {
 | `size` | 文字列 | `1` | `1/2`, `1`, `2` | 本文の文字と行高の段階。補足、コメントのラベル、マーカー、アバターは小さい段階を使います。1/2 はサイドバー向けです。 |
 | `heading-level` | 整数 | `3` | 2～6 | 各日付見出しのレベル。 |
 | `has-more` | 真偽値 | 偽 | — | 末尾に追加読み込みボタンを置き、押したときに sf-list-timeline-load-more を発行します。 |
-| `loading` | 真偽値 | 偽 | — | 次のページを取得中であることを表示し、重複した読み込みを防ぎます。 |
+| `loading` | 真偽値 | 偽 | — | 次のページを取得中。ボタンは処理中の表示になり、それ以上は要求しません。イベントがまだない間（最初のページ）は、空の行ではなく 3 行のプレースホルダーを表示し、「読み込んでいます…」と読み上げます（1.7）。 |
 | `empty-text` | 文字列 | — | — | 空の場合のメッセージ。省略するとページの言語でイベントがないことを伝えます。 |
-| `items` | リスト | `[]` | — | 表示順で渡すイベント。id と title は必須、time はオフセット付き ISO 日時またはミリ秒。actor は名前または {name, avatar?, hue?, system?}。status と icon でマーカーを指定し、kind に応じたアイコンや点を使えます。comment では本文を枠付きで表示します。state で完了・進行中・予定の段階を示し、change または changes の {label, before, after} は sf-change で表示します。href は見出しリンク、items は最大 3 階層の入れ子で、summary または残り件数から展開します。slot は行の下に置くホスト側の内容です。配列またはサーバーの JSON で指定し、次のページを末尾に追加します。全体で ID は一意であり、重複 ID や必須値のない項目は除外されます。 |
+| `items` | リスト | `[]` | — | 表示順のイベント（履歴のように新しいものが先、またはログのように古いものが先）。各要素は `{id, title, time?, text?, note?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}` です。`time` はオフセット付きの ISO 8601 日時またはミリ秒で、sf-time で描画します。`actor` は名前または `{name, avatar?, hue?, system?}` で、sf-avatar の行と文頭の太字の名前になります（システムの作成者は名前のみ）。`status`（success、warning、error、info。既定はニュートラル）はマーカーに色を付けます。error、warning、success は色で、info は言葉で示します。`icon` はマーカー上のアイコン（`.sf-featured-icon`）で、なければ種類のアイコン（comment は chat_bubble、sms は phone_iphone）、それもなければ点です。種類 `comment` は `text` を詳細行の下の枠に入れます。`note`（1.7）は任意のイベントに付けるホストの文言（フィールドを変更した理由など）で、同じく詳細行の下の枠に表示します。`state`（done、current、upcoming）はイベントを段階として描画し、current には `aria-current=step` を付けます。`change {label, before, after}`（またはリスト `changes`）は sf-change で描画します。`href` は見出しをリンクにします。`items` は入れ子のイベントです（同じフィールド、id はリスト全体で一意、最大 3 階層）。`summary`、なければ「ほか N 件のイベント」という控えめな展開行の下に折りたたまれ、押すとその場に一段小さく描画されます。経路の停留所、荷物の移動、長いログの途中などに使います。`slot` は要素のスロット名で、イベントの詳細行の下にホストの内容（配達員のカード、ボタン）を置きます。プロパティまたはサーバーが出力する JSON アイランドで指定し、次のページはホストがそこに追加します。id や見出しのないイベント、または既出の id を持つイベントは除外されます。 |
 
 #### 全コンポーネント共通
 
@@ -204,13 +204,13 @@ timeline.addEventListener('sf-list-timeline-load-more', async (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-list-timeline>`、契約 `smart.list-timeline`、バージョン `1.6.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-list-timeline>`、契約 `smart.list-timeline`、バージョン `1.7.0` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | リストとして読み上げます。ラベルまたは aria-label を指定してください。Tab で見出しリンク、各 sf-time のツールチップ、折りたたんだイベント、追加ボタンに順に移動します。リンクは Enter、ボタンは Enter またはスペースで実行し、時刻のツールチップは Escape で閉じます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-timeline` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-timeline` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-timeline` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-timeline` |
 
 ## 関連項目
 

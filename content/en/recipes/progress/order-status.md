@@ -42,7 +42,14 @@ When status is one of many parts of a request card, use smaller stage markers wi
 
 ### Status in an order list
 
-In an order list, show the status as a tonal [badge](/en/components/feedback/badges/). Map eight stages to four status colors by meaning: warning for an action the user needs to take, info for normal progress, success for delivery, and error for cancellation. Use explicit stage names so color serves only as a cue. Assign a separate static palette color to the catalog section with `--sf-badge-background-color`, as in [Palette colors](/en/components/feedback/badges/#palette-colors). Keep section colors separate from status colors.
+In an order list, show the status as a tonal [badge](/en/components/feedback/badges/).
+There are more stages than colors: eight stages map to four status colors by
+meaning. Warning for an action the user needs to take, info for normal progress,
+success for delivery, and error for cancellation. The stage name carries the meaning, and the color
+serves only as a cue. Give the catalog section its own static palette color
+with the hue class `sf-badge--<hue>`, as in [Palette
+colors](/en/components/feedback/badges/#palette-colors); keep it separate
+from status colors.
 
 | Stage | Color |
 |:---|:---|
@@ -93,7 +100,7 @@ Use compact density for an admin order card. Set `data-sf-density="compact"` on 
 | Dot markers for status in a compact card | [Steps](/en/smart/navigation/steps/) | `marker="dot"`, `size="1/2"` |
 | History with who changed what and when, before-and-after values, and long runs collapsed | [Event timeline](/en/smart/content/list-timeline/) | `items[].actor`, `change`, `collapse` |
 | Delay or cancellation above the stages | [Alert](/en/smart/feedback/alert/) | `status="warning"` or `"error"`, with the reason in `supporting-text` |
-| Order status in a list and a separate color for the catalog section | [Badges](/en/components/feedback/badges/) | `sf-badge--tonal` and a status class. For the section, set `--sf-badge-background-color: var(--sf-<hue>-50--alfa-24)`. |
+| Order status in a list and a separate color for the catalog section | [Badges](/en/components/feedback/badges/) | `sf-badge--tonal` and a status class. For the section, use the hue class `sf-badge--<hue>`. |
 
 ## Accessibility
 
@@ -119,7 +126,7 @@ Rules:
 4. For cancellation, mark the cancellation stage state: 'error' and explain the reason in text. Set later stages to state: 'skipped' for dashed markers. Above the stages, show sf-alert status="error" with “Order canceled on <date>,” the reason, and the payment outcome. Use existing states.
 5. For a compact card, use marker="dot" size="1/2".
 6. Use sf-list-timeline for history. Include actor, time, title, and text or change {label, before, after}. Use collapse for runs of events.
-7. In order lists, use sf-badge sf-badge--tonal with a semantic status class: warning for user action, info for normal progress, success for delivery, and error for cancellation. For catalog sections use --sf-badge-background-color: var(--sf-<hue>-50--alfa-24) and --sf-badge-color: var(--sf-on-surface). Avoid hardcoded colors. -->
+7. In order lists, use sf-badge sf-badge--tonal with a semantic status class: warning for user action, info for normal progress, success for delivery, and error for cancellation. For catalog sections use the palette hue class sf-badge--<hue> (sf-badge--sky, sf-badge--pink). Avoid hardcoded colors. -->
 <sf-alert status="error" heading="Order canceled November 12"
   supporting-text="The clay teapot was out of stock. Your card will be refunded within 3 days."></sf-alert>
 <sf-steps layout="column" aria-label="Order status" current="1" items='[

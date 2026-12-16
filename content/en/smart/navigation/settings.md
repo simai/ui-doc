@@ -5,7 +5,7 @@ description: "Change switches, choices, and sliders in a compact settings panel 
 
 # Settings
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{value=1.13.4 variant=outline scheme=on-surface size=1/2}
 
 Use a dedicated settings panel for choices people change in place, such as a reader’s theme and text size, table density, or chat sounds. The settings are data entries that hold their own values. The page applies the result, such as a dark theme or compact table. For one or two settings mixed with commands, use value rows in a [Context menu](/en/smart/navigation/context-menu/).
 
@@ -95,9 +95,23 @@ Use `look="panel"` for filters, columns, and ordering in a list or table. Place 
 
 `size` • default `1` • [attribute reference](#attributes)
 
-Use menu size `1` (default) for 40 px rows or `1/2` for compact 32 px rows. Panel width is independent of size.
+The menu size scale step: `1` (default) gives rows
+40 px high, `1/2` gives 32 px. A compact screen is set by the region (see “Density” below),
+not by `size`. Panel width is independent of size.
 
 :::example {id="smart-components/settings/sizes" label="Sizes 1/2 and 1" preview=sandbox}
+:::
+
+### Density
+
+`data-sf-density` • [density](/en/guide/size-and-type/density/)
+
+In compact density (`data-sf-density="compact"` on the root of a screen or
+panel), panel rows move down one step together with buttons and fields. There is no separate
+density attribute; an explicit `size` takes precedence over density. On phones both
+samples look the same: density does not apply there.
+
+:::example {id="smart-components/settings/density" label="Regular and compact" preview=inline}
 :::
 
 ## States
@@ -291,12 +305,12 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-settings>`, contract `smart.settings` version `1.13.4` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a block skeleton (`data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Named menu with one Tab stop. Arrows, Home, and End move between rows. Enter or Space toggles, selects, or opens a nested list. Right enters and Left or Esc returns. Left and Right adjust sliders. At the top, Esc closes the panel and restores focus to the trigger. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/settings` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-settings` |
 
 ## See also
 

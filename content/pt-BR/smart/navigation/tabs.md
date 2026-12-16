@@ -6,7 +6,7 @@ profile: reference
 
 # Abas
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.7.3 variant=outline scheme=on-surface size=1/2}
 
 As abas exibem um entre vários painéis relacionados no mesmo espaço. Forneça os itens como texto abreviado, elementos filhos ou dados estruturados. O componente oferece navegação por teclado e suporte a leitores de tela.
 
@@ -61,6 +61,15 @@ Escolha entre dois estilos.
 Use o `size` de `1/2`, `1` (por padrão) ou `2`. Com o `type="underline"`, a etiqueta tem um sublime e nenhum espaçamento interno lateral. As lacunas são de 20, 24 e 32 px, respectivamente. A altura total do controle de 32, 40 ou 48 px é clicável, e o sublime é de 2, 2 ou 3 px de espessura.
 
 :::example {id="smart-components/tabs/sizes" label="Tamanho"}
+:::
+
+### Densidade
+
+`data-sf-density` • [densidade](/pt-br/guide/size-and-type/density/)
+
+Na densidade compacta (`data-sf-density="compact"` na raiz da tela ou do painel), as abas recuam um nível junto com os botões e campos. Não há um atributo de densidade separado; um `size` explícito prevalece sobre a densidade. No celular, os dois exemplos são iguais: lá a densidade não tem efeito.
+
+:::example {id="smart-components/tabs/density" label="Normal e compacta" preview=inline}
 :::
 
 ### Orientação
@@ -287,13 +296,13 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 
 | | |
 |:---|:---|
-| Marca | `<sf-tabs>`, contrato `smart.tabs` versão `1.7.0` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Marca | `<sf-tabs>`, contrato `smart.tabs` versão `1.7.3` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de blocos (`data-sf-skeleton="block"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Exposto como abas. Forneça uma etiqueta ou `aria-label`. Suporta `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `Enter` e `Space`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tabs` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tabs` |
 
 ## Veja também
 

@@ -5,7 +5,7 @@ description: "サイト全体の文字サイズ、配色、間隔、画像の表
 
 # 表示設定
 
-:badge[sf-display-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-display-settings]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 端末の設定だけでは見づらい場合に、サイト側で文字を拡大し、配色や間隔を変え、画像をグレースケールにしたり非表示にしたり、動きを止めたりできます。パネルが選択を保存し、SIMAI Framework の Core がパネルのないページを含むサイト全体に適用します。学校、図書館、行政機関をはじめ、文字サイズやコントラストを利用者が調整したいサイトに使えます。このパネルの用途とアクセシビリティ対応の範囲は[表示設定ガイド](/ja/guide/accessibility/display-settings/)を参照してください。
 
@@ -131,12 +131,12 @@ panel.addEventListener('sf-display-settings-change', (event) => {
 | | |
 |:---|:---|
 | タグ | `<sf-display-settings>`、契約 `smart.display-settings`、バージョン `1.3.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きグループとして読み上げられます。Tab で各ボタンへ移動し、Enter またはスペースキーで操作します。disclosure は Escape で閉じ、トリガーにフォーカスを戻します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/display-settings` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-display-settings` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/display-settings` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-display-settings` |
 
 ## 関連項目
 

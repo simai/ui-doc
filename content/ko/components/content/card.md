@@ -6,7 +6,7 @@ profile: reference
 
 # 카드
 
-:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-card]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 카드는 제목, 단락, 목록, 동작 등 여러 블록을 얇은 테두리와 둥근 모서리가 있는 독립 영역에 묶습니다. 카탈로그의 상품, 요금제, 피드 게시물처럼 여러 요소를 페이지의 나머지 내용과 구분할 때 사용하세요. 자체 JavaScript는 없습니다.
 

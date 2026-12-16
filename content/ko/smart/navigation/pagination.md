@@ -5,7 +5,7 @@ description: "긴 목록의 페이지를 전환합니다. 화살표 사이의 �
 
 # 페이지네이션
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 카탈로그, 검색 결과, 관리자 표처럼 긴 목록의 현재 위치를 표시하고 다른 페이지로 이동합니다. 앱이 개수를 전달하고 이동 이벤트에 맞춰 레코드를 불러옵니다.
 
@@ -80,9 +80,18 @@ description: "긴 목록의 페이지를 전환합니다. 화살표 사이의 �
 
 `size` • 기본값 `1` • [참조 문서](#속성)
 
-`size`은 필드, 버튼, 페이지 번호의 크기 단계입니다. 기본 `1` 또는 관리자 화면에 쓰는 조밀한 `1/2`입니다.
+`size`은 필드, 버튼, 페이지 번호의 크기 단계입니다. 기본 `1` 또는 `1/2`입니다. 관리자 화면의 밀도는 `size`가 아니라 영역이 정합니다(아래 ‘밀도’ 참조).
 
 :::example {id="smart-components/pagination/sizes" label="두 가지 크기"}
+:::
+
+### 밀도
+
+`data-sf-density` • [밀도](/ko/guide/size-and-type/density/)
+
+조밀한 밀도(화면 또는 패널의 루트에 `data-sf-density="compact"`)에서는 필드, 버튼, 페이지 번호가 버튼, 필드와 함께 한 단계 내려갑니다. 별도의 밀도 속성은 없으며, 명시한 `size`가 밀도보다 우선합니다. 휴대전화에서는 밀도가 적용되지 않으므로 두 예시가 같습니다.
+
+:::example {id="smart-components/pagination/density" label="기본과 조밀" preview=inline}
 :::
 
 ## 상태
@@ -113,6 +122,17 @@ description: "긴 목록의 페이지를 전환합니다. 화살표 사이의 �
 :::
 
 ## 동작
+
+### 소스의 데이터
+
+`data-sf-source` • `data-sf-for`
+
+페이지네이션은 소스를 직접 읽거나(`data-sf-source`) 옆의 목록을 따릅니다. `data-sf-for="<id>"`는 해당 id 요소의 소스를 가져와 그 페이지를 표시하고, 페이지 이동, ‘더 보기’, 크기 변경도 같은 소스를 읽습니다. 페이지네이션의 `page-size`와 현재 페이지가 목록의 첫 읽기를 정하며, 새 요청이 오면 첫 페이지로 돌아갑니다. 페이지 데이터가 없는 동안에는 페이지를 그리지 않고 `aria-busy`를 설정합니다. 오류와 ‘다시 시도’는 페이지네이션이 따르는 목록이 표시합니다. 자세한 내용은 [페이지 데이터](/ko/guide/smart-components/data/#페이지-데이터-data-sf-source)를 참고하세요.
+
+```html
+<sf-list id="orders" label="주문" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
 
 ### 이동과 이벤트
 
@@ -185,6 +205,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 | `can-count` | 예/아니요 | 아니요 | — | 요청 시 앱이 전체 수를 집계할 수 있는지 나타냅니다. 이 기능이 없으면 집계를 제안하거나 요청하지 않습니다. |
 | `counting` | 예/아니요 | 아니요 | — | 집계 중입니다. 숫자 대신 짧은 대기 문구를 표시합니다. |
 | `has-next` | 예/아니요 | 아니요 | — | 다음 페이지의 유무입니다. 전체 수가 없을 때 앞으로 이동과 ‘더 보기’의 활성 상태를 결정합니다. |
+| `loading` | 예/아니요 | 아니요 | — | 첫 페이지 진행 중: 페이지네이션은 페이지를 그리지 않고(페이지 수를 모르는 상태에서 기본 전체 개수로 ‘1 2’를 추측하면 존재하지 않는 페이지를 보여 줄 수 있음) `aria-busy`를 설정합니다. 자체 소스가 있으면 로딩 표시를 보여 주고, 다른 요소를 따를 때는 그 요소가 표시합니다. 어떤 값이든 오류(`load-failed`)를 해제합니다. sf.data 소스(`data-sf-source` 또는 `data-sf-for`)는 직접 이 상태를 설정하고 첫 페이지가 오면 해제합니다. |
 | `show-count-label` | 문자열 | — | — | 앱에 전체 레코드 수를 요청하는 요소의 문구입니다. 비우면 페이지 언어를 사용합니다(영어는 ‘Show the number’). |
 | `counting-label` | 문자열 | — | — | 집계 중에 표시할 짧은 문구입니다. 비우면 페이지 언어를 사용합니다(영어는 ‘Counting’). |
 | `first-label` | 문자열 | — | — | 첫 페이지로 이동하는 요소의 접근성 이름과 도움말입니다. 비우면 페이지 언어를 사용합니다(영어는 ‘First’). |
@@ -215,6 +236,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 |:---|:---|:---|
 | `goToPage(args: object\|number)` | 객체 | 지정한 페이지로 이동합니다. 번호를 정수로 변환하고 전체 페이지 수를 알면 1과 마지막 페이지 사이로 제한합니다. 실제로 바뀌면 sf-pagination-change을 보냅니다. 페이지가 0개이면 동작하지 않습니다. |
 | `showMore()` | 객체 | 현재 페이지 탐색 매개변수와 전달받은 항목을 담아 sf-pagination-load-more을 보냅니다. 요청을 실행하거나 상태를 바꾸지 않습니다. |
+| `loadFailed(args: object)` | 객체 | 첫 읽기에 실패해 표시할 내용이 없습니다. 페이지네이션은 페이지를 그리지 않고 로딩을 해제합니다. 자체 소스가 있으면 오류를 표시하고, 소스를 사용할 수 없을 때는 ‘다시 시도’도 표시합니다. 따르는 요소가 있으면 그 요소가 자신의 오류와 ‘다시 시도’를 표시합니다. 호스트가 쓰는 페이지 데이터(`total`, `has-next`, `count-known`, `current` 또는 `page-size` 변경)나 `loading` 설정이 오류를 없앱니다. sf.data 소스(`data-sf-source` 또는 `data-sf-for`)는 직접 이 메서드를 호출합니다. |
 | `getTopSection()` | 객체 또는 비어 있음 | 상단 영역 요소(.sf-pagination-top) 또는 렌더링되지 않은 경우 null을 반환합니다. |
 | `getMainSection()` | 객체 또는 비어 있음 | 기본 영역 요소(.sf-pagination-main) 또는 렌더링되지 않은 경우 null을 반환합니다. |
 | `getBottomSection()` | 객체 또는 비어 있음 | 하단 영역 요소(.sf-pagination-bottom) 또는 렌더링되지 않은 경우 null을 반환합니다. |
@@ -231,6 +253,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 
 | 이벤트 | `detail` | 발생 시점 |
 |:---|:---|:---|
+| `sf-pagination-retry` | 빈 객체 | 페이지네이션 자체 소스 오류의 ‘다시 시도’(`load-failed error`, 용어집 §5, `retry`): 페이지네이션이 로딩 표시를 보여 주고 호스트가 같은 요청을 다시 보냅니다(sf.data 소스는 직접 처리). 이벤트를 취소하면 오류가 그대로 남습니다. 다른 요소를 따르는 페이지네이션(`data-sf-for`)은 오류와 ‘다시 시도’를 그 요소에 맡기고 아무것도 보내지 않습니다. |
 | `sf-pagination-change` | `{ previous: number, current: number, total: number, pageCount: number\|null, pageSize: number }` | — |
 | `sf-pagination-count` | `{ reason: "total" \| "last-page" \| "action-for-all", current: number, pageSize: number }` | — |
 | `sf-pagination-load-more` | `{ direction: any, current: number, total: number, pageSize: number, pageCount: number\|null, hasNext: boolean }` | — |
@@ -239,13 +262,13 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-pagination>`, 계약 `smart.pagination` 버전 `1.10.3` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-pagination>`, 계약 `smart.pagination` 버전 `1.11.0` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 다음 릴리스에서 변경될 수 있으며 제품에서 사용 중입니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 탐색 영역으로 읽힙니다. 레이블 또는 `aria-label` 사용을 권장합니다. 키보드에서는 `Tab`를 사용합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pagination` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pagination` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pagination` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pagination` |
 
 ## 함께 보기
 

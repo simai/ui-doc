@@ -6,7 +6,7 @@ profile: reference
 
 # Schede
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.7.3 variant=outline scheme=on-surface size=1/2}
 
 Le schede mostrano nello stesso spazio diversi pannelli dello stesso livello. Puoi definire le voci con una stringa, elementi HTML o dati e navigarle con la tastiera e il lettore di schermo.
 
@@ -61,6 +61,18 @@ Sono disponibili due aspetti principali.
 Usa `size="1/2"`, `"1"` (predefinita) o `"2"`. Con `type="underline"` le etichette non hanno spaziatura laterale. Fra le schede rimangono rispettivamente 20, 24 o 32 px. L’area cliccabile è alta 32, 40 o 48 px e la linea misura 2, 2 o 3 px.
 
 :::example {id="smart-components/tabs/sizes" label="Taglie"}
+:::
+
+### Densità
+
+`data-sf-density` • [densità](/it/guide/size-and-type/density/)
+
+Nella densità compatta, con `data-sf-density="compact"` sulla radice della
+schermata o del pannello, le schede scendono di un livello insieme a pulsanti e campi. Non
+esiste un attributo di densità separato; un `size` esplicito prevale sulla
+densità. Sul telefono i due esempi sono uguali: lì la densità non ha effetto.
+
+:::example {id="smart-components/tabs/density" label="Normale e compatta" preview=inline}
 :::
 
 ### Disposizione
@@ -287,13 +299,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-tabs>`, contratto `smart.tabs`, versione `1.7.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-tabs>`, contratto `smart.tabs`, versione `1.7.3` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva lo spazio con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Gruppo di schede con un nome accessibile. Supporta Tab, frecce, Home, End, Invio e Spazio. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tabs` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tabs` |
 
 ## Vedi anche
 

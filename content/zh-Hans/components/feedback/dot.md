@@ -6,7 +6,7 @@ profile: reference
 
 # 状态点
 
-:badge[sf-dot]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dot]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 状态点通过颜色表示人员或服务是否可用、工作是否进行中，以及最终结果。它适合列表行等空间有限、难以容纳文字[徽标](/zh-hans/components/feedback/badges/)的位置。
 

@@ -42,7 +42,13 @@ description: "اعرض مراحل الطلب عموديًا مع التواري�
 
 ### الحالات في قائمة الطلبات
 
-في قائمة الطلبات حالة - نغمة [بيج](/ar/components/feedback/badges/). مرحلة أكبر من الألوان: ثمانية مراحل تقع على أربعة ألوان من حالة حسب المعنى. ينتظر عمل الإنسان - تحذير، يذهب في مسيرته - المعلومات، يتم تسليمها - النجاح، يتم إلغاءها - الخطأ. اسم المرحلة يقول نفسه، واللون فقط يشير. قسم الكتالوج - لونها من اللوحة الثابتة من خلال `--sf-badge-background-color`، كما هو الحال في [اللوحة من اللوحة](/ar/components/feedback/badges/#ألوان-اللوحة)؛ مع ألوان حالة لا يخلط.
+في قائمة الطلبات تكون الحالة [شارة](/ar/components/feedback/badges/) لونية.
+المراحل أكثر من الألوان: تتوزع ثماني مراحل على أربعة ألوان حالة حسب المعنى.
+بانتظار إجراء من شخص: تحذير؛ تسير وحدها: معلومات؛ سُلِّم: نجاح؛ أُلغي: خطأ.
+اسم المرحلة يتكلم عن نفسه، واللون يلمّح فقط. لقسم الكتالوج لونه الخاص من
+اللوحة الثابتة عبر صنف الدرجة `sf-badge--<hue>`، كما في [الشارات بلون من
+اللوحة](/ar/components/feedback/badges/#ألوان-اللوحة)؛ ولا يختلط بألوان
+الحالة.
 
 | المرحلة | اللون |
 |:---|:---|
@@ -93,7 +99,7 @@ description: "اعرض مراحل الطلب عموديًا مع التواري�
 | وضع في بطاقة ضيقة - نقاط | [الخطوات](/ar/smart/navigation/steps/) | `marker="dot"`, `size="1/2"` |
 | قصة: من، ماذا، متى؛ "كانت → أصبحت"؛ سلسلة طويلة من التجاعيد | [شريط الأحداث](/ar/smart/content/list-timeline/) | `items[].actor`, `change`, `collapse` |
 | تأخير أو إلغاء - فوق المراحل | [إشعار](/ar/smart/feedback/alert/) | `status="warning"` أو `"error"`، السبب في `supporting-text` |
-| وضع في قائمة الطلبات؛ تقسيمها باللون | [بيجي](/ar/components/feedback/badges/) | `sf-badge--tonal` وطبقة الوضع؛ قسم - `--sf-badge-background-color: var(--sf-<الظل>-50--alfa-24)` |
+| الحالة في قائمة الطلبات؛ القسم بلونه الخاص | [الشارات](/ar/components/feedback/badges/) | `sf-badge--tonal` وصنف الحالة؛ والقسم بصنف الدرجة `sf-badge--<hue>` |
 
 ## إمكانية الوصول
 
@@ -111,20 +117,20 @@ description: "اعرض مراحل الطلب عموديًا مع التواري�
 ## تعليمات لمساعد الذكاء الاصطناعي
 
 ```html
-<!-- نمط SIMAI Framework «حالة الطلب أو المعاملة»، الإصدار ui-1ed6b6c9a040.
+<!-- وصفة SIMAI Framework «حالة الطلب أو المعاملة»، الإصدار ui-1ed6b6c9a040.
 القواعد:
-1. استخدم sf-steps layout="column" دون navigation. ضع في items[].text تاريخ اكتمال المرحلة أو التاريخ المتوقع.
-2. تشير current إلى فهرس المرحلة الحالية. عند اكتمال الجميع اجعلها مساوية لعدد المراحل.
-3. عند التأخير عيّن items[current].state = 'error'، وضع فوق المراحل sf-alert status="warning" بالموعد الجديد وسبب التأخير.
-4. عند الإلغاء عيّن state: 'error' لمرحلة الإلغاء مع السبب في text، وstate: 'skipped' للمراحل اللاحقة لتظهر بخط متقطع. أضف sf-alert status="error" بتاريخ الإلغاء والسبب ومصير المبلغ المدفوع، مستخدمًا الحالات القائمة فقط.
-5. في البطاقة المضغوطة استخدم marker="dot" size="1/2".
-6. اعرض السجل عبر sf-list-timeline مع actor وtime وtitle وtext أو change {label, before, after}. استخدم collapse لجمع الأحداث المتتابعة.
-7. في قائمة الطلبات استخدم sf-badge sf-badge--tonal مع حالة ذات معنى: warning عند انتظار المستخدم، وinfo أثناء التنفيذ، وsuccess عند التسليم، وerror عند الإلغاء. لتمييز التصنيف استخدم --sf-badge-background-color: var(--sf-<hue>-50--alfa-24) و--sf-badge-color: var(--sf-on-surface)، مع درجة من لوحة الألوان. -->
-<sf-alert status="error" heading="أُلغي الطلب 12 نوفمبر"
-  supporting-text="نفد «إبريق الشاي الفخاري» من المستودع. سيعاد المبلغ إلى بطاقتك خلال 3 أيام."></sf-alert>
+1. المراحل: sf-steps layout="column" من دون navigation؛ items[].text تاريخ المرحلة المكتملة أو «متوقع <التاريخ>».
+2. current فهرس المرحلة الحالية؛ إذا اكتملت كلها يساوي current عدد المراحل.
+3. التأخير: items[current].state = 'error'، وفوق المراحل sf-alert status="warning" بالموعد الجديد والسبب.
+4. الإلغاء: مرحلة الإلغاء state: 'error' مع السبب في text، والمراحل التالية state: 'skipped' (خط متقطع)؛ وفوق المراحل sf-alert status="error" «أُلغي الطلب <التاريخ>» مع السبب وما سيحدث للمال. لا تُضف حالة جديدة.
+5. في البطاقة المضغوطة: marker="dot" size="1/2".
+6. السجل: sf-list-timeline بالحقول actor وtime وtitle وtext أو change {label, before, after}؛ وcollapse للسلاسل.
+7. في قائمة الطلبات الحالة شارة sf-badge sf-badge--tonal بصنف حالة حسب المعنى: بانتظار شخص warning، تسير وحدها info، سُلِّم success، أُلغي error. القسم بصنف درجة من اللوحة sf-badge--<hue> (sf-badge--sky، sf-badge--pink)؛ لا تضع رمز لون خاصًا. -->
+<sf-alert status="error" heading="أُلغي الطلب في 12 نوفمبر"
+  supporting-text="لم يتوفر «إبريق الشاي الفخاري» في المستودع. سيعود المبلغ إلى البطاقة خلال 3 أيام."></sf-alert>
 <sf-steps layout="column" aria-label="حالة الطلب" current="1" items='[
-  {"label":"تم استلام الطلب","text":"12 نوفمبر, 10:14"},
-  {"label":"جُهّز في المستودع","text":"أُلغي لعدم توفر المنتج","state":"error"},
+  {"label":"تم استلام الطلب","text":"12 نوفمبر، 10:14"},
+  {"label":"جُهّز في المستودع","text":"أُلغي: المنتج غير متوفر","state":"error"},
   {"label":"سُلّم إلى شركة الشحن","state":"skipped"},
   {"label":"تم الاستلام","state":"skipped"}]'></sf-steps>
 <sf-list-timeline id="history" label="سجل الطلب" collapse="3"></sf-list-timeline>

@@ -5,7 +5,7 @@ description: "Reúna interruptores, opções e controles deslizantes em um paine
 
 # Configurações
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{value=1.13.4 variant=outline scheme=on-surface size=1/2}
 
 Use um painel dedicado para escolhas alteradas no próprio local: tema e tamanho de texto do leitor, densidade da tabela ou sons do chat. As configurações são entradas de dados que mantêm os próprios valores. A página aplica o resultado, como o tema escuro ou a tabela compacta. Para apenas uma ou duas configurações junto a comandos, use linhas com valores em [Menu de contexto](/pt-br/smart/navigation/context-menu/).
 
@@ -95,9 +95,18 @@ Use o `look="panel"` para filtros, colunas e encomendas em uma lista ou tabela. 
 
 `size` • padrão `1` • [referência do atributo](#atributos)
 
-Use o tamanho do menu `1` (por padrão) para linhas de 40 px ou `1/2` para linhas compactas de 32 px. A largura do painel é independente do tamanho.
+Nível da escala de tamanhos do menu: `1` (padrão) gera linhas de 40 px, e `1/2`, de 32 px. Uma tela densa é definida pela região (veja "Densidade" abaixo), não pelo `size`. A largura do painel não depende do tamanho.
 
 :::example {id="smart-components/settings/sizes" label="Tamanhos 1/2 e 1" preview=sandbox}
+:::
+
+### Densidade
+
+`data-sf-density` • [densidade](/pt-br/guide/size-and-type/density/)
+
+Na densidade compacta (`data-sf-density="compact"` na raiz da tela ou do painel), as linhas do painel recuam um nível junto com os botões e campos. Não há um atributo de densidade separado; um `size` explícito prevalece sobre a densidade. No celular, os dois exemplos são iguais: lá a densidade não tem efeito.
+
+:::example {id="smart-components/settings/density" label="Normal e compacta" preview=inline}
 :::
 
 ## Estados
@@ -291,12 +300,12 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 | | |
 |:---|:---|
 | Marca | `<sf-settings>`, contrato `smart.settings` versão `1.13.4` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de blocos (`data-sf-skeleton="block"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Menú nomeado com uma parada de Aba. Setas, Casa e Fim se movem entre linhas. Digite ou Space comuta, selecione ou abra uma lista ninhada. Entra à direita e retorna Esca ou esquerda. Ajuste os deslizadores esquerdo e direito. No topo, Esca fecha o painel e restaura o foco no gatilho. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/settings` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-settings` |
 
 ## Veja também
 

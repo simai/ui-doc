@@ -63,6 +63,7 @@ Larena 管理画面の注文レポートです。「期間」を開き、プリ�
 | 部分 | コンポーネント | 指定方法 |
 |:---|:---|:---|
 | 期間 | [日付選択](/ja/smart/forms/datepicker/) | `range`、`start-value`、`end-value`。ロケールに合う日付形式で入力し、休日は赤で表示 |
+| 祝日と振替日 | [日付の選択](/ja/smart/forms/datepicker/) | `holidays` — サイト独自の特別な日 `{date, kind, name?}`：`holiday` と `day-off` は休日の色、`working-day` は平日の色で表示し、それぞれ日付の下に点、グリッドの下に名前を出す。国ごとのカレンダーは Framework に含まれない |
 | プリセット | [日付選択](/ja/smart/forms/datepicker/) | `presets` に `{id, label, relative}` を設定。短いラベルを使い、既定は `preset="last-7-days"` |
 | 集計単位 | [セグメント切り替え](/ja/smart/actions/segmented/) | 「日別」「週別」「月別」。期間欄と高さを揃える |
 | 上限 | [日付選択](/ja/smart/forms/datepicker/) | `max-date` は今日。長すぎる期間には `invalid` と `error-message` を設定 |

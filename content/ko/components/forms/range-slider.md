@@ -6,7 +6,7 @@ profile: reference
 
 # 범위 슬라이더
 
-:badge[sf-range-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-range-slider]{value=1.10.0 variant=outline scheme=on-surface size=1/2}
 
 범위 슬라이더는 손잡이를 끌어 값 하나나 범위의 양 끝을 정합니다. 최솟값과 최댓값이 있는 가격, 볼륨, 거리의 대략적인 조정에 적합합니다. 정확한 숫자가 중요하면 옆에 [수량 입력란](/ko/components/forms/quantity/) 또는 [텍스트 입력란](/ko/components/forms/inputs/)를 제공하세요.
 

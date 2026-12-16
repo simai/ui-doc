@@ -6,7 +6,7 @@ profile: reference
 
 # Case à cocher
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Utilisez une case à cocher pour commuer une option indépendante ou sélectionnez plusieurs valeurs d'une liste. Pour des choix mutuellement exclusifs, utilisez [boutons radio](/fr/components/forms/radio/). Pour appliquer immédiatement un paramètre, utilisez un [interrupteur](/fr/components/forms/switch/).
 

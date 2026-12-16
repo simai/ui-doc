@@ -6,7 +6,7 @@ profile: reference
 
 # 텍스트 필드
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{value=1.14.4 variant=outline scheme=on-surface size=1/2}
 
 이름, 이메일 주소, 비밀번호, 검색어처럼 짧은 한 줄 값을 받습니다. 줄바꿈이 필요한 텍스트에는 [여러 줄 입력란](/ko/components/forms/textarea/)을, 일정 간격으로 조정할 숫자에는 [수량 입력란](/ko/components/forms/quantity/)을 사용하세요.
 

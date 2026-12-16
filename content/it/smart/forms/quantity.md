@@ -5,7 +5,7 @@ description: "Permette di digitare un numero o di modificarlo con i pulsanti «�
 
 # Quantità
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{value=1.13.2 variant=outline scheme=on-surface size=1/2}
 
 Usa il campo quantità per piccoli numeri da regolare a incrementi, come gli articoli nel carrello, il numero di ospiti o le righe per pagina. Puoi digitare il numero o modificarlo con «−» e «+» entro i limiti impostati.
 
@@ -13,7 +13,7 @@ Per il markup statico senza JavaScript, vedere [campo quantità basato su classe
 
 ## Esempio
 
-Cambia una quantità nel carrello per ricalcolare il subtotale e il totale. Per la penna il limite massimo coincide con la disponibilità a magazzino. Raggiunto il limite, «+» si disabilita. Il registro sotto l’esempio mostra gli eventi.
+Cambia una quantità nel carrello per ricalcolare il subtotale e il totale. Per la penna il limite massimo coincide con la disponibilità a magazzino. Raggiunto il limite, «+» si disabilita. Al limite minimo «−» diventa un cestino (`removable`): premilo e la riga esce dal carrello, mentre un messaggio propone «Ripristina». Il registro sotto l’esempio mostra gli eventi.
 
 :::example {id="smart-components/quantity/overview" label="Carrello" preview=sandbox log_console=true log_open=false}
 :::
@@ -235,13 +235,13 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-input-quantity>`, contratto `smart.input-quantity` versione `1.13.1` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-input-quantity>`, contratto `smart.input-quantity` versione `1.13.2` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle versioni successive. Funziona in Studio e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento compare un segnaposto a blocco. Il server imposta `data-sf-skeleton="block"`. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Annunciato come campo numerico. Richiede un’etichetta o `aria-label`. Da tastiera usa `Tab`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, `End`, `Enter` e `Esc`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-quantity` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## Vedi anche
 

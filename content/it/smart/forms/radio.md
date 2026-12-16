@@ -5,7 +5,7 @@ description: "Selezionare un'opzione da un gruppo visibile e inviarne il valore 
 
 # Pulsanti radio
 
-:badge[sf-radio]{variant=outline scheme=on-surface size=1/2} :badge[1.4.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio]{value=1.4.6 variant=outline scheme=on-surface size=1/2}
 
 I pulsanti di opzione mostrano tutte le alternative e consentono una sola scelta. Per opzioni indipendenti usa le [caselle di controllo](/it/smart/forms/checkbox/). Per un elenco lungo usa un [elenco a discesa](/it/smart/navigation/dropdown/).
 
@@ -165,12 +165,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-radio>`, contratto `smart.radio` versione `1.4.6` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Annunciato come pulsante di opzione. Richiede un’etichetta o `aria-label`. Da tastiera usa `Tab`, le frecce e `Spazio`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/radio` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-radio` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/radio` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-radio` |
 
 ## Vedi anche
 

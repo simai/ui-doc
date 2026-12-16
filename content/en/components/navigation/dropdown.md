@@ -6,7 +6,7 @@ profile: reference
 
 # Dropdown
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.18.5 variant=outline scheme=on-surface size=1/2}
 
 A dropdown saves space by keeping options collapsed until the user chooses a value. Each option has a visible label and a separate machine-readable value. For a small set that fits on screen, use [radio buttons](/en/components/forms/radio/) or [checkboxes](/en/components/forms/checkbox/).
 

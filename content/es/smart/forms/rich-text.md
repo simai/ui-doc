@@ -5,7 +5,7 @@ description: "Permite escribir texto con títulos, listas, enlaces y citas. El v
 
 # Texto enriquecido
 
-:badge[sf-input-rich]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-rich]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 Este campo admite párrafos, encabezados de nivel dos a cuatro, negrita, cursiva, enlaces, listas y citas. La barra de herramientas incluye acciones de formato, deshacer y rehacer. El valor del formulario es HTML limitado a un conjunto reducido de etiquetas. Para texto sin formato utiliza un [campo multilínea](/es/smart/forms/textarea/).
 
@@ -223,12 +223,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-input-rich>`, contrato `smart.input-rich` versión `1.11.1` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente se muestra una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`). Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como un campo de texto. Suministrar una etiqueta o `aria-label`. `Tab` se mueve a la barra de herramientas (una parada), luego en el texto y fuera del campo. `←`, `→`, `Home`, y `End` navegar por los botones de la barra de herramientas. `Ctrl/Cmd+B` y `Ctrl/Cmd+I` alternar en negrita e cursiva, `Ctrl/Cmd+K` abre la entrada de enlace, `Ctrl/Cmd+Z` deshacer y `Ctrl/Cmd+Shift+Z` y `Ctrl/Cmd+Y` redo. En la entrada de enlace, `Enter` aplica la dirección y `Esc` cierra la entrada. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-rich` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-rich` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-rich` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-rich` |
 
 ## Véase también
 

@@ -42,16 +42,16 @@ Die Erstellung solcher Seiten ist im [Seiteneditor](/de/sets/editor/editor/) beq
 | `content.quote` |  |  | `default` | `blockquote` |
 | `content.code` | `code` | `lang`, `title`, `numbers` |  | Komponente `highlight` |
 | `content.divider` |  |  |  | Komponent [Trenner](/de/components/content/content-divider/) |
-| `content.table` | `rows` (Zellen – Text), `caption` | `header` (row, column, both, none), `align` |  | Hilfsprogramm `table-frame` |
+| `content.table` | `rows` (Zellen – Text), `caption` | `header` (row, column, both, none), `align` (start, center, end – je Spalte), `widths` (relatives Gewicht jeder Spalte, für Seitenausgaben) |  | Utility `table-frame` |
 | `content.figure` | `src`, `alt`, `width`, `height`, `caption` | `ratio` (auto, 1/1, 4/3, 3/2, 16/9, 21/9, 3/4), `fit` (cover, contain) |  | Komponente [Abbildung](/de/components/content/figure/) |
-| `content.file` | `href`, `label`, `mime`, `size` (Bytes), `value` (Speicher-Schlüssel) |  |  | Zeile [`sf-file-download`](/de/smart/actions/download-file/): Symbol nach Typ, Name, Größe |
+| `content.file` | `href`, `label`, `mime`, `size` (Bytes), `value` (Speicherschlüssel) |  |  | Zeile [`sf-file-download`](/de/smart/actions/download-file/): Symbol nach Typ, Name, Größe; ohne Adresse und ohne Namen – nichts |
 | `content.alert` | `title` (Text) | `status` (neutral, info, success, warning, error), `appearance` (default, outlined, flat) | `default` | Klassen `sf-alert` |
 | `content.details` | `summary` (Text) | `open`, `layout` (surface, lines) | `default` | `details`: wird ohne Skript aufgeklappt |
 | `content.tabs` | `label` |  | `tabs`: `content.tab` | Komponente `tabs` |
 | `content.tab` | `label` |  | `default` | Registerkarte-Leiste |
 | `content.steps` |  | `current`, `layout` (timeline, list) | `steps`: `content.step` | Komponente [Schritte der Anleitung](/de/components/content/procedure/) |
 | `content.step` | `title` (Text) |  | `default` | Schritt der Verfahrensweise |
-| `content.grid` |  | `columns` (1–4), `gap` (0–4) | `default` | Die Tools `grid`, auf dem Telefon eine Lautsprecheranlage |
+| `content.grid` |  | `columns` (1–4), `gap` (0–4) | `default` | Utilities `grid`, auf dem Telefon eine Spalte; ein Block, der nichts darstellt, erhält keine Zelle |
 | `content.card` | `title` (Text), `action_icon`, `action_label`, `action_href` — Kartenkopf: Überschrift und eine Symbolknopf am Ende; der Knopf wird gezeichnet, wenn alle drei Felder der Aktion festgelegt sind | `variant` (default, plain) | `default` | Komponente [Karte](/de/components/content/card/) |
 | `content.media` | `src`, `alt`, `width`, `height` | `side` (left, right), `ratio` | `default` | Hilfsklassen `grid` und Komponente `figure` |
 | `content.html` | `markup` |  |  | Untermenge html@1 |
@@ -60,6 +60,8 @@ Die Erstellung solcher Seiten ist im [Seiteneditor](/de/sets/editor/editor/) beq
 | `content.outlet` |  |  |  | Stelle, wo der Mockup die Seite zeichnet |
 
 Textfelder (`content`, `title`, `summary`, `caption` und Tabellenzellen) enthalten [strukturierten Text](/de/guide/layouts/content-and-data/structured-text/). Für sämtliche Links und Bildadressen gelten die URL-Regeln des Dokuments. Unzulässige Adressen führen zum Fehler `unsafe_url`.
+
+Ein Block ohne Daten zeigt nichts an. Eine Datei ohne Adresse und ohne Namen wird auf der Seite wie ein leerer Absatz nicht dargestellt: Sie nimmt keinen Platz ein, wird keine Gitterzelle und verschiebt die Abstände der Nachbarn nicht. Die Speicheradresse (`media:<id>`) wird nie anstelle des Namens ausgegeben. Im Editor bleibt eine solche Datei eine Zeile mit Symbol und leerem Namen, damit sichtbar ist, was auszufüllen ist. Gitter (`content.grid` und `layout.grid`) geben einem Block, der nichts darstellt, keine Zelle.
 
 ## Regeln über das Typschema hinaus
 
@@ -98,3 +100,5 @@ Die Seite des Dokuments muss den Profil `structured-content` haben, sonst `outle
 ## Parameter im Editor
 
 Jedem Typ mit Parametern gehört ein Editor-Manifest an: pro Parameter ein Feld mit `key`, `choices`, `default` und Sichtbarkeitsbedingung, wobei jedes Feld einen der veröffentlichten Typen (Auswahl, ganzzahlige Zahl, Text, Schalter) darstellt. Aus diesem Editor-Manifest erstellt der Inhaltseditor die Formularstruktur für die Parameter des Blocks.
+
+Bei `content.table` werden die Ausrichtung `align` und die Breiten `widths` je Spalte festgelegt: Im Manifest sind das Felder mit `each: "column"`, und der Editor bearbeitet sie direkt in der Tabelle. Ein einzelner Wert statt einer Liste (`"align": "center"`, `"widths": 40`) gilt als dieser Wert für jede Spalte; das Dokument selbst schreibt die Prüfung nicht um. Die Adressfelder von Bild und Datei sind mit `property.format: "media"` gekennzeichnet: Der Editor kann dort einen Upload anbieten, eine gewöhnliche Adresse bleibt gültig. Mehr dazu im Abschnitt [Editor-Manifest](/de/sets/editor/blocks/#editormanifest).

@@ -6,7 +6,7 @@ profile: reference
 
 # التنبيهات
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.3.5 variant=outline scheme=on-surface size=1/2}
 
 يظهر تنبيه في تدفق الصفحة ويعطي نصيحة أو يحذر من مشكلة أو يبلغ عن خطأ أو يؤكد نتيجة للصفحة أو القسم الحالي. استخدم [شريط التنبيه](/ar/smart/feedback/alert-bar/) لحالة المنتج على نطاق واسع أو [نخب](/ar/components/feedback/toast/) للحصول على تعليقات موجزة على إجراء أو [حوار تأكيد التأكيد](/ar/smart/actions/confirm/) لطلب من المستخدم الاختيار.
 

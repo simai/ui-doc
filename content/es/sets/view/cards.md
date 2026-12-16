@@ -5,7 +5,7 @@ description: "sf-view-cards muestra los registros en una cuadrícula de tarjetas
 
 # Tarjetas
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 La vista de tarjetas organiza los registros en una cuadrícula con tantas columnas como quepan. Cada tarjeta tiene una portada procedente de un campo de archivo, un título y hasta cuatro campos. Al pulsar «Mostrar más», la aplicación devuelve otro lote de registros y la cuadrícula lo añade al final. Usa tarjetas para registros que se reconozcan por su imagen, como productos, fotos o documentos con portada.
 
@@ -71,7 +71,7 @@ Las flechas recorren la cuadrícula por filas. Intro abre el registro, Espacio s
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-87018fb0417e`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 

@@ -5,7 +5,7 @@ description: "사람이나 조직을 이미지, 이니셜 또는 아이콘으로
 
 # 아바타
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.8.8 variant=outline scheme=on-surface size=1/2}
 
 한 사람이나 조직을 사진, 이니셜 또는 대체 아이콘으로 나타냅니다. 필요하면 접속 상태나 인증된 프로필 표시를 추가합니다. 링크 또는 그룹과 결합한 아바타는 [아바타 그룹](/ko/smart/content/avatars/)을 참고하세요.
 
@@ -100,9 +100,9 @@ description: "사람이나 조직을 이미지, 이니셜 또는 아이콘으로
 
 `heading`, `meta`, `description` • [참조 문서](#속성)
 
-`template="card"`은 이미지, `heading`, `meta-icon` 아이콘을 붙인 `meta`(또는 `description`) 행이 있는 카드입니다. `card-variant`으로 이미지 비율 `square` 또는 `portrait`을 지정하고 `image-alt`로 대체 텍스트를 지정합니다.
+`template="card"`은 이미지, `heading`, `meta-icon` 아이콘을 붙인 `meta`(또는 `description`) 행이 있는 카드입니다. `card-variant`으로 이미지 비율 `square` 또는 `portrait`을 지정하고 `image-alt`로 대체 텍스트를 지정합니다. 사진이 없으면 카드는 같은 비율로 이미지 자리를 유지합니다. `heading`에 이름이 있으면 색조 위에 이니셜을 표시하고(`hue`가 비어 있으면 `hue="auto"`), 이름이 없으면 중립 배경 위에 사람 아이콘을 표시합니다.
 
-:::example {id="smart-components/avatar/card" label="카드 square 및 portrait"}
+:::example {id="smart-components/avatar/card" label="사진이 있는 카드와 없는 카드" preview=sandbox}
 :::
 
 ### 이니셜 색상
@@ -220,13 +220,13 @@ avatar.addEventListener('click', () => openProfile('anna'));
 
 | | |
 |:---|:---|
-| 태그 | `<sf-avatar>`, 계약 `smart.avatar` 버전 `1.8.7` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-avatar>`, 계약 `smart.avatar` 버전 `1.8.8` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 이미지로 읽힙니다. 레이블이나 `aria-label` 사용을 권장합니다. 키보드에서는 `Tab`를 사용합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar` |
 
 ## 함께 보기
 

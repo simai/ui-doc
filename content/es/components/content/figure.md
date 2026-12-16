@@ -6,7 +6,7 @@ profile: reference
 
 # Figura
 
-:badge[sf-figure]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-figure]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 Una figura muestra una imagen, un vídeo o una ilustración con una relación de aspecto definida y un pie debajo. Úsala cuando el contenido visual necesite un pie o un marco de proporciones constantes dentro de un artículo o una galería. El componente usa los elementos nativos `figure` y `figcaption` y no necesita JavaScript propio.
 

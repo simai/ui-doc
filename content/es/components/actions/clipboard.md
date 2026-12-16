@@ -6,7 +6,7 @@ profile: reference
 
 # Copiar al portapapeles
 
-:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-clipboard]{value=1.7.1 variant=outline scheme=on-surface size=1/2}
 
 Un botón puede copiar al portapapeles un valor predefinido o el texto de otro elemento, como un comando, una clave o un código de pedido. Colócalo junto al texto que se va a copiar. El componente Smart [Botón de copia](/es/smart/actions/copy-button/) genera el marcado por ti. El texto también debe quedar visible para que se pueda seleccionar y copiar a mano. El componente Smart incluye la etiqueta y la ayuda contextual.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Avatar
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.12.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.12.2 variant=outline scheme=on-surface size=1/2}
 
 Un avatar permette di riconoscere una persona, un’organizzazione o un oggetto del sistema da una foto, dalle iniziali o da un’icona. Diventa interattivo solo quando lo inserisci in un link o in un pulsante.
 
@@ -115,7 +115,7 @@ Il contorno separa il badge dall’avatar e riprende il colore della superficie 
 
 `sf-avatar-card--square`, `sf-avatar-card--portrait` • [riferimento](#classi)
 
-`sf-avatar-card` mostra l’immagine ingrandita con il nome (`sf-avatar-card-title`) e la seconda riga (`sf-avatar-card-row`) sotto l’immagine. `sf-avatar-card--square` imposta il rapporto 1:1, `sf-avatar-card--portrait` il rapporto 9:16. Usa le utilità per la superficie e la spaziatura della scheda.
+`sf-avatar-card` mostra l’immagine ingrandita con il nome (`sf-avatar-card-title`) e la seconda riga (`sf-avatar-card-row`) sotto l’immagine. `sf-avatar-card--square` imposta il rapporto 1:1, `sf-avatar-card--portrait` il rapporto 3:4. Usa le utilità per la superficie e la spaziatura della scheda.
 
 :::example {id="components/avatars/cards" label="Scheda di contenuto"}
 :::

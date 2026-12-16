@@ -6,7 +6,7 @@ profile: reference
 
 # Notifiche temporanee
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.9.2 variant=outline scheme=on-surface size=1/2}
 
 La notifica temporanea comunica brevemente l’esito di un’azione sopra l’interfaccia, senza interrompere il lavoro. Per un messaggio persistente nel flusso della pagina usa un [avviso](/it/components/feedback/alerts/). Per una conferma che richiede una scelta usa una [finestra modale](/it/components/overlays-media/modal/).
 

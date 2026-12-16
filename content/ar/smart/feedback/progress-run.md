@@ -5,7 +5,7 @@ description: "اعرض النسبة المئوية بعشرة مقاطع، أو 
 
 # تقدّم المهمة
 
-:badge[sf-progress-run]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-run]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 عرض مهمة طويلة الأمد من وجهة نظر المستخدم، مثل إنشاء موقع أو تحديث أو نسخ احتياطي أو استعادة البيانات أو استيراد أو نشر أو تثبيت حزمة. يعرض المكون حالات الخطوة والأوقات، والإخراج القابل للطي، والنتيجة النهائية، وأزرار الإلغاء وإعادة المحاولة وإخفاء.
 
@@ -200,12 +200,12 @@ run.addEventListener('sf-progress-run-retry', () => job.start());
 | | |
 |:---|:---|
 | الوسم | `<sf-progress-run>`، عقد `smart.progress-run` الإصدار `1.6.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمنطقة صفحة اسمه. علامة التبويب يزور رابط الأخطاء, سجلات الخطوة, تبديل الإخراج, إخراج, نسخ, تحميل, والإجراءات في النظام. أدخل أو الفضاء ينشط زر. أدخل يتبع ارتباط الأخطاء. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-run` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-run` |
 
 ## انظر أيضًا
 

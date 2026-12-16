@@ -5,7 +5,7 @@ description: "Ofereça um painel para ajustar tamanho do texto, esquema de cores
 
 # Configurações de exibição
 
-:badge[sf-display-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-display-settings]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 O visitante pode ampliar o texto, mudar o esquema de cores, aumentar o espaçamento, ocultar imagens ou exibi-las em tons de cinza e desativar o movimento. O painel salva as escolhas e o núcleo do SIMAI Framework as aplica em todo o site, inclusive nas páginas sem o painel. Use-o quando os ajustes do dispositivo não forem suficientes, como em sites de escolas, bibliotecas e órgãos públicos que oferecem um modo de exibição para pessoas com baixa visão. Consulte [Configurações de exibição](/pt-br/guide/accessibility/display-settings/) para entender o papel do painel na acessibilidade do site.
 
@@ -131,12 +131,12 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 | | |
 |:---|:---|
 | Marca | `<sf-display-settings>`, contrato `smart.display-settings` versão `1.3.0` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Exposto como um grupo. Forneça uma etiqueta ou `aria-label`. A aba atinge o gatilho e cada botão do painel. Digite ou Espaço o ativa. No modo `disclosure`, Escape fecha o painel aberto e restaura o foco para o seu gatilho. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/display-settings` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-display-settings` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/display-settings` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-display-settings` |
 
 ## Veja também
 

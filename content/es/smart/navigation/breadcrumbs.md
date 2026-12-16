@@ -5,7 +5,7 @@ description: "Muestra la ruta desde la raíz del sitio hasta la página actual y
 
 # Ruta de navegación
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.2.11]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.2.11 variant=outline scheme=on-surface size=1/2}
 
 La ruta de navegación sitúa la página en la jerarquía del sitio. Sus enlaces llevan a las secciones superiores y el último elemento identifica la página actual. Si falta espacio, la ruta se contrae automáticamente. Puedes definirla con una cadena o con datos estructurados. Úsala a partir del tercer nivel cuando el lector necesite volver a una sección.
 
@@ -159,12 +159,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 | | |
 |:---|:---|
 | Etiqueta | `<sf-breadcrumbs>`, contrato `smart.breadcrumbs` versión `1.2.11` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio con un esqueleto de línea (`data-sf-skeleton="line"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Punto de referencia de navegación. Proporciona un rótulo o `aria-label`. Usa `Tab` para recorrer la ruta, `Enter` en los enlaces y `Enter` o `Space` en el botón con puntos suspensivos. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/breadcrumbs` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-breadcrumbs` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/breadcrumbs` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-breadcrumbs` |
 
 ## Véase también
 

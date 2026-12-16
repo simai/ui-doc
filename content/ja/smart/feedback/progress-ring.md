@@ -5,7 +5,7 @@ description: "ツールバーや一覧の行、アバターの周囲など、操
 
 # プログレスリング
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 ツールバー、サイドバー、アバターの周囲などで、0～100 の値を操作部品と同じ大きさの円で表示します。ページ本文で長い処理の進捗を示すなら[プログレスバー](/ja/smart/feedback/progress-bar/)、処理中であることしか分からない場合は[スピナー](/ja/smart/feedback/spinner/)を使います。
 
@@ -173,12 +173,12 @@ ring.setAttribute('value-text', 'ファイルのアップロードが完了し�
 | | |
 |:---|:---|
 | タグ | `<sf-progress-ring>`、契約 `smart.progress-ring`、バージョン `1.8.1` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 進捗や使用量を表すインジケーターとして読み上げられます。ラベルまたは `aria-label` が必要です。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-ring` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-ring` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-ring` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-ring` |
 
 ## 関連項目
 

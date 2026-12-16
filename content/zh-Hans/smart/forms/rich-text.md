@@ -5,7 +5,7 @@ description: "支持编写含标题、列表、链接和引用的文本。字段
 
 # 富文本
 
-:badge[sf-input-rich]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-rich]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 富文本字段支持段落、二至四级标题、粗体、斜体、链接、列表和引用，并提供格式工具栏、撤销和重做操作。字段值为 HTML，仅包含允许的标签。输入纯文本时请使用[多行文本框](/zh-hans/smart/forms/textarea/)。
 
@@ -223,12 +223,12 @@ field.addEventListener('change', () => save(field.value));
 | | |
 |:---|:---|
 | 标签 | `<sf-input-rich>`，契约 `smart.input-rich` 版本 `1.11.1` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，组件位置会显示块状占位元素（服务端输出 `data-sf-skeleton="block"`）。详见[代码加载前的占位框](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作文本框，须提供标签或 `aria-label`。`Tab` 先到工具栏（一个停靠点），再进入文本区域，最后离开字段。`←`、`→`、`Home` 和 `End` 在工具栏按钮之间移动。`Ctrl/Cmd+B` 和 `Ctrl/Cmd+I` 切换粗体和斜体；`Ctrl/Cmd+K` 打开链接输入框；`Ctrl/Cmd+Z` 撤销，`Ctrl/Cmd+Shift+Z` 或 `Ctrl/Cmd+Y` 重做。在链接输入框中按 `Enter` 应用地址，按 `Esc` 关闭。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-rich` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-rich` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-rich` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-rich` |
 
 ## 另请参阅
 

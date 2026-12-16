@@ -6,7 +6,7 @@ profile: reference
 
 # Syntaxhervorhebung
 
-:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-highlight]{value=1.11.4 variant=outline scheme=on-surface size=1/2}
 
 Die Syntaxhervorhebung färbt Code in `pre code` ein und ergänzt eine Werkzeugleiste mit Sprachbezeichnung und Kopierschaltfläche. Verwenden Sie die Komponente für Codebeispiele in Dokumentationen und Entwickleroberflächen. Für kurze Bezeichner im Fließtext genügt `code`.
 

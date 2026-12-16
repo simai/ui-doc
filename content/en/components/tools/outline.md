@@ -6,7 +6,7 @@ profile: reference
 
 # Table of contents
 
-:badge[sf-outline]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-outline]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 SIMAI Framework is retiring `sf-outline` because its name overlaps with the `--sf-outline` color role. Its classes keep their existing appearance until 2027-01-01. The first use on each page is recorded in `SF.deprecations`. For a page’s table of contents, use [Table of contents](/en/smart/navigation/contents/) (`<sf-contents>`), which marks the current section as the user scrolls.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Tag
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{value=1.10.1 variant=outline scheme=on-surface size=1/2}
 
 Il tag mostra in poco spazio una categoria, un valore selezionato, un filtro o uno stato. Di base è un’etichetta. Rendilo un pulsante solo quando è selezionabile; per un valore rimovibile aggiungi un pulsante di rimozione separato. Per un numero o uno stato nell’angolo di un altro elemento, usa un [badge](/it/components/feedback/badges/).
 

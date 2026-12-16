@@ -6,7 +6,7 @@ profile: reference
 
 # رفع الملفات
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 يقبل عنصر التحكم في تحميل الملفات ملفًا واحدًا أو أكثر من خلال منتقي ملفات النظام أو السحب والإفلات. يسرد الملفات المحددة ويعرض تقدم التحميل. يرسل التطبيق الملفات في طلبه الخاص.
 

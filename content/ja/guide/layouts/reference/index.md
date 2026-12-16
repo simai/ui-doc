@@ -16,6 +16,7 @@ description: "Composition の API、ルートの値の型、独自の型とマ�
 ## この章のページ
 
 - [ビルドと描画の API](/ja/guide/layouts/reference/api/)
+- [テキストの変換、編集と履歴](/ja/guide/layouts/reference/conversion-and-history/)
 - [ルート値の型](/ja/guide/layouts/reference/value-types/)
 - [独自の型](/ja/guide/layouts/reference/custom-type/)
 - [型マニフェスト](/ja/guide/layouts/reference/type-manifest/)

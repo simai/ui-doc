@@ -6,7 +6,7 @@ profile: reference
 
 # Codice di verifica
 
-:badge[sf-verification]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-verification]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 Il componente mostra in caselle separate i caratteri del codice ricevuto per messaggio o generato da un’app. Un unico campo nativo contiene il codice completo. In questo modo incolla, compilazione automatica da SMS, gestori di password e lettori di schermo operano sull’intero codice.
 

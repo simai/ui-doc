@@ -6,7 +6,7 @@ profile: reference
 
 # Icon buttons
 
-:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon-button]{value=1.22.1 variant=outline scheme=on-surface size=1/2}
 
 An icon button runs an action without a visible label, such as editing, deleting, or opening settings. Use it where space is limited and the icon is familiar. If the action is ambiguous, use a [button](/en/components/actions/buttons/) with a text label.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Zone de texte
 
-:badge[sf-textarea]{variant=outline scheme=on-surface size=1/2} :badge[1.9.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-textarea]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 Une zone de texte accepte un commentaire, une description ou un autre texte libre avec des ruptures de ligne. Pour une courte valeur sur une ligne, utilisez un [champ texte](/fr/components/forms/inputs/).
 

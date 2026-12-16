@@ -6,7 +6,7 @@ profile: reference
 
 # Ventana modal
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 Una ventana modal centra la atención en una tarea que requiere una respuesta, como confirmar una acción o completar un formulario breve. Mientras está abierta, el contenido que queda detrás no está disponible. Lleva los procesos largos a una página propia y usa un [mensaje emergente](/es/components/feedback/toast/) para una confirmación que no requiera respuesta.
 

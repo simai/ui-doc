@@ -6,7 +6,7 @@ profile: reference
 
 # التنقّل بين الصفحات
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 يقسم الترقيم قائمة طويلة من النتائج إلى صفحات، ويحدد الصفحة الحالية، ويوفر روابط إلى صفحات مجاورة أو محددة. ضعه مباشرة بعد القائمة التي يتحكم فيها.
 

@@ -5,7 +5,7 @@ description: "名前を指定して Material Symbols のアイコンを表示し
 
 # アイコン
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.5 variant=outline scheme=on-surface size=1/2}
 
 名前を指定して Material Symbols のシンボルを一つ表示します。読み込むのは必要なフォントのサブセットだけです。サイズ、ファミリー、塗りつぶし、線幅は SIMAI Framework 共通の属性で指定できます。押して操作するアイコンには[アイコンボタン](/ja/smart/actions/icon-buttons/)を使います。
 
@@ -153,12 +153,12 @@ Framework のローダーは各 `<sf-icon>` を監視し、`icon` の変更後�
 | | |
 |:---|:---|
 | タグ | `<sf-icon>`、契約 `smart.icon`、バージョン `1.4.5` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 意味を伝える場合は画像として読み上げられます。ラベルまたは `aria-label` を指定してください。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/icon` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-icon` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/icon` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-icon` |
 
 ## 関連項目
 

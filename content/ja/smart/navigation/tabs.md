@@ -6,7 +6,7 @@ profile: reference
 
 # タブ
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.7.3 variant=outline scheme=on-surface size=1/2}
 
 同じ階層にある複数のパネルを一度に一つずつ表示します。タブは文字列、子のマークアップ、またはデータで指定でき、キーボードとスクリーンリーダーにも対応します。
 
@@ -61,6 +61,15 @@ items の文字列はアイコンと disabled に対応します。key、count�
 size は 1/2、1（既定）、2 です。underline のラベルには左右の内側余白がなく、タブ間にそれぞれ 20、24、32px の間隔を取ります。クリック可能な高さは 32、40、48px、下線は 2、2、3px です。
 
 :::example {id="smart-components/tabs/sizes" label="サイズ段階"}
+:::
+
+### 密度
+
+`data-sf-density` • [表示密度](/ja/guide/size-and-type/density/)
+
+コンパクト密度（画面またはパネルのルートに `data-sf-density="compact"`）では、タブがボタンや入力欄とともに一段階小さくなります。専用の密度属性はなく、明示した `size` が密度より優先されます。スマートフォンでは密度が効かないため、二つの例は同じ表示になります。
+
+:::example {id="smart-components/tabs/density" label="標準密度とコンパクト" preview=inline}
 :::
 
 ### 配置
@@ -287,13 +296,13 @@ window.addEventListener('popstate', () => tabs.goTo(fromAddress()));
 
 | | |
 |:---|:---|
-| タグ | `<sf-tabs>`、契約 `smart.tabs`、バージョン `1.7.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-tabs>`、契約 `smart.tabs`、バージョン `1.7.3` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると初期領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きのタブです。Tab、矢印、Home、End、Enter、スペースで操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tabs` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tabs` |
 
 ## 関連項目
 

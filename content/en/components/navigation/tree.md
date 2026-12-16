@@ -6,7 +6,7 @@ profile: reference
 
 # Tree
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 A tree displays a hierarchy of folders, sections, or categories. Users can expand and collapse branches. Use a [menu](/en/components/navigation/menu/) for site navigation with submenus. A [list](/en/smart/content/list-item/) is usually sufficient for two levels.
 

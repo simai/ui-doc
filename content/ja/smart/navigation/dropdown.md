@@ -5,7 +5,7 @@ description: "検索、グループ、グリッドに対応した候補リスト
 
 # ドロップダウン
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.25.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.25.3 variant=outline scheme=on-surface size=1/2}
 
 検索できるリストから一つまたは複数の値を選びます。[ラジオボタン](/ja/smart/forms/radio/)や[チェックボックス](/ja/smart/forms/checkbox/)で並べるには候補が多い場合や、選択値をタグで表示する場合に使います。
 
@@ -64,6 +64,15 @@ JavaScript を使わないマークアップには[ドロップダウンの CSS 
 `size` はフォームと同じ段階から選べます。この例では `1/2`、既定の `1`、`2` を比較します。
 
 :::example {id="smart-components/dropdown/sizes" label="三つのサイズ"}
+:::
+
+### 密度
+
+`data-sf-density` • [表示密度](/ja/guide/size-and-type/density/)
+
+コンパクト密度（画面またはパネルのルートに `data-sf-density="compact"`）では、フィールドとリストの項目がボタンや入力欄とともに一段階小さくなります。専用の密度属性はなく、明示した `size` が密度より優先されます。スマートフォンでは密度が効かないため、二つの例は同じ表示になります。
+
+:::example {id="smart-components/dropdown/density" label="標準密度とコンパクト" preview=inline}
 :::
 
 ### 候補のグリッド
@@ -267,12 +276,12 @@ view.value = 'archived';
 | | |
 |:---|:---|
 | タグ | `<sf-dropdown>`、契約 `smart.dropdown`、バージョン `1.25.3` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前を付けた選択欄です。Tab、矢印、Home、End、Enter、スペース、Escape で操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/dropdown` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-dropdown` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/dropdown` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-dropdown` |
 
 ## 関連項目
 

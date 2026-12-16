@@ -57,7 +57,7 @@ Mostrar “Apenas leitura: ...” na barra de alerta e no defina `readonly` com 
 | Parte | Componente | Configuração |
 |:---|:---|:---|
 | layout de administrador | `sf-admin-shell` (pacote SIMAI Admin) | `width="read"`. As seções de configurações são linhas na coluna Site de `sf-admin-menu`. |
-| Cabeça e migalhas | [Cabeçalho de página](/pt-br/smart/composite/page-header/) | Defina `heading` A trilha vai do site para as configurações do Site. |
+| Título e caminho | [Cabeçalho da página](/pt-br/smart/composite/page-header/) | `heading` é o nome da seção; caminho: site → "Configurações do site" |
 | Formulário | [Formulário](/pt-br/smart/forms/form/) | `labels="start"`, `footer="sticky"`, e `guard`. O formulário `origin` fornece o texto. Uso `origin: {value}` ou `{locked, reason}` em um campo. Uso `propertyType: "email"` para um endereço de e-mail. |
 | Configuração arriscada | [Diálogo modal](/pt-br/smart/overlays/modal/), [Confirmação](/pt-br/smart/actions/confirm/) | `size="question"` e `sf-confirm appearance="window" status="danger"` |
 | Publicação | [Faixa de aviso](/pt-br/smart/feedback/alert-bar/), [Alteração de confirmação](/pt-br/smart/actions/confirm-change/) | Item com `level: "info"`, Pré-visual como o `action` e publicar como `acknowledge` |

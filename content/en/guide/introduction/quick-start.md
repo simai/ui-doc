@@ -5,13 +5,20 @@ description: "Build your first page without installing packages, configuring a b
 
 # Quick start
 
-You need a browser, a text editor, and a local HTTP server. Your page loads the framework files from a CDN.
+Your first page needs no packages, bundler, or server code. You need a browser,
+a text editor, and a local HTTP server. Your page loads the framework files from a CDN.
+The page must be encoded in UTF-8: SIMAI Framework supports only this encoding,
+and other encodings (such as windows-1251) are not supported.
 
 ## Build a page with Core
 
 This minimal page uses Core styles, tokens, utilities, and a class-based component.
 
-Create an empty folder and save the following file as `index.html`. The CDN serves the framework from the `@simai-studio/ui` npm package. All three URLs pin package version `5.20261203.445`, which corresponds to release `ui-22467e65a6a9`. To use another release, change the version in all three URLs. See [Pin a release](/en/guide/connection/versions/).
+Create an empty folder and save the following file as `index.html`. The CDN
+serves the framework from the `@simai-studio/ui` npm package. The example is pinned to release
+`ui-87018fb0417e`: all three URLs use package version `5.20261213.2224`,
+which corresponds to that release. To use another release, change the
+version in all three URLs (see [Pin a release](/en/guide/connection/versions/)):
 
 ```html
 <!doctype html>
@@ -21,7 +28,7 @@ Create an empty folder and save the following file as `index.html`. The CDN serv
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My first SIMAI Framework page</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +44,8 @@ Create an empty folder and save the following file as `index.html`. The CDN serv
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

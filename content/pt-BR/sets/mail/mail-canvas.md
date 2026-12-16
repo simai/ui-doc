@@ -5,7 +5,7 @@ description: "Apresente o HTML final da mensagem, alterne a largura da prévia e
 
 # Área de edição do e-mail
 
-:badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-canvas]{value=1.1.10 variant=outline scheme=on-surface size=1/2}
 
 A área de edição mostra o e-mail como ele será visto pelos destinatários. Inclui uma prévia em um quadro que impede a execução de scripts, um seletor de largura e avisos quando a prévia está desatualizada ou o e-mail é grande demais. Sobre a prévia aparecem os contornos dos blocos, uma barra de ações e uma árvore para navegação pelo teclado. O aplicativo fornece o HTML renderizado e seus dados. A área de edição informa as ações do usuário. Coloque-a no centro do editor de e-mails.
 

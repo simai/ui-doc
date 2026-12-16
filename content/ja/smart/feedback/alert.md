@@ -5,7 +5,7 @@ description: "ページ内にメッセージを表示し続けます。状態、
 
 # アラート
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.5.5 variant=outline scheme=on-surface size=1/2}
 
 操作前の警告、フォームのエラー、検証結果など、利用者が閉じるまでページに残したいメッセージに使います。画面に重ねて短時間だけ結果を示すには[トースト](/ja/smart/feedback/toast/)を使います。
 
@@ -167,12 +167,12 @@ form.prepend(alert);
 | | |
 |:---|:---|
 | タグ | `<sf-alert>`、契約 `smart.alert`、バージョン `1.5.5` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力し、コードの読み込み中はブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ステータスメッセージとして読み上げられます。名前は自動設定され、操作には `Tab` で移動できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/alert` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-alert` |
 
 ## 関連項目
 

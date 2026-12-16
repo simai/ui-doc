@@ -5,7 +5,7 @@ description: "Exiba uma coluna rolável de mensagens, comentários ou registros 
 
 # Feed
 
-:badge[sf-list-feed]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-feed]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 O feed organiza as entradas em uma coluna com rolagem e mantém as mais recentes na parte inferior. Use-o para conversas, comentários em tarefas, histórico de atividades, registros ou progresso de uma tarefa. Ao carregar entradas antigas no topo, ele preserva a posição de leitura. Uma nova entrada só aparece automaticamente na tela se o leitor já estiver no fim ou se ele próprio tiver enviado a entrada.
 
@@ -54,6 +54,16 @@ Para uma resposta chegando em pedaços, defina `growing: true` enquanto o remete
 :::
 
 ## Comportamento
+
+### Dados de uma fonte
+
+`data-sf-source` • `data-sf-fields`
+
+Com o atributo `data-sf-source`, o feed lê sozinho a fonte no servidor. Enquanto a primeira página está a caminho, no lugar do estado vazio aparece uma linha com spinner "Carregando registros". Se a leitura falhar: "Não foi possível carregar os registros" com "Tentar novamente" (evento `sf-list-feed-retry`), "Sem acesso" ou a mensagem do servidor; uma resposta sem registros mostra o estado vazio normal. Sem fonte, o mesmo é ativado pela configuração `loading` e pelo método `loadFailed()`. Mais detalhes em [Dados da página](/pt-br/guide/smart-components/data/#dados-da-página-data-sf-source).
+
+```html
+<sf-list-feed label="Histórico do pedido" data-sf-source="order-events" data-sf-endpoint="/data"></sf-list-feed>
+```
 
 ### Entradas anteriores
 
@@ -118,6 +128,7 @@ Todo método exceto `isAtLatest()` retorna um resultado: `{outcome: 'applied'}` 
 |:---|:---|:---|:---|:---|
 | `changes` | string | `content` | `content`, `revision` | Como dois escreve de uma entrada comparam (§18.4). |
 | `has-more` | booleano | não | — | O histórico anterior existe: o botão anterior mostra, e chegando ao topo pede por ele. |
+| `loading` | booleano | não | — | Primeira página a caminho: no lugar do estado vazio, sf-empty-state processing inline, spinner e "Carregando registros" (`loading-text`), e nunca "Ainda não há registros". É encerrado por `set-items` e `load-failed`. |
 | `label` | string | — | — | O nome acessível da região; vazio é “Feed” na linguagem da página. |
 | `live` | string | `polite` | `polite`, `off` | polite: uma entrada terminada de outra pessoa é anunciada uma vez. off: o hospedeiro anuncia através do `announce()`, ou nada é. |
 | `items` | lista de objetos | `[]` | — | Os itens em ordem de exibição, primeiro mais antigos; dados simples, cada um com um id. |
@@ -145,6 +156,7 @@ Cada atributo tem uma propriedade correspondente no elemento em camelCase. Por e
 | `redraw(args?: object\|string)` | objeto | Desenhe uma entrada novamente, ou todas elas, após as entradas do próprio renderizador terem sido alteradas. |
 | `requestEarlier()` | objeto | Peça histórico anterior, como o botão e chegar ao topo; nada enquanto um pedido está fora. |
 | `earlierFailed()` | objeto | O hospedeiro não pôde carregar o histórico anterior: o botão é novamente ativado. |
+| `loadFailed(args: object)` | objeto | A primeira leitura falhou e não há nada para mostrar: no lugar do estado vazio, um erro como no sf-search (sf-empty-state). `error`: fonte indisponível, "Tentar novamente" envia `retry`; `no-access`: sem acesso; `refused`: mensagem do host (`text`), sem nada para clicar. O próximo `set-items` o remove. A fonte sf.data (`data-sf-source`) o chama sozinha. |
 | `scrollToLatest(args?: object)` | objeto | Desloque para a última entrada; com foco, o foco se move para ela. |
 | `announce(args: object\|string)` | objeto | Diga algo uma vez através da região ao vivo educada do feed (cortar em 240 caracteres). |
 | `isAtLatest()` | booleano | Se o fim do feed está em visão. |
@@ -156,6 +168,7 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 | Evento | `detail` | Quando ele dispara |
 |:---|:---|:---|
 | `sf-list-feed-load-more` | `{ direction?: any, before: any }` | Histórico anterior é solicitado para: {direção: antes, antes}. Cancelá- lo é o `earlierFailed()`. |
+| `sf-list-feed-retry` | objeto vazio | "Tentar novamente" no erro (`load-failed error`; dicionário §5, `retry`): o componente mostra o indicador de carregamento e o host repete a mesma solicitação (a fonte sf.data faz isso sozinha). Cancelar o evento mantém o erro. |
 | `sf-list-feed-begun` | `{ id: any }` | Chegou uma entrada crescente (vocabulário §5. 2). |
 | `sf-list-feed-chunk` | `{ id: any, revision?: string }` | Uma entrada crescente mudou e foi desenhada novamente, no lugar. |
 | `sf-list-feed-completed` | `{ id: any }` | Ele parou de crescer inteiro. |
@@ -166,13 +179,13 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 
 | | |
 |:---|:---|
-| Marca | `<sf-list-feed>`, contrato `smart.list-feed`, versão `1.5.5` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Marca | `<sf-list-feed>`, contrato `smart.list-feed`, versão `1.6.0` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Requer um aplicativo host conectado através de uma porta e pode mudar em futuras versões. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciado como uma região de página. O componente define seu próprio nome. Teclado: `Tab`, `Enter`, `Space`, `↑`, `↓`, `Home`, `End`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-feed` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-feed` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-feed` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-feed` |
 
 ## Veja também
 

@@ -5,7 +5,7 @@ description: "通过网站提供的搜索按名称查找人员或对象，选中
 
 # 搜索选择器
 
-:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-lookup]{value=1.19.2 variant=outline scheme=on-surface size=1/2}
 
 搜索选择器按名称查找人员或对象。用户输入名称后，结果列表显示头像、名称和说明，可单选或多选。选中项以标签显示，可逐一移除。搜索由网站处理，适用于任意长度的候选列表。
 
@@ -271,12 +271,12 @@ members.addEventListener('change', (event) => {
 | | |
 |:---|:---|
 | 标签 | `<sf-input-lookup>`，契约 `smart.input-lookup` 版本 `1.19.2` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，组件位置会显示块状占位元素（服务端输出 `data-sf-skeleton="block"`）。详见[代码加载前的占位框](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作组合框，须提供标签或 `aria-label`。键入文字即可搜索。`↓` 展开列表并向下移动，`↑` 向上移动，`Home` 和 `End` 移至已打开列表的首尾。`Enter` 选择一行，单选时还会关闭列表。`Esc` 关闭列表，再按一次清空查询。在空搜索框中按 `Backspace` 移除最后一个标签。`Tab` 可经过标签的移除按钮并离开字段。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-lookup` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-lookup` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-lookup` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-lookup` |
 
 ## 另请参阅
 

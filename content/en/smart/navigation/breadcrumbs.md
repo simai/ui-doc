@@ -5,7 +5,7 @@ description: "Show the path from the site root to the current page and collapse 
 
 # Breadcrumbs
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.2.11]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.2.11 variant=outline scheme=on-surface size=1/2}
 
 Breadcrumbs show where a page fits in the site hierarchy. They link to its parents and end with the current page’s name. Long paths collapse automatically. Supply the path as a string or structured data. Use breadcrumbs below the second level when people need a way back to a section.
 
@@ -159,12 +159,12 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-breadcrumbs>`, contract `smart.breadcrumbs` version `1.2.11` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a line skeleton (`data-sf-skeleton="line"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Navigation landmark. Supply a label or `aria-label`. Use `Tab` to navigate, `Enter` on links, and `Enter` or `Space` on the ellipsis button. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/breadcrumbs` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-breadcrumbs` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/breadcrumbs` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-breadcrumbs` |
 
 ## See also
 

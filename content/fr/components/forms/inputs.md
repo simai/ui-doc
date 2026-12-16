@@ -6,7 +6,7 @@ profile: reference
 
 # Champs de texte
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{value=1.14.4 variant=outline scheme=on-surface size=1/2}
 
 Un champ texte accepte une valeur courte sur une ligne, comme un nom, une adresse e-mail, un mot de passe ou une requête de recherche. Pour les ruptures de ligne, utilisez un [zone de texte](/fr/components/forms/textarea/). Pour les nombres ajustés par incréments, utilisez un [champ de quantité](/fr/components/forms/quantity/).
 

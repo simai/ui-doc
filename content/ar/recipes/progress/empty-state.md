@@ -53,7 +53,7 @@ description: "اشرح السبب وقدّم خطوة تالية واحدة عن
 
 | العنصر | المكوّن | الإعداد |
 |:---|:---|:---|
-| العنوان القسم | [عنوان الصفحة](/ar/smart/composite/page-header/) | في حال عدم وجود أي سجلات – بدون `count` وبدون زر في `actions`: الإجراء واحد، في الشاشة الفارغة. |
+| عنوان القسم | [ترويسة الصفحة](/ar/smart/composite/page-header/) | ما دامت لا توجد سجلات: من دون `count` ومن دون زر في `actions`؛ الإجراء واحد، في الشاشة الفارغة |
 | شاشة فارغة | [حالة فارغة](/ar/smart/feedback/empty-state/) | `kind="no-data"` `size="2"` `heading-level="2"`، `heading` و `text` |
 | أول عمل | [الزر](/ar/smart/actions/buttons/) | في سلاط `actions`نظرة على الصمت |
 | الموضع | الإطار | `radius-surface border border-outline-variant` في قائمة المستقبل |

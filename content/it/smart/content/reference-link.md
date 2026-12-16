@@ -5,7 +5,7 @@ description: "Apre un indirizzo e mostra accanto al nome un breve contesto, come
 
 # Link di riferimento
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.3.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.3.6 variant=outline scheme=on-surface size=1/2}
 
 Un link di riferimento mostra la destinazione e un dato che aiuta a riconoscerla, per esempio un percorso, la fonte o il numero di un documento. Usalo quando è importante sapere in anticipo dove porta. Per un normale rimando nel testo è sufficiente un link; per un’azione priva di indirizzo usa un pulsante.
 
@@ -26,7 +26,7 @@ Fornisci un’etichetta e un indirizzo:
 
 In `label` scrivi il nome della destinazione. In `text` aggiungi un percorso, un dominio o un numero di sezione. Con `href` il link è navigabile; in sua assenza l’etichetta è semplice testo. Gli slot `label` e `text` consentono di fornire markup personalizzato.
 
-Con `target` scegli la finestra di destinazione. Il valore predefinito è `_self`. Quando apri un’altra finestra, il componente aggiunge `rel="noopener noreferrer"`.
+Con `target` scegli la finestra di destinazione. Il valore predefinito è `_self`. Quando apri un’altra finestra, il componente aggiunge `rel="noopener noreferrer"`. Con `target="_blank"` dopo l’etichetta compare il simbolo di nuova scheda e al nome accessibile vengono aggiunte le parole «(si apre in una nuova scheda)» nella lingua della pagina.
 
 ## Varianti
 
@@ -84,12 +84,18 @@ Con `disabled` l’etichetta viene visualizzata senza un link attivo: non riceve
 
 ### Clic
 
-Usa `onClick(handler)` per ascoltare il normale evento `click`. Il componente non emette eventi specifici.
+`onClick(handler)` collega un gestore al normale evento `click`; il componente
+non ha eventi propri. Fai clic sul link: il gestore dell’esempio annulla la
+navigazione e scrive l’indirizzo nel registro.
+
+:::example {id="smart-components/reference-link/click" label="Gestore del clic" preview=sandbox log_console=true log_open=false}
+:::
 
 ## Accessibilità
 
 - Il nome accessibile viene da `label`. L’informazione di `text` resta separata: se serve per capire il link, riunisci i due significati in `aria-label`.
-- Con `target="_blank"` il componente segnala l’apertura in una nuova scheda. Per un nome personalizzato usa una dicitura completa, per esempio «Codice sorgente, si apre in una nuova scheda».
+- Un link che si apre in una nuova scheda (`target="_blank"`) lo segnala da
+  solo: al suo nome vengono aggiunte le parole «(si apre in una nuova scheda)».
 - L’icona è decorativa e nascosta ai lettori di schermo.
 - Con `Tab` raggiungi il link e con `Invio` lo segui. Un link disabilitato espone `aria-disabled="true"` ed è escluso dalla sequenza di Tab.
 
@@ -137,12 +143,12 @@ Il componente non emette eventi propri. Per gli eventi comuni vedi [Modello del 
 | | |
 |:---|:---|
 | Tag | `<sf-reference-link>`, contratto `smart.reference-link`, versione `1.3.6` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Viene annunciato come link. Assegna un’etichetta o un nome con `aria-label`. Il link attivo è raggiungibile con Tab. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/reference-link` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-reference-link` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/reference-link` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-reference-link` |
 
 ## Vedi anche
 

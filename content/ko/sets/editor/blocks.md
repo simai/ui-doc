@@ -18,7 +18,7 @@ description: "SIMAI Framework 내장 유형과 함께 페이지 및 레이아웃
 
 세트는 SIMAI 프레임 워크의 리포지토리, 폴더 [`kits/block/`](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block)에 있습니다 : 시작하는 템플릿, 발전기 및 개발자가 자신의 블록에서 시작하는 검사. 링크는이 문서가 수집 된 출력 `ui-1ed6b6c9a040`로 이동합니다. 이러한 도구는 SIMAI 프레임 워크 (`src/`) 출력 이외에 위치하고 있으며, 배달에 수집되지 않으며 모듈 버전은 변경되지 않습니다.
 
-단지 수집 수단으로 만든 블록의 예는 `sample.quote` (작가와 인용) 및 `sample.cards` (데이터 블록 : 카탈로그의 위치, 옵션, 배치 매개 변수, 지정된 위치 및 호스트에 대한 링크). 그들은 `src/core/kits/block/`에 있으며 전체 공급에 포함됩니다 : `distr/core/kits/block/sample-quote/` 및 `distr/core/kits/block/sample-cards/` `@simai-studio/ui` 패키지. 호스트는 CDN에서 다운로드 할 수 있습니다, 예를 들어 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
+단지 수집 수단으로 만든 블록의 예는 `sample.quote` (작가와 인용) 및 `sample.cards` (데이터 블록 : 카탈로그의 위치, 옵션, 배치 매개 변수, 지정된 위치 및 호스트에 대한 링크). 그들은 `src/core/kits/block/`에 있으며 전체 공급에 포함됩니다 : `distr/core/kits/block/sample-quote/` 및 `distr/core/kits/block/sample-cards/` `@simai-studio/ui` 패키지. 호스트는 CDN에서 다운로드 할 수 있습니다, 예를 들어 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/kits/block/sample-quote/type.json`.
 
 ## 빠른 시작
 
@@ -87,6 +87,11 @@ node kits/block/check.mjs ../acme-blocks/price-card
 | 전체 숫자 | `integer` 1 | 필요하지 않음; 필요 `min` 그리고 `max` | 숫자 필드 |
 | 텍스트 | `string` 2 | 선택 사항입니다. 길이는 `max_length`으로 제한해야 하며 최대 2,000자입니다. | 텍스트 필드 |
 | 스위치 | `boolean` 1 | 아니요. | 스위치 스위치; `false` 기록되지 않음 |
+
+필드의 선택 키 두 가지:
+
+- `property.format: "media"` — 호스트가 자체 저장소에서 채울 수 있는 주소 필드입니다. 업로드하면 `media:<id>` 참조가 들어갑니다. 이런 필드에 일반 주소를 넣어도 유효합니다. `content.figure`와 `content.media`의 `src`, `content.file`의 `href`가 이렇게 선언되어 있습니다.
+- `each: "column"` — 표의 열별 값입니다. 블록의 표 필드 열마다 항목이 하나씩 있는 배열이며, 각 항목은 필드 종류의 값입니다. 선택과 정수만 이 방식을 쓸 수 있고(그 밖에는 `editor_each_kind`), 표 필드가 따로 옆에 있어야 하며 그 필드 자체가 표 필드여서는 안 됩니다(`editor_each_no_table`). 이런 필드는 표와 함께 편집하며 별도의 대체 폼 필드가 없습니다. 배열 대신 값 하나를 넣으면 모든 열에 같은 값을 적용한 것으로 읽습니다.
 
 `owner`는 블록 소유자(`<제품>/<이름>`)입니다. 내장 필드의 소유자는 `simai/framework`이어야 하며, 그렇지 않으면 `editor_owner_foreign`가 반환됩니다. 라벨은 매니페스트에 직접 적지 않고 번역 문자열로 제공합니다. `words.json`에 언어별 `label_key`, `help_key`과 각 선택 항목의 `<label_key>.<choice>`을 지정합니다. 호스트는 다른 컴포넌트와 같은 방식으로 문자열을 등록합니다.
 

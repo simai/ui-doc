@@ -6,7 +6,7 @@ profile: reference
 
 # Tags
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{value=1.10.1 variant=outline scheme=on-surface size=1/2}
 
 Ein Tag kennzeichnet platzsparend eine Kategorie, einen ausgewählten Wert, einen Filter oder einen Status. Ein rein beschriftender Tag benötigt keine Schaltfläche. Verwenden Sie eine Schaltfläche für auswählbare Tags und eine separate Entfernen-Schaltfläche für entfernbare Werte. Zahlen oder Status in der Ecke eines anderen Elements zeigt ein [Badge](/de/components/feedback/badges/).
 

@@ -6,7 +6,7 @@ profile: reference
 
 # カード
 
-:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-card]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 カードは、タイトル、段落、リスト、アクションを複数のブロックとして一つの領域にまとめて、細かい境界線と丸い角を持つように表示します。ページ内の他の部分からこのブロックグループを離す必要があるとき（商品カタログ内の商品、プラン、タイムライン内の記録など）に使用します。このコンポーネントには独自のJavaScriptは存在しません。
 

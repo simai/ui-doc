@@ -6,7 +6,7 @@ profile: reference
 
 # ステータスドット
 
-:badge[sf-dot]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dot]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 状態を色で示すことで、人やサービスが利用可能かどうか、作業が進行中かどうか、そしてその結果がどうであったかを示します。リストの項目やテキストバージョンの[バージョン](/ja/components/feedback/badges/)がスペースを消費しすぎる場面に適しています。
 

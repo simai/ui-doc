@@ -6,7 +6,7 @@ profile: reference
 
 # العرض الشجري
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 تعرض الشجرة تسلسلًا هرميًا للمجلدات أو الأقسام أو الأصناف. يمكن للمستخدمين توسيع وانهيار الفروع. استخدم [القائمة](/ar/components/navigation/menu/) للتنقل في الموقع باستخدام القوائم الفرعية. عادة ما يكون [قائمة](/ar/smart/content/list-item/) كافياً لمستويين.
 

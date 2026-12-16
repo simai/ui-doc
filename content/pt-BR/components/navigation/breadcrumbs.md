@@ -6,7 +6,7 @@ profile: reference
 
 # Trilha de navegação
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.3.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.3.7 variant=outline scheme=on-surface size=1/2}
 
 A trilha de navegação mostra o caminho da página inicial até a página atual e permite acessar qualquer nível superior. Ela complementa o [menu](/pt-br/components/navigation/menu/) ao mostrar a hierarquia do site, independentemente do histórico de navegação.
 

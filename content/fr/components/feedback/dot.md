@@ -6,7 +6,7 @@ profile: reference
 
 # Pastille d’état
 
-:badge[sf-dot]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dot]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Un point d'état utilise la couleur pour indiquer si une personne ou un service est disponible, le travail est en cours ou une opération a terminé avec un résultat particulier. Utilisez-le dans les lignes de liste ou d'autres endroits où un texte [badge](/fr/components/feedback/badges/) prendrait trop d'espace.
 

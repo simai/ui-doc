@@ -5,7 +5,7 @@ description: "Die Sprache der Website über eine Schaltfläche mit aktuellem Kü
 
 # Sprachauswahl
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{value=1.10.4 variant=outline scheme=on-surface size=1/2}
 
 Mit der Sprachauswahl wechseln Besucher die Sprache der Website. In der Kopfzeile öffnet eine Schaltfläche mit Symbol und aktuellem Sprachkürzel („DE ▾“) das Menü. Ab acht Sprachen steht eine Suche bereit. Auf einer Einstellungsseite können Sie alle Sprachen nebeneinander anzeigen, in einem Formular als Feld. Typische Einsatzorte sind die Kopfzeile und die Profileinstellungen.
 
@@ -88,6 +88,18 @@ Bei `mode="inline"` zeigt `labels="code"` Kürzel wie DE · EN · AR. Der zugän
 Wählen Sie `size` aus der gemeinsamen Skala: `1/3`, `1/2`, `1` (Standard), `2` oder `3`. Schaltfläche und Inline-Liste entsprechen einer [Schaltfläche](/de/smart/actions/buttons/) derselben Größe. Menüzeilen sind bis `1/2` kompakt, ab `1` höher. In der Kopfzeile passt `1/2` zum benachbarten Designumschalter.
 
 :::example {id="smart-components/language/sizes" label="Größen von 1/3 bis 3" preview=inline}
+:::
+
+### Dichte
+
+`data-sf-density` • [Dichte](/de/guide/size-and-type/density/)
+
+Bei kompakter Dichte – `data-sf-density="compact"` an der Wurzel des Bildschirms oder des
+Bereichs – sinkt der Sprachumschalter zusammen mit Schaltflächen und Feldern um eine Stufe. Ein eigenes
+Dichteattribut gibt es nicht; ein ausdrückliches `size` hat Vorrang vor der Dichte. Auf dem Telefon sind beide
+Muster gleich: Dort wirkt die Dichte nicht.
+
+:::example {id="smart-components/language/density" label="Normal und kompakt" preview=inline}
 :::
 
 ## Zustände
@@ -211,7 +223,7 @@ Bei wenig Platz in der Kopfzeile können Sie die Sprache zusammen mit Design und
 
 ### In der Fußzeile
 
-In der Fußzeile zeigt `trigger="name"` den Sprachnamen als Link, der Textfarbe und Größe seiner Umgebung übernimmt. Mit `size="1/2"` passt er zu kleinem Fußzeilentext. Er öffnet dasselbe Menü wie die Schaltfläche in der Kopfzeile.
+In der Fußzeile steht die Sprache neben anderen Links: `trigger="name"` zeigt den Namen der aktuellen Sprache als Link in Farbe und Größe seiner Umgebung, daher bestimmt der kleine Fußzeilentext auch seine Größe. Er öffnet dasselbe Menü wie die Schaltfläche in der Kopfzeile.
 
 :::example {id="smart-components/language/footer" label="Sprache in der Fußzeile" preview=sandbox log="change" log_console=true log_open=false}
 :::
@@ -235,10 +247,11 @@ Arabisch, Hebräisch, Persisch, Urdu und weitere von rechts nach links geschrieb
 
 | Attribut | Typ | Standardwert | Werte | Wirkung |
 |:---|:---|:---|:---|:---|
-| `languages` | Zeichenfolge | leer | — | BCP-47-Codes, durch Leerzeichen oder Kommas getrennt, etwa „de en ar“ oder „pt-BR“. Einträge zeigen Eigenbezeichnung und lokalisierten Namen. Die Komponente liefert Namen für 56 Sprachen aus `data/names.json` (CLDR). Für weitere Sprachen fragt sie `Intl.DisplayNames` ab. Einträge aus `items` haben Vorrang. |
-| `href` | Zeichenfolge | leer | — | URL-Muster mit `{code}`, z. B. `/{code}/`. Individuelle URLs in den Einträgen haben Vorrang. Bei einer URL wechselt der Browser die Seite, anstatt die Sprache lokal anzuwenden. |
+| `languages` | Zeichenfolge | leer | — | Sprachen als BCP-47-Codes, durch Leerzeichen oder Komma getrennt: „ru en de ar“, „pt-BR“. Jede wird in sich selbst und auf Englisch benannt: Die Namen der 56 unterstützten Sprachen liefert die Komponente mit (`data/names.json`, CLDR), jede andere benennt der Browser (`Intl.DisplayNames`). Ein gesetztes `published` tritt an seine Stelle, ein gesetztes `items` an die Stelle beider. |
+| `published` | Zeichenfolge | leer | — | Veröffentlichte Sprachen der Website als Codes („en ru ar“; jeder ist eine Locale, ein Slug oder ein Alias des SIMAI-Sprachregisters): Umschalter nach §6 des Lokalisierungsstandards (1.10.0). Die Liste stammt aus dem Register (`SF.locales`, Kern): veröffentlichte Sprachen in der Reihenfolge des Registers, jede unter ihrem Namen aus dem Register in sich selbst, mit dem Slug des Registers als Adresssegment (zh-Hans – zh-hans) und der Schreibrichtung aus dem Register; ein Code, den das Register nicht kennt, wird übersprungen (Entscheidung des Eigentümers C278). Tritt an die Stelle von `languages`; ein gesetztes `items` tritt an die Stelle beider. Mit einem Kern, der das Register nicht veröffentlicht, werden die Codes wie `languages` gelesen. |
+| `href` | Zeichenfolge | leer | — | Adresse der Website in jeder Sprache als Muster: `{code}` ist der BCP-47-Sprachcode, `{slug}` sein Adresssegment (Slug des Registers, `zh-hans`; sonst der Code in Kleinbuchstaben), `{path}` der Rest des Pfads dieser Seite. „/{code}/“ ergibt /ru/ und /en/; „/{slug}/{path}“ ist die Regel aus §6 des Lokalisierungsstandards (1.10.0): Auf /ru/framework/button/?tab=api#props führt die englische Zeile zu /en/framework/button/?tab=api#props – das Sprachsegment wird ersetzt, Pfadrest, Abfrage und Anker bleiben erhalten (beginnt der Pfad der Seite nicht mit einer Sprache, bleibt nichts erhalten). Eine Sprache mit eigenem `href` behält es. Zu einer Sprache mit Adresse wird navigiert, statt sie auf der Seite anzuwenden, und ihre Menüzeile ist ein echter Link: ein Anker mit diesem `href`, `hreflang` und `aria-current="page"` bei der Sprache, in der die Seite geöffnet ist. |
 | `missing` | Zeichenfolge | leer | — | Codes der Sprachen ohne Übersetzung, etwa `ru fr`. Sie bleiben mit einem Hinweis auf die jeweilige Startseite im Menü. |
-| `home` | Zeichenfolge | leer | — | Muster für die Startseite einer Sprache ohne Übersetzung, etwa `/{code}/`. Fehlt es, wird das individuelle `href` verwendet. |
+| `home` | Zeichenfolge | leer | — | Adresse der Startseite der Website in jeder Sprache als Muster mit `{code}` oder `{slug}` („/{slug}/“): Ziel einer Sprache aus `missing`. Fehlt es, führt eine fehlende Sprache zu ihrem eigenen `href`. |
 | `mode` | Zeichenfolge | `auto` | `auto`, `inline`, `menu`, `search`, `field` | `auto`: ab zwei Sprachen Schaltfläche mit aktuellem Kürzel und Menü, ab acht mit Suche, mobil als Panel am unteren Rand. `inline`: segmentierte Auswahl für Einstellungen, mit Pfeiltasten, Eingabe und Leertaste. `field`: Formularfeld mit darüberliegender Beschriftung (`sf-dropdown`, C142 (8)). `menu` und `search` setzen die Menüform fest. Bei einer einzigen Sprache erscheint in allen Modi kein Bedienelement. |
 | `inline-max` | Ganzzahl | `1` | ab 1 | Höchstzahl von Sprachen, die `auto` als segmentierte Auswahl darstellt. Beim Standard 1 (seit 1.4.0) gibt es keine automatische Inline-Liste: Ab zwei Sprachen erscheint die Menüschaltfläche. Für eine Einstellungsseite lässt sich `mode="inline"` ausdrücklich setzen. |
 | `search-from` | Ganzzahl | `8` | ab 2 | Mindestanzahl von Sprachen für das Suchfeld im automatischen Menü. |
@@ -276,19 +289,19 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | Ereignis | `detail` | Auslöser |
 |:---|:---|:---|
-| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | Anforderung vor dem Wechsel. Ein Abbruch erhält die bisherige Sprache. Eine Website mit eigenem Router oder gleichbleibendem Pfad kann abbrechen und die Zieladresse selbst öffnen. Andernfalls übernimmt `value` den Code, `remember` speichert ihn bei Bedarf. Die Komponente öffnet `href` oder setzt bei `apply="page"` die Seitensprache. |
+| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | Sprache gewählt: Anforderung, die vor jeder Änderung gesendet wird. Abgebrochen – nichts ändert sich (der Umschalter springt zurück); eine Website, die selbst navigiert (Router, Docara-Seite, die den Pfad erhält), bricht ab und navigiert. Nicht abgebrochen – der Wert entspricht dem Code, `remember` speichert ihn, und das Element navigiert zu `href` (eine Menü-Linkzeile, die in einem neuen Tab geöffnet wird, sendet kein change) oder wendet mit `apply page` die Sprache auf die Seite an. Name zum Binden. |
 
 ### Komponentendaten
 
 | | |
 |:---|:---|
-| Tag | `<sf-language>`, Vertrag `smart.language`, Version `1.9.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-language>`, Vertrag `smart.language`, Version `1.10.4` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Benannte Optionsgruppe. In der Inline-Liste erreicht Tab die Auswahl. Pfeiltasten, Pos1 und Ende bewegen den Fokus, Eingabe oder Leertaste wählt aus. Im Menümodus fokussiert Tab den Auslöser. Eingabe oder Leertaste öffnet, Pfeiltasten navigieren, ein Buchstabe springt zu einem Eintrag, Eingabe wählt aus und Escape schließt und gibt den Fokus zurück. Die gewählte Zeile bleibt sichtbar. Ohne Suchfeld erhält sie den Fokus, mit Suche zuerst das Feld. Pfeil abwärts wechselt vom Feld in die Liste. Auf Smartphones erhält beim Öffnen der durchsuchbaren Liste zunächst die gewählte Zeile den Fokus, damit die Tastatur geschlossen bleibt. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/language` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-language` |
 
 ## Siehe auch
 

@@ -5,7 +5,7 @@ description: "Recherchez et triez les courriels de l’éditeur. Chaque ligne pe
 
 # Liste des courriels
 
-:badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-letters]{value=1.1.3 variant=outline scheme=on-surface size=1/2}
 
 La liste affiche les e-mails de la personne. Elle permet de chercher par titre, de changer l’ordre et d’ouvrir un e-mail depuis sa ligne. Le menu ⋯ propose de copier, renommer et supprimer. La liste communique le choix. L’application fournit, conserve et modifie les e-mails. Utilisez la liste sur la page d’accueil de l’éditeur d’e-mails.
 

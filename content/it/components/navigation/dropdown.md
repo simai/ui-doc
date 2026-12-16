@@ -6,7 +6,7 @@ profile: reference
 
 # Menu a discesa
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.18.5 variant=outline scheme=on-surface size=1/2}
 
 Il menu a discesa permette di scegliere uno o più valori occupando poco spazio. L’etichetta del campo indica che cosa scegliere. Se le opzioni sono poche e possono restare visibili sullo schermo, usa [pulsanti di opzione](/it/components/forms/radio/) o [caselle di controllo](/it/components/forms/checkbox/).
 

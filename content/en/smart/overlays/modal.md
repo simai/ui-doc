@@ -6,7 +6,7 @@ profile: reference
 
 # Modal dialog
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.11.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.11.6 variant=outline scheme=on-surface size=1/2}
 
 A modal dialog presents a single, bounded task, such as confirming an action, filling out a short form, or viewing details. While it is open, the underlying page is unavailable and focus stays in the dialog. Closing it returns focus to the previous location. The application supplies the data and defines what the actions do. Use a separate page for a long, independent workflow.
 
@@ -264,13 +264,13 @@ Events fire on the element and bubble. Event names use verbs from the [shared vo
 
 | | |
 |:---|:---|
-| Tag | `<sf-modal>`, contract `smart.modal` version `1.11.4` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-modal>`, contract `smart.modal` version `1.11.6` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product validation is pending, and the component may change in future releases. |
 | Before the code loads | No placeholder. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a dialog. Provide a label or `aria-label`. Keyboard controls include `Tab`, `Shift+Tab`, and `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/modal` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-modal` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/modal` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-modal` |
 
 ## See also
 

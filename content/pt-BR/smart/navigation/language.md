@@ -5,7 +5,7 @@ description: "Troque o idioma do site pelo botão com o código do idioma atual.
 
 # Seletor de idioma
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{value=1.10.4 variant=outline scheme=on-surface size=1/2}
 
 O seletor permite mudar o idioma do site. No cabeçalho, um botão com ícone e código do idioma atual, como “PT ▾”, abre o menu. A busca aparece a partir de oito idiomas. Em configurações, os idiomas podem ser exibidos em linha. Em um formulário, use um campo. O cabeçalho do site e as configurações de perfil são locais comuns para o seletor.
 
@@ -88,6 +88,15 @@ Com o `mode="inline"`, o `labels="code"` mostra códigos como EN · DE · AR. Ca
 Escolha o `size` da escala compartilhada: `1/3`, `1/2`, `1` (por padrão), `2` ou `3`. O botão e a lista de linhas correspondem a um [Botão](/pt-br/smart/actions/buttons/) do mesmo tamanho. Os menus usam linhas compactas até `1/2` e linhas mais altas do `1`. Num cabeçalho do site, o `1/2` corresponde ao interruptor do tema vizinho.
 
 :::example {id="smart-components/language/sizes" label="Tamanhos de 1/3 a 3" preview=inline}
+:::
+
+### Densidade
+
+`data-sf-density` • [densidade](/pt-br/guide/size-and-type/density/)
+
+Na densidade compacta (`data-sf-density="compact"` na raiz da tela ou do painel), o seletor de idioma recua um nível junto com os botões e campos. Não há um atributo de densidade separado; um `size` explícito prevalece sobre a densidade. No celular, os dois exemplos são iguais: lá a densidade não tem efeito.
+
+:::example {id="smart-components/language/density" label="Normal e compacta" preview=inline}
 :::
 
 ## Estados
@@ -211,7 +220,7 @@ Em um cabeçalho lotado, coloque a língua ao lado do tema e tamanho do texto em
 
 ### Num pé de rodapé
 
-Num rodapé, o `trigger="name"` mostra o nome do idioma como um link que herda a cor e o tamanho locais. Use o `size="1/2"` ao lado do texto do rodapé pequeno. Ele abre o mesmo menu que o botão de cabeçalho.
+Em um rodapé, o idioma fica ao lado de outros links: `trigger="name"` mostra o nome do idioma atual como um link com a cor e o tamanho do seu lugar, então o texto pequeno do rodapé também define o tamanho dele. O menu é o mesmo do botão do cabeçalho.
 
 :::example {id="smart-components/language/footer" label="Idioma no rodapé" preview=sandbox log="change" log_console=true log_open=false}
 :::
@@ -235,10 +244,11 @@ O árabe, o hebraico, o persa, o urdu e outros idiomas da direita à esquerda de
 
 | Atributo | Tipo | Padrão | Valores | Descrição |
 |:---|:---|:---|:---|:---|
-| `languages` | string | vazio | — | As linguagens, como códigos BCP 47 separados por espaços ou vírgulas: “ru en de ar”, “pt-BR”. Cada uma é nomeada por si mesma e em inglês: os nomes das 56 linguagens que o componente suporta estão incluídos com ele (data/names.json, CLDR), os nomes do navegador (Intl.DisplayNames) indicam qualquer outra. Quando fornecidos, os itens assumem seu lugar |
-| `href` | string | vazio | — | O endereço do site em cada idioma, como um padrão com {code}: “/{code}/” resulta em /ru/ e /en/. Um idioma com seu próprio href o mantém. Um idioma com href é seguido, não aplicado na página |
+| `languages` | string | vazio | — | Idiomas como códigos BCP 47 separados por espaço ou vírgula: "ru en de ar", "pt-BR". Cada um é nomeado no próprio idioma e em inglês: os nomes dos 56 idiomas suportados vêm com o componente (`data/names.json`, CLDR), e qualquer outro é nomeado pelo navegador (`Intl.DisplayNames`). Um `published` definido ocupa o seu lugar, e um `items` definido ocupa o lugar de ambos. |
+| `published` | string | vazio | — | Idiomas publicados do site como códigos ("en ru ar"; cada um é uma localidade, slug ou alias do registro de idiomas do SIMAI): o seletor do §6 do padrão de localização (1.10.0). A lista vem do registro (`SF.locales`, núcleo): os idiomas publicados na ordem do registro, cada um com seu nome do registro no próprio idioma, com o slug do registro como segmento do endereço (zh-Hans: zh-hans) e a direção de escrita do registro; um código ausente do registro é ignorado (decisão do proprietário C278). Ocupa o lugar de `languages`; um `items` definido ocupa o lugar de ambos. Com um núcleo que não publica o registro, os códigos são lidos como `languages`. |
+| `href` | string | vazio | — | Endereço do site em cada idioma como modelo: `{code}` é o código de idioma BCP 47, `{slug}` é seu segmento de endereço (slug do registro, `zh-hans`; caso contrário, o código em minúsculas), `{path}` é o restante do caminho desta página. "/{code}/" gera /ru/ e /en/; "/{slug}/{path}" é a regra do §6 do padrão de localização (1.10.0): em /ru/framework/button/?tab=api#props, a linha do inglês leva a /en/framework/button/?tab=api#props; o segmento do idioma é substituído, e o restante do caminho, a consulta e a âncora são mantidos (se o caminho da página não começa com o idioma, nada é mantido). Um idioma com `href` próprio o mantém. Um idioma com endereço é navegado, e não aplicado na página, e sua linha do menu é um link real: uma âncora com esse `href`, `hreflang` e `aria-current="page"` no idioma em que a página está aberta. |
 | `missing` | string | vazio | — | Lista códigos cujas traduções estão ausentes, como o `de fr`. Eles permanecem no menu com uma nota que selecionando um abre a sua página inicial do idioma. |
-| `home` | string | vazio | — | O endereço da página principal do site em cada idioma, como um padrão com {code} (“/{code}/”): onde um idioma ausente é direcionado. Não definido, um idioma ausente é redirecionado para o próprio href |
+| `home` | string | vazio | — | Endereço da página principal do site em cada idioma, como modelo com `{code}` ou `{slug}` ("/{slug}/"): para onde leva um idioma de `missing`. Se não definido, um idioma ausente leva ao próprio `href`. |
 | `mode` | string | `auto` | `auto`, `inline`, `menu`, `search`, `field` | O aspecto. auto: duas línguas e mais são um botão com o código atual (“RU ▾”) e um menu (menu), oito e mais o menu com busca (busca), em um telefone uma folha no fundo — um botão para cada contagem. inline é o interruptor segmentado, para uma página de configurações onde cada língua está visível (os ícones se movem, Enter ou Space seleciona); campo é um campo de formulário (sf-dropdown com seu rótulo acima, C142 (8)); menu e busca fixam esses aspectos. Uma língua não desenha nada em nenhum modo |
 | `inline-max` | inteiro | `1` | 1 ou maior | No modo automático, a maioria dos idiomas desenhados como um interruptor segmentado; 1, o padrão desde 1.4.0, nunca: auto desenhar o botão e menu de dois idiomas. Uma página de configurações escreve modo="inline" para o interruptor |
 | `search-from` | inteiro | `8` | 2 ou superior | No modo automático, o número de idiomas a partir dos quais o menu tem um campo de pesquisa |
@@ -276,19 +286,19 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 
 | Evento | `detail` | Quando ele dispara |
 |:---|:---|:---|
-| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | Foi escolhida uma língua: o pedido, enviado antes de qualquer mudança. Cancelado, nada muda (o interruptor volta atrás) -- um site que navega por si mesmo (um router, uma página Docara que mantém o seu caminho) a cancela e vai. Não cancelado, o valor é o código, lembre-se de mantê-lo, e o elemento vai para href, ou com a página de aplicação aplica a língua à página. O nome a vincular |
+| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | Um idioma foi escolhido: a solicitação, enviada antes de qualquer alteração. Se cancelado, nada muda (o seletor volta); um site que navega sozinho (um roteador, uma página Docara que mantém o caminho) o cancela e navega. Se não cancelado, o valor é o código, `remember` o guarda, e o elemento navega para `href` (uma linha-link do menu aberta em nova aba não envia change) ou, com `apply page`, aplica o idioma à página. Nome para vincular. |
 
 ### Sobre o componente
 
 | | |
 |:---|:---|
-| Marca | `<sf-language>`, contrato `smart.language` versão `1.9.0` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Marca | `<sf-language>`, contrato `smart.language` versão `1.10.4` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de blocos (`data-sf-skeleton="block"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Grupo de rádio nomeado. No modo inline A aba atinge a seleção, setas e Home/ Fim move foco, e Digite ou Espaço seleciona. No modo de menu A aba atinge o gatilho. Digite ou Space abre, setas se movem, digite saltos para uma língua, Digite seleções e Escape restaura o foco para o gatilho. A linha selecionada é mantida visível e recebe foco sem pesquisa. Com a pesquisa, o campo recebe foco e Baixo atinge as linhas. Uma folha de telefone pesquisable inicialmente concentra a linha selecionada para manter o teclado fechado. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/language` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-language` |
 
 ## Veja também
 

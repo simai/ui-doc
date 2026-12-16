@@ -5,7 +5,7 @@ description: "The view set’s sf-view-cards displays records in a grid with a c
 
 # Cards
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 The cards view displays records in a grid with as many columns as fit the available width. Each card has a cover image from a file field, a title, and up to four fields. Show more below the grid requests another page from the application and appends the records. Use cards for records users recognize by image, such as products, photos, or documents with covers.
 
@@ -71,7 +71,7 @@ Arrow keys navigate the grid by row. Enter opens a record, Space selects a card,
 
 ## API reference
 
-This reference comes from the `view` package component manifest in release `view-b3726e054f88`, built on Framework release `ui-22467e65a6a9`. It updates with the release. To correct a description, update the manifest.
+This reference comes from the `view` package component manifest in release `view-b3726e054f88`, built on Framework release `ui-87018fb0417e`. It updates with the release. To correct a description, update the manifest.
 
 Each attribute has a corresponding camelCase element property, for example `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 

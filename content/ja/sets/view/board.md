@@ -5,7 +5,7 @@ description: "view セットの sf-view-board はフィールド値別にレコ�
 
 # ボード
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 ボードでは、注文状況、選択肢、担当者、はい・いいえなど、ある1つのフィールドの値ごとにレコードを列に分けます。1枚のカードが1件のレコードに対応します。カードを別の列に移すと、アプリケーションが変更後の値を保存します。列の見出しには名前、レコード件数、金額の合計が表示されます。画面上では「かんばん」と呼ばれます。レコードが複数の段階を経る場合に使います。
 
@@ -94,7 +94,7 @@ board.addEventListener('sf-view-board-move', async (event) => {
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-87018fb0417e` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

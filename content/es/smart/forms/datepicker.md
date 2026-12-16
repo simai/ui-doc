@@ -5,7 +5,7 @@ description: "Selecciona una fecha, fecha y hora, hora del día o intervalo en u
 
 # Calendario
 
-:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-date]{value=1.18.2 variant=outline scheme=on-surface size=1/2}
 
 El calendario permite elegir una fecha o un intervalo y desplazarse entre meses y años. También admite fecha y hora o solamente una hora del día. Úsalo cuando sea más fácil localizar la fecha en el calendario que escribirla. Para una entrada principalmente por teclado, basta con un [campo de texto](/es/smart/forms/inputs/).
 
@@ -349,12 +349,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-input-date>`, contrato `smart.input-date` versión `1.18.2` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | De prueba: puede cambiar en las próximas versiones; se utiliza en productos. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente se muestra una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`). Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como diálogo; se necesita una firma o `aria-label`; con teclado: `Tab`, `Shift+Tab`, `Enter`, `Barra espaciadora`, `Esc`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `PageUp`, `PageDown`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-date` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-date` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-date` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-date` |
 
 ## Véase también
 

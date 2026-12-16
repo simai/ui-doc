@@ -5,7 +5,7 @@ description: "Mostre categorias, filtros, valores selecionados ou estados com ta
 
 # Tags
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{value=1.13.3 variant=outline scheme=on-surface size=1/2}
 
 Uma tag identifica brevemente uma categoria, um valor selecionado, um filtro ou um status. Pode ser estática, alternar o estado quando ativada ou incluir um botão de remoção separado. Para uma identificação sem interação ao lado de um objeto, use [distintivo](/pt-br/smart/feedback/badges/).
 
@@ -213,13 +213,13 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 
 | | |
 |:---|:---|
-| Marca | `<sf-tag>`, contrato `smart.tag`, versão `1.13.2` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Marca | `<sf-tag>`, contrato `smart.tag`, versão `1.13.3` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Usado em produtos e sujeito a alterações em futuras versões. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Forneça um rótulo ou `aria-label`. Teclado: `Tab`, `Enter`, `Space`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag` |
 
 ## Veja também
 

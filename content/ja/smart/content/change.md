@@ -5,7 +5,7 @@ description: "フィールドの変更前後を「梱包済み → 配送業者�
 
 # 変更内容
 
-:badge[sf-change]{variant=outline scheme=on-surface size=1/2} :badge[1.2.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-change]{value=1.2.5 variant=outline scheme=on-surface size=1/2}
 
 「梱包済み → 配送業者に引き渡し」のようにフィールドの変更前後を示します。以前の値は控えめな色、現在の値は本文色の太字で表示します。行内に枠が二つ並ぶのを避けるためバッジは使いません。誤りや削除と混同しやすい取り消し線も使いません。空の値はテキストで示します。タイムライン、ログの変更内容欄、通知、バージョン履歴などに適しています。
 
@@ -101,7 +101,6 @@ description: "フィールドの変更前後を「梱包済み → 配送業者�
 | `root-style` | 文字列 | 空 | — | 描画される要素に追加するスタイル。例：`max-width: 20rem`。 |
 
 各属性に対応する要素のプロパティ名は camelCase です。たとえば `icon-start` は `iconStart` です。`template` に対応するプロパティ名は `templateName` です。
-
 `before` と `after` は属性専用です。スクリプトからは `changes` プロパティを使ってください。
 
 ### メソッド
@@ -117,12 +116,12 @@ description: "フィールドの変更前後を「梱包済み → 配送業者�
 | | |
 |:---|:---|
 | タグ | `<sf-change>`、契約 `smart.change`、バージョン `1.2.5` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 固有の読み上げロールはありません。必要に応じてラベルまたは `aria-label` を指定します。Tab で長い値の展開ボタンに進み、Enter またはスペースキーで開閉できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/change` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-change` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/change` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-change` |
 
 ## 関連項目
 

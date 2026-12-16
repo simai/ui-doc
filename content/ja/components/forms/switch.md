@@ -6,7 +6,7 @@ profile: reference
 
 # スイッチ
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 スイッチはタップした瞬間に設定をオンまたはオフします。フォームの確認後に値がフォームと共に削除される場合、[フラグ](/ja/components/forms/checkbox/)を使用します。
 

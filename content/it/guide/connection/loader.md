@@ -128,7 +128,7 @@ Il Loader utilizza tre meccanismi distinti di memorizzazione:
 
 **Versione negli indirizzi.** Se è impostato `cacheVersion` (o `pluginListVersion`), il Loader aggiunge il parametro `sf_v=<versione>` all’indirizzo di ogni file. Al cambio della chiave, browser e CDN richiedono il nuovo indirizzo e il Loader cancella anche l’elenco salvato.
 
-**Scelta del valore.** La chiave può essere qualsiasi stringa non vuota e viene confrontata senza trasformazioni con il valore salvato. Per una copia locale usa l’identificatore della release per entrambe le chiavi, per esempio `ui-22467e65a6a9`. In questo modo la chiave cambia insieme alla release (vedi [Impostazioni globali](/it/guide/connection/project-setup/#impostazioni-globali)).
+**Scelta del valore.** La chiave può essere qualsiasi stringa non vuota e viene confrontata senza trasformazioni con il valore salvato. Per una copia locale usa l’identificatore della release per entrambe le chiavi, per esempio `ui-87018fb0417e`. In questo modo la chiave cambia insieme alla release (vedi [Impostazioni globali](/it/guide/connection/project-setup/#impostazioni-globali)).
 
 **Elenco dei file mancanti.** Se il JavaScript di un modulo manca, il Loader lo memorizza e non ripete la richiesta. Per i CSS elimina il collegamento non riuscito senza memorizzare l’errore; al successivo caricamento della pagina riproverà.
 

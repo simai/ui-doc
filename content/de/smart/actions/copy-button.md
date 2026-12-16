@@ -5,7 +5,7 @@ description: "Kopiert einen Wert oder Elementtext in die Zwischenablage und meld
 
 # Kopierschaltfläche
 
-:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-copy]{value=1.7.9 variant=outline scheme=on-surface size=1/2}
 
 Mit einer Kopierschaltfläche legen Sie etwa einen Schlüssel, Befehl oder Link in die Zwischenablage. Das Symbol wechselt kurz zu einem Häkchen. Screenreader geben das Ergebnis aus.
 
@@ -246,12 +246,12 @@ Die Namen der öffentlichen CSS-Variablen sind stabil. Setzen Sie die Werte am E
 | | |
 |:---|:---|
 | Tag | `<sf-button-copy>`, Vertrag `smart.button-copy` in Version `1.7.9` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: eigenes Szenario dokumentiert und geprüft, Produkterprobung steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Als Schaltfläche erkennbar. Beschriftung oder `aria-label` empfohlen. Tastatur: Tabulator, Eingabe, Leertaste. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-copy` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-copy` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-copy` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-copy` |
 
 ## Siehe auch
 

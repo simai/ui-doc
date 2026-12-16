@@ -6,7 +6,7 @@ profile: reference
 
 # Controle deslizante de conteúdo
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[2.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=2.2.0 variant=outline scheme=on-surface size=1/2}
 
 O componente mostra imagens, cartões ou outros conteúdos equivalentes, um slide por vez. As setas e os indicadores permitem alternar entre eles. Use esse formato quando o usuário não precisar ver todos os itens ao mesmo tempo. Para comparar ou examinar vários itens de uma vez, mantenha a lista ou a grade.
 

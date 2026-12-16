@@ -5,7 +5,7 @@ description: "تنقّل ضمن قائمة طويلة برقم صفحة بين �
 
 # التنقّل بين الصفحات
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 استخدم ترقيم الصفحات للتنقل في قائمة طويلة مثل كتالوج أو نتائج بحث أو جدول مشرف. يعرض الموضع الحالي ويتيح للمستخدمين تغيير الصفحات. يوفر التطبيق سجلات العد والتحميل استجابة للأحداث.
 
@@ -80,9 +80,23 @@ description: "تنقّل ضمن قائمة طويلة برقم صفحة بين �
 
 `size`  —  الافتراضي `1`  —  [مرجع السمة](#السمات)
 
-اضبط `size` إلى `1` (افتراضي) أو `1/2` مضغوط لجدول المشرف. تنطبق خطوة الحجم على الحقول والأزرار وأرقام الصفحات.
+`size` درجة سلّم الأحجام للحقول والأزرار وأرقام الصفحات: `1`
+(افتراضيًا) أو `1/2`. كثافة لوحة الإدارة تحدّدها المنطقة لا `size` (انظر
+«الكثافة» أدناه).
 
 :::example {id="smart-components/pagination/sizes" label="حجمان"}
+:::
+
+### الكثافة
+
+`data-sf-density` • [الكثافة](/ar/guide/size-and-type/density/)
+
+في الكثافة المضغوطة (`data-sf-density="compact"` على جذر الشاشة أو
+اللوحة) تنزل الحقول والأزرار وأرقام الصفحات درجة واحدة مع الأزرار والحقول. لا توجد سمة كثافة
+منفصلة؛ و`size` الصريح أقوى من الكثافة. على الهاتف النموذجان متطابقان: الكثافة
+لا تعمل هناك.
+
+:::example {id="smart-components/pagination/density" label="عادية ومضغوطة" preview=inline}
 :::
 
 ## الحالات
@@ -113,6 +127,17 @@ description: "تنقّل ضمن قائمة طويلة برقم صفحة بين �
 :::
 
 ## السلوك
+
+### البيانات من مصدر
+
+`data-sf-source` • `data-sf-for`
+
+يقرأ الترقيم المصدر بنفسه (`data-sf-source`) أو يتبع قائمة مجاورة: يأخذ `data-sf-for="<id>"` مصدر العنصر صاحب هذا المعرّف، ويعرض صفحاته، والانتقال و«عرض المزيد» وتغيير الحجم تقرأ المصدر نفسه. يحدّد `page-size` الخاص به وصفحته الحالية القراءة الأولى للقائمة، والطلب الجديد يعيده إلى الصفحة الأولى. ما دامت لا توجد صفحات لا يرسمها الترقيم ويضع `aria-busy`؛ وتعرض القائمة التي يتبعها الخطأ و«إعادة المحاولة». التفاصيل في [بيانات الصفحة](/ar/guide/smart-components/data/#بيانات-الصفحة-data-sf-source).
+
+```html
+<sf-list id="orders" label="الطلبات" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
 
 ### التنقّل والأحداث
 
@@ -185,6 +210,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 | `can-count` | boolean | false | — | ما إذا كان المضيف يمكن الاعتماد على الطلب. بدونه لا يقدم العرض شيئًا ولا يطلب أي شيء. |
 | `counting` | boolean | false | — | العد في طريقه ؛ الرأي يظهر الانتظار القصير بدلا من الرقم. |
 | `has-next` | boolean | false | — | ما إذا كانت هناك صفحة أخرى. هذا هو ما يتحرك إلى الأمام وإظهار المزيد عندما لم يتم إرسال إجمالي. |
+| `loading` | نعم/لا | لا | — | الصفحة الأولى قيد التحميل: لا يرسم الترقيم الصفحات، فهو لا يعرفها، والتخمين («1 2» من العدد الإجمالي الافتراضي) قد يعرض صفحة غير موجودة، ويضع `aria-busy`. مع مصدره الخاص يعرض علامة التحميل؛ وعندما يتبع عنصرًا آخر يعرضها ذلك العنصر. أي قيمة تزيل الخطأ (`load-failed`)؛ ويضبطه مصدر sf.data (`data-sf-source` أو `data-sf-for`) بنفسه ويزيله مع الصفحة الأولى. |
 | `show-count-label` | string | — | — | نص عنصر التحكم الذي يطلب من المضيف الرقم. فارغ: نص لغة الصفحة ("إظهار الرقم" باللغة الإنجليزية). |
 | `counting-label` | string | — | — | اسم متاح لقارئات الشاشة من الانتظار القصير يظهر في حين أن العد في طريقه. فارغ: نص لغة الصفحة ("العد" باللغة الإنجليزية). |
 | `first-label` | string | — | — | اسم متاح لقارئات الشاشة وتلميح أداة التحكم الذي يذهب إلى الصفحة الأولى. فارغ: نص لغة الصفحة ("الأولى" باللغة الإنجليزية). |
@@ -215,6 +241,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 |:---|:---|:---|
 | `goToPage(args: object\|number)` | object | الانتقال إلى صفحة: يتم تحليل الرقم كعدد صحيح وتثبيته على 1..pageCount عندما يكون العد معروفًا (فقط إلى 1 على الأقل عندما لا يكون كذلك). ينبعث تغيير الصفحات عندما تتغير الصفحة فعليًا ؛ لا يفعل شيئًا عندما يكون المجموع هو صفر معروف. |
 | `showMore()` | object | Emits sf-pagination-load-more مع الترحيل الحالي والبند المعطى ؛ لا ينفذ أي طلب ولا يغير أي حالة. |
+| `loadFailed(args: object)` | كائن | فشلت القراءة الأولى ولا شيء للعرض: لا يرسم الترقيم الصفحات ويزيل التحميل. مع مصدره الخاص يعرض الخطأ، و«إعادة المحاولة» إذا كان المصدر غير متاح. العنصر الذي يتبعه يعرض خطأه و«إعادة المحاولة» الخاصة به. يزيله إدخال المضيف لصفحة (يتغير `total` أو `has-next` أو `count-known` أو `current` أو `page-size`) أو الإعداد `loading`. يستدعيه مصدر sf.data (`data-sf-source` أو `data-sf-for`) بنفسه. |
 | `getTopSection()` | كائن أو لا شيء | إرجاع القسم العلوي (`.sf-pagination-top`) أو لا شيء في حالة الغياب. |
 | `getMainSection()` | كائن أو لا شيء | إرجاع القسم الرئيسي (`.sf-pagination-main`) أو لا شيء في حالة الغياب. |
 | `getBottomSection()` | كائن أو لا شيء | إرجاع القسم السفلي (`.sf-pagination-bottom`) أو لا شيء في حالة الغياب. |
@@ -231,6 +258,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 
 | الحدث | `detail` | متى يُطلق |
 |:---|:---|:---|
+| `sf-pagination-retry` | كائن فارغ | «إعادة المحاولة» في خطأ المصدر الخاص بالترقيم (`load-failed error`؛ القاموس §5، `retry`): يعرض الترقيم علامة التحميل، ويعيد المضيف الطلب نفسه (ويفعل مصدر sf.data ذلك بنفسه). إلغاء الحدث يُبقي الخطأ. الترقيم الذي يتبع عنصرًا آخر (`data-sf-for`) يترك الخطأ و«إعادة المحاولة» لذلك العنصر ولا يرسل شيئًا. |
 | `sf-pagination-change` | `{ previous: number, current: number, total: number, pageCount: number\|null, pageSize: number }` | — |
 | `sf-pagination-count` | `{ reason: "total" \| "last-page" \| "action-for-all", current: number, pageSize: number }` | — |
 | `sf-pagination-load-more` | `{ direction: any, current: number, total: number, pageSize: number, pageCount: number\|null, hasNext: boolean }` | — |
@@ -239,13 +267,13 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 
 | | |
 |:---|:---|
-| الوسم | `<sf-pagination>`، عقد `smart.pagination` الإصدار `1.10.3` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-pagination>`، عقد `smart.pagination` الإصدار `1.11.0` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الخادم بمساحة مع هيكل عظمي كتلة (`data-sf-skeleton="block"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | معلم التنقّل. توريد تسمية أو `aria-label`. التنقل مع `Tab`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pagination` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pagination` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pagination` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pagination` |
 
 ## انظر أيضًا
 

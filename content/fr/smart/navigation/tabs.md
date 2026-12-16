@@ -6,7 +6,7 @@ profile: reference
 
 # Onglets
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.7.3 variant=outline scheme=on-surface size=1/2}
 
 Les onglets donnent accès à plusieurs panneaux de même niveau au même endroit de la page. Définissez-les avec une chaîne, du balisage à l’intérieur du composant ou des données. Ils sont utilisables au clavier et avec un lecteur d’écran.
 
@@ -61,6 +61,18 @@ Deux présentations sont disponibles.
 `size` accepte `1/2`, `1` (par défaut) ou `2`. Avec `type="underline"`, l’onglet comporte le libellé et son trait sans marge intérieure latérale. L’écart entre onglets vaut 20 px pour `size="1/2"`, 24 px pour `size="1"` et 32 px pour `size="2"`. Toute la hauteur du contrôle est cliquable, soit 32, 40 ou 48 px. Le trait mesure respectivement 2, 2 et 3 px.
 
 :::example {id="smart-components/tabs/sizes" label="Taille"}
+:::
+
+### Densité
+
+`data-sf-density` • [densité](/fr/guide/size-and-type/density/)
+
+En densité compacte (`data-sf-density="compact"` à la racine de l’écran ou
+du panneau), les onglets descendent d’un palier avec les boutons et les champs. Il
+n’existe pas d’attribut de densité distinct ; un `size` explicite l’emporte sur la densité.
+Sur téléphone, les deux exemples sont identiques : la densité ne s’y applique pas.
+
+:::example {id="smart-components/tabs/density" label="Normale et compacte" preview=inline}
 :::
 
 ### Orientation
@@ -287,13 +299,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-tabs>`, contrat `smart.tabs`, version `1.7.0` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-tabs>`, contrat `smart.tabs`, version `1.7.3` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un groupe d’onglets. Fournissez un libellé ou `aria-label`. Commandes clavier : `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `Enter` et `Espace`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tabs` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tabs` |
 
 ## Voir aussi
 

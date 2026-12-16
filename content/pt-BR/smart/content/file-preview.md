@@ -5,7 +5,7 @@ description: "Exiba um arquivo selecionado ou anexado com nome, tamanho, prévia
 
 # Prévia de arquivo
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 A prévia apresenta um arquivo já selecionado ou anexado com ícone ou miniatura, nome, tamanho e botões para baixar e remover. Para escolher e enviar arquivos, use [carregamento de arquivo](/pt-br/smart/forms/file-upload/).
 
@@ -188,12 +188,12 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 | | |
 |:---|:---|
 | Marca | `<sf-file-preview>`, contrato `smart.file-preview`, versão `1.6.1` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Enquanto o código carrega, um esqueleto de blocos ocupa o espaço do componente. O servidor define o `data-sf-skeleton="block"`. Veja o [Disposição antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciou como um grupo. Forneça uma etiqueta ou `aria-label`. Teclado: `Tab`, `Enter`, `Space`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-preview` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-preview` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-preview` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-preview` |
 
 ## Veja também
 

@@ -6,7 +6,7 @@ profile: reference
 
 # 选项卡
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.7.3 variant=outline scheme=on-surface size=1/2}
 
 选项卡将同一层级的多个面板放在同一位置，用户可在其间切换并逐个查看。可以用字符串、子元素标记或结构化数据定义选项卡，支持键盘和屏幕阅读器操作。
 
@@ -61,6 +61,15 @@ profile: reference
 `size` 可取 `1/2`、`1`（默认）或 `2`。在 `type="underline"` 模式下，标签下方带线，两侧无内边距。相邻项间距随尺寸变化：`size="1/2"`为20 px，`size="1"`为24 px，`size="2"`为32 px。各项可点击的高度等于对应控件高度，依次为 32、40、48 px；指示线分别为 2、2、3 px。
 
 :::example {id="smart-components/tabs/sizes" label="尺寸"}
+:::
+
+### 密度
+
+`data-sf-density` · [密度](/zh-hans/guide/size-and-type/density/)
+
+在紧凑密度下（在屏幕或面板的根元素上设置 `data-sf-density="compact"`），标签页与按钮和字段一起降低一级。没有单独的密度属性；显式的 `size` 优先于密度。在手机上两个示例相同：那里密度不生效。
+
+:::example {id="smart-components/tabs/density" label="常规与紧凑" preview=inline}
 :::
 
 ### 布局
@@ -287,13 +296,13 @@ window.addEventListener('popstate', () => tabs.goTo(fromAddress()));
 
 | | |
 | :--- | :--- |
-| 标签 | `<sf-tabs>`，契约 `smart.tabs`，版本 `1.7.0` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-tabs>`，契约 `smart.tabs`，版本 `1.7.3` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 在加载代码时，智能组件位置显示为“块”模板（服务器输出 `data-sf-skeleton="block"`）。详情请参见 [代码加载前的盒装结构](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作选项卡，请提供标签或 `aria-label`。支持 `Tab`、`←`、`→`、`↑`、`↓`、`Home`、`End`、`Enter`、`空格`。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tabs` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tabs` |
 
 ## 另请参阅
 

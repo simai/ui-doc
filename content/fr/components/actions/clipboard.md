@@ -6,7 +6,7 @@ profile: reference
 
 # Copie dans le presse-papiers
 
-:badge[sf-clipboard]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-clipboard]{value=1.7.1 variant=outline scheme=on-surface size=1/2}
 
 Tout bouton peut copier une valeur fournie ou le texte d’un autre élément, par exemple une commande, une clé ou un code de commande. Placez-le à côté du texte et laissez le texte visible pour permettre aussi sa sélection manuelle. Pour un bouton prêt à l’emploi avec libellé et infobulle, voir [Boton de copie](/fr/smart/actions/copy-button/). Les attributs ci-dessous ajoutent la copie à votre propre bouton.
 

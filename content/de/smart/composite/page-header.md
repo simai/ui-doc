@@ -5,7 +5,7 @@ description: "Seitentitel, Navigationspfad, Zurück-Schaltfläche, Favoriten, Ak
 
 # Seitenkopf
 
-:badge[sf-header-page]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-page]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 Der Seitenkopf zeigt, welche Seite einer Anwendung gerade geöffnet ist. Hier stehen Navigationspfad, Titel, Favoritenstern, Aktionen und Registerkarten. Anwendungen mit Seitenmenü wie eine Administrationsoberfläche, SIMAI Pro oder ein E-Mail-Programm benötigen keine separate obere Leiste. Jede Seite beginnt im Arbeitsbereich neben dem [Administrationsmenü](/de/sets/admin/admin-menu/) mit ihrem eigenen Kopf. Das Menü kennzeichnet den Bereich, der Kopf die konkrete Seite und ihre Aktionen. Für Websites gibt es die [Website-Kopfzeile](/de/smart/composite/site-header/).
 
@@ -176,12 +176,12 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 | | |
 |:---|:---|
 | Tag | `<sf-header-page>`, Vertrag `smart.header-page`, Version `1.12.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Für das eigene Szenario dokumentiert und geprüft, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Die Komponente setzt ihren Namen selbst und hat keine eigene Rolle für Screenreader. Tab führt zum Stern und zu den Aktionen. Eingabe oder Leertaste schaltet den Stern um. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-page` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-page` |
 
 ## Siehe auch
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Scala di avanzamento
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 La scala divide l’avanzamento in dieci segmenti, ciascuno pari al dieci per cento. Usala quando una barra continua è poco espressiva, ad esempio per il completamento di un profilo o dei passaggi di configurazione. Per un valore che varia in modo continuo, usa una [barra di avanzamento](/it/components/feedback/progress-bar/). Con `data-steps` la scala può rappresentare un livello su un totale da 2 a 10 segmenti, come «4 su 5».
 

@@ -5,7 +5,7 @@ description: "Affichez les paramètres du courriel, parcourez les blocs dans leu
 
 # Structure du courriel
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{value=1.1.2 variant=outline scheme=on-surface size=1/2}
 
 Le panneau de structure présente les réglages de l’e-mail, une ligne par bloc dans l’ordre du message et une commande pour ajouter des blocs. Il communique les actions demandées. L’application met à jour l’e-mail et renvoie les lignes. Placez le panneau dans la colonne de gauche de l’éditeur, à côté de la bibliothèque.
 

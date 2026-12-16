@@ -6,7 +6,7 @@ profile: reference
 
 # Percorso di navigazione
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.3.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.3.7 variant=outline scheme=on-surface size=1/2}
 
 Il percorso di navigazione mostra come arrivare dalla home alla pagina corrente e consente di risalire a qualsiasi livello superiore. Integra il [menu](/it/components/navigation/menu/) e descrive la struttura del sito, indipendentemente dalle pagine visitate in precedenza.
 

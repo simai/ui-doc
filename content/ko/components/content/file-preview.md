@@ -6,7 +6,7 @@ profile: reference
 
 # 파일 미리보기
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 선택하거나 첨부한 파일의 유형 아이콘 또는 썸네일, 이름, 크기 및 파일 동작을 한 줄로 표시합니다. 첨부 파일 목록이나 양식 제출 전 선택한 파일에 사용하세요. 업로드 진행과 재시도 기능은 [파일 업로드](/ko/components/forms/file-upload/)에서 제공합니다.
 

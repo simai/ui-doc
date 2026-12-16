@@ -6,7 +6,7 @@ profile: reference
 
 # 操作步骤
 
-:badge[sf-procedure]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-procedure]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 操作步骤从上到下展示安装、配置或迁移等流程。每一步都可包含段落、列表或代码。圆形编号标记与步骤首行对齐，并以线条连接到下一步。组件无需 JavaScript，编号通过 CSS 计数器生成，连线由伪元素绘制。
 

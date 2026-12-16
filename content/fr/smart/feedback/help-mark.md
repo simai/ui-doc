@@ -5,7 +5,7 @@ description: "Un point d’interrogation près du libellé ouvre une courte expl
 
 # Bouton d’aide
 
-:badge[sf-help-mark]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-help-mark]{value=1.7.1 variant=outline scheme=on-surface size=1/2}
 
 Près du libellé, le bouton d’aide explique à quoi sert un champ ou un réglage. Pour afficher le nom d’un bouton à icône au survol, utilisez les classes décrites dans [Infobulle](/fr/components/overlays-media/tooltip/).
 
@@ -137,12 +137,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-help-mark>`, contrat `smart.help-mark`, version `1.7.1` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant fonctionne dans Studio. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un bouton. Donnez-lui un libellé ou un `aria-label`. Touches prises en charge : `Enter`, `Espace`, `Esc` et `Tab`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/help-mark` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-help-mark` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/help-mark` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-help-mark` |
 
 ## Voir aussi
 

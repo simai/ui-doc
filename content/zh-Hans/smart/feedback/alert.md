@@ -5,7 +5,7 @@ description: "在页面内容中持续显示一条消息，可包含状态、文
 
 # 提示框
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.5.5 variant=outline scheme=on-surface size=1/2}
 
 提示框会一直显示在页面中，直到用户将其关闭。适合在执行操作前发出警告、指出表单错误或显示检查结果。要在界面上方短暂显示会自行消失的结果，请使用[浮动通知](/zh-hans/smart/feedback/toast/)。
 
@@ -167,12 +167,12 @@ form.prepend(alert);
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-alert>`，契约 `smart.alert`，版本 `1.5.5` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段，后续版本可能调整。已按组件自身的使用场景编写文档并完成测试，尚未在产品中验证。 |
 | 代码加载前 | 代码加载时，服务器通过 `data-sf-skeleton="block"` 为组件预留块状骨架。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为状态区域，名称由组件提供。键盘操作使用 `Tab`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/alert` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-alert` |
 
 ## 另请参阅
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Icona in evidenza
 
-:badge[sf-featured-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-featured-icon]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 L’icona in evidenza presenta un’[icona](/it/components/content/icons/) su uno sfondo colorato per introdurre una scheda, una sezione, uno stato o una schermata vuota. Usala in apertura di un blocco di contenuto. Per un’icona all’interno di una riga di testo o di un pulsante non occorre uno sfondo separato.
 

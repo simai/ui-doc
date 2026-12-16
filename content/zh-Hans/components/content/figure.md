@@ -6,7 +6,7 @@ profile: reference
 
 # 图文
 
-:badge[sf-figure]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-figure]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 图展示了以指定比例呈现的图片、视频或插图及其对应的标题说明。当文章或画廊中图片需要标题说明或统一比例的矩形边框时，请使用该组件。该组件基于 `figure` 和 `figcaption` 构建，本身不包含独立的 JavaScript。
 

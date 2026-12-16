@@ -5,7 +5,7 @@ description: "所要時間が分からない処理の待機状態を、回転す
 
 # スピナー
 
-:badge[sf-spinner]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-spinner]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 サーバーへのリクエストやレポートの生成など、完了までの時間が分からない処理に使います。完了割合が分かる場合は[プログレスバー](/ja/smart/feedback/progress-bar/)、表示予定のレイアウトが分かる場合は[スケルトン](/ja/smart/feedback/skeleton/)を選びます。SIMAI Framework の読み込みインジケーターはこのスピナーで統一されており、[ボタン](/ja/smart/actions/buttons/#読み込み中)や[アイコンボタン](/ja/smart/actions/icon-buttons/#読み込み中)の `loading` 状態でも同じものを表示します。
 
@@ -45,8 +45,6 @@ description: "所要時間が分からない処理の待機状態を、回転す
 | `1` | 20 | 24 |
 | `2` | 24 | 28 |
 | `3` | 24 | 36 |
-
-隣に置く要素と同じサイズを選びます。領域全体の待機表示には `2` や `3` が適しています。
 
 :::example {id="smart-components/spinner/sizes" label="サイズ"}
 :::
@@ -93,6 +91,11 @@ const spinner = await SF.createAsync('spinner', {
 report.setAttribute('aria-busy', 'true');
 report.append(spinner);
 ```
+
+「レポートを準備」を押してください。領域に `aria-busy="true"` が付き、`announce` を持つスピナーは `role="status"` になり、スクリーンリーダーが「レポートを準備しています」と一度だけ読み上げます。ログにはロールとラベルが表示され、3 秒後にスピナーの位置にレポートが表示されます。
+
+:::example {id="smart-components/spinner/announce" label="待機の読み上げ" preview=sandbox log_console=true log_open=false}
+:::
 
 ## アクセシビリティ
 
@@ -141,12 +144,12 @@ report.append(spinner);
 | | |
 |:---|:---|
 | タグ | `<sf-spinner>`、契約 `smart.spinner`、バージョン `1.5.4` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。以降のリリースで変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ステータスとして読み上げられます。ラベルまたは `aria-label` を指定してください。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/spinner` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-spinner` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/spinner` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-spinner` |
 
 ## 関連項目
 

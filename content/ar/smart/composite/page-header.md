@@ -5,7 +5,7 @@ description: "أضف عنوان الصفحة ومسار التنقّل وزرّ 
 
 # ترويسة الصفحة
 
-:badge[sf-header-page]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-page]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 يحدد رأس الصفحة صفحة التطبيق الحالية ويحمل مسار فتات الخبز والعنوان والنجمة المفضلة والإجراءات وعلامات التبويب. التطبيقات التي تحتوي على قائمة جانبية، مثل وحدة تحكم المشرف، SIMAI برو، أو تطبيق البريد، لا يوجد شريط أعلى منفصل. تبدأ كل صفحة بهذا العنوان في مساحة العمل بجانب [قائمة المشرف](/ar/sets/admin/admin-menu/). القائمة يحدد القسم. رأس يحدد الصفحة ويظهر ما يمكن للمستخدمين القيام به هناك. لموقع على شبكة الانترنت, استخدام [رأس الموقع](/ar/smart/composite/site-header/).
 
@@ -176,12 +176,12 @@ description: "أضف عنوان الصفحة ومسار التنقّل وزرّ 
 | | |
 |:---|:---|
 | الوسم | `<sf-header-page>`، عقد `smart.header-page` الإصدار `1.12.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | مكون التجربة. وقد تم توثيقه واختباره في السيناريو الخاص به. لم يتم اختباره بعد في المنتجات وقد يتغير في الإصدارات المستقبلية. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بالمساحة أثناء تحميل رمز المكون (يكتب الخادم `data-sf-skeleton="block"`). انظر [المربع قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | يوفر المكون اسمه الخاص وليس له دور مخصص لقارئ الشاشة. استخدم `Tab` للوصول إلى النجم والإجراءات، و `Enter` أو `Space` لتبديل النجم. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-page` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-page` |
 
 ## انظر أيضًا
 

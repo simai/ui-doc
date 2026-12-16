@@ -5,7 +5,7 @@ description: "Configuración del correo, filas en el orden de los bloques y opci
 
 # Estructura del correo
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{value=1.1.2 variant=outline scheme=on-surface size=1/2}
 
 El panel de estructura muestra las opciones del correo, una fila por bloque en el orden del mensaje y un control para añadir bloques. El panel comunica las acciones solicitadas. La aplicación modifica el correo y devuelve las filas actualizadas. Coloca el panel en la columna izquierda del editor, junto a la biblioteca.
 

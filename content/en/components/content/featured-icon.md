@@ -6,7 +6,7 @@ profile: reference
 
 # Featured icon
 
-:badge[sf-featured-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-featured-icon]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 A featured icon places an [icon](/en/components/content/icons/) on a colored background to introduce a card, section, status, or empty state. Use one at the start of a content block. An icon inside a line of text or button needs no separate background.
 

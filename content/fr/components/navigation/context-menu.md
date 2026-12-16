@@ -6,7 +6,7 @@ profile: reference
 
 # Menu contextuel
 
-:badge[sf-context-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.19.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-context-menu]{value=1.19.1 variant=outline scheme=on-surface size=1/2}
 
 Un menu contextuel montre une courte liste d'actions pour une ligne de table sélectionnée, un fichier ou une carte dans un panneau surélevé. Sa largeur s'adapte à l'élément le plus long. Pour sélectionner une valeur de formulaire, utilisez un [Déroulement](/fr/components/navigation/dropdown/).
 

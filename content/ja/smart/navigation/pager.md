@@ -5,7 +5,7 @@ description: "前後のページ、記事、工程、レッスン、レコード
 
 # 前後のページへのナビゲーション
 
-:badge[sf-pager]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pager]{value=1.4.7 variant=outline scheme=on-surface size=1/2}
 
 ドキュメントの隣のページ、前後の記事や商品、管理画面のレコードなど、順序に意味のある項目を行き来します。一覧をページ番号で移動するには[ページネーション](/ja/smart/navigation/pagination/)、工程の表示には[ステップ](/ja/smart/navigation/steps/)、同じページ内の見出しへ移るには[目次](/ja/smart/navigation/contents/)を使います。
 
@@ -202,12 +202,12 @@ label はナビゲーション領域の名前で、既定では前後のペー�
 | | |
 |:---|:---|
 | タグ | `<sf-pager>`、契約 `smart.pager`、バージョン `1.4.7` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると、読み込み中にブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きのナビゲーションとして読み上げます。Tab で各リンクとボタンに移動し、リンクは Enter、ボタンは Enter またはスペースで実行します。keys があれば左右矢印で前後のレコードへ移れます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pager` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pager` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pager` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pager` |
 
 ## 関連項目
 

@@ -5,7 +5,7 @@ description: "Permite marcar una o más opciones independientes y envía sus val
 
 # Casilla de verificación
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Las casillas permiten seleccionar o desmarcar varias opciones de forma independiente. Para elegir una sola opción de un grupo, utiliza [Botones de opción](/es/smart/forms/radio/). Para aplicar un ajuste de inmediato, utiliza un [interruptor](/es/smart/forms/switch/).
 
@@ -99,7 +99,14 @@ El marcador que resume un grupo obtiene en `controls` id de sus marcadores separ
 
 ### Grupo de opciones
 
-Los marcadores relacionados se agrupan en `<fieldset>`: la pregunta general se escribe en `<legend>`, y cada marcador mantiene su nombre. El mismo `name` entre los marcadores de un grupo (`notifications[]` en el ejemplo) reúne los valores marcados en una lista única al enviar el formulario.
+Agrupa las casillas relacionadas en un `<fieldset>`: la pregunta común va en
+`<legend>` y cada casilla conserva su propio nombre. El mismo `name` en las
+casillas del grupo (`notifications[]` en el ejemplo) reúne los valores marcados
+en una sola lista al enviar el formulario. Marca opciones y pulsa «Guardar»: el
+registro mostrará la lista que se enviará con el formulario.
+
+:::example {id="smart-components/checkbox/group" label="Grupo en un formulario" preview=sandbox log_console=true log_open=false}
+:::
 
 ### Valor en el formulario
 
@@ -194,12 +201,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-checkbox>`, contrato `smart.checkbox` versión `1.6.2` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un marcador; se necesita una etiqueta o `aria-label`; desde el teclado: `Tab`, `Barra espaciadora`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/checkbox` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-checkbox` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/checkbox` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-checkbox` |
 
 ## Véase también
 

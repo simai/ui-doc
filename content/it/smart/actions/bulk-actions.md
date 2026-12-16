@@ -5,7 +5,7 @@ description: "Una barra accanto all’elenco mostra quanti elementi sono selezio
 
 # Azioni di gruppo
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{value=1.4.1 variant=outline scheme=on-surface size=1/2}
 
 La barra delle azioni di gruppo compare accanto all’elenco quando almeno un elemento è selezionato. Mostra il conteggio «N selezionati», fino a tre pulsanti, il menu «⋯» per le altre azioni e una croce per cancellare la selezione. Puoi usare la stessa barra con tabelle, schede, gallerie, alberi ed elenchi semplici. L’elenco gestisce la selezione ed esegue le azioni. La barra mostra la selezione, chiede conferma per le azioni pericolose e comunica l’esito.
 
@@ -185,12 +185,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-bulk-actions>`, contratto `smart.bulk-actions` versione `1.4.1` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo lo annuncia come regione della pagina. Fornisci un’etichetta o `aria-label`. Tab raggiunge il comando di selezione, ogni azione, «⋯» e la croce. Invio e Spazio attivano il pulsante. Escape cancella la selezione quando il focus è nell’elenco o nella barra, fuori da menu, finestre e campi di immissione. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/bulk-actions` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## Vedi anche
 

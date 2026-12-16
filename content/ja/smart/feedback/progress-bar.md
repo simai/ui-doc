@@ -5,7 +5,7 @@ description: "処理の完了率を 0～100% の連続したバーで示しま�
 
 # プログレスバー
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.8 variant=outline scheme=on-surface size=1/2}
 
 ファイルのアップロード、インポート、検証など、完了した割合が分かる処理に使います。割合が分からないときは[スピナー](/ja/smart/feedback/spinner/)、進捗を段階ごとに伝えたいときは[段階式の進捗表示](/ja/smart/feedback/progress-scale/)を使います。
 
@@ -162,12 +162,12 @@ upload.addEventListener('load', () => {
 | | |
 |:---|:---|
 | タグ | `<sf-progress-bar>`、契約 `smart.progress-bar`、バージョン `1.5.8` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 進捗インジケーターとして読み上げられます。ラベルまたは `aria-label` が必要です。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-bar` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-bar` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-bar` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-bar` |
 
 ## 関連項目
 

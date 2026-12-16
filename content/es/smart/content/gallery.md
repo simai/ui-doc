@@ -5,7 +5,7 @@ description: "Muestra imágenes en una cuadrícula o con miniaturas y abre la im
 
 # Galería
 
-:badge[sf-gallery]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-gallery]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 La galería muestra imágenes en la página. Selecciona una para abrirla a pantalla completa. Para una secuencia de contenido desplazable, usa el [carrusel de contenido](/es/smart/content/slider/). Para un formulario u otro contenido personalizado, usa una [ventana modal](/es/smart/overlays/modal/).
 
@@ -41,6 +41,16 @@ La etiqueta y el texto alternativo pertenecen al contenido. El componente no los
 :::
 
 ## Comportamiento
+
+### Datos desde un origen
+
+`data-sf-source` • `data-sf-fields`
+
+Con el atributo `data-sf-source`, la galería lee por sí misma las fotos de un origen en el servidor: la imagen es el campo del rol `image` (sin roles, el primer campo de tipo `file`). Mientras llega la primera porción, se ve una fila con spinner «Cargando fotos». Si la lectura falla, se muestra «No se pudieron cargar las fotos» con «Reintentar», «Acceso denegado» o el mensaje del servidor. Con `inline="false"`, la galería no dibuja nada en la página, así que no se ven ni la carga ni el error. Sin origen, lo mismo se activa con el ajuste `loading` y el método `loadFailed()`. Más información en [Datos de la página](/es/guide/smart-components/data/#datos-de-la-página-data-sf-source).
+
+```html
+<sf-gallery data-sf-source="product-photos" data-sf-endpoint="/data"></sf-gallery>
+```
 
 ### Galería de referencia
 
@@ -102,6 +112,7 @@ En el ejemplo, al hacer clic en los enlaces a archivos se abre la vista con el m
 | Atributo | Tipo | Valor predeterminado | Valores | Función |
 | :--- | :--- | :--- | :--- | :--- |
 | `layout` | cadena | `grid` | `grid`, `thumbnails`, `masonry` | Disposición de las imágenes (C150 (1), (11)). `grid`, por defecto: cuadrícula de mosaicos. `thumbnails`: imagen principal completa dentro de un marco, con miniaturas y un indicador como «3 / 12» debajo, por ejemplo en una ficha de producto. `masonry`: al menos dos columnas con el espaciado de la cuadrícula. Conserva las proporciones de cada imagen sin recortarla (`ratio` no se aplica). Cada mosaico se coloca en la columna más corta, en el orden de origen, por lo que la lectura y la navegación con Tab avanzan de izquierda a derecha y hacia abajo. El navegador utiliza `display: grid-lanes` si lo admite. En caso contrario, la galería calcula la posición a partir de la anchura y altura de cada imagen: facilita esas dimensiones para evitar un recuadro cuadrado antes de la carga. Para una fila desplazable, utiliza sf-slider (C143). |
+| `loading` | sí/no | no | — | Primera lectura en camino: en lugar de una galería vacía, sf-empty-state processing inline, spinner y «Cargando fotos» (`loading-text`), con `aria-busy`. Lo terminan las imágenes en el slot `slide` y `load-failed`; el origen sf.data (`data-sf-source`) lo activa por sí mismo. Con `inline false`, la galería no dibuja nada en la página, así que no se ven ni la carga ni el error. |
 | `tile-size` | cadena | `m` | `s`, `m`, `l` | Piedra más pequeña de la cuadrícula (C150 (2)): `s` 6rem (96), `m` 10rem (160, por defecto), `l` 15rem (240). El número de columnas es el número que cabe en este mínimo, pero no menos de tres (`s`), dos (`m`) o una (`l`; dos en forma de `masonry`), por lo que en el teléfono queda la cuadrícula. El espacio entre elementos es el espacio de grupo, `--sf-space-1/3` (8; 4 en densidad compacta, C150 (3)). |
 | `ratio` | cadena | `1/1` | `1/1`, `4/3`, `16/9`, `auto` | Una forma para todas las fichas (C150 (4)): `1/1` (por defecto), `4/3` o `16/9`; la imagen cubre la ficha alrededor de su punto de enfoque — `object-position` de la imagen, que el campo de imagen escribe desde el enfoque `{x, y}` (C94 (3)); `auto` mantiene la forma propia de cada imagen sin recorte. A partir de `layout` `thumbnails` se establece la relación — en la cuadrícula principal (sin ella 4/3), la imagen se muestra enteramente. |
 | `caption` | cadena | `viewer` | `viewer`, `under` | Dónde se muestra el pie de imagen (C150 (5)). `viewer`, por defecto: solo bajo la imagen en el visor. `under`: también bajo cada mosaico, en texto secundario pequeño que admite varias líneas, adecuado para noticias y portafolios. Obtiene el pie de `figcaption` en `figure` o, en su defecto, de `data-caption` o `title` en el elemento hijo. |
@@ -134,6 +145,7 @@ Cada atributo corresponde a una propiedad del elemento con el mismo nombre en ca
 | `next()` | objeto | `goTo(current + 1)`. Se detiene en la última imagen si no se ha definido `loop`. Devuelve el resultado. |
 | `prev()` | objeto | `goTo(current - 1)`; se detiene en la primera imagen si no hay `loop`. Responde con el resultado. |
 | `clearSelection()` | objeto | Anula la selección (`selection` `many`) y envía `select`. Responde con el resultado. |
+| `loadFailed(args: object)` | objeto | La primera lectura falló y no hay nada que mostrar: en lugar de una galería vacía, un error como en sf-list (sf-empty-state). `error`: origen no disponible, «No se pudieron cargar las fotos» y «Reintentar», que envía `retry`; `no-access`: sin acceso; `refused`: mensaje del anfitrión (`text`), sin nada que pulsar. Las imágenes en el slot `slide` lo quitan. El origen sf.data (`data-sf-source`) lo llama por sí mismo. |
 
 ### Eventos
 
@@ -145,18 +157,19 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | `sf-gallery-opened` | `{ current: number, total: number }` | — |
 | `sf-gallery-closed` | `{ current: number, total: number }` | — |
 | `sf-gallery-select` | `{ selected: array, count: number, total: number }` | — |
+| `sf-gallery-retry` | objeto vacío | «Reintentar» en el error (`load-failed error`; vocabulario §5, `retry`): el componente muestra el indicador de carga y el anfitrión repite la misma petición (el origen sf.data lo hace por sí mismo). Cancelar el evento deja el error. |
 
 ### Acerca del componente
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-gallery>`, contrato `smart.gallery` versión `1.5.6` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-gallery>`, contrato `smart.gallery` versión `1.6.0` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente se muestra una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`). Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como una lista; se recomienda una etiqueta o `aria-label`; mediante teclado: `Tab`, `Enter`, `Barra espaciadora`, `←`, `→`, `Home`, `End`, `Esc`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/gallery` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-gallery` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/gallery` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-gallery` |
 
 ## Véase también
 

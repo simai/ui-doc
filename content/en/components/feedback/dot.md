@@ -6,7 +6,7 @@ profile: reference
 
 # Status dot
 
-:badge[sf-dot]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dot]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 A status dot uses color to indicate whether a person or service is available, work is in progress, or an operation has finished with a particular outcome. Use it in list rows or other places where a text [badge](/en/components/feedback/badges/) would take up too much space.
 

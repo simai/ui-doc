@@ -5,7 +5,7 @@ description: "Affichez les problèmes à traiter par ordre de gravité, chacun a
 
 # Éléments à traiter
 
-:badge[sf-list-attention]{variant=outline scheme=on-surface size=1/2} :badge[1.4.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-attention]{value=1.4.5 variant=outline scheme=on-surface size=1/2}
 
 Utilisez cette liste dans une vue d’ensemble pour signaler les incidents du serveur, les contrôles du site, les erreurs d’importation ou de migration, la préparation d’une mise à jour, l’intégrité du stockage ou les erreurs d’un formulaire. Le titre résume les problèmes ; chaque ligne présente un état, un nom, une précision et une action. Les plus graves figurent en premier. Une liste vide peut afficher une confirmation discrète ou disparaître entièrement.
 
@@ -158,12 +158,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-list-attention>`, contrat `smart.list-attention`, version `1.4.5` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Région nommée par le composant. Tab parcourt le lien de l’objet, l’action et le menu « … » de chaque ligne, puis les commandes « Vérifier à nouveau » et « Tous les problèmes ». Entrée suit un lien ; Entrée ou Espace active un bouton. Dans le menu, les flèches déplacent la sélection, Entrée valide et Échap ferme le menu en rétablissant le focus. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-attention` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-attention` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-attention` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-attention` |
 
 ## Voir aussi
 

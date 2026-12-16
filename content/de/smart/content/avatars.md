@@ -5,7 +5,7 @@ description: "Bietet fertige Avatar-Kombinationen für Personen mit Quellenlink,
 
 # Avatargruppe
 
-:badge[sf-avatar-group]{variant=outline scheme=on-surface size=1/2} :badge[1.5.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar-group]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 Die Avatargruppe bietet fertige Kombinationen für Personen mit Quellenangabe, Gruppen mit einer Anzeige für weitere Personen, Avatare mit zweizeiliger Beschriftung und Profilavatare. Für einen einzelnen Avatar, einen Avatar mit Beschriftung oder eine Visitenkarte verwenden Sie [Avatar](/de/smart/content/avatar/). Diese Komponente hat einen zugänglichen Namen und unterstützt alle Größen.
 
@@ -99,12 +99,12 @@ Die Komponente löst keine eigenen Ereignisse aus. Gemeinsame Ereignisse stehen 
 | | |
 |:---|:---|
 | Tag | `<sf-avatar-group>`, Vertrag `smart.avatar-group`, Version `1.5.3` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Kann sich in folgenden Ausgaben ändern. Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft, in Produkten steht die Prüfung noch aus. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Details unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Gruppe vorgelesen. Die Komponente vergibt den Namen selbst. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar-group` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar-group` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar-group` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar-group` |
 
 ## Siehe auch
 

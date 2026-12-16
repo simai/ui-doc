@@ -5,7 +5,7 @@ description: "Mostra il percorso dalla radice del sito alla pagina corrente e co
 
 # Percorso di navigazione
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.2.11]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.2.11 variant=outline scheme=on-surface size=1/2}
 
 Il percorso di navigazione mostra la posizione della pagina nella gerarchia del sito. I link portano alle sezioni superiori e l’ultima voce identifica la pagina corrente. Un percorso lungo si contrae automaticamente. Puoi definirlo con una stringa o con dati strutturati. Usalo oltre il secondo livello per agevolare il ritorno alle sezioni superiori.
 
@@ -159,12 +159,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-breadcrumbs>`, contratto `smart.breadcrumbs` versione `1.2.11` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento del codice il componente mostra un segnaposto a forma di riga. Il server genera `data-sf-skeleton="line"`. Vedi [Riservare lo spazio prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il componente espone un’area di navigazione. Specifica un’etichetta o `aria-label`. Da tastiera usa `Tab`, `Enter` sui link e `Enter` o `Spazio` sul pulsante «…». |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/breadcrumbs` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-breadcrumbs` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/breadcrumbs` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-breadcrumbs` |
 
 ## Vedi anche
 

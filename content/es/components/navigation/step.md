@@ -6,7 +6,7 @@ profile: reference
 
 # Pasos
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Los pasos indican en qué punto se encuentra el usuario durante un proceso, como tramitar un pedido, publicar o configurar algo. Distinguen las etapas completadas, la actual y las pendientes. Úsalos para tres o más etapas en un orden fijo. Para secciones que se pueden consultar en cualquier orden, usa [pestañas](/es/components/navigation/tabs/). Para una instrucción de lectura, como «1. Abre los ajustes. 2. Pulsa…», usa [Pasos de una instrucción](/es/components/content/procedure/). Sus números tienen el mismo aspecto que los marcadores de paso y no necesitas crearla con `sf-steps`.
 

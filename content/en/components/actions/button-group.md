@@ -6,7 +6,7 @@ profile: reference
 
 # Button group
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 A button group joins related buttons into a compact control. Adjacent borders merge and the outer corners retain the button radius. Use it for related actions on the same object. To select one value from several, use the [Segmented control smart component](/en/smart/actions/segmented/), which supports buttons or a recessed track with a selection indicator.
 

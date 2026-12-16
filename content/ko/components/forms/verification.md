@@ -6,7 +6,7 @@ profile: reference
 
 # 인증 코드
 
-:badge[sf-verification]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-verification]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 인증 코드는 메시지나 앱에서 받은 일회용 코드를 칸마다 한 문자씩 표시합니다. 실제로는 기본 입력 요소 하나를 사용하므로 붙여넣기, 메시지에서 자동 완성, 비밀번호 관리자, 스크린 리더가 코드 전체를 처리합니다.
 

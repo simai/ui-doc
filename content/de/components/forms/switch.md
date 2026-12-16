@@ -6,7 +6,7 @@ profile: reference
 
 # Schalter
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Ein Schalter aktiviert oder deaktiviert eine Einstellung unmittelbar nach der Betätigung. Wird der Wert erst mit dem Formular übermittelt, verwenden Sie ein [Kontrollkästchen](/de/components/forms/checkbox/).
 

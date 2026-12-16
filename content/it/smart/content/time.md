@@ -5,7 +5,7 @@ description: "Mostra un orario relativo, l’ora o la data in base alla distanza
 
 # Data e ora
 
-:badge[sf-time]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-time]{value=1.8.4 variant=outline scheme=on-surface size=1/2}
 
 Il componente adatta data e ora al contesto: nella prima ora mostra «28 minuti fa», per oggi l’ora, per ieri «ieri, 19:40», nell’anno corrente giorno e mese e per gli anni precedenti la data con l’anno. Il suggerimento mostra il momento esatto al passaggio del puntatore o quando il componente riceve il focus con `Tab`. Usalo per messaggi, modifiche di un record, registri, versioni di file e notifiche. Tutte le date usano i formati condivisi del Framework nella lingua della pagina.
 
@@ -134,12 +134,12 @@ Il componente non emette eventi propri. Per gli eventi comuni vedi [Modello del 
 | | |
 |:---|:---|
 | Tag | `<sf-time>`, contratto `smart.time`, versione `1.8.4` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | L’elemento ha la semantica di un orario. Tab mostra il momento completo quando l’orario con suggerimento è isolato. Esc lo nasconde. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/time` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-time` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/time` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-time` |
 
 ## Vedi anche
 

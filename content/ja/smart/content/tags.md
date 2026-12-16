@@ -5,7 +5,7 @@ description: "カテゴリ、フィルター、選択値、状態などの短い
 
 # タグ
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{value=1.13.3 variant=outline scheme=on-surface size=1/2}
 
 タグはカテゴリ、選択中の値、フィルター、状態など、一つの短いラベルを表示します。表示専用、押して切り替える形式、独立した削除ボタン付きの形式があります。操作のない短い表示を対象に添えるだけなら[バッジ](/ja/smart/feedback/badges/)が適しています。
 
@@ -213,13 +213,13 @@ tags.addEventListener('sf-tag-close', (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-tag>`、契約 `smart.tag`、バージョン `1.13.2` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-tag>`、契約 `smart.tag`、バージョン `1.13.3` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。製品で使用されていますが、今後のリリースで変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ラベルまたは `aria-label` を指定します。`Tab`、`Enter`、スペースキーで操作できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag` |
 
 ## 関連項目
 

@@ -6,7 +6,7 @@ profile: reference
 
 # العَلَم
 
-:badge[sf-flag]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-flag]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 يحدد العلم بلدًا في حقل هاتف أو قائمة بلدان أو سعر أو عنوان. استخدم صورة لتقديم عرض ثابت عبر الأنظمة الأساسية. يعرض خط النظام رمز تعبيريًا للإشارة، لذلك يختلف مظهرها أو قد يظهر كحرفين، كما هو الحال في Windows.
 

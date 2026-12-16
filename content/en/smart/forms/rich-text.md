@@ -5,7 +5,7 @@ description: "Compose text with headings, lists, links, and quotations. The fiel
 
 # Rich text
 
-:badge[sf-input-rich]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-rich]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 This form field supports paragraphs, level 2–4 headings, bold, italic, links, lists, and quotations. Its toolbar includes undo and redo. The field returns HTML limited to a small set of tags. For plain text, use a [text area](/en/smart/forms/textarea/).
 
@@ -223,12 +223,12 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 |  |  |
 | :--- | :--- |
 | Tag | `<sf-input-rich>`, contract `smart.input-rich` version `1.11.1` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | A block skeleton reserves the component’s space while its code loads. The server writes `data-sf-skeleton="block"`. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a text field. Supply a label or `aria-label`. `Tab` moves to the toolbar (one stop), then into the text and out of the field. `←`, `→`, `Home`, and `End` navigate toolbar buttons. `Ctrl/Cmd+B` and `Ctrl/Cmd+I` toggle bold and italic, `Ctrl/Cmd+K` opens the link input, `Ctrl/Cmd+Z` undoes, and `Ctrl/Cmd+Shift+Z` and `Ctrl/Cmd+Y` redo. In the link input, `Enter` applies the address and `Esc` closes the input. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-rich` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-rich` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-rich` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-rich` |
 
 ## See also
 

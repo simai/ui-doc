@@ -5,7 +5,7 @@ description: "Reliez la fenêtre de chat au port de l’application pour affiche
 
 # Fenêtre de chat
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{value=1.15.0 variant=outline scheme=on-surface size=1/2}
 
 La fenêtre réunit la liste des discussions, la discussion ouverte, le champ de saisie, le sélecteur d’interlocuteur et « Mes fichiers ». Le chargeur récupère les composants nécessaires : [Liste des discussions](/fr/sets/chat/chat-threads/), [Fil de discussion](/fr/smart/content/list-feed/), [Champ de saisie](/fr/sets/chat/chat-composer/), [Sélecteur d’interlocuteur](/fr/sets/chat/chat-interlocutor/) et [Message de discussion](/fr/sets/chat/chat-message/). Utilisez la fenêtre pour intégrer une interface de discussion complète.
 
@@ -128,7 +128,7 @@ Les intentions `member.add`, `member.remove`, `member.role`, `member.transfer` e
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-1b76c55e12c8`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-1b76c55e12c8`, pour la version `ui-87018fb0417e` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

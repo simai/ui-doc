@@ -5,7 +5,7 @@ description: "Présente un historique court sur un axe vertical, regroupé par j
 
 # Chronologie
 
-:badge[sf-list-timeline]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-timeline]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 Utilisez la chronologie pour un historique qui se lit depuis le haut : activité du serveur, journal d’audit, modifications d’une fiche, notifications ou tâches. Chaque événement sur l’axe vertical comporte un repère d’état, un titre, une heure, un auteur et un texte. Les événements d’un même jour sont regroupés. Un bouton en fin de liste permet d’en afficher davantage.
 
@@ -172,9 +172,9 @@ Un clic sur le titre-lien émet d’abord `sf-list-timeline-navigate` avec `{id,
 | `size` | chaîne de caractères | `1` | `1/2`, `1`, `2` | Palier de taille. Le texte principal reprend la police et la hauteur du palier. Les informations secondaires, les légendes, le repère (`.sf-featured-icon`) et l’avatar utilisent une échelle inférieure. `1/2` convient à un panneau latéral. |
 | `heading-level` | entier | `3` | de 2 à 6 | Niveau des titres des jours dans la page. |
 | `has-more` | oui/non | non | — | Indique que d’autres événements sont disponibles. Le bouton après le dernier événement émet `sf-list-timeline-load-more`. |
-| `loading` | oui/non | non | — | Chargement de la page suivante : le bouton signale l’attente et empêche les demandes en double. |
+| `loading` | oui/non | non | — | Chargement de la page suivante : le bouton signale l’attente et empêche les demandes en double. Tant qu’il n’y a pas d’événements (première page), la liste affiche trois lignes d’attente et annonce « Chargement… », et non une ligne vide (1.7). |
 | `empty-text` | chaîne de caractères | — | — | Message discret d’une chronologie vide. Sans attribut, le composant emploie son message par défaut dans la langue de la page. |
-| `items` | liste | `[]` | — | Événements dans l’ordre d’affichage, chacun sous la forme `{id, title, time?, text?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`. `time` est un instant ISO 8601 avec décalage ou un nombre de millisecondes, affiché par sf-time. `actor` est un nom ou `{name, avatar?, hue?, system?}` : sf-avatar et nom en gras au début de la phrase, nom seul pour un acteur système. `status` (`success`, `warning`, `error` ou `info`, neutre par défaut) colore le repère : `error`, `warning` et `success` par la couleur, `info` en toutes lettres. `icon` définit l’icône du repère (`.sf-featured-icon`), sinon le type détermine l’icône (`comment` donne `chat_bubble`, `sms` donne `phone_iphone`), ou un point à défaut. `kind` `comment` encadre le texte sous les informations. `state` (`done`, `current`, `upcoming`) représente les étapes, `current` correspond à `aria-current=step`. `change` `{label, before, after}` (ou la liste `changes`) affiche sf-change. `href` transforme le titre en lien. `items` définit des événements enfants avec les mêmes champs, des identifiants uniques et jusqu’à trois niveaux. Repliés sous `summary` ou un libellé indiquant leur nombre, ils s’ouvrent sur place un palier plus petit : étapes d’itinéraire, suivi d’un colis ou détail d’un journal. `slot` désigne le slot de contenu personnalisé sous les informations, par exemple une fiche de coursier ou des boutons. Fournissez le tableau par propriété ou dans un îlot JSON du serveur, et ajoutez-y les pages suivantes. Les événements sans identifiant ou titre et les doublons sont ignorés. |
+| `items` | liste | `[]` | — | Événements dans l’ordre d’affichage (les plus récents d’abord, comme un historique, ou les plus anciens d’abord, comme un journal), chacun sous la forme `{id, title, time?, text?, note?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`. `time` est un instant ISO 8601 avec décalage ou un nombre de millisecondes, affiché par sf-time. `actor` est un nom ou `{name, avatar?, hue?, system?}` : sf-avatar et nom en gras au début de la phrase, nom seul pour un acteur système. `status` (success, warning, error, info ; neutre par défaut) teinte le repère : error, warning et success le colorent, info est indiqué en toutes lettres. `icon` définit l’icône du repère (`.sf-featured-icon`), sinon le type détermine l’icône (comment donne chat_bubble, sms donne phone_iphone), ou un point à défaut. Le type `comment` encadre `text` sous la ligne d’informations. `note` (1.7) contient les mots de l’hôte pour n’importe quel événement (motif de la modification d’un champ), dans le même cadre sous la ligne d’informations. `state` (done, current, upcoming) représente les événements comme des étapes, current reçoit `aria-current=step`. `change {label, before, after}` (ou la liste `changes`) affiche sf-change. `href` transforme le titre en lien. `items` définit des événements enfants avec les mêmes champs, des identifiants uniques dans toute la liste et jusqu’à trois niveaux. Repliés sous une ligne discrète d’ouverture avec `summary`, sinon « N événements de plus », ils s’ouvrent sur place un palier plus petit : étapes d’itinéraire, suivi d’un colis ou partie centrale d’un long journal. `slot` désigne le slot de l’élément : contenu de l’hôte sous la ligne d’informations de l’événement, par exemple une fiche de coursier ou des boutons. Fournissez le tableau par propriété ou dans un îlot JSON du serveur, et ajoutez-y les pages suivantes. Les événements sans identifiant ou titre et les doublons d’identifiant sont ignorés. |
 
 #### Attributs communs à tous les composants
 
@@ -204,13 +204,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-list-timeline>`, contrat `smart.list-timeline`, version `1.6.0` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-list-timeline>`, contrat `smart.list-timeline`, version `1.7.0` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme une liste. Un libellé ou `aria-label` est recommandé. `Tab` parcourt dans l’ordre les titres-liens, chaque `sf-time` avec son infobulle, les commandes de développement et le bouton de chargement. `Enter` suit le lien, `Enter` ou `Espace` active le bouton, `Escape` masque l’infobulle de l’heure. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-timeline` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-timeline` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-timeline` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-timeline` |
 
 ## Voir aussi
 

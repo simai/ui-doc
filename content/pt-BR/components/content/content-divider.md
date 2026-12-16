@@ -6,7 +6,7 @@ profile: reference
 
 # Divisor
 
-:badge[sf-divider]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-divider]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 O divisor separa conteúdos ou ações adjacentes com uma linha. Para uma simples separação entre seções, use `<hr>`. Use o componente quando precisar de uma linha vertical ou de uma linha com botão ou rótulo, como “ou” ou o nome da seção.
 

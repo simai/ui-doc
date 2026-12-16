@@ -47,7 +47,7 @@ description: "تعلم كيف تقسم الصفحات والأقسام والم�
 | `layout.section` | قسم الدلالي مع فتحة `default` | `<section>` |
 | `layout.columns` | أعمدة مع فتحة `columns` وإعداد `columns` من 1 إلى 12 | شبكة العمود |
 | `layout.container` | جزء من قسم بعرضه الخاص وفتحة `default` | حاوية `<div>` |
-| `layout.grid` | شبكة من خلايا متساوية مع فتحة `default`. الافتراضيات إلى ثلاثة أعمدة على جميع الشاشات وفجوة من 5. | شبكة `<div>` |
+| `layout.grid` | شبكة الكتل (هكذا اسمها في الكتالوج): خلايا متساوية، الفتحة `default`، وافتراضيًا ثلاثة أعمدة على أي شاشة والفجوة 5؛ الكتلة التي لا ترسم شيئًا لا تحصل على خلية | `<div>` بشبكة |
 | `layout.spacer` | مساحة عمودية مع إعداد `size` من 1 إلى 8 | فارغة `<div>` |
 | `layout.area` | منطقة قابلة للتحرير من قبل المؤلف داخل تخطيط | `<div>` |
 | `content.heading` | العنوان من المستوى 1 إلى 6 مع نص منظم | `<h1>`–`<h6>` |
@@ -56,6 +56,10 @@ description: "تعلم كيف تقسم الصفحات والأقسام والم�
 | `layout.scope` | الوالد المشترك لـ [ربط المكوّنات مع الطرق](/ar/guide/layouts/building/composite-smart-component/) | `<sf-composition-scope>` |
 | `element.button`, `element.button-icon`, `element.badge`, `element.icon` | زر (رابط على غرار زر مع `href`)، زر رمز، شارة، وأيقونة | `<sf-button>`, `<sf-button-icon>`, `<sf-badge>`, `<sf-icon>` |
 | `form.form`, `form.input`, `form.textarea`, `form.checkbox`, `form.switch`, `form.select`, `form.button-submit` | شكل التفاف كتلها (`method` هو `post` أو `get`) وحقولها. حقل غير مسمى يحصل على تسمية من اسمها (`name`، `phone`، `email`، `message`) أو كلمة "حقل" في لغة المستند. | `<form>`، `<sf-input>`، `<sf-input-textarea>`، `<sf-checkbox>`، `<sf-switch>`، `<sf-dropdown>`، و`<sf-button>` التي تقدم النموذج |
+
+في كتالوج المحرّر لا تحمل كتلتان الاسم نفسه، والبحث بالاسم يُدرج الكتلة
+المقصودة بالضبط: `layout.grid` هي «شبكة الكتل»، و`form.select` هي «القائمة
+المنسدلة»، و`form.textarea` هي «الحقل متعدد الأسطر».
 
 يحدد متغير `accent` من `layout.section` خلفية `accent` باستخدام `bg-primary color-on-primary`. يستخدم النص في القسم أدوار `on-primary`.
 

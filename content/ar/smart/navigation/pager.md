@@ -5,7 +5,7 @@ description: "اربط بالصفحة أو الخطوة المجاورة ببط�
 
 # روابط الصفحات المتتالية
 
-:badge[sf-pager]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pager]{value=1.4.7 variant=outline scheme=on-surface size=1/2}
 
 يقوم جهاز النداء بنقل المستخدمين إلى عنصر مجاور بالتسلسل، مثل صفحة التوثيق أو مشاركة المدونة أو المنتج أو السجل الإداري. للحصول على قائمة مرقمة (1 أو 2 أو 3...)، استخدم [التنقّل بين الصفحات](/ar/smart/navigation/pagination/). بالنسبة للمراحل في العملية، استخدم [الخطوات](/ar/smart/navigation/steps/). بالنسبة لأقسام صفحة واحدة، استخدم [جدول المحتويات](/ar/smart/navigation/contents/).
 
@@ -202,12 +202,12 @@ pager.addEventListener('sf-pager-navigate', (event) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-pager>`، عقد `smart.pager` الإصدار `1.4.7` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الخادم بمساحة مع هيكل عظمي كتلة (`data-sf-skeleton="block"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | علامة التنقّل المسماة. يتحرك `Tab` من خلال الروابط والأزرار. ينشط `Enter` أو `Space` زرًا. يتبع `Enter` رابطًا. مع `keys` و `←` و `→` انتقل إلى السجلات المجاورة. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pager` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pager` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pager` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pager` |
 
 ## انظر أيضًا
 

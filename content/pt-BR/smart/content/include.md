@@ -5,7 +5,7 @@ description: "Carregue um fragmento de página a partir de uma URL do site, imed
 
 # Fragmento de página por URL
 
-:badge[sf-include]{variant=outline scheme=on-surface size=1/2} :badge[1.2.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-include]{value=1.2.4 variant=outline scheme=on-surface size=1/2}
 
 Carregue conteúdo fornecido separadamente pelo servidor do site, como um bloco de notícias, uma lista renderizada no servidor ou um rodapé que só deve carregar quando o usuário se aproximar dele durante a rolagem.
 
@@ -140,12 +140,12 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 | | |
 |:---|:---|
 | Marca | `<sf-include>`, contrato `smart.include`, versão `1.2.4` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Enquanto o código carrega, um esqueleto de blocos ocupa o espaço do componente. O servidor define o `data-sf-skeleton="block"`. Veja o [Disposição antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Sem papel de leitor de tela explícito. O componente define o próprio nome. Quando um erro é visível, `Tab` atinge "Retry" e `Enter` ou `Space` ativa-o. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/include` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-include` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/include` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-include` |
 
 ## Veja também
 

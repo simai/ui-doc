@@ -5,7 +5,7 @@ description: "国旗と国番号を選んで電話番号を入力します。入
 
 # 国番号付きの電話番号入力
 
-:badge[sf-input-country]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-country]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 電話番号の前に国旗と国番号を表示し、選択した国に合わせて番号のマスクを切り替えます。国を選ぶ必要がない場合は、マスクを指定した[テキスト入力](/ja/smart/forms/inputs/)で足ります。
 
@@ -214,12 +214,12 @@ phone.setState({iso2: 'US'});
 | | |
 |:---|:---|
 | タグ | `<sf-input-country>`、契約 `smart.input-country`、バージョン `1.11.1` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力し、コードの読み込み中はブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | テキスト入力として読み上げられます。ラベルまたは `aria-label` を付けます。`Tab`、`Enter`、スペースキー、`Escape`、上下矢印キー、`Home`、`End`、頭文字検索で操作できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-country` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-country` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-country` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-country` |
 
 ## 関連項目
 

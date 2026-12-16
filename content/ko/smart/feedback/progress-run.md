@@ -5,7 +5,7 @@ description: "장시간 작업의 단계별 상태와 시간, 출력, 결과를 
 
 # 실행 진행 상황
 
-:badge[sf-progress-run]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-run]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 사이트 생성, 업데이트, 백업과 복원, 가져오기, 게시, 패키지 설치 등 장시간 작업의 진행 상황을 사용자에게 보여 줍니다. 단계별 상태와 시간, 접을 수 있는 출력 패널, 작업이 끝난 뒤의 결과, ‘취소’, ‘다시 시도’, ‘숨기기’ 버튼을 제공합니다.
 
@@ -200,12 +200,12 @@ run.addEventListener('sf-progress-run-retry', () => job.start());
 | | |
 |:---|:---|
 | 태그 | `<sf-progress-run>`, 계약 `smart.progress-run` 버전 `1.6.1` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 페이지 영역으로 읽으며 컴포넌트가 이름을 지정합니다. Tab은 오류 링크, 단계 로그, 출력 전환 버튼, 출력 내용, 복사, 다운로드, 작업 순으로 이동합니다. Enter 또는 스페이스로 버튼을 누르고 Enter로 오류 링크를 엽니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-run` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-run` |
 
 ## 함께 보기
 

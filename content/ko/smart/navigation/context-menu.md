@@ -5,7 +5,7 @@ description: "키보드 기반 메뉴 모델을 사용하여 객체에 대한 �
 
 # 컨텍스트 메뉴
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{value=1.29.1 variant=outline scheme=on-surface size=1/2}
 
 컨텍스트 메뉴는 객체(페이지, 표 행, 파일, 프로필) 위에서 간단한 작업 목록이 있는 패널입니다. 이 항목들은 키보드로 제어할 수 있습니다. 항목들은 데이터로 설정되며, `openFor` 메서드는 버튼에서 메뉴를 열고, 이후 자체적으로 관리합니다. 양식에서 값을 선택하려면 [드롭다운 목록](/ko/smart/navigation/dropdown/)를 사용하고, 설정 패널의 경우 [설정](/ko/smart/navigation/settings/)를 사용합니다.
 
@@ -57,6 +57,15 @@ description: "키보드 기반 메뉴 모델을 사용하여 객체에 대한 �
 메뉴에는 `size="1/2"`(기본값)과 `size="1"` 두 크기가 있습니다. 행은 같은 크기의 입력 필드만큼 높습니다. 크기는 텍스트, 아이콘, 여백, 검색 필드와 하단 영역에도 적용됩니다. 하위 메뉴는 상위 메뉴의 크기를 따릅니다.
 
 :::example {id="smart-components/context-menu/sizes" label="크기 메뉴 1/2 및 1"}
+:::
+
+### 밀도
+
+`data-sf-density` • [밀도](/ko/guide/size-and-type/density/)
+
+조밀한 밀도(화면 또는 패널의 루트에 `data-sf-density="compact"`)에서는 메뉴 행이 버튼, 필드와 함께 한 단계 내려갑니다. 별도의 밀도 속성은 없으며, 명시한 `size`가 밀도보다 우선합니다. 휴대전화에서는 밀도가 적용되지 않으므로 두 예시가 같습니다.
+
+:::example {id="smart-components/context-menu/density" label="기본과 조밀" preview=inline}
 :::
 
 ## 상태
@@ -334,13 +343,13 @@ menu.addEventListener('sf-menu-context-search', async (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-menu-context>`, 계약 `smart.menu-context` 버전 `1.28.2` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-menu-context>`, 계약 `smart.menu-context` 버전 `1.29.1` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 이것은 메뉴처럼 읽히는 텍스트입니다. 설명을 추가하거나 `aria-label`, `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `스페이스`, `Esc`, `Tab` 와 같은 설명을 추가할 수 있습니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu-context` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu-context` |
 
 ## 함께 보기
 

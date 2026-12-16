@@ -5,7 +5,7 @@ description: "Ajusta la anchura de un panel arrastrando el borde o con el teclad
 
 # Control de anchura
 
-:badge[sf-resizer]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-resizer]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 El control de anchura es un tirador situado en el borde de un panel. Arrástralo con el ratón, un lápiz o el dedo, usa las flechas del teclado para ajustar la anchura o haz doble clic para restablecerla. Sirve para una columna de menú, un panel lateral o una lista junto a una vista de detalle.
 
@@ -214,13 +214,13 @@ La clave es `sf-resizer/<storage-key>` y la versión del formato es `v: 1`. «S�
 
 | | |
 |:---|:---|
-| Etiqueta | `<sf-resizer>`, contrato `smart.resizer`, versión `1.5.2` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-resizer>`, contrato `smart.resizer`, versión `1.5.3` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Se utiliza en Studio. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | Sin marcador de posición. Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como un separador. Proporciona un rótulo o `aria-label`. Admite las teclas `←`, `→`, `Home`, `End`, `PageUp`, `PageDown` y `Enter`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/resizer` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-resizer` |
 
 ## Véase también
 

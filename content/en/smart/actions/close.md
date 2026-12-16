@@ -5,7 +5,7 @@ description: "Dismiss a dialog, panel, or message with a cross icon."
 
 # Close button
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.8 variant=outline scheme=on-surface size=1/2}
 
 Use the same Close button for dialogs, side panels, alerts, banners, tags, search fields, and photo viewers. `<sf-button-close>` is keyboard focusable and responds to Enter and Space. Its default accessible name is “Close” in the page language. Listen for its `click` event. The cross has a 2 px stroke at every size so it stays legible on small buttons.
 
@@ -102,13 +102,13 @@ No component-specific events. See the [base interface](/en/guide/smart-component
 
 | | |
 |:---|:---|
-| Tag | `<sf-button-close>`, contract `smart.button-close` version `1.4.7` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-button-close>`, contract `smart.button-close` version `1.4.8` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. The component may change in future releases. Its behavior is documented and tested in its own scenario. Product integration has yet to be verified. |
 | Before the code loads | No placeholder. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a button. Provide a label or `aria-label` where possible. Keyboard controls: `Tab`, `Enter`, and `Space`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-close` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-close` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-close` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-close` |
 
 ## See also
 

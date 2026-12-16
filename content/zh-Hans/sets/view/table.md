@@ -5,7 +5,7 @@ description: "以表格展示服务端记录，支持搜索、筛选、选择行
 
 # 表格
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{value=1.42.0 variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{value=1.41.0 variant=outline scheme=on-surface size=1/2}
 
 需要在管理界面横向比较大量记录时，可使用表格视图。搜索和筛选位于表格上方，选择控件和操作位于各行，分页控件位于下方。用户可自定义列。应用管理数据、权限和操作。表格显示收到的数据并报告用户请求。
 
@@ -384,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## API 参考
 
-本节根据 `view` 包的组件清单生成，对应发行版本 `view-b3726e054f88` 和 Framework 版本 `ui-22467e65a6a9`，随发行同步更新。如需修正说明，请修改清单。
+本节根据 `view` 包的组件清单生成，对应发行版本 `view-b3726e054f88` 和 Framework 版本 `ui-87018fb0417e`，随发行同步更新。如需修正说明，请修改清单。
 
 每个属性都有同名的 camelCase 元素属性，例如 `search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 

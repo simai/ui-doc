@@ -6,7 +6,7 @@ profile: reference
 
 # Vista previa de archivos
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 La vista previa presenta el archivo seleccionado o adjunto en una sola fila, con un icono o miniatura, el nombre, el tamaño y las acciones disponibles. Úsala en listas de adjuntos o antes de enviar un formulario. Para mostrar el progreso de una transferencia u ofrecer un reintento, usa [Carga de archivos](/es/components/forms/file-upload/).
 

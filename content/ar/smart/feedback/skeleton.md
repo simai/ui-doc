@@ -5,7 +5,7 @@ description: "احجز مساحة المحتوى بأشكال تشبه ما سي
 
 # هيكل التحميل
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 يحتفظ الهيكل العظمي بمساحة محتوى التحميل بأشكال رمادية لخطوط النص أو الصورة الرمزية أو الصورة أو البطاقة. يرى المستخدمون التخطيط مقدمًا، وتبقى الصفحة ثابتة عند وصول البيانات. استخدم [الدوارة](/ar/smart/feedback/spinner/) عندما يكون التخطيط غير معروف، أو [شريط التقدم](/ar/smart/feedback/progress-bar/) عندما يكون الكسر المكتمل معروفًا.
 
@@ -130,12 +130,12 @@ region.removeAttribute('aria-busy');
 | | |
 |:---|:---|
 | الوسم | `<sf-skeleton>`، عقد `smart.skeleton` الإصدار `1.3.3` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | لا يوجد دور واضح لقارئ الشاشة. قدم ملصقًا أو `aria-label` عند الاقتضاء. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/skeleton` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-skeleton` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/skeleton` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-skeleton` |
 
 ## انظر أيضًا
 

@@ -5,7 +5,7 @@ description: "Enter multiline text such as a comment, description, or review, wi
 
 # Text area
 
-:badge[sf-input-textarea]{variant=outline scheme=on-surface size=1/2} :badge[1.14.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-textarea]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 A text area accepts free-form text spanning multiple lines, such as a comment, task description, review, or message. Its label, hint, and error message follow the [text field](/en/smart/forms/inputs/) pattern.
 
@@ -264,12 +264,12 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 |  |  |
 | :--- | :--- |
 | Tag | `<sf-input-textarea>`, contract `smart.input-textarea` version `1.14.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | A block skeleton reserves the component’s space while its code loads. The server writes `data-sf-skeleton="block"`. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a text field. Supply a label or `aria-label`. Keyboard support: `Tab` and standard multiline text editing. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-textarea` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-textarea` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-textarea` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-textarea` |
 
 ## See also
 

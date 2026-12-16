@@ -5,7 +5,7 @@ description: "Navigation aus Daten oder Links aufbauen, als Spalte mit aufklappb
 
 # Menü
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 Ein Menü führt durch eine Website, einen Bereich oder ein Benutzerkonto. Es zeigt verschachtelte Bereiche, kennzeichnet die aktuelle Seite und lässt Zweige auf- und zuklappen. Übergeben Sie Daten oder verschachtelte Links. Typische Einsatzorte sind Kopfzeile, Seitenleiste und Inhaltsverzeichnis. Aktionen für ein Objekt gehören in ein [Kontextmenü](/de/smart/navigation/context-menu/). Für Verwaltungsanwendungen gibt es das [Administrationsmenü](/de/sets/admin/admin-menu/).
 
@@ -155,6 +155,16 @@ Mit `disabled: true` deaktivieren Sie einen Eintrag.
 
 ## Verhalten
 
+### Daten aus einer Quelle
+
+`data-sf-source` • `data-sf-fields`
+
+Mit dem Attribut `data-sf-source` liest das Menü seine Einträge selbst aus einer Quelle auf dem Server. Solange sie unterwegs sind, steht an der Stelle des Menüs eine Zeile mit Spinner „Menü wird geladen“ und `aria-busy`; bei einem zu einer Schaltfläche eingeklappten Menü steht diese Zeile im Bereich der Schaltfläche. Schlägt das Lesen fehl, erscheint „Menü konnte nicht geladen werden“ mit „Wiederholen“, „Kein Zugriff“ oder der Satz des Servers. Ohne Quelle schalten die Einstellung `loading` und die Methode `loadFailed()` dasselbe ein. Mehr dazu unter [Seitendaten](/de/guide/smart-components/data/#seitendaten-data-sf-source).
+
+```html
+<sf-menu label="Bereiche" data-sf-source="navigation" data-sf-endpoint="/data"></sf-menu>
+```
+
 ### Navigation und Ereignisse
 
 Vor dem Folgen eines Links meldet das Menü `sf-menu-navigate` mit `id`, `href` und `item`. Brechen Sie das Ereignis ab, um die Navigation selbst zu übernehmen. Klicks mit Modifikatortaste sowie Mittelklicks lösen es nicht aus. `sf-menu-toggle` meldet das Öffnen und Schließen eines Zweigs.
@@ -186,6 +196,7 @@ Mit `open(id)`, `close(id)`, `toggle(id)`, `isOpen(id)` und `closeAll()` steuern
 
 | Attribut | Typ | Standardwert | Werte | Wirkung |
 |:---|:---|:---|:---|:---|
+| `loading` | boolesch | nein | — | Erstes Lesen unterwegs: statt eines leeren Menüs eine Zeile, Spinner und „Menü wird geladen“ (sf-empty-state processing inline, `loading-text`), mit `aria-busy`. Beendet wird sie durch `items` und `load-failed`; die sf.data-Quelle (`data-sf-source`) setzt sie selbst. Ist das Menü zu einer Schaltfläche eingeklappt, steht die Zeile in dem Bereich, den die Schaltfläche öffnet. |
 | `orientation` | Zeichenfolge | `vertical` | `vertical`, `horizontal` | `vertical` ist eine Spalte mit örtlich aufklappenden Zweigen. `horizontal` zeigt die erste Ebene in einer Zeile und Zweigpanels darunter bzw. seitlich daneben. Das Framework positioniert sie. |
 | `appearance` | Zeichenfolge | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | `default` zeigt das Website-Menü als Navigation mit rahmenlosen Zeilen. Die aktuelle Seite hat in der Spalte eine Hintergrundfläche und in der Kopfzeile eine 2 px starke Linie. `documentation-tree` zeigt einen rahmenlosen Baum mit Einzug auf jeder Ebene. `rail` ist bis zum 1. Januar 2027 ein veralteter Name für `first-level="rail"`. Die erste Ebene zeigt Symbole mit Namen als Tooltip, die Zweige öffnen in schwebenden Bereichen. `SF.deprecations` protokolliert dies als `value-menu-appearance-rail-to-first-level`. `navigation` zeigt die Abschnitte der Kopfzeile abhängig von `orientation` horizontal oder vertikal, ohne Rahmen und ohne Hintergrund in Ruhe, mit Zustandsfläche bei Zeigerkontakt und Markierung für die aktuelle Seite. `framed` hält die alte Standardansicht mit 1 px Rahmen um jede Zeile und ohne Markierung der aktuellen Seite bis zum 1. Januar 2027 verfügbar. Die erzeugte Klasse `sf-menu--framed` wird als `class-c238-menu-default-navigation` protokolliert. Der alte Wert `compact` bleibt bis zum 1. Januar 2027 ein Alias für `rail` und wird als `value-menu-appearance-compact-to-rail` protokolliert. `compact` bezeichnet jetzt nur die Dichte. |
 | `first-level` | Zeichenfolge | `expanded` | `expanded`, `overlay`, `rail` | Steuert die erste Ebene auf dem Desktop. `expanded` zeigt Namen und Symbole im normalen Seitenfluss. `overlay` zeigt eine Symbolleiste. Bleibt der Zeiger 300 ms darauf oder gelangt der Tastaturfokus hinein, klappt die erste Ebene über dem Inhalt in der obersten Ebene auf. Sie schließt 150 ms nach Verlassen der Fläche. `rail` zeigt nur Symbole mit Namen und Zählern als Tooltip. Die zweite Ebene öffnet in schwebenden Bereichen. Auf Tablets von md bis xl wechselt `expanded` mit `adapt="auto"` zu `overlay` (R10). Auf Smartphones öffnet ein vertikales Menü als Schublade über die Schaltfläche „Menü“, außer bei `collapse="none"` (R11). Auf Touchscreens verhält sich `overlay` wie `rail` (R14). `data-first-level` nennt die tatsächliche Darstellung (`expanded`, `overlay`, `rail` oder `drawer`), `data-resolved` führt die angewendeten Regeln auf. |
@@ -230,6 +241,7 @@ Den Attributen entsprechen Eigenschaften in camelCase, etwa `iconStart` für `ic
 | `toggle(args: object\|string)` | Objekt | Wechselt zwischen offenem und geschlossenem Zustand. Ablehnungsgründe: `unknown`, `compact`, `disabled`, `already` oder `fixed` bei einer festen oder in der Zeile nicht dargestellten Gruppe. |
 | `closeAll()` | Objekt | Schließt offene Zeilenpanels und das Panel der Menüschaltfläche. Gruppen einer Spalte behalten ihren Zustand. Liefert bei Änderung applied, sonst refused mit already. |
 | `isOpen(id: string)` | boolesch | Gibt an, ob der Zweig mit dieser ID geöffnet ist. |
+| `loadFailed(args: object)` | Objekt | Das erste Lesen ist fehlgeschlagen, und es gibt nichts anzuzeigen: statt eines leeren Menüs eine Fehlerzeile wie bei sf-search (sf-empty-state inline). `error`: Quelle nicht verfügbar, „Menü konnte nicht geladen werden“ und „Wiederholen“, das `retry` sendet; `no-access`: kein Zugriff; `refused`: Satz des Hosts (`text`), nichts zu klicken. Die nächsten `items` entfernen den Fehler. Die sf.data-Quelle (`data-sf-source`) ruft die Methode selbst auf. |
 | `toggleCollapsed()` | Objekt | Führt dieselbe Aktion aus wie Cmd/Ctrl+B. Wechselt zwischen `expanded` und `rail` oder heftet ein aufgeklapptes `overlay` im Seitenfluss an und löst es wieder. Speichert den Zustand unter `remember`. Gibt `applied` zurück oder lehnt die Aktion mit `drawer` für die Smartphone-Schublade, `row` für ein horizontales Menü oder `fixed` für den Dokumentationsbaum ab. |
 
 ### Ereignisse
@@ -240,6 +252,7 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 |:---|:---|:---|
 | `sf-menu-navigate` | `{ id: any, href: string, item: object }` | Ein Menülink soll im selben Browsertab geöffnet werden. Zum eigenen Routing kann die Seite den Wechsel abbrechen. Aktionen für ein anderes Fenster oder einen anderen Tab lösen das Ereignis nicht aus. |
 | `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method" \| "adapt", item: object\|null, layer?: "overlay" \| "drawer" \| "flyout" \| "panel" \| "inline" }` | Ein Zweig hat sich geöffnet oder geschlossen. Enthält `id` und `item` des Zweigs (`null` für den Bereich der Schaltfläche eines eingeklappten Menüs), `open` und `source`. `user` steht für Betätigung, Tastatureingabe, einen ruhenden oder wegbewegten Zeiger und den Fokuswechsel aus dem Menü. `method` steht für `open`, `close`, `toggle` und `closeAll`. Das Ereignis wird pro geändertem Zweig einmal ausgelöst. `layer` benennt, was geöffnet wurde: `overlay` oder `drawer` mit `id` und `item` gleich `null`, `flyout` mit der ID des Wurzeleintrags, `panel` für einen horizontalen Menübereich oder einen per Schaltfläche geöffneten Bereich und `inline` für einen Zweig im vertikalen Menü oder den Wechsel per `drill`. |
+| `sf-menu-retry` | leeres Objekt | „Wiederholen“ im Fehler (`load-failed error`; Wörterbuch §5, `retry`): Die Komponente zeigt die Ladeanzeige, und der Host wiederholt dieselbe Anfrage (die sf.data-Quelle tut das selbst). Ein Abbrechen des Ereignisses lässt den Fehler stehen. |
 | `sf-menu-overflow` | `{ hidden: array, fits: boolean }` | Die sichtbaren obersten Bereiche haben sich geändert. hidden enthält die IDs im Mehr-Zweig in Reihenfolge, bei genügend Platz eine leere Liste. fits ist false, wenn neben dem Mehr-Menü kein Bereich mehr Platz hat. Der Container kann dann einklappen, etwa eine sf-header-site mit collapse auto. |
 | `sf-menu-search` | `{ query: string, count: number }` | Der Suchtext hat sich geändert. query enthält die getrimmte Eingabe, nach Löschen eine leere Zeichenfolge. count zählt passende Einträge und Gruppenüberschriften. |
 | `sf-menu-layout` | `{ firstLevel: "expanded" \| "overlay" \| "rail" \| "drawer", branches: "inline" \| "flyout" \| "drill" \| "column" \| "row", panels: "one" \| "two", side: "start" \| "end", collapsed: boolean, resolved: array, source: "user" \| "adapt" \| "method" }` | Die tatsächliche Menüdarstellung hat sich geändert. Enthält `firstLevel`, `branches`, `panels`, `side`, `collapsed` und `resolved`, die IDs der Regeln, die die Konfiguration verändert haben. `source` lautet `user` für Cmd/Ctrl+B oder die Schaltfläche zum Anheften, `adapt` bei Änderung der Breitenstufe oder der Eingabemethode und `method` für `toggleCollapsed()`. Das Ereignis wird bei der ersten Darstellung noch nicht ausgelöst. |
@@ -248,13 +261,13 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-menu>`, Vertrag `smart.menu`, Version `1.17.2` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-menu>`, Vertrag `smart.menu`, Version `1.18.0` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Navigationsbereich. Geben Sie möglichst eine Beschriftung oder ein `aria-label` an. Unterstützt Tab, Eingabe, Leertaste und Escape. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu` |
 
 ## Siehe auch
 

@@ -5,7 +5,7 @@ description: "Render short tooltip text, supporting text, and an arrow for compo
 
 # Tooltip
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.5.6 variant=outline scheme=on-surface size=1/2}
 
 A tooltip shows brief text beside an element, such as a slider thumb’s value, an explanation of a number, or a keyboard shortcut. Its owner, for example a [range slider](/en/smart/forms/range-slider/), detects hover, positions the surface, and shows it.
 
@@ -21,7 +21,7 @@ For a tooltip that opens on hover or focus over a button or field, use the [tool
 Give the surface some text:
 
 ```html
-<sf-tooltip appearance="dark" arrow="bottom-center" text="Save changes"
+<sf-tooltip appearance="dark" text="Save changes"
   supporting-text="Ctrl + S"></sf-tooltip>
 ```
 
@@ -99,12 +99,12 @@ The component has no events of its own. For inherited events, see [Base interfac
 | | |
 |:---|:---|
 | Tag | `<sf-tooltip>`, contract `smart.tooltip` version `1.5.6` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Released and used in products. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a tooltip with a name supplied by the component. Keyboard: `Esc` closes an open tooltip and leaves focus in place. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tooltip` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tooltip` |
 
 ## See also
 

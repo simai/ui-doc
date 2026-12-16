@@ -6,7 +6,7 @@ profile: reference
 
 # プログレススケール
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 スケールは操作の進行を10分割し、10％ごとに1つの領域に分けます。単純なバーでは抽象的すぎる場面で、プロファイルの埋め込みや設定ステップなどに有効です。値が滑らかに変化する場合は、[進行インジケータ](/ja/components/feedback/progress-bar/)を使用してください。属性 `data-steps` を指定すると、2〜10の領域のレベルになります。たとえば「4 から 5」のように表示できます。
 

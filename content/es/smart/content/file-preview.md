@@ -5,7 +5,7 @@ description: "Muestra el nombre, el tamaño y una vista previa del archivo selec
 
 # Vista previa de archivos
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 La vista previa muestra un archivo ya seleccionado o adjunto: un icono o una miniatura, el nombre, el tamaño y los botones para descargarlo o quitarlo. Para seleccionar y subir archivos, utiliza [Carga de archivos](/es/smart/forms/file-upload/).
 
@@ -188,12 +188,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-file-preview>`, contrato `smart.file-preview` versión `1.6.1` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente se muestra una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`). Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como un grupo. Debe tener una etiqueta o `aria-label`. Teclas admitidas: `Tab`, `Enter` y `Barra espaciadora`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-preview` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-preview` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-preview` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-preview` |
 
 ## Véase también
 

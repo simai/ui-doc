@@ -5,7 +5,7 @@ description: "在列表中选中项目后显示操作栏，包含选中数量、
 
 # 批量操作
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{value=1.4.1 variant=outline scheme=on-surface size=1/2}
 
 当列表有选中项时，批量操作栏显示“已选择 N 项”、最多三个操作按钮以及“清除选择”叉号。其余操作收进“⋯”菜单。同一个操作栏可用于表格、卡片、图库、树和普通列表。列表管理选中项并执行操作，操作栏负责显示选择状态、在危险操作前请求确认，并报告结果。
 
@@ -185,12 +185,12 @@ bar.addEventListener('sf-bulk-actions-action', async (event) => {
 | | |
 |:---|:---|
 | 标签 | `<sf-bulk-actions>`，契约 `smart.bulk-actions`，版本 `1.4.1` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读屏软件将其识别为页面区域，需要标签或 `aria-label`。按 Tab 可依次聚焦全选选项、每个操作、“⋯”和叉号；按 Enter 或空格触发按钮。焦点在列表或操作栏中、且不在菜单、对话框或输入字段内时，按 Escape 会清除选择。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/bulk-actions` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## 另请参阅
 

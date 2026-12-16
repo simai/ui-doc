@@ -46,7 +46,7 @@ description: "목록에서 레코드 하나의 상세 화면을 엽니다. 목�
 
 | 요소 | 요소 | 설정 |
 |:---|:---|:---|
-| 경로 및 이름 | [페이지 제목](/ko/smart/composite/page-header/) | `heading` – 기록 제목; 경로 – [빵 부스러기](/ko/smart/navigation/breadcrumbs/) 슬롯 `path`에서, 마지막 지점 (링크 없음) |
+| 경로 및 이름 | [페이지 헤더](/ko/smart/composite/page-header/) | `heading`은 레코드 이름, 경로는 `path` 슬롯의 [브레드크럼](/ko/smart/navigation/breadcrumbs/)이며 마지막 항목에는 링크가 없음 |
 | 웹사이트로 이동 | [버튼](/ko/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"`, `href` |
 | 나머지 행동들 | [아이콘이 있는 버튼](/ko/smart/actions/icon-buttons/) 및 [컨텍스트 메뉴](/ko/smart/navigation/context-menu/) | `icon="more_horiz"`, `aria-label`, `aria-haspopup="menu"`; 위험한 부분 – `danger: true`, 마지막 |
 | 섹션 | [카드](/ko/components/content/card/) | `section.sf-card` 제목 `h2` 및 "변경" 버튼 `appearance="ghost"` `scheme="on-surface"` |

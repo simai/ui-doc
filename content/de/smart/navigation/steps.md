@@ -5,7 +5,7 @@ description: "Abgeschlossene, aktuelle und fehlerhafte Schritte in einem Ablauf 
 
 # Schritte
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.5.1 variant=outline scheme=on-surface size=1/2}
 
 Verwenden Sie Schritte für Abläufe mit einer festen Reihenfolge, etwa eine Bestellung, die Einrichtung einer Domain oder einen Assistenten. Abgeschlossene Schritte tragen ein Häkchen, der aktuelle Schritt ist hervorgehoben. Die ausstehenden Schritte folgen dahinter. Für einen Vorgang auf dem Server eignet sich die [Fortschrittsanzeige für Abläufe](/de/smart/feedback/progress-run/). Für Aufgaben ohne feste Reihenfolge genügt eine Liste.
 
@@ -174,12 +174,12 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 | | |
 |:---|:---|
 | Tag | `<sf-steps>`, Vertrag `smart.steps`, Version `1.5.1` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Wird als Liste angekündigt. Vergeben Sie eine Beschriftung oder ein `aria-label`. Unterstützt Tab, Eingabe und Leertaste. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/steps` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-steps` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/steps` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-steps` |
 
 ## Siehe auch
 

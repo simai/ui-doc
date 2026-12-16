@@ -5,7 +5,7 @@ description: "اختر قيمة واحدة من مجموعة ظاهرة وأرس
 
 # أزرار الاختيار
 
-:badge[sf-radio]{variant=outline scheme=on-surface size=1/2} :badge[1.4.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio]{value=1.4.6 variant=outline scheme=on-surface size=1/2}
 
 تتيح أزرار الراديو للمستخدمين اختيار أحد الخيارات الحصرية المتبادلة التي تكون مرئية. للحصول على خيارات مستقلة، استخدم [مربع الاختيار](/ar/smart/forms/checkbox/). للحصول على قائمة طويلة، استخدم [القائمة المنسدلة](/ar/smart/navigation/dropdown/).
 
@@ -165,12 +165,12 @@ document.querySelector('sf-radio[value="draft"]').setChecked(true);
 |  |  |
 |:--- |:--- |
 | الوسم | `<sf-radio>`، عقد `smart.radio` الإصدار `1.4.6` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب أولي. انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كزر الراديو. توفير تسمية أو `aria-label`. دعم لوحة المفاتيح: `Tab`، مفاتيح الأسهم، و `Space`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/radio` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-radio` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/radio` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-radio` |
 
 ## انظر أيضًا
 

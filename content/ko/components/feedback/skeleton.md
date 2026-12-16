@@ -6,7 +6,7 @@ profile: reference
 
 # 스켈레톤
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 스켈레톤은 텍스트 줄, 아바타, 이미지 등 로드 중인 콘텐츠의 형태와 크기를 미리 표시합니다. 실제 내용으로 교체할 때 레이아웃이 밀리지 않습니다. 모양을 예측할 수 없는 짧은 작업에는 [스피너](/ko/components/feedback/spinner/)를, 데이터가 없는 경우에는 [빈 상태](/ko/components/feedback/placeholder/)를 사용하세요.
 

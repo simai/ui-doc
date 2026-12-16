@@ -6,7 +6,7 @@ profile: reference
 
 # アラート
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.3.5 variant=outline scheme=on-surface size=1/2}
 
 通知は、このページまたはそのセクションの状態を伝えます：ヒント、警告、エラー、または結果の確認です。ページの流れの中に配置されます。全体の製品の状態は[通知バー](/ja/smart/feedback/alert-bar/)で表示され、アクションに対する短い回答は[ポップアップメッセージ](/ja/components/feedback/toast/)、選択が必要な質問は[確認ダイアログ](/ja/smart/actions/confirm/)で提供されます。
 

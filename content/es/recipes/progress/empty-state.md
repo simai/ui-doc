@@ -53,7 +53,7 @@ En administración, `data-sf-density="compact"` reduce un nivel el tamaño de la
 
 | Elemento | Componente | Configuración |
 | :--- | :--- | :--- |
-| Cabecera de la sección | [Cabecera de página](/es/smart/composite/page-header/) | Mientras no haya registros, omite `count` y el botón del slot `actions`. El estado vacío contiene la única acción |
+| Cabecera de la sección | [Encabezado de página](/es/smart/composite/page-header/) | Mientras no haya registros, omite `count` y el botón del slot `actions`. El estado vacío contiene la única acción |
 | Estado vacío | [Estado vacío](/es/smart/feedback/empty-state/) | `kind="no-data"` `size="2"` `heading-level="2"`, con `heading` y `text` propios |
 | Primera acción | [Botón](/es/smart/actions/buttons/) | En el slot `actions`, con el estilo predeterminado |
 | Ubicación | borde | `radius-surface border border-outline-variant` en el espacio que ocupará la lista |

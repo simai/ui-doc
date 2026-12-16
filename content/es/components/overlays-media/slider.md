@@ -6,7 +6,7 @@ profile: reference
 
 # Deslizador de contenido
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[2.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=2.2.0 variant=outline scheme=on-surface size=1/2}
 
 El deslizador muestra imágenes, tarjetas u otras diapositivas de una en una. Las flechas y los indicadores permiten pasar de una a otra. Úsalo cuando se pueda explorar el contenido en secuencia sin necesidad de ver todas las diapositivas a la vez.
 

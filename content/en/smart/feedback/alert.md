@@ -5,7 +5,7 @@ description: "Display a persistent message in the page flow with a status, text,
 
 # Alert
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.5.5 variant=outline scheme=on-surface size=1/2}
 
 An alert stays on the page until dismissed. Use it to warn about an upcoming action, flag a form error, or report the result of a check. For brief feedback that appears above the interface and disappears automatically, use a [toast](/en/smart/feedback/toast/).
 
@@ -167,12 +167,12 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-alert>`, contract `smart.alert` version `1.5.5` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | A block skeleton occupies the component’s space while its code loads (the server writes `data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a status region. The component supplies its name. Keyboard: `Tab`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/alert` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-alert` |
 
 ## See also
 

@@ -6,7 +6,7 @@ profile: reference
 
 # 目次
 
-:badge[sf-outline]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-outline]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 `sf-outline` は配色トークン `--sf-outline` と同じ名前のため、SIMAI Framework で廃止予定です。クラスは 2027-01-01 まで従来どおり表示され、ページ内で初めて使用した際に `SF.deprecations` に記録されます。ページの[目次](/ja/smart/navigation/contents/)には `<sf-contents>` を使います。スクロールに合わせて現在のセクションを自動で示します。
 

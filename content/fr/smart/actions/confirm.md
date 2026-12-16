@@ -5,7 +5,7 @@ description: "Posez une question là où l’utilisateur travaille : conséquen
 
 # Confirmation
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Demandez confirmation sur place avant de supprimer un fichier dans sa ligne, de retirer un participant ou de rétablir l’affichage d’une rubrique. Le composant explique les conséquences, propose deux réponses, signale l’attente et affiche le résultat. Une activation transmet seulement la réponse ; la page exécute l’action.
 
@@ -230,13 +230,13 @@ Les noms des variables publiques sont stables. Définissez-les sur le composant 
 
 | | |
 |:---|:---|
-| Balise | `<sf-confirm>`, contrat `smart.confirm`, version `1.6.0` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-confirm>`, contrat `smart.confirm`, version `1.6.2` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Prototype susceptible d’évoluer dans les prochaines versions. Son fonctionnement exige une application connectée via le port. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran annoncent un groupe dont le composant fournit le nom. Commandes au clavier : `Tab`, `Enter`, `Espace`, `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm` |
 
 ## Voir aussi
 

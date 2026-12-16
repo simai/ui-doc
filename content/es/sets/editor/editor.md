@@ -5,7 +5,7 @@ description: "Editor de bloques de página: el diseño y el texto forman un solo
 
 # Editor de páginas
 
-:badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 El editor de páginas de SIMAI permite editar el texto y la disposición de los bloques en el mismo documento. Haz clic en el texto para escribir o en el espacio contiguo para seleccionar el bloque. Pulsa `Esc` para subir un nivel y `Enter` para bajar.
 
@@ -130,7 +130,7 @@ Las combinaciones utilizan la misma notación que el atributo `data-sf-shortcut`
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `editor` en la versión `editor-bf638d73f3ea`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `editor` en la versión `editor-bf638d73f3ea`, que usa SIMAI Framework `ui-87018fb0417e`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 

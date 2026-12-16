@@ -6,7 +6,7 @@ profile: reference
 
 # Emoji
 
-:badge[sf-emoji]{variant=outline scheme=on-surface size=1/2} :badge[1.1.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-emoji]{value=1.1.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-emoji` está em processo de descontinuação no SIMAI Framework (C187 (8)). A aparência será mantida até 2027-01-01. O primeiro uso em cada página é registrado em `SF.deprecations`. Em marcações novas, insira o caractere emoji diretamente no texto. Use [ícones](/pt-br/components/content/icons/) e palavras para comunicar estados e ações.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Insignias
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.15.1 variant=outline scheme=on-surface size=1/2}
 
 Una insignia muestra un estado breve, una categoría o un contador junto al elemento al que se refiere. Complementa el contenido. Para una acción usa un botón, para un mensaje más amplio un [aviso](/es/components/feedback/alerts/) y para un estado sin texto un [indicador de estado](/es/components/feedback/dot/). Si el valor debe funcionar como filtro, usa un control específico para filtrarlo.
 
@@ -52,9 +52,9 @@ El color se obtiene de los roles del tema: `sf-badge--neutral`, `sf-badge--prima
 
 ### Color de la paleta
 
-`--sf-badge-background-color`, `--sf-badge-color` · [Referencia](#variables)
+`sf-badge--<tono>` · [Referencia](#clases)
 
-El color proviene de los datos: el color del catálogo, la etiqueta del proyecto — se debe tomar solo de la paleta estática, por nombre de tono: `teal`, `pink`, `violet`. El badge lo recibe a través de dos variables públicas: relleno — tono 50 en el nivel de relleno 24 (`--sf-teal-50--alfa-24`), texto — `--sf-on-surface`. De esta manera, el badge se lee de forma idéntica en temas claro y oscuro. El código de color (`#00838f`) no se debe incluir en el badge, pero los estados — éxito, error— se dejan como clases de estado. Marcado — en la pestaña HTML.
+El color que proviene de los datos (la sección del catálogo, la etiqueta del proyecto) se toma solo de la [paleta estática](/es/guide/colour/palettes/#paleta-estática), con la clase del tono: `sf-badge--teal`, `sf-badge--pink`, `sf-badge--violet`, para cualquiera de los dieciséis nombres de `red` a `gray`. La clase aplica el relleno (tono 50 en el nivel de relleno 24, `--sf-teal-50--alfa-24`) y el texto `--sf-on-surface`, de modo que el badge se lee igual en los temas claro y oscuro. No pongas un código de color propio (`#00838f`) en el badge y deja los estados (éxito, error) a las clases de estado: con una clase de estado, el tono no tiene efecto. Marcado: en la pestaña HTML.
 
 :::example {id="components/badges/palette" label="Insignias con colores de la paleta"}
 :::

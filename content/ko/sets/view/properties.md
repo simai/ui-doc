@@ -5,7 +5,7 @@ description: "레코드 한 건의 필드를 섹션과 그룹으로 나눠 표�
 
 # 레코드 카드
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{value=1.33.2 variant=outline scheme=on-surface size=1/2}
 
 속성 뷰는 주문, 상품, 프로필, 사이트 설정 등 레코드 한 건을 보여 주는 카드입니다. 필드는 그룹으로, 그룹은 섹션으로 나뉩니다. 사용자는 카드를 읽고 그룹 전체를 편집하며, 애플리케이션은 그룹의 변경을 한 번에 저장합니다. 한 레코드에는 이 카드를 사용하고 여러 레코드는 [데이터 뷰](/ko/sets/view/table/)로 표시하세요.
 
@@ -296,7 +296,7 @@ view: {
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-87018fb0417e`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

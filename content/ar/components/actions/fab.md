@@ -6,7 +6,7 @@ profile: reference
 
 # زرّ الإجراء العائم
 
-:badge[sf-fab]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-fab]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 استخدم زر الإجراء العائم (FAB) لأهم إجراء متكرر على الشاشة، مثل إنشاء سجل أو إنشاء رسالة. بالنسبة إلى الإجراءات الأخرى غير المسماة، استخدم [زر أيقونة](/ar/components/actions/icon-buttons/).
 

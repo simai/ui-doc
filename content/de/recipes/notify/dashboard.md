@@ -48,7 +48,7 @@ Die Übersicht im Adminbereich verwendet kompakte Dichte. `data-sf-density="comp
 
 | Teil | Komponente | Einstellung |
 |:---|:---|:---|
-| Überschrift | [Seitenüberschrift](/de/smart/composite/page-header/) | `heading="Übersicht"` und Pfad zum angezeigten Bereich |
+| Überschrift | [Seitenkopf](/de/smart/composite/page-header/) | `heading="Übersicht"` und Pfad zum angezeigten Bereich |
 | Probleme | [Handlungsbedarf](/de/smart/feedback/list-attention/) | Direkt auf der Seite platzieren. Die leere Liste benötigt keinen Platz. Jedes Problem erhält `status`, `title` und genau eine `action`. |
 | Kennzahlen | [Kennzahlenkachel](/de/smart/content/tile-metric/) | In `div.sf-tile-metric-grid`. `--sf-tile-metric-min-width` definiert die Spaltenbreite, hier `var(--sf-f6)`, damit vier Kacheln in zwei Reihen mit je zwei stehen. `previous` und `period-text` beschreiben den Vergleich, `max`, `warning-at` und `error-at` den Grenzwert, `href` verlinkt den Bericht. |
 | Ereignisse | [Zeitachse](/de/smart/content/list-timeline/) in [Karte](/de/components/content/card/) | `size="1/2"` `density="compact"` `group="none"` |

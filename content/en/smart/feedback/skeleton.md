@@ -5,7 +5,7 @@ description: "Reserve space for content with matching shapes while its data load
 
 # Skeleton
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 A skeleton reserves the space of the loading content with gray shapes for text lines, an avatar, image, or card. Users see the layout in advance, and the page stays still when data arrives. Use a [spinner](/en/smart/feedback/spinner/) when the layout is unknown, or a [progress bar](/en/smart/feedback/progress-bar/) when the completed fraction is known.
 
@@ -130,12 +130,12 @@ The component has no events of its own. For inherited events, see [Base interfac
 | | |
 |:---|:---|
 | Tag | `<sf-skeleton>`, contract `smart.skeleton` version `1.3.3` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | No explicit screen reader role. Provide a label or `aria-label` where appropriate. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/skeleton` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-skeleton` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/skeleton` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-skeleton` |
 
 ## See also
 

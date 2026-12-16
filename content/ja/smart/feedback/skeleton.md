@@ -5,7 +5,7 @@ description: "データの読み込み中、表示予定のコンテンツと同
 
 # スケルトン
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 テキストの行、アバター、画像、カードなどを灰色の図形で表します。ユーザーは読み込み前から配置を把握でき、データが届いてもページの位置がずれません。配置が分からない待機状態には[スピナー](/ja/smart/feedback/spinner/)、完了割合が分かる場合は[プログレスバー](/ja/smart/feedback/progress-bar/)を使います。
 
@@ -23,8 +23,6 @@ description: "データの読み込み中、表示予定のコンテンツと同
 ```html
 <sf-skeleton></sf-skeleton>
 ```
-
-読み込み中の領域で、コンテンツが表示される位置にスケルトンを置きます。領域には `aria-busy="true"` を設定します。
 
 ## バリエーション
 
@@ -132,12 +130,12 @@ region.removeAttribute('aria-busy');
 | | |
 |:---|:---|
 | タグ | `<sf-skeleton>`、契約 `smart.skeleton`、バージョン `1.3.3` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。以降のリリースで変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 固有の読み上げロールはありません。必要に応じてラベルまたは `aria-label` を指定します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/skeleton` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-skeleton` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/skeleton` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-skeleton` |
 
 ## 関連項目
 

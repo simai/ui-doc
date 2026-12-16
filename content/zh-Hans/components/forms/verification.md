@@ -6,7 +6,7 @@ profile: reference
 
 # 验证码
 
-:badge[sf-verification]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-verification]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 确认码从消息或应用中获取一次性验证码，并以单独的单元格形式展示。单元格下方为一个原生字段，因此可实现插入、从消息中自动填充、密码管理器以及屏幕阅读器对整个验证码的完整操作。
 

@@ -5,7 +5,7 @@ description: "Einmalige Abläufe mit Fortschrittsanzeige, Formular oder Aktion j
 
 # Schrittassistent
 
-:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-wizard]{value=1.5.5 variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 Ein Schrittassistent eignet sich für einen einmaligen Vorgang, bei dem die Anwendung zwischen den Schritten Arbeit übernimmt, etwa Servereinrichtung, Installation, CSV-Import, das Hinzufügen eines Pakets oder das Anlegen einer Website. `sf-wizard` zeigt Fortschritt, Überschrift und Beschreibung des aktuellen Schritts, dessen Inhalt und eine Schaltflächenzeile. Jedes Kindelement `sf-wizard-step` enthält den Inhalt genau eines Schritts, etwa Formularfelder des Frameworks, ein Bild, einen Status oder eine Liste geplanter Änderungen.
 
@@ -245,12 +245,12 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 | | |
 |:---|:---|
 | Tag | `<sf-wizard>`, Vertrag `smart.wizard`, Version `1.5.5` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Für das eigene Szenario dokumentiert und geprüft, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Wird als benannter Seitenbereich angekündigt. Tab führt durch Später fortsetzen, Schritte, Felder und Aktionen. Eingabe im Feld sendet den Schritt ab. Escape speichert den Entwurf in Dialog und Seitenleiste und schließt ohne Rückfrage (close mit Grund escape). |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/wizard` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-wizard` |
 
 ### `<sf-wizard-step>`
 
@@ -292,12 +292,12 @@ Der Schritt sendet keine eigenen Ereignisse. Gemeinsame Ereignisse beschreibt di
 | | |
 |:---|:---|
 | Tag | `<sf-wizard-step>`, Vertrag `smart.wizard-step`, Version `1.0.9` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Für das eigene Szenario dokumentiert und geprüft, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Die Komponente setzt ihren Namen selbst und hat keine eigene Screenreader-Rolle. Tastatur: Tab. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard-step` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard-step` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/wizard-step` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-wizard-step` |
 
 ## Siehe auch
 

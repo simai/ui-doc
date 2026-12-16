@@ -6,7 +6,7 @@ profile: reference
 
 # Bereichsregler
 
-:badge[sf-range-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-range-slider]{value=1.10.0 variant=outline scheme=on-surface size=1/2}
 
 Mit dem Bereichsregler wählen Sie durch Ziehen einen Wert oder die beiden Grenzen eines Bereichs. Er eignet sich für grobe Einstellungen wie Preis, Lautstärke oder Entfernung mit festen Grenzen. Ist Genauigkeit wichtig, ergänzen Sie eine [Mengeneingabe](/de/components/forms/quantity/) oder ein [Textfeld](/de/components/forms/inputs/).
 

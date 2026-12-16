@@ -5,7 +5,7 @@ description: "أبلغ المستخدم بنتيجة إجراء برسالة ع�
 
 # الإشعار العابر
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.4.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.4.11 variant=outline scheme=on-surface size=1/2}
 
 يعطي نخب ردود فعل قصيرة على إجراء المستخدم، مثل "التغييرات المحفوظة" أو "حذف الملف  —  التراجع". يظهر في زاوية من الشاشة ويمكن أن يختفي تلقائيًا.
 
@@ -155,13 +155,13 @@ toast.onClose(() => console.log('الرسالة مرفوضة'));
 
 | | |
 |:---|:---|
-| الوسم | `<sf-toast>`، عقد `smart.toast` الإصدار `1.4.10` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-toast>`، عقد `smart.toast` الإصدار `1.4.11` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمنطقة حالة. العنصر يوفر اسمها. لوحة المفاتيح: `Tab`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/toast` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-toast` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/toast` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-toast` |
 
 ## انظر أيضًا
 

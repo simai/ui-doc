@@ -6,7 +6,7 @@ profile: reference
 
 # 단계별 안내
 
-:badge[sf-procedure]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-procedure]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 설치, 설정 또는 이전 절차를 위에서 아래로 읽는 순서대로 표시합니다. 각 단계에는 단락, 목록, 코드 등 다양한 콘텐츠를 넣을 수 있습니다. 단계의 첫 번째 줄에 원형 번호 표시가 놓이고 다음 표시까지 선이 이어집니다. 별도의 JavaScript 없이 CSS 카운터로 번호를 매기고 의사 요소로 선을 그립니다.
 

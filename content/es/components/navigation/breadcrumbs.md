@@ -6,7 +6,7 @@ profile: reference
 
 # Ruta de navegación
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.3.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.3.7 variant=outline scheme=on-surface size=1/2}
 
 La ruta de navegación muestra el recorrido desde el inicio hasta la página actual y permite volver a cualquiera de los niveles superiores. Es una navegación secundaria que complementa al [menú](/es/components/navigation/menu/).
 

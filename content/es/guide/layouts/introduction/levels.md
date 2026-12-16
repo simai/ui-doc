@@ -47,7 +47,7 @@ El Framework incluye tipos básicos que permiten construir una página completa 
 | `layout.section` | Sección temática, slot `default` | `<section>` |
 | `layout.columns` | Columnas, slot `columns`, ajuste `columns` entre 1 y 12 | Cuadrícula de columnas |
 | `layout.container` | Parte de una sección con ancho propio, slot `default` | `<div>` contenedor |
-| `layout.grid` | Cuadrícula de celdas iguales, slot `default`. Por defecto, tres columnas en todas las pantallas con separación 5 | `<div>` con cuadrícula |
+| `layout.grid` | Cuadrícula de bloques (así se llama en el catálogo): celdas iguales, slot `default`, por defecto tres columnas en todas las pantallas con separación 5; un bloque que no dibuja nada no recibe celda | `<div>` con cuadrícula |
 | `layout.spacer` | Espacio vertical, ajuste `size` entre 1 y 8 | `<div>` vacío |
 | `layout.area` | Espacio de autoría dentro de la distribución | `<div>` |
 | `content.heading` | Título de nivel 1–6 con texto estructurado | `<h1>`–`<h6>` |
@@ -56,6 +56,11 @@ El Framework incluye tipos básicos que permiten construir una página completa 
 | `layout.scope` | Padre común para conectar componentes mediante rutas (consulta [Componentes compuestos en el diseño](/es/guide/layouts/building/composite-smart-component/)) | `<sf-composition-scope>` |
 | `element.button`, `element.button-icon`, `element.badge`, `element.icon` | Botón (enlace con aspecto de botón si recibe `href`), botón de icono, insignia e icono | `<sf-button>`, `<sf-button-icon>`, `<sf-badge>`, `<sf-icon>` |
 | `form.form`, `form.input`, `form.textarea`, `form.checkbox`, `form.switch`, `form.select`, `form.button-submit` | Formulario que envuelve sus bloques (con `method` igual a `post` o `get`) y sus campos. Si un campo no tiene etiqueta, se utiliza su nombre (`name`, `phone`, `email` o `message`) o «Campo» en el idioma del documento | `<form>`, `<sf-input>`, `<sf-input-textarea>`, `<sf-checkbox>`, `<sf-switch>`, `<sf-dropdown>` y `<sf-button>` para enviar |
+
+En el catálogo del editor no hay dos bloques con el mismo nombre, y la búsqueda
+por nombre inserta exactamente ese bloque: `layout.grid` es «Cuadrícula de
+bloques», `form.select` es «Lista desplegable» y `form.textarea` es «Campo
+de varias líneas».
 
 La variante `accent` de `layout.section` aplica el fondo `accent` con `bg-primary color-on-primary`. Su texto utiliza los roles `on-primary`.
 

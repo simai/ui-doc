@@ -6,7 +6,7 @@ profile: reference
 
 # Steps
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Steps show a user’s progress through checkout, publication, setup, or another process by marking completed, current, and upcoming stages. Use them for three or more stages in a fixed order. Use [tabs](/en/components/navigation/tabs/) for sections without a required order. For numbered instructions such as “1. Open settings, 2. Click…,” use a [procedure](/en/components/content/procedure/). Its numbers resemble step markers without requiring `sf-steps` markup.
 

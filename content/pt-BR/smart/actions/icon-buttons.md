@@ -5,7 +5,7 @@ description: "Acione uma operação com um botão compacto que exibe um único �
 
 # Botões de ícone
 
-:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-icon]{value=1.14.3 variant=outline scheme=on-surface size=1/2}
 
 Um botão de ícone usa um único ícone para uma ação como editar, compartilhar, fechar ou abrir um menu. Use-o em barras de ferramentas e linhas de tabelas onde o espaço é limitado e o ícone é reconhecível. Se o significado for incerto, use um [botão rotulado](/pt-br/smart/actions/buttons/).
 
@@ -352,12 +352,12 @@ Os eventos são disparados no elemento e se propagam pela árvore do DOM. Seus n
 | | |
 |:---|:---|
 | Tag | `<sf-button-icon>`, contrato `smart.button-icon` versão `1.14.3` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, sujeito a mudanças nas próximas versões. Seu comportamento foi documentado e testado no cenário próprio do componente. A integração em produtos ainda precisa ser verificada. |
 | Antes do código carregar | No placeholder. Veja [Layout antes do carregamento do código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Os leitores de tela anunciam o componente como um botão. Forneça um rótulo ou `aria-label`. Teclas de navegação: `Tab`, `Enter` e `Space`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-icon` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-icon` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-icon` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-icon` |
 
 ### Notas do desenvolvedor
 

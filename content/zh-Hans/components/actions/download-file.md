@@ -6,7 +6,7 @@ profile: reference
 
 # 文件下载
 
-:badge[sf-download-file]{variant=outline scheme=on-surface size=1/2} :badge[1.7.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-download-file]{value=1.7.4 variant=outline scheme=on-surface size=1/2}
 
 组件以单独操作的形式呈现文件链接：包含下载图标、文件名和大小，位于同一行。适用于附件、报告和读者自行保存的文档。
 

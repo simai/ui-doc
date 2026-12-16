@@ -5,7 +5,7 @@ description: "Genera un formulario a partir de la descripción de sus campos, co
 
 # Formulario
 
-:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-form]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 El formulario se crea a partir de descripciones de campos. La página define los campos y sus valores. El formulario se encarga de sus etiquetas, los indicadores «*» y «?», la ayuda y los errores de cada campo, los grupos, la distribución, el resumen de errores y los botones. El módulo de campos de SIMAI Framework es el mismo que se utiliza en fichas de registros, tablas y filtros. Usa este componente para editar un registro, configurar una página o un bloque o enviar una solicitud desde un sitio. Para las filas de un menú de ajustes, consulta [Ajustes](/es/smart/navigation/settings/). Para montar el formulario campo a campo, consulta [Campos de formulario](/es/guide/components/form-fields/).
 
@@ -203,13 +203,13 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-form>`, contrato `smart.form` versión `1.17.0` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-form>`, contrato `smart.form` versión `1.18.0` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Rol `form`; recomendable incluir etiqueta o `aria-label`; desde teclado: Tab navega por los campos en orden, luego «Guardar» y «Cancelar» (en vista de revisión — «Modificar»); Enter en un campo de una sola línea envía el formulario; después de la entrega con dos errores o más, el foco se dirige a la resumen; Tab llega hasta sus enlaces, Enter en un enlace traslada el foco al campo. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/form` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-form` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/form` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-form` |
 
 ## Véase también
 

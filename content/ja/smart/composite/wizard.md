@@ -5,7 +5,7 @@ description: "一度だけ行う作業をいくつかのステップに分け、
 
 # ウィザード
 
-:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-wizard]{value=1.5.5 variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 サーバーの初期設定、インストール、CSV の取り込み、パッケージ追加、サイト作成など、複数のステップ間でアプリが処理を行う作業に使います。sf-wizard は進捗、現在の見出しと説明、本文、ボタン列を表示します。子の sf-wizard-step に入力欄、画像、状態、変更予定などを入れます。
 
@@ -245,12 +245,12 @@ place="pages" はステップごとにサーバーでページを描画します
 | | |
 |:---|:---|
 | タグ | `<sf-wizard>`、契約 `smart.wizard`、バージョン `1.5.5` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | 読み込み中はサーバーが data-sf-skeleton="block" を出力して領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付き領域です。Tab は後で続ける、移動できるステップ、入力欄、戻る、スキップ、主要ボタンへ進みます。Enter はステップを送信し、ダイアログ・ドロワーの Esc は下書きを保存して閉じます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/wizard` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-wizard` |
 
 ### `<sf-wizard-step>`
 
@@ -292,12 +292,12 @@ place="pages" はステップごとにサーバーでページを描画します
 | | |
 |:---|:---|
 | タグ | `<sf-wizard-step>`、契約 `smart.wizard-step`、バージョン `1.0.9` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | 読み込み中はサーバーが data-sf-skeleton="block" を出力して領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 独自の名前を使用し、専用の読み上げロールはありません。Tab で操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard-step` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard-step` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/wizard-step` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-wizard-step` |
 
 ## 関連項目
 

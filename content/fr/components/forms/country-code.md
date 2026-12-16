@@ -6,7 +6,7 @@ profile: reference
 
 # Indicatif téléphonique
 
-:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-country-code]{value=1.13.3 variant=outline scheme=on-surface size=1/2}
 
 Le champ de code d'appel de pays accepte un numéro de téléphone avec son code d'appel international. Un drapeau identifie le pays, une liste permet à l'utilisateur de le modifier et un masque optionnel formate le numéro pour ce pays. Si votre formulaire accepte des numéros d'un seul pays connu, un [champ texte](/fr/components/forms/inputs/) masqué est suffisant.
 

@@ -5,7 +5,7 @@ description: "在按钮上显示当前联系人，用户可以从菜单中选择
 
 # 联系人选择器
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 聊天对象选择器显示当前聊天对象，也可以选择其他对象。应用提供候选列表，组件报告选择结果。每段会话对应一个聊天对象。选择其他对象时，组件会请求应用开启新会话。支持多个聊天对象时，请将选择器放在消息流上方。
 
@@ -78,7 +78,7 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ## API 参考
 
-本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-22467e65a6a9`。本节随发行版更新。如需更正说明，请修改清单。
+本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-87018fb0417e`。本节随发行版更新。如需更正说明，请修改清单。
 
 每个 HTML 属性都对应元素上的一个 camelCase 属性。例如，`search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 

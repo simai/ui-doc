@@ -5,7 +5,7 @@ description: "Zeigt eine einzelne Nachricht: eine formatierte Assistentenantwort
 
 # Chatnachricht
 
-:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-message]{value=1.8.2 variant=outline scheme=on-surface size=1/2}
 
 Die Komponente zeigt eine einzelne Nachricht an: eine Antwort des Assistenten mit Formatierung, Quellen, Prüfhinweis und Bewertung oder eine Frage mit Dateianhängen. Die Vorlage `person` zeigt Nachrichten zwischen Personen an. Die Komponente meldet jede Benutzeraktion an die Anwendung, die über die Verarbeitung entscheidet und den Versand übernimmt. Verwenden Sie die Komponente für einen individuell aufgebauten Nachrichtenverlauf.
 
@@ -155,7 +155,7 @@ Die Komponente liest die öffentlichen CSS-Variablen
 ## API-Referenz
 
 Dieser Abschnitt stammt aus dem Manifest der Komponente in `chat-1b76c55e12c8`
-für Framework `ui-22467e65a6a9`. Er wird mit der Paketausgabe aktualisiert.
+für Framework `ui-87018fb0417e`. Er wird mit der Paketausgabe aktualisiert.
 Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine Eigenschaft in camelCase, etwa

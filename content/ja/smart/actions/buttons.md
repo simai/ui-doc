@@ -5,7 +5,7 @@ description: "名前付きのボタンで操作を実行します。アイコン
 
 # ボタン
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.20.0 variant=outline scheme=on-surface size=1/2}
 
 保存、送信、ダイアログを開くなどの操作を実行します。表示形式、色、サイズ、アイコン、読み込み中の表示を属性で指定できます。
 
@@ -463,8 +463,8 @@ menuButton.expanded = true; // aria-expanded="true" 内部ボタンに設定
 | `href` | 文字列 | 空 | — | 相対パス、フラグメント、HTTP(S)、mailto、tel は通常のリンクとして描画し、新しいタブでも開けます。その他のスキームはボタンのままです。リンクは native-type、expanded、pressed を無視し、disabled・loading 中は移動できません。 |
 | `target` | 文字列 | 空 | — | リンク先のターゲット。_blank は新しいタブ。ボタンには作用しません。 |
 | `rel` | 文字列 | 空 | — | リンクの関係。_blank で省略すると noopener noreferrer が付きます。ボタンでは無効です。 |
-| `shortcut` | 文字列 | 空 | — | ラベル色のキー表示を末尾に付け、aria-keyshortcuts を設定します。mod+k、shift+mod+p、shift+/、/、escape など。mod は Apple では Cmd、その他では Ctrl。未指定なら非表示です。 |
-| `shortcut-listen` | 真偽値 | 偽 | — | ページ全体でショートカットを受け付けます。入力中は mod、ctrl、alt、meta を含まないショートカットを無視します。 |
+| `shortcut` | 文字列 | 空 | — | ボタンの末尾に表示するキーボードショートカット。ラベルの色で、kbd コンポーネントの控えめなキーとして描画します。語を + でつなぎます。例：`mod+k`（Mac では ⌘K、その他のシステムでは Ctrl K）、`shift+mod+p`（⇧⌘P、Ctrl Shift P）、`shift+/`、`/`、`escape`。`mod` は Apple のプラットフォームでは Cmd、その他では Ctrl です。指定方法はこれだけで、ページ側でキーを装飾する必要はありません。内部のボタンの `aria-keyshortcuts` にも書き込まれます。`SF.shortcuts` に登録したアクションの id（`block.duplicate`）を指定すると、そのアクションのキーを描画します。空ならキーは表示しません。 |
+| `shortcut-listen` | 真偽値 | 偽 | — | ボタンがページ上で自分のショートカットを待ち受け、押されるとクリックと同じように動作します。ページ共通のレジストリ（`SF.shortcuts`）を通すため、同じショートカットを持つ二つのボタンのうち、押せるもののなかで後から追加されたほうだけが押されます。文字を入力するショートカットは、編集可能なフィールドにフォーカスがある間は反応しません。アクションの id は描画されますが、待ち受けはしません。 |
 | `shrink` | 文字列 | `none` | `none`, `icon` | 親のツールバーから要求された場合、icon は高さを維持した正方形の ghost アイコンにします。操作名、aria-keyshortcuts、ラベルとキーのヒントを保ちます。none は縮小しません。sf-header-site の collapse="auto" はナビゲーションを折りたたむ前に data-shrunk を設定します。アイコンが必要です。 |
 | `expanded` | 真偽値 | 偽 | — | 対応するメニューやパネルの開閉状態を伝えます。true は展開、false は折りたたみ、省略時は開閉状態を伝えません。 |
 | `pressed` | 真偽値 | 偽 | — | トグルの aria-pressed。オンの中立色 outline・ghost は primary-container と塗りつぶしアイコン、outline は枠も維持します。default は各配色の押下色と塗りつぶしアイコンです。他の形式は外観を維持して警告を 1 回出します。択一選択は sf-segmented を使います。false はオフ、省略は通常のボタンです。 |
@@ -510,14 +510,14 @@ menuButton.expanded = true; // aria-expanded="true" 内部ボタンに設定
 
 | | |
 |:---|:---|
-| タグ | `<sf-button>`、契約 `smart.button`、バージョン `1.18.3` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-button>`、契約 `smart.button`、バージョン `1.20.0` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ボタンとして読み上げます。ラベルまたは aria-label を指定し、Tab、Enter、スペース、上下矢印、Esc で操作できます。 |
 | [レイアウトの定義](/ja/guide/layouts/building/smart-component/#宣言的契約) | smart.button ノード。root-class、root-style、cycle、menu 以外の上記属性を指定できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button` |
 
 ### 開発時の注意点
 

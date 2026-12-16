@@ -6,7 +6,7 @@ profile: reference
 
 # 进度条
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 进度指示器用于显示操作的进度，当可以将完成比例表示为 0 到 100% 时使用。对于没有已知百分比的操作，请使用 [spinner](/zh-hans/components/feedback/spinner/)，对于分阶段操作，请使用 [进度条](/zh-hans/components/feedback/progress-scale/)。
 

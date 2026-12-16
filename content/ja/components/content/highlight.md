@@ -6,7 +6,7 @@ profile: reference
 
 # コードハイライト
 
-:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-highlight]{value=1.11.4 variant=outline scheme=on-surface size=1/2}
 
 コードハイライトは、ブロック `pre code` でシンタクスを色分けし、言語名とコピーボタンを含むパネルで表面を装飾します。ドキュメントや開発者インターフェイス内のコード例に使用してください。テキスト内の短い識別子は、通常の要素 `code` として残します。
 

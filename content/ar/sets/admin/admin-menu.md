@@ -5,7 +5,7 @@ description: "التنقّل في لوحة الإدارة بناءً على اس
 
 # قائمة المسؤول
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 تنظّم قائمة الإدارة التنقّل في الواجهة عبر شريط الأقسام وعمود للقسم المفتوح. وتضمّ البحث والمفضّلة والإشعارات والملف الشخصي. يحدّد التطبيق ما يظهر وما يُسمح به من إجراءات. تطلب القائمة المعلومات وتعرضها. استخدمها في واجهة إدارة أو في أي تطبيق بقائمة جانبية. يعرض [رأس الصفحة](/ar/smart/composite/page-header/) العنوان وعدد السجلات وإجراءات الصفحة.
 
@@ -102,7 +102,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `admin`، الإصدار `admin-5e9efe2d552a` المبني على Framework ‏`ui-22467e65a6a9`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `admin`، الإصدار `admin-5e9efe2d552a` المبني على Framework ‏`ui-87018fb0417e`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة بالاسم نفسه بصيغة camelCase. تقابل `search-placeholder` الخاصية `searchPlaceholder`. تقابل السمة `template` الخاصية `templateName`.
 

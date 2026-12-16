@@ -5,7 +5,7 @@ description: "sf-view-calendar zeigt Datensätze nach Datum im Monat, in der Woc
 
 # Kalender
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 Der Kalender zeigt Datensätze nach Datum: in einem Monatsraster mit sechs Wochen, einer Wochen- oder Tagesansicht mit Stunden oder einer nach Tagen gruppierten Liste. Verschieben Sie einen Datensatz mit Maus, Touch oder Tastatur auf einen anderen Tag oder eine andere Uhrzeit. Über den Rand passen Sie die Dauer an. Der Kalender zeigt die neue Position sofort an. Die Anwendung speichert die Änderung oder begründet die Ablehnung. Verwenden Sie den Kalender, wenn das Datum für die Datensätze im Vordergrund steht.
 
@@ -87,7 +87,7 @@ ein Zeitintervall. Der Screenreader kündigt jede Verschiebung an.
 ## API-Referenz
 
 Dieser Abschnitt stammt aus dem Manifest der Komponente für die Ausgabe
-`view-b3726e054f88` des Pakets `view` und Framework `ui-22467e65a6a9`.
+`view-b3726e054f88` des Pakets `view` und Framework `ui-87018fb0417e`.
 Er wird mit der Paketausgabe aktualisiert. Ändern Sie Beschreibungen
 im Manifest.
 

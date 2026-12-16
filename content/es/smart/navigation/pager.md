@@ -5,7 +5,7 @@ description: "Lleva a la página o al paso contiguo. Sirve para enlazar document
 
 # Navegación entre páginas
 
-:badge[sf-pager]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pager]{value=1.4.7 variant=outline scheme=on-surface size=1/2}
 
 Este componente lleva al elemento anterior o siguiente de una secuencia: otra página de documentación, una entrada de blog, un producto o una ficha administrativa. Para una lista numerada (1, 2, 3…), usa [Paginación](/es/smart/navigation/pagination/). Para las etapas de un proceso, usa [Pasos](/es/smart/navigation/steps/), y para las secciones de una página, [Índice](/es/smart/navigation/contents/).
 
@@ -202,12 +202,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 | | |
 |:---|:---|
 | Etiqueta | `<sf-pager>`, contrato `smart.pager` versión `1.4.7` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio mediante un bloque provisional (`data-sf-skeleton="block"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Lugar de navegación destacado. `Tab` avanza a través de enlaces y botones. `Enter` o `Space` activa un botón. `Enter` sigue un enlace. Con `keys`, `←` y `→` navega a registros adyacentes. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pager` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pager` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pager` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pager` |
 
 ## Véase también
 

@@ -5,7 +5,7 @@ description: "使用带单个图标和无障碍名称的紧凑型按钮执行操
 
 # 图标按钮
 
-:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-icon]{value=1.14.3 variant=outline scheme=on-surface size=1/2}
 
 图标按钮用一个图标表示操作，例如编辑、分享、关闭或打开菜单。它适合工具栏和表格行等放不下文字标签、且图标含义明确的地方。如果用户可能猜不出其用途，请使用[带标签的按钮](/zh-hans/smart/actions/buttons/)。
 
@@ -352,12 +352,12 @@ SIMAI Framework 通过工具提示显示按钮名称。指针停留 0.5 秒后�
 | | |
 |:---|:---|
 | 标签 | `<sf-button-icon>`，契约 `smart.button-icon`，版本 `1.14.3` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读作图标按钮；需要标签或 `aria-label`；键盘操作：`Tab`，`Enter`，`空格`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-icon` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-icon` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-icon` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-icon` |
 
 ### 为开发者
 

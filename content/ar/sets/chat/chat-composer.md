@@ -5,7 +5,7 @@ description: "حقل كتابة الرسالة وإرفاق الملفات. يد
 
 # حقل المحادثة
 
-:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-composer]{value=1.3.1 variant=outline scheme=on-surface size=1/2}
 
 يتيح حقل المحادثة كتابة سؤال وإرفاق ملفات. يتمدّد حقل النص إلى ثمانية أسطر. اضغط Enter للإرسال أو Shift+Enter لإدراج سطر جديد. يتحقّق المكوّن من الملفات ويبلّغ التطبيق بما اختاره المستخدم. يتولّى التطبيق رفعها ويقرّر أيّها يقبل. استخدم الحقل عند تركيب واجهة المحادثة من مكوّنات منفصلة. نافذة المحادثة تتضمّنه بالفعل.
 
@@ -95,7 +95,7 @@ composer.files = [{id: 'att_1', name: 'العقد.pdf', bytes: 48213}];
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-1b76c55e12c8` المبني على Framework ‏`ui-22467e65a6a9`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-1b76c55e12c8` المبني على Framework ‏`ui-87018fb0417e`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة بالاسم نفسه بصيغة camelCase. تقابل `search-placeholder` الخاصية `searchPlaceholder`. تقابل السمة `template` الخاصية `templateName`.
 

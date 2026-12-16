@@ -6,7 +6,7 @@ profile: reference
 
 # 进度环
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 进度环以控件大小的圆环显示 0 到 100 的值，适合工具栏、列表行或头像周围。组件只提供样式，通过区块上的变量设置数值，无需脚本。若任务进行中需要更新进度，可使用[进度环](/zh-hans/smart/feedback/progress-ring/)智能组件。它会生成相同的标记，并管理数值、角色和名称。页面正文中的长时间任务适合使用[进度条](/zh-hans/components/feedback/progress-bar/)。
 

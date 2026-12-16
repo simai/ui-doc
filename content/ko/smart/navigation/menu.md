@@ -5,7 +5,7 @@ description: "사이트 내의 데이터 또는 링크를 탐색하기 위한 �
 
 # 메뉴
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 메뉴는 사이트, 섹션 또는 계정 내에서 이동하며, 중첩된 섹션, 현재 페이지, 열리고 닫히는 경로를 안내합니다. 메뉴는 데이터 또는 중첩된 링크 목록을 사용하여 구성됩니다. 이는 탐색 기능을 제공하며, 사이트의 상단, 사이드바 또는 목차에서 사용됩니다. 선택된 객체에 대한 작업은 [컨텍스트 메뉴](/ko/smart/navigation/context-menu/)을 참조하고, 관리 애플리케이션의 탐색은 [관리자 메뉴](/ko/sets/admin/admin-menu/)을 참조하십시오.
 
@@ -155,6 +155,16 @@ JavaScript가 필요 없는 정적 마크업에서는 클래스 기반 [메뉴](
 
 ## 동작
 
+### 소스의 데이터
+
+`data-sf-source` • `data-sf-fields`
+
+`data-sf-source` 속성이 있으면 메뉴가 서버의 소스에서 항목을 직접 읽습니다. 불러오는 동안 메뉴 자리에 ‘메뉴를 불러오는 중’이라는 스피너 행과 `aria-busy`가 표시됩니다. 버튼으로 접힌 메뉴에서는 이 행이 버튼의 패널에 표시됩니다. 읽기에 실패하면 ‘다시 시도’가 있는 ‘메뉴를 불러오지 못했습니다’, ‘접근 권한이 없습니다’ 또는 서버의 문구를 표시합니다. 소스가 없으면 `loading` 설정과 `loadFailed()` 메서드로 같은 상태를 켭니다. 자세한 내용은 [페이지 데이터](/ko/guide/smart-components/data/#페이지-데이터-data-sf-source)를 참고하세요.
+
+```html
+<sf-menu label="섹션" data-sf-source="navigation" data-sf-endpoint="/data"></sf-menu>
+```
+
 ### 전환과 사건들
 
 링크를 이동하기 전에, `sf-menu-navigate`, `id`, `href` 및 `item`가 표시됩니다. 이 기능을 취소할 수 있습니다: `preventDefault()`는 이동을 중단하고, 스스로 페이지를 변경하는 앱이 필요한 페이지를 보여줍니다. 단축키나 중간 버튼을 누르면 이벤트가 발생하지 않습니다. `sf-menu-toggle`는 분기가 열리거나 닫혔음을 알려줍니다.
@@ -186,6 +196,7 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 
 | 속성 | 타입 | 기본값 | 값 | 동작 |
 |:---|:---|:---|:---|:---|
+| `loading` | 예/아니요 | 아니요 | — | 첫 읽기 진행 중: 빈 메뉴 대신 행 하나에 스피너와 ‘메뉴를 불러오는 중’(sf-empty-state processing inline, `loading-text`)을 `aria-busy`와 함께 표시합니다. `items`와 `load-failed`가 이 상태를 끝냅니다. sf.data 소스(`data-sf-source`)는 직접 이 상태를 설정합니다. 메뉴가 버튼으로 접혀 있으면 이 행은 버튼이 여는 패널에 표시됩니다. |
 | `orientation` | 문자열 | `vertical` | `vertical`, `horizontal` | 수직: 열리는 위치에서 열리는 열, 수평: 첫 번째 줄의 첫 번째 열, 각 열은 프레임워크의 기하학적 구조 아래에 있는 패널 (위로 더 깊게는 옆으로). |
 | `appearance` | 문자열 | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | `default`는 테두리가 없는 사이트 탐색 메뉴입니다. 현재 페이지는 세로 메뉴에서 배경으로, 가로 헤더에서 2px 선으로 표시합니다. `documentation-tree`는 테두리를 표시하지 않고 계층마다 들여쓰는 트리입니다. `rail`은 2027년 1월 1일까지 지원하는 `first-level="rail"`의 이전 이름입니다. 첫 번째 계층의 아이콘과 이름 툴팁을 표시하고 분기를 떠 있는 패널로 엽니다. `SF.deprecations`에 `value-menu-appearance-rail-to-first-level`로 기록됩니다. `navigation`은 `orientation`에 따라 헤더의 섹션을 가로나 세로로 배치합니다. 기본 상태에서는 테두리와 배경이 없으며 포인터를 올리면 상태 레이어 배경이 나타나고 현재 페이지에 표시가 붙습니다. `framed`는 행마다 1px 테두리를 그리되 현재 페이지에는 표시를 붙이지 않는 이전 기본 모양입니다. 2027년 1월 1일까지 지원하며, 생성되는 `sf-menu--framed` 클래스는 `class-c238-menu-default-navigation`으로 기록됩니다. 기존 `compact` 값은 2027년 1월 1일까지 `rail`의 별칭으로 지원되며 `value-menu-appearance-compact-to-rail`로 기록됩니다. 현재 `compact`는 표시 밀도만 뜻합니다. |
 | `first-level` | 문자열 | `expanded` | `expanded`, `overlay`, `rail` | 데스크톱에서 첫 번째 계층의 표시 방식을 지정합니다. `expanded`는 일반 흐름에 이름과 아이콘을 표시합니다. `overlay`는 아이콘 막대를 표시합니다. 포인터를 300ms 동안 올려놓거나 키보드 포커스를 막대로 옮기면 첫 번째 계층이 콘텐츠 위의 최상위 레이어에서 펼쳐집니다. 포인터가 벗어난 지 150ms 후에 닫힙니다. `rail`은 아이콘만 표시하고 이름과 개수는 툴팁으로, 두 번째 계층은 떠 있는 패널로 보여 줍니다. 태블릿에서 md부터 xl까지 `adapt="auto"`이면 `expanded`가 `overlay`로 바뀝니다(R10). 휴대전화의 세로 메뉴는 `collapse="none"`일 때를 제외하면 ‘메뉴’ 버튼을 눌러 여는 슬라이드 패널이 됩니다(R11). 터치 화면에서 `overlay`는 `rail`처럼 동작합니다(R14). `data-first-level`에는 실제 모드(`expanded`, `overlay`, `rail`, `drawer`)가, `data-resolved`에는 적용된 규칙이 표시됩니다. |
@@ -230,6 +241,7 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 | `toggle(args: object\|string)` | 객체 | 문을 열거나 닫습니다. 작동 여부를 확인합니다: `applied` – 예, 그렇지 않으면 거부 이유. |
 | `closeAll()` | 객체 | 열린 패널들을 닫고, 접힌 메뉴 버튼 패널을 닫습니다. 열려있는 열거 그룹의 상태를 유지합니다. 결과는 다음과 같습니다: 적용(무언가가 닫혔을 경우), 아니면 ’이미 있음’. |
 | `isOpen(id: string)` | 예/아니요 | 이 ID의 브랜치가 열려 있습니까? |
+| `loadFailed(args: object)` | 객체 | 첫 읽기에 실패해 표시할 내용이 없습니다. 빈 메뉴 대신 sf-search와 같은 오류 행 하나(sf-empty-state inline)를 표시합니다. `error`: 소스를 사용할 수 없음, ‘메뉴를 불러오지 못했습니다’와 `retry`를 보내는 ‘다시 시도’. `no-access`: 접근 권한 없음. `refused`: 호스트의 문구(`text`), 누를 버튼 없음. 다음 `items`가 오류를 없앱니다. sf.data 소스(`data-sf-source`)는 직접 이 메서드를 호출합니다. |
 | `toggleCollapsed()` | 객체 | 이 요소에서 Cmd/Ctrl+B와 같은 동작을 수행합니다. `expanded`와 `rail`을 전환하거나, 펼친 `overlay`를 흐름 안에 고정했다가 해제합니다. 상태는 `remember`로 저장합니다. `applied`를 반환하거나, 휴대전화 패널에는 `drawer`, 가로 메뉴에는 `row`, 문서 트리에는 `fixed`로 거부합니다. |
 
 ### 이벤트
@@ -240,6 +252,7 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 |:---|:---|:---|
 | `sf-menu-navigate` | `{ id: any, href: string, item: object }` | 메뉴 링크가 클릭되어, 동일 탭 내 자신의 페이지로 이동합니다 (id, href, item 링크 포함). 이 이벤트를 취소하면 페이지 내에서 이동하며, 브라우저는 이동하지 않습니다. 다른 탭이나 창을 열도록 클릭하면 이벤트가 발생하지 않습니다. |
 | `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method" \| "adapt", item: object\|null, layer?: "overlay" \| "drawer" \| "flyout" \| "panel" \| "inline" }` | 분기가 열리거나 닫힐 때 발생합니다. 분기의 `id`와 `item`(접힌 메뉴 버튼으로 여는 패널이면 `null`), `open`, `source`가 포함됩니다. `user`는 버튼이나 키 조작, 포인터가 머물거나 벗어나는 동작, 메뉴에서 포커스가 벗어나는 동작을 나타냅니다. `method`는 `open`, `close`, `toggle`, `closeAll` 호출을 나타냅니다. 상태가 바뀐 분기마다 한 번씩 발생합니다. `layer`는 열린 대상을 나타냅니다. `overlay`와 `drawer`의 `id`와 `item`은 `null`이며, `flyout`에는 루트 ID가 들어갑니다. `panel`은 가로 메뉴 패널 또는 버튼으로 열린 패널을, `inline`은 세로 메뉴 분기 또는 `drill`로 들어간 분기를 뜻합니다. |
+| `sf-menu-retry` | 빈 객체 | 오류의 ‘다시 시도’(`load-failed error`, 용어집 §5, `retry`): 컴포넌트가 로딩 표시를 보여 주고 호스트가 같은 요청을 다시 보냅니다(sf.data 소스는 직접 처리). 이벤트를 취소하면 오류가 그대로 남습니다. |
 | `sf-menu-overflow` | `{ hidden: array, fits: boolean }` | `overflow="more"` 이후의 줄은 첫 번째 레벨 항목의 목록을 변경했습니다: `hidden` – ’더 보기’로 이동한 항목들을 순서대로 나열 (비어있는 경우, 다시 모두 표시할 수 있을 때); `fits` – `false`, ’더 보기’ 옆에 더 이상 항목이 없을 때: 한 섹션과 ’더 보기’를 포함하여 한 줄에 모두 표시할 수 없을 때, 해당 위치는 접기될 수 있습니다 (예: `sf-header-site`와 `collapse="auto"`가 수행하는 방식). |
 | `sf-menu-search` | `{ query: string, count: number }` | 검색 필드의 단어 변경: `query` – 공백 없이 단일 단어 (필드가 비어 있을 때), `count` – 그룹 내의 항목과 제목의 단어 일치 횟수 |
 | `sf-menu-layout` | `{ firstLevel: "expanded" \| "overlay" \| "rail" \| "drawer", branches: "inline" \| "flyout" \| "drill" \| "column" \| "row", panels: "one" \| "two", side: "start" \| "end", collapsed: boolean, resolved: array, source: "user" \| "adapt" \| "method" }` | 메뉴의 실제 표시 방식이 바뀔 때 발생합니다. `firstLevel`, `branches`, `panels`, `side`, `collapsed`와 설정을 바꾼 규칙 ID 배열 `resolved`를 전달합니다. `source`는 Cmd/Ctrl+B 또는 고정 버튼이면 `user`, 너비 단계나 입력 방식 변경이면 `adapt`, `toggleCollapsed()` 호출이면 `method`입니다. 첫 렌더링에서는 발생하지 않습니다. |
@@ -248,13 +261,13 @@ menu.addEventListener('sf-menu-navigate', (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-menu>`, 계약 `smart.menu` 버전 `1.17.2` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-menu>`, 계약 `smart.menu` 버전 `1.18.0` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 이것은 내비게이션처럼 읽어지는 형식입니다. 설명이나 `aria-label`이 추가될 것을 권장합니다. 키보드에서: `Tab`, `Enter`, `스페이스`, `Esc` |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu` |
 
 ## 함께 보기
 

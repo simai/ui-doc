@@ -5,7 +5,7 @@ description: "Erfasst eine einzelne Zeile, etwa Name, E-Mail, Passwort, Telefonn
 
 # Textfeld
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 Das Textfeld nimmt eine Zeile auf, etwa Name, E-Mail, Passwort, Telefonnummer, Webadresse oder Suchbegriff. Es unterstützt Beschriftung, Eingabehinweis und Fehlertext. Das Formular übermittelt den Wert wie bei einem gewöhnlichen Eingabefeld.
 
@@ -318,12 +318,12 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 | | |
 |:---|:---|
 | Tag | `<sf-input>`, Vertrag `smart.input` Version `1.17.1` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Liest sich wie ein Textfeld; eine Beschriftung oder `aria-label` erforderlich; mit der Tastatur: `Tab`; eine gewöhnliche Berichtigung des Textes. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input` |
 
 ## Siehe auch
 

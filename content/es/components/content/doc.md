@@ -6,7 +6,7 @@ profile: reference
 
 # Documentación
 
-:badge[sf-doc]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-doc]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 Este componente organiza los elementos auxiliares de una página de documentación técnica: la zona de demostración, el código fuente, el párrafo introductorio y los fondos que permiten apreciar la transparencia. Úsalo en la documentación y en catálogos de componentes. Para fichas de documentos dentro de una aplicación, combina superficies normales con controles de acción.
 

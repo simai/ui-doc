@@ -6,7 +6,7 @@ profile: reference
 
 # Kontrollkästchen
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Ein Kontrollkästchen schaltet eine unabhängige Option ein oder aus. Mehrere Kontrollkästchen erlauben mehrere Werte aus einer Liste. Verwenden Sie für genau eine Auswahl [Optionsfelder](/de/components/forms/radio/) und für eine sofort wirksame Einstellung einen [Schalter](/de/components/forms/switch/).
 

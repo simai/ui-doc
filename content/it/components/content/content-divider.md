@@ -6,7 +6,7 @@ profile: reference
 
 # Divisore di contenuto
 
-:badge[sf-divider]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-divider]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Il divisore separa con una linea gruppi di contenuti o azioni adiacenti. Per una semplice separazione tra sezioni basta `<hr>`. Usa il componente quando la linea ha un’etichetta (come «oppure» o il titolo di una sezione), contiene un pulsante oppure deve essere verticale.
 

@@ -46,7 +46,7 @@ description: "在后台列出站点、订单或用户，显示记录数和主要
 
 | 部分 | 组件 | 设置 |
 | :--- | :--- | :--- |
-| 标题、路径与记录数 | [页面标题](/zh-hans/smart/composite/page-header/) | 使用 `heading` 和 `count`；将[面包屑](/zh-hans/smart/navigation/breadcrumbs/)放入 `path` 插槽 |
+| 标题、路径与记录数 | [页面标题栏](/zh-hans/smart/composite/page-header/) | 使用 `heading` 和 `count`；将[面包屑](/zh-hans/smart/navigation/breadcrumbs/)放入 `path` 插槽 |
 | 主要操作 | [按钮](/zh-hans/smart/actions/buttons/) | 在 `actions` 插槽使用默认的主色实心按钮。每个界面只放一个 |
 | 次要操作 | [按钮](/zh-hans/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"` |
 | 搜索 | [文本输入框](/zh-hans/smart/forms/inputs/) | `input-type="search"`, `icon-start="search"`, `aria-label` |

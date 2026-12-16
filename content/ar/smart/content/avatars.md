@@ -5,7 +5,7 @@ description: "اعرض تراكيب جاهزة للصور الرمزية للأ�
 
 # الصور الرمزية
 
-:badge[sf-avatar-group]{variant=outline scheme=on-surface size=1/2} :badge[1.5.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar-group]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 اختر من شخص لديه مصدر أو مجموعة ذات عدد زائد أو صورة رمزية مع سطرين للتسمية أو صورة شخصية. بالنسبة إلى صورة شخصية واحدة أو صورة شخصية تحمل علامة أو بطاقة، استخدم [الصورة الرمزية](/ar/smart/content/avatar/) للحصول على اسمها الذي يمكن الوصول إليه ومجموعة كاملة من الأحجام.
 
@@ -96,12 +96,12 @@ description: "اعرض تراكيب جاهزة للصور الرمزية للأ�
 | | |
 |:---|:---|
 | الوسم | `<sf-avatar-group>`، عقد `smart.avatar-group`، الإصدار `1.5.3` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمجموعة. يحدد المكون اسمه الذي يمكن الوصول إليه. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar-group` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar-group` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar-group` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar-group` |
 
 ## انظر أيضًا
 

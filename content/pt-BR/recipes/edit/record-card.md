@@ -46,7 +46,7 @@ Para densidade compacta na interface admin, ajuste `data-sf-density="compact"` N
 
 | Parte | Componente | Configuração |
 |:---|:---|:---|
-| Breadcrumbs e título | [Cabeçalho de página](/pt-br/smart/composite/page-header/) | Use o nome do registro para `heading`. Put [breadcrumbs](/pt-br/smart/navigation/breadcrumbs/) na `path` O item final não tem ligação. |
+| Caminho e título | [Cabeçalho da página](/pt-br/smart/composite/page-header/) | `heading` é o nome do registro; o caminho é a [trilha de navegação](/pt-br/smart/navigation/breadcrumbs/) no slot `path`, com o último item sem link |
 | Abrir site | [Botão](/pt-br/smart/actions/buttons/) | `appearance="outline"`, `scheme="on-surface"`, e `href` |
 | Acções adicionais | [Botão de ícone](/pt-br/smart/actions/icon-buttons/) e [menu de contexto](/pt-br/smart/navigation/context-menu/) | `icon="more_horiz"`, `aria-label`, `aria-haspopup="menu"`. Coloque o item destrutivo em último com `danger: true`. |
 | Seção | [Cartão](/pt-br/components/content/card/) | `section.sf-card` com um `h2` e um botão Editar usando `appearance="ghost"` e `scheme="on-surface"` |

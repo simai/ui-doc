@@ -5,7 +5,7 @@ description: "Display actionable rows from data with grouping, an open row, row 
 
 # List
 
-:badge[sf-list]{variant=outline scheme=on-surface size=1/2} :badge[1.26.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list]{value=1.27.0 variant=outline scheme=on-surface size=1/2}
 
 Use a list for items people work with, such as conversations, messages, templates, files, members, or versions. Data supplies each row’s title and muted supporting line. The component marks the open row, provides a shared action menu, supports inline renaming, and requests the next page. The host loads and sorts the rows in display order and receives each request as an event.
 
@@ -102,7 +102,49 @@ With no rows, the list shows the [empty state](/en/smart/feedback/empty-state/).
 :::example {id="smart-components/list/state-empty" label="No messages yet"}
 :::
 
+### Load error
+
+`loadFailed()` • `sf-list-retry` • [reference](#methods)
+
+If the first page does not arrive, the list shows an error instead of the empty
+state: “Couldn't load the list” with a “Retry” button (`kind: 'error'`),
+“No access” without retry (`no-access`), or the host's message (`refused`).
+“Retry” shows loading again and sends `sf-list-retry`;
+the next `setItems` clears the error.
+
+:::example {id="smart-components/list/state-failed" label="Error with retry and no access"}
+:::
+
 ## Behavior
+
+### Data from a source
+
+`data-sf-source` • `data-sf-fields`
+
+With the `data-sf-source` attribute, the list reads a source on the server itself:
+it shows loading, rows, the empty state, or an error with “Retry”, and
+retries the read itself. The source's roles decide which record field becomes the name, URL, and
+picture, and `data-sf-fields` overrides them.
+An `sf-pagination` with `data-sf-for` next to it pages through the same source. See
+[Page data](/en/guide/smart-components/data/#page-data-data-sf-source) for details.
+
+The server can print the first response directly inside the list as a
+`data-sf-data` island: the list then shows rows immediately and sends no first
+request.
+
+```html
+<sf-list label="Messages" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "December invoice", "from": "Accounting"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
 
 ### Open row
 
@@ -216,6 +258,7 @@ Each attribute has a corresponding element property in camelCase. For example, `
 | `detach(args: object\|string)` | object | Take one item off; the focus on it goes to its neighbour. |
 | `rename(args: object\|string)` | object | Start renaming a row in place, as F2 does. |
 | `openMenu(args: object\|string)` | object | Open a row's actions, as its “⋯” and Shift+F10 do. |
+| `loadFailed(args: object)` | object | The first read failed and there is nothing to show: instead of the empty state, an error like in sf-search (sf-empty-state). `error`: the source is unavailable, “Retry” sends `retry`; `no-access`: no access; `refused`: the host's message (`text`), nothing to press. The next `set-items` clears it. An sf.data source (`data-sf-source`) calls it itself. |
 | `clearSelection()` | object | Lets every chosen row go (selection many) and sends select. Refused (empty) when nothing is chosen. |
 | `toggleChosen(args: object)` | object | Chooses a row or lets it go, as a press does once a row is chosen; range chooses every row from the last one pressed (Shift). Refused when selection is not many or the row is unknown or disabled. |
 
@@ -228,6 +271,7 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 | `sf-list-open` | `{ id: any, trigger: "pointer" \| "keyboard" }` | A row is asked for (vocabulary open): a press or Enter; the host opens it and writes selected back. |
 | `sf-list-apply` | `{ action: string, scope: "entry" \| "selection", ids: array }` | One of the row actions was chosen: {action, scope: entry, ids}; or an action of the choice's bar (selection many): {action, scope: selection, ids} with the rows chosen (vocabulary apply). |
 | `sf-list-rename` | `{ id: any, text: string }` | A row was renamed in place; the new text is shown at once. Cancel it to keep the old text. |
+| `sf-list-retry` | empty object | “Retry” in the error (`load-failed error`; vocabulary §5, `retry`): the component shows a loading indicator, and the host repeats the same request (an sf.data source does this itself). Canceling the event keeps the error. |
 | `sf-list-attach` | `{ files: array, skipped: array }` | Files were dropped on the list (accept-files, owner decision C308 FO-1): the request to attach them there (vocabulary §5 attach); skipped names the folders left out. The list uploads nothing itself. |
 | `sf-list-select` | `{ chosen: array, count: number, total: number }` | The choice changed (selection many): the ids of the rows chosen, their count and the number of rows. Its DOM name is sf-list-select. |
 
@@ -235,13 +279,13 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-list>`, contract `smart.list`, version `1.26.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-list>`, contract `smart.list`, version `1.27.0` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Requires a host application connected through a port and may change in future releases. |
 | Before the code loads | While the code loads, a block skeleton occupies the component’s space. The server sets `data-sf-skeleton="block"`. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a list. The component sets its own name. Keyboard: `Tab`, `↑`, `↓`, `Home`, `End`, `Enter`, `F2`, `Shift+F10`, and the context menu key. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list` |
 
 ## See also
 

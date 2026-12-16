@@ -5,7 +5,7 @@ description: "Permette di scegliere un solo valore, ad esempio periodo, vista, f
 
 # Selettore segmentato
 
-:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{value=1.8.7 variant=outline scheme=on-surface size=1/2}
 
 Il selettore segmentato applica subito una sola scelta fra più valori, ad esempio il periodo di un rapporto, la vista di un elenco, un filtro o il tema. L’aspetto predefinito è una traccia con un indicatore sotto il segmento selezionato. L’altra variante affianca più pulsanti e riempie quello selezionato. Entrambe supportano gli stessi comandi da tastiera, gli stessi eventi e lo stesso comportamento nei moduli.
 
@@ -389,13 +389,13 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-segmented>`, contratto `smart.segmented` versione `1.8.6` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-segmented>`, contratto `smart.segmented` versione `1.8.7` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle versioni successive. Funziona in Studio e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo lo annuncia come gruppo di pulsanti di opzione. Fornisci un’etichetta o `aria-label`. Tasti supportati: `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/segmented` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-segmented` |
 
 ### Per lo sviluppatore
 

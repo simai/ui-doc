@@ -5,7 +5,7 @@ description: "サイトのルートから現在のページまでの経路を表
 
 # パンくずリスト
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.2.11]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.2.11 variant=outline scheme=on-surface size=1/2}
 
 現在のページがサイト階層のどこにあるかを示します。上位階層へのリンクを並べ、末尾に現在のページ名を表示します。長い経路は自動で折りたたみます。経路は文字列またはデータで指定できます。第 3 階層以降など、上位のセクションに戻りたいページで使います。
 
@@ -159,12 +159,12 @@ crumbs.onItemClick((item) => {
 | | |
 |:---|:---|
 | タグ | `<sf-breadcrumbs>`、契約 `smart.breadcrumbs`、バージョン `1.2.11` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | コードの読み込み中は、サーバーが `data-sf-skeleton="line"` を出力して 1 行のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ナビゲーションとして読み上げられます。ラベルまたは `aria-label` を指定します。`Tab` で移動し、リンクは `Enter`、「…」ボタンは `Enter` またはスペースキーで開きます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/breadcrumbs` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-breadcrumbs` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/breadcrumbs` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-breadcrumbs` |
 
 ## 関連項目
 

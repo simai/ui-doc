@@ -5,7 +5,7 @@ description: "Enlaza a una dirección real y añade una referencia breve a su ru
 
 # Enlace de referencia
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.3.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.3.6 variant=outline scheme=on-surface size=1/2}
 
 El enlace de referencia lleva a una dirección real y muestra un dato breve a su lado, como la ruta, la fuente o el número de documento. Úsalo cuando el lector necesite conocer el destino antes de abrir el enlace. Para enlazar texto corriente o ejecutar una acción sin URL, prescinde de este componente.
 
@@ -26,7 +26,7 @@ La referencia necesita etiqueta y dirección:
 
 `label` es el texto visible del enlace. Utilízalo para identificar el destino. `text` añade información junto al enlace, por ejemplo una ruta, un dominio o un número de sección. Define `href` para crear un enlace accesible. Si lo omites, la etiqueta aparece como texto sin destino. Los slots `label` y `text` permiten sustituir la etiqueta y la información adicional por marcado.
 
-`target` define la ventana de transición, por defecto `_self`. Para otra ventana, el componente añade automáticamente `rel="noopener noreferrer"`.
+`target` define la ventana de destino, por defecto `_self`. Para otra ventana, el componente añade automáticamente `rel="noopener noreferrer"`. Con `target="_blank"`, después de la etiqueta aparece el icono de pestaña nueva, y al nombre accesible se añaden las palabras «(se abre en una pestaña nueva)» en el idioma de la página.
 
 ## Variantes
 
@@ -84,12 +84,18 @@ Con `disabled`, la etiqueta aparece como texto sin enlace. No recibe el foco y l
 
 ### Activación
 
-`onClick(handler)` asigna el manejador al evento normal `click`; el componente no tiene eventos propios.
+`onClick(handler)` suscribe un manejador al evento `click` normal; el
+componente no tiene eventos propios. Pulsa el enlace: el manejador del ejemplo
+cancela la navegación y escribe la dirección en el registro.
+
+:::example {id="smart-components/reference-link/click" label="Manejador de clic" preview=sandbox log_console=true log_open=false}
+:::
 
 ## Accesibilidad
 
 - El nombre accesible del enlace procede de `label`. La información que proporciona `text` aparece al lado y queda fuera del nombre. Si necesitas ambos textos para identificar el destino, define `aria-label` con la información completa.
-- Si el enlace abre otra ventana, indícalo mediante `aria-label`, como en el segundo ejemplo: «Código fuente, se abre en una pestaña nueva».
+- Un enlace en una pestaña nueva (`target="_blank"`) lo indica por sí mismo: a
+  su nombre se añaden las palabras «(se abre en una pestaña nueva)».
 - El icono es decorativo y oculto para el dictador de pantalla.
 - Enlace — una interrupción `Tab`, transición — `Enter`. Enlace no accesible en orden `Tab` no se incluye y está marcado `aria-disabled="true"`.
 
@@ -137,12 +143,12 @@ No tiene sus propios eventos. Los eventos generales del elemento básico están 
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-reference-link>`, contrato `smart.reference-link` versión `1.3.6` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un enlace; se recomienda una etiqueta o `aria-label`; mediante teclado: `Tab`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/reference-link` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-reference-link` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/reference-link` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-reference-link` |
 
 ## Véase también
 

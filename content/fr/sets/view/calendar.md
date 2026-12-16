@@ -5,7 +5,7 @@ description: "Placez les enregistrements sur leur date dans sf-view-calendar. Af
 
 # Calendrier
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 Le calendrier place les enregistrements à leur date. Il propose une grille mensuelle de six semaines, une vue hebdomadaire ou quotidienne par heure et une liste par jour. Déplacez un enregistrement ou ajustez sa durée par le bord à la souris, au toucher ou au clavier. Le calendrier affiche aussitôt la modification. L’application l’enregistre ou explique son refus. Utilisez cette vue lorsque la date détermine l’organisation des enregistrements.
 
@@ -64,7 +64,7 @@ La grille a un arrêt d’onglet. Utilisez les touches fléchées pour déplacer
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-b3726e054f88`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-b3726e054f88`, pour la version `ui-87018fb0417e` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

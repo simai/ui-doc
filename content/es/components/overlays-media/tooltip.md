@@ -6,7 +6,7 @@ profile: reference
 
 # Ayuda contextual
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.8.3 variant=outline scheme=on-surface size=1/2}
 
 La ayuda contextual muestra una breve explicación al pasar el puntero o llegar con el teclado. Mantén fuera de ella toda información imprescindible para realizar la acción. En una pantalla táctil solo aparece tras una pulsación prolongada.
 

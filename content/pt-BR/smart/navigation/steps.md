@@ -5,7 +5,7 @@ description: "Mostre as etapas de um processo em sequência e indique quais fora
 
 # Etapas
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.5.1 variant=outline scheme=on-surface size=1/2}
 
 Use as etapas em processos que precisam ser concluídos em ordem, como uma compra, a configuração de domínio ou um assistente de instalação. As etapas concluídas recebem uma marca de seleção, a atual fica em destaque e as próximas aparecem em sequência. Para trabalho executado pelo servidor, use [Indicador de progresso](/pt-br/smart/feedback/progress-run/). Para tarefas que podem ser feitas em qualquer ordem, use uma lista.
 
@@ -174,12 +174,12 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 | | |
 |:---|:---|
 | Marca | `<sf-steps>`, contrato `smart.steps` versão `1.5.1` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de blocos (`data-sf-skeleton="block"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Exposto como uma lista. Forneça um rótulo ou `aria-label`. Suporta `Tab`, `Enter` e `Space`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/steps` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-steps` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/steps` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-steps` |
 
 ## Veja também
 

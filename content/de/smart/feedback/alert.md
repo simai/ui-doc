@@ -5,7 +5,7 @@ description: "Zeigt eine dauerhafte Meldung im Seitenfluss mit Status, Text, bis
 
 # Hinweis
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.5.5 variant=outline scheme=on-surface size=1/2}
 
 Ein Hinweis bleibt sichtbar, bis er geschlossen wird. Er eignet sich für eine Warnung vor einer Aktion, einen Formularfehler oder das Ergebnis einer Prüfung. Für eine kurze Meldung, die über der Oberfläche erscheint und selbst verschwindet, verwenden Sie [Kurzmeldungen](/de/smart/feedback/toast/).
 
@@ -167,12 +167,12 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 | | |
 |:---|:---|
 | Tag | `<sf-alert>`, Vertrag `smart.alert` in Version `1.5.5` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: in einem eigenen Szenario geprüft, Produkterprobung steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Beim Laden des Codes erscheint ein Blockplatzhalter. Der Server gibt `data-sf-skeleton="block"` aus. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Als Statusmeldung lesbar. Die Komponente vergibt den Namen. Tastatur: Tabulator. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/alert` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-alert` |
 
 ## Siehe auch
 

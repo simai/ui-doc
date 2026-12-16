@@ -6,7 +6,7 @@ profile: reference
 
 # Quantity
 
-:badge[sf-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-quantity]{value=1.10.2 variant=outline scheme=on-surface size=1/2}
 
 Use a quantity field to type a number or adjust it with minus and plus buttons. It works for bounded quantities such as items, seats, or participants. For free-form text, use a [text field](/en/components/forms/inputs/). For a simple numeric input with a unit and no buttons, use `sf-quantity--steppers-none`, with a `sf-quantity-row` row and `sf-quantity-unit` after the number. The [smart quantity field](/en/smart/forms/quantity/) builds this version with `steppers="none"`. Its `removable` cart-row mode replaces the minus button with a trash icon at the lower limit, and the page offers Undo.
 

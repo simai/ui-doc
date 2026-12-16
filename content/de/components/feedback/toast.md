@@ -6,7 +6,7 @@ profile: reference
 
 # Toast-Meldungen
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.9.2 variant=outline scheme=on-surface size=1/2}
 
 Eine Toast-Meldung zeigt das Ergebnis einer Aktion kurz über der Oberfläche an. Die Seite bleibt dabei bedienbar. Für dauerhafte Meldungen im Seitenfluss verwenden Sie eine [Benachrichtigung](/de/components/feedback/alerts/), für eine Bestätigung mit erforderlicher Auswahl einen [modalen Dialog](/de/components/overlays-media/modal/).
 

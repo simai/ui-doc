@@ -5,7 +5,7 @@ description: "헤더 버튼이나 단축키로 여는 사이트 검색 창입니
 
 # 사이트 검색
 
-:badge[sf-search]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-search]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 헤더 버튼 또는 `Command/Control+K`과 `/`로 사이트 검색을 엽니다. 살짝 어두워진 배경 위에 둥근 검색 필드와 결과 카드가 보입니다. 휴대전화에서는 검색 필드와 뒤로 가기 화살표가 있는 전체 화면으로 열립니다. 결과는 사이트가 정적 JSON 색인, 함수 또는 연결한 데이터 소스로 제공합니다.
 
@@ -84,6 +84,11 @@ description: "헤더 버튼이나 단축키로 여는 사이트 검색 창입니
 
 응답을 기다리는 동안 기존 행은 조금 흐려지고 1초 뒤 ‘검색 중…’과 스피너가 나타납니다. 빠른 응답은 곧바로 기존 결과를 교체합니다. 결과가 없으면 해당 검색어로 찾을 수 없다는 안내와 자주 찾는 검색어를 표시합니다. 소스가 응답하지 않으면 ‘다시 시도’, 접근이 거부되면 ‘접근 권한 없음’을 표시합니다.
 
+예제에서 검색을 열고 단어를 입력해 보세요. ‘медленно’는 3초 뒤에 응답하고, ‘пусто’는 아무것도 찾지 못하며, ‘ошибка’는 ‘다시 시도’가 있는 사용할 수 없는 소스를, ‘закрыто’는 접근 권한 없음 상태를 보여 줍니다. 로그에는 소스에 대한 각 요청과 응답이 표시됩니다.
+
+:::example {id="smart-components/search/states" label="대기, 빈 응답, 오류" preview=sandbox log="sf-search-intent" log_console=true log_open=false}
+:::
+
 60rem 미만의 휴대전화나 좁은 컨테이너에서는 창이 전체 화면을 채우고 필드 시작에 ‘뒤로’가 나타납니다.
 
 ### 데이터
@@ -121,6 +126,17 @@ document.querySelector('sf-search').provider = async (query, {scope, signal}) =>
 - 입력을 멈추고 120ms가 지나면 함수를 호출합니다. 이전 요청은 `signal`로 취소합니다.
 - `scope`은 선택한 필터를 알려 주는 힌트입니다. 필터별 수가 맞도록 모든 그룹을 반환하세요. 실제 필터링은 컴포넌트가 담당합니다.
 - 레코드 필드는 `id`, `group`, `title`, `path`, `href` 또는 `action`, `icon`(Material Symbols 이름), `shortcut`(작업 안내), `text`(정적 색인에서 검색하지만 화면에는 숨김)입니다.
+
+### 데이터 소스 기반 검색
+
+`data-sf-source` • `data-sf-fields` • `data-sf-scope-field` • `data-sf-more`
+
+`data-sf-source` 속성이 있으면 페이지가 자체 포트를 연결하지 않은 경우 검색이 서버의 소스에 직접 요청합니다. 입력한 단어는 검색 요청으로 보내고, 레코드는 소스의 역할에 따라 결과가 됩니다. `data-sf-scope-field`는 필터 그룹 필드를 지정하고(소스가 `aggregate`를 지원하는 경우), `data-sf-more`는 전체 결과 페이지의 주소입니다. 소스가 `settings`를 지원하면 최근 검색어를 개인 설정에 저장합니다. 이런 검색에는 인기 검색어, 오타 교정, 미리 보기, 명령이 없습니다. 자세한 내용은 [소스 기반 검색](/ko/guide/smart-components/data/#소스-기반-검색)을 참고하세요.
+
+```html
+<sf-search data-sf-source="site-search" data-sf-endpoint="/data"
+           data-sf-scope-field="section" data-sf-more="/search/"></sf-search>
+```
 
 ### 사용자 정의 검색 결과 소스
 
@@ -275,13 +291,13 @@ search.addEventListener('sf-search-navigate', (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-search>`, 계약 `smart.search` 버전 `1.13.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-search>`, 계약 `smart.search` 버전 `1.14.0` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 대화 상자로 읽으며 컴포넌트가 이름을 지정합니다. 텍스트 필드 밖에서 `Ctrl/Cmd+K` 또는 `/`로 열고 `↓`과 `↑`로 결과를 이동합니다. `Enter`로 선택 결과를 열고 `Esc`으로 검색어를 지웁니다. 비어 있으면 창을 닫고 포커스를 되돌립니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/search` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-search` |
 
 ## 함께 보기
 

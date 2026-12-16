@@ -6,7 +6,7 @@ profile: reference
 
 # プログレスバー
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 進行インジケータは、実行された割合を0〜100パーセントで表現できる操作に対して使用します。割合が不明な操作の場合は、[スパインナー](/ja/components/feedback/spinner/)を使用し、段階ごとの進捗を表示する場合は、[進行バー](/ja/components/feedback/progress-scale/)を使用します。
 

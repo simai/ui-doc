@@ -6,7 +6,7 @@ profile: reference
 
 # Gruppo di pulsanti
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 Il gruppo riunisce più pulsanti correlati in un solo elemento compatto. I bordi adiacenti formano una sola linea e gli angoli esterni mantengono il raggio dei pulsanti. Usalo per azioni relative allo stesso oggetto. Per scegliere un valore tra più opzioni, usa il [selettore segmentato](/it/smart/actions/segmented/), disponibile sia con pulsanti sia con una pista incassata e un indicatore mobile.
 

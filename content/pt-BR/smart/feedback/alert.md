@@ -5,7 +5,7 @@ description: "Exiba uma mensagem persistente no fluxo da página, com status, te
 
 # Aviso
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.5.5 variant=outline scheme=on-surface size=1/2}
 
 Um aviso permanece no fluxo da página até ser fechado. Use-o para alertar antes de uma ação, indicar erro no formulário ou mostrar o resultado de uma verificação. Para um resultado breve que aparece sobre a interface e desaparece sozinho, use [Mensagens temporárias](/pt-br/smart/feedback/toast/).
 
@@ -167,12 +167,12 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 | | |
 | :--- | :--- |
 | Tag | `<sf-alert>`, contrato `smart.alert`, versão `1.5.5` |
-| Distribuição | versão `ui-22467e65a6a9` do Framework |
+| Distribuição | versão `ui-87018fb0417e` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | Enquanto o código carrega, um bloco reserva o espaço do componente. O servidor inclui `data-sf-skeleton="block"` na marcação. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Lê-se como uma string de estado; o nome do componente define ele mesmo; com teclado: `Tab`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert` |
-| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/alert` |
+| Regra das classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-alert` |
 
 ## Veja também
 

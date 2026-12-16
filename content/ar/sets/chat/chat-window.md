@@ -5,7 +5,7 @@ description: "نافذة محادثة كاملة تعمل عبر منفذ الم
 
 # نافذة المحادثة
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{value=1.15.0 variant=outline scheme=on-surface size=1/2}
 
 تضمّ نافذة المحادثة قائمة المحادثات والمحادثة المفتوحة وحقل الكتابة ومحدِّد الطرف الآخر و«ملفاتي». يجلب المحمّل مكوّناتها تلقائيًا: [قائمة المحادثات](/ar/sets/chat/chat-threads/)، و[الموجز](/ar/smart/content/list-feed/)، و[حقل المحادثة](/ar/sets/chat/chat-composer/)، و[محدِّد الطرف الآخر](/ar/sets/chat/chat-interlocutor/)، و[رسالة المحادثة](/ar/sets/chat/chat-message/). استخدم النافذة عندما تحتاج إلى واجهة محادثة متكاملة.
 
@@ -72,7 +72,7 @@ chat.addEventListener('sf-chat-window-open', (event) => {
 });
 ```
 
-### إمكانات النافذة الإضافية
+### إمكانات النافذة الخاصة
 
 يعلن المضيف في `capabilities` امتدادات النافذة: `x-archive-view` لعرض الأرشيف، و`x-conversations-paging` للصفحة التالية، و`x-conversations-search` للبحث بالعنوان، و`x-conversation-pin` للتثبيت، و`x-early-upload` للرفع عند اختيار الملف، و`x-my-files` لعرض الملفات مكان المحادثة، و`x-brief` لتوضيح المهمة، و`x-conversation-start` لإنشاء محادثة خاصة أو مجموعة، و`x-members` لعرض المشاركين، و`x-members-manage` لإدارتهم، و`x-reactions` للتفاعلات، و`x-reply` للردّ على رسالة.
 
@@ -130,7 +130,7 @@ chat.addEventListener('sf-chat-window-open', (event) => {
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-1b76c55e12c8` المبني على Framework ‏`ui-22467e65a6a9`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-1b76c55e12c8` المبني على Framework ‏`ui-87018fb0417e`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة بالاسم نفسه بصيغة camelCase. تقابل `search-placeholder` الخاصية `searchPlaceholder`. تقابل السمة `template` الخاصية `templateName`.
 

@@ -5,7 +5,7 @@ description: "Enlaza a las secciones de una página y resalta la activa al despl
 
 # Índice
 
-:badge[sf-contents]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-contents]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 El índice enlaza con las secciones de una página y señala la sección actual a medida que el lector se desplaza. Sus cuatro disposiciones sirven para documentación, páginas de ayuda, artículos largos y formularios de configuración. Para páginas contiguas, usa [Navegación entre páginas](/es/smart/navigation/pager/). Para secciones del sitio, usa [Menú](/es/smart/navigation/menu/).
 
@@ -251,12 +251,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 | | |
 |:---|:---|
 | Etiqueta | `<sf-contents>`, contrato `smart.contents` versión `1.9.0` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio mediante un bloque provisional (`data-sf-skeleton="block"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Lugar de navegación destacado. `Tab` mueve entre enlaces. `Enter` desplaza hasta una sección y enfoca esa sección. Presiona Enter o Space para abrir el botón de hoja. Escape cierra la hoja y restablece el foco en el botón. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/contents` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-contents` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/contents` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-contents` |
 
 ## Véase también
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Badges
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.15.1 variant=outline scheme=on-surface size=1/2}
 
 Un badge affiche un statut court, une catégorie ou un compte à côté d'un élément. Il complète le contenu principal. Utilisez un bouton, un filtre ou [alerte](/fr/components/feedback/alerts/) pour ces fonctions. Pour un statut sans texte, utilisez un [point de l'état](/fr/components/feedback/dot/).
 
@@ -52,9 +52,9 @@ Utilisez un rôle thématique (`sf-badge--neutral`, `sf-badge--primary`, `sf-bad
 
 ### Couleurs de la palette
 
-`--sf-badge-background-color`, `--sf-badge-color` • [variable de référence](#variables)
+`sf-badge--<hue>` • [référence](#classes)
 
-Pour une couleur issue des données, par exemple celle d’une rubrique du catalogue ou d’une étiquette de projet, choisissez une teinte nommée de la palette statique, comme `teal`, `pink` ou `violet`. Réglez deux variables publiques : utilisez le ton 50 au degré de remplissage 24 pour le fond (`--sf-teal-50--alfa-24`) et `--sf-on-surface` pour le texte. Le badge reste lisible dans les deux thèmes. Évitez les codes de couleur personnalisés comme `#00838f`. Pour une signification telle que réussite ou erreur, utilisez les classes d’état. L’onglet HTML donne le balisage.
+Pour une couleur issue des données, par exemple celle d’une rubrique du catalogue ou d’une étiquette de projet, utilisez uniquement la [palette statique](/fr/guide/colour/palettes/#palette-statique), avec une classe de teinte : `sf-badge--teal`, `sf-badge--pink`, `sf-badge--violet`, et ainsi de suite pour chacun des seize noms, de `red` à `gray`. La classe définit elle-même le fond, le ton 50 au degré de remplissage 24 (`--sf-teal-50--alfa-24`), et le texte `--sf-on-surface` : le badge reste lisible de la même façon dans les thèmes clair et sombre. Évitez les codes de couleur personnalisés comme `#00838f`. Pour les statuts, comme réussite ou erreur, utilisez les classes d’état : avec une classe d’état, la teinte ne s’applique pas. L’onglet HTML donne le balisage.
 
 :::example {id="components/badges/palette" label="Badges aux couleurs de la palette"}
 :::

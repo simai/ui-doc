@@ -5,7 +5,7 @@ description: "메일에 추가할 수 있는 블록을 그룹별로 표시합니
 
 # 메일 블록 라이브러리
 
-:badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-library]{value=1.0.8 variant=outline scheme=on-surface size=1/2}
 
 라이브러리는 이메일에 추가할 수 있는 블록을 용도별로 묶습니다. 카테고리 필터, 제목과 설명 검색, 머리글과 바닥글의 변형을 제공합니다. 각 행은 사용자가 선택한 항목을 알립니다. 앱이 삽입 위치를 결정하고 이메일을 갱신합니다. 편집기의 왼쪽 열에 배치하세요.
 

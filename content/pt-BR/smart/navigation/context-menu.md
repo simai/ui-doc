@@ -5,7 +5,7 @@ description: "Exiba ações sobre um objeto em um menu de contexto com navegaç�
 
 # Menu de contexto
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{value=1.29.1 variant=outline scheme=on-surface size=1/2}
 
 O menu de contexto mostra uma lista curta de ações para uma página, linha de tabela, arquivo ou perfil, com navegação pelo teclado. Forneça os itens como dados e chame `openFor` para abrir um menu ao lado de um botão. Para escolher valores em formulários, use [Menu suspenso](/pt-br/smart/navigation/dropdown/). Para um painel dedicado de configurações, use [Configurações](/pt-br/smart/navigation/settings/).
 
@@ -57,6 +57,15 @@ Outra opção é passar a `items` um array de objetos `{component, props}`. Para
 Escolha `size="1/2"` (por padrão) ou `size="1"`. As linhas correspondem a um campo do mesmo tamanho. Texto, ícones, acolchoamento, pesquisa e escala de pé juntos. O submenus herda o tamanho do menu pai.
 
 :::example {id="smart-components/context-menu/sizes" label="Tamanhos 1/2 e 1"}
+:::
+
+### Densidade
+
+`data-sf-density` • [densidade](/pt-br/guide/size-and-type/density/)
+
+Na densidade compacta (`data-sf-density="compact"` na raiz da tela ou do painel), as linhas do menu recuam um nível junto com os botões e campos. Não há um atributo de densidade separado; um `size` explícito prevalece sobre a densidade. No celular, os dois exemplos são iguais: lá a densidade não tem efeito.
+
+:::example {id="smart-components/context-menu/density" label="Normal e compacta" preview=inline}
 :::
 
 ## Estados
@@ -334,13 +343,13 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 
 | | |
 |:---|:---|
-| Marca | `<sf-menu-context>`, contrato `smart.menu-context` versão `1.28.2` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Marca | `<sf-menu-context>`, contrato `smart.menu-context` versão `1.29.1` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Menu nomeado. Forneça uma etiqueta ou `aria-label`. Suporta `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Space`, `Esc`, `Tab` e tipo de cabeça. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu-context` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu-context` |
 
 ## Veja também
 

@@ -42,7 +42,7 @@ Wenn der Status nur ein Teil einer dichten Antragskarte ist, verwenden Sie klein
 
 ### Status in der Bestellliste
 
-Die Bestellliste zeigt den Status als [Badge in dezenten Farben](/de/components/feedback/badges/). Acht Etappen nutzen vier Farben nach Bedeutung. Eine ausstehende Aktion erhält eine Warnfarbe, ein laufender Vorgang die Informationsfarbe, eine Zustellung die Erfolgsfarbe und eine Stornierung die Fehlerfarbe. Der Statustext vermittelt die Bedeutung auch ohne Farbe. Eine Produktkategorie erhält über `--sf-badge-background-color` eine eigene statische Palettenfarbe wie in [Badges in Palettenfarben](/de/components/feedback/badges/#farbe-aus-der-palette), getrennt von den Statusfarben.
+Die Bestellliste zeigt den Status als [Badge in dezenten Farben](/de/components/feedback/badges/). Acht Etappen nutzen vier Farben nach Bedeutung. Eine ausstehende Aktion erhält eine Warnfarbe, ein laufender Vorgang die Informationsfarbe, eine Zustellung die Erfolgsfarbe und eine Stornierung die Fehlerfarbe. Der Statustext vermittelt die Bedeutung auch ohne Farbe. Eine Produktkategorie erhält über die Tonklasse `sf-badge--<farbton>` eine eigene statische Palettenfarbe wie in [Badges in Palettenfarben](/de/components/feedback/badges/#farbe-aus-der-palette), getrennt von den Statusfarben.
 
 | Etappe | Farbe |
 |:---|:---|
@@ -93,7 +93,7 @@ Bestellkarten im Adminbereich verwenden die kompakte Dichte. Setzen Sie `data-sf
 | Etappen in kompakter Karte | [Schritte](/de/smart/navigation/steps/) | `marker="dot"` und `size="1/2"` |
 | Änderungsverlauf mit Person, Änderung, Zeit, Vorher und Nachher | [Ereignisverlauf](/de/smart/content/list-timeline/) | `items[].actor`, `change`, `collapse` für lange Serien |
 | Verzögerung oder Stornierung über den Etappen | [Hinweis](/de/smart/feedback/alert/) | `status="warning"` oder `"error"` mit Begründung in `supporting-text` |
-| Status in Bestellliste und eigene Kategoriefarbe | [Badges](/de/components/feedback/badges/) | `sf-badge--tonal` und Statusklasse. Für Kategorien `--sf-badge-background-color: var(--sf-<farbton>-50--alfa-24)` |
+| Status in Bestellliste und eigene Kategoriefarbe | [Badges](/de/components/feedback/badges/) | `sf-badge--tonal` und Statusklasse. Für Kategorien die Tonklasse `sf-badge--<farbton>` |
 
 ## Barrierefreiheit
 
@@ -119,7 +119,7 @@ Regeln:
 4. Bei Stornierung die betroffene Etappe als state: 'error' markieren und den Grund in text angeben. Folgeetappen erhalten state: 'skipped'. Darüber sf-alert status="error" mit „Bestellung am <Datum> storniert“, Grund und Hinweis zur Erstattung anzeigen. Die vorhandenen Zustände verwenden.
 5. In kompakten Karten marker="dot" und size="1/2" verwenden.
 6. Historie mit sf-list-timeline und actor, time, title, text oder change {label, before, after} darstellen. Serien mit collapse einklappen.
-7. In Bestelllisten sf-badge sf-badge--tonal mit passender Statusklasse nutzen: warning für ausstehende Aktionen, info für laufende Vorgänge, success für zugestellte und error für stornierte Bestellungen. Kategoriefarbe über --sf-badge-background-color: var(--sf-<farbton>-50--alfa-24) und --sf-badge-color: var(--sf-on-surface) setzen. Die Palette als Farbquelle verwenden. -->
+7. In Bestelllisten sf-badge sf-badge--tonal mit passender Statusklasse nutzen: warning für ausstehende Aktionen, info für laufende Vorgänge, success für zugestellte und error für stornierte Bestellungen. Kategoriefarbe über die Tonklasse der Palette sf-badge--<farbton> (sf-badge--sky, sf-badge--pink) setzen. Keinen eigenen Farbcode verwenden. -->
 <sf-alert status="error" heading="Bestellung am 12. November storniert"
   supporting-text="Die Ton-Teekanne war nicht auf Lager. Die Erstattung erfolgt innerhalb von 3 Tagen auf die verwendete Karte."></sf-alert>
 <sf-steps layout="column" aria-label="Bestellstatus" current="1" items='[

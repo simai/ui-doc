@@ -5,7 +5,7 @@ description: "Ouvre une URL et affiche à côté du lien une indication telle qu
 
 # Lien de référence
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.3.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.3.6 variant=outline scheme=on-surface size=1/2}
 
 Le lien de référence associe une destination à une indication courte, par exemple un chemin, une source ou un numéro de document. Utilisez-le lorsque le lecteur a besoin de cette information pour choisir sa destination. Pour un simple lien dans une phrase, une ancre HTML suffit. Une action sans URL relève d’un bouton.
 
@@ -26,7 +26,7 @@ Fournissez le libellé et l’URL de destination.
 
 `label` nomme la destination dans le texte visible. `text` ajoute une indication telle qu’un chemin, un domaine ou un numéro de section. Un lien actif exige `href` : sans URL, le libellé reste du texte. Les slots `label` et `text` permettent de fournir votre propre balisage pour le libellé et l’indication.
 
-`target` précise où ouvrir la destination. La valeur par défaut est `_self`. Pour une ouverture dans une autre fenêtre, le composant ajoute `rel="noopener noreferrer"`.
+`target` précise où ouvrir la destination. La valeur par défaut est `_self`. Pour une ouverture dans une autre fenêtre, le composant ajoute `rel="noopener noreferrer"`. Avec `target="_blank"`, un signe de nouvel onglet apparaît après le libellé, et les mots « (s’ouvre dans un nouvel onglet) » sont ajoutés au nom accessible, dans la langue de la page.
 
 ## Variantes
 
@@ -84,12 +84,18 @@ Fournissez le libellé et l’URL de destination.
 
 ### Activation
 
-`onClick(handler)` abonne le gestionnaire à l’événement natif `click`. Le composant ne définit aucun événement spécifique.
+`onClick(handler)` abonne un gestionnaire à l’événement `click` ordinaire ; le
+composant n’a pas d’événements propres. Cliquez sur le lien : le gestionnaire de
+l’exemple annule la navigation et écrit l’adresse dans le journal.
+
+:::example {id="smart-components/reference-link/click" label="Gestionnaire de clic" preview=sandbox log_console=true log_open=false}
+:::
 
 ## Accessibilité
 
 - Le lien tire son nom accessible de `label`. L’indication `text` figure à côté sans faire partie du nom. Si le libellé est ambigu hors contexte, fournissez un `aria-label` qui réunit ces informations.
-- Pour une autre fenêtre, renseignez `aria-label` afin d’annoncer ce comportement, comme dans le deuxième exemple : « Code source, s’ouvre dans un nouvel onglet ».
+- Un lien qui s’ouvre dans un nouvel onglet (`target="_blank"`) l’annonce de
+  lui-même : les mots « (s’ouvre dans un nouvel onglet) » sont ajoutés à son nom.
 - L’icône est décorative et masquée aux lecteurs d’écran.
 - `Tab` atteint le lien et `Enter` l’active. Un lien désactivé est exclu de l’ordre de `Tab` et porte `aria-disabled="true"`.
 
@@ -137,12 +143,12 @@ Le composant ne définit pas d’événements spécifiques. Pour les événement
 | | |
 |:---|:---|
 | Balise | `<sf-reference-link>`, contrat `smart.reference-link`, version `1.3.6` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un lien. Un libellé ou `aria-label` est recommandé. Au clavier : `Tab`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/reference-link` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-reference-link` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/reference-link` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-reference-link` |
 
 ## Voir aussi
 

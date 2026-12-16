@@ -5,7 +5,7 @@ description: "Colonna scorrevole con le voci più recenti in fondo, per conversa
 
 # Feed
 
-:badge[sf-list-feed]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-feed]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Un feed è una colonna scorrevole che colloca in fondo le voci più recenti: messaggi, commenti di un’attività, azioni, registri o aggiornamenti di un processo. La cronologia precedente viene aggiunta in alto mantenendo la posizione di lettura. Una nuova voce porta al fondo solo se il lettore si trovava già lì o se la voce è sua.
 
@@ -54,6 +54,16 @@ Per una risposta ricevuta in più parti, usa `growing: true` finché la scrittur
 :::
 
 ## Comportamento
+
+### Dati da una sorgente
+
+`data-sf-source` • `data-sf-fields`
+
+Con l’attributo `data-sf-source` il feed legge da solo una sorgente sul server. Mentre la prima pagina è in arrivo, al posto dello stato vuoto si vede una riga con spinner «Caricamento voci». Se la lettura non riesce: «Impossibile caricare le voci» con «Riprova» (evento `sf-list-feed-retry`), «Accesso negato» oppure la frase del server; una risposta senza voci è il normale stato vuoto. Senza sorgente lo stesso si attiva con l’impostazione `loading` e il metodo `loadFailed()`. Per i dettagli vedi [Dati di pagina](/it/guide/smart-components/data/#dati-di-pagina-data-sf-source).
+
+```html
+<sf-list-feed label="Cronologia dell’ordine" data-sf-source="order-events" data-sf-endpoint="/data"></sf-list-feed>
+```
 
 ### Cronologia precedente
 
@@ -118,6 +128,7 @@ Tutti i metodi, tranne `isAtLatest()`, restituiscono un esito nella forma `{outc
 |:---|:---|:---|:---|:---|
 | `changes` | stringa | `content` | `content`, `revision` | Confronto fra due voci con lo stesso `id`. |
 | `has-more` | booleano | falso | — | Indica la disponibilità di cronologia precedente. Mostra il pulsante e consente di richiedere altre voci raggiungendo l’inizio. |
+| `loading` | sì/no | no | — | Prima pagina in arrivo: al posto dello stato vuoto, sf-empty-state processing inline, uno spinner e «Caricamento voci» (`loading-text`), e mai «Ancora nessuna voce». Termina con `set-items` e `load-failed`. |
 | `label` | stringa | — | — | Nome accessibile della regione. Se vuoto usa la dicitura nella lingua della pagina. |
 | `live` | stringa | `polite` | `polite`, `off` | Con `polite` una voce completata di un altro autore viene annunciata una volta. Con `off` l’applicazione può annunciarla tramite `announce()`. |
 | `items` | elenco: oggetto | `[]` | — | Voci in ordine di visualizzazione, dalle meno recenti alle più recenti. Ciascuna deve avere un `id`. |
@@ -145,6 +156,7 @@ A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per es
 | `redraw(args?: object\|string)` | oggetto | Ripete il rendering di una voce o di tutte, per esempio dopo una modifica dei dati utilizzati dalla funzione personalizzata. |
 | `requestEarlier()` | oggetto | Richiede la cronologia precedente come il pulsante o il raggiungimento dell’inizio. Fino alla conclusione della richiesta non ne avvia altre. Possibili rifiuti: `loading`, `no-more`, `prevented`. |
 | `earlierFailed()` | oggetto | Segnala che il caricamento della cronologia precedente non è riuscito e riabilita il pulsante. |
+| `loadFailed(args: object)` | oggetto | La prima lettura non è riuscita e non c’è nulla da mostrare: al posto dello stato vuoto compare un errore, come in sf-search (sf-empty-state). `error`: sorgente non disponibile, «Riprova» invia `retry`; `no-access`: accesso negato; `refused`: frase dell’host (`text`), nulla da premere. Il successivo `set-items` lo rimuove. La sorgente sf.data (`data-sf-source`) lo chiama da sola. |
 | `scrollToLatest(args?: object)` | oggetto | Scorre fino all’ultima voce e con `focus` le assegna il focus. |
 | `announce(args: object\|string)` | oggetto | Annuncia il testo una volta tramite la regione live con priorità moderata, fino a 240 caratteri. |
 | `isAtLatest()` | booleano | Indica se la fine del feed è visibile. |
@@ -156,6 +168,7 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | Evento | `detail` | Quando viene emesso |
 |:---|:---|:---|
 | `sf-list-feed-load-more` | `{ direction?: any, before: any }` | Il feed richiede la cronologia precedente con `direction: "before"` e l’identificatore iniziale. Annullare l’evento equivale a chiamare `earlierFailed()`. |
+| `sf-list-feed-retry` | oggetto vuoto | «Riprova» nell’errore (`load-failed error`; vocabolario §5, `retry`): il componente mostra l’indicatore di caricamento e l’host ripete la stessa richiesta (la sorgente sf.data lo fa da sola). Annullare l’evento lascia l’errore. |
 | `sf-list-feed-begun` | `{ id: any }` | È arrivata una voce in streaming. |
 | `sf-list-feed-chunk` | `{ id: any, revision?: string }` | Il contenuto in streaming è stato aggiornato e visualizzato nella stessa posizione. |
 | `sf-list-feed-completed` | `{ id: any }` | Il messaggio è stato completato. |
@@ -166,13 +179,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-list-feed>`, contratto `smart.list-feed`, versione `1.5.5` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-list-feed>`, contratto `smart.list-feed`, versione `1.6.0` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Regione della pagina con nome assegnato dal componente. Si usa con Tab, Invio, barra spaziatrice, ↑, ↓, Home ed End. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-feed` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-feed` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-feed` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-feed` |
 
 ## Vedi anche
 

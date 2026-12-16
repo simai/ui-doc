@@ -5,7 +5,7 @@ description: "Display a server-side collection in a table with search, filters, 
 
 # Table
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{value=1.42.0 variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{value=1.41.0 variant=outline scheme=on-surface size=1/2}
 
 Use a data view to compare many records in an administrative table. Search and filters sit above the table, selection and actions appear in its rows, and pagination sits below. Users can customize columns. The application owns data and permissions and handles actions. The table displays the supplied data and reports user requests.
 
@@ -384,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## API reference
 
-This reference comes from the component manifests in package `view`, release `view-b3726e054f88`, built on Framework release `ui-22467e65a6a9`. It updates with the release. To correct a description, update the manifest.
+This reference comes from the component manifests in package `view`, release `view-b3726e054f88`, built on Framework release `ui-87018fb0417e`. It updates with the release. To correct a description, update the manifest.
 
 Each attribute has a corresponding camelCase element property, for example `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 

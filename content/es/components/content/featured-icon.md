@@ -6,7 +6,7 @@ profile: reference
 
 # Icono destacado
 
-:badge[sf-featured-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-featured-icon]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 El icono destacado presenta un [icono](/es/components/content/icons/) sobre un fondo de color para identificar el tema de una tarjeta, una sección, un estado o una vista vacía. Úsalo al principio de un bloque de contenido. Un icono dentro de una línea de texto o un botón no necesita ese fondo.
 

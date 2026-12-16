@@ -6,7 +6,7 @@ profile: reference
 
 # Bildlaufleiste
 
-:badge[sf-scrollbar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-scrollbar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Alle scrollbaren Bereiche in SIMAI Framework erhalten automatisch dieselbe Bildlaufleiste. Sie ist 14 px breit: 4 px Abstand zum Inhalt, 6 px für den abgerundeten Schieber und 4 px bis zum äußeren Rand. Die Spur ist transparent. Der Schieber verwendet die Rahmenfarbe der Oberfläche (`--sf-outline`), beim Ziehen deren sekundäre Textfarbe. Der Platz bleibt auch bei ausgeblendeter Leiste reserviert, sodass sich der Text nicht verschiebt.
 

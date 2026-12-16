@@ -6,7 +6,7 @@ profile: reference
 
 # Indicatore dei passaggi
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 L’indicatore mostra a chi compila un ordine, pubblica un articolo o configura un progetto quali passaggi ha completato, quale è in corso e quali deve ancora affrontare. Usalo per almeno tre passaggi con un ordine stabile. Per sezioni consultabili in qualsiasi ordine usa le [schede](/it/components/navigation/tabs/). Per una sequenza di istruzioni nel testo, ad esempio «1. Apri le impostazioni. 2. Premi…», usa la [procedura](/it/components/content/procedure/): il suo numero ha lo stesso aspetto del marcatore, senza dover costruire l’istruzione con `sf-steps`.
 

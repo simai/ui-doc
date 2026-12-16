@@ -47,7 +47,7 @@ O Framework fornece tipos básicos com os quais é possível montar uma página 
 | `layout.section` | Seção temática, slot `default` | `<section>` |
 | `layout.columns` | Colunas, slot `columns`, configuração `columns` de 1 a 12 | Grade de colunas |
 | `layout.container` | Parte da seção com largura própria, slot `default` | `<div>` com contêiner |
-| `layout.grid` | Grade de células iguais, slot `default`. Por padrão, três colunas em qualquer tela, com espaçamento 5 | `<div>` com grade |
+| `layout.grid` | Grade de blocos (nome no catálogo): células iguais, slot `default`, por padrão três colunas em qualquer tela, com espaçamento 5; um bloco que não renderiza nada não recebe célula | `<div>` com grade |
 | `layout.spacer` | Espaço vertical, configuração `size` de 1 a 8 | `<div>` vazio |
 | `layout.area` | Área do layout em que o autor escreve | `<div>` |
 | `content.heading` | Título de nível 1 a 6 com texto estruturado | `<h1>` a `<h6>` |
@@ -56,6 +56,8 @@ O Framework fornece tipos básicos com os quais é possível montar uma página 
 | `layout.scope` | Pai comum que conecta componentes por rotas (consulte [Componentes compostos no layout](/pt-br/guide/layouts/building/composite-smart-component/)) | `<sf-composition-scope>` |
 | `element.button`, `element.button-icon`, `element.badge`, `element.icon` | Botão (link com aparência de botão se houver `href`), botão de ícone, selo e ícone | `<sf-button>`, `<sf-button-icon>`, `<sf-badge>`, `<sf-icon>` |
 | `form.form`, `form.input`, `form.textarea`, `form.checkbox`, `form.switch`, `form.select`, `form.button-submit` | Formulário que envolve seus blocos (configuração `method` como `post` ou `get`) e seus campos. Sem rótulo, o campo usa uma palavra correspondente ao nome (`name`, `phone`, `email` ou `message`) ou “Campo” no idioma do documento | `<form>`, `<sf-input>`, `<sf-input-textarea>`, `<sf-checkbox>`, `<sf-switch>`, `<sf-dropdown>` e `<sf-button>` de envio |
+
+No catálogo do editor, dois blocos nunca têm o mesmo nome, e a busca por nome insere exatamente aquele bloco: `layout.grid` é "Grade de blocos", `form.select` é "Lista suspensa" e `form.textarea` é "Campo de várias linhas".
 
 A variante `accent` de `layout.section` aplica o fundo `accent` com `bg-primary color-on-primary`. O texto usa os papéis de cor `on-primary`.
 

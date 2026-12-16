@@ -5,7 +5,7 @@ description: "Zeigt ein Symbol aus Material Symbols. Der Framework-Loader lädt 
 
 # Symbole
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.5 variant=outline scheme=on-surface size=1/2}
 
 Ein Symbol zeigt anhand seines Namens genau ein Zeichen aus Material Symbols. Der Loader lädt nur den benötigten Teil der Schrift. Attribute für Größe, Schriftfamilie, Füllung und Strichstärke verwenden die gemeinsame Skala von SIMAI Framework. Für ein Symbol mit Aktion verwenden Sie [Symbolschaltflächen](/de/smart/actions/icon-buttons/).
 
@@ -153,12 +153,12 @@ Die Komponente löst keine eigenen Ereignisse aus. Gemeinsame Ereignisse stehen 
 | | |
 |:---|:---|
 | Tag | `<sf-icon>`, Vertrag `smart.icon`, Version `1.4.5` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Mit einem zugänglichen Namen wird die Komponente als Bild gelesen. Verwenden Sie eine Beschriftung oder `aria-label`. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/icon` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-icon` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/icon` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-icon` |
 
 ## Siehe auch
 

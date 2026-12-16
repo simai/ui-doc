@@ -5,7 +5,7 @@ description: "Representa a una persona u organización mediante una imagen, unas
 
 # Avatar
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.8.8 variant=outline scheme=on-surface size=1/2}
 
 El avatar representa a una persona u organización mediante una foto, sus iniciales o un icono de reserva. También puede indicar si está en línea o si su perfil está verificado. Para combinar un avatar con un enlace o mostrar un grupo, consulta [Avatares](/es/smart/content/avatars/).
 
@@ -100,9 +100,9 @@ El texto se añade al nombre accesible del botón, por ejemplo «Ana Beltrán, 3
 
 `heading`, `meta`, `description` · [Referencia](#atributos)
 
-`template="card"` muestra una tarjeta con la imagen, `heading` y la línea `meta` (o `description`) con el icono `meta-icon`. `card-variant` define la proporción de la imagen (`square` o `portrait`) y `image-alt` su texto alternativo.
+`template="card"` muestra una tarjeta con la imagen, `heading` y la línea `meta` (o `description`) con el icono `meta-icon`. `card-variant` define la proporción de la imagen (`square` o `portrait`) y `image-alt` su texto alternativo. Sin foto, la tarjeta reserva el espacio de la imagen con la misma proporción: con un nombre en `heading`, muestra las iniciales sobre un tono (`hue="auto"` si `hue` está vacío); sin nombre, un icono de persona sobre un relleno neutro.
 
-:::example {id="smart-components/avatar/card" label="Tarjetas square y portrait"}
+:::example {id="smart-components/avatar/card" label="Tarjetas con foto y sin foto" preview=sandbox}
 :::
 
 ### Color de las iniciales
@@ -220,13 +220,13 @@ No tiene sus propios eventos. Los eventos generales del elemento básico están 
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-avatar>`, contrato `smart.avatar` versión `1.8.7` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-avatar>`, contrato `smart.avatar` versión `1.8.8` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como una imagen; se recomienda una etiqueta o `aria-label`; desde teclado: `Tab`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar` |
 
 ## Véase también
 

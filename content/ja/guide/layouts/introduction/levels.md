@@ -47,7 +47,7 @@ description: "レイアウトをページ、セクション、コンポーネン
 | `layout.section` | 意味のセクション、スロット `default` | `<section>` |
 | `layout.columns` | カラム、スロット `columns`、設定 `columns` 1 から 12 まで | カラムのグリッド |
 | `layout.container` | セクションの幅の一部を占めるスロット `default` | `<div>` コンテナで |
-| `layout.grid` | 同じ大きさのセルからなるグリッド。スロット `default`：任意の画面でデフォルトで3つのカラム。間隔5 | `<div>` ネットワークで |
+| `layout.grid` | ブロックのグリッド（カタログでの名前）：同じ大きさのセル、スロット `default`、デフォルトでどの画面でも3列、間隔5。何も描画しないブロックにはセルを割り当てない | グリッドを持つ `<div>` |
 | `layout.spacer` | 縦方向の空きスペース、 `size` の設定（1 から 8 まで） | 空 `<div>` |
 | `layout.area` | 作者が書く場所、フォルダ内 | `<div>` |
 | `content.heading` | レベル1〜6の見出し | `<h1>`–`<h6>` |
@@ -56,6 +56,8 @@ description: "レイアウトをページ、セクション、コンポーネン
 | `layout.scope` | ルートでコンポーネントを結びつけるための共通の親 ([マップ内の複合コンポーネント](/ja/guide/layouts/building/composite-smart-component/)) | `<sf-composition-scope>` |
 | `element.button`, `element.button-icon`, `element.badge`, `element.icon` | ボタン（ `href` — ボタンとして表示されるリンク）、アイコンボタン、ラベル、アイコン | `<sf-button>`, `<sf-button-icon>`, `<sf-badge>`, `<sf-icon>` |
 | `form.form`, `form.input`, `form.textarea`, `form.checkbox`, `form.switch`, `form.select`, `form.button-submit` | ブロックごとのフォーム（設定 `method`: `post` または `get`）およびそのフィールド。署名のないフィールドは、その名前をもとに語を取得する（`name`, `phone`, `email`, `message`）またはドキュメントの言語で「フィールド」。 | `<form>`, `<sf-input>`, `<sf-input-textarea>`, `<sf-checkbox>`, `<sf-switch>`, `<sf-dropdown>`, `<sf-button>` フォームの送信 |
+
+エディターのカタログでは、二つのブロックが同じ名前を持つことはなく、名前で検索するとまさにそのブロックが挿入されます。`layout.grid` は「ブロックのグリッド」、`form.select` は「ドロップダウンリスト」、`form.textarea` は「複数行フィールド」です。
 
 バリエーション `accent` のセクション（`layout.section`）は、フォン `accent` — `bg-primary color-on-primary` を設定し、そのブロック内のテキストは `on-primary` の役割を担います。
 

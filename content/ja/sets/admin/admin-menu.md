@@ -5,7 +5,7 @@ description: "ナビゲーションポートを介して、管理画面のセク
 
 # 管理メニュー
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 管理メニューは、セクションのレールと、開いているセクションの列で管理画面のナビゲーションを構成します。検索、お気に入り、通知、プロフィールも含まれます。何を表示し、どの操作を許可するかはアプリケーションが決めます。メニューは必要な情報を要求して表示します。管理画面やサイドメニューを備えたアプリケーションで使用してください。[ページヘッダー](/ja/smart/composite/page-header/)にはページタイトル、レコード件数、ページの操作が表示されます。
 
@@ -102,7 +102,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `admin` 放出 `admin-5e9efe2d552a` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `admin` 放出 `admin-5e9efe2d552a` フレームワークの発行について `ui-87018fb0417e` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

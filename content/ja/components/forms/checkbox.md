@@ -6,7 +6,7 @@ profile: reference
 
 # チェックボックス
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 チェックボックスは独立したパラメータを設定するか、リストから複数の値を選択する場合に使用します。相互に排他的な選択肢のうち1つを選択する場合は、[ラジオボタン](/ja/components/forms/radio/)を使用し、設定の即時有効化には[スイッチ](/ja/components/forms/switch/)を使用します。
 

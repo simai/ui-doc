@@ -5,7 +5,7 @@ description: "اعرض القيمة السابقة والمقترحة والمه
 
 # تأكيد التغيير
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 يقدم تأكيد التغيير تغييرًا مقترحًا للموافقة. يظهر القيم السابقة والمقترحة، زر تأكيد مملوء، زر رفض منخفض التركيز، وموعد نهائي للاستجابة. بعد استجابة المستخدم، تبقى النتيجة فقط. استخدمه لاقتراح مساعد أو تعديل زميل أو استيراد في انتظار الموافقة. النقر فوق زر ينبعث منه حدث. التطبيق يطبق التغيير.
 
@@ -133,9 +133,9 @@ card.addEventListener('sf-confirm-change-answer', async (event) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-confirm-change>`، عقد `smart.confirm-change` الإصدار `1.11.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. قد يتغيّر في الإصدارات اللاحقة ويتطلّب تطبيقًا متّصلًا عبر منفذ. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمنطقة صفحة. العنصر يوفر اسمها الخاص. عناصر التحكم في لوحة المفاتيح: `Tab` و `Enter` و `Space`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm-change` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm-change` |

@@ -5,7 +5,7 @@ description: "Abschnitte einer Seite verlinken und beim Scrollen den aktuellen A
 
 # Inhaltsverzeichnis
 
-:badge[sf-contents]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-contents]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 Das Inhaltsverzeichnis verlinkt Abschnitte derselben Seite und hebt beim Scrollen den aktuellen Abschnitt hervor. Die vier Darstellungen eignen sich für Dokumentation, Hilfeseiten, lange Artikel und Einstellungsformulare. Zu benachbarten Seiten gelangen Sie mit [Benachbarte Seiten](/de/smart/navigation/pager/), zu anderen Bereichen der Website mit einem [Menü](/de/smart/navigation/menu/).
 
@@ -251,12 +251,12 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 | | |
 |:---|:---|
 | Tag | `<sf-contents>`, Vertrag `smart.contents`, Version `1.9.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Benannter Navigationsbereich. Tab bewegt den Fokus zwischen Links. Eingabe springt zum Abschnitt und fokussiert ihn. In der aufklappbaren Zeile öffnet Eingabe oder Leertaste die Liste. Escape schließt sie und bringt den Fokus zur Schaltfläche zurück. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/contents` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-contents` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/contents` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-contents` |
 
 ## Siehe auch
 

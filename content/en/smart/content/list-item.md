@@ -5,7 +5,7 @@ description: "Define a dropdown option or a reusable list row with a label, supp
 
 # List item
 
-:badge[sf-list-item]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-item]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 A list item defines one [dropdown](/en/smart/navigation/dropdown/) option with a value, label, and presentation: text, icon, checkbox, avatar, or color swatch. The dropdown owns the list, focus, selection, and form value. Admin pages, chat, and editors can use the same component as a row with supporting text, selection, keyboard interaction, and reordering inside `sf-sortable`. See [Standalone list row](#standalone-list-row).
 
@@ -168,13 +168,13 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-list-item>`, contract `smart.list-item`, version `1.7.1` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-list-item>`, contract `smart.list-item`, version `1.7.2` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Used in products and subject to change in future releases. |
 | Before the code loads | While the code loads, a line skeleton occupies the component’s space. The server sets `data-sf-skeleton="line"`. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | No explicit screen reader role. Provide a label or `aria-label`. Keyboard: `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Space`, `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-item` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-item` |
 
 ## See also
 

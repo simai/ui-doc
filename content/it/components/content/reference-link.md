@@ -6,7 +6,7 @@ profile: reference
 
 # Link di riferimento
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.4.3 variant=outline scheme=on-surface size=1/2}
 
 Il link di riferimento accompagna la destinazione con una breve precisazione, ad esempio il percorso, la fonte o l’identificatore del record. L’intera scheda è cliccabile. Per un collegamento nel testo senza altre informazioni usa un normale [link](/it/components/navigation/link/).
 

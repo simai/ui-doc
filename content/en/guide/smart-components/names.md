@@ -163,6 +163,11 @@ A component can declare its own event verb when the shared vocabulary lacks one 
 | `sf-admin-menu-intent` | `sf-admin-menu-<verb>` based on `detail.intent` |
 | `sf-chat-send`, `sf-chat-stop` | `sf-chat-composer-submit`, `sf-chat-composer-stop` — named after the composer tag |
 
+Chat has its own words that are not in the shared vocabulary: `check`, `stop`, and the record field
+`wait`. They follow the `simai.chat-port` 1.0.0 port: `stop {conversation,
+id?}` means “stop waiting”, and `wait` accepts `delayed`, `stopped`,
+`network`, or `none`.
+
 Chat uses the additional verbs `check` and `stop`, and the record field `wait`. These follow `simai.chat-port` 1.0.0. The request `stop {conversation, id?}` means “stop waiting.” The allowed values of `wait` are `delayed`, `stopped`, `network`, and `none`.
 
 ## Data terms
@@ -231,7 +236,7 @@ The feed also dispatches each event under its previous name with the same `detai
 
 ### Previous names by component
 
-The tables below come from the manifests for release `ui-22467e65a6a9` and its packages and are updated with those manifests. The last column gives the cutoff date for the previous name, where specified. The status column describes compatibility and deprecation reporting. Use the first column in new markup.
+The tables below come from the manifests for release `ui-87018fb0417e` and its packages and are updated with those manifests. The last column gives the cutoff date for the previous name, where specified. The status column describes compatibility and deprecation reporting. Use the first column in new markup.
 
 #### `<sf-accordion>`
 
@@ -249,13 +254,13 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `appearance` | `variant` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="clear"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-alert--error` | `sf-alert--danger` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-alert--neutral` | `sf-alert--clear` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `variant` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="clear"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `sf-alert--error` | `sf-alert--danger` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `sf-alert--neutral` | `sf-alert--clear` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | method `dismiss()` | `close()` | Supported as an alias | — |
 
@@ -271,8 +276,8 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `hue` | `tone` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `tone="pink"` | `tone="rose"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `hue="pink"` | `hue="rose"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
@@ -294,13 +299,13 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status` | `scheme` — only the values `info`, `success`, `warning`, `error` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-badge--error` | `sf-badge--danger` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status` | `scheme` — only the values `info`, `success`, `warning`, `error` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `sf-badge--error` | `sf-badge--danger` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `icon-only` | `compact` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `sf-badge--icon-only` | `sf-badge--compact` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal" (or no appearance: tonal is the default)` | `appearance="main" (with a colour other than error)` | Supported, logged in `SF.deprecations` | 2027-01-01 |
@@ -315,17 +320,15 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-button--link` | `sf-button--ghost` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `appearance="link"` | `appearance="ghost"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | works, recorded in `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | works, recorded in `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | works, recorded in `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | works, recorded in `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | works, recorded in `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | works, recorded in `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | works, recorded in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | works, recorded in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | works, recorded in `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `status="danger"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
@@ -354,14 +357,14 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `kind` | `variant` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `kind` | `variant` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
@@ -395,8 +398,8 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | event `sf-chat-threads-open` | `sf-thread-list-select` | Supported as an alias | — |
 | event `sf-chat-threads-restore` | `sf-thread-list-unarchive` | Supported as an alias | — |
 | event `sf-chat-threads-apply` | `sf-thread-list-action` | Supported as an alias | — |
@@ -449,8 +452,8 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `status` | `destructive` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | Adds `state="waiting"` and the `waiting-text` attribute | Existing states: `open`, `pending`, `accepted`, `declined`, `expired` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 
@@ -458,8 +461,8 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | Adds `state="waiting"` and the `waiting-text` attribute | Existing states: `open`, `pending`, `accepted`, `declined`, `expired` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | event `sf-confirm-change-answer` | `sf-change-confirm-accept` | Supported as an alias | — |
 | event `sf-confirm-change-answer` | `sf-change-confirm-decline` | Supported as an alias | — |
@@ -477,11 +480,11 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="small"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `size="1"` | `size="medium"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="large"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `placement="inline-start"` | `placement="left"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `placement="inline-end"` | `placement="right"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="small"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `size="1"` | `size="medium"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="large"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `placement="inline-start"` | `placement="left"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `placement="inline-end"` | `placement="right"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | event `sf-drawer-open` | `drawer:before-open` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-drawer-opened` | `drawer:after-open` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-drawer-close` | `drawer:before-close` | Supported, logged in `SF.deprecations` | 2026-12-01 |
@@ -493,9 +496,9 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `appearance="bordered"` | `appearance="outlined"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `appearance=band fill="--sf-surface-container-low (8)"` | `appearance=band fill="--sf-surface-container (12)"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | event `change` | `sf-dropdown:change` | Supported, logged in `SF.deprecations` | 2026-12-01 |
@@ -547,9 +550,9 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `kind` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `file-size` | `size` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `kind="auto"` | `kind="default"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `file-size` | `size` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `kind="auto"` | `kind="default"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `target=""" (default, same tab)"` | `target="_blank (default)"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | event `sf-file-preview-download` | `sf-file-preview:download` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-file-preview-detach` | `sf-file-preview:remove` | Supported, logged in `SF.deprecations` | 2026-12-01 |
@@ -559,8 +562,8 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="1/3"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="1/3"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | event `sf-file-upload-finished` | `sf-file-upload:complete` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-file-upload-attached` | `sf-file-upload:file-add` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-file-upload-completed` | `sf-file-upload:file-complete` | Supported, logged in `SF.deprecations` | 2026-12-01 |
@@ -582,7 +585,7 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `lightbox-class` | `root-class` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `lightbox-class` | `root-class` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `dots-type="primary-container"` | `dots-type="primary-dark"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `dots-type="primary"` | `dots-type="primary-light"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `dots-type="surface-container"` | `dots-type="light"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
@@ -675,9 +678,9 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | event `sf-field-reset` | `sf-field:reset` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `invalid` | `error` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `icon-start` | `left-icon` | Supported, logged in `SF.deprecations` | 2026-12-01 |
@@ -786,7 +789,7 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `kind` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | event `sf-list-item-open` | `sf-list-item-activate` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-list-timeline>`
@@ -834,13 +837,6 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `sf-modal--position-center` | `sf-modal--positon-center` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-left` | `sf-modal--positon-left` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-right` | `sf-modal--positon-right` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-top` | `sf-modal--positon-top` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-modal-closed` | `modal:after-close` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-modal-minimized` | `modal:after-hide` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-modal-opened` | `modal:after-open` | Supported, logged in `SF.deprecations` | 2026-12-01 |
@@ -906,7 +902,7 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `surface-role` | `role` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `surface-role` | `role` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-profile-picker>`
 
@@ -922,10 +918,10 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `status` | `tone` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `text-position="top"` | `text-position="bottom"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `text-position="inline-end"` | `text-position="right"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 
@@ -933,8 +929,8 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `status="(no status)"` | `status="primary"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-progress-run>`
@@ -947,10 +943,10 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `status` | `tone` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-radio>`
 
@@ -984,7 +980,7 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `kind` | `variant` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-slider>`
 
@@ -1018,11 +1014,11 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `kind` | `variant` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `size` | `width` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `size` | `height` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `size` | `stroke-width` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `size` | `dot-radius` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `size` | `width` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `size` | `height` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `size` | `stroke-width` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `size` | `dot-radius` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `kind="arc"` | `kind="breathing"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="comet"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="dots"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
@@ -1058,11 +1054,11 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `kind` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `kind="default"` | `kind="quantity"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `kind="default"` | `kind="quantity"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `height` | `spacing` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | Supported, logged in `SF.deprecations` | 2027-01-01 |
 | `sf-tag--appearance-outline` | `sf-tag--appearance-surface` | Supported, logged in `SF.deprecations` | 2027-01-01 |
@@ -1073,34 +1069,34 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-toast>`
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `status` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="default"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `status="info"` | `status="primary"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-toast--neutral` | `sf-toast--default` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `sf-toast--info` | `sf-toast--primary` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `status` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="default"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `status="info"` | `status="primary"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `sf-toast--neutral` | `sf-toast--default` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `sf-toast--info` | `sf-toast--primary` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-tooltip>`
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-tree>`
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `selection="one"` | `selection="single"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
-| `selection="many"` | `selection="multiple"` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `selection="one"` | `selection="single"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
+| `selection="many"` | `selection="multiple"` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | event `sf-tree-select` | `sf-tree-selection-change` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-tree-move` | `sf-tree-records-drop` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | event `sf-tree-attach` | `sf-tree-files-drop` | Supported, logged in `SF.deprecations` | 2026-12-01 |
@@ -1111,7 +1107,7 @@ The tables below come from the manifests for release `ui-22467e65a6a9` and its p
 
 | Name | Previous name | Status | Remove after |
 |:---|:---|:---|:---|
-| `kind` | `type` | Supported, logged in `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Supported, logged in `SF.deprecations` | 2026-12-31 |
 | event `sf-tree-item-open` | `sf-tree-item-click` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 | `label` | `text` | Supported, logged in `SF.deprecations` | 2026-12-01 |
 

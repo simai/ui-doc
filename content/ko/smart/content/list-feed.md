@@ -5,7 +5,7 @@ description: "최신 항목이 아래에 있는 스크롤 목록입니다. 대�
 
 # 피드
 
-:badge[sf-list-feed]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-feed]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 피드는 최신 항목이 아래에 있는 스크롤 목록입니다. 대화, 작업 댓글, 활동 기록, 로그, 작업 진행 상황을 표시할 때 사용합니다. 이전 기록을 위에 추가해도 읽던 위치를 유지합니다. 새 항목은 사용자가 이미 맨 아래에 있거나 직접 작성한 항목일 때만 목록을 아래로 스크롤합니다.
 
@@ -54,6 +54,16 @@ feed.setItems({items: await api.comments(taskId), options: {hasMore: true}});
 :::
 
 ## 동작
+
+### 소스의 데이터
+
+`data-sf-source` • `data-sf-fields`
+
+`data-sf-source` 속성이 있으면 피드가 서버의 소스를 직접 읽습니다. 첫 페이지를 불러오는 동안 빈 상태 대신 ‘레코드를 불러오는 중’이라는 스피너 행이 보입니다. 읽기에 실패하면 ‘다시 시도’(이벤트 `sf-list-feed-retry`)가 있는 ‘레코드를 불러오지 못했습니다’, ‘접근 권한이 없습니다’ 또는 서버의 문구를 표시합니다. 레코드 없는 응답은 일반 빈 상태입니다. 소스가 없으면 `loading` 설정과 `loadFailed()` 메서드로 같은 상태를 켭니다. 자세한 내용은 [페이지 데이터](/ko/guide/smart-components/data/#페이지-데이터-data-sf-source)를 참고하세요.
+
+```html
+<sf-list-feed label="주문 기록" data-sf-source="order-events" data-sf-endpoint="/data"></sf-list-feed>
+```
 
 ### 이전 기록
 
@@ -118,6 +128,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 |:---|:---|:---|:---|:---|
 | `changes` | 문자열 | `content` | `content`, `revision` | `id`가 같은 두 항목의 비교 방식입니다. |
 | `has-more` | 예/아니요 | 아니요 | — | 이전 기록이 있으면 ‘이전’ 버튼을 표시하고 맨 위에 도달하면 해당 기록을 요청합니다. |
+| `loading` | 예/아니요 | 아니요 | — | 첫 페이지 진행 중: 빈 상태 대신 sf-empty-state processing inline, 스피너와 ‘레코드를 불러오는 중’(`loading-text`)을 표시하며, ‘아직 레코드가 없습니다’는 표시하지 않습니다. `set-items`와 `load-failed`가 이 상태를 끝냅니다. |
 | `label` | 문자열 | — | — | 영역의 접근성 이름입니다. 비어 있으면 페이지 언어로 ‘피드’에 해당하는 이름을 사용합니다. |
 | `live` | 문자열 | `polite` | `polite`, `off` | polite는 다른 작성자가 완성한 항목을 한 번 안내합니다. off에서는 앱이 `announce()`으로 안내하거나 안내를 생략합니다. |
 | `items` | 목록: 객체 | `[]` | — | 표시 순서대로 정렬된 항목입니다. 오래된 항목이 먼저 옵니다. 각 항목은 `id`을 가진 일반 데이터입니다. |
@@ -145,6 +156,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 | `redraw(args?: object\|string)` | 객체 | 렌더링 함수에서 사용하는 자체 데이터가 바뀌었을 때 항목 하나 또는 전체를 다시 그립니다. |
 | `requestEarlier()` | 객체 | 버튼을 누르거나 맨 위에 도달했을 때처럼 이전 기록을 요청합니다. 처리 중인 요청이 있으면 아무 동작도 하지 않습니다. |
 | `earlierFailed()` | 객체 | 앱이 이전 기록을 불러오지 못했음을 알립니다. 버튼을 다시 누를 수 있습니다. |
+| `loadFailed(args: object)` | 객체 | 첫 읽기에 실패해 표시할 내용이 없습니다. 빈 상태 대신 sf-search와 같은 오류(sf-empty-state)를 표시합니다. `error`: 소스를 사용할 수 없음, ‘다시 시도’가 `retry`를 보냄. `no-access`: 접근 권한 없음. `refused`: 호스트의 문구(`text`), 누를 버튼 없음. 다음 `set-items`가 오류를 없앱니다. sf.data 소스(`data-sf-source`)는 직접 이 메서드를 호출합니다. |
 | `scrollToLatest(args?: object)` | 객체 | 마지막 항목으로 스크롤합니다. `focus`을 지정하면 포커스도 옮깁니다. |
 | `announce(args: object\|string)` | 객체 | 피드의 정중한 라이브 영역에서 한 번 안내합니다. 240자를 넘는 내용은 잘립니다. |
 | `isAtLatest()` | 예/아니요 | 피드 끝이 보이는지 여부입니다. |
@@ -156,6 +168,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 | 이벤트 | `detail` | 발생 시점 |
 |:---|:---|:---|
 | `sf-list-feed-load-more` | `{ direction?: any, before: any }` | 이전 기록을 요청했습니다. 전달되는 값은 `{direction: before, before}`입니다. 이벤트 취소는 `earlierFailed()`와 같습니다. |
+| `sf-list-feed-retry` | 빈 객체 | 오류의 ‘다시 시도’(`load-failed error`, 용어집 §5, `retry`): 컴포넌트가 로딩 표시를 보여 주고 호스트가 같은 요청을 다시 보냅니다(sf.data 소스는 직접 처리). 이벤트를 취소하면 오류가 그대로 남습니다. |
 | `sf-list-feed-begun` | `{ id: any }` | 스트리밍 중인 항목이 도착했습니다. |
 | `sf-list-feed-chunk` | `{ id: any, revision?: string }` | 스트리밍 중인 항목이 바뀌어 기존 위치에서 다시 그렸습니다. |
 | `sf-list-feed-completed` | `{ id: any }` | 전체 메시지 수신이 끝났습니다. |
@@ -166,13 +179,13 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-list-feed>`, 계약 `smart.list-feed` 버전 `1.5.5` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-list-feed>`, 계약 `smart.list-feed` 버전 `1.6.0` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 기능으로 향후 버전에서 변경될 수 있습니다. 포트를 통해 연결된 앱에서만 작동합니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 페이지 영역으로 읽히며 컴포넌트가 이름을 설정합니다. 키보드에서는 `Tab`, `Enter`, `스페이스`, `↑`, `↓`, `Home`, `End`을 사용합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-feed` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-feed` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-feed` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-feed` |
 
 ## 함께 보기
 

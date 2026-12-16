@@ -6,7 +6,7 @@ profile: reference
 
 # Botão de ação flutuante
 
-:badge[sf-fab]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-fab]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 O botão de ação flutuante (FAB) é circular e usa um ícone para destacar uma ação principal e frequente da tela, como criar um registro ou escrever uma mensagem. Para uma ação comum sem rótulo, use um [botão de ícone](/pt-br/components/actions/icon-buttons/).
 

@@ -6,7 +6,7 @@ profile: reference
 
 # 스크롤바
 
-:badge[sf-scrollbar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-scrollbar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 SIMAI Framework에서 스크롤 가능한 모든 영역은 별도의 초기화 없이 공통 스크롤바를 사용합니다. 전체 너비는 14px로, 콘텐츠 쪽 간격 4px, 손잡이 6px, 바깥쪽 간격 4px로 구성됩니다. 트랙은 투명하고 손잡이 양 끝은 둥급니다. 손잡이는 해당 영역의 테두리 색(`--sf-outline`)을 사용하며 누르고 있는 동안에는 보조 텍스트 색을 사용합니다. 스크롤바 공간이 유지되므로 스크롤바가 나타나거나 사라져도 텍스트가 밀리지 않습니다.
 

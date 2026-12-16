@@ -46,7 +46,7 @@ description: "اعرض سجلًا واحدًا مع رابط للعودة إلى
 
 | العنصر | المكوّن | الإعداد |
 |:---|:---|:---|
-| الطريق والاسم | [عنوان الصفحة](/ar/smart/composite/page-header/) | `heading` - اسم السجل؛ الطريق - [قطعة الخبز](/ar/smart/navigation/breadcrumbs/) في الفاتحة `path`، آخر نقطة دون إشارة |
+| المسار والاسم | [ترويسة الصفحة](/ar/smart/composite/page-header/) | `heading` اسم السجل؛ المسار [مسار التنقّل](/ar/smart/navigation/breadcrumbs/) في الفتحة `path`، والبند الأخير بلا رابط |
 | الانتقال إلى الموقع | [الزر](/ar/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"`, `href` |
 | بقية الإجراءات | [زر مع أيقونة](/ar/smart/actions/icon-buttons/) و[القائمة السياحية](/ar/smart/navigation/context-menu/) | `icon="more_horiz"`، `aria-label`، `aria-haspopup="menu"`؛ الفقرة الخطرة - `danger: true`، آخر |
 | القسم | [البطاقة](/ar/components/content/card/) | `section.sf-card` مع العنوان `h2` و زر "تغيير" `appearance="ghost"` `scheme="on-surface"` |

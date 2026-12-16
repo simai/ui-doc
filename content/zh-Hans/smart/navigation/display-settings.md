@@ -5,7 +5,7 @@ description: "通过按钮打开面板，调整整个网站的字号、配色方
 
 # 显示设置
 
-:badge[sf-display-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-display-settings]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 访客可在显示设置中放大文字、更换配色、加宽间距、将图片设为灰度或隐藏，并停止动画。这些选项可以补充设备自身的设置。面板保存用户的选择，SIMAI Framework 核心将其应用于每个页面，包括没有该面板的页面。适用于需要低视力阅读模式的学校、图书馆或机构网站，也适用于希望为读者提供字号和对比度设置的其他网站。其用途以及与整体无障碍设计的关系见[显示设置](/zh-hans/guide/accessibility/display-settings/)。
 
@@ -131,12 +131,12 @@ panel.addEventListener('sf-display-settings-change', (event) => {
 | | |
 | :--- | :--- |
 | 标签 | `<sf-display-settings>`，契约 `smart.display-settings`，版本 `1.3.0` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 没有坯件。详情为[到代码的盒装](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间) |
 | 无障碍 | 屏幕阅读器将其读作组，应提供标签或 `aria-label`。Tab 依次移到触发按钮和面板中的各按钮，Enter 或空格激活按钮。在 `disclosure` 模式的展开面板内按 Escape 可关闭面板并将焦点移回触发按钮。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/display-settings` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-display-settings` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/display-settings` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-display-settings` |
 
 ## 另请参阅
 

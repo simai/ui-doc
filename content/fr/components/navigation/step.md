@@ -6,7 +6,7 @@ profile: reference
 
 # Étapes
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Les étapes indiquent la progression d’une commande, d’une publication, d’une configuration ou d’un autre parcours en distinguant les étapes terminées, en cours et à venir. Utilisez-les pour au moins trois étapes dans un ordre fixe. Préférez [onglets](/fr/components/navigation/tabs/) pour des rubriques sans ordre imposé. Pour des instructions numérotées comme « 1. Ouvrez les réglages. 2. Cliquez… », utilisez [Procédure](/fr/components/content/procedure/) : les numéros ressemblent aux repères d’étape sans nécessiter le balisage `sf-steps`.
 

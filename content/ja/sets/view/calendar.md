@@ -5,7 +5,7 @@ description: "view セットの sf-view-calendar はレコードを日付ごと�
 
 # カレンダー
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 カレンダーには、レコードが日付ごとに表示されます。6週間の月間グリッド、時間帯別の週間・日間ビュー、日ごとの一覧を選べます。マウス、タッチ、キーボードでレコードを別の日付や時刻に移動したり、端から期間を調整したりできます。カレンダーは変更直後の状態を表示します。アプリケーションが変更を保存するか、拒否した理由を示します。日付が整理の基準となるレコードに使用してください。
 
@@ -64,7 +64,7 @@ query.context  // {timeZone: 'Europe/Moscow', weekStart: 1, locale: 'ru'}
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-87018fb0417e` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

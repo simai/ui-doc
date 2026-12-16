@@ -6,7 +6,7 @@ profile: reference
 
 # Schrittanzeige
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Eine Schrittanzeige kennzeichnet abgeschlossene, aktuelle und kommende Schritte eines vom Benutzer durchlaufenen Vorgangs, etwa Bestellung, Veröffentlichung oder Einrichtung. Verwenden Sie sie ab drei Schritten mit fester Reihenfolge. Für ungeordnete Bereiche eignen sich [Registerkarten](/de/components/navigation/tabs/). Für nummerierte Handlungsanweisungen wie „1. Einstellungen öffnen, 2. …“ verwenden Sie [Anleitungsschritte](/de/components/content/procedure/). Deren Nummern ähneln den Schrittmarkierungen, ohne dass dafür `sf-steps` erforderlich ist.
 

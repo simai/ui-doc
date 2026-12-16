@@ -6,7 +6,7 @@ profile: reference
 
 # Caixa de diálogo modal
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 Uma janela modal concentra a atenção em uma tarefa, como confirmar uma ação ou preencher um formulário curto. Enquanto ela está aberta, a página ao fundo fica indisponível. Para um processo longo e independente, use uma página própria. Para informar algo que não exige escolha, use uma [notificação temporária](/pt-br/components/feedback/toast/).
 

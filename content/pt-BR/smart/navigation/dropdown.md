@@ -5,7 +5,7 @@ description: "Permita escolher um ou mais valores em uma lista com busca, agrupa
 
 # Menu suspenso
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.25.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.25.3 variant=outline scheme=on-surface size=1/2}
 
 Use o menu suspenso para escolher um ou mais valores em uma lista com busca. Ele acomoda mais opções do que [botões de rádio](/pt-br/smart/forms/radio/) ou [caixas de seleção](/pt-br/smart/forms/checkbox/) e permite exibir os valores selecionados como tags.
 
@@ -64,6 +64,15 @@ Em múltiplas seleções, cada opção tem uma caixa de seleção, para que a co
 Escolha `size` de `1/2`, `1` (por padrão) ou `2` para combinar com outros campos do formulário.
 
 :::example {id="smart-components/dropdown/sizes" label="Tamanhos 1/2, 1 e 2"}
+:::
+
+### Densidade
+
+`data-sf-density` • [densidade](/pt-br/guide/size-and-type/density/)
+
+Na densidade compacta (`data-sf-density="compact"` na raiz da tela ou do painel), o campo e os itens da lista recuam um nível junto com os botões e campos. Não há um atributo de densidade separado; um `size` explícito prevalece sobre a densidade. No celular, os dois exemplos são iguais: lá a densidade não tem efeito.
+
+:::example {id="smart-components/dropdown/density" label="Normal e compacta" preview=inline}
 :::
 
 ### Grade de itens
@@ -267,12 +276,12 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 | | |
 |:---|:---|
 | Marca | `<sf-dropdown>`, contrato `smart.dropdown` versão `1.25.3` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Exposto como uma caixa combinada. Forneça um rótulo ou `aria-label`. Suporta `Tab`, `↓`, `↑`, `Home`, `End`, `PageDown`, `PageUp`, `Enter`, `Space`, e `Esc`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/dropdown` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-dropdown` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/dropdown` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-dropdown` |
 
 ## Veja também
 

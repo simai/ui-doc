@@ -6,7 +6,7 @@ profile: reference
 
 # الأكورديون
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 الأكورديون يوسع ويسقط الأقسام تحت عناوينها. استخدمه لتقصير صفحة طويلة من الأقسام المستقلة، مثل الأسئلة الشائعة أو التفاصيل أو الإعدادات، مع الحفاظ على التسلسل الهرمي للعنوان. حافظ على الرسائل المهمة والخطوة التالية الوحيدة المتاحة مرئية.
 

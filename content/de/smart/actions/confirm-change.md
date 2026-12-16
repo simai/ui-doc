@@ -5,7 +5,7 @@ description: "Zeigt eine vorgeschlagene Änderung mit bisherigen und neuen Werte
 
 # Änderung bestätigen
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 Die Karte legt eine Änderung zur Bestätigung vor. Sie zeigt den bisherigen und den vorgeschlagenen Wert, eine hervorgehobene Schaltfläche zum Bestätigen, eine dezente Schaltfläche zum Ablehnen und die Antwortfrist. Nach der Antwort bleibt das Ergebnis sichtbar. Verwenden Sie die Karte für Vorschläge eines Assistenten, Änderungen eines Kollegen oder Importe, die eine Freigabe benötigen. Die Schaltflächen lösen ein Ereignis aus. Die Anwendung führt die Änderung aus.
 
@@ -133,9 +133,9 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 | | |
 |:---|:---|
 | Tag | `<sf-confirm-change>`, Vertrag `smart.confirm-change` in Version `1.11.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: Änderungen in späteren Ausgaben sind möglich. Für den Einsatz muss eine Anwendung über einen Port angebunden sein. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Benannte Region. Die Komponente vergibt den Namen. Tastatur: Tabulator, Eingabe, Leertaste. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm-change` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm-change` |

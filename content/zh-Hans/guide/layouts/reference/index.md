@@ -16,6 +16,7 @@ description: "查阅组合 API、路由值类型、自定义类型、类型清�
 ## 本节页面
 
 - [构建与渲染 API](/zh-hans/guide/layouts/reference/api/)
+- [文本迁移、修改与历史](/zh-hans/guide/layouts/reference/conversion-and-history/)
 - [路由值类型](/zh-hans/guide/layouts/reference/value-types/)
 - [自定义类型](/zh-hans/guide/layouts/reference/custom-type/)
 - [类型清单](/zh-hans/guide/layouts/reference/type-manifest/)

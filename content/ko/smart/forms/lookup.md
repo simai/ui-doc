@@ -5,7 +5,7 @@ description: "사이트가 제공하는 검색에서 이름으로 사람이나 �
 
 # 검색으로 선택
 
-:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-lookup]{value=1.19.2 variant=outline scheme=on-surface size=1/2}
 
 이름을 입력하면 아바타, 이름, 설명이 있는 결과 행이 나타납니다. 하나 또는 여러 항목을 선택하고 각 칩을 개별적으로 제거할 수 있습니다. 검색은 사이트가 처리하므로 목록 크기에 제한이 없습니다.
 
@@ -269,12 +269,12 @@ members.addEventListener('change', (event) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-input-lookup>`, 계약 `smart.input-lookup` 버전 `1.19.2` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 콤보 상자로 읽습니다. 레이블 또는 `aria-label`가 필요합니다. 입력하면 검색하고 `↓`로 열거나 아래로, `↑`으로 위로 이동합니다. `Home`와 `End`는 처음·끝, `Enter`은 선택(단일이면 닫기)입니다. `Esc`은 닫기, 두 번째 `Esc`은 검색어 지우기, 빈 검색창에서 `Backspace`는 마지막 칩 제거입니다. `Tab`으로 제거 버튼을 방문하고 필드를 벗어납니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-lookup` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-lookup` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-lookup` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-lookup` |
 
 ## 함께 보기
 

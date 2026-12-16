@@ -6,7 +6,7 @@ profile: reference
 
 # الصور الرمزية
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.12.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.12.2 variant=outline scheme=on-surface size=1/2}
 
 تساعد الصورة الرمزية المستخدمين على التعرف على شخص أو منظمة أو كائن نظام من خلال صورته أو الأحرف الأولى أو الأيقونة. إنه يمثل هوية. لفه في رابط أو زر لجعله تفاعليًا.
 
@@ -115,7 +115,10 @@ profile: reference
 
 `sf-avatar-card--square`, `sf-avatar-card--portrait` • [المرجع](#الأصناف)
 
-استخدم `sf-avatar-card` لإظهار صورة كبيرة تحمل اسمًا (`sf-avatar-card-title`) وسطرًا من النص (`sf-avatar-card-row`) أسفله. استخدم `sf-avatar-card--square` لصورة 1: 1 و `sf-avatar-card--portrait` لـ 9: 16. تعيين المرافق سطح البطاقة والحشو.
+يعرض `sf-avatar-card` صورة كبيرة مع اسم (`sf-avatar-card-title`) وسطر
+(`sf-avatar-card-row`) أسفلها. يمنح `sf-avatar-card--square` الصورة نسبة 1:1،
+و`sf-avatar-card--portrait` نسبة 3:4. تحدّد الأدوات المساعدة سطح البطاقة
+وهوامشها الداخلية.
 
 :::example {id="components/avatars/cards" label="البطاقة"}
 :::

@@ -6,7 +6,7 @@ profile: reference
 
 # Link de referência
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.4.3 variant=outline scheme=on-surface size=1/2}
 
 Um link de referência combina um link com uma explicação curta, como um caminho, fonte ou ID de registro. O cartão inteiro é clicável. Use um [link](/pt-br/components/navigation/link/) normal para texto inline sem uma explicação.
 

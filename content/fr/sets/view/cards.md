@@ -5,7 +5,7 @@ description: "Affichez les enregistrements dans une grille sf-view-cards. Chaque
 
 # Cartes
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 La vue par cartes organise les enregistrements dans une grille dont le nombre de colonnes dépend de la largeur disponible. Chaque carte affiche une image de couverture issue d’un champ de fichier, un titre et jusqu’à quatre champs. Le bouton Afficher plus demande un lot d’enregistrements supplémentaire à l’application et l’ajoute à la fin de la grille. Utilisez les cartes pour les éléments reconnaissables à leur image, comme les produits, les photos ou les documents avec couverture.
 
@@ -71,7 +71,7 @@ Les touches fléchées naviguent sur la grille par rangée. Entrée ouvre un enr
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-b3726e054f88`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-b3726e054f88`, pour la version `ui-87018fb0417e` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

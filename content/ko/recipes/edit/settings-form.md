@@ -46,7 +46,7 @@ description: "사이트, 프로젝트, 프로필 설정을 섹션별 카드에 �
 
 | 요소 | 요소 | 설정 |
 |:---|:---|:---|
-| 제목 및 경로 | [페이지 제목](/ko/smart/composite/page-header/) | `heading`; 설정이 포함된 기록을 통한 경로 |
+| 제목 및 경로 | [페이지 헤더](/ko/smart/composite/page-header/) | `heading`, 경로는 설정이 속한 레코드를 거침 |
 | 섹션 | [카드](/ko/components/content/card/) | `section.sf-card` 안에 제목 `h2`를 둡니다. 카드 사이는 `gap-3`로 띄우고 내부에는 카드의 기본 안쪽 여백을 사용합니다. 양식 열의 너비는 `max-w-h0` 이하로 제한합니다. |
 | 텍스트 필드 | [텍스트 상자](/ko/smart/forms/inputs/), [긴 텍스트](/ko/smart/forms/textarea/) | `label` 들판 위에서; `hint` – 설명; `required` 및 `error-message` – 필수적인 것 |
 | 선택 | [라디오 버튼](/ko/smart/forms/radio/) | `fieldset` 및 `legend`; 다양한 경우 `description` |

@@ -112,16 +112,9 @@ La norme précède certaines implémentations de composants. Utilisez les valeur
 
 | Composant | Comportement actuel | Norme |
 |:---|:---|:---|
-| [Liste](/fr/smart/content/list/) `sf-list` | L'écart entre les icônes et les textes est de 28 px normalement, 23 px à densité compacte et 22 px sur les téléphones, quelle que soit la taille. Dans une liste bordée, l'icône commence 25 px à partir du bord. Les titres du groupe n'alignent ni avec des icônes ni avec du texte. | H2: 12 · 8 · 8 px. H4 avec un fond de 4 px. Alignez les titres avec les icônes. |
-| [Menu](/fr/smart/navigation/menu/) `sf-menu`, verticale | L'écart icon-textuel est de 8 px normalement et de 4 px à densité compacte. | H2: 12 · 8 · 8 px. |
-| [Déroulement](/fr/smart/navigation/dropdown/) `sf-dropdown` | La valeur commence 25 px à partir du bord du champ. Les options commencent à 16 px à chaque taille, sur un axe différent. | H4: 12 · 16 · 20 px pour le champ et les options. |
-| [Champs d'entrée](/fr/smart/forms/inputs/) `sf-input` | Les valeurs commencent 22 · 25 · 31 px à partir du bord, avec la bordure à l'extérieur de l'encadré. L'écart entre les valeurs est de 8 px. | H4: 12 · 16 · 20 px. H2: 12 px. |
-| [onglets](/fr/smart/navigation/tabs/) `sf-tabs`, aspect ligne | Les onglets sont séparés de 20 · 24 · 32 px. Leur espacement intérieur est nul, tandis que le libellé possède son propre espacement. | Les onglets sont contigus, reprennent l’espacement intérieur des boutons et placent l’indicateur sous le texte. |
-| [Contrôle par segment](/fr/smart/actions/segmented/), piste | Un segment de 32 px utilise l’espacement intérieur de l'étape 1, plaçant son texte à 28 px du bord de la voie. | Utiliser l’espacement intérieur un niveau plus compact pour un segment à l'intérieur d'une piste. |
+| [Liste déroulante](/fr/smart/navigation/dropdown/) `sf-dropdown` | la valeur dans le champ à 12 · 16 · 20 du bord selon la taille, et les options de la liste à 16 du bord pour toutes les tailles | H4 : 12 · 16 · 20 pour le champ comme pour les options |
 | [Table des matières](/fr/smart/navigation/contents/) `sf-contents`, taille `1/2` | Sur les téléphones, le texte commence à 8 px du bord. L'indentation est de 8 px sur les téléphones et à densité compacte. | H4 : 12 px dans les trois cas. |
-| [Arbre](/fr/smart/navigation/tree/) `sf-tree` | Indentation utilise `--sf-space-3` indépendamment des colonnes de rangées. Sur les téléphones la flèche enfant chevauche la flèche parent. Tailles `1/2` et `2` ne sont pas disponibles. | Indiquer par une colonne plus H2. Utiliser des tailles à partir de l'échelle partagée. |
 | Menu multiniveaux | Le texte aligne sous le texte parent uniquement au deuxième niveau. | Alignez le texte à tous les niveaux. |
-| Menu contextuel et barres de défilement déroulantes du panneau déroulant | Pouce 4 px, piste 12 px. | Utilisez `--sf-scroll-thumb-width` (6 px) pour le pouce et 14 px pour la piste. |
 
 Certains exemples de documentation utilisent aussi `gap-2` (20 px) entre boutons ou balises.
 

@@ -39,7 +39,7 @@ Auch ein Rollback erfolgt vollständig: Stellen Sie den vorherigen Framework-Rel
 
 `scripts/sf-upgrade.mjs` im Repository `ui-source` liest das Journal und sucht in Projektquellen nach veralteten Namen: in HTML, PHP und Blade, Twig, Vue, JavaScript und TypeScript, CSS und SCSS, Markdown und JSON. Werkzeug und Journal liegen im öffentlichen Repository [`simai/ui-source`](https://github.com/simai/ui-source). Die Distribution `ui` enthält sie nicht. Das Feld `build_inputs.source.commit` im Release-Eintrag nennt die Revision von `ui-source`, aus der der Release gebaut wurde (siehe [Release und Release-Eintrag](/de/guide/connection/delivery/#release-und-release-eintrag)).
 
-Verwenden Sie Werkzeug und Journal aus der `ui-source`-Revision des **Zielreleases**: `git checkout <build_inputs.source.commit>`. Ein neueres Journal kann bereits Namen empfehlen, die im Zielrelease noch nicht existieren. `--apply` würde dann unbekannte Namen in das Projekt schreiben. Für Release `ui-22467e65a6a9` verwenden Sie Revision `4b03a636dfc51e23d0976e230eca0d18730b031c`.
+Verwenden Sie Werkzeug und Journal aus der `ui-source`-Revision des **Zielreleases**: `git checkout <build_inputs.source.commit>`. Ein neueres Journal kann bereits Namen empfehlen, die im Zielrelease noch nicht existieren. `--apply` würde dann unbekannte Namen in das Projekt schreiben. Für Release `ui-87018fb0417e` verwenden Sie Revision `39688984276b8cce34ef32fbf382f658c6909503`.
 
 Das Werkzeug benötigt nur Node.js und hat keine zu installierenden Abhängigkeiten.
 
@@ -167,7 +167,7 @@ Verhaltensänderungen (`kind` gleich `behaviour`) und umbenannte JavaScript-Eige
 
 ## Neue Tag-Namen
 
-Seit Release `ui-22467e65a6a9` (`@simai-studio/ui` 5.20261203.445) haben einige Smart-Komponenten neue Namen. Zuerst steht die Familie, danach die Spezialisierung (`sf-input-date` anstelle von `sf-datepicker`). Das frühere Tag funktioniert bis zum 1. Januar 2027 als Alias des neuen Tags. `SF.tags.list()` nennt die weiterhin verfügbaren Namen (siehe [JavaScript-API](/de/guide/connection/js-api/)). Einige Beispiele in dieser Dokumentation verwenden noch die bisherigen Tags. Der Referenzabschnitt jeder Seite nennt den neuen Namen.
+Seit Release `ui-87018fb0417e` (`@simai-studio/ui` 5.20261213.2224) haben einige Smart-Komponenten neue Namen. Zuerst steht die Familie, danach die Spezialisierung (`sf-input-date` anstelle von `sf-datepicker`). Das frühere Tag funktioniert bis zum 1. Januar 2027 als Alias des neuen Tags. `SF.tags.list()` nennt die weiterhin verfügbaren Namen (siehe [JavaScript-API](/de/guide/connection/js-api/)). Einige Beispiele in dieser Dokumentation verwenden noch die bisherigen Tags. Der Referenzabschnitt jeder Seite nennt den neuen Namen.
 
 | Früheres Tag | Neues Tag |
 | :--- | :--- |

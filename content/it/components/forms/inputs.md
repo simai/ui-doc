@@ -6,7 +6,7 @@ profile: reference
 
 # Campi di testo
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{value=1.14.4 variant=outline scheme=on-surface size=1/2}
 
 Usa il campo di testo per un valore breve su una riga, come nome, indirizzo e-mail, password o termine di ricerca. Per inserire più righe usa un’[area di testo](/it/components/forms/textarea/). Per un numero regolabile a incrementi usa un [campo quantità](/it/components/forms/quantity/).
 

@@ -5,7 +5,7 @@ description: "Show a field’s previous and new values in a sentence, in a list,
 
 # Change
 
-:badge[sf-change]{variant=outline scheme=on-surface size=1/2} :badge[1.2.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-change]{value=1.2.5 variant=outline scheme=on-surface size=1/2}
 
 Show a field’s previous and new values, for example “Packed → Shipped.” The old value uses a muted color and the new value uses semibold text in the normal text color. Badges add visual clutter, and strikethrough can imply an error or deletion, so the component uses plain text. An empty value appears as “empty.” Use the component in a timeline event, a log’s Change column, a notification, or a version history.
 
@@ -115,12 +115,12 @@ The component defines no events of its own. See [Component model](/en/guide/smar
 | | |
 |:---|:---|
 | Tag | `<sf-change>`, contract `smart.change`, version `1.2.5` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product verification is pending, and future releases may change the component. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | No explicit screen reader role. Provide a label or `aria-label`. When long values are collapsed, `Tab` reaches “Show changes.” `Enter` or `Space` shows or hides the values. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/change` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-change` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/change` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-change` |
 
 ## See also
 

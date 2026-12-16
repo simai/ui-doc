@@ -5,7 +5,7 @@ description: "根据应用提供的数据，在邮件编辑器中显示标题及
 
 # 邮件属性面板
 
-:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-inspector]{value=1.1.5 variant=outline scheme=on-surface size=1/2}
 
 属性面板通过表单配置所选区块。表单包含标题、操作、面包屑、选项卡、分区和编辑器字段。应用以用户所用的语言提供字段值、错误、提示和占位文字，并负责邮件数据、存储、地址规则和验证。面板报告用户操作，并显示应用返回的表单。请将它放在邮件画布右侧。
 

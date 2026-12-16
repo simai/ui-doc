@@ -5,7 +5,7 @@ description: "أشِر إلى انتظار غير محدّد المدّة بقو
 
 # مؤشّر الانتظار الدوّار
 
-:badge[sf-spinner]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-spinner]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 استخدم مغزل أثناء العمل ولكن الوقت المتبقي غير معروف، مثل أثناء طلب الخادم أو إعداد التقرير. بالنسبة إلى جزء معروف كامل، استخدم [شريط التقدم](/ar/smart/feedback/progress-bar/). لتخطيط محتوى معروف، استخدم [الهيكل العظمي](/ar/smart/feedback/skeleton/). المغزل هو مؤشر التحميل المشترك SIMAI Framework، والذي يستخدمه أيضًا [أزرار](/ar/smart/actions/buttons/#جارٍ-التحميل) و [أزرار أيقونة](/ar/smart/actions/icon-buttons/#جارٍ-التحميل) في حالة `loading`.
 
@@ -92,6 +92,13 @@ report.setAttribute('aria-busy', 'true');
 report.append(spinner);
 ```
 
+انقر «إعداد التقرير»: تحصل المنطقة على `aria-busy="true"`، ويحصل المؤشر الدوّار
+ذو `announce` على `role="status"`، وينطق قارئ الشاشة مرة واحدة «نُعدّ التقرير».
+يعرض السجل الدور والتسمية، وبعد ثلاث ثوانٍ يحلّ التقرير محل المؤشر الدوّار.
+
+:::example {id="smart-components/spinner/announce" label="الإعلان عن الانتظار" preview=sandbox log_console=true log_open=false}
+:::
+
 ## إمكانية الوصول
 
 - تتم قراءة التسمية كنص عادي. للإعلان عنها عند ظهور الدوار، قم بتعيين `announce`. يتلقى العنصر `role="status"` و `aria-live="polite"`. أعلن عن الانتظار مرة واحدة لكل منطقة بدلاً من كل يدور في قائمة.
@@ -139,12 +146,12 @@ report.append(spinner);
 | | |
 |:---|:---|
 | الوسم | `<sf-spinner>`، عقد `smart.spinner` الإصدار `1.5.4` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمنطقة حالة. قدم علامة أو `aria-label` عند الاقتضاء. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/spinner` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-spinner` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/spinner` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-spinner` |
 
 ## انظر أيضًا
 

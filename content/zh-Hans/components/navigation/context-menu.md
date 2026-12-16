@@ -6,7 +6,7 @@ profile: reference
 
 # 上下文菜单
 
-:badge[sf-context-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.19.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-context-menu]{value=1.19.1 variant=outline scheme=on-surface size=1/2}
 
 上下文菜单为是一个弹出的面板，包含针对所选对象（如表格行、文件、卡片）的简短操作列表：面板宽度会自动调整至最长条目的长度。在表单中选择值时，请使用 [下拉列表](/zh-hans/components/navigation/dropdown/)。
 

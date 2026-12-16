@@ -6,7 +6,7 @@ profile: reference
 
 # Código de verificación
 
-:badge[sf-verification]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-verification]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 El campo de verificación recibe un código de un solo uso procedente de un mensaje o una aplicación y presenta un carácter en cada celda. Bajo las celdas hay un único campo nativo. Por eso, el pegado, el autocompletado desde un mensaje, los gestores de contraseñas y los lectores de pantalla trabajan con el código completo.
 

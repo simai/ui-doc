@@ -112,16 +112,9 @@ The standard predates some component implementations. Use the specified values i
 
 | Component | Current behavior | Standard |
 |:---|:---|:---|
-| [List](/en/smart/content/list/) `sf-list` | Icon-to-text gap is 28 px normally, 23 px at compact density, and 22 px on phones, regardless of size. In a bordered list the icon starts 25 px from the edge. Group headings align with neither icons nor text. | H2: 12 · 8 · 8 px. H4 with a 4 px background inset. Align headings with icons. |
-| [Menu](/en/smart/navigation/menu/) `sf-menu`, vertical | Icon-to-text gap is 8 px normally and 4 px at compact density. | H2: 12 · 8 · 8 px. |
-| [Dropdown](/en/smart/navigation/dropdown/) `sf-dropdown` | The value starts 25 px from the field edge. Options start at 16 px at every size, on a different axis. | H4: 12 · 16 · 20 px for both field and options. |
-| [Input fields](/en/smart/forms/inputs/) `sf-input` | Values start 22 · 25 · 31 px from the edge, with the border outside the inset. Icon-to-value gap is 8 px. | H4: 12 · 16 · 20 px. H2: 12 px. |
-| [Tabs](/en/smart/navigation/tabs/) `sf-tabs`, line appearance | Tabs have gaps of 20 · 24 · 32 px, zero tab padding, and separate label padding. | Tabs touch, use button padding, and place the indicator under the text. |
-| [Segmented control](/en/smart/actions/segmented/), track | A 32 px segment uses step 1 padding, placing its text 28 px from the track edge. | Use padding one step more compact for a segment inside a track. |
+| [Dropdown](/en/smart/navigation/dropdown/) `sf-dropdown` | value in the field at 12 · 16 · 20 from the edge by size, list items at 16 from the edge at all sizes | H4: 12 · 16 · 20 for both the field and the items |
 | [Table of contents](/en/smart/navigation/contents/) `sf-contents`, size `1/2` | On phones, text starts 8 px from the edge. Indentation is 8 px on phones and at compact density. | H4: 12 px in all three cases. |
-| [Tree](/en/smart/navigation/tree/) `sf-tree` | Indentation uses `--sf-space-3` independently of the row columns. On phones the child arrow overlaps the parent arrow. Sizes `1/2` and `2` are unavailable. | Indent by one column plus H2. Use sizes from the shared scale. |
 | Multilevel menu | Text aligns under parent text only at the second level. | Align text at every level. |
-| Context menu and dropdown panel scrollbars | 4 px thumb, 12 px track. | Use `--sf-scroll-thumb-width` (6 px) for the thumb and 14 px for the track. |
 
 Some documentation examples also use `gap-2` (20 px) between buttons or tags.
 

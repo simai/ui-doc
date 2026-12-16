@@ -6,7 +6,7 @@ profile: reference
 
 # 아이콘 버튼
 
-:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon-button]{value=1.22.1 variant=outline scheme=on-surface size=1/2}
 
 아이콘 버튼은 편집, 삭제, 설정 열기 같은 동작을 화면에 텍스트 없이 표시합니다. 공간이 부족하고 아이콘의 의미가 널리 알려진 경우에 사용하세요. 아이콘만으로 동작을 명확히 알 수 없으면 텍스트가 있는 [버튼](/ko/components/actions/buttons/)을 사용하세요.
 

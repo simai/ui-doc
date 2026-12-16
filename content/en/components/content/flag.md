@@ -6,7 +6,7 @@ profile: reference
 
 # Flag
 
-:badge[sf-flag]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-flag]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 A flag identifies a country in a phone field, country list, price, or address. Use an image for consistent rendering across platforms. The system font renders flag emoji, so their appearance varies or they may appear as two letters, as on Windows.
 

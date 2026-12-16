@@ -5,7 +5,7 @@ description: "Recoge un teléfono con selector de país, bandera, prefijo y más
 
 # Código de país
 
-:badge[sf-input-country]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-country]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 Este campo telefónico incluye un selector de país. La bandera y el prefijo internacional aparecen antes del número y la máscara se adapta al país seleccionado. Si no necesitas elegir el país, basta con un [campo de texto](/es/smart/forms/inputs/) con máscara.
 
@@ -214,12 +214,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-input-country>`, contrato `smart.input-country` versión `1.11.1` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente se muestra una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`). Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como campo de texto; se desea firmar o `aria-label`; del teclado: `Tab`, `Enter`, `Barra espaciadora`, `Esc`, `↓`, `↑`, `Home`, `End`; búsqueda en primera letra. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-country` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-country` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-country` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-country` |
 
 ## Véase también
 

@@ -6,7 +6,7 @@ profile: reference
 
 # مفاتيح لوحة المفاتيح
 
-:badge[sf-kbd]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-kbd]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 إظهار أي مفتاح أو مجموعة للضغط باستخدام التسميات التي تبدو مثل keycaps، على سبيل المثال "اضغط `Ctrl`  —  `S`." استخدمها في التعليمات وتلميحات الأدوات ومراجع اختصار لوحة المفاتيح.
 

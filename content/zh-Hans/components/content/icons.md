@@ -6,7 +6,7 @@ profile: reference
 
 # 图标
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 图标——一个小型符号，能帮助用户更快地识别操作或功能模块：删除操作旁用垃圾桶图标，设置操作旁用齿轮图标。可将其置于标签旁，或嵌入用户熟悉的带有符号的按钮中；在彩色背景上，通过[强调图标](/zh-hans/components/content/featured-icon/)突出显示。
 

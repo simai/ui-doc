@@ -5,7 +5,7 @@ description: "사용자가 편집기에서 작업하는 메일을 표시합니�
 
 # 메일 목록
 
-:badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-letters]{value=1.1.3 variant=outline scheme=on-surface size=1/2}
 
 이메일 목록은 사용자의 이메일을 표시합니다. 제목으로 검색하거나 정렬 순서를 바꾸거나 행에서 이메일을 열 수 있습니다. ⋯ 메뉴에는 복사, 이름 변경, 삭제 작업이 있습니다. 목록은 선택 내용을 알리고 애플리케이션이 이메일을 제공하고 저장하고 갱신합니다. 이메일 편집기의 첫 페이지에 사용하세요.
 

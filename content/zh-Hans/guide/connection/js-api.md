@@ -13,7 +13,7 @@ Framework 的函数和对象位于 `window.SF`。本页按提供这些名称的�
 
 ## 按层级查看名称
 
-以下内容来自发行版 `ui-22467e65a6a9` 的接口约定（`core/contracts/public-js-api.json`），并随发行版更新。
+以下内容来自发行版 `ui-87018fb0417e` 的接口约定（`core/contracts/public-js-api.json`），并随发行版更新。
 
 ### 核心
 
@@ -38,6 +38,7 @@ Framework 的函数和对象位于 `window.SF`。本页按提供这些名称的�
 | `SF.icons` | 可供用户选择的图标列表。 | [图标选择](/zh-hans/guide/functions/person/icons/) |
 | `SF.language` | 提供页面语言以及为组件添加的词条。 | [页面语言](/zh-hans/guide/functions/text/language/) |
 | `SF.loadRuntime` | 加载 Smart 组件共用的运行时，由 Loader 调用。 | [加载与运行时](/zh-hans/guide/smart-components/runtime/) |
+| `SF.locales` | SIMAI 语言列表，并从中选择系统语言。 | [页面语言](/zh-hans/guide/functions/text/language/) |
 | `SF.longPress` | 列表、卡片和看板共用的触摸长按行为。 | [长按](/zh-hans/guide/functions/screen/long-press/) |
 | `SF.Mask` | 为字段设置输入掩码，并按掩码格式化值。 | [字段掩码](/zh-hans/guide/functions/text/mask/) |
 | `SF.menu` | 在按钮旁或指定坐标打开操作菜单并返回选中的项目。 | [上下文菜单](/zh-hans/smart/navigation/context-menu/#一页的单个菜单) |
@@ -56,6 +57,7 @@ Framework 的函数和对象位于 `window.SF`。本页按提供这些名称的�
 | `SF.runtimeModule` | 为已构建的 Smart 组件提供共用运行时模块。 | [加载与运行时](/zh-hans/guide/smart-components/runtime/) |
 | `SF.safeHref` | 判断链接地址是否可以保留。 | [外部 HTML](/zh-hans/guide/functions/text/sanitize-html/) |
 | `SF.sanitizeHtml` | 将外部来源的 HTML 插入页面前进行清理。 | [外部 HTML](/zh-hans/guide/functions/text/sanitize-html/) |
+| `SF.shortcuts` | 页面快捷键：注册、冲突检测和按键录制。 | [提示：快捷键](/zh-hans/smart/feedback/tooltip/) |
 | `SF.tags` | 已重命名的 Smart 组件的旧标签。 | [名称与通用词汇](/zh-hans/guide/smart-components/names/) |
 | `SF.workspace` | 管理工作区的列表、主体和面板。 | [工作区](/zh-hans/guide/layouts/building/workspace/) |
 

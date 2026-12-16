@@ -6,7 +6,7 @@ profile: reference
 
 # 文件上传
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 文件上传通过系统窗口或拖放操作接收一个或多个文件，并显示所选文件的列表以及传输进度。组件本身不会发送这些文件：这是由应用程序通过自身请求完成的。
 

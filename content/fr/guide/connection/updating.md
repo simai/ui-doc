@@ -39,7 +39,7 @@ Pour revenir en arrière, restaurez ensemble l’ancienne version du framework e
 
 Le script `scripts/sf-upgrade.mjs` lit le journal et recherche les noms dépréciés dans les sources du projet. Il traite HTML, PHP, Blade, Twig, Vue, JavaScript, TypeScript, CSS, SCSS, Markdown et JSON. Le [dépôt public `simai/ui-source`](https://github.com/simai/ui-source) contient le script et le journal. La fiche de version indique dans `build_inputs.source.commit` le commit de `ui-source` utilisé pour construire la distribution `ui` (voir [Version et fiche de version](/fr/guide/connection/delivery/#version-et-fiche-de-version)).
 
-Utilisez l’outil et le journal de la **version cible**. Dans `ui-source`, exécutez `git checkout <build_inputs.source.commit>`. Un journal plus récent pourrait utiliser des noms canoniques introduits après la version cible. Avec un tel journal, `--apply` pourrait écrire des noms inconnus de votre version. Pour `ui-22467e65a6a9`, utilisez le commit `4b03a636dfc51e23d0976e230eca0d18730b031c`.
+Utilisez l’outil et le journal de la **version cible**. Dans `ui-source`, exécutez `git checkout <build_inputs.source.commit>`. Un journal plus récent pourrait utiliser des noms canoniques introduits après la version cible. Avec un tel journal, `--apply` pourrait écrire des noms inconnus de votre version. Pour `ui-87018fb0417e`, utilisez le commit `39688984276b8cce34ef32fbf382f658c6909503`.
 
 L’outil nécessite uniquement Node.js et aucune dépendance à installer.
 
@@ -167,7 +167,7 @@ Pour les changements de comportement (`kind` vaut `behaviour`) et les renommages
 
 ## Nouveaux noms de balises
 
-Depuis la version `ui-22467e65a6a9` (`@simai-studio/ui` 5.20261203.445), certaines balises intelligentes portent d’abord le nom de leur famille : `sf-datepicker` devient par exemple `sf-input-date`. L’ancienne balise fonctionne jusqu’au 1ᵉʳ janvier 2027, car le chargeur l’enregistre comme alias. Appelez `SF.tags.list()` pour consulter les noms disponibles (voir l’[API JavaScript](/fr/guide/connection/js-api/)). Les exemples de cette documentation utilisent encore les anciennes balises. La nouvelle figure dans la référence de chaque page.
+Depuis la version `ui-87018fb0417e` (`@simai-studio/ui` 5.20261213.2224), certaines balises intelligentes portent d’abord le nom de leur famille : `sf-datepicker` devient par exemple `sf-input-date`. L’ancienne balise fonctionne jusqu’au 1ᵉʳ janvier 2027, car le chargeur l’enregistre comme alias. Appelez `SF.tags.list()` pour consulter les noms disponibles (voir l’[API JavaScript](/fr/guide/connection/js-api/)). Les exemples de cette documentation utilisent encore les anciennes balises. La nouvelle figure dans la référence de chaque page.
 
 | Ancienne balise | Nouvelle balise |
 |:---|:---|

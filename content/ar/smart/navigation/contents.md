@@ -5,7 +5,7 @@ description: "اربط بأقسام الصفحة وحدّد القسم الحا�
 
 # جدول المحتويات
 
-:badge[sf-contents]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-contents]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 يرتبط جدول المحتويات بأقسام في صفحة واحدة ويضع علامة على القسم الحالي كملفات القارئ. تناسب تخطيطاته الأربعة الوثائق وصفحات المساعدة والمقالات الطويلة ونماذج الإعدادات. استخدم [روابط الصفحات المتتالية](/ar/smart/navigation/pager/) للصفحات المجاورة و [القائمة](/ar/smart/navigation/menu/) لأقسام الموقع.
 
@@ -251,12 +251,12 @@ contents.addEventListener('sf-contents-change', ({detail}) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-contents>`، عقد `smart.contents` الإصدار `1.9.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الخادم بمساحة مع هيكل عظمي كتلة (`data-sf-skeleton="block"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | معلم التنقّل المسمى. ينتقل `Tab` بين الروابط. `Enter` يمرر إلى قسم ويركز عليه. أدخل أو الفضاء يفتح زر الورقة. الهروب يغلقه ويعيد التركيز على الزر. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/contents` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-contents` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/contents` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-contents` |
 
 ## انظر أيضًا
 

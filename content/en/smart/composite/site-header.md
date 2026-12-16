@@ -5,7 +5,7 @@ description: "Arrange branding, navigation, links, and tools in a single row. On
 
 # Site header
 
-:badge[sf-header-site]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-site]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 The site header spans its container and displays branding, navigation, links, and tools in a single row. On narrow screens, the menu button opens a drawer containing the navigation and links. SIMAI uses this header across its effects catalog, documentation sites, and portal.
 
@@ -28,7 +28,7 @@ Place the brand in `brand`, navigation in the default slot, links in `actions`, 
     <a href="/docara/">Docara</a>
   </nav>
   <a slot="actions" href="https://github.com/simai">GitHub</a>
-  <sf-segmented slot="tools" appearance="track" theme-switch size="1/2" aria-label="Theme"></sf-segmented>
+  <sf-segmented slot="tools" appearance="track" theme-switch aria-label="Theme"></sf-segmented>
 </sf-header-site>
 ```
 
@@ -174,16 +174,16 @@ Events fire on the element and bubble. Names use verbs from the [shared vocabula
 | | |
 |:---|:---|
 | Tag | `<sf-header-site>`, contract `smart.header-site` version `1.17.1` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Trial component. Documented and tested in its own scenario. It has yet to be tested in products and may change in future releases. |
 | Before the code loads | A block skeleton reserves space while the code loads (the server writes `data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a site header. The component supplies its own name. Tab moves through the logo, navigation, links, and tools. Enter or Space on the menu button opens the drawer. Escape closes it and returns focus to the button. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-site` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-site` |
 
 ## See also
 
 - [Menu](/en/smart/navigation/menu/) — site sections in a row or column.
 - [Drawer](/en/smart/overlays/drawer/) — uses the same overlay stack.
-- [Page header](/en/smart/composite/page-header/) — the row above application page content.
+- [Page header](/en/smart/composite/page-header/) — the row above page content.
 - Recipe: [Site header](/en/recipes/navigate/site-header/).

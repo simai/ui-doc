@@ -5,7 +5,7 @@ description: "افتح شرحًا موجزًا من علامة استفهام ب
 
 # علامة المساعدة
 
-:badge[sf-help-mark]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-help-mark]{value=1.7.1 variant=outline scheme=on-surface size=1/2}
 
 علامة مساعدة بجانب ملصق تفتح شرحًا قصيرًا لحقل أو إعداد. بالنسبة إلى ملصق يظهر عند التمرير فوق زر أيقونة، استخدم [فئات تلميح الأدوات](/ar/components/overlays-media/tooltip/).
 
@@ -137,12 +137,12 @@ description: "افتح شرحًا موجزًا من علامة استفهام ب
 | | |
 |:---|:---|
 | الوسم | `<sf-help-mark>`، عقد `smart.help-mark` الإصدار `1.7.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كزر. توفير تسمية أو `aria-label`. لوحة المفاتيح: `Enter`، `Space`، `Esc`، و`Tab`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/help-mark` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-help-mark` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/help-mark` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-help-mark` |
 
 ## انظر أيضًا
 

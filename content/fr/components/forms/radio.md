@@ -6,7 +6,7 @@ profile: reference
 
 # Boutons radio
 
-:badge[sf-radio-button]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio-button]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 Utilisez les boutons radio pour sélectionner une option d'un groupe lorsque tous les choix doivent être visibles. Utilisez [cases à cocher](/fr/components/forms/checkbox/) pour les options indépendantes et une liste déroulante pour une longue liste.
 

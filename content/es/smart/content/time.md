@@ -5,7 +5,7 @@ description: "Muestra el tiempo transcurrido durante la primera hora («hace 28 
 
 # Fecha y hora
 
-:badge[sf-time]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-time]{value=1.8.4 variant=outline scheme=on-surface size=1/2}
 
 El formato se adapta al tiempo transcurrido: «hace 28 minutos» durante la primera hora, la hora si es hoy, «ayer, 19:40» si fue ayer, el día y el mes si es de este año y la fecha con el año si es anterior. Para consultar la fecha y la hora exactas, coloca el puntero sobre el texto o enfócalo con `Tab`. Puedes usarlo para fechar mensajes, mostrar «Modificado…» en la cabecera de un registro, indicar cuándo se anotó un evento en un historial o fechar versiones de archivos y notificaciones. SIMAI Framework utiliza los mismos formatos en toda la página y los adapta a su idioma.
 
@@ -134,12 +134,12 @@ No tiene sus propios eventos. Los eventos generales del elemento básico están 
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-time>`, contrato `smart.time` versión `1.8.4` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Rol `time`. Se recomienda una etiqueta o `aria-label`. `Tab` enfoca la hora cuando tiene ayuda y aparece fuera de un enlace o botón. Al recibir el foco, muestra el instante completo. `Escape` cierra la ayuda. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/time` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-time` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/time` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-time` |
 
 ## Véase también
 

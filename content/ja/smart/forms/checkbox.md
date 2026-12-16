@@ -5,7 +5,7 @@ description: "選択肢を個別にオンまたはオフにし、チェックし
 
 # チェックボックス
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 各選択肢をほかの選択肢から独立してオン、オフにできます。複数の候補から一つだけを選ぶには[ラジオボタン](/ja/smart/forms/radio/)、変更をその場で適用する設定には[スイッチ](/ja/smart/forms/switch/)を使います。
 
@@ -99,7 +99,10 @@ description: "選択肢を個別にオンまたはオフにし、チェックし
 
 ### 選択肢のグループ
 
-関連する項目は `<fieldset>` にまとめ、共通の質問を `<legend>` に記述します。各項目には個別のラベルを付けます。グループ内で同じ `name`（例では `notifications[]`）を使うと、送信時にチェックされた値を一覧として取得できます。
+関連するチェックボックスは `<fieldset>` にまとめます。共通の質問は `<legend>` に書き、各チェックボックスはそれぞれの名前を保ちます。グループのチェックボックスに同じ `name`（例では `notifications[]`）を付けると、フォーム送信時に選択した値が一つのリストにまとめられます。選択肢にチェックを入れて「保存」を押すと、フォームと一緒に送られるリストがログに表示されます。
+
+:::example {id="smart-components/checkbox/group" label="フォーム内のグループ" preview=sandbox log_console=true log_open=false}
+:::
 
 ### フォームの値
 
@@ -194,12 +197,12 @@ terms.setChecked(false);
 | | |
 |:---|:---|
 | タグ | `<sf-checkbox>`、契約 `smart.checkbox`、バージョン `1.6.2` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | チェックボックスとして読み上げられます。ラベルまたは `aria-label` が必要です。`Tab` で移動し、スペースキーで選択を切り替えます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/checkbox` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-checkbox` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/checkbox` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-checkbox` |
 
 ## 関連項目
 

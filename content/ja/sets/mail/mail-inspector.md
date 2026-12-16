@@ -5,7 +5,7 @@ description: "アプリのデータから、操作付きの見出し、パンく
 
 # メールのプロパティパネル
 
-:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-inspector]{value=1.1.5 variant=outline scheme=on-surface size=1/2}
 
 プロパティパネルでは、選択したブロックを、見出し、操作、パンくずリスト、タブ、セクション、エディターのフィールドを備えたフォームで設定できます。値、エラー、ヒント、プレースホルダーは、利用者の言語でアプリケーションが渡します。メールデータ、ストレージ、アドレスのルール、検証もアプリケーションが管理します。パネルは操作を通知し、更新されたフォームを表示します。メールのキャンバスの右側に配置してください。
 

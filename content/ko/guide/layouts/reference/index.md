@@ -16,6 +16,7 @@ description: "레이아웃 구성 API, 라우트 값의 타입, 사용자 정의
 ## 이 장의 페이지
 
 - [빌드 및 렌더링 API](/ko/guide/layouts/reference/api/)
+- [텍스트 변환, 편집과 기록](/ko/guide/layouts/reference/conversion-and-history/)
 - [라우트 값의 타입](/ko/guide/layouts/reference/value-types/)
 - [사용자 정의 유형](/ko/guide/layouts/reference/custom-type/)
 - [유형 매니페스트](/ko/guide/layouts/reference/type-manifest/)

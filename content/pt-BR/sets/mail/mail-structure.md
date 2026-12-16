@@ -5,7 +5,7 @@ description: "Mostre as configurações da mensagem e os blocos na ordem do e-ma
 
 # Estrutura da mensagem
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{value=1.1.2 variant=outline scheme=on-surface size=1/2}
 
 O painel de estrutura mostra as configurações do e-mail, uma linha por bloco na ordem do e-mail e um controle para adicionar blocos. O painel informa o que o usuário solicitou. O aplicativo atualiza o e-mail e devolve as linhas atualizadas. Coloque o painel na coluna esquerda do editor, junto à biblioteca.
 

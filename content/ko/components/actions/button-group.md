@@ -6,7 +6,7 @@ profile: reference
 
 # 버튼 그룹
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 그룹은 관련된 버튼을 하나의 간결한 요소로 묶습니다. 버튼이 맞닿는 부분은 테두리 하나로 표시하고 바깥쪽 모서리는 버튼의 곡률을 유지합니다. 같은 대상에 적용하는 관련 동작에 사용하세요. 여러 값 중 하나를 선택할 때는 [세그먼트 선택기 Smart 컴포넌트](/ko/smart/actions/segmented/)를 사용하세요. 버튼형 또는 선택 표시가 있는 트랙형을 지원합니다.
 

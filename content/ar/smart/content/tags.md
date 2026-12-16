@@ -5,7 +5,7 @@ description: "اعرض وسمًا قصيرًا للفئة أو المرشّح أ
 
 # الوسوم
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{value=1.13.3 variant=outline scheme=on-surface size=1/2}
 
 تعرض العلامة صنف قصيرة أو قيمة محددة أو مرشح أو حالة. يمكن أن تكون ثابتة أو تبديل عند التنشيط أو تتضمن زر إزالة منفصل. بالنسبة إلى علامة غير تفاعلية بجوار كائن، استخدم [شارة](/ar/smart/feedback/badges/).
 
@@ -213,13 +213,13 @@ tags.addEventListener('sf-tag-close', (event) => {
 
 | | |
 |:---|:---|
-| الوسم | `<sf-tag>`، عقد `smart.tag`، الإصدار `1.13.2` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-tag>`، عقد `smart.tag`، الإصدار `1.13.3` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | توفير تسمية أو `aria-label`. لوحة المفاتيح: `Tab`، `Enter`، `Space`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag` |
 
 ## انظر أيضًا
 

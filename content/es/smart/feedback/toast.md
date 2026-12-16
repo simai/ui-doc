@@ -5,7 +5,7 @@ description: "Comunica brevemente el resultado de una acción sobre la interfaz 
 
 # Notificaciones emergentes
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.4.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.4.11 variant=outline scheme=on-surface size=1/2}
 
 La notificación emergente confirma brevemente una acción del usuario, por ejemplo, «Cambios guardados» o «Archivo eliminado · Deshacer». Aparece en una esquina de la pantalla y puede desaparecer automáticamente.
 
@@ -155,13 +155,13 @@ Los eventos se emiten desde el elemento y se propagan. Sus nombres usan los verb
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-toast>`, contrato `smart.toast`, versión `1.4.10` |
-| Distribución | Versión de SIMAI Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-toast>`, contrato `smart.toast`, versión `1.4.11` |
+| Distribución | Versión de SIMAI Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No reserva espacio. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como región de estado con un nombre proporcionado por el componente. Teclado: `Tab`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/toast` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-toast` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/toast` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-toast` |
 
 ## Véase también
 

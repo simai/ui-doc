@@ -6,7 +6,7 @@ profile: reference
 
 # 参照リンク
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.4.3 variant=outline scheme=on-surface size=1/2}
 
 参照リンクは、経路、ソース、記録IDとともに遷移を示します。全体のカードはクリック領域です。説明のないテキスト内の通常のリンクについては、[リンク](/ja/components/navigation/link/) とします。
 

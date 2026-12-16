@@ -6,7 +6,7 @@ profile: reference
 
 # ドキュメント
 
-:badge[sf-doc]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-doc]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 技術ドキュメントのサンプル領域、その下に置くソースコード、導入段落、透明部分を見せる背景の外観を整えます。ドキュメントやコンポーネントの見本ページで使用します。業務アプリで文書カードを表示する場合は、標準のサーフェスと操作用コンポーネントを使います。
 

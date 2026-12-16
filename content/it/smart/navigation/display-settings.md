@@ -5,7 +5,7 @@ description: "Regola le dimensioni del testo, i colori, la spaziatura, le immagi
 
 # Impostazioni di visualizzazione
 
-:badge[sf-display-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-display-settings]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Le impostazioni di visualizzazione consentono di ingrandire il testo, cambiare schema di colori, aumentare la spaziatura, mostrare le immagini in scala di grigi, nasconderle o ridurre il movimento. Sono utili quando le preferenze del dispositivo non bastano. Il pannello salva la scelta e il nucleo di SIMAI Framework la applica su tutte le pagine, anche dove il pannello è assente. Il componente è adatto, per esempio, ai siti di scuole, biblioteche e altri servizi frequentati da un pubblico eterogeneo. Per distinguere queste preferenze dai requisiti di accessibilità del sito, vedi [Impostazioni di visualizzazione](/it/guide/accessibility/display-settings/).
 
@@ -131,12 +131,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-display-settings>`, contratto `smart.display-settings` versione `1.3.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il componente espone un gruppo, che richiede un’etichetta o `aria-label`. Tab raggiunge il pulsante di apertura e ogni pulsante del pannello. Invio o Spazio attivano il controllo. Nella variante `disclosure`, Esc chiude il pannello aperto e riporta il focus sul pulsante di apertura. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/display-settings` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-display-settings` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/display-settings` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-display-settings` |
 
 ## Vedi anche
 

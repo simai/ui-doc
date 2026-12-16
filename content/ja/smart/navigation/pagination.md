@@ -5,7 +5,7 @@ description: "長い一覧をページに分けます。矢印と番号入力、
 
 # ページネーション
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 カタログ、検索結果、管理画面の表など、一つの長い一覧で現在のページを示し、別のページに移動できるようにします。アプリケーションが件数とページ番号を渡し、移動イベントに応じて必要なレコードを読み込みます。
 
@@ -80,9 +80,18 @@ description: "長い一覧をページに分けます。矢印と番号入力、
 
 `size` • 既定値 `1` • [属性の一覧](#属性)
 
-`size` は入力欄・ボタン・ページ番号に共通のサイズ段階です。標準は `1`、管理画面などのコンパクトな表示は `1/2` です。
+`size` は入力欄・ボタン・ページ番号に共通のサイズ段階で、`1`（既定）または `1/2` です。管理画面の密度は `size` ではなく領域で指定します（下の「密度」を参照）。
 
 :::example {id="smart-components/pagination/sizes" label="二つのサイズ"}
+:::
+
+### 密度
+
+`data-sf-density` • [表示密度](/ja/guide/size-and-type/density/)
+
+コンパクト密度（画面またはパネルのルートに `data-sf-density="compact"`）では、入力欄、ボタン、ページ番号がボタンや入力欄とともに一段階小さくなります。専用の密度属性はなく、明示した `size` が密度より優先されます。スマートフォンでは密度が効かないため、二つの例は同じ表示になります。
+
+:::example {id="smart-components/pagination/density" label="標準密度とコンパクト" preview=inline}
 :::
 
 ## 状態
@@ -113,6 +122,17 @@ description: "長い一覧をページに分けます。矢印と番号入力、
 :::
 
 ## 動作
+
+### データソースからのデータ
+
+`data-sf-source` • `data-sf-for`
+
+ページネーションは自分でデータソースを読み込む（`data-sf-source`）か、隣のリストに従います。`data-sf-for="<id>"` はその id を持つ要素のデータソースを使い、そのページを表示します。ページ移動、「さらに表示」、サイズの変更は同じデータソースを読み取ります。`page-size` と現在のページがリストの最初の読み込みを決め、新しいリクエストを送るとページネーションは最初のページに戻ります。ページがまだない間、ページネーションはページを描画せず、`aria-busy` を付けます。エラーと「再試行」は、従っているリストが表示します。詳しくは[ページのデータ](/ja/guide/smart-components/data/#ページのデータ-data-sf-source)を参照してください。
+
+```html
+<sf-list id="orders" label="注文" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
 
 ### ページ移動とイベント
 
@@ -185,6 +205,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 | `can-count` | 真偽値 | 偽 | — | アプリケーションが要求に応じて件数を集計できるか。false では集計の操作も要求もありません。 |
 | `counting` | 真偽値 | 偽 | — | 集計中は件数の代わりに待機表示を出します。 |
 | `has-next` | 真偽値 | 偽 | — | 次のページの有無。全件数が不明なとき、次のページに進む操作と追加読み込みに使います。 |
+| `loading` | 真偽値 | 偽 | — | 最初のページを取得中。ページネーションはページを知らないためページを描画せず（既定の総数から「1 2」と推測すると存在しないページを表示してしまう）、`aria-busy` を付けます。自分のデータソースを持つ場合は読み込み表示を出し、別の要素に従う場合はその要素が表示します。どの値でもエラー（`load-failed`）は解除されます。sf.data のデータソース（`data-sf-source` または `data-sf-for`）は自動で設定し、最初のページで解除します。 |
 | `show-count-label` | 文字列 | — | — | 全件数の集計を要求する操作の表示名。 |
 | `counting-label` | 文字列 | — | — | 件数を集計している間の読み上げ名。 |
 | `first-label` | 文字列 | — | — | 最初のページに戻る操作の読み上げ名とヒント。 |
@@ -215,6 +236,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 |:---|:---|:---|
 | `goToPage(args: object\|number)` | オブジェクト | 番号を整数として解釈し、1 以上、件数が既知なら最終ページ以下に制限します。実際にページが変わると sf-pagination-change を送ります。0 ページなら何もしません。 |
 | `showMore()` | オブジェクト | 現在のページ情報と渡された項目で sf-pagination-load-more を送ります。通信や状態の変更は行いません。 |
+| `loadFailed(args: object)` | オブジェクト | 最初の読み込みに失敗し、表示するものがない場合。ページネーションはページを描画せず、読み込み表示を解除します。自分のデータソースを持つ場合はエラーを表示し、データソースが利用できなければ「再試行」も表示します。従っている要素は自分のエラーと「再試行」を表示します。ホストがページを書き込む（`total`、`has-next`、`count-known`、`current`、`page-size` が変わる）か、設定 `loading` で消えます。sf.data のデータソース（`data-sf-source` または `data-sf-for`）は自動で呼び出します。 |
 | `getTopSection()` | オブジェクトまたは null | 上部の .sf-pagination-top 要素。未描画なら null。 |
 | `getMainSection()` | オブジェクトまたは null | 中央の .sf-pagination-main 要素。未描画なら null。 |
 | `getBottomSection()` | オブジェクトまたは null | 下部の .sf-pagination-bottom 要素。未描画なら null。 |
@@ -231,6 +253,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 
 | イベント | `detail` | 発生時点 |
 |:---|:---|:---|
+| `sf-pagination-retry` | 空のオブジェクト | ページネーション自身のデータソースのエラー表示にある「再試行」（`load-failed error`、辞書 §5、`retry`）。ページネーションは読み込み表示を出し、ホストが同じリクエストを繰り返します（sf.data のデータソースは自動で行います）。イベントをキャンセルするとエラーのままになります。別の要素に従うページネーション（`data-sf-for`）は、エラーと「再試行」をその要素に任せ、何も送りません。 |
 | `sf-pagination-change` | `{ previous: number, current: number, total: number, pageCount: number\|null, pageSize: number }` | 別のページへ移動したとき。 |
 | `sf-pagination-count` | `{ reason: "total" \| "last-page" \| "action-for-all", current: number, pageSize: number }` | 全件数の集計が必要なとき。 |
 | `sf-pagination-load-more` | `{ direction: any, current: number, total: number, pageSize: number, pageCount: number\|null, hasNext: boolean }` | 次のまとまりを要求したとき。 |
@@ -239,13 +262,13 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-pagination>`、契約 `smart.pagination`、バージョン `1.10.3` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-pagination>`、契約 `smart.pagination`、バージョン `1.11.0` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。製品で使用されていますが、今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると、読み込み中の領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前の付いたナビゲーションです。ラベルまたは aria-label を指定します。Tab で移動できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pagination` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pagination` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pagination` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pagination` |
 
 ## 関連項目
 

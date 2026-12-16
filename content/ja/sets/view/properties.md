@@ -5,7 +5,7 @@ description: "一つのオブジェクトのフィールドをセクションと
 
 # レコードの詳細
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{value=1.33.2 variant=outline scheme=on-surface size=1/2}
 
 オブジェクトの情報を表示する機能—、注文、商品、プロファイル、ウェブサイト設定といった、単体のオブジェクトの情報を表示します。項目は領域にグループ化され、領域はセクションに分けられます。ユーザーはカードを閲覧し、全体を修正し、アプリケーションはそれを単一の記録として保存します。この機能を単一の記録として利用してください。多数の記録は、[データの紹介](/ja/sets/view/table/) を示します。
 
@@ -296,7 +296,7 @@ view: {
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-87018fb0417e` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

@@ -5,7 +5,7 @@ description: "Crea la navegación del sitio a partir de datos o enlaces. Admite 
 
 # Menú
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 Usa un menú para recorrer un sitio, una sección o el área de una cuenta. Muestra la jerarquía de secciones, señala la página actual y permite abrir y cerrar ramas. Puedes proporcionarle datos o enlaces anidados. Colócalo en una cabecera, una barra lateral o un índice. Para ejecutar acciones sobre un objeto, usa [Menú contextual](/es/smart/navigation/context-menu/). Para aplicaciones administrativas, consulta [Menú de administración](/es/sets/admin/admin-menu/).
 
@@ -155,6 +155,16 @@ Utilice `disabled: true` para desactivar una entrada.
 
 ## Comportamiento
 
+### Datos desde un origen
+
+`data-sf-source` • `data-sf-fields`
+
+Con el atributo `data-sf-source`, el menú lee por sí mismo sus elementos de un origen en el servidor. Mientras están en camino, en lugar del menú hay una fila con spinner «Cargando menú» y `aria-busy`; en un menú contraído en un botón, esa fila está en el panel del botón. Si la lectura falla, se muestra «No se pudo cargar el menú» con «Reintentar», «Acceso denegado» o el mensaje del servidor. Sin origen, lo mismo se activa con el ajuste `loading` y el método `loadFailed()`. Más información en [Datos de la página](/es/guide/smart-components/data/#datos-de-la-página-data-sf-source).
+
+```html
+<sf-menu label="Secciones" data-sf-source="navigation" data-sf-endpoint="/data"></sf-menu>
+```
+
 ### Navegación y eventos
 
 Antes de seguir un enlace, el menú emite `sf-menu-navigate` con `id`, `href` y `item`. Anula la acción para manejar la navegación dentro de la página. Los clics modificados y los clics del botón medio evitan el evento. `sf-menu-toggle` informa sobre la expansión o colapso de un nodo.
@@ -186,6 +196,7 @@ Usa `open(id)`, `close(id)`, `toggle(id)`, `isOpen(id)` y `closeAll()` para gest
 
 | Atributo | Tipo | Valor predeterminado | Valores | Descripción |
 |:---|:---|:---|:---|:---|
+| `loading` | sí/no | no | — | Primera lectura en camino: en lugar de un menú vacío, una fila, spinner y «Cargando menú» (sf-empty-state processing inline, `loading-text`), con `aria-busy`. La terminan `items` y `load-failed`; el origen sf.data (`data-sf-source`) la activa por sí mismo. Cuando el menú está contraído en un botón, la fila está en el panel que abre el botón. |
 | `orientation` | string | `vertical` | `vertical`, `horizontal` | vertical: una columna cuyas ramas se abren en el lugar; horizontal: el primer nivel en una fila, cada rama un panel debajo de él (los más profundos a un lado), colocados por la geometría del Framework. |
 | `appearance` | cadena | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | `default` dibuja el menú del sitio como navegación, con filas sin borde y un fondo para la página actual en una columna o una línea de 2 px en la cabecera. `documentation-tree` muestra un árbol sin bordes y con sangría por nivel. `rail` es el nombre anterior de `first-level="rail"` y se admite hasta el 1 de enero de 2027. Muestra los iconos del primer nivel con sus nombres en ayudas emergentes y abre las ramas en paneles flotantes. `SF.deprecations` lo registra como `value-menu-appearance-rail-to-first-level`. `navigation` muestra las secciones de la cabecera en fila o columna según `orientation`, sin borde ni relleno en reposo, con fondo al pasar el puntero y una marca en la página actual. `framed` conserva el aspecto anterior, con un borde de 1 px por fila y sin marca de página actual. Se admite hasta el 1 de enero de 2027 y `SF.deprecations` registra la clase `sf-menu--framed` como `class-c238-menu-default-navigation`. El antiguo valor `compact` se admite como alias de `rail` hasta el 1 de enero de 2027 y se registra como `value-menu-appearance-compact-to-rail`. Ahora `compact` solo indica la densidad. |
 | `first-level` | cadena | `expanded` | `expanded`, `overlay`, `rail` | Controla el primer nivel en equipos de escritorio. `expanded` muestra nombres e iconos en el flujo normal. `overlay` muestra una barra de iconos. Si el puntero permanece 300 ms sobre ella o recibe el foco del teclado, el primer nivel se expande sobre el contenido en la capa superior. Se cierra 150 ms después de que salga el puntero. `rail` muestra solo iconos, con nombres y contadores en ayudas emergentes, y abre el segundo nivel en paneles flotantes. En tabletas, de md a xl, `adapt="auto"` convierte `expanded` en `overlay` (R10). En teléfonos, el menú vertical se abre en un panel deslizante desde el botón «Menú», salvo con `collapse="none"` (R11). En pantallas táctiles, `overlay` se comporta como `rail` (R14). `data-first-level` indica el modo que se muestra (`expanded`, `overlay`, `rail` o `drawer`) y `data-resolved` indica las reglas que lo cambiaron. |
@@ -230,6 +241,7 @@ Cada atributo tiene una propiedad en camelCase en el elemento. Por ejemplo, `ico
 | `toggle(args: object\|string)` | object | Abre el rama si está cerrado, ciérrelo si está abierto. Responde un resultado: aplicado, o rechazado con desconocido, compacto, deshabilitado, ya realizado, o resuelto para un grupo que no es colapsable o para una fila que no dibuja. |
 | `closeAll()` | object | Cierra los paneles abiertos de una fila y el panel del botón de un menú colapsado; los grupos de una columna mantienen su estado. Responde con un resultado: se aplica cuando algo se cierra, de lo contrario se rechaza con ya. |
 | `isOpen(id: string)` | boolean | Si la rama con este id está abierta. |
+| `loadFailed(args: object)` | objeto | La primera lectura falló y no hay nada que mostrar: en lugar de un menú vacío, una fila de error como en sf-search (sf-empty-state inline). `error`: origen no disponible, «No se pudo cargar el menú» y «Reintentar», que envía `retry`; `no-access`: sin acceso; `refused`: mensaje del anfitrión (`text`), sin nada que pulsar. Los siguientes `items` lo quitan. El origen sf.data (`data-sf-source`) lo llama por sí mismo. |
 | `toggleCollapsed()` | objeto | Hace lo mismo que Cmd/Ctrl+B en este menú. Alterna entre `expanded` y `rail`, o fija `overlay` expandido en el flujo y lo vuelve a soltar. Guarda el estado con `remember`. Devuelve `applied` o rechaza la acción con `drawer` en el panel de teléfono, `row` en un menú horizontal o `fixed` en el árbol de documentación. |
 
 ### Eventos
@@ -240,6 +252,7 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 |:---|:---|:---|
 | `sf-menu-navigate` | `{ id: any, href: string, item: object }` | Se presiona un enlace del menú para ir a su página dentro del mismo pestañal: id, href y elemento del enlace. Cancela para que tú dirijas la página tú mismo; así el navegador no avanza. Un clic que abre otro pestañal o ventana no activa este comportamiento. |
 | `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method" \| "adapt", item: object\|null, layer?: "overlay" \| "drawer" \| "flyout" \| "panel" \| "inline" }` | Se abre o se cierra una rama. Indica su `id` e `item` (`null` para el panel que abre el botón de un menú plegado), si está abierta (`open`) y el origen (`source`). `user` abarca la pulsación, el teclado, la espera o salida del puntero y la salida del foco. `method` corresponde a `open`, `close`, `toggle` o `closeAll`. Se emite una vez por cada rama que cambia. `layer` identifica qué se abrió: `overlay` y `drawer` con `id` e `item` nulos, `flyout` con el ID del elemento raíz, `panel` para un menú horizontal o un panel abierto desde un botón, e `inline` para una rama vertical o una rama abierta en modo `drill`. |
+| `sf-menu-retry` | objeto vacío | «Reintentar» en el error (`load-failed error`; vocabulario §5, `retry`): el componente muestra el indicador de carga y el anfitrión repite la misma petición (el origen sf.data lo hace por sí mismo). Cancelar el evento deja el error. |
 | `sf-menu-overflow` | `{ hidden: array, fits: boolean }` | Una fila con desbordamiento que cambia los elementos de primer nivel que muestra: oculto, los ids de los elementos ahora en "Más", en orden (vacío cuando todos encajan de nuevo); encaja, false cuando no queda ningún elemento al lado de "Más" — ni siquiera una sección y "Más" encaja en la fila, por lo que el lugar donde está puede colapsarse (sf-header-site colapso automático). |
 | `sf-menu-search` | `{ query: string, count: number }` | Los términos del campo de búsqueda cambiaron: consulta, los términos recortados (vacíos cuando se borra), y cuenta, cuántos elementos y títulos de grupos coinciden. |
 | `sf-menu-layout` | `{ firstLevel: "expanded" \| "overlay" \| "rail" \| "drawer", branches: "inline" \| "flyout" \| "drill" \| "column" \| "row", panels: "one" \| "two", side: "start" \| "end", collapsed: boolean, resolved: array, source: "user" \| "adapt" \| "method" }` | Cambia la disposición que muestra el menú. Incluye `firstLevel`, `branches`, `panels`, `side`, `collapsed` y `resolved`, la lista de reglas que alteraron los valores configurados. El origen `source` es `user` para Cmd/Ctrl+B o el botón de fijación, `adapt` ante un cambio de anchura o método de entrada y `method` con `toggleCollapsed()`. Se emite a partir de los cambios posteriores al primer renderizado. |
@@ -248,13 +261,13 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 
 | | |
 |:---|:---|
-| Etiqueta | `<sf-menu>`, contrato `smart.menu` versión `1.17.2` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-menu>`, contrato `smart.menu` versión `1.18.0` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio mediante un bloque provisional (`data-sf-skeleton="block"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Punto de navegación. Proporciona un etiqueta o `aria-label` si es posible. Soporta `Tab`, `Enter`, `Space` y `Esc`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu` |
 
 ## Véase también
 

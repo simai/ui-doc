@@ -25,9 +25,9 @@ Explorez une interface d’administration, une messagerie et un éditeur. Chaque
 3. Ouvrez la page. Le chargeur repère les éléments présents et charge les modules nécessaires.
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.min.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.min.js"></script>
 
 <sf-button text="Enregistrer"></sf-button>
 ```
@@ -71,7 +71,7 @@ Les projets qui utilisent une version fixe de l’ancien paquet `pro` peuvent la
 
 ---
 
-**SIMAI Framework** · version `ui-22467e65a6a9` ·
+**SIMAI Framework** · version `ui-87018fb0417e` ·
 [GitHub](https://github.com/simai/ui-source) ·
 [Signaler un problème](https://github.com/simai/ui-source/issues) ·
 [Versions](/fr/guide/connection/versions/) ·

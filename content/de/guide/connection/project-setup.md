@@ -56,6 +56,8 @@ Binden Sie `core.css` separat ein. `core.js` lädt es nicht. Ohne das Stylesheet
 
 Die übrigen CSS- und JavaScript-Dateien des Frameworks lädt der Loader automatisch.
 
+SIMAI Framework unterstützt nur Seiten in der Kodierung UTF-8 (`<meta charset="utf-8">`); andere Kodierungen, etwa windows-1251, werden nicht unterstützt.
+
 ### Globale Einstellungen
 
 | Einstellung | Bedeutung | Standardwert |
@@ -72,14 +74,14 @@ Beachten Sie bei der Konfiguration folgende Punkte.
 
 **Bestandteile des Kerns kommen aus demselben Verzeichnis wie `core.js`.** Das kleine Startskript `core.js` lädt Regeln, Loader und gemeinsame Smart-Basis aus seinem eigenen Ordner: `core.min.js` lädt minifizierte, `core.js` lesbare Dateien. Module für Hilfsklassen und Komponenten bezieht der Loader aus `sfPath`. Zeigen `core.js` und `sfPath` auf verschiedene Distributionen, mischt die Seite zwei Framework-Versionen. Beide Adressen müssen daher zum selben Ordner `distr/` gehören.
 
-**Bei einer eigenen Kopie dient die Release-Kennung als Cache-Kennung.** `cacheVersion` und `pluginListVersion` akzeptieren beliebige nicht leere Zeichenfolgen. Der Loader vergleicht sie mit den unverändert in `localStorage` gespeicherten Werten (siehe [Cache und Versionen in URLs](/de/guide/connection/loader/#cache-und-versionen-in-urls)). Setzen Sie beide Werte auf die Release-Kennung, etwa `ui-22467e65a6a9`. Beim Release-Wechsel ändern sich die Kennungen. Der Loader leert die gespeicherten Modullisten und verwendet in den Modul-URLs einen neuen Parameter `sf_v`.
+**Bei einer eigenen Kopie dient die Release-Kennung als Cache-Kennung.** `cacheVersion` und `pluginListVersion` akzeptieren beliebige nicht leere Zeichenfolgen. Der Loader vergleicht sie mit den unverändert in `localStorage` gespeicherten Werten (siehe [Cache und Versionen in URLs](/de/guide/connection/loader/#cache-und-versionen-in-urls)). Setzen Sie beide Werte auf die Release-Kennung, etwa `ui-87018fb0417e`. Beim Release-Wechsel ändern sich die Kennungen. Der Loader leert die gespeicherten Modullisten und verwendet in den Modul-URLs einen neuen Parameter `sf_v`.
 
 ```html
 <script>
   window.sfPath = '/assets/simai-framework/ui/distr/';
   window.SF_BOOT_CONFIG = {
-    cacheVersion: 'ui-22467e65a6a9',
-    pluginListVersion: 'ui-22467e65a6a9',
+    cacheVersion: 'ui-87018fb0417e',
+    pluginListVersion: 'ui-87018fb0417e',
   };
 </script>
 ```
@@ -109,11 +111,11 @@ Beziehen Sie die Kopie anhand des vollständigen Release-Commits aus dem Reposit
 
 ```bash
 git clone https://github.com/simai/ui.git simai-ui
-git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
-# entspricht runtime_sources.core.archive_sha256 im Eintrag simai-ui/contracts/releases/ui-22467e65a6a9.lock.json
+git -C simai-ui archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | shasum -a 256
+# entspricht runtime_sources.core.archive_sha256 im Eintrag simai-ui/contracts/releases/ui-87018fb0417e.lock.json
 # und dem Feld runtime.ui.sha256 in /ai/framework-lock.json dieser Website
 mkdir -p public/assets/simai-framework/ui
-git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | tar -x -C public/assets/simai-framework/ui
+git -C simai-ui archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | tar -x -C public/assets/simai-framework/ui
 ```
 
 Das Verzeichnis liegt anschließend unter `public/assets/simai-framework/ui/distr/`.
@@ -121,12 +123,12 @@ Das Verzeichnis liegt anschließend unter `public/assets/simai-framework/ui/dist
 Bei der CDN-Einbindung lädt die Seite die Dateien aus dem npm-Paket `@simai-studio/ui`. Alle drei Adressen enthalten dieselbe Paketversion:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.js"></script>
 ```
 
-`5.20261203.445` ist die Paketversion für Release `ui-22467e65a6a9`. Wie Sie die Version anderer Releases ermitteln und wie sie sich aus dem Release-Commit ergibt, erklärt [npm-Paket](/de/guide/connection/delivery/#npm-paket). Auch unpkg liefert das Paket aus. Adressen der Form `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` funktionieren ebenso. Eine vollständige Seite finden Sie im Schnellstart (siehe [Seite mit Core](/de/guide/introduction/quick-start/#eine-seite-mit-dem-framework-kern-erstellen)).
+`5.20261213.2224` ist die Paketversion für Release `ui-87018fb0417e`. Wie Sie die Version anderer Releases ermitteln und wie sie sich aus dem Release-Commit ergibt, erklärt [npm-Paket](/de/guide/connection/delivery/#npm-paket). Auch unpkg liefert das Paket aus. Adressen der Form `https://unpkg.com/@simai-studio/ui@5.20261213.2224/distr/` funktionieren ebenso. Eine vollständige Seite finden Sie im Schnellstart (siehe [Seite mit Core](/de/guide/introduction/quick-start/#eine-seite-mit-dem-framework-kern-erstellen)).
 
 Im npm-Paket sind Module für Hilfsklassen, reguläre Komponenten und Smart-Komponenten nur minifiziert enthalten. `.gz`-Kopien fehlen. Den Kern können Sie über das CDN in beiden Formen einbinden. Der Debugmodus (`?sf-debug`, `data-sf-debug`, `minified: false`) funktioniert ebenfalls: Fehlt die lesbare Moduldatei, verwendet der Loader die minifizierte. Für lesbare Module benötigen Sie eine eigene Kopie der Distribution (siehe [Minifizierte Dateien](/de/guide/connection/loader/#minifizierte-dateien)). Produktpakete kommen mit der Produktdistribution und werden separat deklariert (siehe [Komponentenpakete](/de/guide/connection/loader/#komponentenpakete)).
 

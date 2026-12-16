@@ -6,7 +6,7 @@ profile: reference
 
 # Teclas
 
-:badge[sf-kbd]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-kbd]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 Muestra la tecla o el atajo que se debe pulsar con el aspecto de una tecla física, por ejemplo «pulsa `Ctrl` + `S`». Úsalo en instrucciones, ayudas y referencias de atajos de teclado.
 

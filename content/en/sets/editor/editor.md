@@ -5,7 +5,7 @@ description: "Edit page blocks and text in a single document by moving between l
 
 # Page editor
 
-:badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 The page editor is SIMAI’s unified page block editor for layout and text. Move between levels in the same document: click text to type or click beside it to select a block. Press `Esc` to move up a level or `Enter` to move down.
 
@@ -130,7 +130,7 @@ The notation matches the `data-sf-shortcut` attribute for [keyboard keys](/en/co
 
 ## API reference
 
-This reference comes from the component manifest for `editor` package release `editor-bf638d73f3ea` on Framework release `ui-22467e65a6a9`. It updates with the release. To correct a description, edit the manifest.
+This reference comes from the component manifest for `editor` package release `editor-bf638d73f3ea` on Framework release `ui-87018fb0417e`. It updates with the release. To correct a description, edit the manifest.
 
 Each attribute has a corresponding camelCase property. For example, `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 

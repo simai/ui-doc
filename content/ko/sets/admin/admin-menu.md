@@ -5,7 +5,7 @@ description: "탐색 포트를 통해 애플리케이션의 응답을 받아 관
 
 # 관리자 메뉴
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 관리 메뉴는 섹션 탐색 표시줄과 현재 열린 섹션의 열을 제공합니다. 검색, 즐겨찾기, 알림, 프로필도 포함합니다. 표시할 정보와 허용할 작업은 애플리케이션이 결정합니다. 메뉴는 정보를 요청하고 받은 내용을 표시합니다. 관리 화면이나 사이드 메뉴가 있는 다른 애플리케이션에서 사용하세요. [페이지 헤더](/ko/smart/composite/page-header/)에는 페이지 제목, 레코드 수, 페이지 작업이 표시됩니다.
 
@@ -102,7 +102,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `admin` 패키지의 `admin-5e9efe2d552a` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-87018fb0417e`를 기반으로 한 `admin` 패키지의 `admin-5e9efe2d552a` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

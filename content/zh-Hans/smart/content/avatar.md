@@ -5,7 +5,7 @@ description: "用图片、姓名首字母或图标表示个人或组织，可单
 
 # 头像
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.8.8 variant=outline scheme=on-surface size=1/2}
 
 头像用照片、姓名首字母或占位图标表示个人或组织，也可显示在线状态或认证标记。需要来源链接或一组头像时，请使用[头像组合](/zh-hans/smart/content/avatars/)。
 
@@ -100,9 +100,9 @@ description: "用图片、姓名首字母或图标表示个人或组织，可单
 
 `heading`, `meta`, `description` · [参考](#属性)
 
-`template="card"` 展示图片、`heading` 和带 `meta-icon` 的 `meta`（或 `description`）信息行。通过 `card-variant` 选择图片比例 `square` 或 `portrait`，用 `image-alt` 提供替代文本。
+`template="card"` 展示卡片：图片、`heading` 和带 `meta-icon` 图标的 `meta`（或 `description`）信息行。通过 `card-variant` 选择图片比例 `square` 或 `portrait`，用 `image-alt` 提供替代文本。没有照片时，卡片按相同比例保留图片位置：`heading` 中有姓名时显示色调底色上的首字母（`hue` 为空时为 `hue="auto"`），没有姓名时在中性底色上显示人物图标。
 
-:::example {id="smart-components/avatar/card" label="square 和 portrait 卡片"}
+:::example {id="smart-components/avatar/card" label="有照片和无照片的卡片" preview=sandbox}
 :::
 
 ### 姓名首字母的颜色
@@ -220,13 +220,13 @@ avatar.addEventListener('click', () => openProfile('anna'));
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-avatar>`，契约 `smart.avatar`，版本 `1.8.7` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-avatar>`，契约 `smart.avatar`，版本 `1.8.8` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 作为图片呈现，建议提供可见说明或 `aria-label`。支持 `Tab` 聚焦。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar` |
 
 ## 另请参阅
 

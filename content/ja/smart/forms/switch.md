@@ -5,7 +5,7 @@ description: "押すとすぐに設定のオンとオフを切り替えます。
 
 # スイッチ
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.10.3 variant=outline scheme=on-surface size=1/2}
 
 設定をその場で切り替えます。ラベルには「通知」「コンパクト表示」のように機能や状態の名前を使います。「有効にする」「無効にする」といった操作名では、つまみが示す現在の状態との関係が分かりにくくなります。フォームの確定時に値を送る場合は[チェックボックス](/ja/smart/forms/checkbox/)を使います。
 
@@ -176,12 +176,12 @@ compact.addEventListener('change', async (event) => {
 | | |
 |:---|:---|
 | タグ | `<sf-switch>`、契約 `smart.switch`、バージョン `1.10.3` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | スイッチとして読み上げられます。ラベルまたは `aria-label` が必要です。`Tab` で移動し、スペースキーで状態を切り替えます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/switch` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-switch` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/switch` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-switch` |
 
 ## 関連項目
 

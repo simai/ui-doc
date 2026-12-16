@@ -6,7 +6,7 @@ profile: reference
 
 # Anello di avanzamento
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 L’anello rappresenta un valore da 0 a 100 in un’area della dimensione di un controllo, ad esempio in una barra degli strumenti, nella riga di un elenco o attorno a un avatar. Il componente usa solo CSS: imposta il valore con una variabile sul blocco. Se il valore cambia nel tempo, l’[anello di avanzamento smart](/it/smart/feedback/progress-ring/) genera lo stesso markup e tiene aggiornati valore, ruolo e nome. Per un’attività lunga nel corpo della pagina è adatta una [barra di avanzamento](/it/components/feedback/progress-bar/).
 

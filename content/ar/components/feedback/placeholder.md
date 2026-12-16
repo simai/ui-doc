@@ -6,7 +6,7 @@ profile: reference
 
 # العنصر النائب
 
-:badge[sf-placeholder]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-placeholder]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 يشرح العنصر النائب حالة فارغة، مثل عدم وجود بيانات أو نتائج بحث أو قسم بدون إدخالات. أثناء انتظار البيانات، أظهر [الهيكل العظمي](/ar/components/feedback/skeleton/). يمكن أن يعرض [مكون الحالة الذكية الفارغة](/ar/smart/feedback/empty-state/) حالة معالجة بمؤشر تحميل أو حلقة مئوية في دائرة الأيقونة (`kind="processing"`، `value`). كما يوفر أسبابًا وأزرار إجراءات محددة مسبقًا.
 

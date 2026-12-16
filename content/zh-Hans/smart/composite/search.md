@@ -5,7 +5,7 @@ description: "通过顶栏按钮或快捷键打开搜索窗口，使用大号输
 
 # 站内搜索
 
-:badge[sf-search]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-search]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 通过顶栏按钮、`Command/Control+K` 或 `/` 打开搜索窗口。桌面端在浅色遮罩上显示大号圆角输入框及下方的结果卡片；手机上占满屏幕，顶部放置输入框和返回箭头。网站通过静态 JSON 索引、自定义函数或接入的数据源提供结果。
 
@@ -84,6 +84,11 @@ description: "通过顶栏按钮或快捷键打开搜索窗口，使用大号输
 
 等待响应时保留原结果并降低对比度；一秒后在上方显示旋转指示器和“正在搜索…”。若响应较快，会直接替换结果。无结果时显示“找不到与‘…’相关的结果”，下方列出热门搜索；数据源不可用时显示错误和“重试”，无权限时显示“无权访问”。
 
+在示例中打开搜索并输入一个词：“медленно”（慢）在三秒后返回结果，“пусто”（空）找不到任何内容，“ошибка”（错误）显示带“重试”的不可用数据源，“закрыто”（关闭）显示“无访问权限”状态。日志显示对数据源的每次调用及其响应。
+
+:::example {id="smart-components/search/states" label="等待、空响应和错误" preview=sandbox log="sf-search-intent" log_console=true log_open=false}
+:::
+
 窗口或容器窄于 60rem 时，搜索占满屏幕，输入框开头显示返回按钮。
 
 ### 数据
@@ -121,6 +126,17 @@ document.querySelector('sf-search').provider = async (query, {scope, signal}) =>
 - 此后，用户暂停输入 120 ms 时调用函数，并通过 `signal` 取消上一次调用。
 - `scope` 表示当前筛选项，仅供参考。请返回所有组，确保各筛选按钮上的计数准确；筛选由组件完成。
 - 记录字段包括 `id`、`group`、`title`、`path`、`href` 或 `action`、`icon`（Material Symbols 名称）、`shortcut`（操作旁显示的快捷键）和 `text`（仅供静态索引匹配，不显示）。
+
+### 从数据源搜索
+
+`data-sf-source` • `data-sf-fields` • `data-sf-scope-field` • `data-sf-more`
+
+带 `data-sf-source` 属性时，如果页面没有连接自己的端口，搜索会自行向服务器上的数据源查询：输入的词作为搜索请求发送，记录按数据源的角色变为结果，`data-sf-scope-field` 指定分组筛选的字段（如果数据源支持 `aggregate`），`data-sf-more` 是全部结果页面的地址。如果数据源支持 `settings`，最近的查询保存在其个人设置中。此类搜索不提供热门查询、拼写纠正、预览和命令。详见[从数据源搜索](/zh-hans/guide/smart-components/data/#从数据源搜索)。
+
+```html
+<sf-search data-sf-source="site-search" data-sf-endpoint="/data"
+           data-sf-scope-field="section" data-sf-more="/search/"></sf-search>
+```
 
 ### 自定义结果来源
 
@@ -275,13 +291,13 @@ HTML 属性对应同名的驼峰式 JavaScript 属性，例如 `icon-start` 对�
 
 | | |
 |:---|:---|
-| 标签 | `<sf-search>`，契约 `smart.search`，版本 `1.13.0` |
-| 分发 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-search>`，契约 `smart.search`，版本 `1.14.0` |
+| 分发 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 作为对话框朗读，由组件命名。`Ctrl/Cmd+K` 或文本字段外的 `/` 可打开窗口。`↓` 和 `↑` 移动选中项，`Enter` 打开结果。`Esc` 清空输入框；字段为空时关闭窗口并归还焦点。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/search` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-search` |
 
 ## 相关内容
 

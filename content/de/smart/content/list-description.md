@@ -5,7 +5,7 @@ description: "Stellt Fakten als Beschriftung und Wert dar, etwa Website-Übersic
 
 # Beschreibungsliste
 
-:badge[sf-list-description]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-description]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 Die Beschreibungsliste stellt Fakten als Paare aus Beschriftung und Wert dar, etwa die Übersicht einer Website, Serverdaten, einen Datensatzkopf, Aufgabenparameter oder Lizenzangaben. Der Wert kann ein Link, ein Pfad in Festbreitenschrift mit Kopierschaltfläche oder eine Angabe mit Statussymbol und Erklärung sein. Die Liste zeigt Daten an, die der Seite bereits vorliegen. Sie lädt und speichert keine Werte.
 
@@ -90,7 +90,7 @@ Eine feine Linie trennt die Zeilen bei längeren Listen oder Listen in einer Ein
 
 ### Leerer Wert
 
-`empty-text` • Standardwert „—“ • [Referenz](#attribute)
+`empty-text` • Standardwert „Nicht angegeben“ • [Referenz](#attribute)
 
 Bei einem leeren Wert zeigt die Zeile `empty-text` an. Sie hat weder einen Link noch eine Kopierschaltfläche.
 
@@ -164,13 +164,13 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 
 | | |
 |:---|:---|
-| Tag | `<sf-list-description>`, Vertrag `smart.list-description`, Version `1.4.1` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-list-description>`, Vertrag `smart.list-description`, Version `1.4.2` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Gruppe gelesen. Empfohlen ist eine Beschriftung oder `aria-label`. `Tab` erreicht in Lesereihenfolge Abschnittsaktionen, Hilfemarkierungen, Wertlinks, Kopierschaltflächen, Aktionen einzelner Einträge und bei `overflow="truncate"` gekürzte Werte. Eingabe öffnet einen Link, kopiert oder führt die Aktion aus. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-description` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-description` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-description` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-description` |
 
 ## Siehe auch
 

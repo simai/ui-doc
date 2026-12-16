@@ -5,7 +5,7 @@ description: "Permita selecionar um ou mais cartões com título, descrição, �
 
 # Seleção por cartões
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{value=1.12.3 variant=outline scheme=on-surface size=1/2}
 
 Os cartões permitem escolher uma ou mais opções. Cada cartão tem título e descrição e pode incluir preço e período, imagem ou um rótulo curto. Use-os quando houver poucas opções que precisem de explicação, como formas de entrega, pagamento, planos, módulos ou modelos de site. As opções aparecem juntas e, no celular, ficam em uma única coluna.
 
@@ -199,12 +199,12 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 | | |
 | :--- | :--- |
 | Tag | `<sf-input-choice>`, contrato `smart.input-choice`, versão `1.12.3` |
-| Distribuição | versão `ui-22467e65a6a9` do Framework |
+| Distribuição | versão `ui-87018fb0417e` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Exposto como grupo. Forneça um rótulo ou `aria-label`. Em seleção única, `Tab` leva ao cartão selecionado ou ao primeiro, e as setas selecionam o anterior ou próximo, voltando ao início após o último. Em seleção múltipla, `Tab` percorre os cartões e `Espaço` alterna cada seleção. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
-| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-choice` |
+| Regra das classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-choice` |
 
 ## Veja também
 

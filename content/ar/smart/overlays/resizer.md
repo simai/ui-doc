@@ -5,7 +5,7 @@ description: "اسحب حافة اللوحة أو استخدم لوحة المف
 
 # مقبض تغيير الحجم
 
-:badge[sf-resizer]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-resizer]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 A resizer هو مقبض على حافة لوحة. اسحبه باستخدام الماوس أو القلم أو الإصبع، أو قم بتغيير حجمه باستخدام مفاتيح الأسهم، أو انقر نقرًا مزدوجًا فوق لاستعادة العرض. استخدمه لعمود قائمة أو درج أو قائمة بجانب عرض التفاصيل.
 
@@ -214,13 +214,13 @@ SF.Resizer.attach(table, {
 
 | | |
 |:---|:---|
-| الوسم | `<sf-resizer>`، عقد `smart.resizer` الإصدار `1.5.2` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-resizer>`، عقد `smart.resizer` الإصدار `1.5.3` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن عن فاصل. توفير تسمية أو `aria-label`. وتشمل عناصر التحكم في لوحة المفاتيح `←`، `→`، `Home`، `End`، `PageUp`، `PageDown`، و`Enter`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/resizer` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-resizer` |
 
 ## انظر أيضًا
 

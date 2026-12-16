@@ -5,7 +5,7 @@ description: "Display a short, noninteractive status, category, version, or coun
 
 # Badges
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.9.1 variant=outline scheme=on-surface size=1/2}
 
 A badge shows a short label beside an item, such as a record’s status, category, version, or count of new events. Badges are noninteractive. For labels users can select or remove, use [Tags](/en/smart/content/tags/).
 
@@ -165,13 +165,13 @@ The component has no events of its own. For inherited events, see [Base interfac
 
 | | |
 |:---|:---|
-| Tag | `<sf-badge>`, contract `smart.badge` version `1.9.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-badge>`, contract `smart.badge` version `1.9.1` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | No explicit screen reader role. Provide a label or `aria-label` where appropriate. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/badge` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-badge` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/badge` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-badge` |
 
 ## See also
 

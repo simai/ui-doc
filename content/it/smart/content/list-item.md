@@ -5,7 +5,7 @@ description: "Definisce un’opzione di un elenco a discesa o una riga con etich
 
 # Voce di elenco
 
-:badge[sf-list-item]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-item]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 Una voce definisce valore, etichetta e aspetto di un’opzione di un [elenco a discesa](/it/smart/navigation/dropdown/): testo, icona, casella di controllo, avatar o indicatore colorato. Il menu gestisce il focus, la selezione e il valore del modulo. Nelle interfacce di amministrazione, nelle chat e negli editor puoi usare lo stesso elemento come [riga di un elenco](#riga-di-un-elenco), con testo secondario e riordino da tastiera in `sf-sortable`.
 
@@ -168,13 +168,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-list-item>`, contratto `smart.list-item`, versione `1.7.1` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-list-item>`, contratto `smart.list-item`, versione `1.7.2` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva una riga con `data-sf-skeleton="line"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Richiede un’etichetta o un nome con `aria-label`. I tasti disponibili dipendono dal contesto: frecce, Home, End, Invio, barra spaziatrice ed Esc. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-item` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-item` |
 
 ## Vedi anche
 

@@ -5,7 +5,7 @@ description: "名前、説明、アイコン、バッジを備えたカードか
 
 # カードで選択
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{value=1.12.3 variant=outline scheme=on-surface size=1/2}
 
 配送方法やプランなど、説明を読みながら選ぶフォーム入力です。各カードに名前と補足、必要に応じて価格、期間、画像、バッジを表示し、一つまたは複数を選べます。
 
@@ -199,12 +199,12 @@ field.addEventListener('change', (event) => {
 | | |
 |:---|:---|
 | タグ | `<sf-input-choice>`、契約 `smart.input-choice`、バージョン `1.12.3` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ラベルまたは aria-label を持つ選択グループです。単一選択は Tab と矢印、複数選択は Tab とスペースで操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-choice` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-choice` |
 
 ## 関連項目
 

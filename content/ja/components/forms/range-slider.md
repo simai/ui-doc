@@ -6,7 +6,7 @@ profile: reference
 
 # 範囲スライダー
 
-:badge[sf-range-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-range-slider]{value=1.10.0 variant=outline scheme=on-surface size=1/2}
 
 レンジスライダーは、スライダーをドラッグすることで1つの値または2つの境界値を選択します。範囲がわかっている価格、音量、距離などの近似的な設定に適しています。正確な値が必要な場合は、[数量フィールド](/ja/components/forms/quantity/)または[テキストフィールド](/ja/components/forms/inputs/)を併用してください。
 

@@ -6,7 +6,7 @@ profile: reference
 
 # الرموز التعبيرية
 
-:badge[sf-emoji]{variant=outline scheme=on-surface size=1/2} :badge[1.1.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-emoji]{value=1.1.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-emoji` متقاعد من SIMAI Framework (C187 (8)). يبقى مظهره كما هو حتى 2027-01-01، ويتم تسجيل استخدامه الأول على الصفحة في `SF.deprecations`. في الترميز الجديد، أدخل حرف emoji مباشرة. استخدم [الأيقونات](/ar/components/content/icons/) والكلمات لتوصيل الحالة والإجراءات.
 

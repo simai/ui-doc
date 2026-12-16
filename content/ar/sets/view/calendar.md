@@ -5,7 +5,7 @@ description: "يعرض sf-view-calendar سجلات مجموعة view حسب تا
 
 # التقويم
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 يعرض التقويم السجلات حسب تواريخها في شبكة شهرية من ستة أسابيع، أو عرض أسبوعي أو يومي بحسب الساعات، أو قائمة مرتّبة حسب اليوم. استخدم الفأرة أو اللمس أو لوحة المفاتيح لنقل سجل إلى يوم أو وقت آخر أو لتعديل مدّته من الحافة. يعرض التقويم الموضع الجديد فورًا. يحفظ التطبيق التعديل أو يوضّح سبب رفضه. استخدم التقويم عندما يكون التاريخ أساس ترتيب السجلات.
 
@@ -64,7 +64,7 @@ query.context  // {timeZone: 'Asia/Riyadh', weekStart: 0, locale: 'ar-SA'}
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `view`، الإصدار `view-b3726e054f88` المبني على إصدار Framework ‏`ui-22467e65a6a9`، ويُحدّث مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `view`، الإصدار `view-b3726e054f88` المبني على إصدار Framework ‏`ui-87018fb0417e`، ويُحدّث مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة في العنصر بالاسم نفسه بصيغة camelCase. تقابل السمة `search-placeholder` الخاصية `searchPlaceholder`. اسم خاصية السمة `template` هو `templateName`.
 

@@ -5,7 +5,7 @@ description: "Ermöglicht die Auswahl unabhängiger Optionen und übermittelt di
 
 # Kontrollkästchen
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Mit einem Kontrollkästchen wählen Sie eine Option unabhängig von anderen aus oder ab. Zur Auswahl genau einer Option verwenden Sie [Optionsfelder](/de/smart/forms/radio/). Für eine sofort wirksame Einstellung eignet sich ein [Schalter](/de/smart/forms/switch/).
 
@@ -99,7 +99,10 @@ Das übergeordnete Kontrollkästchen listet in `controls` die IDs seiner Kontrol
 
 ### Gruppe von Optionen
 
-Fassen Sie zusammengehörige Kontrollkästchen in einem `<fieldset>` zusammen. Die gemeinsame Frage steht in `<legend>`, jedes Feld behält seine eigene Beschriftung. Mit demselben `name` für alle Felder, etwa `notifications[]` im Beispiel, werden ausgewählte Werte als gemeinsame Liste übermittelt.
+Fassen Sie zusammengehörige Kontrollkästchen in einem `<fieldset>` zusammen: Die gemeinsame Frage steht in `<legend>`, und jedes Kontrollkästchen behält seine eigene Beschriftung. Ein gleicher `name` der Kontrollkästchen einer Gruppe (`notifications[]` im Beispiel) sammelt die markierten Werte beim Absenden des Formulars in einer Liste. Markieren Sie Optionen und klicken Sie auf „Speichern“: Das Protokoll zeigt die Liste, die mit dem Formular gesendet wird.
+
+:::example {id="smart-components/checkbox/group" label="Gruppe im Formular" preview=sandbox log_console=true log_open=false}
+:::
 
 ### Wert im Formular
 
@@ -194,12 +197,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-checkbox>`, Vertrag `smart.checkbox`, Version `1.6.2` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Kontrollkästchen gelesen. Es benötigt eine Beschriftung oder `aria-label`. Tastatur: `Tab` und Leertaste. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/checkbox` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-checkbox` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/checkbox` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-checkbox` |
 
 ## Siehe auch
 

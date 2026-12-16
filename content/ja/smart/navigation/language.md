@@ -5,7 +5,7 @@ description: "サイトの表示言語を切り替えます。現在の言語コ
 
 # 言語選択
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{value=1.10.4 variant=outline scheme=on-surface size=1/2}
 
 サイトのヘッダーでは翻訳アイコンと現在の言語コード（例：JA ▾）を持つ一つのボタンから言語を選びます。8 言語以上ではメニュー内に検索欄が付きます。プロフィールの設定ページでは横並び、フォームでは選択欄として表示できます。
 
@@ -88,6 +88,15 @@ auto、menu、search は同じメニューを開きます。呼び出すボタ�
 `size` は `1/3`、`1/2`、`1`（既定）、`2`、`3` です。トリガーとセグメントは同サイズの[ボタン](/ja/smart/actions/buttons/)に揃います。メニューの行は 1/2 以下では低く、1 以上では高くなります。ヘッダーでテーマ切り替えと並べる場合は 1/2 が目安です。
 
 :::example {id="smart-components/language/sizes" label="1/3 から 3 のサイズ" preview=inline}
+:::
+
+### 密度
+
+`data-sf-density` • [表示密度](/ja/guide/size-and-type/density/)
+
+コンパクト密度（画面またはパネルのルートに `data-sf-density="compact"`）では、言語の切り替えがボタンや入力欄とともに一段階小さくなります。専用の密度属性はなく、明示した `size` が密度より優先されます。スマートフォンでは密度が効かないため、二つの例は同じ表示になります。
+
+:::example {id="smart-components/language/density" label="標準密度とコンパクト" preview=inline}
 :::
 
 ## 状態
@@ -211,7 +220,7 @@ picker.addEventListener('change', (event) => {
 
 ### フッター
 
-`trigger="name"` は現在言語の名前を周囲のリンクと同じ色・文字サイズで表示します。フッターの小さな文字には `size="1/2"` を使えます。開くメニューはヘッダーと共通です。
+フッターでは、言語をほかのリンクと並べて置きます。`trigger="name"` は現在の言語の名前を、置かれた場所の色と文字サイズのリンクとして表示します。そのため、フッターの小さな文字がこのリンクのサイズも決めます。開くメニューはヘッダーのボタンと同じです。
 
 :::example {id="smart-components/language/footer" label="フッターの言語リンク" preview=sandbox log="change" log_console=true log_open=false}
 :::
@@ -235,10 +244,11 @@ picker.addEventListener('change', (event) => {
 
 | 属性 | 型 | 既定値 | 値 | 説明 |
 |:---|:---|:---|:---|:---|
-| `languages` | 文字列 | 空 | — | ja en de ar や pt-BR のように BCP 47 の言語コードを空白またはコンマ区切りで指定します。内蔵の CLDR 名（data/names.json）を使い、他の言語は Intl.DisplayNames で表示します。items があればそちらを優先します。 |
-| `href` | 文字列 | 空 | — | 言語ごとの URL テンプレート。/{code}/ なら /ja/ や /en/ になります。items の href を優先します。選択後はその URL へ移動します。 |
+| `languages` | 文字列 | 空 | — | 言語。BCP 47 コードをスペースまたはカンマで区切ります（「ru en de ar」「pt-BR」）。各言語はその言語自身の名前と英語名で表示されます。対応する 56 言語の名前はコンポーネントに含まれ（`data/names.json`、CLDR）、それ以外はブラウザーが名前を付けます（`Intl.DisplayNames`）。`published` を指定するとこれに代わり、`items` を指定すると両方に代わります。 |
+| `published` | 文字列 | 空 | — | サイトで公開している言語のコード（「en ru ar」。それぞれ SIMAI 言語レジストリのロケール、slug、または別名）。ローカライズ標準（1.10.0）§6 の切り替えです。一覧はレジストリ（`SF.locales`、コア）から取得します。公開言語をレジストリの順に並べ、それぞれレジストリにあるその言語自身の名前、URL のセグメントとしてレジストリの slug（zh-Hans は zh-hans）、レジストリの書字方向を使います。レジストリにないコードは除外されます（オーナー決定 C278）。`languages` に代わり、`items` を指定すると両方に代わります。レジストリを公開しないコアでは、コードは `languages` として読み取られます。 |
+| `href` | 文字列 | 空 | — | 各言語のサイトのアドレスのテンプレート。`{code}` は BCP 47 の言語コード、`{slug}` は URL のセグメント（レジストリの slug、`zh-hans`。なければ小文字のコード）、`{path}` はこのページのパスの残りです。「/{code}/」は /ru/ と /en/ になります。「/{slug}/{path}」はローカライズ標準（1.10.0）§6 の規則で、/ru/framework/button/?tab=api#props では英語の行が /en/framework/button/?tab=api#props に移動します。言語のセグメントだけを置き換え、パスの残り、クエリ、アンカーは保ちます（ページのパスが言語で始まらない場合は何も保ちません）。独自の `href` を持つ言語はそれを使います。アドレスを持つ言語は、ページに適用するのではなく移動先になり、メニューの行は本物のリンクになります。この `href`、`hreflang` を持つアンカーで、ページが開かれている言語には `aria-current="page"` が付きます。 |
 | `missing` | 文字列 | 空 | — | このページの翻訳がない言語コード。候補に残し、翻訳がなくトップへ移動する旨を表示します。 |
-| `home` | 文字列 | 空 | — | 未翻訳言語への移動先となるトップページの URL テンプレート。未指定ならその言語の href に従います。 |
+| `home` | 文字列 | 空 | — | 各言語のサイトのトップページのアドレス。`{code}` または `{slug}` を使ったテンプレート（「/{slug}/」）で、`missing` の言語の移動先になります。未指定なら、未翻訳の言語はその言語の `href` に移動します。 |
 | `mode` | 文字列 | `auto` | `auto`, `inline`, `menu`, `search`, `field` | auto は既定で 2 言語からボタンとメニュー、search-from 以上で検索欄も表示します。inline はすべての言語をセグメントで表示、menu はメニュー、search は検索付きメニュー、field はフォーム欄です。 |
 | `inline-max` | 整数 | `1` | 1 以上 | auto がセグメント表示にする最大言語数。既定の 1 では複数候補は常にメニューです。 |
 | `search-from` | 整数 | `8` | 2 以上 | auto で検索欄を表示し始める言語数。 |
@@ -276,19 +286,19 @@ picker.addEventListener('change', (event) => {
 
 | イベント | `detail` | 発生時点 |
 |:---|:---|:---|
-| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | 変更前の要求。キャンセルすれば値と表示を保ちます。ページ側でルーティングする場合はここで処理してください。許可した場合は値を更新し、必要に応じて記憶、移動、ページ言語の適用を行います。 |
+| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | 言語が選ばれたとき、変更の前に送られる要求。キャンセルすると何も変わりません（切り替えは元に戻ります）。自分で移動するサイト（ルーター、パスを保つ Docara のページ）はキャンセルしてから移動します。キャンセルしなければ値がコードになり、`remember` が記憶し、要素は `href` に移動するか（新しいタブで開いたメニューのリンク行は change を送りません）、`apply page` ならページに言語を適用します。連携に使うイベント名です。 |
 
 ### コンポーネント情報
 
 | | |
 |:---|:---|
-| タグ | `<sf-language>`、契約 `smart.language`、バージョン `1.9.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-language>`、契約 `smart.language`、バージョン `1.10.4` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると初期領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 横並びは Tab、矢印、Home、End、Enter、スペースで操作します。メニューは矢印と先頭文字で移動し、Escape で呼び出し元に戻ります。検索付きは検索欄に、検索なしは選択中の項目にフォーカスします。携帯のシートではキーボードが出ないよう選択項目にフォーカスします。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/language` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-language` |
 
 ## 関連項目
 

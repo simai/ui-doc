@@ -72,6 +72,7 @@ La compra en el sitio público usa densidad normal. Reserva la compacta para los
 | Pasos y vuelta a una etapa anterior | [Pasos](/es/smart/navigation/steps/) | `navigation="visited"` y `current`. En el móvil, `layout="count"`. |
 | Opciones de entrega y pago en un marco común, con el precio y el plazo al final de la fila | [Selección mediante tarjetas](/es/smart/forms/input-choice/) | `layout="list"`, `items[].price`, `term`, `caption`, `badge` |
 | Elegir un día disponible | [Fecha](/es/smart/forms/datepicker/) | `min-date`, `max-date` |
+| Festivo o día libre del almacén en el calendario | [Calendario](/es/smart/forms/datepicker/) | `holidays` es `{date, kind, name?}`: el día se marca con un punto y su nombre aparece en una línea bajo la cuadrícula |
 | Teléfono con bandera y prefijo internacional | [Teléfono](/es/smart/forms/country-code/) | `iso2="es"`, `preferred` |
 | Campos en una columna | Cuadrícula de la página | `max-w-g8` |
 | «Atrás» al inicio y «Siguiente» al final | [Botón](/es/smart/actions/buttons/) | «Atrás» usa `appearance="ghost"` y `scheme="on-surface"`. «Siguiente» es la acción principal. |

@@ -6,7 +6,7 @@ profile: reference
 
 # Grupo de botones
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 El grupo reúne varios botones relacionados en un control compacto. Las esquinas exteriores conservan el radio de los botones y los bordes contiguos se unen. Úsalo para acciones relacionadas sobre el mismo objeto. Para seleccionar un único valor entre varias opciones, usa el [selector segmentado Smart](/es/smart/actions/segmented/), que puede mostrar botones o una pista hundida con un indicador de selección.
 

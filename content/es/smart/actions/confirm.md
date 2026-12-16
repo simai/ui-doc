@@ -5,7 +5,7 @@ description: "La pregunta es al hombre en el lugar: ¿qué va a pasar? Dos respu
 
 # Confirmación
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 La confirmación le pregunta a la persona exactamente donde trabaja: borrar el archivo de su línea, borrar al participante, recuperar el tipo de sección. Muestra lo que va a suceder, dos respuestas, espera y resultado. El acto en sí mismo cumple la página: sólo pulsa la respuesta.
 
@@ -230,13 +230,13 @@ Variaciones públicas: el nombre es estable, el valor se pone en el elemento o e
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-confirm>`, contrato `smart.confirm` versión `1.6.0` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-confirm>`, contrato `smart.confirm` versión `1.6.2` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Probable: puede cambiar en los siguientes números; sólo funciona con una aplicación conectada a través del puerto. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un grupo; el nombre del componente es el mismo; desde el teclado: `Tab` , `Enter` , `Barra espaciadora` , `Esc` . |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm` |
 
 ## Véase también
 

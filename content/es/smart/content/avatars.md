@@ -5,7 +5,7 @@ description: "Ofrece combinaciones de avatares para mostrar una persona con un e
 
 # Grupo de avatares
 
-:badge[sf-avatar-group]{variant=outline scheme=on-surface size=1/2} :badge[1.5.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar-group]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 Este componente ofrece varias composiciones: una persona con la indicación de su procedencia, un grupo con un contador de miembros ocultos, un avatar con dos líneas de texto y un avatar de perfil. Para un avatar individual, un avatar con etiqueta o una tarjeta, utiliza [Avatar](/es/smart/content/avatar/), que admite un nombre para lectores de pantalla y toda la escala de tamaños.
 
@@ -96,12 +96,12 @@ No tiene sus propios eventos. Los eventos generales del elemento básico están 
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-avatar-group>`, contrato `smart.avatar-group` versión `1.5.3` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como un grupo. El componente proporciona su nombre accesible. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar-group` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar-group` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar-group` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar-group` |
 
 ## Véase también
 

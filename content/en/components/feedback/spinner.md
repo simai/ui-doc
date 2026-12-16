@@ -6,7 +6,7 @@ profile: reference
 
 # Spinner
 
-:badge[sf-loader]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-loader]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 A spinner indicates that an operation is running when the percentage complete is unknown. If the percentage is known, use a [progress bar](/en/components/feedback/progress-bar/). For a form or card with a predictable layout, use a [skeleton](/en/components/feedback/skeleton/).
 

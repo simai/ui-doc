@@ -5,7 +5,7 @@ description: "버튼, 레이블, 아이콘 및 로딩 상태로 동작을 시작
 
 # 버튼
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.20.0 variant=outline scheme=on-surface size=1/2}
 
 버튼은 저장, 제출, 창 열기 같은 동작을 실행합니다. 속성으로 모양, 색상, 크기, 아이콘, 로딩 표시를 설정하세요. 템플릿이나 코드에서 버튼을 만들고 실행 중에 상태를 변경할 때 사용합니다.
 
@@ -97,7 +97,7 @@ exportButton.addEventListener('sf-button-select', (event) => download(event.deta
 :::
 
 ```html
-<sf-button href="/ru/guide/" appearance="outline" text="가이드"></sf-button>
+<sf-button href="/ko/guide/" appearance="outline" text="가이드"></sf-button>
 ```
 
 링크는 상대 경로, 어, HTTP 및 HTTPS, 이메일 및 전화로 변경됩니다. 반면 FTP와 같은 다른 방식은 버튼만 남게 됩니다. 접근 불가능한 링크와 다운로드 링크는 클릭할 수 없습니다.
@@ -463,8 +463,8 @@ menuButton.expanded = true; // aria-expanded="true" 버튼 안쪽에
 | `href` | 문자열 | 비어 있음 | — | 이동 링크: 버튼이 링크로 변경되어 버튼의 모양으로 표시되고 일반 링크처럼 작동합니다. (`#앵커`, `http(s)`, `mailto`, `tel`)의 상대적인 주소를 사용하거나, 다른 주소를 사용할 경우 버튼으로 유지됩니다. 링크는 `native-type`, `expanded`, `pressed`이 적용되지 않습니다. 접근 불가능하거나 로딩 중인 링크는 이동하지 않습니다. |
 | `target` | 문자열 | 비어 있음 | — | 링크가 열리는 곳은 일반 링크의 `target`와 같습니다: `_blank` - 새 탭에서. |
 | `rel` | 문자열 | 비어 있음 | — | 일반 링크에서 `rel`와 같은 링크를 연결합니다. `rel`없이 새 탭 (`target="_blank"`)의 링크는 `noopener noreferrer`를 얻으므로 새 페이지가 이 링크를 관리 할 수 없습니다. |
-| `shortcut` | 문자열 | 비어 있음 | — | 버튼 끝의 키 조합을 부드러운 색상의 텍스트로 표시: `+`, 예를 들어 `mod+k` (Mac의 ⌘K, 다른 시스템의 Ctrl), `shift+mod+p`, `shift+/`, `/` 또는 `escape`. `mod`은 Mac의 ⌘와 다른 시스템의 Ctrl입니다. 페이지에 키 조합을 적용할 필요는 없습니다. 이 조합은 또한 `aria-keyshortcuts`에 기록됩니다. 비어있으면 키가 없습니다. |
-| `shortcut-listen` | 예/아니요 | 아니요 | — | `shortcut` 단축키를 사용하면 페이지의 어느 곳에서나 버튼을 누를 수 있습니다. `mod`, `ctrl`, `alt` 또는 `meta`가 포함되지 않은 단축키는 필드가 입력될 때만 작동합니다. |
+| `shortcut` | 문자열 | 비어 있음 | — | 버튼 끝의 단축키를 kbd 컴포넌트의 차분한 키로 레이블 색상에 맞춰 표시합니다. 단어는 +로 연결합니다. 예: `mod+k`(Mac에서는 ⌘K, 다른 시스템에서는 Ctrl K), `shift+mod+p`(⇧⌘P, Ctrl Shift P), `shift+/`, `/` 또는 `escape`. `mod`는 Apple 플랫폼에서 Cmd, 그 밖에서는 Ctrl입니다. 이것이 유일한 입력 방법이며 페이지에서 키를 꾸밀 필요는 없습니다. 내부 버튼의 `aria-keyshortcuts`에도 기록됩니다. `SF.shortcuts`에 등록한 동작의 id(`block.duplicate`)를 지정하면 그 동작의 키를 표시합니다. 비어 있으면 키를 표시하지 않습니다. |
+| `shortcut-listen` | 예/아니요 | 아니요 | — | 버튼이 페이지에서 자신의 단축키를 감지하고, 페이지 공통 등록부(`SF.shortcuts`)를 통해 클릭처럼 눌립니다. 같은 단축키를 가진 두 버튼 중에서는 누를 수 있는 버튼 가운데 나중 버튼만 눌립니다. 문자를 입력하는 단축키는 편집 가능한 필드에 포커스가 있는 동안 감지되지 않습니다. 동작 id는 표시만 되고 감지되지 않습니다. |
 | `shrink` | 문자열 | `none` | `none`, `icon` | 버튼이 있는 막대에서 공간을 줄이는 방식입니다. `icon`은 `ghost` 모양으로 높이와 같은 너비의 정사각형에 아이콘만 표시합니다. 이름(`aria-label`이 없으면 버튼 텍스트), `aria-keyshortcuts` 및 텍스트와 단축키를 포함한 Framework 툴팁(예: ‘검색 ⌘K’)은 유지됩니다. `none`이면 줄이지 않습니다. `collapse="auto"`이 있는 `sf-header-site`은 탐색 영역을 줄이기 전에 호스트 상태 `data-shrunk`로 버튼에 먼저 축소를 요청합니다. 이 동작에는 아이콘이 필요합니다. |
 | `expanded` | 예/아니요 | 아니요 | — | 버튼이 패널 또는 메뉴를 열 때: `true` – 열림, `false` – 닫힘. 화면 안내는 이를 알려줍니다. 아무 속성이 없으면 아무것도 알려주지 않습니다. |
 | `pressed` | 예/아니요 | 아니요 | — | 이 스위치 버튼이 포함되어 있습니까: `aria-pressed` 내부 버튼과 눌러 보이는 - 삽입 `primary-container`, 그것의 색상, 스위치 프레임 `outline` 보존됩니다 ( 삽입 및 프레임; `ghost` 프레임 없음), 스위치 아이콘; 스위치: `outline` 또는 `ghost` 중립 스케줄에, 그리고 스위치 (`default`) 버튼의 모든 스케줄 - 자신의 스케줄, 색상과 스위치 아이콘을 누르는 단계에서; 다른 종류는 자신의 `aria-pressed`로 보존하고, 콘솔은 한 번 그것이 스위치가 아니라고 말한다; 몇 가지 선택 - sf-segmented. `pressed="false"` - 끄기; 아트리버트와 스위치는 아무것도 전달되지 않습니다. |
@@ -510,14 +510,14 @@ menuButton.expanded = true; // aria-expanded="true" 버튼 안쪽에
 
 | | |
 |:---|:---|
-| 태그 | `<sf-button>`, 계약 `smart.button` 버전 `1.18.3` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-button>`, 계약 `smart.button` 버전 `1.20.0` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 짧게 누르는 듯한 느낌입니다. 서명이나 `aria-label`을 추가하면 좋고, 키보드에서: `Tab`, `Enter`, `스페이스`, `↓`, `↑`, `Esc`을 사용하면 됩니다. |
 | [마케팅 문서](/ko/guide/layouts/building/smart-component/#선언적-계약) | `smart.button`; 특성 - 위의 테이블에서 속성, 제외하고 `root-class`, `root-style`, `cycle`, `menu` |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button` |
 
 ### 개발자에게
 

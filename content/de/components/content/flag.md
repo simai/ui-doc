@@ -6,7 +6,7 @@ profile: reference
 
 # Flagge
 
-:badge[sf-flag]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-flag]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Die Flagge kennzeichnet ein Land, etwa im Telefonnummernfeld, in einer Länderliste oder neben einer Adresse oder einem Preis. Flaggen-Emojis stammen aus der Systemschrift und sehen je nach Betriebssystem anders aus. Unter Windows können stattdessen zwei Buchstaben erscheinen. Die Bilddateien des Frameworks sehen auf allen Systemen gleich aus.
 

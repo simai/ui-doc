@@ -6,7 +6,7 @@ profile: reference
 
 # Ventana modal
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.11.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.11.6 variant=outline scheme=on-surface size=1/2}
 
 Una ventana modal permite realizar una tarea concreta, como confirmar una acción, completar un formulario breve o consultar una ficha. Mientras está abierta, el foco permanece en la ventana y la página de fondo queda fuera de uso. Al cerrarla, el foco vuelve a su posición anterior. La aplicación proporciona los datos y define las acciones. Para un proceso largo e independiente, usa otra página.
 
@@ -264,13 +264,13 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres usan verbos del 
 
 | | |
 |:---|:---|
-| Etiqueta | `<sf-modal>`, contrato `smart.modal`, versión `1.11.4` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-modal>`, contrato `smart.modal`, versión `1.11.6` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | Sin marcador de posición. Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como un diálogo. Proporciona una etiqueta o `aria-label`. Admite las teclas `Tab`, `Shift+Tab` y `Esc`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/modal` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-modal` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/modal` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-modal` |
 
 ## Véase también
 

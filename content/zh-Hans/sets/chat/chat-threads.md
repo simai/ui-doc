@@ -5,7 +5,7 @@ description: "按最近更新时间列出会话，按天分组并标记当前会
 
 # 会话列表
 
-:badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-threads]{value=2.0.5 variant=outline scheme=on-surface size=1/2}
 
 会话列表显示用户与助手或其他人的会话，最新的会话排在前面。列表按上次修改日期分组，标记当前打开的会话，并允许直接重命名或归档。列表底部出现时，组件请求下一页。会话数据由应用提供。可将列表放在聊天界面的侧栏。
 
@@ -92,7 +92,7 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ## API 参考
 
-本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-22467e65a6a9`。本节随发行版更新。如需更正说明，请修改清单。
+本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-87018fb0417e`。本节随发行版更新。如需更正说明，请修改清单。
 
 每个 HTML 属性都对应元素上的一个 camelCase 属性。例如，`search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 

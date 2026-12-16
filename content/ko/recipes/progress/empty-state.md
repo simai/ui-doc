@@ -53,7 +53,7 @@ description: "빈 목록의 원인을 알려 주고 사용자가 바로 수행�
 
 | 요소 | 요소 | 설정 |
 |:---|:---|:---|
-| 제목 섹션 | [페이지 제목](/ko/smart/composite/page-header/) | 레코드가 없을 때는 `count`와 `actions` 안의 버튼을 숨깁니다. 빈 상태 화면에서 한 가지 작업만 제공합니다. |
+| 섹션 제목 | [페이지 헤더](/ko/smart/composite/page-header/) | 레코드가 없을 때는 `count`와 `actions` 안의 버튼을 숨깁니다. 빈 상태 화면에서 한 가지 작업만 제공합니다. |
 | 빈 스크린 | [텅 빈 상태](/ko/smart/feedback/empty-state/) | `kind="no-data"` `size="2"` `heading-level="2"`, 자신의 `heading` 및 `text` |
 | 첫 행동 | [버튼](/ko/smart/actions/buttons/) | 슬롯에 `actions`묵묵의 모습을 보며 |
 | 공간 | 프레임 워크 | `radius-surface border border-outline-variant` 미래의 목록에 |

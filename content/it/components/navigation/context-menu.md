@@ -6,7 +6,7 @@ profile: reference
 
 # Menu contestuale
 
-:badge[sf-context-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.19.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-context-menu]{value=1.19.1 variant=outline scheme=on-surface size=1/2}
 
 Il menu contestuale è un pannello in rilievo con le azioni disponibili per una riga di tabella, un file o una scheda. La sua larghezza si adatta alla voce più lunga. Per scegliere un valore in un modulo usa il [menu a discesa](/it/components/navigation/dropdown/).
 

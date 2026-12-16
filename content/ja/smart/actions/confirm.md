@@ -5,7 +5,7 @@ description: "操作する場所で結果を説明して確認を求め、処理
 
 # 操作の確認
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 ファイルの行で削除を確認したり、参加者の除外や表示のリセットを尋ねたりできます。質問と二つの回答、処理中の表示、操作結果を示します。実際の処理を実行するのはページ側です。
 
@@ -230,13 +230,13 @@ Tab で回答へ移り、Enter またはスペースで選択します。開い�
 
 | | |
 |:---|:---|
-| タグ | `<sf-confirm>`、契約 `smart.confirm`、バージョン `1.6.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-confirm>`、契約 `smart.confirm`、バージョン `1.6.2` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 質問文でグループに名前を付けます。Tab で回答を移動し、Enter・スペースで回答、Escape でキャンセルします。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm` |
 
 ## 関連項目
 

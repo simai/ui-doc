@@ -6,7 +6,7 @@ profile: reference
 
 # ドロワー
 
-:badge[sf-drawer]{variant=outline scheme=on-surface size=1/2} :badge[1.22.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-drawer]{value=1.22.6 variant=outline scheme=on-surface size=1/2}
 
 ドロワーは画面の端から現れるパネルです。既定では背景を暗くしてページの手前に開きます。非モーダルのパネル（`modal="false"`）、ページに固定するカラム（`docked`）、下から開くシート（`placement="bottom"`）にもできます。フィルター、レコードの詳細、フォームのヒント、ページエディターのブロックライブラリやプロパティに適しています。`modal` は独立したモードではなく、他の設定と組み合わせられます。
 
@@ -292,13 +292,13 @@ profile: reference
 
 | | |
 |:---|:---|
-| タグ | `<sf-drawer>`、契約 `smart.drawer`、バージョン `1.22.2` |
-| 提供バージョン | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-drawer>`、契約 `smart.drawer`、バージョン `1.22.6` |
+| 提供バージョン | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | プレビュー: 今後のバージョンで変更される可能性があります。製品で使用されています。 |
 | コードの読み込み前 | 読み込み前のプレースホルダーはありません。詳しくは[読み込み前の領域の確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ダイアログウィンドウとして読み込まれます；サブミットが必要ですまたは `aria-label`；キーボードから： `Tab`, `Shift+Tab`, `Esc`. |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/drawer` |
-| クラスの定義 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-drawer` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/drawer` |
+| クラスの定義 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-drawer` |
 
 ## 関連項目
 

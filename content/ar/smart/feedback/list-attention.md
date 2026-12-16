@@ -5,7 +5,7 @@ description: "اعرض المشكلات التي تتطلّب تدخلًا بت�
 
 # العناصر التي تحتاج إلى انتباه
 
-:badge[sf-list-attention]{variant=outline scheme=on-surface size=1/2} :badge[1.4.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-attention]{value=1.4.5 variant=outline scheme=on-surface size=1/2}
 
 استخدم هذه القائمة على شاشة نظرة عامة لصحة الخادم أو فحص الموقع أو أخطاء الاستيراد أو الترحيل أو الاستعداد للترقية أو سلامة التخزين أو ملخص لأخطاء النموذج. يعطي العنوان عدد المشكلات. يعرض كل صف حالة وعنوانًا وشرحًا موجزًا وإجراءً واحدًا، مع أكثر المشكلات خطورة أولاً. يمكن أن تختفي القائمة تمامًا عندما لا توجد مشكلات.
 
@@ -158,12 +158,12 @@ list.addEventListener('sf-list-attention-apply', async (event) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-list-attention>`، عقد `smart.list-attention` الإصدار `1.4.5` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمنطقة صفحة اسمه. علامة التبويب يزور ارتباط الكائن كل عنصر, عمل, و “ — ” زر, ثم تحقق مرة أخرى وجميع القضايا في تذييل الصفحة. أدخل يلي الروابط. أدخل أو الفضاء ينشط أزرار. في القائمة, مفاتيح الأسهم نقل التحديد, أدخل يختار, ويغلق الهروب عليه ويعيد التركيز. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-attention` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-attention` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-attention` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-attention` |
 
 ## انظر أيضًا
 

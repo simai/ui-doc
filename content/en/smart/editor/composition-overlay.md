@@ -5,7 +5,7 @@ description: "Display outlines, labels, an action toolbar, insertion points, and
 
 # Editor overlay
 
-:badge[sf-editor-overlay]{variant=outline scheme=on-surface size=1/2} :badge[1.12.12]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor-overlay]{value=1.12.13 variant=outline scheme=on-surface size=1/2}
 
 The editor overlay lets users edit a page in place. Over a page rendered from a Composition Document, it displays hover and selection outlines, a block label and badges, an action toolbar, an insertion point between blocks, and a structure tree for keyboard navigation. The overlay leaves the rendered page intact, so the published page is the same whether the editor is open or closed.
 
@@ -47,12 +47,6 @@ The toolbar starts with the selected block’s icon and name from `describe(node
 - `disabled` dims a button in place and disables its shortcut. Adjacent buttons keep their positions.
 - `tone: 'danger'` changes the hover color only.
 - An action with the `drag_indicator` icon acts as the block’s drag handle (see “Insertion and moving”).
-
-On phones (below `sm`, 32rem), the toolbar becomes a strip at the bottom of the screen with 44 px buttons and a “+” that adds a block after the selection. This strip has no drag handle.
-
-Activating a button sends `sf-editor-overlay-apply` with `{action, scope: 'entry', ids}`. The application decides how to apply the action to the node. The toolbar updates buttons in place by `id`. Repeated `setActions` calls preserve focus and the tooltip, so you can call it after every change.
-
-The `placement` attribute positions the toolbar. With `top` (default), it sits above the block, aligned to the right. This works at any width and keeps the block visible. To leave room above the first block, give the scrollable region top padding at least equal to the toolbar height (40 px) plus the gap. Otherwise the toolbar sits below that block. Use `side` when the application generally has space beside the block. If the toolbar does not fit there, it moves above the block. For a block taller than the screen, the toolbar sticks to the region’s edge while the block remains visible.
 
 Select a paragraph and use the toolbar to move, duplicate, or delete it. The corresponding keyboard shortcuts are `⌥↑`, `⌥↓`, `⌘D`, and `⌫`. A move button dims in place when the paragraph cannot move further in that direction.
 
@@ -189,13 +183,13 @@ Events bubble from the element. Event names use verbs from the [shared vocabular
 
 | | |
 |:---|:---|
-| Tag | `<sf-editor-overlay>`, contract `smart.editor-overlay` version `1.12.12` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-editor-overlay>`, contract `smart.editor-overlay` version `1.12.13` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Works in Studio and may change in future releases. Product use has yet to be verified. |
 | Before code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a tree. Supply a label or `aria-label`. Keyboard controls: `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `Space`, and `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-overlay` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-overlay` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/editor-overlay` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-editor-overlay` |
 
 ## See also
 

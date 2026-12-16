@@ -5,13 +5,14 @@ description: "패키지 설치, 번들러 설정, 백엔드 코드 없이 첫 �
 
 # 빠른 시작
 
-브라우저, 텍스트 편집기, 로컬 HTTP 서버가 필요합니다. 프레임워크 파일은 CDN에서 불러옵니다.
+첫 페이지에는 패키지 설치, 빌드 도구, 서버 측 코드가 필요하지 않습니다. 브라우저, 텍스트 편집기, 로컬 HTTP 서버가 있으면 됩니다. 프레임워크 파일은 CDN에서 불러옵니다.
+페이지는 UTF-8 인코딩이어야 합니다. SIMAI Framework는 UTF-8만 지원하며 windows-1251 같은 다른 인코딩은 지원하지 않습니다.
 
 ## Core로 페이지 만들기
 
 다음 예제는 Core 스타일과 토큰, 유틸리티, 클래스 기반 컴포넌트로 구성한 최소한의 페이지입니다.
 
-빈 폴더를 만들고 다음 내용을 `index.html`로 저장합니다. CDN은 npm 패키지 `@simai-studio/ui`의 파일을 제공합니다. 세 URL 모두 릴리스 `ui-22467e65a6a9`에 해당하는 버전 `5.20261203.445`을 고정합니다. 다른 릴리스를 사용할 때는 세 주소의 버전을 함께 바꾸세요. [릴리스 고정](/ko/guide/connection/versions/)
+빈 폴더를 만들고 다음 내용을 `index.html`로 저장합니다. CDN은 npm 패키지 `@simai-studio/ui`의 파일을 제공합니다. 세 URL 모두 릴리스 `ui-87018fb0417e`에 해당하는 버전 `5.20261213.2224`을 고정합니다. 다른 릴리스를 사용할 때는 세 주소의 버전을 함께 바꾸세요([릴리스 고정](/ko/guide/connection/versions/)):
 
 ```html
 <!doctype html>
@@ -21,7 +22,7 @@ description: "패키지 설치, 번들러 설정, 백엔드 코드 없이 첫 �
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>첫 SIMAI Framework 페이지</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +38,8 @@ description: "패키지 설치, 번들러 설정, 백엔드 코드 없이 첫 �
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

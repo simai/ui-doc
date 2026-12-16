@@ -6,7 +6,7 @@ profile: reference
 
 # 아코디언
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 아코디언은 제목을 기준으로 콘텐츠를 펼치거나 접습니다. FAQ, 세부 정보, 설정처럼 서로 독립적인 섹션이 많을 때 문서 구조를 유지하면서 페이지 길이를 줄일 수 있습니다.
 

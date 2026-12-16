@@ -5,7 +5,7 @@ description: "Come visualizzare e modificare i campi di un record nella scheda d
 
 # Scheda del record
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{value=1.33.2 variant=outline scheme=on-surface size=1/2}
 
 La scheda delle proprietà rappresenta un solo oggetto, come un ordine, un prodotto, un profilo o le impostazioni del sito. I campi sono raggruppati in aree e le aree in sezioni. L’utente consulta la scheda e modifica un’intera area; l’applicazione salva le modifiche in un’unica operazione. Per più record usa [vista dei dati](/it/sets/view/table/).
 
@@ -296,7 +296,7 @@ Il componente utilizza il linguaggio di pagina per pulsanti, suggerimenti e stat
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-b3726e054f88`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-b3726e054f88`, costruito contro la versione di Framework  `ui-87018fb0417e`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

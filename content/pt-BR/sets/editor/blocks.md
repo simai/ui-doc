@@ -18,7 +18,7 @@ Blocos personalizados usam os formatos existentes do SIMAI Framework:
 
 O conjunto de ferramentas está disponível no repositório do SIMAI Framework, na pasta [`kits/block/`](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block): um modelo inicial, um gerador e uma verificação que o desenvolvedor executa em seu bloco. O link direciona para o código fonte do release `ui-1ed6b6c9a040`, onde esta documentação está contida. Essas ferramentas estão fora do código fonte do SIMAI Framework (`src/`) e não fazem parte da entrega, nem alteram as versões dos módulos.
 
-Exemplos de blocos criados apenas com as ferramentas de configuração: `sample.quote` (citação do autor) e `sample.cards` (bloco de dados: posição no catálogo, opções, parâmetros de layout, local nomeado e vinculação aa aplicação). Estão localizados em `src/core/kits/block/` e fazem parte da entrega completa: `distr/core/kits/block/sample-quote/` e `distr/core/kits/block/sample-cards/` no pacote `@simai-studio/ui`. A aplicação pode carregá-los a partir de um CDN, por exemplo `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
+Exemplos de blocos criados apenas com as ferramentas de configuração: `sample.quote` (citação do autor) e `sample.cards` (bloco de dados: posição no catálogo, opções, parâmetros de layout, local nomeado e vinculação aa aplicação). Estão localizados em `src/core/kits/block/` e fazem parte da entrega completa: `distr/core/kits/block/sample-quote/` e `distr/core/kits/block/sample-cards/` no pacote `@simai-studio/ui`. A aplicação pode carregá-los a partir de um CDN, por exemplo `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/kits/block/sample-quote/type.json`.
 
 ## Início rápido
 
@@ -87,6 +87,11 @@ Forneça um campo para cada parâmetro e cada chave de dados escalar que o nó r
 | inteiro | `integer` 1 | Nenhuma. Requer `min` e `max`. | Campo de número |
 | Texto | `string` 2 | Nenhuma. Requer `max_length` (até 2000). | Campo de texto |
 | Interruptor | `boolean` 1 | não | Interruptor. Omite `false` ao escrever o valor. |
+
+Duas chaves de campo opcionais:
+
+- `property.format: "media"`: o campo contém um endereço que o host pode preencher a partir do seu armazenamento; o upload gera uma referência `media:<id>`. Um endereço comum nesse campo também é válido. É assim que são declarados `src` em `content.figure` e `content.media` e `href` em `content.file`.
+- `each: "column"`: um valor por coluna da tabela: uma matriz, com uma entrada para cada coluna do campo de tabela do bloco, e cada entrada segue o tipo do campo. Só escolha e número inteiro permitem isso (caso contrário, `editor_each_kind`), e o campo de tabela deve estar ao lado, não ser o próprio campo (`editor_each_no_table`). Esse campo é editado junto com a tabela: ele não tem campo de formulário alternativo. Um único valor em vez de uma matriz é aceito e vale para cada coluna.
 
 Defina `owner` para o proprietário do bloco (`<produto>/<nome>`). Os campos integrados pertencem ao `simai/framework`. Um proprietário incorreto produz `editor_owner_foreign`. Etiquetas da loja em `words.json`. Para cada idioma, forneça `label_key`, `help_key` e `<label_key>.<choice>` para cada escolha. A aplicação registra-los como qualquer componente de cordas localizadas:
 

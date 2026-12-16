@@ -6,7 +6,7 @@ profile: reference
 
 # Botones
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.23.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.25.0 variant=outline scheme=on-surface size=1/2}
 
 Un botón ejecuta una acción en la página actual, como guardar cambios, enviar un formulario o confirmar una selección. Para navegar a otra página, usa un enlace. Para una acción sin etiqueta visible, usa un [botón de icono](/es/components/actions/icon-buttons/).
 
@@ -212,7 +212,7 @@ whenLoader(() => SF.Loader.ready('Buttons', (Buttons) => {
 | :--- | :--- |
 | Bloque | `sf-button` |
 | Partes | `sf-button-shortcut`, `sf-button-spinner`, `sf-button-spinner--overlay`, `sf-button-split`, `sf-button-split--full-width`, `sf-button-state-loading`, `sf-button-text-container` |
-| Modificadores | `sf-button--danger`, `sf-button--default`, `sf-button--full-width`, `sf-button--ghost`, `sf-button--height-high`, `sf-button--height-highest`, `sf-button--height-low`, `sf-button--loading`, `sf-button--on-surface`, `sf-button--outline`, `sf-button--plain`, `sf-button--pressed`, `sf-button--primary`, `sf-button--tonal`, `sf-button--truncate` |
+| Modificadores | `sf-button--danger`, `sf-button--default`, `sf-button--full-width`, `sf-button--ghost`, `sf-button--height-high`, `sf-button--height-highest`, `sf-button--height-low`, `sf-button--hyphens`, `sf-button--loading`, `sf-button--on-surface`, `sf-button--outline`, `sf-button--plain`, `sf-button--pressed`, `sf-button--primary`, `sf-button--tonal`, `sf-button--truncate` |
 | Tamaños | `sf-button--size-1`, `sf-button--size-1/2`, `sf-button--size-1/3`, `sf-button--size-2`, `sf-button--size-3` |
 
 Las clases y las variables proceden del CSS de esta versión y se actualizan con él.
@@ -265,8 +265,8 @@ Las demás variables son internas. Los modificadores les asignan valores y las p
 | `--sf-button--join-ink` | Sin valor predeterminado. Lo asignan los modificadores, por ejemplo `.sf-button.sf-button--default.sf-button--primary`: `var(--sf-button-color, var(--sf-on-primary))` | `border-inline-end-color` |
 | `--sf-button--on-place-ink` | Sin valor predeterminado. Lo asignan los modificadores, por ejemplo `.sf-button.sf-button--default:is(.sf-button--on-surface, .sf-button--secondary, .sf-button--surface:where(:not(.sf-button--danger):not(.sf-button--error)))`: `color-mix(in srgb, var(--sf-on-primary), var(--sf-place--ink) 0%)` | `--sf-button-text-container--color`, `--sf-icon--color`, `--sf-button--join-ink`, `--sf-button--focus-ink` |
 | `--sf-button--padding-bottom` | Sin valor predeterminado. Lo asignan los modificadores, por ejemplo `.sf-button--size-1`: `var(--sf-button-padding-block, var(--sf-ui-1--space-y-tightness-default))` | `padding-bottom`, `--sf-button--padding-inline-end` |
-| `--sf-button--padding-inline-end` | Sin valor predeterminado. Lo asignan los modificadores, por ejemplo `.sf-button--size-1`: `var(--sf-button-padding-inline, var(--sf-ui-1--space-x))` | `padding-inline-end` |
-| `--sf-button--padding-inline-start` | Sin valor predeterminado. Lo asignan los modificadores, por ejemplo `.sf-button--size-1`: `var(--sf-button-padding-inline, var(--sf-ui-1--space-x))` | `padding-inline-start` |
+| `--sf-button--padding-inline-end` | Sin valor predeterminado. Lo asignan los modificadores, por ejemplo `.sf-button--size-1`: `var(--sf-button-padding-inline, var(--sf-ui-1--space-x))` | `padding-inline-end`, `min-width`, `min-inline-size` |
+| `--sf-button--padding-inline-start` | Sin valor predeterminado. Lo asignan los modificadores, por ejemplo `.sf-button--size-1`: `var(--sf-button-padding-inline, var(--sf-ui-1--space-x))` | `padding-inline-start`, `min-width`, `min-inline-size` |
 | `--sf-button--padding-top` | Sin valor predeterminado. Lo asignan los modificadores, por ejemplo `.sf-button--size-1`: `var(--sf-button-padding-block, var(--sf-ui-1--space-y-tightness-default))` | `padding-top`, `--sf-button--padding-inline-start`, `--sf-button--padding-inline-end` |
 | `--sf-button--radius` | `var(--sf-button-radius, var(--sf-radius--ui))` | `border-end-end-radius`, `border-end-start-radius`, `border-start-end-radius`, `border-start-start-radius` |
 | `--sf-button-spinner--size` | `var(--sf-icon-size-3)` | `--sf-loader-svg-width`, `--sf-loader-svg-height`, `width`, `inline-size`, `height`, `block-size` |

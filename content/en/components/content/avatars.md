@@ -6,7 +6,7 @@ profile: reference
 
 # Avatars
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.12.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.12.2 variant=outline scheme=on-surface size=1/2}
 
 An avatar helps users recognize a person, organization, or system object by its photo, initials, or icon. It represents an identity. Wrap it in a link or button to make it interactive.
 
@@ -115,7 +115,7 @@ Use `sf-avatar-group` for a stack of participants. Avatars overlap inside `sf-av
 
 `sf-avatar-card--square`, `sf-avatar-card--portrait` • [Reference](#classes)
 
-Use `sf-avatar-card` to show a large photo with a name (`sf-avatar-card-title`) and a line of text (`sf-avatar-card-row`) below it. Use `sf-avatar-card--square` for a 1:1 image and `sf-avatar-card--portrait` for 9:16. Utilities set the card surface and padding.
+Use `sf-avatar-card` to show a large photo with a name (`sf-avatar-card-title`) and a line of text (`sf-avatar-card-row`) below it. Use `sf-avatar-card--square` for a 1:1 image and `sf-avatar-card--portrait` for 3:4. Utilities set the card surface and padding.
 
 :::example {id="components/avatars/cards" label="Card"}
 :::

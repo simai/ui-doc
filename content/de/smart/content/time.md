@@ -5,7 +5,7 @@ description: "Formatiert Zeitpunkte passend zum Kontext. Zeigt etwa „vor 28 Mi
 
 # Zeitangabe
 
-:badge[sf-time]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-time]{value=1.8.4 variant=outline scheme=on-surface size=1/2}
 
 Die Komponente zeigt Zeitpunkte in einer Form an, die zum Kontext passt. In der ersten Stunde steht etwa „vor 28 Minuten“, für heute eine Uhrzeit, für gestern „gestern, 19:40“, für das laufende Jahr Tag und Monat und für frühere Jahre das Jahr. Der Tooltip zeigt das genaue Datum mit Uhrzeit beim Überfahren und beim Fokussieren mit `Tab`. Verwenden Sie die Zeitangabe für Nachrichten, den Bearbeitungszeitpunkt in einem Datensatz, Protokollspalten, Dateiversionen und Benachrichtigungen. SIMAI Framework verwendet überall dieselben Formate in der Sprache der Seite.
 
@@ -134,12 +134,12 @@ Die Komponente löst keine eigenen Ereignisse aus. Gemeinsame Ereignisse stehen 
 | | |
 |:---|:---|
 | Tag | `<sf-time>`, Vertrag `smart.time`, Version `1.8.4` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Rolle `time`. Empfohlen ist eine Beschriftung oder `aria-label`. Außerhalb von Links oder Schaltflächen erreicht `Tab` die Zeitangabe mit Tooltip und zeigt den genauen Zeitpunkt. `Escape` schließt den Tooltip. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/time` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-time` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/time` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-time` |
 
 ## Siehe auch
 

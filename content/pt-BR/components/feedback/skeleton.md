@@ -6,7 +6,7 @@ profile: reference
 
 # Esqueleto de carregamento
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 O esqueleto de carregamento reserva espaço e reproduz a forma do conteúdo que virá, como linhas de texto, um avatar ou uma imagem. Assim, o layout permanece estável quando os dados chegam. Para uma operação curta sem layout previsível, use [indicador giratório](/pt-br/components/feedback/spinner/). Se não houver dados, use [marcador de local](/pt-br/components/feedback/placeholder/).
 

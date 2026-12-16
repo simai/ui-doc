@@ -5,7 +5,7 @@ description: "Peça confirmação no contexto da ação, explique as consequênc
 
 # Confirmação
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Peça confirmação onde o usuário está trabalhando, por exemplo na linha de um arquivo a excluir, ao remover um participante ou ao restaurar a aparência de uma seção. Explique o que vai acontecer, ofereça duas respostas e mostre o progresso e o resultado. O clique apenas informa a resposta do usuário. A página executa a ação.
 
@@ -230,13 +230,13 @@ Os nomes das variáveis públicas estão estáveis. Defina os seus valores no el
 
 | | |
 |:---|:---|
-| Tag | `<sf-confirm>`, contrato `smart.confirm` versão `1.6.0` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-confirm>`, contrato `smart.confirm` versão `1.6.2` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, sujeito a mudanças nas próximas versões. Requer um aplicativo conectado por uma porta. |
 | Antes do código carregar | No placeholder. Veja [Layout antes do carregamento do código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Os leitores de tela anunciam o componente como um grupo. O componente fornece o seu próprio nome. Teclas de navegação: `Tab`, `Enter`, `Space` e `Esc`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm` |
 
 ## Veja também
 

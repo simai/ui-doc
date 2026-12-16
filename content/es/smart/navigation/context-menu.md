@@ -5,7 +5,7 @@ description: "Ofrece una lista breve de acciones sobre un elemento con la navega
 
 # Menú contextual
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{value=1.29.1 variant=outline scheme=on-surface size=1/2}
 
 El menú contextual ofrece una lista breve de acciones sobre una página, una fila de tabla, un archivo o un perfil. Sus elementos se pueden recorrer con el teclado. Pasa las entradas como datos y llama a `openFor` para abrir junto a un botón un menú que gestione sus propias interacciones. Para elegir valores de formulario, usa [Lista desplegable](/es/smart/navigation/dropdown/). Para un panel dedicado a la configuración, usa [Ajustes](/es/smart/navigation/settings/).
 
@@ -57,6 +57,18 @@ Alternativamente, establece `items` en un array de objetos `{component, props}`.
 Elige `size="1/2"` (predeterminado) o `size="1"`. Las filas coinciden con un campo de tamaño igual. Texto, iconos, padding, búsqueda y pie de página se escalan juntos. Submenús heredan el tamaño del menú padre.
 
 :::example {id="smart-components/context-menu/sizes" label="Menús de tamaño 1/2 y 1"}
+:::
+
+### Densidad
+
+`data-sf-density` • [densidad](/es/guide/size-and-type/density/)
+
+Con densidad compacta (`data-sf-density="compact"` en la raíz de la pantalla o
+del panel), las filas del menú bajan un nivel junto con los botones y los campos. No hay un
+atributo de densidad propio; un `size` explícito prevalece sobre la densidad. En el
+móvil ambas muestras son iguales: allí la densidad no tiene efecto.
+
+:::example {id="smart-components/context-menu/density" label="Normal y compacta" preview=inline}
 :::
 
 ## Estados
@@ -334,13 +346,13 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 
 | | |
 |:---|:---|
-| Etiqueta | `<sf-menu-context>`, contrato `smart.menu-context` versión `1.28.2` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-menu-context>`, contrato `smart.menu-context` versión `1.29.1` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | Sin bloque provisional. Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Menú nombrado. Proporciona una etiqueta o `aria-label`. Soporta `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Space`, `Esc`, `Tab` y typeahead. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu-context` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu-context` |
 
 ## Véase también
 

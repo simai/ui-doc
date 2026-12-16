@@ -6,7 +6,7 @@ profile: reference
 
 # Admin Menu 기반
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 관리자 애플리케이션의 사이드 탐색에서는 아이콘과 함께 섹션이 표시됩니다. 사용자는 하위 패널을 열고 이름으로 항목을 검색하거나 메뉴를 좁은 아이콘 열로 축소할 수 있습니다. 화면에 다 들어가지 않는 항목도 확인할 수 있습니다. 검색과 설정을 포함한 완성형 기능에는 [관리자 메뉴](/ko/sets/admin/admin-menu/) Smart 컴포넌트를, 일반 사이트 탐색에는 [메뉴](/ko/components/navigation/menu/)를 사용하세요.
 

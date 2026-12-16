@@ -6,7 +6,7 @@ profile: reference
 
 # Dateivorschau
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 Die Dateivorschau zeigt eine ausgewählte oder angehängte Datei als Zeile mit Typsymbol oder Vorschaubild, Namen, Größe und Aktionen. Verwenden Sie sie in Anhangslisten oder vor dem Absenden eines Formulars. Für Übertragungsfortschritt und erneutes Hochladen verwenden Sie den [Dateiupload](/de/components/forms/file-upload/).
 

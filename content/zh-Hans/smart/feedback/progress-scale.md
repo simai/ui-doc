@@ -5,7 +5,7 @@ description: "用分段刻度显示已知进度：百分比使用十段，等级
 
 # 刻度进度条
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{value=1.5.1 variant=outline scheme=on-surface size=1/2}
 
 刻度进度条默认用十格表示已知完成比例，设置 `steps` 后可按 2 至 10 个等级显示。适合无需精确到百分比的情形，例如个人资料完成度、准备阶段或空间占用。要连续显示上传进度，请使用[进度条](/zh-hans/smart/feedback/progress-bar/)。
 
@@ -135,12 +135,12 @@ description: "用分段刻度显示已知进度：百分比使用十段，等级
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-progress-scale>`，契约 `smart.progress-scale`，版本 `1.5.1` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段，后续版本可能调整。已按组件自身的使用场景编写文档并完成测试，尚未在产品中验证。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为进度指示器。须提供标签或 `aria-label`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-scale` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-scale` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-scale` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-scale` |
 
 ## 另请参阅
 

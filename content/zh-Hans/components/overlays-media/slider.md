@@ -6,7 +6,7 @@ profile: reference
 
 # 内容滑块
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[2.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=2.2.0 variant=outline scheme=on-surface size=1/2}
 
 内容滑块依次展示图片、卡片或其他同等地位的滑块，通过箭头和点位进行翻页。适用于不需要一次性查看所有滑块的场景；普通列表或网格无法替代此组件。
 

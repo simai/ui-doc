@@ -5,7 +5,7 @@ description: "Den Pfad von der Startseite zur aktuellen Seite anzeigen und lange
 
 # Brotkrumennavigation
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.2.11]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.2.11 variant=outline scheme=on-surface size=1/2}
 
 Die Brotkrumennavigation zeigt, wo die aktuelle Seite in der Hierarchie der Website liegt. Sie verlinkt die übergeordneten Seiten und endet mit dem Namen der aktuellen Seite. Lange Pfade werden automatisch eingeklappt. Übergeben Sie den Pfad als Zeichenfolge oder als strukturierte Daten. Die Navigation eignet sich ab der dritten Ebene, wenn Besucher zu einem übergeordneten Bereich zurückkehren möchten.
 
@@ -159,12 +159,12 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 | | |
 |:---|:---|
 | Tag | `<sf-breadcrumbs>`, Vertrag `smart.breadcrumbs`, Version `1.2.11` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="line"` einen zeilenförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Navigationsbereich. Vergeben Sie eine Beschriftung oder ein `aria-label`. Tab bewegt den Fokus. Eingabe aktiviert Links. Eingabe und Leertaste aktivieren die Schaltfläche (…). |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/breadcrumbs` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-breadcrumbs` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/breadcrumbs` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-breadcrumbs` |
 
 ## Siehe auch
 

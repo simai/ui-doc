@@ -5,7 +5,7 @@ description: "Crea la navigazione del sito da dati o collegamenti, in una colonn
 
 # Menu
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 Il menu permette di navigare fra sezioni e sottosezioni di un sito o di un’area personale. Indica la pagina corrente e apre o chiude i rami. Puoi fornirgli dati o collegamenti annidati e collocarlo nell’intestazione, in una barra laterale o in un sommario. Per le azioni su un oggetto usa il [menu contestuale](/it/smart/navigation/context-menu/). Per la navigazione completa del pannello amministrativo vedi [Menu di amministrazione](/it/sets/admin/admin-menu/).
 
@@ -155,6 +155,16 @@ Con `disabled: true` la voce non può essere attivata.
 
 ## Comportamento
 
+### Dati da una sorgente
+
+`data-sf-source` • `data-sf-fields`
+
+Con l’attributo `data-sf-source` il menu legge da solo le proprie voci da una sorgente sul server. Mentre sono in arrivo, al posto del menu c’è una riga con spinner «Caricamento menu» e `aria-busy`; in un menu compresso in un pulsante questa riga si trova nel pannello del pulsante. Se la lettura non riesce: «Impossibile caricare il menu» con «Riprova», «Accesso negato» oppure la frase del server. Senza sorgente lo stesso si attiva con l’impostazione `loading` e il metodo `loadFailed()`. Per i dettagli vedi [Dati di pagina](/it/guide/smart-components/data/#dati-di-pagina-data-sf-source).
+
+```html
+<sf-menu label="Sezioni" data-sf-source="navigation" data-sf-endpoint="/data"></sf-menu>
+```
+
 ### Navigazione ed eventi
 
 Prima di seguire un collegamento, il menu emette `sf-menu-navigate` con `id`, `href` e `item`. Annullalo per navigare tramite il router della pagina. I clic con modificatori e con il pulsante centrale mantengono il comportamento nativo. `sf-menu-toggle` segnala l’apertura e la chiusura dei rami.
@@ -186,6 +196,7 @@ Usa `open(id)`, `close(id)`, `toggle(id)`, `isOpen(id)` e `closeAll()`. I primi 
 
 | Attributo | Tipo | Predefinito | Valori | Funzione |
 |:---|:---|:---|:---|:---|
+| `loading` | sì/no | no | — | Prima lettura in corso: al posto del menu vuoto, una riga con spinner e «Caricamento menu» (sf-empty-state processing inline, `loading-text`), con `aria-busy`. Termina con `items` e `load-failed`; la sorgente sf.data (`data-sf-source`) la imposta da sola. Quando il menu è compresso in un pulsante, la riga si trova nel pannello che il pulsante apre. |
 | `orientation` | stringa | `vertical` | `vertical`, `horizontal` | Voci principali in colonna o in riga. |
 | `appearance` | stringa | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | `default` mostra il menu del sito come navigazione, con righe senza cornice e una pagina corrente evidenziata da uno sfondo in colonna o da una linea di 2 px nell’intestazione. `documentation-tree` è un albero senza bordi con un rientro per livello. `rail` è il vecchio nome di `first-level="rail"`, valido fino al 1º gennaio 2027. Mostra le icone del primo livello con i relativi nomi nei suggerimenti e apre i rami in pannelli flottanti. `SF.deprecations` lo registra come `value-menu-appearance-rail-to-first-level`. `navigation` mostra le sezioni dell’intestazione in riga o colonna secondo `orientation`. Le righe non hanno bordi né sfondo a riposo. Al passaggio del puntatore compare il livello di stato e un indicatore contrassegna la pagina corrente. `framed` conserva il precedente stile predefinito, con un bordo da 1 px su ogni riga e senza indicatore per la pagina corrente. È valido fino al 1º gennaio 2027 e la classe risultante `sf-menu--framed` viene registrata come `class-c238-menu-default-navigation`. Il vecchio valore `compact` resta un alias di `rail` fino al 1º gennaio 2027 ed è registrato come `value-menu-appearance-compact-to-rail`. Ora `compact` riguarda solo la densità. |
 | `first-level` | stringa | `expanded` | `expanded`, `overlay`, `rail` | Controlla il primo livello su computer. `expanded` mostra nomi e icone nel flusso normale. `overlay` mostra una barra di icone. Se il puntatore vi rimane per 300 ms o se il focus vi entra da tastiera, il primo livello si espande sopra il contenuto, nel livello superiore. Si chiude 150 ms dopo l’uscita del puntatore. `rail` mostra solo le icone, con nomi e conteggi nei suggerimenti, e apre il secondo livello in pannelli flottanti. Su tablet, da md a xl, `adapt="auto"` sostituisce `expanded` con `overlay` (R10). Su telefono, un menu verticale si apre in un pannello a scomparsa tramite il pulsante «Menu», salvo con `collapse="none"` (R11). Su schermi tattili, `overlay` si comporta come `rail` (R14). `data-first-level` indica la modalità effettiva (`expanded`, `overlay`, `rail` o `drawer`) e `data-resolved` indica le regole che l’hanno modificata. |
@@ -230,6 +241,7 @@ A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per es
 | `toggle(args: object\|string)` | oggetto | Alterna lo stato di apertura del ramo. |
 | `closeAll()` | oggetto | Chiude tutti i rami aperti. |
 | `isOpen(id: string)` | booleano | Indica se il ramo con questo ID è aperto. |
+| `loadFailed(args: object)` | oggetto | La prima lettura non è riuscita e non c’è nulla da mostrare: al posto del menu vuoto compare una riga di errore, come in sf-search (sf-empty-state inline). `error`: sorgente non disponibile, «Impossibile caricare il menu» e «Riprova», che invia `retry`; `no-access`: accesso negato; `refused`: frase dell’host (`text`), nulla da premere. Gli `items` successivi la rimuovono. La sorgente sf.data (`data-sf-source`) la chiama da sola. |
 | `toggleCollapsed()` | oggetto | Esegue la stessa azione di Cmd/Ctrl+B. Passa da `expanded` a `rail` e viceversa, oppure fissa `overlay` espanso nel flusso o lo sgancia. Salva lo stato con `remember`. Restituisce `applied` o rifiuta con `drawer` per il pannello su telefono, `row` per il menu orizzontale o `fixed` per l’albero della documentazione. |
 
 ### Eventi
@@ -240,6 +252,7 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 |:---|:---|:---|
 | `sf-menu-navigate` | `{ id: any, href: string, item: object }` | Prima della navigazione a una voce. L’applicazione può annullare l’evento e gestire il percorso. |
 | `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method" \| "adapt", item: object\|null, layer?: "overlay" \| "drawer" \| "flyout" \| "panel" \| "inline" }` | Apertura o chiusura di un ramo. Include `id` e `item` del ramo (`null` per il pannello aperto dal pulsante di un menu compresso), `open` e `source`. `user` comprende l’attivazione, la tastiera, la sosta o l’uscita del puntatore e lo spostamento del focus fuori dal menu. `method` comprende `open`, `close`, `toggle` e `closeAll`. Si attiva una volta per ciascun ramo che cambia. `layer` indica cosa si è aperto: `overlay` o `drawer` con `id` e `item` nulli, `flyout` con l’ID della voce radice, `panel` per un menu orizzontale o un pannello aperto da un pulsante, e `inline` per un ramo verticale o l’ingresso in modalità `drill`. |
+| `sf-menu-retry` | oggetto vuoto | «Riprova» nell’errore (`load-failed error`; vocabolario §5, `retry`): il componente mostra l’indicatore di caricamento e l’host ripete la stessa richiesta (la sorgente sf.data lo fa da sola). Annullare l’evento lascia l’errore. |
 | `sf-menu-overflow` | `{ hidden: array, fits: boolean }` | Cambia l’insieme delle voci spostate nel menu delle eccedenze. |
 | `sf-menu-search` | `{ query: string, count: number }` | La ricerca filtra le voci della colonna. |
 | `sf-menu-layout` | `{ firstLevel: "expanded" \| "overlay" \| "rail" \| "drawer", branches: "inline" \| "flyout" \| "drill" \| "column" \| "row", panels: "one" \| "two", side: "start" \| "end", collapsed: boolean, resolved: array, source: "user" \| "adapt" \| "method" }` | Cambia la disposizione effettiva del menu. Riporta `firstLevel`, `branches`, `panels`, `side`, `collapsed` e `resolved`, gli identificatori delle regole che hanno modificato i valori configurati. `source` vale `user` per Cmd/Ctrl+B o per il pulsante di fissaggio, `adapt` per un cambiamento di larghezza o metodo di input e `method` per `toggleCollapsed()`. L’evento si attiva solo per modifiche successive al primo rendering. |
@@ -248,13 +261,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-menu>`, contratto `smart.menu`, versione `1.17.2` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-menu>`, contratto `smart.menu`, versione `1.18.0` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva lo spazio con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Landmark di navigazione con nome accessibile. Supporta Tab, Invio, Spazio ed Esc. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu` |
 
 ## Vedi anche
 

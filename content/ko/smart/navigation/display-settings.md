@@ -5,7 +5,7 @@ description: "사이트 전체의 글자 크기, 배색, 간격, 이미지, 움�
 
 # 표시 설정
 
-:badge[sf-display-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-display-settings]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 표시 설정은 기기 설정에서 필요한 옵션을 찾기 어려운 방문자에게 더 큰 글자, 다른 배색, 넓은 간격, 회색조 또는 숨긴 이미지, 움직임 중지를 제공합니다. 패널은 선택을 저장하고 SIMAI Framework 코어가 패널이 없는 페이지를 포함한 사이트 전체에 적용합니다. 저시력 사용자를 위한 보기를 제공하는 학교, 도서관, 공공기관이나 글자 크기와 대비를 선택하게 하려는 사이트에 적합합니다. 목적과 접근성 준수의 범위는 [표시 설정](/ko/guide/accessibility/display-settings/)에서 설명합니다.
 
@@ -131,12 +131,12 @@ panel.addEventListener('sf-display-settings-change', (event) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-display-settings>`, 계약 `smart.display-settings` 버전 `1.3.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 그룹으로 읽습니다. 레이블 또는 `aria-label`가 필요합니다. Tab으로 열기 버튼과 패널의 각 버튼에 접근하고 Enter 또는 스페이스로 누릅니다. 열린 `disclosure` 형태의 패널에서 Escape를 누르면 닫히고 버튼으로 포커스가 돌아갑니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/display-settings` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-display-settings` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/display-settings` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-display-settings` |
 
 ## 함께 보기
 

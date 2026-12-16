@@ -5,7 +5,7 @@ description: "Show a dashboard metric with its label, value, change over time, l
 
 # Metric tile
 
-:badge[sf-tile-metric]{variant=outline scheme=on-surface size=1/2} :badge[1.6.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tile-metric]{value=1.6.4 variant=outline scheme=on-surface size=1/2}
 
 A metric tile highlights one number on an admin dashboard or overview page, such as server load, disk quota usage, visitors compared with last week, queue length, or license seats. It can show a label, value and unit, change over time, limit with a scale, and status with a short hint.
 
@@ -172,12 +172,12 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-tile-metric>`, contract `smart.tile-metric`, version `1.6.4` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product verification is pending, and future releases may change the component. |
 | Before the code loads | While the code loads, a block skeleton occupies the component’s space. The server sets `data-sf-skeleton="block"`. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a group. Provide a label or `aria-label`. A linked or actionable tile is one `Tab` stop. `Enter` follows the link. `Enter` or `Space` activates the button. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tile-metric` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tile-metric` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tile-metric` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tile-metric` |
 
 ## See also
 

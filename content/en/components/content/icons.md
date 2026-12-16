@@ -6,7 +6,7 @@ profile: reference
 
 # Icons
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 An icon helps users recognize an action or section, such as a trash can for Delete or a gear for Settings. Place it beside a label or in a button with a familiar symbol. Use a [featured icon](/en/components/content/featured-icon/) to add a colored background.
 

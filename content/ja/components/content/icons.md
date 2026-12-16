@@ -6,7 +6,7 @@ profile: reference
 
 # アイコン
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 アイコン——行動やセクションを素早く識別するための小さな記号。削除にはゴミ箱のアイコン、設定には歯車のアイコンを使用します。ラベルの近くまたはそのアイコンを認識できるボタンに配置します。カラーバージョンの背景では、[アクセントアイコン](/ja/components/content/featured-icon/)で強調されます。
 

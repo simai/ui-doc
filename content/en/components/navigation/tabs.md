@@ -6,7 +6,7 @@ profile: reference
 
 # Tabs
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Tabs show one of several related sections in place. Keep labels short and group sections that describe the same object. For a process with ordered stages, use [steps](/en/components/navigation/step/).
 

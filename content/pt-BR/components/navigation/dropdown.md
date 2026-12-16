@@ -6,7 +6,7 @@ profile: reference
 
 # Menu suspenso
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.18.5 variant=outline scheme=on-surface size=1/2}
 
 O menu suspenso economiza espaço mantendo as opções recolhidas até o usuário escolher um valor. Cada opção tem um rótulo visível e um valor separado, usado pelo código. Para poucas opções que cabem na tela, use [botões de rádio](/pt-br/components/forms/radio/) ou [caixas de seleção](/pt-br/components/forms/checkbox/).
 

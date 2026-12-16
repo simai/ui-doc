@@ -6,7 +6,7 @@ profile: reference
 
 # Mehrzeiliges Textfeld
 
-:badge[sf-textarea]{variant=outline scheme=on-surface size=1/2} :badge[1.9.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-textarea]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 Ein mehrzeiliges Textfeld erfasst Kommentare, Beschreibungen und anderen freien Text mit Zeilenumbrüchen. Für kurze einzeilige Werte verwenden Sie ein [Textfeld](/de/components/forms/inputs/).
 

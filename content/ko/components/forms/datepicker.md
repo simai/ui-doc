@@ -6,7 +6,7 @@ profile: reference
 
 # 날짜 선택기
 
-:badge[sf-datepicker]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-datepicker]{value=1.12.1 variant=outline scheme=on-surface size=1/2}
 
 달력은 한 달의 날짜, 선택한 날짜 또는 기간을 표시합니다. CSS 클래스는 모양을 제공하고 같은 마크업을 구성하는 [스마트 달력 컴포넌트](/ko/smart/forms/datepicker/)가 월 이동, 날짜 선택, 키보드 조작을 처리합니다. 자체 코드나 서버에서 달력을 구성할 때 이 클래스를 사용할 수 있습니다.
 

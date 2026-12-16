@@ -42,7 +42,7 @@ Quando o status é uma das muitas partes de um cartão de solicitação, use mar
 
 ### Status em uma lista de pedidos
 
-Em uma lista de ordem, mostre o status como um tom [crachá](/pt-br/components/feedback/badges/). Mapeie oito estágios para quatro cores de status por significado: aviso para uma ação que o usuário precisa tomar, informações para o progresso normal, sucesso para entrega e erro de cancelamento. Use nomes explícitos de palco para que a cor sirva apenas como sugestão. Atribua uma cor de paleta estática separada à seção do catálogo com `--sf-badge-background-color`, como em [paleta cores](/pt-br/components/feedback/badges/#cores-da-paleta). Mantenha as cores da seção separadas das cores do status.
+Em uma lista de pedidos, mostre o status como um [selo](/pt-br/components/feedback/badges/) tonal. Há mais etapas do que cores: as oito etapas se distribuem pelas quatro cores de status conforme o significado. Aguardando ação de uma pessoa: aviso; andamento normal: informação; entregue: sucesso; cancelado: erro. O nome da etapa fala por si, a cor apenas sugere. A seção do catálogo recebe sua própria cor da paleta estática com a classe de matiz `sf-badge--<matiz>`, como em [selos com cor da paleta](/pt-br/components/feedback/badges/#cores-da-paleta); ela não se mistura com as cores de status.
 
 | Fase | Cor |
 |:---|:---|
@@ -93,7 +93,7 @@ Use densidade compacta para um cartão de ordem de administrador. Defina `data-s
 | Marcadores de ponto para status em um cartão compacto | [Etapas](/pt-br/smart/navigation/steps/) | `marker="dot"`, `size="1/2"` |
 | História com quem mudou o quê e quando, antes e depois de valores, e longos períodos de colapso | [Cronologia do evento](/pt-br/smart/content/list-timeline/) | `items[].actor`, `change`, `collapse` |
 | Atra ou cancelamento acima das etapas | [Alerta](/pt-br/smart/feedback/alert/) | `status="warning"` ou `"error"`, com a razão em `supporting-text` |
-| Status da ordem em uma lista e uma cor separada para a seção de catálogo | [emblemas](/pt-br/components/feedback/badges/) | `sf-badge--tonal` e uma classe de status. Para a seção, definir `--sf-badge-background-color: var(--sf-<hue>-50--alfa-24)`. |
+| Status na lista de pedidos; seção com cor própria | [Selos](/pt-br/components/feedback/badges/) | `sf-badge--tonal` e uma classe de status; para a seção, a classe de matiz `sf-badge--<matiz>` |
 
 ## Acessibilidade
 
@@ -116,18 +116,18 @@ Regras:
 1. Use sf-steps layout="column" sem navigation. Em items[].text, informe a data da conclusão ou “Previsão: <data>”.
 2. Defina current como o índice da etapa atual. Se todas foram concluídas, use o número total de etapas.
 3. Para atrasos, defina items[current].state = 'error'. Acima das etapas, mostre sf-alert status="warning" com a nova data e o motivo.
-4. No cancelamento, marque a etapa correspondente com state: 'error' e explique em text. Use state: 'skipped' nas seguintes para obter marcadores tracejados. Acima das etapas, mostre sf-alert status="error" com “Pedido cancelado em <data>”, o motivo e o destino do pagamento. Use os estados existentes.
+4. No cancelamento, marque a etapa correspondente com state: 'error' e explique em text. Use state: 'skipped' nas seguintes (tracejado). Acima das etapas, mostre sf-alert status="error" com “Pedido cancelado em <data>”, o motivo e o que acontece com o pagamento. Não crie um novo estado.
 5. Para cartões compactos, use marker="dot" size="1/2".
 6. Para o histórico, use sf-list-timeline com actor, time, title e text ou change {label, before, after}. Use collapse para sequências de eventos.
-7. Em listas de pedidos, use sf-badge sf-badge--tonal e uma classe semântica: warning para ação pendente, info para andamento, success para entrega e error para cancelamento. Em seções de catálogo, use --sf-badge-background-color: var(--sf-<hue>-50--alfa-24) e --sf-badge-color: var(--sf-on-surface). Evite cores fixas. -->
-<sf-alert status="error" heading="Pedido cancelado 12 de novembro"
-  supporting-text="O bule de barro estava fora de estoque. Seu cartão será reembolsado dentro de 3 dias."></sf-alert>
+7. Em listas de pedidos, use sf-badge sf-badge--tonal e uma classe de status pelo significado: warning para ação pendente de uma pessoa, info para andamento, success para entrega e error para cancelamento. Em seções de catálogo, use a classe de matiz da paleta sf-badge--<matiz> (sf-badge--sky, sf-badge--pink). Evite cores próprias. -->
+<sf-alert status="error" heading="Pedido cancelado em 12 de novembro"
+  supporting-text="O bule de barro estava fora de estoque. O valor será devolvido ao cartão em até 3 dias."></sf-alert>
 <sf-steps layout="column" aria-label="Status do pedido" current="1" items='[
-  {"label":"Ordem recebida","text":"12 de novembro, 10:14"},
-  {"label":"Embalado no armazém","text":"Cancelado: fora de stock","state":"error"},
-  {"label":"Entregue ao transportador","state":"skipped"},
-  {"label":"Entregue","state":"skipped"}]'></sf-steps>
-<sf-list-timeline id="history" label="Histórico de pedidos" collapse="3"></sf-list-timeline>
+  {"label":"Pedido recebido","text":"12 de novembro, 10:14"},
+  {"label":"Separado no armazém","text":"cancelado: sem estoque","state":"error"},
+  {"label":"Enviado à transportadora","state":"skipped"},
+  {"label":"Recebido","state":"skipped"}]'></sf-steps>
+<sf-list-timeline id="history" label="Histórico do pedido" collapse="3"></sf-list-timeline>
 <script type="module">
   const answer = await fetch('/api/orders/48215/history').then((response) => response.json());
   document.querySelector('#history').items = answer.items; // {id, icon, actor, time, title, text | change}

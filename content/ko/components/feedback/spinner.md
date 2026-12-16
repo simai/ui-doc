@@ -6,7 +6,7 @@ profile: reference
 
 # 스피너
 
-:badge[sf-loader]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-loader]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 완료 비율을 알 수 없는 작업에는 스피너를 사용합니다. 진행률을 알면 [진행 막대](/ko/components/feedback/progress-bar/)를, 양식이나 카드의 최종 모양을 예측할 수 있으면 [스켈레톤](/ko/components/feedback/skeleton/)을 사용하세요.
 

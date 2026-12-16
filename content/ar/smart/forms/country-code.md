@@ -5,7 +5,7 @@ description: "استقبل رقم هاتف مع اختيار البلد والع
 
 # رمز الاتصال الدولي
 
-:badge[sf-input-country]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-country]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 يتضمن حقل الهاتف هذا محدد البلد. يسبق العلم ورمز الاتصال الرقم، ويتبع القناع البلد المحدد. للحصول على رقم هاتف بدون تحديد البلد، استخدم [حقل نص](/ar/smart/forms/inputs/) ملثمًا.
 
@@ -214,12 +214,12 @@ phone.setState({iso2: 'KZ'});
 |  |  |
 |:--- |:--- |
 | الوسم | `<sf-input-country>`، عقد `smart.input-country` الإصدار `1.11.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بمساحة المكون أثناء تحميل الكود. يكتب الخادم `data-sf-skeleton="block"`. انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كحقل نص. تقديم تسمية أو `aria-label`. دعم لوحة المفاتيح: `Tab`, `Enter`, `Space`, `Esc`, `↓`, `↑`, `Home`, `End`و البحث عن نوع إلى الأمام. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-country` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-country` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-country` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-country` |
 
 ## انظر أيضًا
 

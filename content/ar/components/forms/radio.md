@@ -6,7 +6,7 @@ profile: reference
 
 # أزرار الاختيار
 
-:badge[sf-radio-button]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio-button]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 استخدم أزرار الراديو لتحديد خيار واحد من مجموعة عندما تكون جميع الخيارات مرئية. استخدم [خانات الاختيار](/ar/components/forms/checkbox/) للخيارات المستقلة واضغط على القائمة المنسدلة لقائمة طويلة.
 

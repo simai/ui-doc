@@ -5,13 +5,13 @@ description: "Crie sua primeira página sem instalar pacotes, configurar um empa
 
 # Início rápido
 
-Para criar sua primeira página, basta ter um navegador, um editor e um servidor HTTP local. O navegador carrega os arquivos do Framework pela CDN.
+Para criar sua primeira página, basta ter um navegador, um editor e um servidor HTTP local. O navegador carrega os arquivos do Framework pela CDN. A página deve usar a codificação UTF-8: o SIMAI Framework oferece suporte apenas a ela; outras codificações (por exemplo, windows-1251) não são suportadas.
 
 ## Uma página com o Core
 
 Neste exemplo mínimo, você verá estilos, tokens, utilitários e um componente baseado em classes CSS em funcionamento.
 
-Crie uma pasta vazia e salve nela o arquivo `index.html`. A CDN fornece os arquivos do pacote npm `@simai-studio/ui`. O exemplo usa a versão `ui-22467e65a6a9`, que corresponde à versão `5.20261203.445` do pacote. Para usar outra versão, altere os três endereços. Veja [como fixar uma versão](/pt-br/guide/connection/versions/).
+Crie uma pasta vazia e salve nela o arquivo `index.html`. A CDN fornece os arquivos do pacote npm `@simai-studio/ui`. O exemplo usa a versão `ui-87018fb0417e`, que corresponde à versão `5.20261213.2224` do pacote nos três endereços. Para usar outra versão, altere-a nos três endereços. Veja [como fixar uma versão](/pt-br/guide/connection/versions/):
 
 ```html
 <!doctype html>
@@ -21,7 +21,7 @@ Crie uma pasta vazia e salve nela o arquivo `index.html`. A CDN fornece os arqui
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Primeira página com o SIMAI Framework</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +37,8 @@ Crie uma pasta vazia e salve nela o arquivo `index.html`. A CDN fornece os arqui
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

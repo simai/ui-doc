@@ -5,7 +5,7 @@ description: "×印のボタンでウィンドウ、パネル、メッセージ�
 
 # 閉じるボタン
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.8 variant=outline scheme=on-surface size=1/2}
 
 ウィンドウ、サイドパネル、通知、バナー、タグ、入力値のクリア、写真ビューアーに共通して使える閉じるボタンです。`<sf-button-close>` はボタンとしてキーボードフォーカスを受け、Enter とスペースキーで押せます。既定の名前はページの言語で「閉じる」に相当します。ページ側で `click` を受け取ります。×印の線幅はどのサイズでも 2 px なので、小さなボタンでも視認できます。
 
@@ -102,13 +102,13 @@ JavaScript を使わない静的なマークアップでは[クラスベース�
 
 | | |
 |:---|:---|
-| タグ | `<sf-button-close>`、契約 `smart.button-close`、バージョン `1.4.7` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-button-close>`、契約 `smart.button-close`、バージョン `1.4.8` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ボタンとして読み上げられます。ラベルまたは `aria-label` を指定してください。Tab、Enter、スペースキーで操作できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-close` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-close` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-close` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-close` |
 
 ## 関連項目
 

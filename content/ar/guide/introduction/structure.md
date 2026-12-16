@@ -19,8 +19,6 @@ description: "تعرّف على كيفية تحويل الشيفرة المصد�
 | [`@simai-studio/ui`](https://www.npmjs.com/package/@simai-studio/ui) (npm) | الإصدار نفسه ضمن حزمة للتوزيع عبر CDN مع Core كاملة ووحدات مصغّرة. راجع [حزمة npm](/ar/guide/connection/delivery/#حزمة-npm) | تُنشَر من `ui` |
 | [`simai/ui-doc`](https://github.com/simai/ui-doc) | التوثيق العام | عدّل الوثائق هنا |
 
-تحتوي توزيعة `ui` على كل ما تحتاج إليه الصفحة. تشمل **Core** (`distr/core`) الأنماط الأساسية ورموز التصميم والسمات والمحمّل والأساس المشترك للمكوّنات الذكية (`core/js/smart-base.js`). تستخدم كل المكوّنات الذكية في الصفحة أساسًا واحدًا. تضمّ المجلدات الأخرى الأدوات (`distr/utility`) والمكوّنات (`distr/component`) وقواعد التحميل (`distr/rule`) والمكوّنات الذكية (`distr/smart`). وتتطلّب المكوّنات الذكية وجود Core.
-
 ابنِ `ui` من المصدر، لأن عملية البناء التالية تستبدل أي تعديلات يدوية أجريتها في التوزيعة.
 
 يتاح كل إصدار من `ui` أيضًا في حزمة npm المسماة `@simai-studio/ui`. يُشتق رقم نسخة الحزمة من وقت إيداع الإصدار، ويحدّد الإصدار ذلك الإيداع. راجع [حزمة npm](/ar/guide/connection/delivery/#حزمة-npm).
@@ -78,13 +76,19 @@ description: "تعرّف على كيفية تحويل الشيفرة المصد�
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
+      "revision": "39688984276b8cce34ef32fbf382f658c6909503"
     }
   }
   ```
 
-  استخدم قيمة `schema` المبينة أعلاه حرفيًا. اضبط `source.repository` على `simai/ui-source`، واضبط `source.revision` على معرّف الإيداع الكامل للمصدر الذي بُني منه إصدار الإطار. تجد المعرّف في `build_inputs.source.commit` في [سجلّ الإصدار](/ar/guide/connection/delivery/#الإصدار-وسجلّه). يستخدم المثال مراجعة المصدر للإصدار `ui-22467e65a6a9`. وإذا أدرجت الحقل الاختياري `package` فيجب أن يطابق اسم الحزمة في البناء. لا تقرأ الأداة حقولًا أخرى.
-- **قاعدة المكوّن.** عرّف قاعدة واحدة فقط باسم `cl-<folder>` في `src/smart/<folder>/rule.js`. استخدم بيانات عادية من دون تعبيرات نمطية أو دوال أو حقل `package`:
+  `schema` هذه السلسلة حرفيًا؛ `source.repository` دائمًا
+  `simai/ui-source`؛ `source.revision` الإيداع الكامل للمصادر التي بُني منها
+  إصدار الإطار المختار (الحقل `build_inputs.source.commit` في سجل الإصدار،
+  انظر [الإصدار وسجل الإصدار](/ar/guide/connection/delivery/#الإصدار-وسجلّه)؛ في المثال مراجعة الإصدار `ui-87018fb0417e`). الحقل `package` اختياري؛ وإن وُجد فهو يطابق
+  اسم الحزمة في البناء. لا يقرأ البناء حقولًا أخرى.
+- **قاعدة المكوّن.** يكتب الملف `src/smart/<folder>/rule.js` قاعدة واحدة بالضبط
+  `cl-<folder>` ببيانات بسيطة، من دون تعبيرات نمطية أو دوال أو الحقل
+  `package`:
 
   ```js
   SF.RuleLoader['cl-catalog'] = {
@@ -116,7 +120,6 @@ description: "تعرّف على كيفية تحويل الشيفرة المصد�
     assert.equal(manifest.custom_element, 'acme-counter');
   });
   ```
-
 - **البناء.** تضع [أداة sf-build](#بناء-حزمة-باستخدام-sf-build) في `ui-builder` الحزمة فوق مصدر الإطار المثبّت ثم تبنيها مرتين. يجب أن تتطابق النتيجتان بايتًا ببايت. يحتوي مجلد `smart/` الناتج على `rule.js` ومجلد لكل مكوّن يضمّ `<folder>/js/<folder>.js`، ومعه `<folder>/css/<folder>.css` إذا كانت للمكوّن أنماط. يستخدم المحمّل افتراضيًا الملفين المصغّرين `.min.js` و`.min.css`. عدّل المصدر ثم أعد توليد الناتج.
 - **التوزيع.** يوزّع المنتج مجلد `smart/` المبني مع إصدار الإطار الذي استُخدم لبنائه. توزّع النواتج خارج Git من دون مستودع بناء منفصل. للحصول على `pro`، استخدم توزيعة Larena أو [إصدار حزمة جاهزًا](#حزمة-pro-الجاهزة) من مستودع المصدر `simai/ui-pro`. يحدّد إيصال البناء إصدار الإطار المطلوب. صرّح بالحزمة في الصفحة باستخدام `SF_BOOT_CONFIG.packages.<name> = {base: '<path>/smart'}`. يجلب المحمّل [ملف القواعد](/ar/guide/connection/loader/#حزم-المكوّنات) من `<base>/rule.js`. عند النشر ضع `smart/` في مسار يتضمّن قيمة `package_source.revision` من الإيصال، واكتب هذا المسار في إعدادات الصفحة أو في القالب الذي يولّد `SF_BOOT_CONFIG`. بذلك يتوافق المسار الأساسي مع الإيصال.
 - **إيصال الحزمة.** يرافق كل بناء إيصال تستخدمه المشاريع لتثبيت الحزمة، كما سيأتي.
@@ -329,11 +332,20 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 في غياب `gh` يمكنك تنزيل الملفات نفسها من `https://github.com/simai/ui-pro/releases/download/<release>/<file>`. تحقّق من البصمة قبل فكّ الأرشيف. يتضمّن الأرشيف مجلد `smart/`؛ صرّح بعنوانه باستخدام `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<package-commit>/smart'}`. إذا اختلفت البصمة، توقّف قبل فكّ الأرشيف.
 
-يمكن إعادة إنتاج البناء باستخدام `sf-build package` في الظروف نفسها. يجب أن يطابق الأرشيف الملف المنشور بايتًا ببايت وأن تتطابق بصمتا SHA-256. تحتاج إلى مراجعات محدّدة من ثلاثة مستودعات عامة: `simai/ui-builder` (انظر [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) للإعداد والاستخدام) و`simai/ui-source` بالمراجعة الواردة في ملف `components/framework.lock.json` للحزمة (`4b03a636dfc51e23d0976e230eca0d18730b031c` لهذا الإصدار) و`simai/ui-pro` لمصدر الحزمة. يعيد المثال إنتاج الإصدار `ui-22467e65a6a9`. استبدل `<ui-builder>` و`<ui-source>` و`<ui>` بمسارات نسخ العمل. تستخدم نسخة `<ui>` الفرع `main` الحالي.
+يمكن إعادة إنتاج البناء نفسه من المصادر بالأمر `sf-build package` في ظروف
+التشغيل نفسها: يخرج الأرشيف مطابقًا بايتًا ببايت، وتطابق بصمته SHA-256 البصمة
+المنشورة. تحتاج إلى ثلاثة مستودعات مفتوحة بمراجعات مثبّتة:
+`simai/ui-builder` (أداة البناء؛ تثبيت الاعتماديات والأمر في
+[README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) الخاص به)، و`simai/ui-source` (مصادر
+الإطار بالمراجعة التي يثبّتها `components/framework.lock.json` في الحزمة،
+ولهذا الإصدار `39688984276b8cce34ef32fbf382f658c6909503`)، و`simai/ui-pro`
+(مصدر الحزمة).
+مثال إعادة الإنتاج للإصدار `ui-87018fb0417e`؛ `<ui-builder>` و`<ui-source>` و`<ui>`
+مسارات نسخ العمل، و`<ui>` على الفرع الحالي `main`.
 
 1. **ابنِ الحزمة.** استخدم مجلد `components` في `simai/ui-pro`. يحدّد حقل `package_source.revision` في الإيصال آخر إيداع غيّر ذلك المجلد لهذا البناء. راجع [الإصدار وسجلّه](/ar/guide/connection/delivery/#الإصدار-وسجلّه).
 
-   انتقل إلى إيداع أداة البناء المذكور في إيصال الحزمة. قد يكون أحدث من إيداع الأداة المستخدم لبناء إصدار الإطار. لهذه الحزمة شغّل `git -C <ui-builder> checkout 58fc73027f3b40a9f6fcc82f67e89542e4f1fb05`.
+   انتقل إلى إيداع أداة البناء المذكور في إيصال الحزمة. قد يكون أحدث من إيداع الأداة المستخدم لبناء إصدار الإطار. لهذه الحزمة شغّل `git -C <ui-builder> checkout 3a4debeb5d0aed2d64b2f7821e8b8f5c522e76bc`.
 
    ```bash
    git clone https://github.com/simai/ui-pro.git
@@ -345,7 +357,10 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **تحقّق من الإيصال.** ينبغي أن يعيد الأمر رمز الخروج `0` والقيمة `status: "PASS"`. في `build/pro/package-receipt.json` تحقّق من أن `framework.release` يساوي `ui-22467e65a6a9`، وأن `package_source.revision` يطابق إيداع الخطوة الأولى، وأن `package_reference.status` يساوي `agrees`.
+2. **التحقق من الإيصال.** ينتهي الأمر برمز `0` و`status: "PASS"`.
+   في `build/pro/package-receipt.json` يساوي الحقل `framework.release`
+   القيمة `ui-87018fb0417e`، ويساوي `package_source.revision` إيداع الخطوة 1،
+   ويساوي `package_reference.status` القيمة `agrees`.
 3. **حمّل الحزمة.** ضع `build/pro/smart` تحت مسار عام يتضمّن إيداع الحزمة، مثل `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`. صرّح بالمسار قبل تحميل `core.js`:
 
    ```js

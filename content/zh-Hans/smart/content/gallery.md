@@ -5,7 +5,7 @@ description: "以网格或缩略图布局展示图像，并以全屏模式打开
 
 # 媒体库
 
-:badge[sf-gallery]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-gallery]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 图库在页面上展示图像。选择一张图像可全屏查看。需要显示可滚动的内容序列时，请使用[内容轮播](/zh-hans/smart/content/slider/)；需要显示表单或其他自定义内容时，请使用[模态窗口](/zh-hans/smart/overlays/modal/)。
 
@@ -41,6 +41,16 @@ description: "以网格或缩略图布局展示图像，并以全屏模式打开
 :::
 
 ## 行为
+
+### 来自数据源的数据
+
+`data-sf-source` • `data-sf-fields`
+
+带 `data-sf-source` 属性时，图库会自行从服务器上的数据源读取照片：`image` 角色的字段作为图片（没有角色时为第一个 `file` 类型字段）。第一批数据加载期间，显示带加载指示器的一行“正在加载照片”。读取失败时显示“无法加载照片”及“重试”、“无访问权限”或服务器返回的文字。使用 `inline="false"` 时图库在页面上不渲染任何内容，因此既看不到加载，也看不到错误。没有数据源时，可通过 `loading` 设置和 `loadFailed()` 方法实现相同效果。详见[页面数据](/zh-hans/guide/smart-components/data/#页面数据-data-sf-source)。
+
+```html
+<sf-gallery data-sf-source="product-photos" data-sf-endpoint="/data"></sf-gallery>
+```
 
 ### 用链接创建媒体库
 
@@ -102,6 +112,7 @@ viewer.next();
 | 属性 | 类型 | 默认值 | 值 | 行为 |
 | :--- | :--- | :--- | :--- | :--- |
 | `layout` | 字符串 | `grid` | `grid`, `thumbnails`, `masonry` | 图片布局（C150 (1)、(11)）。默认的 `grid` 显示图片网格。`thumbnails` 在框中完整显示主图，下方为缩略图栏和“3 / 12”位置指示，适用于商品详情。`masonry` 使用网格列与间距，至少两列，每张图保留原比例且不裁剪（`ratio` 无效）。依次将图片放入当前最短的列，因此阅读和 Tab 顺序按行由左向右、由上向下。支持的浏览器使用 `display: grid-lanes`，其余浏览器由脚本根据图片的宽和高布局。请提供宽高，否则加载前按方形占位。可滚动的横排使用 sf-slider（C143）。 |
+| `loading` | 是/否 | 否 | — | 首次读取进行中：代替空图库显示 sf-empty-state processing inline、加载指示器和“正在加载照片”（`loading-text`），并带 `aria-busy`。`slide` 插槽中的图片和 `load-failed` 会结束该状态；sf.data 数据源（`data-sf-source`）会自行设置它。使用 `inline false` 时图库在页面上不渲染任何内容，因此既看不到加载，也看不到错误。 |
 | `tile-size` | 字符串 | `m` | `s`, `m`, `l` | 网格中最小图块的宽度（C150 (2)）：`s` 为 6rem（96），`m` 为 10rem（160，默认），`l` 为 15rem（240）。网格会尽可能多地排列满足最小宽度的列，但至少保留三列（`s`）、两列（`m`）或一列（`l`；`masonry` 视图为两列），因此手机上也保持网格。间隙使用组间距 `--sf-space-1/3`（8，紧凑密度下为 4，C150 (3)）。 |
 | `ratio` | 字符串 | `1/1` | `1/1`, `4/3`, `16/9`, `auto` | 所有图片块的比例（C150 (4)）：默认 `1/1`，也可选 `4/3` 或 `16/9`。图片根据焦点填满容器，图片字段将焦点 `{x, y}` 转为 `object-position`（C94 (3)）。`auto` 保留各自的原始比例，不裁剪。在 `layout` 为 `thumbnails` 时，指定比例用于主图外框，省略时为 4/3，框内图片完整显示。 |
 | `caption` | 字符串 | `viewer` | `viewer`, `under` | 指定图像说明的位置（C150 (5)）。`viewer`（默认）仅在查看器的图像下方显示说明。`under` 还在每个图块下方显示可换行的小号弱化文字，适合新闻或作品集。说明优先使用 `figure` 的 `figcaption`，否则使用子元素的 `data-caption` 或 `title`。 |
@@ -134,6 +145,7 @@ viewer.next();
 | `next()` | 对象 | 调用 `goTo(current + 1)`。未启用 `loop` 时，到最后一张图像便停止。返回操作结果。 |
 | `prev()` | 对象 | 调用 `goTo(current - 1)`。未启用 `loop` 时，到第一张图像便停止。返回操作结果。 |
 | `clearSelection()` | 对象 | 清除选择（`selection` 为 `many`）并发出 `select`。返回操作结果。 |
+| `loadFailed(args: object)` | 对象 | 首次读取失败且没有可显示的内容：代替空图库显示错误，与 sf-list 相同（sf-empty-state）。`error`：数据源不可用，显示“无法加载照片”和发送 `retry` 的“重试”；`no-access`：无访问权限；`refused`：宿主的文字（`text`），没有可点击的按钮。`slide` 插槽中的图片会清除错误。sf.data 数据源（`data-sf-source`）会自行调用它。 |
 
 ### 事件
 
@@ -145,18 +157,19 @@ viewer.next();
 | `sf-gallery-opened` | `{ current: number, total: number }` | — |
 | `sf-gallery-closed` | `{ current: number, total: number }` | — |
 | `sf-gallery-select` | `{ selected: array, count: number, total: number }` | — |
+| `sf-gallery-retry` | 空对象 | 错误中的“重试”（`load-failed error`；词表 §5，`retry`）：组件显示加载标志，宿主重复同一请求（sf.data 数据源会自行完成）。取消该事件会保留错误。 |
 
 ### 组件信息
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-gallery>`，契约 `smart.gallery`，版本 `1.5.6` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-gallery>`，契约 `smart.gallery`，版本 `1.6.0` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载时，服务器通过 `data-sf-skeleton="block"` 为组件预留块状骨架。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为列表。建议提供说明或 `aria-label`。可用按键包括 `Tab`、`Enter`、`空格`、`←`、`→`、`Home`、`End`、`Esc`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/gallery` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-gallery` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/gallery` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-gallery` |
 
 ## 另请参阅
 

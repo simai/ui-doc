@@ -19,8 +19,6 @@ Le développement se fait dans le dépôt source. Les projets utilisent des dist
 | [`@simai-studio/ui`](https://www.npmjs.com/package/@simai-studio/ui) (npm) | Même version pour diffusion sur CDN, avec Core complet et modules minifiés. Voir le [paquet npm](/fr/guide/connection/delivery/#paquet-npm). | Publié depuis `ui` |
 | [`simai/ui-doc`](https://github.com/simai/ui-doc) | Documentation publique | Modifier la documentation ici |
 
-La distribution `ui` fournit tout le nécessaire pour une page. **Core** (`distr/core`) comprend les styles de base, les tokens, les thèmes, le chargeur et le socle commun des composants intelligents (`core/js/smart-base.js`). Tous les composants intelligents de la page utilisent ce socle et dépendent de Core. Les autres dossiers contiennent les utilitaires (`distr/utility`), les composants (`distr/component`), les règles (`distr/rule`) et les composants intelligents (`distr/smart`).
-
 Générez `ui` à partir des sources. La prochaine compilation écrasera les modifications apportées directement à la distribution.
 
 Chaque version de `ui` est également disponible sous forme de paquet npm `@simai-studio/ui`. Son numéro provient de l’horodatage du commit de publication. La fiche de version indique ce commit. Voir le [paquet npm](/fr/guide/connection/delivery/#paquet-npm).
@@ -78,12 +76,12 @@ Un paquet produit est organisé comme suit :
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
+      "revision": "39688984276b8cce34ef32fbf382f658c6909503"
     }
   }
   ```
 
-  Reprenez exactement la chaîne `schema` ci-dessus. Inscrivez `simai/ui-source` dans `source.repository` et le commit complet des sources de la version dans `source.revision`. Vous le trouverez dans `build_inputs.source.commit` de la [fiche de version](/fr/guide/connection/delivery/#version-et-fiche-de-version). L’exemple utilise la révision de `ui-22467e65a6a9`. Le champ facultatif `package` doit correspondre au nom du paquet compilé. L’outil ignore les autres champs.
+  Reprenez exactement la chaîne `schema` ci-dessus. Inscrivez `simai/ui-source` dans `source.repository` et le commit complet des sources de la version dans `source.revision`. Vous le trouverez dans `build_inputs.source.commit` de la [fiche de version](/fr/guide/connection/delivery/#version-et-fiche-de-version). L’exemple utilise la révision de `ui-87018fb0417e`. Le champ facultatif `package` doit correspondre au nom du paquet compilé. L’outil ignore les autres champs.
 - **Règle du composant.** Définissez une seule règle `cl-<folder>` dans `src/smart/<folder>/rule.js`. Utilisez des données simples, sans expressions régulières, fonctions ni champ `package` :
 
   ```js
@@ -116,7 +114,6 @@ Un paquet produit est organisé comme suit :
     assert.equal(manifest.custom_element, 'acme-counter');
   });
   ```
-
 - **Compilation.** L’[outil sf-build](#construire-un-paquet-avec-sf-build) de `ui-builder` superpose le paquet aux sources fixées et le compile deux fois. Les résultats doivent être identiques à l’octet près. Le dossier `smart/` produit contient `rule.js` et un dossier par composant avec `<folder>/js/<folder>.js`, ainsi que `<folder>/css/<folder>.css` si des styles sont déclarés. Le chargeur utilise par défaut les fichiers minifiés `.min.js` et `.min.css`. Modifiez les sources puis régénérez la distribution.
 - **Distribution.** Livrez le dossier `smart/` avec la version du framework utilisée pour la compilation. Distribuez les fichiers compilés hors de Git, sans dépôt de compilation distinct. Pour `pro`, utilisez la distribution Larena ou un [paquet précompilé](#paquet-pro-précompilé) du dépôt source `simai/ui-pro`. Le reçu indique la version du framework requise. Déclarez `SF_BOOT_CONFIG.packages.<name> = {base: '<path>/smart'}` dans la page. Le chargeur lit le [fichier de règles](/fr/guide/connection/loader/#paquets-de-composants) à l’adresse `<base>/rule.js`. Au déploiement, placez `smart/` sous un chemin contenant la valeur `package_source.revision` du reçu. Inscrivez ce chemin dans la configuration ou le modèle qui produit `SF_BOOT_CONFIG` pour le garder cohérent avec le reçu.
 - **Reçu du paquet.** Chaque compilation produit un reçu permettant au projet de fixer la version du paquet, comme indiqué ci-dessous.
@@ -329,11 +326,11 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 Sans `gh`, téléchargez les mêmes fichiers depuis `https://github.com/simai/ui-pro/releases/download/<release>/<file>`. Vérifiez l’empreinte avant d’extraire l’archive, qui contient le dossier `smart/`. Déclarez son URL sous la forme `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<package-commit>/smart'}`. Si l’empreinte diffère, interrompez l’opération avant l’extraction.
 
-Pour reproduire la compilation avec `sf-build package`, utilisez les mêmes conditions. L’archive doit être identique à l’octet près et produire la même empreinte SHA-256. Fixez les révisions de trois dépôts publics : `simai/ui-builder` (voir le [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) pour l’installation et l’utilisation), `simai/ui-source` à la révision de `components/framework.lock.json` du paquet (`4b03a636dfc51e23d0976e230eca0d18730b031c` pour cette version) et `simai/ui-pro` pour les sources du paquet. L’exemple reproduit `ui-22467e65a6a9`. Remplacez `<ui-builder>`, `<ui-source>` et `<ui>` par les chemins de vos copies de travail. La copie `<ui>` utilise la branche `main` actuelle.
+Pour reproduire la compilation avec `sf-build package`, utilisez les mêmes conditions. L’archive doit être identique à l’octet près et produire la même empreinte SHA-256. Fixez les révisions de trois dépôts publics : `simai/ui-builder` (voir le [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) pour l’installation et l’utilisation), `simai/ui-source` à la révision de `components/framework.lock.json` du paquet (`39688984276b8cce34ef32fbf382f658c6909503` pour cette version) et `simai/ui-pro` pour les sources du paquet. L’exemple reproduit `ui-87018fb0417e`. Remplacez `<ui-builder>`, `<ui-source>` et `<ui>` par les chemins de vos copies de travail. La copie `<ui>` utilise la branche `main` actuelle.
 
 1. **Compiler.** Utilisez le dossier `components` de `simai/ui-pro`. Le champ `package_source.revision` du reçu identifie le dernier commit ayant modifié ce dossier pour cette compilation. Voir [Version et fiche de version](/fr/guide/connection/delivery/#version-et-fiche-de-version).
 
-   Placez l’outil de compilation au commit indiqué dans le reçu du paquet. Il peut être plus récent que celui utilisé pour le framework. Pour ce paquet, exécutez `git -C <ui-builder> checkout 58fc73027f3b40a9f6fcc82f67e89542e4f1fb05`.
+   Placez l’outil de compilation au commit indiqué dans le reçu du paquet. Il peut être plus récent que celui utilisé pour le framework. Pour ce paquet, exécutez `git -C <ui-builder> checkout 3a4debeb5d0aed2d64b2f7821e8b8f5c522e76bc`.
 
    ```bash
    git clone https://github.com/simai/ui-pro.git
@@ -345,7 +342,7 @@ Pour reproduire la compilation avec `sf-build package`, utilisez les mêmes cond
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **Vérifier le reçu.** La commande doit renvoyer le code `0` et `status: "PASS"`. Dans `build/pro/package-receipt.json`, vérifiez que `framework.release` vaut `ui-22467e65a6a9`, que `package_source.revision` correspond au commit de l’étape 1 et que `package_reference.status` vaut `agrees`.
+2. **Vérifier le reçu.** La commande doit renvoyer le code `0` et `status: "PASS"`. Dans `build/pro/package-receipt.json`, vérifiez que `framework.release` vaut `ui-87018fb0417e`, que `package_source.revision` correspond au commit de l’étape 1 et que `package_reference.status` vaut `agrees`.
 3. **Charger le paquet.** Placez `build/pro/smart` sous un chemin public contenant le commit du paquet, par exemple `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`. Déclarez-le avant de charger `core.js` :
 
    ```js

@@ -57,7 +57,7 @@ description: "使用 sf-form 构建后台网站设置页面，标明值的来源
 | 部分 | 组件 | 设置 |
 |:---|:---|:---|
 | 后台外壳 | `sf-admin-shell`（SIMAI Admin 包） | 设置 `width="read"`；各设置分区列在 `sf-admin-menu` 的“网站”列中 |
-| 标题和路径 | [页面标题](/zh-hans/smart/composite/page-header/) | `heading` 为分区名称，路径为网站 → “网站设置” |
+| 标题和路径 | [页面标题栏](/zh-hans/smart/composite/page-header/) | `heading` 为分区名称，路径为网站 → “网站设置” |
 | 表单 | [表单](/zh-hans/smart/forms/form/) | 设置 `labels="start"`、`footer="sticky"` 和 `guard`；通过 `origin` 提供层级文字，在字段上使用 `origin: {value}` 或 `{locked, reason}`。邮箱用 `propertyType: "email"` |
 | 高风险设置 | [模态对话框](/zh-hans/smart/overlays/modal/)、[确认](/zh-hans/smart/actions/confirm/) | 使用 `size="question"` 及 `sf-confirm appearance="window" status="danger"` |
 | 发布 | [状态栏](/zh-hans/smart/feedback/alert-bar/)、[变更确认](/zh-hans/smart/actions/confirm-change/) | 条目设置 `level: "info"`，`action` 为“预览”，`acknowledge` 为“发布” |

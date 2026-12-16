@@ -19,8 +19,6 @@ Framework development takes place in the source repository. Projects use prebuil
 | [`@simai-studio/ui`](https://www.npmjs.com/package/@simai-studio/ui) (npm) | The same release packaged for CDN delivery, with the full Core and minified modules. See [npm package](/en/guide/connection/delivery/#npm-package). | Published from `ui` |
 | [`simai/ui-doc`](https://github.com/simai/ui-doc) | Public documentation | Edit documentation here |
 
-The `ui` distribution contains everything a page needs. **Core** (`distr/core`) includes the core styles, tokens, themes, Loader, and shared smart component base (`core/js/smart-base.js`). All smart components on a page use the same base. The other directories contain utilities (`distr/utility`), components (`distr/component`), loading rules (`distr/rule`), and smart components (`distr/smart`). Smart components require Core.
-
 Build `ui` from source. The next build overwrites any edits made directly to the distribution.
 
 Each `ui` release is also available as the `@simai-studio/ui` npm package. Its version derives from the release commit's timestamp, and the release identifies the commit. See [npm package](/en/guide/connection/delivery/#npm-package).
@@ -78,13 +76,19 @@ A product package has the following structure:
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
+      "revision": "39688984276b8cce34ef32fbf382f658c6909503"
     }
   }
   ```
 
-  Use the exact `schema` string shown above. Set `source.repository` to `simai/ui-source` and `source.revision` to the full source commit used to build your framework release. Find it in `build_inputs.source.commit` in the [release record](/en/guide/connection/delivery/#release-and-release-record). This example uses the source revision for `ui-22467e65a6a9`. If you include the optional `package` field, it must match the package name in the build. The builder reads no other fields.
-- **Component rule.** Define exactly one rule named `cl-<folder>` in `src/smart/<folder>/rule.js`. Use plain data and omit regular expressions, functions, and the `package` field:
+  Use the exact `schema` string shown above. `source.repository` is always
+  `simai/ui-source`. `source.revision` is the full source commit used to build
+  your framework release (the `build_inputs.source.commit` field of the release
+  record, see [Release and release record](/en/guide/connection/delivery/#release-and-release-record); this example uses the revision of release `ui-87018fb0417e`). `package` is optional; if present, it must match
+  the package name in the build. The builder reads no other fields.
+- **Component rule.** Define exactly one rule named `cl-<folder>` in
+  `src/smart/<folder>/rule.js`. Use plain data and omit regular expressions,
+  functions, and the `package` field:
 
   ```js
   SF.RuleLoader['cl-catalog'] = {
@@ -116,7 +120,6 @@ A product package has the following structure:
     assert.equal(manifest.custom_element, 'acme-counter');
   });
   ```
-
 - **Build.** The [sf-build tool](#build-a-package-with-sf-build) in `ui-builder` overlays the package on the pinned framework source and builds it twice. Both builds must match byte for byte. The resulting `smart/` directory contains `rule.js` and one directory per component with `<folder>/js/<folder>.js`, plus `<folder>/css/<folder>.css` for components with styles. The Loader uses the accompanying minified `.min.js` and `.min.css` files by default. Make changes in the source and regenerate the output.
 - **Distribution.** The product ships the built `smart/` directory with the framework release used to build it. Build artifacts are distributed outside Git, without a separate build repository. For `pro`, use the Larena distribution or a [prebuilt package release](#prebuilt-pro-package) from the source repository, `simai/ui-pro`. The receipt identifies the required framework release. Declare the package on the page as `SF_BOOT_CONFIG.packages.<name> = {base: '<path>/smart'}`. The Loader fetches [the rules file](/en/guide/connection/loader/#component-packages) at `<base>/rule.js`. During deployment, place `smart/` under a path containing the receipt's `package_source.revision`. Write that path into the page configuration or template that emits `SF_BOOT_CONFIG`. This keeps the base path and receipt in sync.
 - **Package receipt.** Every package build comes with a receipt. Projects use it to pin the package, as described below.
@@ -329,11 +332,20 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 Without `gh`, download the same files from `https://github.com/simai/ui-pro/releases/download/<release>/<file>`. Verify the checksum before extracting the archive. It contains a `smart/` directory. Declare its URL as `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<package-commit>/smart'}`. If the checksum differs, stop before extracting the archive.
 
-You can reproduce the build with `sf-build package` under the same conditions. The archive should match the published file byte for byte and have the same SHA-256 checksum. You need pinned revisions of three public repositories: `simai/ui-builder` (see its [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) for setup and usage), `simai/ui-source` at the revision in the package's `components/framework.lock.json` (`4b03a636dfc51e23d0976e230eca0d18730b031c` for this release), and `simai/ui-pro` for the package source. The example reproduces release `ui-22467e65a6a9`. Replace `<ui-builder>`, `<ui-source>`, and `<ui>` with checkout paths. The `<ui>` checkout uses the current `main` branch.
+You can reproduce the build from source with `sf-build package` under the same
+run conditions. The archive matches the published file byte for byte, and its
+SHA-256 checksum is the same. You need pinned revisions of three public repositories:
+`simai/ui-builder` (the builder; see its
+[README](https://github.com/simai/ui-builder#using-sf-build-in-a-product) for dependencies and usage), `simai/ui-source` (framework
+sources at the revision pinned in the package's `components/framework.lock.json`,
+`39688984276b8cce34ef32fbf382f658c6909503` for this release), and `simai/ui-pro`
+(the package source).
+The example reproduces release `ui-87018fb0417e`. `<ui-builder>`, `<ui-source>`, and `<ui>` are
+checkout paths, and the `<ui>` checkout is on the current `main` branch.
 
 1. **Build.** Use the `components` directory in `simai/ui-pro`. The receipt's `package_source.revision` identifies the last commit that changed that directory for this build. See [Release and release record](/en/guide/connection/delivery/#release-and-release-record).
 
-   Check out the builder commit identified in the package receipt. It may be newer than the builder used for the framework release. For this package, run `git -C <ui-builder> checkout 58fc73027f3b40a9f6fcc82f67e89542e4f1fb05`.
+   Check out the builder commit identified in the package receipt. It may be newer than the builder used for the framework release. For this package, run `git -C <ui-builder> checkout 3a4debeb5d0aed2d64b2f7821e8b8f5c522e76bc`.
 
    ```bash
    git clone https://github.com/simai/ui-pro.git
@@ -345,7 +357,7 @@ You can reproduce the build with `sf-build package` under the same conditions. T
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **Verify the receipt.** The command should return exit code `0` and `status: "PASS"`. In `build/pro/package-receipt.json`, check that `framework.release` is `ui-22467e65a6a9`, `package_source.revision` matches the commit from step 1, and `package_reference.status` is `agrees`.
+2. **Verify the receipt.** The command should return exit code `0` and `status: "PASS"`. In `build/pro/package-receipt.json`, check that `framework.release` is `ui-87018fb0417e`, `package_source.revision` matches the commit from step 1, and `package_reference.status` is `agrees`.
 3. **Load the package.** Place `build/pro/smart` under a public path containing the package commit, such as `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`. Declare the path before loading `core.js`:
 
    ```js

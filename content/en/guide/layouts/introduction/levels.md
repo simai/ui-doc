@@ -47,7 +47,7 @@ The framework includes enough built-in types to build a page without defining cu
 | `layout.section` | Semantic section with a `default` slot | `<section>` |
 | `layout.columns` | Columns with a `columns` slot and a `columns` setting from 1 to 12 | Column grid |
 | `layout.container` | Part of a section with its own width and a `default` slot | Container `<div>` |
-| `layout.grid` | Grid of equal cells with a `default` slot. Defaults to three columns on all screens and a gap of 5. | Grid `<div>` |
+| `layout.grid` | Block grid (its catalog name): equal cells with a `default` slot. Defaults to three columns on all screens and a gap of 5. A block that renders nothing gets no cell. | Grid `<div>` |
 | `layout.spacer` | Vertical space with a `size` setting from 1 to 8 | Empty `<div>` |
 | `layout.area` | Author-editable area within a layout | `<div>` |
 | `content.heading` | Level 1–6 heading with structured text | `<h1>`–`<h6>` |
@@ -56,6 +56,10 @@ The framework includes enough built-in types to build a page without defining cu
 | `layout.scope` | Shared parent for [connecting components with routes](/en/guide/layouts/building/composite-smart-component/) | `<sf-composition-scope>` |
 | `element.button`, `element.button-icon`, `element.badge`, `element.icon` | Button (a button-style link with `href`), icon button, badge, and icon | `<sf-button>`, `<sf-button-icon>`, `<sf-badge>`, `<sf-icon>` |
 | `form.form`, `form.input`, `form.textarea`, `form.checkbox`, `form.switch`, `form.select`, `form.button-submit` | Form wrapping its blocks (`method` is `post` or `get`) and its fields. An unlabeled field gets a label from its name (`name`, `phone`, `email`, `message`) or the word “Field” in the document language. | `<form>`, `<sf-input>`, `<sf-input-textarea>`, `<sf-checkbox>`, `<sf-switch>`, `<sf-dropdown>`, and an `<sf-button>` that submits the form |
+
+In the editor catalog, no two blocks share a name, and searching by name
+inserts exactly that block: `layout.grid` is “Block grid”, `form.select` is
+“Dropdown list”, and `form.textarea` is “Multiline field”.
 
 The `accent` variant of `layout.section` sets the `accent` background with `bg-primary color-on-primary`. Text in the section uses `on-primary` roles.
 

@@ -5,7 +5,7 @@ description: "Affichez une infobulle avec un texte bref, une précision et une f
 
 # Infobulle
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.5.6 variant=outline scheme=on-surface size=1/2}
 
 Une infobulle indique, près d’un élément, la valeur d’un curseur, le sens d’un chiffre ou un raccourci clavier. C’est le composant qui l’emploie, par exemple un [curseur de plage](/fr/smart/forms/range-slider/), qui détecte le survol, positionne la bulle et la rend visible.
 
@@ -21,7 +21,7 @@ Pour ouvrir une infobulle au survol ou à la prise de focus d’un bouton ou d�
 Renseignez le texte à afficher dans la bulle.
 
 ```html
-<sf-tooltip appearance="dark" arrow="bottom-center" text="Enregistrer les modifications"
+<sf-tooltip appearance="dark" text="Enregistrer les modifications"
   supporting-text="Ctrl + S"></sf-tooltip>
 ```
 
@@ -99,12 +99,12 @@ Le composant n’émet aucun événement spécifique. Les événements hérités
 | | |
 |:---|:---|
 | Balise | `<sf-tooltip>`, contrat `smart.tooltip`, version `1.5.6` |
-| Distribution | Version du Framework `ui-22467e65a6a9` |
+| Distribution | Version du Framework `ui-87018fb0417e` |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Publié et utilisé dans des produits. |
 | Avant le chargement du code | Aucun squelette. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Infobulle dont le composant déclencheur fournit le nom. La touche Échap ferme une infobulle ouverte en laissant le focus sur le déclencheur. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
-| Règle de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tooltip` |
+| Règle de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tooltip` |
 
 ## Voir aussi
 

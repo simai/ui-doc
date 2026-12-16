@@ -5,7 +5,7 @@ description: "为自行控制显示时机的组件绘制带文字、说明和箭
 
 # 工具提示
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.5.6 variant=outline scheme=on-surface size=1/2}
 
 工具提示在元素附近显示短文本，例如滑块手柄的当前值、数字说明或快捷键。它本身不监听悬停；负责触发它的组件（例如[范围滑块](/zh-hans/smart/forms/range-slider/)）控制其显示和位置。
 
@@ -21,7 +21,7 @@ description: "为自行控制显示时机的组件绘制带文字、说明和箭
 为提示面板指定文字。
 
 ```html
-<sf-tooltip appearance="dark" arrow="bottom-center" text="保存更改"
+<sf-tooltip appearance="dark" text="保存更改"
   supporting-text="Ctrl + S"></sf-tooltip>
 ```
 
@@ -99,12 +99,12 @@ description: "为自行控制显示时机的组件绘制带文字、说明和箭
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-tooltip>`，契约 `smart.tooltip`，版本 `1.5.6` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 已发布，并已在产品中使用。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为工具提示，名称由组件提供。按 `Esc` 关闭已打开的提示，焦点保持原位。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tooltip` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tooltip` |
 
 ## 另请参阅
 

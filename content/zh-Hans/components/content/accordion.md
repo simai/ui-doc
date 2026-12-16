@@ -6,7 +6,7 @@ profile: reference
 
 # 手风琴
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 accordion 展开和收起其标题下的内容区域。使用它来简化包含独立区域的长页面——如问题与答案、详情、设置等——同时保持标题结构的清晰。不要隐藏关键提示和唯一的下一步操作。
 

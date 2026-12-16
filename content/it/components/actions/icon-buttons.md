@@ -6,7 +6,7 @@ profile: reference
 
 # Pulsanti con icona
 
-:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon-button]{value=1.22.1 variant=outline scheme=on-surface size=1/2}
 
 Un pulsante con icona avvia un’azione senza mostrare l’etichetta: modifica, eliminazione o apertura delle impostazioni. Usalo quando il simbolo è familiare e lo spazio è limitato. Se l’icona lascia dubbi sull’azione, scegli un [pulsante](/it/components/actions/buttons/) con testo.
 

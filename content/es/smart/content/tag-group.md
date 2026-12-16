@@ -5,7 +5,7 @@ description: "Una secuencia de etiquetas con un paso Tab, teclas de flecha y Del
 
 # Grupo de etiquetas
 
-:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag-group]{value=1.2.3 variant=outline scheme=on-surface size=1/2}
 
 El grupo reúne varias [etiquetas](/es/smart/content/tags/) en una fila. Puede representar valores seleccionados que se pueden quitar, filtros sobre una lista o las etiquetas de una celda, una tarjeta o un artículo. El grupo gestiona el espaciado, el contador «+N» en el modo de una línea, el teclado y la semántica de lista para lectores de pantalla. La página solo proporciona las etiquetas. Para elegir entre dos y cinco opciones, utiliza un [selector segmentado](/es/smart/actions/segmented/).
 
@@ -125,13 +125,13 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-tag-group>`, contrato `smart.tag-group` versión `1.2.2` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-tag-group>`, contrato `smart.tag-group` versión `1.2.3` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como una lista. Se recomienda una etiqueta o `aria-label`. Tab incorpora la fila una sola vez al recorrido del teclado. Las flechas izquierda y derecha recorren las etiquetas y «+N». Inicio y Fin llevan a los extremos. Supr o Retroceso quitan la etiqueta enfocada si se puede eliminar y trasladan el foco a la contigua. Intro o espacio sobre «+N» muestran las etiquetas ocultas. Escape cierra el panel. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag-group` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag-group` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag-group` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag-group` |
 
 ## Véase también
 

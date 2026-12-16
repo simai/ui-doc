@@ -5,7 +5,7 @@ description: "Stellt eine Dropdown-Option oder eine allgemeine Listenzeile mit B
 
 # Listeneintrag
 
-:badge[sf-list-item]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-item]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 Ein Listeneintrag beschreibt eine Option einer [Dropdown-Liste](/de/smart/navigation/dropdown/) durch Wert, Beschriftung und Darstellung als Text, Symbol, Kontrollkästchen, Avatar oder Farbmarkierung. Die Dropdown-Liste verwaltet Fokus, Auswahl und Formularwert. Dieselbe Komponente kann als allgemeiner [Listeneintrag](#listenzeile) in Verwaltungsoberflächen, Chats und Editoren dienen, mit zweiter Zeile, Auswahl, Tastatursteuerung und Umsortieren in `sf-sortable`.
 
@@ -169,13 +169,13 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 
 | | |
 |:---|:---|
-| Tag | `<sf-list-item>`, Vertrag `smart.list-item`, Version `1.7.1` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-list-item>`, Vertrag `smart.list-item`, Version `1.7.2` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: In Produkten im Einsatz und in späteren Ausgaben änderbar. |
 | Vor dem Laden | Zeilenförmiger Platzhalter beim Laden des Codes, den der Server als `data-sf-skeleton="line"` ausgibt. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Keine eigene Screenreader-Rolle. Benötigt Beschriftung oder `aria-label`. Tastatur: `↓`, `↑`, Pos1, Ende, `→`, `←`, Eingabe, Leertaste und Escape. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-item` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-item` |
 
 ## Siehe auch
 

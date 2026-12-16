@@ -5,7 +5,7 @@ description: "Lange Listen mit Seitenfeld, Pfeilen, Seitengrößenauswahl oder e
 
 # Seitennavigation
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 Eine Seitennavigation gliedert lange Listen, etwa einen Katalog, Suchergebnisse oder eine Verwaltungstabelle. Sie zeigt die aktuelle Position und ermöglicht den Wechsel zwischen den Seiten. Die Anwendung liefert die Anzahl der Einträge und lädt sie als Reaktion auf Ereignisse.
 
@@ -80,9 +80,21 @@ Mit `appearance="more"` erscheint die Schaltfläche „20 weitere anzeigen“ mi
 
 `size` • Standardwert `1` • [Attributreferenz](#attribute)
 
-Wählen Sie `size="1"` (Standard) oder für eine kompakte Verwaltungstabelle `size="1/2"`. Die Größe gilt für Felder, Schaltflächen und Seitenzahlen.
+`size` ist die Stufe der Größenleiter für Felder, Schaltflächen und Seitenzahlen: `1` (Standard) oder `1/2`. Die Dichte einer Verwaltungsoberfläche legt der Bereich fest, nicht `size` (siehe „Dichte“ unten).
 
 :::example {id="smart-components/pagination/sizes" label="Zwei Größen"}
+:::
+
+### Dichte
+
+`data-sf-density` • [Dichte](/de/guide/size-and-type/density/)
+
+Bei kompakter Dichte – `data-sf-density="compact"` an der Wurzel des Bildschirms oder des
+Bereichs – sinken Felder, Schaltflächen und Seitenzahlen zusammen mit Schaltflächen und Feldern um eine Stufe. Ein eigenes
+Dichteattribut gibt es nicht; ein ausdrückliches `size` hat Vorrang vor der Dichte. Auf dem Telefon sind beide
+Muster gleich: Dort wirkt die Dichte nicht.
+
+:::example {id="smart-components/pagination/density" label="Normal und kompakt" preview=inline}
 :::
 
 ## Zustände
@@ -113,6 +125,17 @@ Wenn die Liste ihre Datensätze nicht bei jeder Anfrage zählt, setzen Sie `coun
 :::
 
 ## Verhalten
+
+### Daten aus einer Quelle
+
+`data-sf-source` • `data-sf-for`
+
+Die Paginierung liest eine Quelle selbst (`data-sf-source`) oder folgt einer Liste daneben: `data-sf-for="<id>"` übernimmt die Quelle des Elements mit dieser id, zeigt dessen Seiten, und Seitenwechsel, „Mehr anzeigen“ und Größenänderung lesen dieselbe Quelle. Ihre `page-size` und ihre aktuelle Seite bestimmen das erste Lesen der Liste, eine neue Anfrage setzt sie auf die erste Seite zurück. Solange es keine Seiten gibt, zeichnet die Paginierung keine und setzt `aria-busy`; Fehler und „Wiederholen“ zeigt die Liste, der sie folgt. Mehr dazu unter [Seitendaten](/de/guide/smart-components/data/#seitendaten-data-sf-source).
+
+```html
+<sf-list id="orders" label="Bestellungen" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
 
 ### Navigation und Ereignisse
 
@@ -185,6 +208,7 @@ Die sichtbaren und zugänglichen Namen für die Navigation, etwa „Zurück“, 
 | `can-count` | boolesch | false | — | Die Anwendung kann auf Anforderung zählen. Ohne das Attribut wird das Zählen weder angeboten noch angefordert. |
 | `counting` | boolesch | false | — | Eine Zählung läuft. Statt der Anzahl erscheint ein Wartezustand. |
 | `has-next` | boolesch | false | — | Es gibt eine weitere Seite. Steuert bei unbekannter Gesamtzahl „Weiter“ und das Nachladen. |
+| `loading` | boolesch | nein | — | Erste Seite unterwegs: Die Paginierung zeichnet keine Seiten – sie kennt sie nicht, und eine Vermutung („1 2“ aus der Standard-Gesamtzahl) würde eine nicht existierende Seite zeigen – und setzt `aria-busy`. Mit eigener Quelle zeigt sie die Ladeanzeige; folgt sie einem anderen Element, zeigt dieses sie. Jeder Wert hebt den Fehler auf (`load-failed`); die sf.data-Quelle (`data-sf-source` oder `data-sf-for`) setzt ihn selbst und hebt ihn mit der ersten Seite auf. |
 | `show-count-label` | Zeichenfolge | — | — | Beschriftung zum Anfordern der Anzahl. Standard: „Anzahl“. |
 | `counting-label` | Zeichenfolge | — | — | Zugänglicher Name während der Zählung. Standard: „Wird gezählt“. |
 | `first-label` | Zeichenfolge | — | — | Zugänglicher Name und Tooltip für den Sprung zum Anfang. Standard: „Erste“. |
@@ -215,6 +239,7 @@ Den Attributen entsprechen Eigenschaften in camelCase, etwa `iconStart` für `ic
 |:---|:---|:---|
 | `goToPage(args: object\|number)` | Objekt | Wechselt zur als Ganzzahl gelesenen Seite. Bei bekannter Anzahl wird sie auf 1 bis `pageCount` begrenzt, sonst nur auf mindestens 1. Meldet `sf-pagination-change` bei tatsächlichem Wechsel. Bei bekannter Gesamtzahl 0 geschieht nichts. |
 | `showMore()` | Objekt | Meldet `sf-pagination-load-more` mit den aktuellen Seitendaten und dem angegebenen Eintrag. Führt selbst weder eine Datenanfrage noch eine Zustandsänderung aus. |
+| `loadFailed(args: object)` | Objekt | Das erste Lesen ist fehlgeschlagen, und es gibt nichts anzuzeigen: Die Paginierung zeichnet keine Seiten und beendet das Laden. Mit eigener Quelle zeigt sie den Fehler und, wenn die Quelle nicht verfügbar ist, „Wiederholen“. Das Element, dem sie folgt, zeigt seinen eigenen Fehler und sein eigenes „Wiederholen“. Entfernt wird der Fehler durch eine vom Host geschriebene Seite (es ändern sich `total`, `has-next`, `count-known`, `current` oder `page-size`) oder durch die Einstellung `loading`. Die sf.data-Quelle (`data-sf-source` oder `data-sf-for`) ruft die Methode selbst auf. |
 | `getTopSection()` | Objekt oder null | Liefert den oberen Bereich (`.sf-pagination-top`) oder `null`, wenn er fehlt. |
 | `getMainSection()` | Objekt oder null | Liefert den mittleren Bereich (`.sf-pagination-main`) oder `null`, wenn er fehlt. |
 | `getBottomSection()` | Objekt oder null | Liefert den unteren Bereich (`.sf-pagination-bottom`) oder `null`, wenn er fehlt. |
@@ -231,6 +256,7 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | Ereignis | `detail` | Auslöser |
 |:---|:---|:---|
+| `sf-pagination-retry` | leeres Objekt | „Wiederholen“ im Fehler der eigenen Quelle der Paginierung (`load-failed error`; Wörterbuch §5, `retry`): Die Paginierung zeigt die Ladeanzeige, und der Host wiederholt dieselbe Anfrage (die sf.data-Quelle tut das selbst). Ein Abbrechen des Ereignisses lässt den Fehler stehen. Eine Paginierung, die einem anderen Element folgt (`data-sf-for`), überlässt Fehler und „Wiederholen“ diesem Element und sendet nichts. |
 | `sf-pagination-change` | `{ previous: number, current: number, total: number, pageCount: number\|null, pageSize: number }` | — |
 | `sf-pagination-count` | `{ reason: "total" \| "last-page" \| "action-for-all", current: number, pageSize: number }` | — |
 | `sf-pagination-load-more` | `{ direction: any, current: number, total: number, pageSize: number, pageCount: number\|null, hasNext: boolean }` | — |
@@ -239,13 +265,13 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-pagination>`, Vertrag `smart.pagination`, Version `1.10.3` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-pagination>`, Vertrag `smart.pagination`, Version `1.11.0` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Navigationsbereich. Vergeben Sie eine Beschriftung oder ein `aria-label`. Mit Tab navigieren Sie zwischen den Bedienelementen. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pagination` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pagination` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pagination` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pagination` |
 
 ## Siehe auch
 

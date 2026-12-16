@@ -5,7 +5,7 @@ description: "根据数据或标记生成可展开的区块，适用于字段组
 
 # 折叠面板
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.6 variant=outline scheme=on-surface size=1/2}
 
 折叠面板把一份内容分成若干区块，点击区块标题即可展开或收起。适合展示记录的字段组、设置项或常见问题。可用数据或 `<details>` 元素定义区块，其尺寸、样式、徽标和单项展开模式与 CSS 类版本一致。要切换同一对象的不同视图，请使用[选项卡](/zh-hans/smart/navigation/tabs/)。
 
@@ -177,12 +177,12 @@ faq.open(location.hash.slice(1));
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-accordion>`，契约 `smart.accordion`，版本 `1.2.6` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能调整。已在 Studio 中运行，尚未在产品中验证。 |
 | 代码加载前 | 代码加载时，服务器通过 `data-sf-skeleton="block"` 为组件预留块状骨架。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 组件自行设置无障碍名称。支持的按键为 `Tab`、`Enter`、`空格`、`↓`、`↑`、`Home` 和 `End`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/accordion` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-accordion` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/accordion` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-accordion` |
 
 ## 另请参阅
 

@@ -6,7 +6,7 @@ profile: reference
 
 # 数量
 
-:badge[sf-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-quantity]{value=1.10.2 variant=outline scheme=on-surface size=1/2}
 
 数量字段可通过键盘输入数字，或通过“减”和“加”按钮以指定步长进行修改。适用于商品数量、座位、参与者等有限数值；对于任意文本，请使用[文本字段](/zh-hans/components/forms/inputs/)。简单的数字字段不含按钮，字段内带有单位，其样式为类 `sf-quantity--steppers-none`（行 `sf-quantity-row`，单位 `sf-quantity-unit` 出现在数字后）；此类字段可由[智能数量字段](/zh-hans/smart/forms/quantity/)（`steppers="none"`）实现。同处还提供购物车行模式 `removable`：在下边界处“−”被替换为购物车，页面提供“返回”选项。
 

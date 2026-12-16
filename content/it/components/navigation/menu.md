@@ -6,7 +6,7 @@ profile: reference
 
 # Menu
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{value=1.10.8 variant=outline scheme=on-surface size=1/2}
 
 Il menu consente di spostarsi tra le sezioni del sito, di un’area o dell’account personale e di espandere gruppi di sottosezioni. Lo stesso componente può apparire come menu verticale nella barra laterale, menu orizzontale nell’intestazione o albero della documentazione. Per le azioni su un oggetto selezionato usa il [menu contestuale](/it/components/navigation/context-menu/). Il componente smart [Menu](/it/smart/navigation/menu/) genera il menu dai dati e gestisce pagina corrente e stato dei rami. Lo script del menu basato sulle classi ignora il markup generato dal componente smart.
 

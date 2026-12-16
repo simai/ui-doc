@@ -5,7 +5,7 @@ description: "Campo para enviar preguntas y archivos: envío con Intro, contador
 
 # Cuadro de entrada del chat
 
-:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-composer]{value=1.3.1 variant=outline scheme=on-surface size=1/2}
 
 El cuadro de entrada permite escribir un mensaje y adjuntar archivos. El campo de texto crece hasta ocho líneas. Pulsa Intro para enviar o Mayús+Intro para insertar un salto de línea. El componente valida los archivos y comunica la selección. La aplicación los sube y decide cuáles acepta. Usa este componente para construir un chat a medida. La ventana de chat ya lo incluye.
 
@@ -95,7 +95,7 @@ Variables abiertas: `--sf-chat-composer-background-color`, `--sf-chat-composer-b
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `chat` en la versión `chat-1b76c55e12c8`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `chat` en la versión `chat-1b76c55e12c8`, que usa SIMAI Framework `ui-87018fb0417e`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 

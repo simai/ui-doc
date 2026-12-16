@@ -6,7 +6,7 @@ profile: reference
 
 # التلميح
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.8.3 variant=outline scheme=on-surface size=1/2}
 
 تعطي تلميحة الأداة شرحًا قصيرًا عندما يحوم المستخدم فوق عنصر أو يركزه باستخدام لوحة المفاتيح. احتفظ بالمعلومات اللازمة لإكمال الإجراء مرئيًا على الصفحة. على شاشات اللمس، يجب على المستخدمين الضغط مع الاستمرار لرؤية تلميحة الأداة.
 

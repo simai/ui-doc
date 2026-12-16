@@ -63,6 +63,7 @@ description: "报表通过一个日期范围字段选择快捷时段或起止日
 | 部分 | 组件 | 设置 |
 | :--- | :--- | :--- |
 | 日期范围 | [日期选择器](/zh-hans/smart/forms/datepicker/) | 使用 `range`、`start-value`、`end-value`；按当前语言格式输入，周末以红色标记 |
+| 节假日与调休 | [日期选择](/zh-hans/smart/forms/datepicker/) | `holidays` 为网站的特殊日期 `{date, kind, name?}`：`holiday` 和 `day-off` 使用休息日颜色，`working-day` 使用工作日颜色，每个日期数字下方有圆点，名称显示在网格下方；Framework 不提供各国日历 |
 | 快捷选项 | [日期选择器](/zh-hans/smart/forms/datepicker/) | `presets` 属性接受 `{id, label, relative}` 记录，标签采用“7 天”“30 天”等简短文字。默认设置 `preset="last-7-days"` |
 | 报表粒度 | [分段控件](/zh-hans/smart/actions/segmented/) | 提供“按日”“按周”“按月”，高度与日期字段相同 |
 | 限制 | [日期选择器](/zh-hans/smart/forms/datepicker/) | 将 `max-date` 设为今天。范围过长时设置 `invalid` 和 `error-message` |

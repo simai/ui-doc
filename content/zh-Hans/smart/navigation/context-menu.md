@@ -5,7 +5,7 @@ description: "以紧凑的菜单展示针对当前对象的操作，支持标准
 
 # 上下文菜单
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{value=1.29.1 variant=outline scheme=on-surface size=1/2}
 
 上下文菜单是一块紧凑的操作面板，可针对页面、表格行、文件或个人资料显示相关操作。用户可用键盘操作各菜单项。用数据定义菜单项，调用 `openFor` 在按钮旁打开菜单，后续交互由组件处理。若是在表单中选择值，请用[下拉菜单](/zh-hans/smart/navigation/dropdown/)；需要包含多个设置项的面板时，请用[设置](/zh-hans/smart/navigation/settings/)。
 
@@ -57,6 +57,15 @@ description: "以紧凑的菜单展示针对当前对象的操作，支持标准
 菜单有两种尺寸：`size="1/2"`（默认）和`size="1"`。菜单行的高度与字段相同；尺寸影响文本、图标、间距、搜索和页脚。子菜单采用父菜单的尺寸。
 
 :::example {id="smart-components/context-menu/sizes" label="1/2 号和 1 号菜单"}
+:::
+
+### 密度
+
+`data-sf-density` · [密度](/zh-hans/guide/size-and-type/density/)
+
+在紧凑密度下（在屏幕或面板的根元素上设置 `data-sf-density="compact"`），菜单行与按钮和字段一起降低一级。没有单独的密度属性；显式的 `size` 优先于密度。在手机上两个示例相同：那里密度不生效。
+
+:::example {id="smart-components/context-menu/density" label="常规与紧凑" preview=inline}
 :::
 
 ## 状态
@@ -334,13 +343,13 @@ menu.addEventListener('sf-menu-context-search', async (event) => {
 
 | | |
 | :--- | :--- |
-| 标签 | `<sf-menu-context>`，契约 `smart.menu-context`，版本 `1.28.2` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-menu-context>`，契约 `smart.menu-context`，版本 `1.29.1` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 没有坯件。详情为[到代码的盒装](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间) |
 | 无障碍 | 显示为菜单；需要标签或 `aria-label`；通过键盘：`↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `空格`, `Esc`, `Tab`；按首字母搜索。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu-context` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu-context` |
 
 ## 另请参阅
 

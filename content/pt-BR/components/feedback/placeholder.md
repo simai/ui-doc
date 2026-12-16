@@ -6,7 +6,7 @@ profile: reference
 
 # Espaço reservado
 
-:badge[sf-placeholder]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-placeholder]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 O espaço reservado explica por que uma seção está vazia, por exemplo quando não há dados, resultados de busca ou registros. Enquanto aguarda os dados, use [esqueleto](/pt-br/components/feedback/skeleton/). O [Componente inteligente de estado vazio](/pt-br/smart/feedback/empty-state/) também pode mostrar processamento com um indicador de carregamento ou anel percentual na área circular do ícone (`kind="processing"`, `value`). Ele inclui motivos predefinidos e botões de ação.
 

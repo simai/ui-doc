@@ -6,7 +6,7 @@ profile: reference
 
 # 文件预览
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 预览以单行形式显示所选或已附加的文件：文件类型图标或缩略图、文件名、大小以及文件操作。该功能用于附件列表和表单提交前选定文件的显示；上传进度和重新提交详见[文件上传](/zh-hans/components/forms/file-upload/)。
 

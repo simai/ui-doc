@@ -5,7 +5,7 @@ description: "Recoge un código de un solo uso recibido por mensaje, aplicación
 
 # Código de verificación
 
-:badge[sf-input-code]{variant=outline scheme=on-surface size=1/2} :badge[1.9.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-code]{value=1.9.5 variant=outline scheme=on-surface size=1/2}
 
 Este campo muestra cada carácter de un código de un solo uso en una celda, pero envía el código completo como un único valor del formulario. Úsalo para códigos que el usuario recibe por mensaje, aplicación de autenticación o correo electrónico y que puede escribir o pegar. Si el usuario debe crear un PIN o una contraseña, utiliza un [campo de texto](/es/smart/forms/inputs/) con `input-type="password"`.
 
@@ -206,12 +206,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-input-code>`, contrato `smart.input-code` versión `1.9.5` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | De prueba: puede cambiar en las próximas versiones; funciona en la Estudio, no ha sido verificado en los productos. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente se muestra una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`). Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como un grupo. Suministrar una etiqueta o `aria-label`. Soporte de teclado: `Tab`, `Backspace`, `Delete`, `←`, `→`, `Home`, y `End`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-code` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-code` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-code` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-code` |
 
 ## Véase también
 

@@ -72,6 +72,7 @@ description: "قسّم إتمام الطلب إلى سلة وشحن ودفع و�
 | خطوات: قائمة بالخطوات، للعودة إلى ما تم إنجازه. | [الخطوات](/ar/smart/navigation/steps/) | `navigation="visited"`، `current`؛ على الهاتف `layout="count"` |
 | تسليم المدفوعات بشكل متسلسل في سطر واحد، والسعر والمدة في نهاية السطر. | [الاختيار من بين البطاقات](/ar/smart/forms/input-choice/) | `layout="list"`, `items[].price`, `term`, `caption`, `badge` |
 | اليوم هو يوم متاح. | [التاريخ](/ar/smart/forms/datepicker/) | `min-date`, `max-date` |
+| عطلة أو يوم إغلاق المستودع في التقويم | [التاريخ](/ar/smart/forms/datepicker/) | `holidays` بالشكل `{date, kind, name?}`: يُعلَّم اليوم بنقطة، ويظهر اسمه سطرًا أسفل الشبكة |
 | هاتف مزود بشعار العلم ورمز الدولة. | [الهاتف](/ar/smart/forms/country-code/) | `iso2="sa"`, `preferred` |
 | صفوف متجاورة | شبكة الصفحة | `max-w-g8` |
 | "للرجوع إلى البداية"، "للمتابعة إلى النهاية" | [الزر](/ar/smart/actions/buttons/) | "الرجوع" — `appearance="ghost"` `scheme="on-surface"`; "المتابعة" — الرئيسية |

@@ -6,7 +6,7 @@ profile: reference
 
 # Boîte de dialogue modale
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 Utilisez une boîte de dialogue modal pour une seule tâche, comme confirmer une action ou remplir un petit formulaire. La page derrière la boîte de dialogue n'est pas disponible pendant qu'elle est ouverte. Utilisez une page séparée pour un flux de travail long et autonome ou un [toast](/fr/components/feedback/toast/) pour un message qui n'a pas besoin de décision.
 

@@ -5,7 +5,7 @@ description: "حدّد قيمة واحدة أو عدّة قيم من بطاقا�
 
 # بطاقات الاختيار
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{value=1.12.3 variant=outline scheme=on-surface size=1/2}
 
 استخدم بطاقات الاختيار لتحديد خيار واحد أو أكثر. لكل منها عنوان ووصف، ويمكن أن يتضمن سعرًا ومصطلحًا أو صورة أو شارة قصيرة. استخدمها لبضعة خيارات تحتاج إلى شرح، مثل طرق التسليم أو الدفع أو الخطط أو الوحدات النمطية أو قوالب الموقع. جميع الخيارات مرئية في وقت واحد وتتكدس عموديًا على الهواتف.
 
@@ -199,12 +199,12 @@ field.addEventListener('change', (event) => {
 |  |  |
 |:--- |:--- |
 | الوسم | `<sf-input-choice>`، عقد `smart.input-choice` الإصدار `1.12.3` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب أولي. انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | تم الإعلان عن مجموعة من عناصر التحكم في الاختيار. قم بتزويد علامة أو `aria-label`. للاختيار الفردي، يركز `Tab` على البطاقة المحددة أو البطاقة الأولى. تنتقل الأسهم إلى البطاقات المجاورة وتحددها، وتلتف في النهاية. لاختيار متعدد، يزور `Tab` كل بطاقة ويقوم `Space` بتبديلها. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-choice` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-choice` |
 
 ## انظر أيضًا
 

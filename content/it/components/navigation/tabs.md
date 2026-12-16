@@ -6,7 +6,7 @@ profile: reference
 
 # Schede
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Le schede mostrano una alla volta più sezioni correlate dello stesso oggetto, nello stesso spazio della pagina. Usa etichette brevi. Per un processo con fasi da seguire in ordine usa l’[indicatore dei passaggi](/it/components/navigation/step/).
 

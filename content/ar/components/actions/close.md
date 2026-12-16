@@ -6,7 +6,7 @@ profile: reference
 
 # زرّ الإغلاق
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 استخدم زر إغلاق لرفض مربع حوار أو لوحة أو تنبيه أو لإزالة علامة. تصف هذه الصفحة الأصناف للعلامات المخصصة. بالنسبة لمعظم الاستخدامات، يقوم [زر إغلاق مكون الذكية](/ar/smart/actions/close/) بإنشاء نفس الترميز ويوفر الاسم الذي يمكن الوصول إليه "إغلاق".
 

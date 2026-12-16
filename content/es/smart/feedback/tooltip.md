@@ -5,7 +5,7 @@ description: "Dibuja una ayuda breve con texto, descripción y flecha. El compon
 
 # Información sobre herramientas
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.5.6 variant=outline scheme=on-surface size=1/2}
 
 La información sobre herramientas muestra texto breve junto a otro elemento, como el valor de un control deslizante, la explicación de una cifra o un atajo de teclado. El componente que la utiliza, por ejemplo, el [Selector de intervalo](/es/smart/forms/range-slider/), decide cuándo mostrarla y dónde colocarla.
 
@@ -21,7 +21,7 @@ La información sobre herramientas muestra texto breve junto a otro elemento, co
 Asigna un texto a la superficie:
 
 ```html
-<sf-tooltip appearance="dark" arrow="bottom-center" text="Guardar cambios"
+<sf-tooltip appearance="dark" text="Guardar cambios"
   supporting-text="Ctrl + S"></sf-tooltip>
 ```
 
@@ -99,12 +99,12 @@ El componente solo emite los eventos comunes del elemento base, descritos en [Mo
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-tooltip>`, contrato `smart.tooltip`, versión `1.5.6` |
-| Distribución | Versión de SIMAI Framework `ui-22467e65a6a9` |
+| Distribución | Versión de SIMAI Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Publicado y utilizado en productos. |
 | Antes de cargar el código | No reserva espacio. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como ayuda contextual con un nombre definido por el componente. `Esc` cierra la ayuda abierta y conserva el foco. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tooltip` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tooltip` |
 
 ## Véase también
 

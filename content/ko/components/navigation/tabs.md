@@ -6,7 +6,7 @@ profile: reference
 
 # 탭
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 탭은 한 페이지에서 서로 관련된 섹션 중 하나를 표시합니다. 같은 대상의 섹션에 짧은 이름을 붙이세요. 정해진 순서로 진행하는 작업에는 [단계 표시](/ko/components/navigation/step/)를 사용합니다.
 

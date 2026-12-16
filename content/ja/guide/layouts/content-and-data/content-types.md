@@ -42,16 +42,16 @@ description: "記事ページは structured-content プロファイルのドキ�
 | `content.quote` | | | `default` | `blockquote` |
 | `content.code` | `code` | `lang`, `title`, `numbers` | | コンポーネント `highlight` |
 | `content.divider` | | | | コンポーネント [セパレータ](/ja/components/content/content-divider/) |
-| `content.table` | `rows`（セル — テキスト）、`caption` | `header` (row, column, both, none), `align` | | ユーティリティ `table-frame` |
+| `content.table` | `rows`（セル — テキスト）、`caption` | `header` (row, column, both, none)、`align`（start, center, end — 列ごと）、`widths`（各列の相対的な幅の比重。ページ出力用） | | ユーティリティ `table-frame` |
 | `content.figure` | `src`, `alt`, `width`, `height`, `caption` | `ratio` (auto, 1/1, 4/3, 3/2, 16/9, 21/9, 3/4), `fit` (cover, contain) | | コンポーネント [図](/ja/components/content/figure/) |
-| `content.file` | `href`, `label`, `mime`, `size` (バイト), `value` (ストレージキー) | | | 行 [`sf-file-download`](/ja/smart/actions/download-file/): フォントタイプ、名称、サイズ |
+| `content.file` | `href`, `label`, `mime`, `size` (バイト), `value` (ストレージキー) | | | 行 [`sf-file-download`](/ja/smart/actions/download-file/)：種類に応じたアイコン、名前、サイズ。URL も名前もない場合は何も表示しない |
 | `content.alert` | `title`（テキスト） | `status` (neutral, info, success, warning, error), `appearance` (default, outlined, flat) | `default` | クラス `sf-alert` |
 | `content.details` | `summary`（テキスト） | `open`, `layout` (surface, lines) | `default` | `details`: スクリプトなしで展開されます |
 | `content.tabs` | `label` | | `tabs`: `content.tab` | コンポーネント `tabs` |
 | `content.tab` | `label` | | `default` | タブペイン |
 | `content.steps` | | `current`, `layout` (timeline, list) | `steps`: `content.step` | コンポーネント [ステップごとの指示](/ja/components/content/procedure/) |
 | `content.step` | `title`（テキスト） | | `default` | 手順 |
-| `content.grid` | | `columns` (1–4), `gap` (0–4) | `default` | ユーティリティ `grid`、スマートフォンでは1つのカラム |
+| `content.grid` | | `columns` (1–4), `gap` (0–4) | `default` | ユーティリティ `grid`、スマートフォンでは1つのカラム。何も描画しないブロックにはセルを割り当てない |
 | `content.card` | `title` (テキスト), `action_icon`, `action_label`, `action_href` — カードのヘッダー：タイトルと終端に1つのアイコンボタン。3つのアクションフィールドがすべて設定されたとき、ボタンが描画される | `variant` (default, plain) | `default` | コンポーネント [カード](/ja/components/content/card/) |
 | `content.media` | `src`, `alt`, `width`, `height` | `side` (left, right), `ratio` | `default` | ユーティリティとコンポーネント `grid` および `figure` |
 | `content.html` | `markup` | | | html@1 の部分集合 |
@@ -60,6 +60,8 @@ description: "記事ページは structured-content プロファイルのドキ�
 | `content.outlet` | | | | ページを描く場所 |
 
 テキストフィールド（`content`、`title`、`summary`、`caption`、テーブルのセル）は[構造化テキスト](/ja/guide/layouts/content-and-data/structured-text/)として構成されています。各リンクおよび各画像のアドレスはドキュメントアドレス規則に従います。その他の部分はコード `unsafe_url` で拒否されます。
+
+データのないブロックは何も表示しません。URL も名前もないファイルは、空の段落と同じくページに描画されません。場所を取らず、グリッドのセルにもならず、隣接するブロックの余白も変えません。ストレージのアドレス（`media:<id>`）が名前の代わりに表示されることはありません。エディターでは、何を入力すればよいかわかるように、このようなファイルはアイコンと空の名前を持つ行として残ります。グリッド（`content.grid` と `layout.grid`）は、何も描画しないブロックにセルを割り当てません。
 
 ## 型スキーマ以外の規則
 
@@ -98,3 +100,5 @@ const { html } = await SF.Composition.render(layout, { content: pageDocument });
 ## 編集画面のパラメータ
 
 パラメータを持つ各タイプには、エディタ用のマニフェストがあります。パラメータごとに `key`、 `choices`、 `default`、および表示条件をフィールドに割り当て、各フィールドは公開されたタイプのいずれか（選択、整数、テキスト、スイッチ）です。エディタはこのマニフェストからブロックのパラメータフォームを構築します。
+
+`content.table` の配置 `align` と幅 `widths` は列ごとに指定します。マニフェストでは `each: "column"` を持つフィールドで、エディターは表の中で直接編集します。リストの代わりに一つの値（`"align": "center"`、`"widths": 40`）を書くと、すべての列にその値を指定したものとして読み取られます。検証はドキュメント自体を書き換えません。画像とファイルの URL フィールドには `property.format: "media"` が付いています。エディターはそこでアップロードを提示できますが、通常の URL もそのまま有効です。詳しくは[エディターのマニフェスト](/ja/sets/editor/blocks/#エディターのマニフェスト)を参照してください。

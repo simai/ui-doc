@@ -5,7 +5,7 @@ description: "Modifiez la mise en page et le texte des blocs dans le même docum
 
 # Éditeur de pages
 
-:badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 L’éditeur de pages SIMAI réunit les blocs, la mise en page et le texte dans un seul document. Cliquez sur le texte pour écrire ou à côté pour sélectionner le bloc. Appuyez sur `Esc` pour remonter d’un niveau ou sur `Enter` pour descendre.
 
@@ -130,7 +130,7 @@ La notation correspond à l’attribut `data-sf-shortcut` pour [Claviers](/fr/co
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `editor`, version `editor-bf638d73f3ea`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `editor`, version `editor-bf638d73f3ea`, pour la version `ui-87018fb0417e` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

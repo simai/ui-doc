@@ -5,7 +5,7 @@ description: "Active ou désactive un réglage dès que l’utilisateur actionne
 
 # Interrupteur
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.10.3 variant=outline scheme=on-surface size=1/2}
 
 L’interrupteur applique le réglage dès qu’on l’actionne. Le libellé nomme la fonctionnalité (« Notifications », « Mode compact ») : la position de l’interrupteur suffit pour indiquer si elle est activée. Quand la valeur doit être envoyée avec le formulaire après confirmation, utilisez [Case à cocher](/fr/smart/forms/checkbox/).
 
@@ -176,12 +176,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-switch>`, contrat `smart.switch`, version `1.10.3` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un interrupteur. Fournissez un libellé ou `aria-label`. Commandes clavier : `Tab` et `Espace`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/switch` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-switch` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/switch` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-switch` |
 
 ## Voir aussi
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Aperçu de fichier
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 Un aperçu du fichier montre un fichier sélectionné ou joint sur une ligne avec son icône de type ou sa vignette, son nom, sa taille et ses actions. Utilisez-le dans les listes de pièces jointes ou avant une soumission du formulaire. Utilisez [Envoi de fichiers](/fr/components/forms/file-upload/) pour télécharger les progrès et les tentatives.
 

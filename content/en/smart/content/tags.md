@@ -5,7 +5,7 @@ description: "Display a short category, filter, selection, or status label with 
 
 # Tags
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{value=1.13.3 variant=outline scheme=on-surface size=1/2}
 
 A tag displays a short category, selected value, filter, or status. It can be static, toggle on activation, or include a separate remove button. For a noninteractive marker next to an object, use a [badge](/en/smart/feedback/badges/).
 
@@ -213,13 +213,13 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-tag>`, contract `smart.tag`, version `1.13.2` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-tag>`, contract `smart.tag`, version `1.13.3` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Used in products and subject to change in future releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Provide a label or `aria-label`. Keyboard: `Tab`, `Enter`, `Space`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag` |
 
 ## See also
 

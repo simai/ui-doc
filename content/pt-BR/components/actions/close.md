@@ -6,7 +6,7 @@ profile: reference
 
 # Botão de fechar
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 O botão de fechar encerra uma janela, painel ou notificação, ou remove uma etiqueta. Aqui estão as classes para montar a própria marcação. Em geral, o [botão de fechar](/pt-br/smart/actions/close/) inteligente já gera essa estrutura e fornece o nome acessível “Fechar”.
 

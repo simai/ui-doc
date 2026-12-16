@@ -5,7 +5,7 @@ description: "Mostra coppie etichetta-valore per riepiloghi, dati del server, in
 
 # Elenco di proprietà
 
-:badge[sf-list-description]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-description]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 Usa coppie di etichette e valori per un riepilogo del sito, le informazioni sul server, l’intestazione di un record, i parametri di un’attività o i dati di una licenza. Un valore può essere un link o un percorso monospaziato con pulsante di copia, icona di stato e spiegazione. Il componente presenta dati già disponibili nella pagina. Il caricamento e il salvataggio spettano all’applicazione.
 
@@ -90,7 +90,7 @@ Con `wrap` il testo va a capo, inclusi percorsi e hash, senza allargare la pagin
 
 ### Valore assente
 
-`empty-text` • predefinito: «Non impostato» • [attributi](#attributi)
+`empty-text` • predefinito: «Non impostato» • [riferimento](#attributi)
 
 Se manca un valore compare la dicitura di `empty-text`, senza link né pulsante di copia.
 
@@ -164,13 +164,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-list-description>`, contratto `smart.list-description`, versione `1.4.1` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-list-description>`, contratto `smart.list-description`, versione `1.4.2` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Gruppo identificato da un’etichetta o da `aria-label`. Tab segue l’ordine di lettura fra azioni delle sezioni, aiuti, link, copia, azioni delle voci e valori troncati. Invio attiva l’azione selezionata. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-description` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-description` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-description` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-description` |
 
 ## Vedi anche
 

@@ -6,7 +6,7 @@ profile: reference
 
 # 轮播
 
-:badge[sf-carousel]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-carousel]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-carousel` 是[内容滑块](/zh-hans/components/overlays-media/slider/)的旧名称。Framework 现在统一使用 `sf-slider`。轮播组件可继续使用至 2027-01-01，首次加载时会在 `SF.deprecations` 中记录一次。新页面请使用内容滑块。
 

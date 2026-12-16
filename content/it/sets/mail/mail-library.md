@@ -5,7 +5,7 @@ description: "Come proporre e inserire nell’email i blocchi disponibili nella 
 
 # Libreria dei blocchi email
 
-:badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-library]{value=1.0.8 variant=outline scheme=on-surface size=1/2}
 
 La libreria raggruppa per funzione i blocchi disponibili. Offre filtri per categoria, ricerca per titolo e descrizione e varianti per intestazione e piè di pagina. Ogni riga comunica la scelta dell’utente. L’applicazione decide dove inserire il blocco e aggiorna l’e-mail. Posiziona la libreria nella colonna sinistra dell’editor.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Date picker
 
-:badge[sf-datepicker]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-datepicker]{value=1.12.1 variant=outline scheme=on-surface size=1/2}
 
 The calendar displays the days of a month and a selected date or range. Use these classes to style a calendar built by your own code or rendered on the server. The [date picker smart component](/en/smart/forms/datepicker/) uses the same surface and adds navigation, date selection, and keyboard controls.
 

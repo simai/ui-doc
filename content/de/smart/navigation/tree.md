@@ -5,7 +5,7 @@ description: "Ordner oder Bereiche als Hierarchie mit aufklappbaren Zweigen, Aus
 
 # Baumansicht
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[2.5.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=2.7.0 variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Eine Baumansicht stellt verschachtelte Einträge dar, etwa Ordner und Dateien, Websitebereiche oder Katalogkategorien. Benutzer können Zweige ausklappen und Einträge mit Maus oder Tastatur auswählen. Jeder Eintrag ist ein [Baumknoten](#baumknoten) vom Typ `<sf-tree-item>`. Für eine kurze, flache Sammlung genügt eine Liste. Den Pfad zur aktuellen Seite zeigt die [Brotkrumennavigation](/de/smart/navigation/breadcrumbs/).
 
@@ -113,6 +113,18 @@ Mit `size="1/2"`, `1` (Standard) oder `2` bestimmen Sie Zeilenhöhe, Text-, Pfei
 :::example {id="smart-components/tree/sizes" label="Drei Größen"}
 :::
 
+### Dichte
+
+`data-sf-density` • [Dichte](/de/guide/size-and-type/density/)
+
+Bei kompakter Dichte – `data-sf-density="compact"` an der Wurzel des Bildschirms oder des
+Bereichs – sinken die Zeilen des Baums zusammen mit Schaltflächen und Feldern um eine Stufe. Ein eigenes
+Dichteattribut gibt es nicht; ein ausdrückliches `size` hat Vorrang vor der Dichte. Auf dem Telefon sind beide
+Muster gleich: Dort wirkt die Dichte nicht.
+
+:::example {id="smart-components/tree/density" label="Normal und kompakt" preview=inline}
+:::
+
 ### Statische Baumansicht
 
 `static` • [Attributreferenz](#attribute)
@@ -123,6 +135,16 @@ Mit `static` zeigen Sie Verzeichnisstrukturen in der Dokumentation. Alle Ebenen 
 :::
 
 ## Verhalten
+
+### Daten aus einer Quelle
+
+`data-sf-source` • `data-sf-fields`
+
+Mit dem Attribut `data-sf-source` liest der Baum selbst eine Quelle auf dem Server und öffnet Zweige mit neuen Lesevorgängen. Solange die erste Portion unterwegs ist, erscheint die Zeile „Wird geladen…“ und `aria-busy`. Schlägt das Lesen fehl, erscheint „Baum konnte nicht geladen werden“ mit „Wiederholen“ (Ereignis `sf-tree-retry` mit `{id: null}`), „Kein Zugriff“ oder der Satz des Servers; eine Antwort ohne Einträge ist ein leerer Baum, kein Fehler. Ohne Quelle schalten die Einstellung `loading` und die Methode `loadFailed()` dasselbe ein. Mehr dazu unter [Seitendaten](/de/guide/smart-components/data/#seitendaten-data-sf-source).
+
+```html
+<sf-tree aria-label="Bereiche" data-sf-source="sections" data-sf-endpoint="/data"></sf-tree>
+```
 
 ### Einträge aus Daten
 
@@ -220,6 +242,7 @@ Solange Datensätze fehlen, zeigt die Komponente einen Ladeplatzhalter aus ihrem
 | `size` | Zeichenfolge | `1` | `1/2`, `1`, `2` | Größenstufe von Pfeilspalte, Typsymbol, Zeile und Beschriftung. Auch die Einrückung je Ebene folgt dieser Größe (Spalte plus Abstand). |
 | `static` | boolesch | false | — | Statische verschachtelte Liste für Verzeichnisstrukturen in Texten, ohne Rolle tree. Alle Ebenen sind sichtbar, ohne Pfeile, Tabstopps oder Hovereffekte. Zeilenhöhe wie Fließtext, Namen in Festbreitenschrift, Hinweise dahinter. CSS-Klasse: `.sf-tree--static`. |
 | `reorder` | boolesch | false | — | Erlaubt das Ziehen von Einträgen vor oder hinter eine Zeile oder in einen Ordner bzw. eine Seite. Der Baum fordert den Wechsel mit move und `{ids, parent, before}` an, verschiebt selbst jedoch nichts. |
+| `loading` | boolesch | nein | — | Erstes Lesen unterwegs: statt eines leeren Baums die Zeile „Wird geladen…“ (sf-empty-state processing inline, Wort `loading`) und `aria-busy`. Beendet wird sie durch `items` und `load-failed`; die sf.data-Quelle (`data-sf-source`) setzt sie selbst. |
 | `accept-records` | boolesch | false | — | Akzeptiert aus einer Liste gezogene Datensätze (`application/x-sf-records+json`). |
 | `accept-files` | boolesch | false | — | Akzeptiert vom Computer gezogene Dateien. |
 | `selected` | Zeichenfolge | leer | — | ID des aktuellen Eintrags (§18.2), bei Mehrfachauswahl die zuletzt aktivierte ID. |
@@ -246,6 +269,7 @@ Den Attributen entsprechen Eigenschaften in camelCase, etwa `iconStart` für `ic
 | `focusEntry(args: object)` | Objekt | Fokussiert einen Eintrag. Liegt er außerhalb des gerenderten Ausschnitts, wird er zuerst gerendert. |
 | `expandAll()` | Objekt | Öffnet alle aktivierten Zweige. Für jeden neu geöffneten Zweig wird ein Umschaltereignis ausgelöst. |
 | `collapseAll()` | Objekt | Schließt alle offenen Zweige. |
+| `loadFailed(args: object)` | Objekt | Das erste Lesen ist fehlgeschlagen, und es gibt nichts anzuzeigen: statt eines leeren Baums ein Fehler wie bei sf-list (sf-empty-state). `error`: Quelle nicht verfügbar, „Wiederholen“ sendet `retry {id: null}`; `no-access`: kein Zugriff; `refused`: Satz des Hosts (`text`), nichts zu klicken. Die nächsten `items` entfernen den Fehler. Die sf.data-Quelle (`data-sf-source`) ruft die Methode selbst auf. |
 | `onToggle(handler: function, options?: object\|boolean)` | Objekt | Registriert einen Handler für `sf-tree-toggle` aller Baumeinträge. Er erhält `(item, detail, event)`. |
 
 #### Ereignisse
@@ -257,7 +281,7 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 | `sf-tree-open` | `{ id: any, value: string }` | Aktivierung eines Eintragsnamens oder Eingabe auf einem Blatt ohne Link (Vokabular 1.1.5 §5, open). |
 | `sf-tree-select` | `{ ids: array, id: any, selected: boolean }` | Geänderte Auswahl. `ids` ist die gesamte Auswahl, `id` der aktivierte Eintrag und `selected` sein neuer Zustand (§5, select). |
 | `sf-tree-toggle` | `{ id: any, open: boolean, value: string }` | Ein Zweig wurde geöffnet oder geschlossen (§5, toggle). |
-| `sf-tree-retry` | `{ id: any, value: string }` | Die Wiederholung auf einer Fehlerzeile eines verzögert geladenen Zweigs setzt sie auf den Ladezustand zurück. Die Anwendung lädt die Kinder erneut und liefert neue Einträge. |
+| `sf-tree-retry` | `{ id: any, value: string }` | „Wiederholen“ (Wörterbuch §5, `retry`): In der Fehlerzeile eines verzögert geladenen Zweigs mit `{id, value}` – der Zweig zeigt erneut „Wird geladen…“, und der Host lädt seine Kinder noch einmal und übergibt neue `items`; im Fehler des ganzen Baums (`load-failed error`) mit `{id: null, value: null}` – der Baum zeigt die Ladezeile, und der Host liest den Baum neu (die sf.data-Quelle erledigt beides selbst). Ein Abbrechen des Ereignisses lässt Fehlerzeile oder Fehler stehen. |
 | `sf-tree-move` | `{ ids: array, parent: any, before: any, source: string }` | Aus einer Liste gezogene Datensätze oder ein Baumknoten wurden an einem neuen Ort abgelegt. Die Anwendung soll sie in `parent` vor `before` verschieben. Ein leeres Ziel (`null`) bezeichnet die oberste Ebene, ein leerer Nachfolger das Ende. Der Baum meldet nur die Anforderung (§5, move). |
 | `sf-tree-attach` | `{ files: array, parent: any }` | Dateien wurden auf einem Eintrag abgelegt. Fordert ihre Zuordnung zum Knoten an (§5, attach). Das Hochladen übernimmt die Anwendung. |
 | `sf-tree-window` | `{ first: number, last: number }` | Meldet bei mehr als 300 sichtbaren Einträgen den tatsächlich gerenderten Bereich (§18.4). |
@@ -266,13 +290,13 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-tree>`, Vertrag `smart.tree`, Version `2.5.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-tree>`, Vertrag `smart.tree`, Version `2.7.0` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="menu"` einen menüförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Benannter Baum mit Beschriftung oder `aria-label`. Unterstützt Tab, Pfeiltasten, Pos1, Ende, Eingabe, Leertaste und Suche über Anfangsbuchstaben. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree` |
 
 ### `<sf-tree-item>`
 
@@ -338,13 +362,13 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-tree-item>`, Vertrag `smart.tree-item`, Version `1.3.5` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-tree-item>`, Vertrag `smart.tree-item`, Version `1.4.0` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="line"` einen zeilenförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Baumeintrag mit Beschriftung oder `aria-label`. Unterstützt Pfeiltasten, Pos1, Ende, Eingabe und Leertaste. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree-item` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree-item` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree-item` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree-item` |
 
 ## Siehe auch
 

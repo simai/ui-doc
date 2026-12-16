@@ -5,7 +5,7 @@ description: "Einen Bereich durch Ziehen an der Kante oder per Tastatur skaliere
 
 # Größengriff
 
-:badge[sf-resizer]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-resizer]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 Mit einem Griff an der Kante eines Bereichs können Sie dessen Breite ändern: mit Maus, Stift oder Finger ziehen, per Pfeiltaste verschieben oder mit einem Doppelklick die Ausgangsbreite wiederherstellen. Der Griff eignet sich etwa für Menüspalten, Seitenleisten oder eine Liste neben der Detailansicht.
 
@@ -214,13 +214,13 @@ Der Schlüssel lautet `sf-resizer/<storage-key>`, die Formatversion `v: 1`. „J
 
 | | |
 |:---|:---|
-| Tag | `<sf-resizer>`, Vertrag `smart.resizer`, Version `1.5.2` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-resizer>`, Vertrag `smart.resizer`, Version `1.5.3` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Kein Ladeplatzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Wird als Trenner angekündigt. Geben Sie einen Namen mit `label` oder `aria-label` an. Tastatur: Pfeil nach links und rechts, Pos1, Ende, Bild auf, Bild ab und Eingabe. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/resizer` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-resizer` |
 
 ## Siehe auch
 

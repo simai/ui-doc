@@ -5,7 +5,7 @@ description: "按组浏览邮件块，按类别筛选，按名称或用途搜索
 
 # 邮件块库
 
-:badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-library]{value=1.0.8 variant=outline scheme=on-surface size=1/2}
 
 邮件区块库按用途组织可用区块。用户可以按类别筛选，按标题和描述搜索，并选择不同的页眉和页脚。每一行都可以报告用户选择的区块，由应用确定插入位置并更新邮件。请将区块库放在编辑器左栏。
 

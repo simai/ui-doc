@@ -5,7 +5,7 @@ description: "Il campo di composizione accetta testo e allegati e invia all’ap
 
 # Campo di composizione
 
-:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-composer]{value=1.3.1 variant=outline scheme=on-surface size=1/2}
 
 Il campo di composizione permette di scrivere un messaggio e allegare file. Il testo si estende fino a otto righe. Premi Invio per inviare e Maiusc+Invio per andare a capo. Il componente verifica i file e comunica la selezione. L’applicazione li carica e decide quali accettare. Usa il componente per assemblare una chat personalizzata. La finestra della chat lo include già.
 
@@ -95,7 +95,7 @@ Variabili pubbliche:  `--sf-chat-composer-background-color`,  `--sf-chat-compose
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-87018fb0417e`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

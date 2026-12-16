@@ -5,7 +5,7 @@ description: "La tabella presenta record in righe e colonne con ordinamento, sel
 
 # Tabella
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{value=1.42.0 variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{value=1.41.0 variant=outline scheme=on-surface size=1/2}
 
 La vista dati è adatta a una tabella di amministrazione in cui si confrontano molti record. Sopra la tabella compaiono ricerca e filtri. Nelle righe sono disponibili la selezione e le azioni, e sotto si trovano i controlli di paginazione. L’utente può personalizzare le colonne. L’applicazione gestisce i dati, le autorizzazioni e le azioni. La tabella mostra i dati ricevuti e comunica le richieste dell’utente.
 
@@ -384,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente manifesta nel pacchetto  `view`, release  `view-b3726e054f88`, costruito sulla versione di Framework  `ui-22467e65a6a9`. Si aggiorna con la versione. Per correggere una descrizione, aggiornare il manifesto.
+Questo riferimento proviene dal componente manifesta nel pacchetto  `view`, release  `view-b3726e054f88`, costruito sulla versione di Framework  `ui-87018fb0417e`. Si aggiorna con la versione. Per correggere una descrizione, aggiornare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

@@ -5,7 +5,7 @@ description: "使用带标签的旋转圆弧，表示结束时间未知的等待
 
 # 加载指示器
 
-:badge[sf-spinner]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-spinner]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 加载指示器说明工作仍在进行，但无法确定还要等多久，例如等待服务器响应或生成报告。完成比例已知时使用[进度条](/zh-hans/smart/feedback/progress-bar/)；内容布局已知时使用[骨架屏](/zh-hans/smart/feedback/skeleton/)。它是 SIMAI Framework 统一的加载指示器：[按钮](/zh-hans/smart/actions/buttons/#加载中)和[图标按钮](/zh-hans/smart/actions/icon-buttons/#加载中)在 `loading` 状态下也使用它。
 
@@ -92,6 +92,11 @@ report.setAttribute('aria-busy', 'true');
 report.append(spinner);
 ```
 
+点击“准备报告”：区域获得 `aria-busy="true"`，带 `announce` 的加载指示器获得 `role="status"`，屏幕阅读器朗读一次“正在准备报告”。日志显示角色和标签，三秒后报告取代加载指示器。
+
+:::example {id="smart-components/spinner/announce" label="等待提示" preview=sandbox log_console=true log_open=false}
+:::
+
 ## 无障碍
 
 - 标签默认按普通文本读取。如需在组件出现时主动播报，可设置 `announce`，元素会获得 `role="status"` 和 `aria-live="polite"`。每个区域统一播报一次即可，无须播报列表中的每个指示器。
@@ -139,12 +144,12 @@ report.append(spinner);
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-spinner>`，契约 `smart.spinner`，版本 `1.5.4` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段，后续版本可能调整。已按组件自身的使用场景编写文档并完成测试，尚未在产品中验证。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为状态区域。建议提供标签或 `aria-label`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/spinner` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-spinner` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/spinner` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-spinner` |
 
 ## 另请参阅
 

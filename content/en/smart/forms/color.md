@@ -5,7 +5,7 @@ description: "Choose a Framework palette color, a product color, or a custom col
 
 # Color
 
-:badge[sf-input-color]{variant=outline scheme=on-surface size=1/2} :badge[1.20.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-color]{value=1.20.5 variant=outline scheme=on-surface size=1/2}
 
 The color field shows the selected color as a swatch and code. Activating it opens the SIMAI Framework picker with named palette colors, existing product colors, recent custom colors, and a Custom option. Use it for labels, chart series, or site appearance. In a site header or Appearance settings, use it for the brand color that generates the theme.
 
@@ -259,13 +259,13 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 
 |  |  |
 | :--- | :--- |
-| Tag | `<sf-input-color>`, contract `smart.input-color` version `1.20.4` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-input-color>`, contract `smart.input-color` version `1.20.5` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | A block skeleton reserves the component’s space while its code loads. The server writes `data-sf-skeleton="block"`. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a group. Provide a label or `aria-label`. Keyboard support: `Tab`, `Enter`, `Space`, and `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-color` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-color` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-color` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-color` |
 
 ## See also
 

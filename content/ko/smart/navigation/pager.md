@@ -5,7 +5,7 @@ description: "문서 아래의 카드, 게시물 하단 행, 마법사의 단계
 
 # 이전·다음 페이지 이동
 
-:badge[sf-pager]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pager]{value=1.4.7 variant=outline scheme=on-surface size=1/2}
 
 문서의 이전·다음 페이지, 블로그 글, 상품, 관리자 레코드처럼 내용상 인접한 항목으로 이동합니다. 번호로 목록 페이지를 이동할 때는 [페이지네이션](/ko/smart/navigation/pagination/), 프로세스 단계를 표시할 때는 [단계](/ko/smart/navigation/steps/), 한 페이지 안의 섹션에는 [목차](/ko/smart/navigation/contents/)을 사용하세요.
 
@@ -202,12 +202,12 @@ pager.addEventListener('sf-pager-navigate', (event) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-pager>`, 계약 `smart.pager` 버전 `1.4.7` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 탐색 영역으로 읽히며 이름은 컴포넌트가 지정합니다. `Tab`으로 링크와 버튼을 순서대로 탐색합니다. `Enter` 또는 `스페이스`으로 버튼을 누르고 `Enter`로 링크를 엽니다. `keys` 속성이 있으면 `←`과 `→`로 앞뒤 레코드로 이동합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pager` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pager` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pager` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pager` |
 
 ## 함께 보기
 

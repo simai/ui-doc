@@ -5,7 +5,7 @@ description: "根据数据生成可操作的列表，支持按日期或键分组
 
 # 列表
 
-:badge[sf-list]{variant=outline scheme=on-surface size=1/2} :badge[1.26.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list]{value=1.27.0 variant=outline scheme=on-surface size=1/2}
 
 列表适合需要操作的内容，例如对话、邮件、模板、文件、成员和版本。组件根据数据生成带标题和次要说明的行，标出当前打开的行，把行操作集中在一个菜单中，支持就地重命名和请求下一页。宿主网站负责加载和排序；组件按传入顺序显示，并通过事件发出各类请求。
 
@@ -102,7 +102,38 @@ list.setItems({items: await api.letters(), options: {hasMore: true}});
 :::example {id="smart-components/list/state-empty" label="暂无邮件"}
 :::
 
+### 加载错误
+
+`loadFailed()` · `sf-list-retry` · [参考](#方法)
+
+如果第一页没有返回，列表显示的不是空状态而是错误：“无法加载列表”及“重试”按钮（`kind: 'error'`）、不提供重试的“无访问权限”（`no-access`）或宿主的文字（`refused`）。“重试”会再次显示加载状态并发送 `sf-list-retry`；下一次 `setItems` 会清除错误。
+
+:::example {id="smart-components/list/state-failed" label="带重试的错误和无访问权限"}
+:::
+
 ## 行为
+
+### 来自数据源的数据
+
+`data-sf-source` • `data-sf-fields`
+
+带 `data-sf-source` 属性时，列表会自行读取服务器上的数据源：显示加载状态、行、空状态或带“重试”的错误，并自行重新读取。记录的哪个字段作为名称、地址和图片由数据源的角色决定，`data-sf-fields` 可覆盖它们。旁边带 `data-sf-for` 的 `sf-pagination` 翻阅同一数据源。详见[页面数据](/zh-hans/guide/smart-components/data/#页面数据-data-sf-source)。
+
+服务器可以将第一个响应以数据岛 `data-sf-data` 的形式直接输出到列表中：列表会立即显示行，不发送第一个请求。
+
+```html
+<sf-list label="邮件" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "12 月账单", "from": "财务部"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
 
 ### 当前打开的行
 
@@ -216,6 +247,7 @@ list.addEventListener('sf-list-open', (event) => {
 | `detach(args: object\|string)` | 对象 | 删除一行；焦点转移到相邻行。 |
 | `rename(args: object\|string)` | 对象 | 开始原地重命名行，如 F2. |
 | `openMenu(args: object\|string)` | 对象 | 打开行的行动，如其「⋯」和 Shift+F10. |
+| `loadFailed(args: object)` | 对象 | 首次读取失败且没有可显示的内容：代替空状态显示错误，与 sf-search 相同（sf-empty-state）。`error`：数据源不可用，“重试”发送 `retry`；`no-access`：无访问权限；`refused`：宿主的文字（`text`），没有可点击的按钮。下一次 `set-items` 会清除错误。sf.data 数据源（`data-sf-source`）会自行调用它。 |
 | `clearSelection()` | 对象 | 从所有行中移除选择 (`selection` `many`) 并发送 `select`。 如果未选择任何内容，则拒绝 (`empty`). |
 | `toggleChosen(args: object)` | 对象 | 像选择模式中的点击一样，选中或取消选中一行。`range` 选择从上次点击的行到当前行的范围（Shift）。若 `selection` 不是 `many`、行不存在或已禁用，则拒绝请求。 |
 
@@ -228,6 +260,7 @@ list.addEventListener('sf-list-open', (event) => {
 | `sf-list-open` | `{ id: any, trigger: "pointer" \| "keyboard" }` | 请求打开行：点击或 Enter；应用打开它并记录 `selected`。 |
 | `sf-list-apply` | `{ action: string, scope: "entry" \| "selection", ids: array }` | 选中了行中的一个操作：`{action, scope: entry, ids}`；或选中了面板选择操作（`selection` `many`）：`{action, scope: selection, ids}` 与已选中行。 |
 | `sf-list-rename` | `{ id: any, text: string }` | 行名已就地更名；新名称立即可见。取消事件以恢复原名。 |
+| `sf-list-retry` | 空对象 | 错误中的“重试”（`load-failed error`；词表 §5，`retry`）：组件显示加载标志，宿主重复同一请求（sf.data 数据源会自行完成）。取消该事件会保留错误。 |
 | `sf-list-attach` | `{ files: array, skipped: array }` | 文件已拖放到列表上（`accept-files`），请求将它们作为附件添加到此处。`skipped` 列出跳过的文件夹。上传由宿主应用负责。 |
 | `sf-list-select` | `{ chosen: array, count: number, total: number }` | 选择发生变化（`selection` `many`），报告选中行的标识符、选中数量及行总数。DOM 中的事件名为 `sf-list-select`。 |
 
@@ -235,13 +268,13 @@ list.addEventListener('sf-list-open', (event) => {
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-list>`，契约 `smart.list`，版本 `1.26.0` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-list>`，契约 `smart.list`，版本 `1.27.0` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 实验性。需要通过端口连接宿主应用，后续发行版可能会发生变化。 |
 | 代码加载前 | 代码加载期间，组件位置显示块状骨架屏（服务器输出 `data-sf-skeleton="block"`）；等待数据时，组件显示自身的占位内容。参见[代码加载前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为列表，组件自行设置名称。可用按键包括 `Tab`、`↑`、`↓`、`Home`、`End`、`Enter`、`F2`、`Shift+F10`、`菜单键`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list` |
 
 ## 另请参阅
 

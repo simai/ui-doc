@@ -5,7 +5,7 @@ description: "Pone una domanda nel punto in cui serve. Descrive l’effetto dell
 
 # Conferma
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Il componente chiede conferma nel punto in cui l’utente sta lavorando, ad esempio nella riga di un file da eliminare, per rimuovere un partecipante o ripristinare la vista di una sezione. Mostra le conseguenze, le due risposte, l’attesa e l’esito. Il clic comunica la risposta. È la pagina a eseguire l’azione.
 
@@ -230,13 +230,13 @@ Variabili pubbliche con nomi stabili. Imposta il valore sull’elemento o su un 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-confirm>`, contratto `smart.confirm` versione `1.6.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-confirm>`, contratto `smart.confirm` versione `1.6.2` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle prossime versioni e richiede un’applicazione collegata tramite una porta. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo lo annuncia come gruppo. Il componente assegna il nome accessibile. Tasti supportati: `Tab`, `Enter`, `Spazio`, `Esc`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm` |
 
 ## Vedi anche
 

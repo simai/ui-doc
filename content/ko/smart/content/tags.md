@@ -5,7 +5,7 @@ description: "카테고리, 필터, 선택값 또는 상태를 짧은 태그로 
 
 # 태그
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{value=1.13.3 variant=outline scheme=on-surface size=1/2}
 
 태그는 카테고리, 선택값, 필터 또는 상태 하나를 짧게 표시합니다. 정적으로 표시하거나 눌러서 선택 상태를 바꾸게 할 수 있고 별도의 삭제 버튼도 제공할 수 있습니다. 객체 옆에 상호작용이 없는 표시만 필요하면 [배지](/ko/smart/feedback/badges/)을 사용하세요.
 
@@ -213,13 +213,13 @@ tags.addEventListener('sf-tag-close', (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-tag>`, 계약 `smart.tag` 버전 `1.13.2` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-tag>`, 계약 `smart.tag` 버전 `1.13.3` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 다음 릴리스에서 변경될 수 있으며 제품에서 사용 중입니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 레이블 또는 `aria-label`이 필요합니다. 키보드에서는 `Tab`, `Enter`, `스페이스`를 사용합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag` |
 
 ## 함께 보기
 

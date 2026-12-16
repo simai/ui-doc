@@ -6,7 +6,7 @@ profile: reference
 
 # Pulsante di chiusura
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Il pulsante di chiusura chiude finestre, pannelli e notifiche e rimuove i tag. Questa pagina descrive le classi per costruirlo nel tuo markup. Nella maggior parte dei casi puoi usare il [pulsante di chiusura smart](/it/smart/actions/close/), che genera lo stesso markup e assegna al pulsante il nome «Chiudi».
 

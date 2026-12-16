@@ -5,7 +5,7 @@ description: "Abra a busca pelo cabeçalho ou por um atalho de teclado. Filtre o
 
 # Busca no site
 
-:badge[sf-search]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-search]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 A busca abre pelo botão do cabeçalho, por `Command/Control+K` ou por `/`. Um campo de busca arredondado e um painel de resultados aparecem sobre um fundo suave. No celular, a busca ocupa a tela inteira, com o campo e a seta de voltar no topo. O site fornece os resultados por meio de um índice JSON estático, de uma função ou de uma fonte conectada.
 
@@ -84,6 +84,11 @@ Um campo vazio exibe pesquisas recentes, botões de pesquisas populares e açõe
 
 Enquanto a solicitação está pendente, os resultados anteriores continuam visíveis com contraste reduzido. Se a resposta demorar mais de um segundo, surge acima deles a indicação “Buscando…” com um indicador de carregamento. Uma resposta rápida substitui as linhas imediatamente. Se nada corresponder à consulta, a janela mostra “Nenhum resultado para ‘…’” e as buscas populares. Se a fonte estiver indisponível, aparece um erro com a ação “Tentar novamente”. Uma solicitação recusada exibe o estado de acesso negado.
 
+Abra a busca no exemplo e digite uma palavra: "медленно" responde após três segundos, "пусто" não encontra nada, "ошибка" mostra uma fonte indisponível com "Tentar novamente" e "закрыто" mostra o estado "sem acesso". O registro exibe cada consulta à fonte e sua resposta.
+
+:::example {id="smart-components/search/states" label="Espera, resposta vazia e erro" preview=sandbox log="sf-search-intent" log_console=true log_open=false}
+:::
+
 Abaixo de 60rem, em um telefone ou em um contêiner estreito, o diálogo preenche a tela e um botão Voltar aparece no início do campo.
 
 ### Data
@@ -121,6 +126,17 @@ document.querySelector('sf-search').provider = async (query, {scope, signal}) =>
 - Após o usuário parar de digitar, a função é executada com atraso de 120 ms. O chamado anterior é cancelado através do `signal`.
 - `scope` identifica o filtro selecionado e atua como uma dica. Retorne todos os grupos para que os totais permaneçam exatos. O componente filtra os resultados localmente.
 - Um registro possui `id`, `group`, `title`, `path`, `href` ou `action`, `icon` (nome de símbolo de material), `shortcut` (dica de atalho de ação) e `text` (buscável pelo índice estático, oculto no diálogo).
+
+### Busca a partir de uma fonte de dados
+
+`data-sf-source` • `data-sf-fields` • `data-sf-scope-field` • `data-sf-more`
+
+Com o atributo `data-sf-source`, a busca consulta sozinha a fonte no servidor se a página não conectou sua própria porta: as palavras são enviadas como consulta de busca, os registros viram resultados pelos papéis da fonte, `data-sf-scope-field` nomeia o campo dos grupos de filtro (se a fonte oferece suporte a `aggregate`) e `data-sf-more` é o endereço da página com todos os resultados. A fonte guarda as buscas recentes nas configurações pessoais, se oferece suporte a `settings`. Essa busca não tem consultas frequentes, correção de erros de digitação, pré-visualização nem comandos. Mais detalhes em [Busca a partir de uma fonte](/pt-br/guide/smart-components/data/#busca-a-partir-de-uma-fonte).
+
+```html
+<sf-search data-sf-source="site-search" data-sf-endpoint="/data"
+           data-sf-scope-field="section" data-sf-more="/search/"></sf-search>
+```
 
 ### Fonte de resultados personalizada
 
@@ -275,13 +291,13 @@ Os eventos são disparados no elemento e propagam (bubblam). Os nomes dos evento
 
 | | |
 |:---|:---|
-| Tag | `<sf-search>`, contrato `smart.search` versão `1.13.0` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-search>`, contrato `smart.search` versão `1.14.0` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente de teste. Documentado e testado em sua própria cena. Ainda não foi testado em produtos e pode sofrer alterações em versões futuras. |
 | Antes do código carregar | No esqueleto. Veja [Espaço reservado antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciado como um diálogo. O componente fornece seu próprio nome. Use `Ctrl/Cmd+K` ou `/` fora de um campo de texto para abri-lo. Use ↑ e ↓ para selecionar um resultado e Enter para abrir o mesmo. Esc limpa a consulta ou fecha um diálogo vazio e restaura o foco. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/search` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-search` |
 
 ## Veja também
 

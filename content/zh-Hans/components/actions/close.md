@@ -6,7 +6,7 @@ profile: reference
 
 # 关闭按钮
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 关闭按钮会关闭窗口、面板、通知或移除标签。这里列出了其对应的类名用于样式定义；通常使用智能组件 [关闭按钮](/zh-hans/smart/actions/close/)，它自身整合了相同的样式并将其命名为“关闭”。
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Download di un file
 
-:badge[sf-download-file]{variant=outline scheme=on-surface size=1/2} :badge[1.7.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-download-file]{value=1.7.4 variant=outline scheme=on-surface size=1/2}
 
 Il componente presenta il link al file come un’azione a sé, con icona di download, nome e dimensioni sulla stessa riga. Usalo per allegati, report e documenti che l’utente può salvare.
 

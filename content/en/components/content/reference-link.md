@@ -6,7 +6,7 @@ profile: reference
 
 # Reference link
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.4.3 variant=outline scheme=on-surface size=1/2}
 
 A reference link combines a link with a short explanation, such as a path, source, or record ID. The entire card is clickable. Use a regular [link](/en/components/navigation/link/) for inline text without an explanation.
 

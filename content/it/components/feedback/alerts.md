@@ -6,7 +6,7 @@ profile: reference
 
 # Avvisi
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.3.5 variant=outline scheme=on-surface size=1/2}
 
 Il messaggio informa sull' stato di questa pagina o del suo modulo: suggerimento, avvertenza, errore o conferma del risultato. Viene inserito nel flusso della pagina. Lo stato dell'intero prodotto viene visualizzato tramite [barra di notifica](/it/smart/feedback/alert-bar/), risposta breve ad un'azione — [messaggio popup](/it/components/feedback/toast/), mentre una domanda con scelta — [finestra di conferma](/it/smart/actions/confirm/).
 

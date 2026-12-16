@@ -5,7 +5,7 @@ description: "Avvia un’azione con un pulsante provvisto di etichetta, icona e 
 
 # Pulsanti
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.20.0 variant=outline scheme=on-surface size=1/2}
 
 Un pulsante avvia un’azione, ad esempio salvare, inviare o aprire una finestra. Gli attributi ne controllano aspetto, colore, dimensioni, icone e stato di caricamento. Usa il componente quando generi il pulsante da un template o da JavaScript e devi aggiornarlo durante l’uso.
 
@@ -463,8 +463,8 @@ Il lettore di schermo riceve la scorciatoia da `aria-keyshortcuts`, impostato au
 | `href` | stringa | vuoto | — | URL di accesso: il pulsante diventa un collegamento con l'aspetto di un pulsante e si apre come un collegamento normale, inclusa in una nuova scheda. Sono accettati gli indirizzi relativi, `#ancora`, `http(s)`, `mailto` e `tel`; con un altro indirizzo rimane un pulsante. Al collegamento non sono applicabili `native-type`, `expanded` e `pressed`; un collegamento non disponibile o in caricamento non ha destinazione. |
 | `target` | stringa | vuoto | — | Dove si apre il collegamento, come `target` di un collegamento normale: `_blank` — in una nuova scheda. Non funziona per il pulsante. |
 | `rel` | stringa | vuoto | — | Relazione del collegamento. Con `target="_blank"` senza `rel` esplicito, il componente aggiunge `noopener noreferrer`. Si applica solo ai collegamenti. |
-| `shortcut` | stringa | vuoto | — | Combinazione dei tasti alla fine del pulsante, con etichette sottili del colore del segno: parole separate da `+`, ad esempio `mod+k` (⌘K su Mac, Ctrl+K negli altri sistemi), `shift+mod+p`, `shift+/`, `/` o `escape`. `mod` — Cmd su Mac e Ctrl negli altri sistemi. Non è necessario stilizzare le combinazioni sulla pagina; la combinazione viene anche registrata in `aria-keyshortcuts`. Vuoto — senza tasti. |
-| `shortcut-listen` | sì/no | no | — | La combinazione di `shortcut` preme il pulsante da qualsiasi parte della pagina. La combinazione senza `mod`, `ctrl`, `alt` o `meta` non funziona mentre l'utente sta digitando nel campo. |
+| `shortcut` | stringa | vuoto | — | Combinazione di tasti alla fine del pulsante, mostrata con i tasti discreti del componente kbd nel colore dell’etichetta: parole separate da +, per esempio `mod+k` (⌘K su Mac, Ctrl K negli altri sistemi), `shift+mod+p` (⇧⌘P, Ctrl Shift P), `shift+/`, `/` o `escape`. `mod` è Cmd sulle piattaforme Apple e Ctrl sulle altre. È l’unico punto di ingresso: la pagina non stilizza i tasti. La combinazione viene scritta anche in `aria-keyshortcuts` del pulsante interno. L’id di un’azione registrata in `SF.shortcuts` (`block.duplicate`) mostra i tasti di quell’azione. Vuoto: nessun tasto. |
+| `shortcut-listen` | sì/no | no | — | Il pulsante ascolta la propria combinazione nella pagina e viene premuto da essa come con un clic, tramite il registro unico della pagina (`SF.shortcuts`): tra due pulsanti con la stessa combinazione viene premuto solo il più recente tra quelli premibili. Una combinazione che digita un carattere non viene ascoltata mentre il focus è in un campo modificabile; l’id di un’azione viene mostrato ma non ascoltato. |
 | `shrink` | stringa | `none` | `none`, `icon` | Quando il pulsante cede il posto alla barra in cui si trova: `icon` — solo l'icona, il quadrato della sua altezza in forma di `ghost`; il nome viene mantenuto (il suo testo, se `aria-label` non ne stabilisce un altro), come anche `aria-keyshortcuts` e l'indicazione del Framework con testo e tasti («Cerca ⌘K»); `none` — mai. `sf-header-site` con `collapse="auto"` richiede questo per primo, prima della navigazione, attraverso lo stato del host `data-shrunk`; per cedere il posto, al pulsante serve l'icona. |
 | `expanded` | sì/no | no | — | Stato del menu o pannello controllato. `true` comunica che è aperto, `false` che è chiuso. Senza attributo lo stato non viene annunciato. |
 | `pressed` | sì/no | no | — | Stato attivo del pulsante a due stati, comunicato con `aria-pressed`. Lo sfondo usa `primary-container`, l’icona si riempie e l’eventuale bordo `outline` resta visibile. `ghost` conserva l’assenza di bordo. |
@@ -510,14 +510,14 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-button>`, contratto `smart.button` versione `1.18.3` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-button>`, contratto `smart.button` versione `1.20.0` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | È un pulsante; è consigliata un’etichetta o `aria-label`; da tastiera: `Tab`, `Enter`, `Spazio`, `↓`, `↑`, `Esc`. |
 | [Documento di visualizzazione](/it/guide/layouts/building/smart-component/#contratto-dichiarativo)  | nodo `smart.button`; proprietà — attributi dalla tabella sopra, eccetto `root-class`, `root-style`, `cycle`, `menu` |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button` |
 
 ### Per lo sviluppatore
 

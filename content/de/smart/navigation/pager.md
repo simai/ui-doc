@@ -5,7 +5,7 @@ description: "Mit Karten, Titellinks oder einem Datensatzzähler zum vorherigen 
 
 # Benachbarte Seiten
 
-:badge[sf-pager]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pager]{value=1.4.7 variant=outline scheme=on-surface size=1/2}
 
 Mit dem Pager wechseln Besucher zum vorherigen oder nächsten Eintrag einer Folge, etwa zu einer Dokumentationsseite, einem Beitrag, Produkt oder Datensatz. Für nummerierte Listenseiten (1, 2, 3 …) verwenden Sie die [Seitennavigation](/de/smart/navigation/pagination/). Für einen Ablauf mit mehreren Etappen eignen sich [Schritte](/de/smart/navigation/steps/), für Abschnitte derselben Seite ein [Inhaltsverzeichnis](/de/smart/navigation/contents/).
 
@@ -202,12 +202,12 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 | | |
 |:---|:---|
 | Tag | `<sf-pager>`, Vertrag `smart.pager`, Version `1.4.7` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Benannter Navigationsbereich. Tab erreicht Links und Schaltflächen, Eingabe folgt einem Link. Eingabe oder Leertaste aktiviert eine Schaltfläche. Mit `keys` wechseln die Pfeiltasten zum benachbarten Datensatz. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pager` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pager` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pager` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pager` |
 
 ## Siehe auch
 

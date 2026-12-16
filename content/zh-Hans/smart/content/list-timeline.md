@@ -5,7 +5,7 @@ description: "在纵向时间线上按日期展示简短的事件历史，适合
 
 # 时间线
 
-:badge[sf-list-timeline]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-timeline]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 从顶部阅读的简短历史，如服务器最近操作、审计日志、记录历史、通知页或任务历史。事件沿垂直线排列，每项包含状态标记、标题、时间、作者和一行文本。同一天的事件共用日期标题，末尾可显示“显示更多”按钮。
 
@@ -172,9 +172,9 @@ timeline.addEventListener('sf-list-timeline-load-more', async (event) => {
 | `size` | 字符串 | `1` | `1/2`, `1`, `2` | 尺寸级别。事件描述使用对应级别的行高和字体；详情行、评论说明、标记（`.sf-featured-icon`）和头像低一级。`1/2` 适用于侧栏。 |
 | `heading-level` | 整数 | `3` | 2 至 6 | 页面结构中日期标题的层级。 |
 | `has-more` | 是/否 | 否 | — | 还有其他事件：在最后一个事件之后是“显示更多”按钮，点击它会触发 `sf-list-timeline-load-more`。 |
-| `loading` | 是/否 | 否 | — | 下一页正在加载：按钮显示加载状态，不再进行其他询问。 |
+| `loading` | 是/否 | 否 | — | 下一页正在加载：按钮显示忙碌状态，不再进行其他请求。还没有事件时（第一页），列表中显示三行占位，并朗读“正在加载……”，而不是空行（1.7）。 |
 | `empty-text` | 字符串 | — | — | 没有事件时低调显示的一行文字。未设置该特性时，俄语页面使用俄语的“暂无事件”，其他页面使用“No events yet”。 |
-| `items` | 列表 | `[]` | — | 按所需顺序提供事件（历史记录可按从新到旧排列，日志可按从旧到新排列），每个事件的格式为 `{id, title, time?, text?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`。`time` 是带时区偏移的 ISO 8601 日期时间或毫秒数，由 sf-time. 显示。`actor` 是姓名或 `{name, avatar?, hue?, system?}`：组件在 sf-avatar 行中以粗体姓名开始句子；系统参与者只显示姓名。`status`（`success`、`warning`、`error`、`info`；默认为中性）决定标记的颜色。`error`、`warning` 和 `success` 通过颜色区分，`info` 通过文字说明。`icon` 指定标记上的图标（`.sf-featured-icon`）；未指定时使用事件类型的图标（`comment` 对应 `chat_bubble`，`sms` 对应 `phone_iphone`），再回退为圆点。`kind` 为 `comment` 时，详情行下方的文本带边框。`state`（`done`、`current`、`upcoming`）将事件显示为步骤；`current` 对应 `aria-current=step`。`change` 为 `{label, before, after}`（或通过 `changes` 提供列表）时显示 sf-change.。`href` 将标题变为链接。`items` 包含嵌套事件（使用相同字段，整个列表中的 id 必须唯一，最多三级）。嵌套项折叠在一行次要文字下，使用 `summary` 或默认文字“还有 N 个事件”。点击后在原处展开并缩进一级，可用于沿途各站、包裹流转或长日志的中间部分。`slot` 指定具名插槽，在详情行下方放置宿主提供的内容，例如配送员卡片或按钮。数据通过属性传入，或由服务器输出为 JSON 数据块；宿主可向其追加下一页。缺少 id 或标题、或者 id 重复的记录均会被跳过。 |
+| `items` | 列表 | `[]` | — | 按显示顺序提供事件（历史记录可从新到旧，日志可从旧到新），每个事件的格式为 `{id, title, time?, text?, note?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`。`time` 是带时区偏移的 ISO 8601 日期时间或毫秒数，由 sf-time 显示。`actor` 是姓名或 `{name, avatar?, hue?, system?}`：显示 sf-avatar 行，并以粗体姓名开始句子（系统作者只显示姓名）。`status`（success、warning、error、info；默认为中性）为标记着色：error、warning 和 success 通过颜色区分，info 通过文字说明。`icon` 指定标记上的图标（`.sf-featured-icon`），否则使用类型图标（comment 对应 chat_bubble，sms 对应 phone_iphone），再回退为圆点。`comment` 类型将 `text` 放在详情行下方的边框中。`note`（1.7）是宿主对任意事件的说明（例如字段修改原因），显示在详情行下方的同一边框中。`state`（done、current、upcoming）将事件显示为步骤，current 带 `aria-current=step`。`change {label, before, after}`（或列表 `changes`）显示 sf-change。`href` 将标题变为链接。`items` 是嵌套事件（字段相同；整个列表中的 id 唯一；最多三级）：折叠在一行带 `summary` 的次要展开文字下，否则为“还有 N 个事件”，点击后在原处缩进一级显示，可用于沿途各站、包裹流转或长日志的中间部分。`slot` 指定元素的插槽：事件详情行下方由宿主提供的内容（配送员卡片、按钮）。通过属性传入，或由服务器输出为 JSON 数据岛；宿主向其追加下一页。缺少 id 或标题、或 id 重复的事件会被跳过。 |
 
 #### 所有组件的通用属性
 
@@ -204,13 +204,13 @@ timeline.addEventListener('sf-list-timeline-load-more', async (event) => {
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-list-timeline>`，契约 `smart.list-timeline`，版本 `1.6.0` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-list-timeline>`，契约 `smart.list-timeline`，版本 `1.7.0` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为列表。建议提供标签或 `aria-label`。按 `Tab` 依次聚焦标题链接、每个带提示的 `sf-time`、“还有 N”行及“显示更多”按钮。按 `Enter` 打开链接，按 `Enter` 或 `空格` 激活按钮，按 `Escape` 隐藏时间提示。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-timeline` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-timeline` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-timeline` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-timeline` |
 
 ## 另请参阅
 

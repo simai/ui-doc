@@ -6,7 +6,7 @@ profile: reference
 
 # Bouton d’action flottant
 
-:badge[sf-fab]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-fab]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 Utilisez un bouton d'action flottante (FAB) pour une action fréquente la plus importante de l'écran, comme créer un enregistrement ou composer un message. Pour d'autres actions non marquées, utilisez un [bouton icône](/fr/components/actions/icon-buttons/).
 

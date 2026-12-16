@@ -6,7 +6,7 @@ profile: reference
 
 # Datumsauswahl
 
-:badge[sf-datepicker]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-datepicker]{value=1.12.1 variant=outline scheme=on-surface size=1/2}
 
 Der Kalender zeigt die Tage eines Monats, ein ausgewähltes Datum oder einen Zeitraum. Die CSS-Klassen liefern die Darstellung für eigenes oder serverseitig erzeugtes HTML. Monatswechsel, Datumsauswahl und Tastaturbedienung übernimmt der [Smart-Kalender](/de/smart/forms/datepicker/), der dieselbe Oberfläche erzeugt.
 

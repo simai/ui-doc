@@ -42,16 +42,16 @@ Puedes crear estas páginas en el [editor de páginas](/es/sets/editor/editor/).
 | `content.quote` | | | `default` | `blockquote` |
 | `content.code` | `code` | `lang`, `title`, `numbers` | | Componente `highlight` |
 | `content.divider` | | | | Componente [separador](/es/components/content/content-divider/) |
-| `content.table` | `rows` (celdas de texto), `caption` | `header` (row, column, both, none), `align` | | Utilidad `table-frame` |
+| `content.table` | `rows` (celdas de texto), `caption` | `header` (row, column, both, none), `align` (start, center, end, por columna), `widths` (peso relativo de cada columna, para salidas de página) | | Utilidad `table-frame` |
 | `content.figure` | `src`, `alt`, `width`, `height`, `caption` | `ratio` (auto, 1/1, 4/3, 3/2, 16/9, 21/9, 3/4), `fit` (cover, contain) | | Componente [figura](/es/components/content/figure/) |
-| `content.file` | `href`, `label`, `mime`, `size` (bytes), `value` (clave de almacenamiento) | | | Fila [`sf-file-download`](/es/smart/actions/download-file/) con icono según el tipo, nombre y tamaño |
+| `content.file` | `href`, `label`, `mime`, `size` (bytes), `value` (clave de almacenamiento) | | | Fila [`sf-file-download`](/es/smart/actions/download-file/) con icono según el tipo, nombre y tamaño; sin URL ni nombre, no se muestra nada |
 | `content.alert` | `title` (texto) | `status` (neutral, info, success, warning, error), `appearance` (default, outlined, flat) | `default` | Clases `sf-alert` |
 | `content.details` | `summary` (texto) | `open`, `layout` (surface, lines) | `default` | `details` que se despliega sin scripts |
 | `content.tabs` | `label` | | `tabs`: `content.tab` | Componente `tabs` |
 | `content.tab` | `label` | | `default` | Panel de pestaña |
 | `content.steps` | | `current`, `layout` (timeline, list) | `steps`: `content.step` | Componente [pasos de un procedimiento](/es/components/content/procedure/) |
 | `content.step` | `title` (texto) | | `default` | Paso de un procedimiento |
-| `content.grid` | | `columns` (1–4), `gap` (0–4) | `default` | Utilidades `grid`, con una sola columna en móviles |
+| `content.grid` | | `columns` (1–4), `gap` (0–4) | `default` | Utilidades `grid`, con una sola columna en móviles; un bloque que no dibuja nada no recibe celda |
 | `content.card` | `title` (texto), `action_icon`, `action_label`, `action_href`. La cabecera contiene un título y un botón de icono al final. El botón solo se muestra si se definen los tres campos de la acción | `variant` (default, plain) | `default` | Componente [tarjeta](/es/components/content/card/) |
 | `content.media` | `src`, `alt`, `width`, `height` | `side` (left, right), `ratio` | `default` | Utilidades `grid` y componente `figure` |
 | `content.html` | `markup` | | | Subconjunto html@1 |
@@ -60,6 +60,14 @@ Puedes crear estas páginas en el [editor de páginas](/es/sets/editor/editor/).
 | `content.outlet` | | | | Punto donde el diseño renderiza la página |
 
 Los campos de texto (`content`, `title`, `summary`, `caption` y las celdas de tabla) utilizan [texto estructurado](/es/guide/layouts/content-and-data/structured-text/). Cada enlace y cada dirección de imagen deben cumplir la política de URL del documento. Una URL rechazada produce `unsafe_url`.
+
+Un bloque sin datos no muestra nada. Un archivo sin URL ni nombre no se
+dibuja en la página, igual que un párrafo vacío: no ocupa espacio, no se
+convierte en celda de la cuadrícula y no desplaza los márgenes de sus vecinos.
+La dirección de almacenamiento (`media:<id>`) nunca se muestra en lugar del
+nombre. En el editor, ese archivo sigue siendo una fila con icono y nombre
+vacío, para que se vea qué falta rellenar. Las cuadrículas (`content.grid` y
+`layout.grid`) no asignan celda a un bloque que no dibuja nada.
 
 ## Reglas adicionales al esquema del tipo
 
@@ -98,3 +106,13 @@ El documento que se inserta debe usar el perfil `structured-content`. En caso co
 ## Parámetros en el editor
 
 Cada tipo con parámetros dispone de un manifiesto del editor. Define un campo por parámetro con `key`, `choices`, `default` y una condición de visibilidad. Cada campo usa uno de los tipos publicados: selección, entero, texto o interruptor. Con esta información el editor de contenido genera el formulario del bloque.
+
+En `content.table`, la alineación `align` y los anchos `widths` se definen por
+columna: en el manifiesto son campos con `each: "column"`, y el editor los
+modifica directamente en la tabla. Un único valor en lugar de una lista
+(`"align": "center"`, `"widths": 40`) se lee como ese valor para cada columna,
+y la validación no reescribe el documento. Los campos de dirección de imagen y
+de archivo están marcados con `property.format: "media"`: el editor puede
+ofrecer ahí una carga de archivo, y una dirección normal sigue siendo válida.
+Más información en la sección
+[Manifiesto del editor](/es/sets/editor/blocks/#manifiesto-del-editor).

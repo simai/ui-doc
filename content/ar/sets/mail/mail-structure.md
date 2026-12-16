@@ -5,7 +5,7 @@ description: "يعرض المكوّن إعدادات الرسالة وكتلها
 
 # بنية الرسالة
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{value=1.1.2 variant=outline scheme=on-surface size=1/2}
 
 تعرض لوحة البنية إعدادات الرسالة وصفًا لكل كتلة حسب ترتيبها في الرسالة وأداة لإضافة الكتل. تبلّغ اللوحة التطبيق بما طلبه المستخدم. يحدّث التطبيق الرسالة ويعيد الصفوف بعد التعديل. ضع اللوحة في العمود الأيسر من المحرّر إلى جانب المكتبة.
 

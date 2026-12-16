@@ -5,7 +5,7 @@ description: "Réglez des options, des interrupteurs et des curseurs dans un pan
 
 # Réglages
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{value=1.13.4 variant=outline scheme=on-surface size=1/2}
 
 Un panneau de réglages regroupe les préférences que l’on modifie sur place, par exemple le thème et la taille du texte d’une liseuse, la densité d’un tableau ou les sons d’une messagerie. Chaque entrée de données conserve sa valeur. La page applique le résultat, par exemple un thème sombre. Pour une ou deux préférences mêlées à des commandes, utilisez les lignes à valeur du [Menu contextuel](/fr/smart/navigation/context-menu/).
 
@@ -95,9 +95,21 @@ Le libellé précède les commandes : choix courts côte à côte, interrupteur 
 
 `size` • valeur par défaut : `1` • [référence](#attributs)
 
-`1` (par défaut) donne des lignes de 40 px. `1/2` les réduit à 32 px pour une présentation dense. La largeur du panneau reste identique.
+`1` (par défaut) donne des lignes de 40 px. `1/2` les réduit à 32 px. Un écran dense se définit par la zone (voir « Densité » ci-dessous), et non par `size`. La largeur du panneau reste identique.
 
 :::example {id="smart-components/settings/sizes" label="Tailles 1/2 et 1" preview=sandbox}
+:::
+
+### Densité
+
+`data-sf-density` • [densité](/fr/guide/size-and-type/density/)
+
+En densité compacte (`data-sf-density="compact"` à la racine de l’écran ou
+du panneau), les lignes du panneau descendent d’un palier avec les boutons et les champs. Il
+n’existe pas d’attribut de densité distinct ; un `size` explicite l’emporte sur la densité.
+Sur téléphone, les deux exemples sont identiques : la densité ne s’y applique pas.
+
+:::example {id="smart-components/settings/density" label="Normale et compacte" preview=inline}
 :::
 
 ## États
@@ -291,12 +303,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-settings>`, contrat `smart.settings`, version `1.13.4` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un menu nommé par le composant. `Tab` place le focus sur le panneau en un arrêt. Les flèches parcourent les lignes, `Home` et `End` atteignent la première et la dernière. `Enter` et `Espace` basculent, sélectionnent ou ouvrent la sous-liste. `→` descend d’un niveau. `←` et `Esc` remontent. `←` et `→` déplacent le curseur. `Esc` au premier niveau ferme le panneau et rend le focus au bouton. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/settings` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-settings` |
 
 ## Voir aussi
 

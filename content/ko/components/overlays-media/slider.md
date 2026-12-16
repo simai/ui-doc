@@ -6,7 +6,7 @@ profile: reference
 
 # 콘텐츠 슬라이더
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[2.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=2.2.0 variant=outline scheme=on-surface size=1/2}
 
 콘텐츠 슬라이더는 이미지, 카드 등 같은 수준의 콘텐츠를 한 번에 하나씩 표시합니다. 화살표와 점 표시기로 이동하세요. 모든 항목을 동시에 볼 필요가 없을 때 적합하며 일반 목록이나 그리드를 무조건 대체하지 마세요.
 

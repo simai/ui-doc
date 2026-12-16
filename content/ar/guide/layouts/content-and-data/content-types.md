@@ -42,16 +42,16 @@ description: "استخدم ملف تعريف المحتوى المنظم للم�
 | `content.quote` | | | `default` | `blockquote` |
 | `content.code` | `code` | `lang`, `title`, `numbers` | | مكوّن `highlight` |
 | `content.divider` | | | | مكوّن [الفاصل](/ar/components/content/content-divider/) |
-| `content.table` | `rows` (الخلايا تحتوي على نص)، `caption` | `header` (صف، عمود، كلاهما، لا شيء)، `align` | | `table-frame` أداة مساعدة |
+| `content.table` | `rows` (الخلايا نص)، `caption` | `header` (row، column، both، none)، `align` (start، center، end، لكل عمود)، `widths` (الوزن النسبي لكل عمود، للمخرجات على الصفحة) | | الأداة المساعدة `table-frame` |
 | `content.figure` | `src`, `alt`, `width`, `height`, `caption` | `ratio` (السيارات، 1/1، 4/3، 3/2، 16/9، 21/9، 3/4)، `fit` (غطاء، تحتوي على) | | مكوّن [الشكل التوضيحي](/ar/components/content/figure/) |
-| `content.file` | `href`، `label`، `mime`، `size` (بايت)، `value` (مفتاح التخزين) | | | صف [`sf-file-download`](/ar/smart/actions/download-file/) مع رمز نوع الملف واسمه وحجمه |
+| `content.file` | `href`، `label`، `mime`، `size` (بايت)، `value` (مفتاح التخزين) | | | سطر [`sf-file-download`](/ar/smart/actions/download-file/): أيقونة حسب النوع والاسم والحجم؛ من دون عنوان ومن دون اسم لا يُعرض شيء |
 | `content.alert` | `title` (نص) | `status` (محايد، معلومات، نجاح، تحذير، خطأ)، `appearance` (افتراضي، موضح، مسطح) | `default` | `sf-alert` فصول |
 | `content.details` | `summary` (نص) | `open`، `layout` (السطح، خطوط) | `default` | `details`، قابلة للتوسيع دون JavaScript |
 | `content.tabs` | `label` | | `tabs`: `content.tab` | مكوّن `tabs` |
 | `content.tab` | `label` | | `default` | لوحة تبويب |
 | `content.steps` | | `current`، `layout` (الجدول الزمني، قائمة) | `steps`: `content.step` | مكوّن [خطوات الإجراء](/ar/components/content/procedure/) |
 | `content.step` | `title` (نص) | | `default` | خطوة الإجراء |
-| `content.grid` | | `columns` (1–4), `gap` (0–4) | `default` | `grid` الأدوات المساعدة مع عمود واحد على الهواتف |
+| `content.grid` | | `columns` (1–4)، `gap` (0–4) | `default` | الأدوات المساعدة `grid`، وعلى الهاتف عمود واحد؛ الكتلة التي لا ترسم شيئًا لا تحصل على خلية |
 | `content.card` | `title` (نص)، `action_icon`، `action_label`، `action_href`. يعرض الرأس العنوان وزر أيقونة زائدة عندما تكون جميع حقول العمل الثلاثة موجودة. | `variant` (افتراضي، عادي) | `default` | مكوّن [البطاقة](/ar/components/content/card/) |
 | `content.media` | `src`, `alt`, `width`, `height` | `side` (يسار، يمين)، `ratio` | `default` | مرافق `grid` ومكوّن `figure` |
 | `content.html` | `markup` | | | مجموعة فرعية html — 1 |
@@ -60,6 +60,12 @@ description: "استخدم ملف تعريف المحتوى المنظم للم�
 | `content.outlet` | | | | نقطة الإدراج لصفحة في تخطيط |
 
 تستخدم حقول النصوص (`content` و `title` و `summary` و `caption` وخلايا الجدول) [نص منظم](/ar/guide/layouts/content-and-data/structured-text/). كل رابط وصورة URL يتبع قواعد URL في المستند. تنتج عناوين URL غير الصحيحة `unsafe_url`.
+
+الكتلة التي بلا بيانات لا تعرض شيئًا. الملف الذي لا عنوان له ولا اسم لا يُرسم
+على الصفحة، كالفقرة الفارغة: لا يشغل مساحة ولا يصبح خلية في الشبكة ولا يزيح
+هوامش جيرانه. لا يُعرض عنوان التخزين (`media:<id>`) أبدًا بدلًا من الاسم. في
+المحرّر يبقى هذا الملف سطرًا بأيقونة واسم فارغ، ليظهر ما يجب ملؤه. لا تعطي
+الشبكات (`content.grid` و`layout.grid`) خلية للكتلة التي لا ترسم شيئًا.
 
 ## قواعد تتجاوز المخطط النوعي
 
@@ -98,3 +104,11 @@ const { html } = await SF.Composition.render(layout, { content: pageDocument });
 ## الإعدادات في المحرر
 
 يحتوي كل نوع مع الإعدادات على بيان محرر مع حقل واحد لكل إعداد. يحدد كل حقل `key` أو `choices` أو `default` أو حالة الرؤية ويستخدم نوع حقل منشور: الاختيار أو العدد الصحيح أو النص أو التبديل. يقوم محرر المحتوى بإنشاء نموذج إعدادات الكتلة من هذا البيان.
+
+في `content.table` يُضبط المحاذاة `align` والعروض `widths` لكل عمود: في
+البيان هي حقول تحمل `each: "column"`، ويعدّلها المحرّر مباشرة في الجدول. القيمة
+الواحدة بدل القائمة (`"align": "center"`، `"widths": 40`) تُقرأ على أنها هذه
+القيمة لكل عمود، ولا يعيد التحقق كتابة المستند نفسه. حقول عناوين الصورة والملف
+موسومة بـ `property.format: "media"`: يمكن أن يعرض المحرّر هناك الرفع، ويبقى
+العنوان العادي صحيحًا. التفاصيل في قسم
+[بيان المحرّر](/ar/sets/editor/blocks/#ملف-تعريف-المحرّر).

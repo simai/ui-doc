@@ -5,7 +5,7 @@ description: "直接在页面上编辑标题和段落，并以 content 模型返
 
 # 行内编辑器
 
-:badge[sf-editor-inline]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor-inline]{value=1.13.5 variant=outline scheme=on-surface size=1/2}
 
 行内编辑器可以直接修改页面上的标题和段落（`content.heading` 和 `content.paragraph`）。支持 content 模型中的粗体、斜体、代码、链接以及内嵌组件（`badge`、`kbd`、`icon`、`button`）。模型没有列表类型，因此编辑器也不提供列表功能。编辑结果以 content 模型返回，无需解析 HTML。
 
@@ -128,13 +128,13 @@ canvas.addEventListener('sf-editor-inline-change', (event) => {
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-editor-inline>`，契约 `smart.editor-inline`，版本 `1.13.2` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 标签 | `<sf-editor-inline>`，契约 `smart.editor-inline`，版本 `1.13.5` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [可用性](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续发行版可能调整。已在 Studio 中使用，尚未在产品中验证。 |
 | 代码加载前 | 代码加载时，服务器通过 `data-sf-skeleton="block"` 为组件预留块状骨架。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 组件没有单独的读屏角色，会自行设置名称。键盘支持 `Ctrl/Cmd+B`、`Ctrl/Cmd+I`、`Ctrl/Cmd+E`、`Ctrl/Cmd+K`、`Ctrl/Cmd+Z`、`Ctrl/Cmd+Shift+Z`、`Ctrl/Cmd+Y`、`Enter`、`Shift+Enter` 和 `Esc`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-inline` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-inline` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/editor-inline` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-editor-inline` |
 
 ## 另请参阅
 

@@ -6,7 +6,7 @@ profile: reference
 
 # الأيقونات
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 يساعد الرمز المستخدمين على التعرف على إجراء أو قسم، مثل سلة المهملات لحذف أو ترس للإعدادات. ضعه بجانب ملصق أو في زر برمز مألوف. استخدم [أيقونة مميزة](/ar/components/content/featured-icon/) لإضافة خلفية ملونة.
 

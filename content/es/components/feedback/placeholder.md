@@ -6,7 +6,7 @@ profile: reference
 
 # Marcador de posición
 
-:badge[sf-placeholder]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-placeholder]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 El marcador de posición explica por qué no se muestra contenido: aún no hay datos, la búsqueda no tiene resultados o la sección está vacía. Si todavía se están cargando los datos, usa un [esqueleto de carga](/es/components/feedback/skeleton/). El [componente Smart de estado vacío](/es/smart/feedback/empty-state/) (`kind="processing"`, `value`) incluye motivos predefinidos con botones y un estado de preparación que muestra un indicador de carga o un anillo con porcentaje dentro del círculo del icono.
 

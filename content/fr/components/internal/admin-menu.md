@@ -6,7 +6,7 @@ profile: reference
 
 # Base du menu d’administration
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Dans une application d’administration, la navigation latérale permet de parcourir les rubriques grâce à leurs icônes, d’ouvrir des panneaux imbriqués, de rechercher une entrée par son nom, de réduire le menu à une bande étroite et d’afficher les entrées qui dépassent de l’écran. Pour un menu complet avec recherche et réglages, utilisez [Composant intelligent du menu d'administration](/fr/sets/admin/admin-menu/). Pour la navigation d’un site, utilisez [Menu](/fr/components/navigation/menu/).
 

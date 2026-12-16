@@ -6,7 +6,7 @@ profile: reference
 
 # Carrousel
 
-:badge[sf-carousel]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-carousel]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-carousel` est l’ancien nom du [diaporama](/fr/components/overlays-media/slider/). Le Framework propose désormais un seul composant pour les diaporamas, `sf-slider`. Le carrousel reste disponible jusqu’au 1ᵉʳ janvier 2027. À son premier chargement, il ajoute une seule entrée à `SF.deprecations`. Utilisez le diaporama pour tout nouveau balisage.
 

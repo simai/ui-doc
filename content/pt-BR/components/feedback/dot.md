@@ -6,7 +6,7 @@ profile: reference
 
 # Indicador de status
 
-:badge[sf-dot]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dot]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Um ponto colorido indica a disponibilidade de uma pessoa ou serviço, uma operação em andamento ou seu resultado. Use-o em linhas de listas e em outros locais onde um [distintivo](/pt-br/components/feedback/badges/) com texto ocuparia espaço demais.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # ページネーション
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 Pagination は長い結果リストをページに分割し、現在のページを表示し、隣り合うページまたは特定のページに移動できるようにします。管理するリストの直後に配置してください。
 

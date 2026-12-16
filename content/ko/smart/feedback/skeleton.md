@@ -5,7 +5,7 @@ description: "데이터를 불러오는 동안 콘텐츠와 같은 모양으로 
 
 # 스켈레톤
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 스켈레톤은 텍스트 줄, 아바타, 이미지, 카드처럼 아직 로드 중인 콘텐츠의 자리를 회색 도형으로 채웁니다. 데이터가 도착해도 레이아웃이 밀리지 않고 독자는 페이지 구성을 미리 파악할 수 있습니다. 레이아웃을 모르면 [스피너](/ko/smart/feedback/spinner/)를, 완료된 비율을 알면 [진행 막대](/ko/smart/feedback/progress-bar/)를 사용하세요.
 
@@ -130,12 +130,12 @@ region.removeAttribute('aria-busy');
 | | |
 |:---|:---|
 | 태그 | `<sf-skeleton>`, 계약 `smart.skeleton` 버전 `1.3.3` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더 전용 역할은 없습니다. 레이블 또는 `aria-label` 사용을 권장합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/skeleton` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-skeleton` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/skeleton` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-skeleton` |
 
 ## 함께 보기
 

@@ -5,7 +5,7 @@ description: "숫자를 입력하거나 ‘−’와 ‘+’ 버튼으로 지정
 
 # 수량
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{value=1.13.2 variant=outline scheme=on-surface size=1/2}
 
 수량 필드는 장바구니의 상품 수, 방문객 수, 페이지당 항목 수처럼 조금씩 조절하는 작은 숫자에 적합합니다. 직접 입력하거나 ‘−’와 ‘+’ 버튼으로 설정한 범위 안에서 조절할 수 있습니다.
 
@@ -13,7 +13,7 @@ JavaScript가 필요 없는 정적 마크업에서는 클래스 기반 [수량](
 
 ## 예제
 
-장바구니 수량을 바꾸면 해당 상품 금액과 총액이 다시 계산됩니다. 펜의 최대 수량은 남은 재고입니다. 재고 수량에 도달하면 ‘+’가 비활성화됩니다. 예제 아래 로그에서 이벤트를 확인하세요.
+장바구니 수량을 바꾸면 해당 상품 금액과 총액이 다시 계산됩니다. 펜의 최대 수량은 남은 재고이며, 최대에 도달하면 ‘+’가 비활성화됩니다. 최소값에서는 ‘−’가 휴지통(`removable`)으로 바뀝니다. 누르면 행이 장바구니에서 빠지고 메시지가 ‘되돌리기’를 제안합니다. 예제 아래 로그에서 이벤트를 확인하세요.
 
 :::example {id="smart-components/quantity/overview" label="장바구니" preview=sandbox log_console=true log_open=false}
 :::
@@ -235,13 +235,13 @@ guests.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-input-quantity>`, 계약 `smart.input-quantity` 버전 `1.13.1` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-input-quantity>`, 계약 `smart.input-quantity` 버전 `1.13.2` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 숫자 필드로 읽힙니다. 레이블 또는 `aria-label`가 필요합니다. 키보드: `Tab`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, `End`, `Enter`, `Esc`. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-quantity` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## 함께 보기
 

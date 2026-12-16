@@ -6,7 +6,7 @@ profile: reference
 
 # 轻提示
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.9.2 variant=outline scheme=on-surface size=1/2}
 
 弹出消息短促地在界面上告知操作结果，且不会阻塞后续工作。对于页面内持续显示的文本内容，请使用 [通知](/zh-hans/components/feedback/alerts/)，对于需要强制确认的选择，请使用 [模态窗口](/zh-hans/components/overlays-media/modal/)。
 

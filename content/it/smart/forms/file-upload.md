@@ -5,7 +5,7 @@ description: "Permette di scegliere o trascinare file e ne mostra l’elenco, l�
 
 # Caricamento di file
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.6.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.6.5 variant=outline scheme=on-surface size=1/2}
 
 L’area di caricamento permette di scegliere file dal dispositivo o trascinarli sulla pagina. Mostra i file scelti, lo stato e l’avanzamento di ogni trasferimento. L’applicazione si occupa dell’invio e della verifica sul server.
 
@@ -301,12 +301,12 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | | |
 |:---|:---|
 | Tag | `<sf-file-upload>`, contratto `smart.file-upload`, versione `1.6.5` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva un blocco con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Pulsante con un nome accessibile. Tab raggiunge l’area e Invio o la barra spaziatrice aprono il selettore di file. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-upload` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-upload` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-upload` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-upload` |
 
 ## Vedi anche
 

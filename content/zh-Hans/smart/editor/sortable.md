@@ -5,7 +5,7 @@ description: "支持使用鼠标、触摸或键盘重新排列项目、在列表
 
 # 拖放排序
 
-:badge[sf-sortable]{variant=outline scheme=on-surface size=1/2} :badge[1.7.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-sortable]{value=1.7.6 variant=outline scheme=on-surface size=1/2}
 
 用户可以用鼠标、触控笔、触摸或键盘对列表中的项目排序、将项目移到同组的其他列表，或从素材库复制项目。组件报告操作意图，由应用更新页面和数据。
 
@@ -187,12 +187,12 @@ const detach = SF.Sortable.attach(table.tHead.rows[0], {
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-sortable>`，契约 `smart.sortable`，版本 `1.7.6` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能变更。已在 Studio 中运行，尚未经产品验证。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 没有专用读屏角色。建议提供标签或 `aria-label`。支持的按键有空格、`Enter`、`↑`、`↓`、`←`、`→`、`Esc`、`Tab`、`+`、`Home` 和 `End`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/sortable` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-sortable` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/sortable` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-sortable` |
 
 ## 另请参阅
 

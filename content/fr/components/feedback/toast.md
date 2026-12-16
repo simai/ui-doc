@@ -6,7 +6,7 @@ profile: reference
 
 # Notification temporaire
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.9.2 variant=outline scheme=on-surface size=1/2}
 
 Un toast signale brièvement le résultat d'une action au-dessus de l'interface sans interrompre l'utilisateur. Pour un message persistant dans le flux de page, utilisez un [alerte](/fr/components/feedback/alerts/). Si l'utilisateur doit faire un choix avant de procéder, utilisez un [dialogue modal](/fr/components/overlays-media/modal/).
 

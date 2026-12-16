@@ -6,7 +6,7 @@ profile: reference
 
 # عارض الشرائح
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[2.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=2.2.0 variant=outline scheme=on-surface size=1/2}
 
 يعرض شريط تمرير المحتوى الصور أو البطاقات أو العناصر الأخرى ذات الأهمية المتساوية واحدة في كل مرة. يتنقل المستخدمون بالسهام والنقاط. استخدمه عندما يمكن للمستخدمين تصفح العناصر بشكل فردي. احتفظ بقائمة أو شبكة عندما يحتاج المستخدمون إلى رؤية العناصر معًا.
 

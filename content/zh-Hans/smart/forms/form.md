@@ -5,7 +5,7 @@ description: "根据字段定义生成整个表单，包括标签、必填标记
 
 # 表单
 
-:badge[sf-form]{variant=outline scheme=on-surface size=1/2} :badge[1.17.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-form]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 页面只需提供字段定义和各字段的值，表单会渲染标签、必填星号、帮助按钮、提示和错误，以及分组、布局、错误摘要和操作按钮。字段由 SIMAI Framework 的通用字段模块渲染，与记录卡片、表格和筛选器共用一套实现。适合编辑记录、设置页、区块参数或网站申请表。设置菜单行见[设置](/zh-hans/smart/navigation/settings/)，手工组合字段见[表单字段](/zh-hans/guide/components/form-fields/)。
 
@@ -206,13 +206,13 @@ form.addEventListener('sf-form-submit', async (event) => {
 
 | | |
 |:---|:---|
-| 标签 | `<sf-form>`，契约 `smart.form` 版本 `1.17.0` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 标签 | `<sf-form>`，契约 `smart.form` 版本 `1.18.0` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 未提供占位内容。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 角色为 `form`，建议提供标签或 `aria-label`。Tab 依次经过字段、“保存”和“取消”（查看模式下为“编辑”）。在单行字段中按 Enter 可提交表单。提交后若有两个及以上错误，焦点移至摘要；Tab 可到达摘要中的链接，在链接上按 Enter 可聚焦对应字段。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/form` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-form` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/form` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-form` |
 
 ## 另请参阅
 

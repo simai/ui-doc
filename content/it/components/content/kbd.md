@@ -6,7 +6,7 @@ profile: reference
 
 # Tasti
 
-:badge[sf-kbd]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-kbd]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 Il componente mostra il tasto o la combinazione da premere con l’aspetto dell’etichetta sulla tastiera, ad esempio «premi `Ctrl` + `S`». Usalo nelle istruzioni, nei suggerimenti e nei riferimenti alle scorciatoie.
 

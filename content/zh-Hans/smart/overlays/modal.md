@@ -6,7 +6,7 @@ profile: reference
 
 # 模态对话框
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.11.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.11.6 variant=outline scheme=on-surface size=1/2}
 
 模态对话框在页面上方呈现一个范围明确的任务，如确认操作、填写短表单或查看详情。打开时背景页面不可操作，焦点保留在对话框中，关闭后返回原处。具体操作和数据由应用定义。耗时较长的独立流程宜使用单独页面。
 
@@ -264,13 +264,13 @@ HTML 属性对应同名的驼峰式 JavaScript 属性，例如 `icon-start` 对�
 
 | | |
 |:---|:---|
-| 标签 | `<sf-modal>`，契约 `smart.modal`，版本 `1.11.4` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-modal>`，契约 `smart.modal`，版本 `1.11.6` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 作为对话框朗读。需要提供标签或 `aria-label`，支持 `Tab`、`Shift+Tab` 和 `Esc`。 |
-| 来源 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/modal` |
-| CSS 类命名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-modal` |
+| 来源 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/modal` |
+| CSS 类命名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-modal` |
 
 ## 另请参阅
 

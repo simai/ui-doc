@@ -6,7 +6,7 @@ profile: reference
 
 # Separador
 
-:badge[sf-divider]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-divider]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Un separador marca el límite entre dos bloques de contenido o grupos de acciones. Para una división sencilla entre secciones basta con `<hr>`. Usa el componente cuando la línea también deba incluir contenido. También admite una etiqueta como «o», el título de una sección, un botón o una separación vertical.
 

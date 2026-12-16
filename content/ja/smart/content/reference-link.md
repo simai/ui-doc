@@ -5,7 +5,7 @@ description: "実際のリンク先と、そのパス、出典、セクション
 
 # 参照リンク
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.3.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.3.6 variant=outline scheme=on-surface size=1/2}
 
 リンク先の名前の横にパス、出典、文書番号などを表示します。移動前に行き先の詳細を確認できるようにしたい場合に使います。本文中の通常のリンクや、移動先のない操作には専用コンポーネントは不要です。
 
@@ -26,7 +26,7 @@ description: "実際のリンク先と、そのパス、出典、セクション
 
 `label` には「開く」のような操作名ではなく移動先の名前を、`text` にはパス、ドメイン、セクション番号などの補足を指定します。移動できるリンクには `href` が必要です。省略すると、ラベルはリンクではなく文字列として表示されます。`label` と `text` のスロットを使うと、それぞれをマークアップに置き換えられます。
 
-`target` はリンクを開くウィンドウで、既定値は `_self` です。別のウィンドウで開く場合、コンポーネントは `rel="noopener noreferrer"` を自動的に追加します。
+`target` はリンクを開くウィンドウで、既定値は `_self` です。別のウィンドウで開く場合、コンポーネントは `rel="noopener noreferrer"` を自動的に追加します。`target="_blank"` のときはラベルの後に新しいタブのアイコンが表示され、アクセシブルな名前にはページの言語で「（新しいタブで開きます）」という語が追加されます。
 
 ## バリエーション
 
@@ -84,12 +84,15 @@ description: "実際のリンク先と、そのパス、出典、セクション
 
 ### クリック
 
-`onClick(handler)` は通常の `click` イベントのリスナーを登録します。コンポーネント固有のイベントはありません。
+`onClick(handler)` は通常の `click` イベントにハンドラーを登録します。コンポーネント独自のイベントはありません。リンクを押すと、例のハンドラーが移動をキャンセルし、アドレスをログに書き込みます。
+
+:::example {id="smart-components/reference-link/click" label="クリックのハンドラー" preview=sandbox log_console=true log_open=false}
+:::
 
 ## アクセシビリティ
 
 - 読み上げ用の名前は `label` です。隣の `text` は名前に含まれません。補足なしでは意味が分からない場合は、両方の情報を含む `aria-label` を指定してください。
-- 新しいウィンドウで開く場合は、2番目の例のように「ソースコード、新しいタブで開きます」と伝える名前を設定します。
+- 新しいタブで開くリンク（`target="_blank"`）は、そのことを自分で伝えます。名前に「（新しいタブで開きます）」という語が追加されます。
 - アイコンは装飾としてスクリーンリーダーから隠されます。
 - Tab の停止位置は一つで、Enter で移動します。無効なリンクは Tab の順序に含まれず、`aria-disabled="true"` が付きます。
 
@@ -137,12 +140,12 @@ description: "実際のリンク先と、そのパス、出典、セクション
 | | |
 |:---|:---|
 | タグ | `<sf-reference-link>`、契約 `smart.reference-link`、バージョン `1.3.6` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | リンクとして読み上げられます。ラベルまたは `aria-label` を指定してください。Tab で移動できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/reference-link` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-reference-link` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/reference-link` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-reference-link` |
 
 ## 関連項目
 

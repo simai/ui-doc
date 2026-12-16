@@ -6,7 +6,7 @@ profile: reference
 
 # الأيقونة البارزة
 
-:badge[sf-featured-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-featured-icon]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 يضع الرمز المميز [أيقونة](/ar/components/content/icons/) على خلفية ملونة لتقديم بطاقة أو قسم أو حالة أو حالة فارغة. استخدم واحدة في بداية كتلة المحتوى. لا يحتاج الرمز الموجود داخل سطر من النص أو الزر إلى خلفية منفصلة.
 

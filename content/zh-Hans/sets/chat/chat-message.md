@@ -5,7 +5,7 @@ description: "显示带格式、来源和反馈的助手回复、用户附带文
 
 # 聊天消息
 
-:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-message]{value=1.8.2 variant=outline scheme=on-surface size=1/2}
 
 聊天消息组件可以显示助手的回复，包括排版、来源、核验标记和评价，也可以显示用户的问题和附件。`person` 模板用于显示人与人之间的聊天消息。组件将用户操作告知应用，由应用决定如何处理并负责发送。自行组装消息流时可以使用这个组件。
 
@@ -114,7 +114,7 @@ log.renderMessage = (message, {view}) => {
 
 ## API 参考
 
-本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-22467e65a6a9`。本节随发行版更新。如需更正说明，请修改清单。
+本节根据 `chat` 包在 `chat-1b76c55e12c8` 发行版中的组件清单生成，该发行版基于 Framework 发行版 `ui-87018fb0417e`。本节随发行版更新。如需更正说明，请修改清单。
 
 每个 HTML 属性都对应元素上的一个 camelCase 属性。例如，`search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 

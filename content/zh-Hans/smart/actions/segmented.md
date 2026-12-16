@@ -5,7 +5,7 @@ description: "通过一组按钮或轨道上的分段选择一个值，例如时
 
 # 分段选择器
 
-:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{value=1.8.7 variant=outline scheme=on-surface size=1/2}
 
 分段选择器让用户从多个选项中选择一项并立即生效，适用于报表周期、列表视图、筛选条件或主题。默认样式为轨道，选中项下方有一块背景；另一种样式为紧密排列的按钮，选中按钮使用实心填充。两种外观的选择方式、键盘操作、事件和表单行为相同。
 
@@ -389,13 +389,13 @@ group.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| 标签 | `<sf-segmented>`，契约 `smart.segmented`，版本 `1.8.6` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 标签 | `<sf-segmented>`，契约 `smart.segmented`，版本 `1.8.7` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能变更。已在 Studio 中运行，尚未经产品验证。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读屏软件将其识别为单选组。需要标签或 `aria-label`。支持 `Tab`、`←`、`→`、`↑`、`↓`、`Home` 和 `End`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/segmented` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-segmented` |
 
 ### 为开发者
 

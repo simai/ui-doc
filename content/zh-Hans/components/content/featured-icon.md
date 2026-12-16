@@ -6,7 +6,7 @@ profile: reference
 
 # 强调图标
 
-:badge[sf-featured-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-featured-icon]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 强调图标将[图标](/zh-hans/components/content/icons/)放在彩色背景上，突出卡片、章节、状态或空状态的主题。适合放在一个内容区块的开头。正文或按钮中的行内图标无需此类背景。
 

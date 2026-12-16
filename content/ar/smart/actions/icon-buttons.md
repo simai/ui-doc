@@ -5,7 +5,7 @@ description: "نفّذ إجراءً بزرّ مصغّر ذي أيقونة واح
 
 # أزرار الأيقونات
 
-:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-icon]{value=1.14.3 variant=outline scheme=on-surface size=1/2}
 
 يستخدم زر الأيقونة أيقونة واحدة لإجراء مثل تحرير قائمة أو مشاركتها أو إغلاقها أو فتحها. استخدمه في أشرطة الأدوات وصفوف الجدول حيث تكون المساحة محدودة ويمكن التعرف على الرمز. إذا كان المعنى غير مؤكد، فاستخدم [زر المسمى](/ar/smart/actions/buttons/).
 
@@ -352,12 +352,12 @@ A SIMAI Framework tooltip يظهر الاسم الذي يمكن الوصول إ�
 | | |
 |:---|:---|
 | الوسم | `<sf-button-icon>`، عقد `smart.button-icon` الإصدار `1.14.3` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كزر. توفير تسمية أو `aria-label`. عناصر التحكم في لوحة المفاتيح: `Tab` و `Enter` و `Space`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-icon` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-icon` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-icon` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-icon` |
 
 ### ملاحظات للمطوّرين
 

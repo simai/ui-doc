@@ -5,7 +5,7 @@ description: "Encabezado con acciones, ruta, pestañas, secciones y campos del e
 
 # Panel de propiedades del correo
 
-:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-inspector]{value=1.1.5 variant=outline scheme=on-surface size=1/2}
 
 El panel de propiedades permite configurar el bloque seleccionado con un encabezado, acciones, una ruta de navegación, pestañas, secciones y los campos del editor. La aplicación proporciona los valores, errores, indicaciones y textos de ejemplo en el idioma del usuario. También gestiona los datos del correo, el almacenamiento, las reglas de dirección y la validación. El panel comunica las acciones y muestra el formulario que devuelve la aplicación. Colócalo a la derecha del lienzo del correo.
 

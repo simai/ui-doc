@@ -5,7 +5,7 @@ description: "Signalez une attente de durée inconnue avec un arc animé accompa
 
 # Indicateur de chargement
 
-:badge[sf-spinner]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-spinner]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 L’indicateur signale une opération en cours dont la durée est inconnue, par exemple une requête au serveur ou la préparation d’un rapport. Si vous connaissez la part accomplie, utilisez [Barre de progression](/fr/smart/feedback/progress-bar/). Si vous connaissez la disposition du contenu, utilisez [Squelette de chargement](/fr/smart/feedback/skeleton/). SIMAI Framework emploie le même indicateur dans [Boutons](/fr/smart/actions/buttons/#chargement) et [Boutons à icône](/fr/smart/actions/icon-buttons/#chargement) à l’état `loading`.
 
@@ -92,6 +92,14 @@ report.setAttribute('aria-busy', 'true');
 report.append(spinner);
 ```
 
+Cliquez sur « Préparer le rapport » : la zone reçoit `aria-busy="true"`, le
+spinner avec `announce` reçoit `role="status"`, et le lecteur d’écran prononce
+une seule fois « Préparation du rapport ». Le journal montre le rôle et le
+libellé ; au bout de trois secondes, le rapport prend la place du spinner.
+
+:::example {id="smart-components/spinner/announce" label="Annonce de l’attente" preview=sandbox log_console=true log_open=false}
+:::
+
 ## Accessibilité
 
 - Le libellé est lu comme du texte ordinaire. Pour en annoncer l’apparition, indiquez `announce` : l’élément reçoit `role="status"` et `aria-live="polite"`. Annoncez l’attente une fois par région plutôt que pour chaque indicateur d’une liste.
@@ -139,12 +147,12 @@ Le composant ne définit pas d’événements spécifiques. Pour les événement
 | | |
 |:---|:---|
 | Balise | `<sf-spinner>`, contrat `smart.spinner`, version `1.5.4` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un état. Donnez-lui un libellé ou un `aria-label`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/spinner` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-spinner` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/spinner` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-spinner` |
 
 ## Voir aussi
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Link
 
-:badge[sf-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-link]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Um link leva a outra página, a uma seção da página atual ou a um arquivo. Para executar uma ação na página, como salvar, enviar ou abrir uma caixa de diálogo, use um [botão](/pt-br/components/actions/buttons/).
 

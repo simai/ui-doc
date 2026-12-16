@@ -5,7 +5,7 @@ description: "يعرض مجموعة سجلات من الخادم في جدول �
 
 # الجدول
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{value=1.42.0 variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{value=1.41.0 variant=outline scheme=on-surface size=1/2}
 
 استخدم عرض البيانات عند مقارنة عدد كبير من السجلات في جدول إداري. يظهر البحث وعوامل التصفية أعلى الجدول، والاختيار والإجراءات في الصفوف، وأدوات التنقّل بين الصفحات أسفله. يمكن للمستخدم تخصيص الأعمدة. يدير التطبيق البيانات والصلاحيات والإجراءات. ويعرض الجدول البيانات التي يتلقّاها ويبلّغ التطبيق بطلبات المستخدم.
 
@@ -384,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## مرجع API
 
-جُمّع المرجع من بيانات مكوّنات حزمة `view` في الإصدار `view-b3726e054f88` فوق إصدار Framework `ui-22467e65a6a9`. ويتحدث مع الإصدار. لتصحيح الوصف، عدّل البيان.
+جُمّع المرجع من بيانات مكوّنات حزمة `view` في الإصدار `view-b3726e054f88` فوق إصدار Framework `ui-87018fb0417e`. ويتحدث مع الإصدار. لتصحيح الوصف، عدّل البيان.
 
 تقابل كل سمة خاصية في العنصر بالاسم نفسه بصيغة camelCase: `search-placeholder` تقابل `searchPlaceholder`. اسم خاصية السمة `template` هو `templateName`.
 

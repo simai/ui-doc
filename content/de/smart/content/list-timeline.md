@@ -5,7 +5,7 @@ description: "Zeigt Ereignisse auf einer senkrechten Zeitachse nach Tagen gruppi
 
 # Zeitleiste
 
-:badge[sf-list-timeline]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-timeline]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 Die Zeitleiste zeigt einen kurzen Verlauf von oben nach unten, etwa die letzten Aktivitäten auf einem Server, Prüfprotokolle, Datensatzänderungen, Benachrichtigungen oder den Verlauf einer Aufgabe. Ereignisse stehen auf einer senkrechten Linie mit Statusmarkierung, Titel, Zeit, Autor und einer Textzeile. Ereignisse eines Tages stehen unter der Tagesüberschrift. Am Ende kann „Mehr anzeigen“ weitere Einträge abrufen.
 
@@ -172,9 +172,9 @@ Ein Klick auf einen verlinkten Ereignistitel löst zuerst `sf-list-timeline-navi
 | `size` | Zeichenfolge | `1` | `1/2`, `1`, `2` | Zeilenhöhe und Schriftgröße folgen der Stufe. Detailzeile, Kommentartext, Markierung (`.sf-featured-icon`) und Avatar sind kleiner. `1/2` eignet sich für Seitenleisten. |
 | `heading-level` | ganze Zahl | `3` | 2 bis 6 | Ebene der Tagesüberschriften. |
 | `has-more` | Ja/Nein | nein | — | Es gibt weitere Ereignisse. „Mehr anzeigen“ am Ende löst `sf-list-timeline-load-more` aus. |
-| `loading` | Ja/Nein | nein | — | Die nächste Seite lädt. Die Schaltfläche zeigt den Ladevorgang und löst keine weiteren Anfragen aus. |
+| `loading` | Ja/Nein | nein | — | Die nächste Seite ist unterwegs: Die Schaltfläche zeigt, dass sie beschäftigt ist, und fordert nichts weiter an. Solange es keine Ereignisse gibt (erste Seite), stehen drei Platzhalterzeilen in der Liste und es wird „Wird geladen…“ angesagt, keine leere Zeile (1.7). |
 | `empty-text` | Zeichenfolge | — | — | Dezenter Text einer leeren Liste. Ohne Vorgabe verwendet die Komponente ihre Standardübersetzung, auf Englisch „No events yet“. |
-| `items` | Liste | `[]` | — | Ereignisse in Anzeigereihenfolge, neueste oder älteste zuerst, als `{id, title, time?, text?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`. `time` wird als ISO 8601 mit Offset oder als Millisekunden übergeben und von `sf-time` dargestellt. `actor` ist ein Name oder `{name, avatar?, hue?, system?}`, dargestellt mit `sf-avatar` und fettem Namen am Satzanfang. Systemakteure zeigen nur den Namen. `status` ist `success`, `warning`, `error` oder `info`, standardmäßig neutral. Die ersten drei färben den Marker, `info` wird vorgelesen. `icon` setzt ein Symbol in `.sf-featured-icon`, andernfalls gilt das Typsymbol (`chat_bubble` bei `comment`, `phone_iphone` bei `sms`) oder ein Punkt. `kind="comment"` setzt den Text in einen Rahmen unter der Detailzeile. `state` zeigt einen Schritt als `done`, `current` oder `upcoming`; beim aktuellen Schritt gilt `aria-current="step"`. `change` (`{label, before, after}`) oder die Liste `changes` wird mit `sf-change` dargestellt. `href` verlinkt den Titel. Verschachtelte `items` übernehmen dieselben Felder, mit listenweit eindeutigen IDs und bis zu drei Ebenen. Sie sind unter `summary` oder „N weitere Ereignisse“ eingeklappt und erscheinen nach Aktivierung an Ort und Stelle eine Stufe kleiner, etwa für Wegpunkte oder Sendungsstationen. `slot` benennt den Platz für Inhalte der Anwendung unter der Detailzeile, etwa eine Kurierkarte oder Schaltflächen. Übergabe als Eigenschaft oder serverseitiger JSON-Block. Die Anwendung hängt weitere Seiten an. Fehlende IDs oder Titel sowie doppelte IDs werden übersprungen. |
+| `items` | Liste | `[]` | — | Ereignisse in Anzeigereihenfolge, neueste zuerst wie in einer Historie oder älteste zuerst wie in einem Protokoll, als `{id, title, time?, text?, note?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`. `time` wird als ISO 8601 mit Offset oder als Millisekunden übergeben und von sf-time dargestellt. `actor` ist ein Name oder `{name, avatar?, hue?, system?}`, dargestellt mit einer sf-avatar-Zeile und fettem Namen am Satzanfang; bei einem Systemautor nur der Name. `status` (success, warning, error, info; standardmäßig neutral) tönt die Markierung: error, warning und success färben sie, info wird in Worten benannt. `icon` setzt ein Zeichen auf die Markierung (`.sf-featured-icon`), andernfalls gilt das Zeichen der Art (comment – chat_bubble, sms – phone_iphone), sonst ein Punkt. Die Art `comment` setzt `text` in einen Rahmen unter der Detailzeile. `note` (1.7) enthält Worte des Hosts zu einem beliebigen Ereignis (Grund einer Feldänderung) im selben Rahmen unter der Detailzeile. `state` (done, current, upcoming) zeigt Ereignisse als Schritte, bei current gilt `aria-current=step`. `change {label, before, after}` (oder die Liste `changes`) wird mit sf-change dargestellt. `href` verlinkt den Titel. `items` sind verschachtelte Ereignisse (dieselben Felder; IDs listenweit eindeutig; bis zu drei Ebenen): eingeklappt unter einer dezenten Aufklappzeile mit `summary`, sonst „N weitere Ereignisse“, und nach Aktivierung an Ort und Stelle eine Stufe kleiner dargestellt – Wegpunkte einer Route, Stationen einer Sendung, die Mitte eines langen Protokolls. `slot` benennt einen Slot des Elements: Inhalte des Hosts unter der Detailzeile des Ereignisses (Kurierkarte, Schaltflächen). Übergabe als Eigenschaft oder vom Server geschriebene JSON-Insel; die nächste Seite hängt der Host daran an. Ein Ereignis ohne ID oder Titel oder mit bereits vorhandener ID wird übersprungen. |
 
 #### Gemeinsame Attribute aller Komponenten
 
@@ -204,13 +204,13 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 
 | | |
 |:---|:---|
-| Tag | `<sf-list-timeline>`, Vertrag `smart.list-timeline`, Version `1.6.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-list-timeline>`, Vertrag `smart.list-timeline`, Version `1.7.0` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Liste gelesen. Empfohlen ist eine Beschriftung oder `aria-label`. `Tab` erreicht in Lesereihenfolge Titellinks, `sf-time` mit Tooltip, „N weitere“ und „Mehr anzeigen“. Eingabe öffnet Links. Eingabe oder Leertaste aktiviert Schaltflächen. Escape schließt den Tooltip. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-timeline` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-timeline` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-timeline` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-timeline` |
 
 ## Siehe auch
 

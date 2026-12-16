@@ -6,7 +6,7 @@ profile: reference
 
 # 主题
 
-:badge[sf-theme-button]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-theme-button]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 主题决定整个界面采用浅色还是深色外观。如果没有保存选择，Framework 会跟随用户的系统设置。使用主题按钮可以显式选择配色模式。
 

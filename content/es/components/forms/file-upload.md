@@ -6,7 +6,7 @@ profile: reference
 
 # Carga de archivos
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 La zona de carga permite seleccionar uno o varios archivos en el selector del sistema o arrastrarlos desde el equipo. Muestra los archivos seleccionados y el progreso de la transferencia. La aplicación se encarga de enviarlos al servidor.
 

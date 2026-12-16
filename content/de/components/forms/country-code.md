@@ -6,7 +6,7 @@ profile: reference
 
 # Ländervorwahl
 
-:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-country-code]{value=1.13.3 variant=outline scheme=on-surface size=1/2}
 
 Das Feld erfasst eine Telefonnummer mit internationaler Vorwahl. Eine Flagge zeigt das gewählte Land, die Länderliste ermöglicht einen Wechsel und die Eingabemaske formatiert die Nummer nach den Regeln des Landes. Steht das Land bereits fest, genügt ein [Textfeld](/de/components/forms/inputs/) mit Eingabemaske.
 

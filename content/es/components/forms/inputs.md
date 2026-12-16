@@ -6,7 +6,7 @@ profile: reference
 
 # Campos de texto
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{value=1.14.4 variant=outline scheme=on-surface size=1/2}
 
 Un campo de texto recibe un valor breve en una sola línea, como un nombre, un correo electrónico, una contraseña o una búsqueda. Para texto de varias líneas, usa un [área de texto](/es/components/forms/textarea/). Para introducir un número con controles de incremento y reducción, usa un [campo de cantidad](/es/components/forms/quantity/).
 

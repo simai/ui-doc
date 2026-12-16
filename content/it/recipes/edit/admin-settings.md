@@ -57,7 +57,7 @@ Mostra "Leggi solo:..." nella barra di avviso e imposta `readonly` con uno `read
 | Parte | Componente | Configurazione |
 |:---|:---|:---|
 | layout di amministrazione | `sf-admin-shell` (pacchetto amministratore SIMAI) | `width="read"`. Le sezioni delle impostazioni sono righe nella colonna Sito di `sf-admin-menu`. |
-| Denominazione e briciole | [Intestazione pagina](/it/smart/composite/page-header/) | Impostare `heading` sul nome della sezione. Il percorso va dal sito alle impostazioni del sito. |
+| Titolo e percorso | [Intestazione della pagina](/it/smart/composite/page-header/) | `heading` con il nome della sezione; percorso: sito → «Impostazioni del sito» |
 | Modulo | [Modulo](/it/smart/forms/form/) | `labels="start"`, `footer="sticky"`, e `guard`. Il modulo `origin` fornisce la formulazione. Utilizzare `origin: {value}` o `{locked, reason}` su un campo. Utilizzare `propertyType: "email"` per un indirizzo email. |
 | Impostazione rischiosa | [Dialogo modale](/it/smart/overlays/modal/), [Conferma](/it/smart/actions/confirm/) | `size="question"` e `sf-confirm appearance="window" status="danger"` |
 | Pubblicazione | [Barra di avviso](/it/smart/feedback/alert-bar/), [Modifica conferma](/it/smart/actions/confirm-change/) | Articolo con `level: "info"`, Anteprima come `action` e Pubblicazione come `acknowledge` |

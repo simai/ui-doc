@@ -5,7 +5,7 @@ description: "メールの設定とブロックを表示順に並べ、新しい
 
 # メールの構造
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{value=1.1.2 variant=outline scheme=on-surface size=1/2}
 
 構成パネルにはメールの設定、メール内の順番に並ぶ各ブロックの行、ブロックを追加する操作が表示されます。パネルは利用者の操作を通知します。アプリケーションがメールを更新し、変更後の行を返します。エディターの左列で、ライブラリの隣に配置してください。
 

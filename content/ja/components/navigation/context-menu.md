@@ -6,7 +6,7 @@ profile: reference
 
 # コンテキストメニュー
 
-:badge[sf-context-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.19.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-context-menu]{value=1.19.1 variant=outline scheme=on-surface size=1/2}
 
 コンテキストメニュー — 選択されたオブジェクト（テーブルの行、ファイル、カード）に対して表示される短いアクションリストを含む浮上パネル。パネルの幅は、最も長い項目に合わせて自動調整されます。フォーム内の値選択には、[ドロップダウンリスト](/ja/components/navigation/dropdown/)を使用してください。
 

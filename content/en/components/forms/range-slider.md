@@ -6,7 +6,7 @@ profile: reference
 
 # Range slider
 
-:badge[sf-range-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-range-slider]{value=1.10.0 variant=outline scheme=on-surface size=1/2}
 
 Drag a thumb along the scale to select one value or the endpoints of a range. Use a slider for approximate adjustments such as price, volume, or distance within known limits. If precision matters, add a [quantity field](/en/components/forms/quantity/) or [text field](/en/components/forms/inputs/) alongside it.
 

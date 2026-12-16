@@ -6,7 +6,7 @@ profile: reference
 
 # Schließen-Schaltfläche
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Mit dieser Schaltfläche schließen Sie ein Fenster, ein Panel oder eine Benachrichtigung. Sie können damit auch ein Tag entfernen. Die folgenden Klassen eignen sich für eigenes Markup. Die [Smart-Komponente zum Schließen](/de/smart/actions/close/) erzeugt dasselbe Markup selbst und gibt der Schaltfläche den zugänglichen Namen „Schließen“.
 

@@ -5,7 +5,7 @@ description: "Exiba registros em uma grade de cartões com capa, título e até 
 
 # Cartões
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 A visualização em cartões mostra os registros em uma grade com tantas colunas quantas couberem. Cada cartão tem uma imagem de capa de um campo de arquivo, um título e até quatro campos. O botão Mostrar mais solicita novos registros ao aplicativo e os adiciona ao fim da grade. Use cartões para registros facilmente reconhecidos pela imagem, como produtos, fotos e documentos com capa.
 
@@ -71,7 +71,7 @@ Teclas de seta navegam pela grade por linha. Enter abre um registro, Space selec
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `view` no lançamento `view-b3726e054f88`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `view` no lançamento `view-b3726e054f88`, construído contra o lançamento Framework `ui-87018fb0417e`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

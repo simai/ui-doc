@@ -5,7 +5,7 @@ description: "حرّر نصًا بعناوين وقوائم وروابط واق�
 
 # محرّر النصّ المنسّق
 
-:badge[sf-input-rich]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-rich]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 يدعم حقل النموذج هذا الفقرات وعناوين المستوى 2 — 4 والروابط والقوائم والاقتباسات. يتضمن شريط الأدوات الخاص به التراجع وإعادة الملء. يعود الحقل HTML مقتصرًا على مجموعة صغيرة من العلامات. بالنسبة للنص العادي، استخدم [منطقة النص](/ar/smart/forms/textarea/).
 
@@ -223,12 +223,12 @@ field.addEventListener('change', () => save(field.value));
 |  |  |
 |:--- |:--- |
 | الوسم | `<sf-input-rich>`، عقد `smart.input-rich` الإصدار `1.11.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بمساحة المكون أثناء تحميل الكود. يكتب الخادم `data-sf-skeleton="block"`. انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كحقل نص. توريد تسمية أو `aria-label`. `Tab` ينتقل إلى شريط الأدوات (محطة واحدة)، ثم إلى النص وخارج الحقل. `←`, `→`, `Home`—  و `End` التنقل أزرار شريط الأدوات. `Ctrl/Cmd+B` و `Ctrl/Cmd+I` تبديل جريئة ومائلة, `Ctrl/Cmd+K` فتح إدخال الرابط, `Ctrl/Cmd+Z` يتخلف، و `Ctrl/Cmd+Shift+Z` و `Ctrl/Cmd+Y` إعادة. في إدخال الرابط، `Enter` يطبق العنوان و `Esc` أغلق الإدخال. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-rich` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-rich` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-rich` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-rich` |
 
 ## انظر أيضًا
 

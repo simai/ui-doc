@@ -5,7 +5,7 @@ description: "可以输入数字或通过「−」和「+」按钮更改数字�
 
 # 数量
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{value=1.13.2 variant=outline scheme=on-surface size=1/2}
 
 数量字段适合按步长调整的小数值，如购物车中的商品数量、宾客人数或每页记录数。用户可直接输入，也可用“−”和“+”在允许范围内调整。
 
@@ -13,7 +13,7 @@ description: "可以输入数字或通过「−」和「+」按钮更改数字�
 
 ## 示例
 
-修改购物车中的数量可重新计算行小计和总额。示例中笔的上限是库存量，达到上限后“+”不可用。示例下方的日志显示触发的事件。
+修改购物车中的数量可重新计算行小计和总额。示例中笔的上限是库存量，达到上限后“+”不可用。在下限处，“−”变为删除图标（`removable`）：点击后该行将从购物车移除，消息会提供“恢复”。示例下方的日志显示触发的事件。
 
 :::example {id="smart-components/quantity/overview" label="购物车" preview=sandbox log_console=true log_open=false}
 :::
@@ -235,13 +235,13 @@ guests.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| 标签 | `<sf-input-quantity>`，契约 `smart.input-quantity` 版本 `1.13.1` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 标签 | `<sf-input-quantity>`，契约 `smart.input-quantity` 版本 `1.13.2` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能调整。已可在 Studio 中使用，尚未在产品中验证。 |
 | 代码加载前 | 代码加载期间，组件位置会显示块状占位元素（服务端输出 `data-sf-skeleton="block"`）。详见[代码加载前的占位框](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作数值输入框。须提供标签或 `aria-label`，支持 `Tab`、`↑`、`↓`、`PageUp`、`PageDown`、`Home`、`End`、`Enter` 和 `Esc`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-quantity` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## 另请参阅
 

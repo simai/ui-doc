@@ -6,7 +6,7 @@ profile: reference
 
 # 键帽
 
-:badge[sf-kbd]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-kbd]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 显示应按哪个键或键位组合，例如键上标注的说明：“按 `Ctrl` + `S`”。在操作说明、提示和快捷键帮助中使用该内容。
 

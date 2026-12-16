@@ -6,7 +6,7 @@ profile: reference
 
 # 캐러셀
 
-:badge[sf-carousel]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-carousel]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-carousel`은 [콘텐츠 슬라이더](/ko/components/overlays-media/slider/)의 이전 이름입니다. 현재 Framework의 슬라이더는 `sf-slider`으로 통합되었습니다. 캐러셀은 2027년 1월 1일까지 동작하며 처음 초기화할 때 `SF.deprecations`에 한 번 기록됩니다. 새 마크업에는 슬라이더를 사용하세요.
 

@@ -5,7 +5,7 @@ description: "Zeigt die fertige E-Mail in einer Vorschau ohne Skriptausführung,
 
 # E-Mail-Arbeitsfläche
 
-:badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-canvas]{value=1.1.10 variant=outline scheme=on-surface size=1/2}
 
 Die Arbeitsfläche zeigt die E-Mail so, wie sie bei den Empfängern erscheint. Sie umfasst eine Vorschau in einem Frame ohne Skriptausführung, eine Breitenwahl und Hinweise auf eine veraltete Vorschau oder eine zu große E-Mail. Über der Vorschau liegen Blockrahmen, eine Aktionsleiste und ein per Tastatur bedienbarer Baum. Die Anwendung liefert den gerenderten HTML-Code und die zugehörigen Daten. Die Arbeitsfläche meldet die Aktionen der Person. Platzieren Sie sie in der Mitte des E-Mail-Editors.
 

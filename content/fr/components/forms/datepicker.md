@@ -6,7 +6,7 @@ profile: reference
 
 # Sélecteur de date
 
-:badge[sf-datepicker]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-datepicker]{value=1.12.1 variant=outline scheme=on-surface size=1/2}
 
 Le calendrier affiche les jours d'un mois et une date ou une plage sélectionnée. Utilisez ces classes pour dessiner un calendrier construit par votre propre code ou rendu sur le serveur. Le [Composant intelligent de sélection de date](/fr/smart/forms/datepicker/) utilise la même surface et ajoute la navigation, la sélection de la date et les contrôles de clavier.
 

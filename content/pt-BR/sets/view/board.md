@@ -5,7 +5,7 @@ description: "Agrupe registros por status em colunas. Ao mover um cartão, alter
 
 # Quadro
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 O quadro agrupa registros em colunas conforme o valor de um campo, como status do pedido, uma opção, a pessoa responsável ou um valor de sim ou não. Cada cartão representa um registro. Mover um cartão de coluna altera o valor do campo, e o aplicativo salva a alteração. O cabeçalho da coluna mostra o nome, a quantidade de registros e os valores monetários totais. A interface chama essa visualização de Kanban. Use-a quando os registros passam por etapas.
 
@@ -94,7 +94,7 @@ O quadro tem uma parada Tab. Esquerda e direita se movem entre colunas. Para cim
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `view` no lançamento `view-b3726e054f88`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `view` no lançamento `view-b3726e054f88`, construído contra o lançamento Framework `ui-87018fb0417e`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

@@ -5,7 +5,7 @@ description: "Wählt in einem Formular eine oder mehrere Karten mit Titel, Erlä
 
 # Kartenauswahl
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{value=1.12.3 variant=outline scheme=on-surface size=1/2}
 
 Bei der Kartenauswahl sind alle Optionen sofort sichtbar. Jede Karte hat einen Titel und eine Erläuterung, bei Bedarf auch Preis und Laufzeit, Bild oder kurze Markierung. Das eignet sich für wenige Optionen, die eine Erklärung brauchen, etwa Versand, Zahlung, Tarife, Module oder Website-Vorlagen. Auf kleinen Bildschirmen stehen die Karten untereinander.
 
@@ -199,12 +199,12 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 | | |
 |:---|:---|
 | Tag | `<sf-input-choice>`, Vertrag `smart.input-choice` Version `1.12.3` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Es liegen keine Vorlagen vor. Weitere Informationen – [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Es wird als eine Gruppe von Schaltflächen gelesen; Sie benötigen einen Beschriftung oder `aria-label`; aus der Tastatur: eine Option: `Tab` führt auf die gewählte Karte (oder die erste), die Schildkröten gehen zu der Nachbarkarte und wählen sie, vom Ende - zum Anfang; mehrere Optionen: `Tab` geht über jede Karte, `Leerzeichen` enthält und ausschließt sie. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-choice` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-choice` |
 
 ## Siehe auch
 

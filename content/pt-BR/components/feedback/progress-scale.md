@@ -6,7 +6,7 @@ profile: reference
 
 # Escala de progresso
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 A escala de progresso divide uma operação em dez segmentos, um por dez pontos percentuais. Use-a quando uma barra contínua for pouco informativa, por exemplo no preenchimento de um perfil ou nas etapas de configuração. Para um valor que muda continuamente, use [barra de progresso](/pt-br/components/feedback/progress-bar/). Com `data-steps`, a escala mostra um nível em 2 a 10 segmentos, como “4 de 5”.
 

@@ -5,7 +5,7 @@ description: "Come proporre un interlocutore e consentire la scelta tra persone 
 
 # Selezione dell’interlocutore
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 Il selettore mostra con chi stai conversando e permette di scegliere un altro interlocutore. L’applicazione fornisce l’elenco e il componente comunica la scelta. Ogni conversazione appartiene a un solo interlocutore. Se ne scegli un altro, il componente chiede all’applicazione di avviare una nuova conversazione. Posiziona il selettore sopra il flusso della chat quando ci sono più interlocutori.
 
@@ -78,7 +78,7 @@ Variabili pubbliche: `--sf-chat-interlocutor-color`, `--sf-chat-interlocutor-ico
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-87018fb0417e`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

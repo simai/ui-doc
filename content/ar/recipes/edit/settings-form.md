@@ -46,7 +46,7 @@ description: "نظّم إعدادات سجل أو تطبيق في بطاقات،
 
 | العنصر | المكوّن | الإعداد |
 |:---|:---|:---|
-| العنوان ومسار التنقّل | [عنوان الصفحة](/ar/smart/composite/page-header/) | `heading`؛ الطريق عبر السجل الذي يتضمن الإعدادات |
+| العنوان ومسار التنقّل | [ترويسة الصفحة](/ar/smart/composite/page-header/) | `heading`؛ المسار عبر السجل الذي تخصّه الإعدادات |
 | القسم | [البطاقة](/ar/components/content/card/) | `section.sf-card` مع العنوان `h2`؛ بين البطاقات `gap-3`، داخلها - مساحة البطاقة نفسها؛ عمود النموذج ليس أوسع من `max-w-h0`. |
 | حقول النص | [حقل نصي](/ar/smart/forms/inputs/), [مزرعة متعددة](/ar/smart/forms/textarea/) | `label` فوق الحقول؛ `hint` - توضيح؛ `required` و `error-message` - عند الالتزام |
 | اختيار واحد | [أزرار اختيار](/ar/smart/forms/radio/) | في `fieldset` مع `legend`؛ في الخيارات `description` |

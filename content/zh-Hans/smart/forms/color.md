@@ -5,7 +5,7 @@ description: "选择 SIMAI Framework 调色板中的颜色、产品已有的颜�
 
 # 颜色
 
-:badge[sf-input-color]{variant=outline scheme=on-surface size=1/2} :badge[1.20.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-color]{value=1.20.5 variant=outline scheme=on-surface size=1/2}
 
 颜色字段以色样和颜色代码展示当前选择。点击后打开 SIMAI Framework 颜色选择器，其中包括带名称的调色板、产品已有的颜色、最近使用的自定义颜色，以及可选择其他颜色的“自定义”面板。适合设置标签颜色、图表数据系列颜色和网站外观。在页眉或“外观”设置页中，还可选择用于生成主题的品牌色。
 
@@ -263,13 +263,13 @@ const css = SF.ThemePalette.themeToCss(theme, ':root');
 
 | | |
 |:---|:---|
-| 标签 | `<sf-input-color>`，契约 `smart.input-color` 版本 `1.20.4` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 标签 | `<sf-input-color>`，契约 `smart.input-color` 版本 `1.20.5` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，组件位置会显示块状占位元素（服务端输出 `data-sf-skeleton="block"`）。详见[代码加载前的占位框](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作一组，建议提供标签或 `aria-label`。支持 `Tab`、`Enter`、空格和 `Esc`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-color` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-color` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-color` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-color` |
 
 ## 另请参阅
 

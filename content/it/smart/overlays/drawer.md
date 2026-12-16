@@ -6,7 +6,7 @@ profile: reference
 
 # Pannello laterale
 
-:badge[sf-drawer]{variant=outline scheme=on-surface size=1/2} :badge[1.22.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-drawer]{value=1.22.6 variant=outline scheme=on-surface size=1/2}
 
 Il pannello entra da un bordo dello schermo. Può coprire la pagina con sfondo oscurato (modale per impostazione predefinita), lasciarla interattiva (`modal="false"`), occupare una colonna (`docked`) o aprirsi dal basso (`placement="bottom"`). È adatto a filtri, dettagli di un record, aiuto accanto a un modulo, libreria di blocchi o proprietà di un editor. L’attributo `modal` si combina con le altre impostazioni.
 
@@ -292,13 +292,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-drawer>`, contratto `smart.drawer`, versione `1.22.2` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-drawer>`, contratto `smart.drawer`, versione `1.22.6` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale, già utilizzato nei prodotti. Può cambiare nelle versioni successive. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Pannello modale con nome accessibile. Supporta Tab, Maiusc+Tab ed Esc. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/drawer` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-drawer` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/drawer` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-drawer` |
 
 ## Vedi anche
 

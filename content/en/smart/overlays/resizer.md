@@ -5,7 +5,7 @@ description: "Resize a panel by dragging its edge or using the keyboard. Double-
 
 # Resizer
 
-:badge[sf-resizer]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-resizer]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 A resizer is a handle on the edge of a panel. Drag it with a mouse, pen, or finger, resize with the arrow keys, or double-click to restore the width. Use it for a menu column, drawer, or list beside a detail view.
 
@@ -214,13 +214,13 @@ The key is `sf-resizer/<storage-key>`, and the format version is `v: 1`. “Yes�
 
 | | |
 |:---|:---|
-| Tag | `<sf-resizer>`, contract `smart.resizer` version `1.5.2` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-resizer>`, contract `smart.resizer` version `1.5.3` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Used in Studio. Product validation is pending, and the component may change in future releases. |
 | Before the code loads | No placeholder. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a separator. Provide a label or `aria-label`. Keyboard controls include `←`, `→`, `Home`, `End`, `PageUp`, `PageDown`, and `Enter`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/resizer` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-resizer` |
 
 ## See also
 

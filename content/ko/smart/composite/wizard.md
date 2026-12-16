@@ -5,7 +5,7 @@ description: "여러 단계를 한 번씩 진행하는 절차입니다. 진행 �
 
 # 마법사
 
-:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-wizard]{value=1.5.5 variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 마법사는 서버 초기 설정, 설치, CSV 가져오기, 패키지 설치, 사이트 생성처럼 사용자가 한 번 수행하고 제품이 단계 사이에 작업을 처리하는 절차입니다. `sf-wizard`이 진행 표시, 단계 제목과 설명, 본문, 공통 버튼 행을 제공합니다. 단계는 자식 `sf-wizard-step`이며 그 안에 Framework 필드 폼, 이미지, 상태, 변경 계획 등을 넣습니다.
 
@@ -245,12 +245,12 @@ wizard.addEventListener('sf-wizard-submit', async (event) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-wizard>`, 계약 `smart.wizard` 버전 `1.5.5` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 페이지 영역으로 읽으며 컴포넌트가 이름을 지정합니다. Tab은 ‘나중에 계속’, 접근 가능한 단계, 필드, ‘뒤로’, ‘건너뛰기’, 기본 버튼 순입니다. 단계 필드에서 Enter는 제출합니다. `modal` 및 `drawer`에서 Escape는 ×처럼 확인 없이 초안을 저장하고 닫습니다. `{reason: escape}`를 사용하는 `close`를 지원합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/wizard` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-wizard` |
 
 ### `<sf-wizard-step>`
 
@@ -292,12 +292,12 @@ wizard.addEventListener('sf-wizard-submit', async (event) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-wizard-step>`, 계약 `smart.wizard-step` 버전 `1.0.9` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 화면 낭독기 전용 역할은 없으며 이름은 컴포넌트가 지정합니다. 키보드: `Tab`. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard-step` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard-step` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/wizard-step` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-wizard-step` |
 
 ## 함께 보기
 

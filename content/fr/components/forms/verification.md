@@ -6,7 +6,7 @@ profile: reference
 
 # Code de vérification
 
-:badge[sf-verification]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-verification]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 Le contrôle de code de vérification accepte un code unique à partir d'un message ou d'une application et affiche chaque caractère dans sa propre cellule. Une seule entrée native sous-tend les cellules, donc coller, SMS autofill, gestionnaires de mots de passe et lecteurs d'écran fonctionnent avec l'ensemble du code.
 

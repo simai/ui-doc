@@ -5,7 +5,7 @@ description: "Select a single image with a thumbnail, file name, size, replaceme
 
 # Image field
 
-:badge[sf-input-image]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-image]{value=1.10.8 variant=outline scheme=on-surface size=1/2}
 
 Use an image field for one logo, cover, product photo, or employee photo. It displays a thumbnail, file name, size, Replace and Remove buttons, and accepts files dropped or pasted into the field. Users can crop the displayed image, set a focal point, and supply a description. For multiple files, use [File upload](/en/smart/forms/file-upload/).
 
@@ -242,12 +242,12 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 |  |  |
 | :--- | :--- |
 | Tag | `<sf-input-image>`, contract `smart.input-image` version `1.10.8` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Works in Studio. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | A block skeleton reserves the component’s space while its code loads. The server writes `data-sf-skeleton="block"`. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a group. Provide a label or `aria-label`. Keyboard support: `Tab`, `Enter`, and `Space`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-image` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-image` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-image` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-image` |
 
 ## See also
 

@@ -5,7 +5,7 @@ description: "View and edit one object’s fields by section and area, saving ea
 
 # Record card
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{value=1.33.2 variant=outline scheme=on-surface size=1/2}
 
 The property view is a card for one object, such as an order, product, profile, or site settings. Fields form areas, and areas form sections. A user reads the card and edits a whole area. The application saves the changes in one write. Use this component for a single record and a [data view](/en/sets/view/table/) for multiple records.
 
@@ -296,7 +296,7 @@ The component uses the page language for buttons, hints, and states. Override th
 
 ## API reference
 
-This reference comes from the `view` package component manifest in release `view-b3726e054f88`, built on Framework release `ui-22467e65a6a9`. It updates with the release. To correct a description, update the manifest.
+This reference comes from the `view` package component manifest in release `view-b3726e054f88`, built on Framework release `ui-87018fb0417e`. It updates with the release. To correct a description, update the manifest.
 
 Each attribute has a corresponding camelCase element property, for example `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 

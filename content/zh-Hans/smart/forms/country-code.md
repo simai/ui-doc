@@ -5,7 +5,7 @@ description: "输入电话号码时可选择国家或地区，查看旗帜、国
 
 # 国际电话区号
 
-:badge[sf-input-country]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-country]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 国家区号组件是带国家或地区选择按钮的电话输入框。旗帜和区号显示在号码前，输入掩码随所选国家或地区变化。如果无需选择国家或地区，使用带掩码的[输入框](/zh-hans/smart/forms/inputs/)即可。
 
@@ -214,12 +214,12 @@ phone.setState({iso2: 'KZ'});
 | | |
 |:---|:---|
 | 标签 | `<sf-input-country>`，契约 `smart.input-country` 版本 `1.11.1` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，组件位置会显示块状占位元素（服务端输出 `data-sf-skeleton="block"`）。详见[代码加载前的占位框](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作文本框。建议提供标签或 `aria-label`。支持 `Tab`、`Enter`、空格、`Esc`、`↓`、`↑`、`Home`、`End`，也可输入开头字母查找。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-country` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-country` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-country` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-country` |
 
 ## 另请参阅
 

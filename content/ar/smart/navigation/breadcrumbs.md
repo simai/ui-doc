@@ -5,7 +5,7 @@ description: "اعرض المسار من جذر الموقع إلى الصفحة
 
 # مسار التنقّل
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.2.11]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.2.11 variant=outline scheme=on-surface size=1/2}
 
 فتات الخبز تظهر حيث صفحة تناسب في التسلسل الهرمي للموقع. أنها تصل إلى والديها وتنتهي مع اسم الصفحة الحالية. مسارات طويلة تنهار تلقائيا. توفير المسار كسلسلة أو بيانات منظمة. استخدام فتات الخبز تحت المستوى الثاني عندما يحتاج الناس إلى وسيلة للعودة إلى قسم.
 
@@ -159,12 +159,12 @@ crumbs.onItemClick((item) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-breadcrumbs>`، عقد `smart.breadcrumbs` الإصدار `1.2.11` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | الخادم يحتفظ بمساحة مع هيكل عظمي خط (`data-sf-skeleton="line"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | معلم التنقّل. قم بتزويد علامة أو `aria-label`. استخدم `Tab` للتنقل، و `Enter` على الروابط، و `Enter` أو `Space` على زر الإلصاق. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/breadcrumbs` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-breadcrumbs` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/breadcrumbs` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-breadcrumbs` |
 
 ## انظر أيضًا
 

@@ -5,7 +5,7 @@ description: "محرّر موحّد لكتل الصفحة ونصّها وتخط�
 
 # محرّر الصفحات
 
-:badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 يجمع محرّر صفحات SIMAI تخطيط الكتل والنص في مستند واحد. انقر داخل النص للكتابة أو بجواره لتحديد الكتلة. اضغط `Esc` للصعود مستوىً أو `Enter` للنزول مستوىً.
 
@@ -130,7 +130,7 @@ editor.addEventListener('sf-editor-page-action', (event) => event.detail.action 
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `editor`، الإصدار `editor-bf638d73f3ea` المبني على Framework ‏`ui-22467e65a6a9`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `editor`، الإصدار `editor-bf638d73f3ea` المبني على Framework ‏`ui-87018fb0417e`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة بالاسم نفسه بصيغة camelCase. تقابل `search-placeholder` الخاصية `searchPlaceholder`. تقابل السمة `template` الخاصية `templateName`.
 

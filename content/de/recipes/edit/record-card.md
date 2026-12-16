@@ -46,7 +46,7 @@ Im Adminbereich verwendet die Karte kompakte Dichte. `data-sf-density="compact"`
 
 | Teil | Komponente | Einstellung |
 |:---|:---|:---|
-| Pfad und Titel | [Seitenüberschrift](/de/smart/composite/page-header/) | `heading` enthält den Namen des Datensatzes. [Breadcrumb-Navigation](/de/smart/navigation/breadcrumbs/) im Slot `path` enthält am Ende den aktuellen Eintrag ohne Link. |
+| Pfad und Titel | [Seitenkopf](/de/smart/composite/page-header/) | `heading` enthält den Namen des Datensatzes. [Brotkrumennavigation](/de/smart/navigation/breadcrumbs/) im Slot `path` enthält am Ende den aktuellen Eintrag ohne Link. |
 | Website öffnen | [Schaltfläche](/de/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"`, `href` |
 | Weitere Aktionen | [Symbolschaltfläche](/de/smart/actions/icon-buttons/) und [Kontextmenü](/de/smart/navigation/context-menu/) | `icon="more_horiz"`, `aria-label` und `aria-haspopup="menu"`. Die kritische Aktion verwendet `danger: true` und steht zuletzt. |
 | Abschnitt | [Karte](/de/components/content/card/) | `section.sf-card` mit Überschrift `h2` und „Bearbeiten“ mit `appearance="ghost"` und `scheme="on-surface"` |

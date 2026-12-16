@@ -5,7 +5,7 @@ description: "Proposez les actions applicables à un objet dans un menu utilisab
 
 # Menu contextuel
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{value=1.29.1 variant=outline scheme=on-surface size=1/2}
 
 Un menu contextuel regroupe les actions disponibles sur une page, une ligne de tableau, un fichier ou un profil. Fournissez les entrées sous forme de données et ouvrez le menu près d’un bouton avec `openFor`. Le composant gère alors la navigation au clavier et la fermeture. Pour choisir une valeur de formulaire, utilisez [Liste déroulante](/fr/smart/navigation/dropdown/). Pour un panneau de préférences dédié, utilisez [Réglages](/fr/smart/navigation/settings/).
 
@@ -57,6 +57,18 @@ Sans `entries`, le menu affiche ses enfants dans `slot="content"`, notamment `<s
 Le menu est disponible en deux tailles : `size="1/2"` (par défaut) et `size="1"`. Les lignes du menu ont la même hauteur que la taille du menu ; la taille influence le texte, les icônes, les marges, la barre de recherche et le pied de page. Les sous-menus héritent de la taille du menu parent.
 
 :::example {id="smart-components/context-menu/sizes" label="Dimensions du menu 1/2 et 1"}
+:::
+
+### Densité
+
+`data-sf-density` • [densité](/fr/guide/size-and-type/density/)
+
+En densité compacte (`data-sf-density="compact"` à la racine de l’écran ou
+du panneau), les lignes du menu descendent d’un palier avec les boutons et les champs. Il
+n’existe pas d’attribut de densité distinct ; un `size` explicite l’emporte sur la densité.
+Sur téléphone, les deux exemples sont identiques : la densité ne s’y applique pas.
+
+:::example {id="smart-components/context-menu/density" label="Normale et compacte" preview=inline}
 :::
 
 ## États
@@ -334,13 +346,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-menu-context>`, contrat `smart.menu-context`, version `1.28.2` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-menu-context>`, contrat `smart.menu-context`, version `1.29.1` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un menu. Donnez-lui un libellé ou `aria-label`. Commandes clavier : `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Espace`, `Esc`, `Tab` et recherche par les premières lettres. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu-context` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu-context` |
 
 ## Voir aussi
 

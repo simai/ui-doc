@@ -5,13 +5,19 @@ description: "أنشئ صفحتك الأولى من دون تثبيت حزم أ�
 
 # البدء السريع
 
-تحتاج إلى متصفّح ومحرّر نصوص وخادم HTTP محلي. ستحمّل الصفحة ملفات الإطار من شبكة توصيل المحتوى (CDN).
+لا تحتاج الصفحة الأولى إلى تثبيت حزم أو أداة بناء أو جزء خادمي. يكفي متصفّح
+ومحرّر وأي خادم HTTP محلي: تأخذ الصفحة ملفات الإطار من CDN.
+يجب أن تكون الصفحة بترميز UTF-8: لا يدعم SIMAI Framework سواه، والترميزات
+الأخرى (مثل windows-1251) غير مدعومة.
 
 ## أنشئ صفحة باستخدام Core
 
 يوضّح هذا المثال المصغّر كيفية استخدام أنماط Core ورموز التصميم والأدوات ومكوّن مبني على أصناف CSS.
 
-أنشئ مجلدًا فارغًا واحفظ الملف التالي باسم `index.html`. تقدّم شبكة CDN ملفات الإطار من حزمة npm المسماة `@simai-studio/ui`. تثبّت الروابط الثلاثة نسخة الحزمة `5.20261203.445` الموافقة للإصدار `ui-22467e65a6a9`. لاختيار إصدار آخر غيّر النسخة في الروابط الثلاثة. راجع [تثبيت إصدار محدّد](/ar/guide/connection/versions/).
+أنشئ مجلدًا فارغًا واحفظ فيه `index.html`. يُحمَّل الإطار من CDN من حزمة npm
+`@simai-studio/ui`. المثال مثبّت على الإصدار `ui-87018fb0417e`: في العناوين
+الثلاثة نسخة الحزمة `5.20261213.2224` الموافقة لهذا الإصدار. لاختيار إصدار
+آخر غيّر النسخة في العناوين الثلاثة (انظر [الإصدارات: كيف تثبّت إصدارًا](/ar/guide/connection/versions/)):
 
 ```html
 <!doctype html>
@@ -21,7 +27,7 @@ description: "أنشئ صفحتك الأولى من دون تثبيت حزم أ�
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>صفحتي الأولى باستخدام SIMAI Framework</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +43,8 @@ description: "أنشئ صفحتك الأولى من دون تثبيت حزم أ�
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

@@ -46,7 +46,7 @@ description: "أنشئ قائمة للمواقع أو الطلبات أو الم
 
 | العنصر | المكوّن | الإعداد |
 |:---|:---|:---|
-| العنوان والطريق والعدد | [عنوان الصفحة](/ar/smart/composite/page-header/) | `heading`، `count`؛ الطريق - [قطعة الخبز](/ar/smart/navigation/breadcrumbs/) في الفراولة `path` |
+| العنوان والمسار والعدد | [ترويسة الصفحة](/ar/smart/composite/page-header/) | `heading`، `count`؛ المسار [مسار التنقّل](/ar/smart/navigation/breadcrumbs/) في الفتحة `path` |
 | العمل الرئيسي | [الزر](/ar/smart/actions/buttons/) | في الفلاش `actions`، نظرة افتراضية: ملء اللون الرئيسي، واحد على الشاشة |
 | العمل الثاني | [الزر](/ar/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"` |
 | بحث | [حقل نصي](/ar/smart/forms/inputs/) | `input-type="search"`, `icon-start="search"`, `aria-label` |

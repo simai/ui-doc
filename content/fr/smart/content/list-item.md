@@ -5,7 +5,7 @@ description: "Sert d’option de liste déroulante ou de ligne de liste avec tit
 
 # Élément de liste
 
-:badge[sf-list-item]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-item]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 Dans une [liste déroulante](/fr/smart/navigation/dropdown/), la ligne définit une option par sa valeur, son libellé et son contenu : texte, icône, coche, avatar ou point coloré. Le composant parent gère le focus, la sélection et la valeur du formulaire. La même ligne peut servir dans une application d’administration, une messagerie ou un éditeur, avec sous-titre, navigation au clavier et déplacement dans `sf-sortable` (voir [Élément de liste](#élément-de-liste)).
 
@@ -168,13 +168,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-list-item>`, contrat `smart.list-item`, version `1.7.1` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-list-item>`, contrat `smart.list-item`, version `1.7.2` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Déjà utilisé dans des produits, il peut encore évoluer dans les prochaines versions. |
 | Avant le chargement du code | Pendant le chargement du code, le serveur prévoit une ligne provisoire avec `data-sf-skeleton="line"`. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Aucun rôle propre par défaut. Fournissez un libellé ou `aria-label`. Au clavier : `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Espace` et `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-item` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-item` |
 
 ## Voir aussi
 

@@ -39,7 +39,7 @@ Anche il ripristino riguarda l’intera distribuzione: ripristina insieme la rel
 
 Nel repository `ui-source`, `scripts/sf-upgrade.mjs` legge il registro e cerca i nomi deprecati nei sorgenti del progetto: HTML, PHP e Blade, Twig, Vue, JavaScript e TypeScript, CSS e SCSS, Markdown e JSON. Lo strumento e il registro si trovano nel repository pubblico [`simai/ui-source`](https://github.com/simai/ui-source) e non sono inclusi nella distribuzione `ui`. Il campo `build_inputs.source.commit` della scheda indica la revisione di `ui-source` usata per compilare la release (vedi [Release e relativa scheda](/it/guide/connection/delivery/#release-e-relativa-scheda)).
 
-Prendi lo strumento e il registro dalla revisione di `ui-source` della **release di destinazione**, quella a cui vuoi passare: `git checkout <build_inputs.source.commit>`. Un registro più recente potrebbe indicare un nome canonico ancora assente nella release di destinazione. In tal caso `--apply` scriverebbe un nome che quella release non riconosce. Per la release `ui-22467e65a6a9`, la revisione da usare è `4b03a636dfc51e23d0976e230eca0d18730b031c`.
+Prendi lo strumento e il registro dalla revisione di `ui-source` della **release di destinazione**, quella a cui vuoi passare: `git checkout <build_inputs.source.commit>`. Un registro più recente potrebbe indicare un nome canonico ancora assente nella release di destinazione. In tal caso `--apply` scriverebbe un nome che quella release non riconosce. Per la release `ui-87018fb0417e`, la revisione da usare è `39688984276b8cce34ef32fbf382f658c6909503`.
 
 Lo strumento richiede soltanto Node.js e non ha dipendenze da installare.
 
@@ -167,7 +167,7 @@ Se `rewrite` vale `manual`, non esiste una sostituzione automatica: scegliere il
 
 ## Nuovi nomi dei tag
 
-Dalla release `ui-22467e65a6a9` (`@simai-studio/ui` 5.20261203.445), i nomi di alcuni componenti Smart iniziano con la famiglia seguita dalla variante (`sf-input-date` al posto di `sf-datepicker`). Fino al 1° gennaio 2027 il Loader definisce il vecchio tag come alias di quello nuovo, mantenendo funzionanti le pagine esistenti. `SF.tags.list()` indica gli alias ancora disponibili (vedi [API JavaScript](/it/guide/connection/js-api/)). Gli esempi di questa documentazione mostrano ancora i tag precedenti. Il nuovo nome è riportato nella scheda di ciascun componente.
+Dalla release `ui-87018fb0417e` (`@simai-studio/ui` 5.20261213.2224), i nomi di alcuni componenti Smart iniziano con la famiglia seguita dalla variante (`sf-input-date` al posto di `sf-datepicker`). Fino al 1° gennaio 2027 il Loader definisce il vecchio tag come alias di quello nuovo, mantenendo funzionanti le pagine esistenti. `SF.tags.list()` indica gli alias ancora disponibili (vedi [API JavaScript](/it/guide/connection/js-api/)). Gli esempi di questa documentazione mostrano ancora i tag precedenti. Il nuovo nome è riportato nella scheda di ciascun componente.
 
 | Tag precedente | Nuovo tag |
 | :--- | :--- |

@@ -5,7 +5,7 @@ description: "Navigate a long list with a page field between arrows, page size c
 
 # Pagination
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 Use pagination to navigate a long list such as a catalog, search results, or an admin table. It shows the current position and lets users change pages. The application supplies the counts and loads records in response to events.
 
@@ -80,9 +80,23 @@ Use `appearance="more"` for a “Show 20 more” button with a “Showing 40 of 
 
 `size` • default `1` • [attribute reference](#attributes)
 
-Set `size` to `1` (default) or compact `1/2` for an admin table. The size step applies to fields, buttons, and page numbers.
+`size` is the size scale step for fields, buttons, and page numbers: `1`
+(default) or `1/2`. Admin density is set by the region, not by `size` (see
+“Density” below).
 
 :::example {id="smart-components/pagination/sizes" label="Two sizes"}
+:::
+
+### Density
+
+`data-sf-density` • [density](/en/guide/size-and-type/density/)
+
+In compact density (`data-sf-density="compact"` on the root of a screen or
+panel), fields, buttons, and page numbers move down one step together with buttons and fields. There is no separate
+density attribute; an explicit `size` takes precedence over density. On phones both
+samples look the same: density does not apply there.
+
+:::example {id="smart-components/pagination/density" label="Regular and compact" preview=inline}
 :::
 
 ## States
@@ -113,6 +127,17 @@ If the list does not count records on every request, set `count-known="false"` a
 :::
 
 ## Behavior
+
+### Data from a source
+
+`data-sf-source` • `data-sf-for`
+
+Pagination reads a source itself (`data-sf-source`) or follows a list next to it: `data-sf-for="<id>"` takes the source of the element with that id and shows its pages, and navigation, “Show more”, and page size changes read the same source. Its `page-size` and current page define the list's first read, and a new query returns it to the first page. While there are no pages, pagination renders none and sets `aria-busy`; the list it follows shows the error and “Retry”. See [Page data](/en/guide/smart-components/data/#page-data-data-sf-source) for details.
+
+```html
+<sf-list id="orders" label="Orders" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
 
 ### Navigation and events
 
@@ -185,6 +210,7 @@ Button labels and accessible names, including Previous, Next, First, Continue, L
 | `can-count` | boolean | false | — | Whether the host can count on request. Without it the view offers nothing and asks for nothing. |
 | `counting` | boolean | false | — | A count is on its way; the view shows a short wait in place of the number. |
 | `has-next` | boolean | false | — | Whether a further page exists. It is what moves forward and Show more when no total was sent. |
+| `loading` | boolean | false | — | First page on its way: pagination renders no pages, because it does not know them and a guess (“1 2” from the default total) would show a page that does not exist, and it sets `aria-busy`. With its own source, it shows a loading indicator; when it follows another element, that element shows it. Any value clears the error (`load-failed`); an sf.data source (`data-sf-source` or `data-sf-for`) sets it itself and clears it with the first page. |
 | `show-count-label` | string | — | — | Text of the control that asks the host for the number. Empty: the text of the page's language ("Show the number" in English). |
 | `counting-label` | string | — | — | Accessible name of the short wait shown while the count is on its way. Empty: the text of the page's language ("Counting" in English). |
 | `first-label` | string | — | — | Accessible name and tooltip of the control that goes to the first page. Empty: the text of the page's language ("First" in English). |
@@ -215,6 +241,7 @@ Each attribute has a corresponding camelCase property on the element. For exampl
 |:---|:---|:---|
 | `goToPage(args: object\|number)` | object | Moves to a page: the number is parsed as an integer and clamped to 1..pageCount when the count is known (only to at least 1 when it is not). Emits sf-pagination-change when the page actually changes; does nothing when the total is a known zero. |
 | `showMore()` | object | Emits sf-pagination-load-more with the current paging and the given item; performs no request and changes no state. |
+| `loadFailed(args: object)` | object | The first read failed and there is nothing to show: pagination renders no pages and clears loading. With its own source, it shows the error and, if the source is unavailable, “Retry”. The element it follows shows its own error and its own “Retry”. A page written by the host (a change of `total`, `has-next`, `count-known`, `current`, or `page-size`) or the `loading` setting clears it. An sf.data source (`data-sf-source` or `data-sf-for`) calls it itself. |
 | `getTopSection()` | object or null | Returns the top section (`.sf-pagination-top`), or null if absent. |
 | `getMainSection()` | object or null | Returns the main section (`.sf-pagination-main`), or null if absent. |
 | `getBottomSection()` | object or null | Returns the bottom section (`.sf-pagination-bottom`), or null if absent. |
@@ -231,6 +258,7 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | Event | `detail` | When it fires |
 |:---|:---|:---|
+| `sf-pagination-retry` | empty object | “Retry” in the error of pagination's own source (`load-failed error`; vocabulary §5, `retry`): pagination shows a loading indicator, and the host repeats the same request (an sf.data source does this itself). Canceling the event keeps the error. Pagination that follows another element (`data-sf-for`) leaves the error and its “Retry” to that element and sends nothing. |
 | `sf-pagination-change` | `{ previous: number, current: number, total: number, pageCount: number\|null, pageSize: number }` | — |
 | `sf-pagination-count` | `{ reason: "total" \| "last-page" \| "action-for-all", current: number, pageSize: number }` | — |
 | `sf-pagination-load-more` | `{ direction: any, current: number, total: number, pageSize: number, pageCount: number\|null, hasNext: boolean }` | — |
@@ -239,13 +267,13 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-pagination>`, contract `smart.pagination` version `1.10.3` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-pagination>`, contract `smart.pagination` version `1.11.0` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a block skeleton (`data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Navigation landmark. Supply a label or `aria-label`. Navigate with `Tab`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pagination` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pagination` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pagination` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pagination` |
 
 ## See also
 

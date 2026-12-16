@@ -5,7 +5,7 @@ description: "view 세트의 sf-view-calendar는 레코드를 날짜에 맞춰 �
 
 # 캘린더
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 캘린더는 레코드를 날짜별로 표시합니다. 6주 월간 그리드, 시간대별 주간 또는 일간 보기, 날짜별 목록을 제공하며 마우스, 터치, 키보드로 레코드의 날짜와 시간을 바꾸거나 가장자리를 움직여 기간을 조절할 수 있습니다. 캘린더는 변경된 위치를 즉시 표시합니다. 애플리케이션은 변경을 저장하거나 거부 이유를 설명합니다. 날짜를 중심으로 정리하는 레코드에 사용하세요.
 
@@ -64,7 +64,7 @@ query.context  // {timeZone: 'Asia/Seoul', weekStart: 1, locale: 'ko'}
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-87018fb0417e`를 기반으로 한 `view` 패키지의 `view-b3726e054f88` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

@@ -5,7 +5,7 @@ description: "sf-view-board ordnet Datensätze nach einem Feldwert in Spalten. V
 
 # Board
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Das Board gruppiert Datensätze anhand eines Feldwerts in Spalten, etwa nach Bestellstatus, Auswahl, zuständiger Person oder Ja/Nein. Jede Karte steht für einen Datensatz. Wird sie in eine andere Spalte verschoben, speichert die Anwendung den neuen Feldwert. Der Spaltenkopf zeigt Name, Anzahl der Datensätze und Geldsummen. In der Oberfläche heißt diese Ansicht Kanban. Verwenden Sie sie, wenn Datensätze mehrere Phasen durchlaufen.
 
@@ -123,7 +123,7 @@ Spalte unter einer Spaltenauswahl mit Anzahlen.
 ## API-Referenz
 
 Dieser Abschnitt stammt aus dem Manifest der Komponente für die Ausgabe
-`view-b3726e054f88` des Pakets `view` und Framework `ui-22467e65a6a9`.
+`view-b3726e054f88` des Pakets `view` und Framework `ui-87018fb0417e`.
 Er wird mit der Paketausgabe aktualisiert. Ändern Sie Beschreibungen
 im Manifest.
 

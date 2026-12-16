@@ -6,7 +6,7 @@ profile: reference
 
 # 目录
 
-:badge[sf-outline]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-outline]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 `sf-outline` 的名称与颜色角色 `--sf-outline` 相同，将从 SIMAI Framework 中移除。现有类在 2027-01-01 前保持原有外观，页面首次使用时会在 `SF.deprecations` 中记录。页内目录请使用[目录](/zh-hans/smart/navigation/contents/) `<sf-contents>`，它会在滚动时自动标记当前章节。
 

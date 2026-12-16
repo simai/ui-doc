@@ -5,7 +5,7 @@ description: "Mostra il nome e le dimensioni di un file scaricabile e segnala qu
 
 # Download di un file
 
-:badge[sf-file-download]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-download]{value=1.6.4 variant=outline scheme=on-surface size=1/2}
 
 Il componente presenta un file scaricabile con l’icona di download, il nome, il tipo e le dimensioni. Se fornisci un indirizzo, mostra un normale collegamento al file. Senza indirizzo, mostra un pulsante che chiede all’applicazione di prepararlo.
 
@@ -210,13 +210,13 @@ Variabili pubbliche: nome stabile, valore impostato sull'elemento stesso o su qu
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-file-download>`, contratto `smart.file-download` versione `1.6.3` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-file-download>`, contratto `smart.file-download` versione `1.6.4` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo lo annuncia come collegamento. È consigliata un’etichetta o `aria-label`. Tasti supportati: `Tab`, `Enter`, `Spazio`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-download` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-download` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-download` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-download` |
 
 ## Vedi anche
 

@@ -5,7 +5,7 @@ description: "Inicia la acción con un botón que tiene etiqueta, icono y estado
 
 # Botones
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.20.0 variant=outline scheme=on-surface size=1/2}
 
 El botón dispara una acción: guardar, enviar, abrir ventana. El aspecto, color, tamaño, ícones e indicador de carga se definen mediante atributos. Usela allí donde el botón sea creado por un modelo o código, y el estado cambie durante el funcionamiento.
 
@@ -463,8 +463,8 @@ Las teclas dibujadas de combinaciones están ocultas para el dictador de pantall
 | `href` | cadena | vacío | — | Dirección de enlace: el botón se convierte en un enlace con apariencia de botón y se abre como enlace normal, incluido en una pestaña nueva. Se admiten direcciones relativas, `#ancla`, `http(s)`, `mailto` y `tel`; con otro tipo de dirección permanece como botón. A los enlaces no les aplican `native-type`, `expanded` y `pressed`; un enlace inaccesible o cargando no dirige a ningún lugar. |
 | `target` | cadena | vacío | — | Dónde se abre el enlace, como el `target` de un enlace normal: `_blank` — en una pestaña nueva. No se aplica a el botón. |
 | `rel` | cadena | vacío | — | El enlace tiene la misma relación que el enlace normal según `rel`. El enlace en una pestaña nueva (`target="_blank"`) sin `rel` obtiene `noopener noreferrer` para que la nueva página no pueda controlar este. No se aplica a el botón. |
-| `shortcut` | cadena | vacío | — | Combinación de teclas al final del botón, con indicadores suaves del color de la etiqueta: palabras separadas por `+`, por ejemplo `mod+k` (⌘K en Mac, Ctrl+K en otros sistemas), `shift+mod+p`, `shift+/`, `/` o `escape`. `mod` — Cmd en Mac y Ctrl en otros sistemas. No es necesario estilizar las teclas en la página; la combinación también se registra en `aria-keyshortcuts`. Vacío — sin teclas. |
-| `shortcut-listen` | sí/no | ninguno | — | La combinación de `shortcut` activa el botón desde cualquier lugar de la página. La combinación sin `mod`, `ctrl`, `alt` o `meta` no tiene efecto mientras la persona escribe en el campo. |
+| `shortcut` | cadena | vacío | — | Combinación de teclas al final del botón: teclas discretas del componente kbd con el color de la etiqueta; palabras separadas por +, por ejemplo `mod+k` (⌘K en Mac, Ctrl K en otros sistemas), `shift+mod+p` (⇧⌘P, Ctrl Shift P), `shift+/`, `/` o `escape`. `mod` es Cmd en plataformas Apple y Ctrl en las demás. Es la única entrada: la página no da estilo a las teclas. También se escribe en `aria-keyshortcuts` del botón interno. El id de una acción registrada en `SF.shortcuts` (`block.duplicate`) dibuja las teclas de esa acción. Vacío: sin teclas. |
+| `shortcut-listen` | sí/no | no | — | El botón escucha su combinación en la página y se pulsa con ella como con un clic, mediante el registro único de la página (`SF.shortcuts`): de dos botones con la misma combinación, solo se pulsa el más reciente de los que se pueden pulsar. Una combinación que escribe un carácter no se escucha mientras el foco está en un campo editable; un id de acción se dibuja, pero no se escucha. |
 | `shrink` | cadena | `none` | `none`, `icon` | Cuando el botón cede el lugar al solicitarlo la banda en la que se encuentra: `icon` — solo el icono, el cuadrado de su altura en forma de `ghost`; el nombre se mantiene (su texto, si `aria-label` no establece otro), así como `aria-keyshortcuts` y la sugerencia del marco con texto y teclas («Búsqueda ⌘K»); `none` — nunca. `sf-header-site` con `collapse="auto"` pide esto primero, antes de ceder el lugar a la navegación, a través del estado del anfitrión `data-shrunk`; para ceder, al botón le falta el icono. |
 | `expanded` | sí/no | ninguno | — | Para el botón que abre un panel o menú: `true` — abierto, `false` — cerrado. El lector de pantalla informa de ello; sin atributo no informa. |
 | `pressed` | sí/no | ninguno | — | Botón conmutable: asigna `aria-pressed` al botón interno y muestra el estado pulsado con el relleno `primary-container` y su color. Conserva el borde `outline` donde lo haya (en `ghost` no hay borde) y rellena el icono. El conmutador admite `outline` o `ghost` en el esquema neutro. Un botón con relleno (`default`) conserva el color de su esquema en el nivel pulsado, con icono relleno. Las demás apariencias se mantienen con `aria-pressed` y generan una advertencia en consola una sola vez. Para seleccionar una opción entre varias, usa sf-segmented. `pressed="false"` desactiva el estado. Sin el atributo, el botón no es conmutable y no anuncia ese estado. |
@@ -510,14 +510,14 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-button>`, contrato `smart.button` versión `1.18.3` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-button>`, contrato `smart.button` versión `1.20.0` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un botón; se recomienda una etiqueta o `aria-label`; desde teclado: `Tab`, `Enter`, `Barra espaciadora`, `↓`, `↑`, `Esc`. |
 | [Documento de maquetación](/es/guide/layouts/building/smart-component/#contrato-declarativo) | Nodo `smart.button`; propiedades — atributos de la tabla anterior, excepto `root-class`, `root-style`, `cycle`, `menu` |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button` |
 
 ### Para desarrolladores
 

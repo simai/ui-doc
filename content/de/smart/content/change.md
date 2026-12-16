@@ -5,7 +5,7 @@ description: "Stellt frühere und neue Feldwerte im Satz, in einer Liste oder in
 
 # Änderungsanzeige
 
-:badge[sf-change]{variant=outline scheme=on-surface size=1/2} :badge[1.2.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-change]{value=1.2.5 variant=outline scheme=on-surface size=1/2}
 
 Die Änderungsanzeige stellt den bisherigen und den neuen Wert eines Feldes gegenüber, etwa „Verpackt → An den Versand übergeben“. Der alte Wert erscheint in einer dezenten Farbe, der neue in der normalen Textfarbe und halbfett. Auf Abzeichen und Durchstreichungen verzichtet die Komponente. Zwei Abzeichen würden die Zeile unruhig machen, und Durchstreichen würde einen Fehler oder eine Löschung nahelegen. Ein fehlender Wert erscheint als „leer“. Verwenden Sie die Anzeige in einer Zeitleiste, in der Spalte „Änderung“ eines Protokolls, in Benachrichtigungen oder im Versionsverlauf.
 
@@ -116,12 +116,12 @@ Die Komponente löst keine eigenen Ereignisse aus. Gemeinsame Ereignisse stehen 
 | | |
 |:---|:---|
 | Tag | `<sf-change>`, Vertrag `smart.change`, Version `1.2.5` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft, in Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Details unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Keine eigene Screenreader-Rolle. Empfohlen ist ein Feldname oder ein `aria-label`. Sind lange Werte eingeklappt, erreicht `Tab` die Schaltfläche „Änderungen anzeigen“. `Enter` oder die Leertaste zeigt die Werte an oder blendet sie aus. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/change` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-change` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/change` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-change` |
 
 ## Siehe auch
 

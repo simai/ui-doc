@@ -6,7 +6,7 @@ profile: reference
 
 # مجموعة الأزرار
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 مجموعة زر ينضم أزرار ذات الصلة في التحكم المدمجة. دمج الحدود المجاورة والزوايا الخارجية الاحتفاظ نصف قطر الزر. استخدامه للإجراءات ذات الصلة على نفس الكائن. لتحديد قيمة واحدة من عدة، استخدم [عنصر التحكم الذكي المجزأ](/ar/smart/actions/segmented/)، الذي يدعم أزرار أو مسار راحة مع مؤشر التحديد.
 

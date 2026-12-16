@@ -63,6 +63,7 @@ Berichte im Adminbereich nutzen die kompakte Dichte. Die Buchungswebsite nutzt d
 | Teil | Komponente | Einstellung |
 |:---|:---|:---|
 | Zeitraum | [Datumsauswahl](/de/smart/forms/datepicker/) | `range`, `start-value` und `end-value`. Eingabe im lokalen Datumsformat, Wochenenden rot hervorgehoben |
+| Feiertage und verschobene Arbeitstage | [Datumsauswahl](/de/smart/forms/datepicker/) | `holidays` – besondere Tage der Website `{date, kind, name?}`: `holiday` und `day-off` in der Farbe eines freien Tages, `working-day` in der eines Werktags, jeweils mit einem Punkt unter der Zahl und dem Namen unter dem Raster; Länderkalender liefert das Framework nicht mit |
 | Voreinstellungen | [Datumsauswahl](/de/smart/forms/datepicker/) | Eigenschaft `presets` mit Einträgen `{id, label, relative}` und kurzen Bezeichnungen wie „7 Tage“ oder „30 Tage“. Standard `preset="last-7-days"` |
 | Berichtsraster | [Segmentierte Auswahl](/de/smart/actions/segmented/) | „Täglich“, „Wöchentlich“, „Monatlich“ in derselben Höhe wie das Feld |
 | Obergrenze | [Datumsauswahl](/de/smart/forms/datepicker/) | `max-date` auf heute setzen. Bei zu langem Zeitraum `invalid` und `error-message` setzen |

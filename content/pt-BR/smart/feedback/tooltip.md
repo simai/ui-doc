@@ -5,7 +5,7 @@ description: "Exiba uma dica curta com texto, descrição complementar e seta. O
 
 # Dica de contexto
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.5.6 variant=outline scheme=on-surface size=1/2}
 
 Uma dica apresenta uma informação breve junto ao elemento, como o valor do marcador de um controle deslizante, uma explicação sobre um número ou um atalho de teclado. O componente que usa a dica, como o [Controle deslizante](/pt-br/smart/forms/range-slider/), controla quando e onde ela aparece.
 
@@ -21,7 +21,7 @@ Para exibir a dica quando um botão ou campo recebe foco ou quando o ponteiro pa
 Forneça o texto da dica.
 
 ```html
-<sf-tooltip appearance="dark" arrow="bottom-center" text="Salvar alterações"
+<sf-tooltip appearance="dark" text="Salvar alterações"
   supporting-text="Ctrl + S"></sf-tooltip>
 ```
 
@@ -99,12 +99,12 @@ O componente usa os eventos comuns do elemento base. Consulte [Modelo do compone
 | | |
 | :--- | :--- |
 | Tag | `<sf-tooltip>`, contrato `smart.tooltip`, versão `1.5.6` |
-| Distribuição | versão `ui-22467e65a6a9` do Framework |
+| Distribuição | versão `ui-87018fb0417e` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Lançado; usado nos produtos. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Lê-se como dica; o nome do componente é definido pelo próprio componente; com teclado: `Esc` fecha a dica aberta, o foco permanece no local. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
-| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tooltip` |
+| Regra das classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tooltip` |
 
 ## Veja também
 

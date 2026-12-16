@@ -5,7 +5,7 @@ description: "Marke, Navigation, Links und Werkzeuge in einer Zeile anordnen. Be
 
 # Website-Kopfzeile
 
-:badge[sf-header-site]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-site]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 Die Kopfzeile erstreckt sich über die gesamte Containerbreite. Sie zeigt Marke, Navigation, Links und Werkzeuge in einer Zeile. Bei schmalen Ansichten öffnet die Menütaste eine Seitenleiste mit Navigation und Links. SIMAI nutzt diese Kopfzeile im Effektkatalog, auf Dokumentationsseiten und im Portal.
 
@@ -28,7 +28,7 @@ Die Marke gehört in `brand`, die Navigation in den Standard-Slot, Links in `act
     <a href="/docara/">Docara</a>
   </nav>
   <a slot="actions" href="https://github.com/simai">GitHub</a>
-  <sf-segmented slot="tools" appearance="track" theme-switch size="1/2" aria-label="Farbschema"></sf-segmented>
+  <sf-segmented slot="tools" appearance="track" theme-switch aria-label="Farbschema"></sf-segmented>
 </sf-header-site>
 ```
 
@@ -174,16 +174,16 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 | | |
 |:---|:---|
 | Tag | `<sf-header-site>`, Vertrag `smart.header-site`, Version `1.17.1` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Für das eigene Szenario dokumentiert und geprüft, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Der Server gibt mit `data-sf-skeleton="block"` einen blockförmigen [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter) aus. |
 | Barrierefreiheit | Wird als Website-Kopfzeile angekündigt und setzt ihren Namen selbst. Tab führt durch Logo, Navigation, Links und Werkzeuge. Eingabe oder Leertaste auf der Menütaste öffnet die Seitenleiste, Escape schließt sie und bringt den Fokus zurück. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-site` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-site` |
 
 ## Siehe auch
 
 - [Menü](/de/smart/navigation/menu/) stellt die Bereiche einer Website als Zeile oder Spalte dar.
 - Die [Schublade](/de/smart/overlays/drawer/) verwendet denselben Ebenenstapel.
-- Der [Seitenkopf](/de/smart/composite/page-header/) steht über dem Inhalt einer Anwendungsseite.
+- Der [Seitenkopf](/de/smart/composite/page-header/) steht über dem Inhalt einer Seite.
 - Rezept: [Website-Kopfzeile](/de/recipes/navigate/site-header/).

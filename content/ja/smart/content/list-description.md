@@ -5,7 +5,7 @@ description: "サイトの概要、サーバー情報、レコードの要約、
 
 # 詳細リスト
 
-:badge[sf-list-description]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-description]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 サイトの概要、サーバーやライセンスの情報、レコードの要約、タスクの設定などを、項目名と値の組で表示します。値をリンクにしたり、パスを等幅フォントで表示してコピーボタンを付けたり、状態アイコンや補足説明を添えたりできます。ページが持つデータを表示するコンポーネントで、読み込みや保存はページ側が行います。
 
@@ -90,7 +90,7 @@ description: "サイトの概要、サーバー情報、レコードの要約、
 
 ### 値が空の場合
 
-`empty-text` • [属性の一覧](#属性)
+`empty-text` • 既定値は「未指定」 • [属性の一覧](#属性)
 
 値が空の行には `empty-text` を表示し、リンクやコピーボタンは表示しません。
 
@@ -164,13 +164,13 @@ facts.addEventListener('sf-list-description-navigate', (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-list-description>`、契約 `smart.list-description`、バージョン `1.4.1` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-list-description>`、契約 `smart.list-description`、バージョン `1.4.2` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | グループとして読み上げられます。ラベルまたは `aria-label` があると対象が分かりやすくなります。`Tab` は各セクションの操作、ヘルプ、値のリンク、コピー、各行の操作、省略された値を読み順に移動します。`Enter` でリンク、コピー、操作を実行できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-description` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-description` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-description` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-description` |
 
 ## 関連項目
 

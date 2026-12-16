@@ -47,7 +47,7 @@ Le framework comprend suffisamment de types intégrés pour construire une page 
 | `layout.section` | Section sémantique avec un emplacement `default` | `<section>` |
 | `layout.columns` | Colonnes avec un emplacement `columns` et un réglage `columns` de 1 à 12 | Grille des colonnes |
 | `layout.container` | Partie d'une section avec sa propre largeur et un emplacement `default` | Conteneur `<div>` |
-| `layout.grid` | Grille de cellules égales avec un emplacement `default`. Par défaut, trois colonnes sur tous les écrans et un écart de 5. | Grille `<div>` |
+| `layout.grid` | Grille de blocs (son nom dans le catalogue) : cellules égales avec un emplacement `default`. Par défaut, trois colonnes sur tous les écrans et un écart de 5. Un bloc qui n’affiche rien ne reçoit pas de cellule. | Grille `<div>` |
 | `layout.spacer` | Espace vertical avec un réglage `size` de 1 à 8 | `<div>` vide |
 | `layout.area` | Zone éditable par l'auteur dans une mise en page | `<div>` |
 | `content.heading` | Titre de niveau 1 à 6 avec texte structuré | `<h1>`–`<h6>` |
@@ -56,6 +56,11 @@ Le framework comprend suffisamment de types intégrés pour construire une page 
 | `layout.scope` | Partage de parent pour [composants de connexion avec les itinéraires](/fr/guide/layouts/building/composite-smart-component/) | `<sf-composition-scope>` |
 | `element.button`, `element.button-icon`, `element.badge`, `element.icon` | Bouton (un lien de style bouton avec `href`), bouton d'icône, badge et icône | `<sf-button>`, `<sf-button-icon>`, `<sf-badge>`, `<sf-icon>` |
 | `form.form`, `form.input`, `form.textarea`, `form.checkbox`, `form.switch`, `form.select`, `form.button-submit` | Forme enveloppant ses blocs (`method` est `post` ou `get`) et ses champs. Un champ non marqué obtient une étiquette de son nom (`name`, `phone`, `email`, `message`) ou le mot . | `<form>`, `<sf-input>`, `<sf-input-textarea>`, `<sf-checkbox>`, `<sf-switch>`, `<sf-dropdown>`, et un `<sf-button>` qui présente le formulaire |
+
+Dans le catalogue de l’éditeur, deux blocs n’ont jamais le même nom, et la
+recherche par nom insère exactement ce bloc : `layout.grid` est « Grille de
+blocs », `form.select` est « Liste déroulante », `form.textarea` est « Champ
+multiligne ».
 
 La variante `accent` de `layout.section` définit le fond `accent` avec `bg-primary color-on-primary`. Le texte dans la section utilise des rôles `on-primary`.
 

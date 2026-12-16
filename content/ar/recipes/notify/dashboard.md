@@ -48,7 +48,7 @@ description: "ابدأ لوحة الإدارة بما يحتاج إلى انتب
 
 | العنصر | المكوّن | الإعداد |
 |:---|:---|:---|
-| العنوان | [عنوان الصفحة](/ar/smart/composite/page-header/) | `heading="نظرة عامة"` والطريق إلى ما يراهون |
+| العنوان | [ترويسة الصفحة](/ar/smart/composite/page-header/) | `heading="نظرة عامة"` والمسار إلى ما تُعرض نظرته العامة |
 | مشكلات | [يتطلب الانتباه](/ar/smart/feedback/list-attention/) | على الصفحة كما هي، وليس في خانة: القائمة الفارغة لا تشغل مساحة؛ للمشكلة `status`، `title`، مشكلة واحدة `action` |
 | الأرقام | [شاشة المؤشر](/ar/smart/content/tile-metric/) | في `div.sf-tile-metric-grid`، عرض العمود — `--sf-tile-metric-min-width` (هنا `var(--sf-f6)`: أربع قطع تتوضع في مجموعتين، وليس ثلاث مجموعات); `previous` و `period-text` - مقارنة؛ `max`، `warning-at`، `error-at` - حدّ؛ `href` - تقرير. |
 | الأحداث | [كرونولوجيا](/ar/smart/content/list-timeline/) في [بطاقة](/ar/components/content/card/) | `size="1/2"` `density="compact"` `group="none"` |

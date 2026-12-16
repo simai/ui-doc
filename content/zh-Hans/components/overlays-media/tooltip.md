@@ -6,7 +6,7 @@ profile: reference
 
 # 工具提示
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.8.3 variant=outline scheme=on-surface size=1/2}
 
 指针悬停或元素通过键盘获得焦点时，工具提示可为其提供简短说明。执行操作必需的信息应直接展示，因为触摸屏用户需要长按才能查看提示。
 

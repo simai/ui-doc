@@ -6,7 +6,7 @@ profile: reference
 
 # 체크박스
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 체크박스는 독립적인 설정을 켜거나 목록에서 여러 값을 선택하는 데 사용합니다. 서로 배타적인 옵션 중 하나만 고를 때는 [라디오 버튼](/ko/components/forms/radio/)을, 설정을 즉시 전환할 때는 [스위치](/ko/components/forms/switch/)를 사용하세요.
 

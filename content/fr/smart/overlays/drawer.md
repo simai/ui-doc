@@ -6,7 +6,7 @@ profile: reference
 
 # Volet latéral
 
-:badge[sf-drawer]{variant=outline scheme=on-surface size=1/2} :badge[1.22.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-drawer]{value=1.22.6 variant=outline scheme=on-surface size=1/2}
 
 Le panneau coulisse depuis le bord de l’écran. Il peut recouvrir la page avec un fond assombri (par défaut), rester non modal (`modal="false"`), s’ancrer comme colonne (`docked`) ou s’ouvrir depuis le bas (`placement="bottom"`). Utilisez-le pour des filtres, une fiche, l’aide d’un formulaire ou les outils d’un éditeur de pages. `modal` est un réglage ordinaire du panneau.
 
@@ -292,13 +292,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-drawer>`, contrat `smart.drawer`, version `1.22.2` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-drawer>`, contrat `smart.drawer`, version `1.22.6` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est déjà utilisé dans des produits et peut encore évoluer. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un dialogue. Donnez-lui un libellé ou `aria-label`. Commandes clavier : `Tab`, `Shift+Tab` et `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/drawer` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-drawer` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/drawer` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-drawer` |
 
 ## Voir aussi
 

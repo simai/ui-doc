@@ -6,7 +6,7 @@ profile: reference
 
 # 国旗
 
-:badge[sf-flag]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-flag]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 フラグは画像で国を表示します：テキストフィールド、国リスト、価格または住所の横に。エモジを代わりに使用してください：エモジはシステムフォントで描かれ、各システムで見た目が異なり、Windowsでは2文字が表示されます。画像セットはどこでも同じように見えます。
 

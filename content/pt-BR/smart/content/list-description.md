@@ -5,7 +5,7 @@ description: "Organize informações em pares de rótulo e valor, como dados de 
 
 # Lista de descrição
 
-:badge[sf-list-description]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-description]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 Use pares de rótulo e valor para apresentar um resumo do site, dados do servidor, o cabeçalho de um registro ou detalhes de uma tarefa ou licença. O valor pode ser um link ou um caminho em fonte monoespaçada com botão de cópia. Também pode incluir um ícone de status e uma linha de apoio. A página fornece os dados. O componente os exibe sem buscá-los nem salvá-los.
 
@@ -90,7 +90,7 @@ O `wrap` permite que valores longos, incluindo caminhos e hashes, sejam embutido
 
 ### Valor vazio
 
-`empty-text` • padrão “—” • [referência](#atributos)
+`empty-text` • padrão "Não informado" • [referência](#atributos)
 
 Uma linha com valor vazio exibe `empty-text` sem link ou botão de cópia.
 
@@ -164,13 +164,13 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 
 | | |
 |:---|:---|
-| Marca | `<sf-list-description>`, contrato `smart.list-description`, versão `1.4.1` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Marca | `<sf-list-description>`, contrato `smart.list-description`, versão `1.4.2` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciado como um grupo. Forneça uma etiqueta ou `aria-label`. A aba segue a ordem de leitura através de ações de seção, marcas de ajuda, links de valor, botões de cópia, ações de itens e, com `overflow="truncate"`, valores truncados. Digite segue o link, copia ou executa a ação. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-description` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-description` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-description` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-description` |
 
 ## Veja também
 

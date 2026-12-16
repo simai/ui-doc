@@ -56,7 +56,7 @@ Use densidade regular somente quando o produto pedir, como uma área de conta em
 | barra lateral | [Menu](/pt-br/smart/navigation/menu/) | Use `appearance="navigation"` e grupos de `{group: true, label, items}`. Use ícones somente no primeiro nível, `current` para o item ativo, e `search` para filtragem. |
 | Largura da coluna | Regra de estilo da página | `16rem` Abaixo de 60rem, use um botão de menu e uma gaveta. |
 | Caminho | [Trilha de navegação](/pt-br/smart/navigation/breadcrumbs/) | Defina `slot="path"` e `current="none"` mostrar apenas antepassados. |
-| Cabeça, Conta e Ação | [Cabeçalho de página](/pt-br/smart/composite/page-header/) | Defina `heading` e `count`. Coloque o botão principal no `actions` slot. |
+| Título, contagem e ação | [Cabeçalho da página](/pt-br/smart/composite/page-header/) | `heading`, `count` e o botão principal no slot `actions` |
 | Estado vazio e erro | [Estado vazio](/pt-br/smart/feedback/empty-state/) | `kind="no-data"`, `kind="error"` |
 | botão e gaveta do menu | [Botão de ícone](/pt-br/smart/actions/icon-buttons/) e [Gaveta](/pt-br/smart/overlays/drawer/) | Referência a identificação da gaveta com `aria-controls`. Defina `placement="inline-start"` e `controlled`. |
 | Densidade | `data-sf-density="compact"` | Aplicar em toda a aplicação. |
@@ -129,5 +129,5 @@ Nos telefones, o botão de fechar da gaveta fica no canto mais distante. Para um
 ## Veja também
 
 - [Menu](/pt-br/smart/navigation/menu/) para grupos, níveis e busca
-- [Cabeçalho de página](/pt-br/smart/composite/page-header/) para as migalhas de pão, contagens e ações
+- [Cabeçalho da página](/pt-br/smart/composite/page-header/): caminho, contagem e ações
 - [Gaveta](/pt-br/smart/overlays/drawer/) para o menu do telefone

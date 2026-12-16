@@ -47,7 +47,7 @@ Das Framework liefert grundlegende Typen, auf denen eine Seite ohne einen eigene
 | `layout.section` | Sinnbezogene Sektion, Slot `default` | `<section>` |
 | `layout.columns` | Säulen, Slot `columns`, Einstellung `columns` von 1 bis 12 | Spaltennetz |
 | `layout.container` | Teil der Section in seiner Breite, Slot `default` | `<div>` mit Container |
-| `layout.grid` | Gitter aus gleichgroßen Zellen, Slot `default`: standardmäßig drei Spalten pro jedem Bildschirm, Abstand 5 | `<div>` mit Gitter |
+| `layout.grid` | Blockgitter (so heißt es im Katalog): gleich große Zellen, Slot `default`, standardmäßig drei Spalten auf jedem Bildschirm, Abstand 5; ein Block, der nichts darstellt, erhält keine Zelle | `<div>` mit Gitter |
 | `layout.spacer` | leeres Feld vertikal, Einstellung `size` von 1 bis 8 | leerer `<div>` |
 | `layout.area` | Stelle, an der der Autor schreibt, innerhalb der Tastaturanordnung | `<div>` |
 | `content.heading` | Überschriftebene 1–6 mit strukturiertem Text | `<h1>`–`<h6>` |
@@ -56,6 +56,8 @@ Das Framework liefert grundlegende Typen, auf denen eine Seite ohne einen eigene
 | `layout.scope` | allgemeiner Parent für die Verbindung von Komponenten über Routen ([komplexer Komponente im Layout](/de/guide/layouts/building/composite-smart-component/)) | `<sf-composition-scope>` |
 | `element.button`, `element.button-icon`, `element.badge`, `element.icon` | Knopf (mit `href` – Link im Stil einer Schaltfläche), Schaltflächen-Icon, Markierung, Icon | `<sf-button>`, `<sf-button-icon>`, `<sf-badge>`, `<sf-icon>` |
 | `form.form`, `form.input`, `form.textarea`, `form.checkbox`, `form.switch`, `form.select`, `form.button-submit` | Form um ihre Felder (Einstellung `method`: `post` oder `get`) und deren Felder; ein Feld ohne Beschriftung nimmt den Namen des Feldes an (`name`, `phone`, `email`, `message`) oder „Feld“ auf der Sprache des Dokuments | `<form>`, `<sf-input>`, `<sf-input-textarea>`, `<sf-checkbox>`, `<sf-switch>`, `<sf-dropdown>`, `<sf-button>` Absenden der Formular |
+
+Im Katalog des Editors haben zwei Blöcke nie denselben Namen, und die Suche nach dem Namen fügt genau diesen Block ein: `layout.grid` – „Blockgitter“, `form.select` – „Auswahlliste“, `form.textarea` – „Mehrzeiliges Feld“.
 
 Variante `accent` der Section (`layout.section`) definiert den Hintergrund `accent` — `bg-primary color-on-primary`, und der Text innerhalb dieses Blocks übernimmt die Rolle `on-primary`.
 

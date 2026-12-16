@@ -5,7 +5,7 @@ description: "パネルの端にマウスホイール：幅はドラッグまた
 
 # 幅の調整
 
-:badge[sf-resizer]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-resizer]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 幅の変更 — パネルの端にあるハンドル：マウス、ペン、またはタッチでドラッグして幅を調整し、キーボードの矢印キーで変更、またはダブルクリックで元のサイズに戻します。メニューのカラム、サイドパネル、および詳細に隣接するリスト領域に適用します。
 
@@ -214,13 +214,13 @@ SF.Resizer.attach(table, {
 
 | | |
 |:---|:---|
-| タグ | `<sf-resizer>`、契約 `smart.resizer`、バージョン `1.5.2` |
-| 提供バージョン | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-resizer>`、契約 `smart.resizer`、バージョン `1.5.3` |
+| 提供バージョン | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。今後のリリースで仕様が変わる場合があります。Studio で動作確認済みです。製品への組み込みは未検証です。 |
 | コードの読み込み前 | 読み込み前のプレースホルダーはありません。詳しくは[読み込み前の領域の確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 読み方として区切り；署名の付記を推奨しますまたは `aria-label`；キーボードから： `←`, `→`, `Home`, `End`, `PageUp`, `PageDown`, `Enter`. |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
-| クラスの定義 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/resizer` |
+| クラスの定義 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-resizer` |
 
 ## 関連項目
 

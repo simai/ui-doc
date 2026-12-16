@@ -5,7 +5,7 @@ description: "Wählt eine Framework-Palettenfarbe, eine Produktfarbe oder eine e
 
 # Farbe
 
-:badge[sf-input-color]{variant=outline scheme=on-surface size=1/2} :badge[1.20.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-color]{value=1.20.5 variant=outline scheme=on-surface size=1/2}
 
 Das Farbfeld zeigt die gewählte Farbe als Muster und Code. Ein Klick öffnet den Framework-Farbdialog mit benannten Palettenfarben, vorhandenen Produktfarben, zuletzt verwendeten eigenen Farben und der Option „Eigene Farbe“. Nutzen Sie das Feld etwa für Markierungen, Diagrammreihen und die Gestaltung einer Website. Im Seitenkopf und auf der Seite „Darstellung“ kann dieselbe Auswahl die Markenfarbe für das Website-Theme festlegen.
 
@@ -259,13 +259,13 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 
 | | |
 |:---|:---|
-| Tag | `<sf-input-color>`, Vertrag `smart.input-color` Version `1.20.4` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-input-color>`, Vertrag `smart.input-color` Version `1.20.5` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Als Gruppe erkennbar. Geben Sie möglichst eine Beschriftung oder `aria-label` an. Tastatur: `Tab`, `Enter`, `Leerzeichen`, `Esc`. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-color` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-color` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-color` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-color` |
 
 ## Siehe auch
 

@@ -20,7 +20,7 @@ El componente posee el valor, un objeto JSON simple. Lee solo los campos que rec
 
 ## Campos del valor
 
-Estos campos provienen de `persistence.view_preference` en los manifiestos para la versión `ui-22467e65a6a9` y sus paquetes. Esta referencia se actualiza con los manifiestos.
+Estos campos provienen de `persistence.view_preference` en los manifiestos para la versión `ui-87018fb0417e` y sus paquetes. Esta referencia se actualiza con los manifiestos.
 
 ### `<sf-resizer>`
 

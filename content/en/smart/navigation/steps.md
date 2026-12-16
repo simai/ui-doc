@@ -5,7 +5,7 @@ description: "Show completed, current, and failed stages of a sequential process
 
 # Steps
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.5.1 variant=outline scheme=on-surface size=1/2}
 
 Use steps for a process people complete in order, such as checkout, domain setup, or a setup wizard. Completed steps show a check mark, the current step is highlighted, and upcoming steps follow. For work performed by a server, use [Progress run](/en/smart/feedback/progress-run/). For tasks that can be completed in any order, use a list.
 
@@ -174,12 +174,12 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-steps>`, contract `smart.steps` version `1.5.1` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a block skeleton (`data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Exposed as a list. Supply a label or `aria-label`. Supports `Tab`, `Enter`, and `Space`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/steps` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-steps` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/steps` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-steps` |
 
 ## See also
 

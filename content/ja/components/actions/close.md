@@ -6,7 +6,7 @@ profile: reference
 
 # 閉じるボタン
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 閉じるボタンは、ウィンドウ、パネル、通知、またはタグを削除します。ここではそのためのクラス名です。通常は[スマートコンポーネント「閉じるボタン」](/ja/smart/actions/close/)を使用し、その内部で同じ構成を自動で扱い、「閉じる」と表示します。
 

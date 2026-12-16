@@ -6,7 +6,7 @@ profile: reference
 
 # Inhaltsslider
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[2.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=2.2.0 variant=outline scheme=on-surface size=1/2}
 
 Der Inhalts-Slider zeigt Bilder, Karten oder andere gleichrangige Folien einzeln. Pfeile und Navigationspunkte wechseln die Folie. Verwenden Sie ihn, wenn nicht alle Inhalte gleichzeitig sichtbar sein müssen. Für Inhalte, die man gemeinsam überblicken soll, eignen sich Listen und Raster.
 

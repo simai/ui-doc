@@ -6,7 +6,7 @@ profile: reference
 
 # Optionsfelder
 
-:badge[sf-radio-button]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio-button]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 Optionsfelder erlauben genau eine Auswahl aus einer Gruppe, deren Einträge gleichzeitig sichtbar sind. Verwenden Sie für unabhängige Optionen [Kontrollkästchen](/de/components/forms/checkbox/) und für lange Listen eine Auswahlliste.
 

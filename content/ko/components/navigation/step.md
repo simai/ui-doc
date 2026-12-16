@@ -6,7 +6,7 @@ profile: reference
 
 # 단계 표시기
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 주문, 게시, 설정처럼 사용자가 직접 진행하는 작업에서 완료한 단계와 현재 단계, 앞으로 진행할 단계를 표시합니다. 순서가 고정된 세 단계 이상의 과정에 사용하세요. 순서가 없는 섹션에는 [탭](/ko/components/navigation/tabs/)을 사용합니다. ‘1. 설정을 엽니다. 2. 버튼을 누릅니다’처럼 본문에서 절차를 설명할 때는 [절차 안내](/ko/components/content/procedure/)를 사용하세요. 번호는 단계 표시와 비슷하지만 `sf-steps`를 조립할 필요가 없습니다.
 

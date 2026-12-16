@@ -72,6 +72,7 @@ La caisse de magasin utilise une densité standard. Utilisez une densité compac
 | Montrer les progrès et revoir les étapes achevées | [Étapes](/fr/smart/navigation/steps/) | `navigation="visited"` et `current`. Sur téléphone, utilisez `layout="count"`. |
 | Options de livraison et de paiement en un seul cadre, avec prix et heure à la fin de chaque ligne | [Sélection par cartes](/fr/smart/forms/input-choice/) | `layout="list"`, `items[].price`, `term`, `caption`, `badge` |
 | Choisir seulement une date disponible | [Sélecteur de date](/fr/smart/forms/datepicker/) | `min-date`, `max-date` |
+| Jour férié ou jour de fermeture de l’entrepôt dans le calendrier | [Date](/fr/smart/forms/datepicker/) | `holidays` : `{date, kind, name?}` ; le jour est marqué d’un point, et son nom figure sur une ligne sous la grille |
 | Champ téléphonique avec drapeau du pays et code d’appel | [Téléphone](/fr/smart/forms/country-code/) | `iso2="fr"`, `preferred` |
 | Champs à colonne unique | Grille de pages | `max-w-g8` |
 | Retour au début, Suivant à la fin | [Bouton](/fr/smart/actions/buttons/) | Retour utilise `appearance="ghost"` et `scheme="on-surface"`. Suivant est primaire. |

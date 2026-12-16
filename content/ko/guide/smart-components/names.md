@@ -233,7 +233,7 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 ### 컴포넌트별 이전 이름
 
-이 섹션은 `ui-22467e65a6a9` 릴리스 및 패키지 매니페스트에서 생성하며 매니페스트와 함께 갱신합니다. 이전 이름은 마지막 열의 날짜까지 작동하며 `SF.deprecations`에 기록됩니다. 새 마크업에서는 첫 번째 열의 이름을 사용하세요.
+이 섹션은 `ui-87018fb0417e` 릴리스 및 패키지 매니페스트에서 생성하며 매니페스트와 함께 갱신합니다. 이전 이름은 마지막 열의 날짜까지 작동하며 `SF.deprecations`에 기록됩니다. 새 마크업에서는 첫 번째 열의 이름을 사용하세요.
 
 #### `<sf-accordion>`
 
@@ -251,13 +251,13 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `appearance` | `variant` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="neutral"` | `status="clear"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-alert--error` | `sf-alert--danger` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-alert--neutral` | `sf-alert--clear` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `appearance` | `variant` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="neutral"` | `status="clear"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `sf-alert--error` | `sf-alert--danger` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `sf-alert--neutral` | `sf-alert--clear` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `heading` | `title` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 메서드 `dismiss()` | `close()` | 별칭으로 동작 | — |
 
@@ -273,8 +273,8 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `hue` | `tone` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `tone="pink"` | `tone="rose"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `hue="pink"` | `hue="rose"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
@@ -296,13 +296,13 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status` | `scheme` — `info`, `success`, `warning`, `error` 값만 허용 | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `icon-start` | `icon-left` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `icon-end` | `icon-right` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-badge--error` | `sf-badge--danger` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status` | `scheme` — `info`, `success`, `warning`, `error` 값만 허용 | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `icon-start` | `icon-left` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `icon-end` | `icon-right` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `sf-badge--error` | `sf-badge--danger` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `icon-only` | `compact` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `sf-badge--icon-only` | `sf-badge--compact` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `appearance="tonal" (or no appearance: tonal is the default)` | `appearance="main" (with a colour other than error)` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
@@ -317,17 +317,15 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `icon-start` | `icon-left` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `icon-end` | `icon-right` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `spacing` | `tightness` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-button--link` | `sf-button--ghost` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `appearance="link"` | `appearance="ghost"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `icon-start` | `icon-left` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `icon-end` | `icon-right` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `spacing` | `tightness` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `status="danger"` | `status="error"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `status="danger"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
@@ -356,14 +354,14 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `kind` | `variant` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `spacing` | `tightness` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `kind` | `variant` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `spacing` | `tightness` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `status="danger"` | `status="error"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
@@ -397,8 +395,8 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | 이벤트 `sf-chat-threads-open` | `sf-thread-list-select` | 별칭으로 동작 | — |
 | 이벤트 `sf-chat-threads-restore` | `sf-thread-list-unarchive` | 별칭으로 동작 | — |
 | 이벤트 `sf-chat-threads-apply` | `sf-thread-list-action` | 별칭으로 동작 | — |
@@ -451,8 +449,8 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `status` | `destructive` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `state="waiting"` 및 `waiting-text` 속성 추가 | 기존 상태: `open`, `pending`, `accepted`, `declined`, `expired` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 
@@ -460,8 +458,8 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `state="waiting"` 및 `waiting-text` 속성 추가 | 기존 상태: `open`, `pending`, `accepted`, `declined`, `expired` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | 이벤트 `sf-confirm-change-answer` | `sf-change-confirm-accept` | 별칭으로 동작 | — |
 | 이벤트 `sf-confirm-change-answer` | `sf-change-confirm-decline` | 별칭으로 동작 | — |
@@ -479,11 +477,11 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="small"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `size="1"` | `size="medium"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `size="2"` | `size="large"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `placement="inline-start"` | `placement="left"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `placement="inline-end"` | `placement="right"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `size="1/2"` | `size="small"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `size="1"` | `size="medium"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `size="2"` | `size="large"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `placement="inline-start"` | `placement="left"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `placement="inline-end"` | `placement="right"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | 이벤트 `sf-drawer-open` | `drawer:before-open` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 이벤트 `sf-drawer-opened` | `drawer:after-open` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 이벤트 `sf-drawer-close` | `drawer:before-close` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
@@ -495,9 +493,9 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `size="2"` | `size="3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `size="2"` | `size="3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `appearance="bordered"` | `appearance="outlined"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `appearance=band fill="--sf-surface-container-low (8)"` | `appearance=band fill="--sf-surface-container (12)"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | 이벤트 `change` | `sf-dropdown:change` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
@@ -549,9 +547,9 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `kind` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `file-size` | `size` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `kind="auto"` | `kind="default"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `kind` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `file-size` | `size` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `kind="auto"` | `kind="default"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `target=""" (default, same tab)"` | `target="_blank (default)"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | 이벤트 `sf-file-preview-download` | `sf-file-preview:download` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 이벤트 `sf-file-preview-detach` | `sf-file-preview:remove` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
@@ -561,8 +559,8 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="1/3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `size="2"` | `size="3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `size="1/2"` | `size="1/3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `size="2"` | `size="3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | 이벤트 `sf-file-upload-finished` | `sf-file-upload:complete` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 이벤트 `sf-file-upload-attached` | `sf-file-upload:file-add` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 이벤트 `sf-file-upload-completed` | `sf-file-upload:file-complete` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
@@ -584,7 +582,7 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `lightbox-class` | `root-class` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `lightbox-class` | `root-class` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `dots-type="primary-container"` | `dots-type="primary-dark"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `dots-type="primary"` | `dots-type="primary-light"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `dots-type="surface-container"` | `dots-type="light"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
@@ -677,9 +675,9 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `size="2"` | `size="3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `size="2"` | `size="3"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | 이벤트 `sf-field-reset` | `sf-field:reset` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | `invalid` | `error` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | `icon-start` | `left-icon` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
@@ -788,7 +786,7 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `kind` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `kind` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | 이벤트 `sf-list-item-open` | `sf-list-item-activate` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 
 #### `<sf-list-timeline>`
@@ -836,13 +834,6 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `sf-modal--position-center` | `sf-modal--positon-center` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-modal--position-left` | `sf-modal--positon-left` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-modal--position-right` | `sf-modal--positon-right` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-modal--position-top` | `sf-modal--positon-top` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 이벤트 `sf-modal-closed` | `modal:after-close` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 이벤트 `sf-modal-minimized` | `modal:after-hide` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 이벤트 `sf-modal-opened` | `modal:after-open` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
@@ -908,7 +899,7 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `surface-role` | `role` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `surface-role` | `role` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 
 #### `<sf-profile-picker>`
 
@@ -924,10 +915,10 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `status` | `tone` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `status` | `tone` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `text-position="top"` | `text-position="bottom"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `text-position="inline-end"` | `text-position="right"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 
@@ -935,8 +926,8 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `status="(no status)"` | `status="primary"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 
 #### `<sf-progress-run>`
@@ -949,10 +940,10 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `status` | `tone` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `status` | `tone` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 
 #### `<sf-radio>`
 
@@ -986,7 +977,7 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `kind` | `variant` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `kind` | `variant` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 
 #### `<sf-slider>`
 
@@ -1020,11 +1011,11 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `kind` | `variant` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `size` | `width` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `size` | `height` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `size` | `stroke-width` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `size` | `dot-radius` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `kind` | `variant` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `size` | `width` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `size` | `height` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `size` | `stroke-width` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `size` | `dot-radius` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `kind="arc"` | `kind="breathing"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `kind="arc"` | `kind="comet"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `kind="arc"` | `kind="dots"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
@@ -1060,11 +1051,11 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `kind` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `kind="default"` | `kind="quantity"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `kind` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `kind="default"` | `kind="quantity"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `height` | `spacing` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
 | `sf-tag--appearance-outline` | `sf-tag--appearance-surface` | 동작하며 `SF.deprecations`에 기록 | 2027-01-01 |
@@ -1075,34 +1066,34 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 
 #### `<sf-toast>`
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `status` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="neutral"` | `status="default"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `status="info"` | `status="primary"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-toast--neutral` | `sf-toast--default` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `sf-toast--info` | `sf-toast--primary` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `status` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="danger"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="error"` | `status="critical"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="neutral"` | `status="default"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `status="info"` | `status="primary"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `sf-toast--neutral` | `sf-toast--default` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `sf-toast--info` | `sf-toast--primary` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | `heading` | `title` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 
 #### `<sf-tooltip>`
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `appearance` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 
 #### `<sf-tree>`
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `selection="one"` | `selection="single"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
-| `selection="many"` | `selection="multiple"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `selection="one"` | `selection="single"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
+| `selection="many"` | `selection="multiple"` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | 이벤트 `sf-tree-select` | `sf-tree-selection-change` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 이벤트 `sf-tree-move` | `sf-tree-records-drop` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | 이벤트 `sf-tree-attach` | `sf-tree-files-drop` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
@@ -1113,7 +1104,7 @@ AI 답변, 파일 업로드 및 장기 실행 작업은 `begun`(시작됨), `chu
 
 | 이름 | 이전 이름 | 상태 | 제거 기준일 |
 |:---|:---|:---|:---|
-| `kind` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
+| `kind` | `type` | 동작하며 `SF.deprecations`에 기록 | 2026-12-31 |
 | 이벤트 `sf-tree-item-open` | `sf-tree-item-click` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 | `label` | `text` | 동작하며 `SF.deprecations`에 기록 | 2026-12-01 |
 

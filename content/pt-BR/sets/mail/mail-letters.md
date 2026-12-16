@@ -5,7 +5,7 @@ description: "Busque mensagens pelo título, altere a ordem e abra, duplique, re
 
 # Lista de mensagens
 
-:badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-letters]{value=1.1.3 variant=outline scheme=on-surface size=1/2}
 
 A lista exibe os e-mails do usuário no editor. É possível buscar por nome, alterar a ordenação e abrir um e-mail pela linha correspondente. O menu ⋯ oferece as opções de copiar, renomear e excluir. A lista informa a escolha. O aplicativo fornece, armazena e atualiza os e-mails. Use a lista na primeira página do editor.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # 步骤
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 步骤组件显示用户在结账、发布或配置等流程中所处的位置，并标明已完成、当前和待执行的阶段。适合包含至少三个阶段且顺序固定的流程。若各部分没有先后顺序，请使用[选项卡](/zh-hans/components/navigation/tabs/)。若要编写“1. 打开设置，2. 点击……”这样的说明，请使用[操作步骤](/zh-hans/components/content/procedure/)。它的编号与流程步骤标记外观相近，无需用 `sf-steps` 拼装。
 

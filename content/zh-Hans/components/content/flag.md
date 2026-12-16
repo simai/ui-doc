@@ -6,7 +6,7 @@ profile: reference
 
 # 旗帜
 
-:badge[sf-flag]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-flag]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 旗帜以图片形式显示国家：在电话字段、国家列表、价格或地址旁边。请使用图片代替 emoji 旗帜：emoji 会使用系统字体，不同系统中旗帜外观可能不同，而在某些系统（如 Windows）中则会显示两个字母。图片集在各处的显示效果完全一致。
 

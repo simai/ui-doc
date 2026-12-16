@@ -5,7 +5,7 @@ description: "Selezionare opzioni indipendenti e inviare i valori controllati co
 
 # Casella di controllo
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Ogni casella può essere selezionata o deselezionata indipendentemente dalle altre. Per scegliere un solo valore tra più alternative usa i [pulsanti di opzione](/it/smart/forms/radio/). Per applicare immediatamente un’impostazione usa un [interruttore](/it/smart/forms/switch/).
 
@@ -99,7 +99,14 @@ Usa `indeterminate` su una casella senza `controls` per mostrare lo stato misto.
 
 ### Gruppo di opzioni
 
-Raggruppa le caselle correlate in un `<fieldset>`. Scrivi la domanda comune in `<legend>` e assegna un nome distinto a ogni opzione. Usa lo stesso `name` per tutte le caselle (`notifications[]` nell’esempio) per raccogliere in un unico elenco i valori selezionati all’invio del modulo.
+Raggruppa le caselle collegate in un `<fieldset>`: la domanda comune va in
+`<legend>` e ogni casella mantiene la propria etichetta. Lo stesso `name` per
+le caselle del gruppo (`notifications[]` nell’esempio) riunisce i valori
+selezionati in un unico elenco all’invio del modulo. Seleziona alcune opzioni
+e fai clic su «Salva»: il registro mostrerà l’elenco inviato con il modulo.
+
+:::example {id="smart-components/checkbox/group" label="Gruppo in un modulo" preview=sandbox log_console=true log_open=false}
+:::
 
 ### Valore modulo
 
@@ -194,12 +201,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-checkbox>`, contratto `smart.checkbox` versione `1.6.2` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Annunciata come casella di controllo. Richiede un’etichetta o `aria-label`. Da tastiera usa `Tab` e `Spazio`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/checkbox` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-checkbox` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/checkbox` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-checkbox` |
 
 ## Vedi anche
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Bandiera
 
-:badge[sf-flag]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-flag]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 La bandiera identifica un paese con un’immagine in un campo telefonico, in un elenco di paesi o accanto a un prezzo o a un indirizzo. Le immagini del set hanno lo stesso aspetto su tutte le piattaforme. Le bandiere emoji dipendono dal font di sistema e su Windows possono apparire come due lettere.
 

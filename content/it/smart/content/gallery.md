@@ -5,7 +5,7 @@ description: "Presenta immagini in una griglia o con miniature e apre un visuali
 
 # Galleria
 
-:badge[sf-gallery]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-gallery]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Una galleria raccoglie immagini, schede o tavole in ordine. Sulla pagina puoi mostrarle in una griglia, disporle su colonne ad altezza variabile o presentare un’immagine principale con miniature. Se apri un elemento a schermo intero, il visualizzatore e la pagina condividono la posizione corrente. Per una sequenza scorrevole usa il [carosello](/it/smart/content/slider/). Per un dialogo con contenuti arbitrari vedi [Finestra modale](/it/smart/overlays/modal/).
 
@@ -41,6 +41,16 @@ Con `lightbox="false"` le immagini restano nella pagina senza aprirsi a schermo 
 :::
 
 ## Comportamento
+
+### Dati da una sorgente
+
+`data-sf-source` • `data-sf-fields`
+
+Con l’attributo `data-sf-source` la galleria legge da sola le foto da una sorgente sul server: l’immagine è il campo con il ruolo `image` (senza ruoli, il primo campo di tipo `file`). Mentre il primo blocco è in arrivo, si vede una riga con spinner «Caricamento foto». Se la lettura non riesce: «Impossibile caricare le foto» con «Riprova», «Accesso negato» oppure la frase del server. Con `inline="false"` la galleria non disegna nulla nella pagina, quindi non si vedono né il caricamento né l’errore. Senza sorgente lo stesso si attiva con l’impostazione `loading` e il metodo `loadFailed()`. Per i dettagli vedi [Dati di pagina](/it/guide/smart-components/data/#dati-di-pagina-data-sf-source).
+
+```html
+<sf-gallery data-sf-source="product-photos" data-sf-endpoint="/data"></sf-gallery>
+```
 
 ### Galleria da un gruppo di link
 
@@ -102,6 +112,7 @@ Nell’esempio ogni link apre il visualizzatore sul file corrispondente. Alla ch
 | Attributo | Tipo | Predefinito | Valori | Funzione |
 |:---|:---|:---|:---|:---|
 | `layout` | stringa | `grid` | `grid`, `thumbnails`, `masonry` | `grid` dispone le immagini in una griglia. `thumbnails` mostra l’immagine principale per intero con una striscia di miniature. `masonry` dispone le immagini senza ritagliarle in almeno due colonne. Ignora `ratio` e assegna ogni elemento alla colonna più corta rispettando l’ordine di lettura. Usa `display: grid-lanes` nei browser compatibili e calcola la posizione negli altri. Indica larghezza e altezza delle immagini per evitare il segnaposto quadrato durante il caricamento. Per una fila scorrevole usa sf-slider (C150 (1), (11); C143). |
+| `loading` | sì/no | no | — | Prima lettura in corso: al posto della galleria vuota, sf-empty-state processing inline, uno spinner e «Caricamento foto» (`loading-text`), con `aria-busy`. Termina con le immagini nello slot `slide` e con `load-failed`; la sorgente sf.data (`data-sf-source`) lo imposta da sola. Con `inline false` la galleria non disegna nulla nella pagina, quindi non si vedono né il caricamento né l’errore. |
 | `tile-size` | stringa | `m` | `s`, `m`, `l` | Larghezza minima di un riquadro: s 6rem (96 px), m 10rem (160 px), l 15rem (240 px). Il numero di colonne dipende dallo spazio, con un minimo di tre per s, due per m e una per l (due con masonry). La distanza segue `--sf-space-1/3`: 8 px o 4 px a densità compatta (C150 (2), (3)). |
 | `ratio` | stringa | `1/1` | `1/1`, `4/3`, `16/9`, `auto` | Rapporto comune ai riquadri: 1/1, 4/3 o 16/9. L’immagine riempie il riquadro intorno al punto focale dato da `object-position` (C94 (3)). `auto` conserva le proporzioni senza ritagliare. Nel layout thumbnails il rapporto si applica alla cornice principale (4/3 se non specificato); l’immagine vi entra per intero (C150 (4)). |
 | `caption` | stringa | `viewer` | `viewer`, `under` | Con viewer la didascalia compare solo nel visualizzatore, sotto l’immagine. Con under compare anche sotto ogni riquadro, in testo piccolo e secondario su righe intere. Fornisci un figcaption, data-caption o title (C150 (5)). |
@@ -134,6 +145,7 @@ A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per es
 | `next()` | oggetto | Equivale a goTo(current + 1); senza loop si ferma all’ultima immagine. Restituisce l’esito. |
 | `prev()` | oggetto | Equivale a goTo(current - 1); senza loop si ferma alla prima immagine. Restituisce l’esito. |
 | `clearSelection()` | oggetto | Cancella la selezione multipla ed emette sf-gallery-select se la selezione cambia. Restituisce l’esito. |
+| `loadFailed(args: object)` | oggetto | La prima lettura non è riuscita e non c’è nulla da mostrare: al posto della galleria vuota compare un errore, come in sf-list (sf-empty-state). `error`: sorgente non disponibile, «Impossibile caricare le foto» e «Riprova», che invia `retry`; `no-access`: accesso negato; `refused`: frase dell’host (`text`), nulla da premere. Le immagini nello slot `slide` lo rimuovono. La sorgente sf.data (`data-sf-source`) lo chiama da sola. |
 
 ### Eventi
 
@@ -145,18 +157,19 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | `sf-gallery-opened` | `{ current: number, total: number }` | All’apertura del visualizzatore. |
 | `sf-gallery-closed` | `{ current: number, total: number }` | Alla chiusura del visualizzatore. |
 | `sf-gallery-select` | `{ selected: array, count: number, total: number }` | Al cambio della selezione. |
+| `sf-gallery-retry` | oggetto vuoto | «Riprova» nell’errore (`load-failed error`; vocabolario §5, `retry`): il componente mostra l’indicatore di caricamento e l’host ripete la stessa richiesta (la sorgente sf.data lo fa da sola). Annullare l’evento lascia l’errore. |
 
 ### Informazioni sul componente
 
 | | |
 |:---|:---|
-| Tag | `<sf-gallery>`, contratto `smart.gallery`, versione `1.5.6` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-gallery>`, contratto `smart.gallery`, versione `1.6.0` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva un blocco con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | La raccolta è un elenco. Assegna un’etichetta o `aria-label`. Si usa da tastiera con Tab, Invio, barra spaziatrice, frecce, Home, Fine ed Escape. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/gallery` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-gallery` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/gallery` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-gallery` |
 
 ## Vedi anche
 

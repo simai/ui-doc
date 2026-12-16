@@ -6,7 +6,7 @@ profile: reference
 
 # 페이지 매김
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 페이지 탐색은 긴 결과 목록을 나누고 현재 페이지와 이동할 수 있는 페이지를 표시합니다. 대상 목록 바로 뒤에 배치하세요.
 

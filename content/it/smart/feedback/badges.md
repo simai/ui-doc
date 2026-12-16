@@ -5,7 +5,7 @@ description: "Affianca a un oggetto una breve etichetta non interattiva per stat
 
 # Badge
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.9.1 variant=outline scheme=on-surface size=1/2}
 
 Un badge mostra lo stato di un record, una categoria, una versione o il numero di nuovi eventi. Per un’etichetta selezionabile o rimovibile usa i [tag](/it/smart/content/tags/).
 
@@ -165,13 +165,13 @@ Il componente non emette eventi propri. Per gli eventi comuni vedi [Modello del 
 
 | | |
 |:---|:---|
-| Tag | `<sf-badge>`, contratto `smart.badge`, versione `1.9.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-badge>`, contratto `smart.badge`, versione `1.9.1` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Senza ruolo dedicato per i lettori di schermo. È consigliato un testo o un nome accessibile con `aria-label`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/badge` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-badge` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/badge` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-badge` |
 
 ## Vedi anche
 

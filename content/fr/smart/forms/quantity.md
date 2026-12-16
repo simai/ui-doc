@@ -5,7 +5,7 @@ description: "Permet de saisir un nombre ou de le modifier avec les boutons « 
 
 # Quantité
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{value=1.13.2 variant=outline scheme=on-surface size=1/2}
 
 Ce champ convient aux petites quantités à modifier par paliers : articles dans un panier, nombre de personnes ou résultats par page. Saisissez le nombre ou utilisez les boutons « − » et « + » pour le faire varier dans les limites prévues.
 
@@ -13,7 +13,7 @@ Ce champ convient aux petites quantités à modifier par paliers : articles dan
 
 ## Exemple
 
-Modifiez une quantité dans le panier : le montant de la ligne et le total sont recalculés. Pour le stylo, la limite supérieure correspond au stock restant. Le bouton « + » est désactivé à cette limite. Le journal sous l’exemple affiche les événements.
+Modifiez une quantité dans le panier : le montant de la ligne et le total sont recalculés. Pour le stylo, la limite supérieure correspond au stock restant. Le bouton « + » est désactivé à cette limite. À la limite inférieure, « − » devient une corbeille (`removable`) : cliquez dessus, la ligne quitte le panier et un message propose « Rétablir ». Le journal sous l’exemple affiche les événements.
 
 :::example {id="smart-components/quantity/overview" label="Panier" preview=sandbox log_console=true log_open=false}
 :::
@@ -235,13 +235,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-input-quantity>`, contrat `smart.input-quantity`, version `1.13.1` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-input-quantity>`, contrat `smart.input-quantity`, version `1.13.2` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant fonctionne dans Studio. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un champ numérique. Fournissez un libellé ou `aria-label`. Commandes clavier : `Tab`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, `End`, `Enter` et `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-quantity` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## Voir aussi
 

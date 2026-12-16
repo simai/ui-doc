@@ -5,7 +5,7 @@ description: "독립적인 항목을 하나 이상 선택하고 선택한 값을
 
 # 체크박스
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 체크박스는 다른 항목과 관계없이 각 항목을 선택하거나 해제할 수 있습니다. 여러 항목 중 하나만 선택할 때는 [라디오 버튼](/ko/smart/forms/radio/)를, 변경 즉시 반영되는 설정에는 [스위치](/ko/smart/forms/switch/)를 사용하세요.
 
@@ -99,7 +99,10 @@ description: "독립적인 항목을 하나 이상 선택하고 선택한 값을
 
 ### 선택지 그룹
 
-관련 체크박스를 `<fieldset>`로 묶으세요. 공통 질문은 `<legend>`에 적고 개별 체크박스는 각자 이름을 유지합니다. 그룹에 같은 `name`(예제에서는 `notifications[]`)을 지정하면 폼 제출 시 선택된 값을 한 목록으로 전달합니다.
+관련된 체크박스는 `<fieldset>`으로 묶으세요. 공통 질문은 `<legend>`에 쓰고 각 체크박스는 자신의 레이블을 유지합니다. 그룹의 체크박스에 같은 `name`(예제의 `notifications[]`)을 지정하면 폼을 제출할 때 선택한 값이 하나의 목록으로 모입니다. 항목을 선택하고 ‘저장’을 누르면 폼과 함께 전송될 목록이 로그에 표시됩니다.
+
+:::example {id="smart-components/checkbox/group" label="폼 안의 그룹" preview=sandbox log_console=true log_open=false}
+:::
 
 ### 폼에서 전달되는 값
 
@@ -194,12 +197,12 @@ terms.setChecked(false);
 | | |
 |:---|:---|
 | 태그 | `<sf-checkbox>`, 계약 `smart.checkbox` 버전 `1.6.2` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 체크박스로 읽습니다. 레이블 또는 `aria-label`가 필요하며 키보드 조작은 `Tab`, `스페이스`입니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/checkbox` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-checkbox` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/checkbox` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-checkbox` |
 
 ## 함께 보기
 

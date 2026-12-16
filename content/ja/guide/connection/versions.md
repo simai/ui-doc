@@ -5,14 +5,14 @@ description: "サイトで使う Framework リリースと製品パッケージ�
 
 # バージョン
 
-他の依存関係と一緒に、Framework のリリース ID、使用する各製品パッケージのビルド証明書、それぞれの読み込み先を記録します。例えば、プロジェクトリポジトリのルートに `simai-framework.lock.json` を置きます。形式はプロジェクトで選べます。このファイルを Framework が読み取ることはありません。ロックファイルがまだない場合は、ページが `distr/` を読み込むアドレスを調べます。CDN なら URL 内の npm バージョンからリリースを特定できます（パッケージの `simai` にリリースとコミットが記載されています。[npm パッケージ](/ja/guide/connection/delivery/#npm-パッケージ)を参照）。自前で配信する場合はコピー元の完全なコミット ID を使います。特定したリリースをロックファイルに記録してください。`VERSION` の番号だけではリリースを特定できません。次はリリース `ui-22467e65a6a9` と、それに対応する製品パッケージ `pro` を固定する最小例です。
+他の依存関係と一緒に、Framework のリリース ID、使用する各製品パッケージのビルド証明書、それぞれの読み込み先を記録します。例えば、プロジェクトリポジトリのルートに `simai-framework.lock.json` を置きます。形式はプロジェクトで選べます。このファイルを Framework が読み取ることはありません。ロックファイルがまだない場合は、ページが `distr/` を読み込むアドレスを調べます。CDN なら URL 内の npm バージョンからリリースを特定できます（パッケージの `simai` にリリースとコミットが記載されています。[npm パッケージ](/ja/guide/connection/delivery/#npm-パッケージ)を参照）。自前で配信する場合はコピー元の完全なコミット ID を使います。特定したリリースをロックファイルに記録してください。`VERSION` の番号だけではリリースを特定できません。次はリリース `ui-87018fb0417e` と、それに対応する製品パッケージ `pro` を固定する最小例です。
 
 ```json
 {
   "framework": {
-    "release": "ui-22467e65a6a9",
-    "commit": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
-    "npm": "@simai-studio/ui@5.20261203.445",
+    "release": "ui-87018fb0417e",
+    "commit": "87018fb0417e44798c45131c1a679827e6b441eb",
+    "npm": "@simai-studio/ui@5.20261213.2224",
     "distr_archive_sha256": "<runtime_sources.core.archive_sha256 リリース記録から転記>",
     "distr_tree": "<runtime_sources.core.runtime_tree リリース記録から転記>"
   },
@@ -20,7 +20,7 @@ description: "サイトで使う Framework リリースと製品パッケージ�
     "pro": {
       "receipt": "<パッケージのビルド証明書のパス>",
       "source_revision": "cfaab360bb397013e3eadec139b60b9d9b9f14e4",
-      "framework": "ui-22467e65a6a9",
+      "framework": "ui-87018fb0417e",
       "manifest_sha256": "<output.manifest_sha256 ビルド証明書から転記>"
     }
   }

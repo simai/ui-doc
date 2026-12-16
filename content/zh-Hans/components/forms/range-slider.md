@@ -6,7 +6,7 @@ profile: reference
 
 # 范围滑块
 
-:badge[sf-range-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-range-slider]{value=1.10.0 variant=outline scheme=on-surface size=1/2}
 
 范围滑块通过拖动滑块在刻度上选择一个值或两个边界。适用于在已知上下限的情况下对价格、音量或距离进行大致设置；当需要精确数值时，可添加一个[数量字段](/zh-hans/components/forms/quantity/)或[文本字段](/zh-hans/components/forms/inputs/)。
 

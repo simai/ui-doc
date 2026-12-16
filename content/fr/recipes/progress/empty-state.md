@@ -53,7 +53,7 @@ Utiliser la densité compacte pour les états vides d’administration. Le param
 
 | Élément | Composante | Réglages |
 |:---|:---|:---|
-| Titre de section | [En-tête de page](/fr/smart/composite/page-header/) | Omit `count` et le bouton `actions` alors qu’il n’y a pas d’enregistrements. Mettez la seule action dans l’état vide. |
+| Titre de section | [En-tête de page](/fr/smart/composite/page-header/) | Omettez `count` et le bouton `actions` tant qu’il n’y a pas d’enregistrements. Mettez la seule action dans l’état vide. |
 | État vide | [État vide](/fr/smart/feedback/empty-state/) | `kind="no-data"`, `size="2"`, `heading-level="2"`, et la coutume `heading` et `text` |
 | Première action | [Bouton](/fr/smart/actions/buttons/) | Placez dans la fente `actions` en utilisant le style par défaut. |
 | Position | Frontière | `radius-surface border border-outline-variant` autour de l’espace réservé à la liste |

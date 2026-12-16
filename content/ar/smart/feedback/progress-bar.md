@@ -5,7 +5,7 @@ description: "اعرض نسبة إنجاز معلومة من صفر إلى مئ�
 
 # شريط التقدّم
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.8 variant=outline scheme=on-surface size=1/2}
 
 استخدم شريط تقدم لعملية ذات جزء معروف مكتمل، مثل تحميل ملف أو استيراد بيانات أو تشغيل تحقق. استخدم [الدوارة](/ar/smart/feedback/spinner/) عندما يكون الكسر غير معروف أو [مقياس التقدم](/ar/smart/feedback/progress-scale/) عندما تكون الزيادات الأكبر أسهل في القراءة.
 
@@ -162,12 +162,12 @@ upload.addEventListener('load', () => {
 | | |
 |:---|:---|
 | الوسم | `<sf-progress-bar>`، عقد `smart.progress-bar` الإصدار `1.5.8` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | تم الإعلان عنه كمؤشر للتقدم. قم بتزويد علامة أو `aria-label`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-bar` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-bar` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-bar` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-bar` |
 
 ## انظر أيضًا
 

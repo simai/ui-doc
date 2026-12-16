@@ -5,7 +5,7 @@ description: "Accetta un codice monouso ricevuto tramite messaggio, app o e-mail
 
 # Codice di verifica
 
-:badge[sf-input-code]{variant=outline scheme=on-surface size=1/2} :badge[1.9.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-code]{value=1.9.5 variant=outline scheme=on-surface size=1/2}
 
 Usa questo campo per un codice monouso ricevuto tramite SMS, app di autenticazione o e-mail. Ogni carattere appare in una casella, mentre il modulo invia un solo valore. Per un PIN o una password scelti dall’utente usa un [campo di testo](/it/smart/forms/inputs/) con `input-type="password"`.
 
@@ -206,12 +206,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-input-code>`, contratto `smart.input-code` versione `1.9.5` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle versioni successive. Funziona in Studio e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento compare un segnaposto a blocco. Il server imposta `data-sf-skeleton="block"`. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Annunciato come gruppo. Richiede un’etichetta o `aria-label`. Da tastiera usa `Tab`, `Backspace`, `Delete`, `←`, `→`, `Home` e `End`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-code` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-code` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-code` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-code` |
 
 ## Vedi anche
 

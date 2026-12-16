@@ -6,7 +6,7 @@ profile: reference
 
 # شريط التقدّم
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 يظهر شريط التقدم مقدار اكتمال العملية على مقياس من 0 إلى 100 في المائة. استخدم [الدوارة](/ar/components/feedback/spinner/) لعملية بدون نسبة مئوية معروفة أو [مقياس التقدم](/ar/components/feedback/progress-scale/) لتقسيم التقدم إلى مراحل.
 

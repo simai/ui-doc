@@ -5,7 +5,7 @@ description: "호스트 포트에 연결하는 채팅 창 전체입니다. 대�
 
 # 채팅 창
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{value=1.15.0 variant=outline scheme=on-surface size=1/2}
 
 채팅 창에는 대화 목록, 현재 열린 대화, 입력란, 대화 상대 선택기, ‘내 파일’이 포함되어 있습니다. 로더가 [대화 목록](/ko/sets/chat/chat-threads/), [메시지 피드](/ko/smart/content/list-feed/), [채팅 입력란](/ko/sets/chat/chat-composer/), [대화 상대 선택기](/ko/sets/chat/chat-interlocutor/), [채팅 메시지](/ko/sets/chat/chat-message/)를 자동으로 불러옵니다. 완성된 채팅 인터페이스가 필요할 때 사용하세요.
 
@@ -128,7 +128,7 @@ C `x-members-manage` 그룹을 관리하는 모습. 머리에 - " 추가" (대�
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-87018fb0417e`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

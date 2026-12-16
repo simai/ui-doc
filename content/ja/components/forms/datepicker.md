@@ -6,7 +6,7 @@ profile: reference
 
 # 日付ピッカー
 
-:badge[sf-datepicker]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-datepicker]{value=1.12.1 variant=outline scheme=on-surface size=1/2}
 
 カレンダーは月の日を表示し、選択された日付または期間を示します。クラスには動作はありません：ページを切り替えたり、日付を選択したり、キーボード操作を実行しても、[スマートコンポーネント カレンダー](/ja/smart/forms/datepicker/)がその表面を描画します。クラスは、自らのコードまたはサーバーで集めたカレンダーを表示するために使用されます。
 

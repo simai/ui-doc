@@ -6,7 +6,7 @@ profile: reference
 
 # Lista desplegable
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.18.5 variant=outline scheme=on-surface size=1/2}
 
 Una lista desplegable permite elegir uno o varios valores sin mostrar todas las opciones de forma permanente. Cada opción tiene una etiqueta visible y un valor para la aplicación. Si hay pocas opciones y caben en la pantalla, usa [botones de opción](/es/components/forms/radio/) para selección única o [casillas de verificación](/es/components/forms/checkbox/) para selección múltiple.
 

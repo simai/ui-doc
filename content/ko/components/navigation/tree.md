@@ -6,7 +6,7 @@ profile: reference
 
 # 트리
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 트리는 폴더, 섹션, 범주의 계층을 표시하며 분기를 접고 펼칠 수 있습니다. 사이트 페이지를 하위 메뉴로 탐색할 때는 [메뉴](/ko/components/navigation/menu/)를 사용하고 두 단계 구조라면 대개 [목록](/ko/smart/content/list-item/)으로 충분합니다.
 

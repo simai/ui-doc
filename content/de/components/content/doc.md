@@ -6,7 +6,7 @@ profile: reference
 
 # Dokumentationsansicht
 
-:badge[sf-doc]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-doc]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 Die Komponente gestaltet die Arbeitsflächen technischer Dokumentation: den Beispielbereich, den Quelltext darunter, den einleitenden Absatz und Hintergründe zur Darstellung von Transparenz. Sie eignet sich für Dokumentationen und Komponentenkataloge. Für Dokumentkarten in Anwendungen verwenden Sie normale Inhaltsflächen und Aktionskomponenten.
 

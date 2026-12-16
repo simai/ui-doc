@@ -5,7 +5,7 @@ description: "Le bouton affiche le nom de l’interlocuteur. Sélectionner un au
 
 # Choix de l’interlocuteur
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 Le sélecteur indique avec qui la discussion est en cours et permet de choisir un autre interlocuteur. L’application fournit la liste et le sélecteur lui communique le choix. Chaque discussion correspond à un seul interlocuteur. En choisir un autre revient à demander à l’application d’ouvrir une nouvelle discussion. Placez le sélecteur au-dessus du fil si plusieurs interlocuteurs sont possibles.
 
@@ -78,7 +78,7 @@ Variables disponibles : `--sf-chat-interlocutor-color`, `--sf-chat-interlocutor-
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-1b76c55e12c8`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-1b76c55e12c8`, pour la version `ui-87018fb0417e` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

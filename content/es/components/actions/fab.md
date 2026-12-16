@@ -6,7 +6,7 @@ profile: reference
 
 # Botón flotante
 
-:badge[sf-fab]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-fab]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 El botón flotante (FAB) es una acción principal de uso frecuente, como crear un registro o redactar un mensaje. Se representa con un botón circular que contiene un icono. Para otras acciones sin etiqueta visible, usa un [botón de icono](/es/components/actions/icon-buttons/).
 

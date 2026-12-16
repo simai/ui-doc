@@ -5,7 +5,7 @@ description: "用 sf-view-calendar 按月、周、日或列表显示记录。通
 
 # 日历
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 日历按日期显示记录，提供六周的月历、按小时划分的周视图或日视图，也可以按天显示列表。可用鼠标、触摸或键盘将记录移到不同日期或时间，也可操作边缘调整时长。日历立即显示新位置，由应用保存变更或说明拒绝原因。日期是主要组织依据时，可使用日历视图。
 
@@ -64,7 +64,7 @@ query.context  // {timeZone: 'Asia/Shanghai', weekStart: 1, locale: 'zh-Hans'}
 
 ## API 参考
 
-本节根据 `view` 组件包发行版 `view-b3726e054f88` 的组件清单生成，对应的 Framework 发行版为 `ui-22467e65a6a9`。参考内容随发行版更新。要修正说明，请修改组件清单。
+本节根据 `view` 组件包发行版 `view-b3726e054f88` 的组件清单生成，对应的 Framework 发行版为 `ui-87018fb0417e`。参考内容随发行版更新。要修正说明，请修改组件清单。
 
 HTML 属性对应同名的小驼峰式元素属性，例如 `search-placeholder` 对应 `searchPlaceholder`。`template` 对应的元素属性名为 `templateName`。
 

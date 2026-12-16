@@ -5,7 +5,7 @@ description: "Zeigt einen laufenden Vorgang mit unbekannter Dauer als rotierende
 
 # Ladeindikator
 
-:badge[sf-spinner]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-spinner]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 Ein rotierender Bogen zeigt an, dass ein Vorgang unbekannter Dauer läuft, etwa eine Serveranfrage oder die Erstellung eines Berichts. Ist der erledigte Anteil bekannt, verwenden Sie einen [Fortschrittsbalken](/de/smart/feedback/progress-bar/). Steht das spätere Layout schon fest, bietet sich ein [Ladeplatzhalter](/de/smart/feedback/skeleton/) an. SIMAI Framework verwendet diesen Ladeindikator auch für [Schaltflächen](/de/smart/actions/buttons/#ladevorgang) und [Symbolschaltflächen](/de/smart/actions/icon-buttons/#ladevorgang) im Zustand `loading`.
 
@@ -92,6 +92,11 @@ report.setAttribute('aria-busy', 'true');
 report.append(spinner);
 ```
 
+Klicken Sie auf „Bericht vorbereiten“: Der Bereich erhält `aria-busy="true"`, der Spinner mit `announce` erhält `role="status"`, und der Screenreader sagt einmal „Bericht wird vorbereitet“. Das Protokoll zeigt Rolle und Beschriftung; nach drei Sekunden tritt der Bericht an die Stelle des Spinners.
+
+:::example {id="smart-components/spinner/announce" label="Ansage des Wartens" preview=sandbox log_console=true log_open=false}
+:::
+
 ## Barrierefreiheit
 
 - Die Beschriftung ist als normaler Text lesbar. Soll sie beim Einblenden vorgelesen werden, setzen Sie `announce`. Der Indikator erhält `role="status"` und `aria-live="polite"`. Eine Ansage pro wartendem Bereich genügt.
@@ -139,12 +144,12 @@ Keine komponentenspezifischen Ereignisse. Die gemeinsamen Ereignisse erläutert 
 | | |
 |:---|:---|
 | Tag | `<sf-spinner>`, Vertrag `smart.spinner` in Version `1.5.4` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: eigenes Szenario dokumentiert und geprüft, Produkterprobung steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Als Statusmeldung lesbar. Eine Beschriftung oder ein `aria-label` wird empfohlen. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/spinner` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-spinner` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/spinner` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-spinner` |
 
 ## Siehe auch
 

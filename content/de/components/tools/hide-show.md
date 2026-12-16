@@ -6,7 +6,7 @@ profile: reference
 
 # Ein- und Ausblenden
 
-:badge[sf-hide-show]{variant=outline scheme=on-surface size=1/2} :badge[1.0.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-hide-show]{value=1.0.3 variant=outline scheme=on-surface size=1/2}
 
 `sf-hide-show` wird aus SIMAI Framework entfernt. Bis zum 1. Januar 2027 bleiben Darstellung und Verhalten erhalten. Die erste Verwendung auf einer Seite wird in `SF.deprecations` vermerkt. Verwenden Sie für neues HTML die folgenden Alternativen.
 

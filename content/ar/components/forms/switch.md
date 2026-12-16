@@ -6,7 +6,7 @@ profile: reference
 
 # مفتاح التبديل
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 يقوم المحول بتطبيق إعداداته بمجرد قيام المستخدم بتنشيطه. إذا تم إرسال القيمة مع نموذج بعد التأكيد، استخدم [مربع الاختيار](/ar/components/forms/checkbox/).
 

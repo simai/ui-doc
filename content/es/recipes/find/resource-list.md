@@ -46,7 +46,7 @@ La pantalla de administración usa densidad compacta. `data-sf-density="compact"
 
 | Elemento | Componente | Configuración |
 | :--- | :--- | :--- |
-| Título, ruta de navegación y total | [Cabecera de página](/es/smart/composite/page-header/) | `heading`, `count`. Coloca la [Ruta de navegación](/es/smart/navigation/breadcrumbs/) en el slot `path` |
+| Título, ruta de navegación y total | [Encabezado de página](/es/smart/composite/page-header/) | `heading`, `count`. Coloca la [Ruta de navegación](/es/smart/navigation/breadcrumbs/) en el slot `path` |
 | Acción principal | [Botón](/es/smart/actions/buttons/) | En el slot `actions`, con el estilo predeterminado de relleno del color principal. Solo una por pantalla |
 | Acción secundaria | [Botón](/es/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"` |
 | Búsqueda | [Campo de texto](/es/smart/forms/inputs/) | `input-type="search"`, `icon-start="search"`, `aria-label` |

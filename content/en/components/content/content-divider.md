@@ -6,7 +6,7 @@ profile: reference
 
 # Divider
 
-:badge[sf-divider]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-divider]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 A divider separates adjacent content or actions with a line. Use `<hr>` for a simple boundary between sections. Use this component for a vertical divider or a line with a button or label, such as “or” or a section name.
 

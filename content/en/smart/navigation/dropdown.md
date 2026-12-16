@@ -5,7 +5,7 @@ description: "Select one or more values from a searchable list with grouped item
 
 # Dropdown
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.25.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.25.3 variant=outline scheme=on-surface size=1/2}
 
 Use a dropdown to select one or more values from a searchable list. It suits more choices than fit comfortably in [radio buttons](/en/smart/forms/radio/) or [checkboxes](/en/smart/forms/checkbox/), or when selected values should appear as tags.
 
@@ -64,6 +64,18 @@ In multiple selection, each option has a checkbox so color alone does not indica
 Choose `size` of `1/2`, `1` (default), or `2` to match other form fields.
 
 :::example {id="smart-components/dropdown/sizes" label="Sizes 1/2, 1, and 2"}
+:::
+
+### Density
+
+`data-sf-density` • [density](/en/guide/size-and-type/density/)
+
+In compact density (`data-sf-density="compact"` on the root of a screen or
+panel), the field and list items move down one step together with buttons and fields. There is no separate
+density attribute; an explicit `size` takes precedence over density. On phones both
+samples look the same: density does not apply there.
+
+:::example {id="smart-components/dropdown/density" label="Regular and compact" preview=inline}
 :::
 
 ### Item grid
@@ -267,12 +279,12 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-dropdown>`, contract `smart.dropdown` version `1.25.3` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Exposed as a combobox. Supply a label or `aria-label`. Supports `Tab`, `↓`, `↑`, `Home`, `End`, `PageDown`, `PageUp`, `Enter`, `Space`, and `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/dropdown` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-dropdown` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/dropdown` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-dropdown` |
 
 ## See also
 

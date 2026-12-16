@@ -5,7 +5,7 @@ description: "显示从网站根目录到当前页面的路径，并自动折叠
 
 # 面包屑导航
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.2.11]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.2.11 variant=outline scheme=on-surface size=1/2}
 
 面包屑标出当前页面在站点层级中的位置，前面是上级栏目的链接，最后是当前页名称。过长的路径会自动折叠。可以用字符串或结构化数据定义路径。对于超过两级且需要返回上级栏目的页面，使用面包屑。
 
@@ -159,12 +159,12 @@ crumbs.onItemClick((item) => {
 | | |
 | :--- | :--- |
 | 标签 | `<sf-breadcrumbs>`，契约 `smart.breadcrumbs`，版本 `1.2.11` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 加载脚本期间，组件位置先显示行状占位元素（服务端输出 `data-sf-skeleton="line"`）。参见[脚本加载前的占位布局](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为导航区域。需要提供标签或 `aria-label`。用 `Tab` 导航，用 `Enter` 激活链接，用 `Enter` 或 `空格` 激活“…”按钮。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/breadcrumbs` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-breadcrumbs` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/breadcrumbs` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-breadcrumbs` |
 
 ## 另请参阅
 

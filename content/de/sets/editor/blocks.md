@@ -18,7 +18,7 @@ Ein Block verwendet die vorhandenen Formate von SIMAI Framework:
 
 Das Toolkit liegt unter [`kits/block/`](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block) im Repository von SIMAI Framework. Es enthält eine Vorlage als Ausgangspunkt, einen Generator und ein Prüfwerkzeug für den eigenen Block. Der Link verweist auf den Quellstand der Ausgabe `ui-1ed6b6c9a040`, für die diese Dokumentation erstellt wurde. Die Werkzeuge liegen außerhalb von `src/`, sind nicht Teil des ausgelieferten Pakets und ändern keine Modulversionen.
 
-`sample.quote` (Zitat mit Autor) und `sample.cards` (Block mit Datenquelle, Katalogeintrag, Varianten, Layoutparametern und benanntem Slot) wurden allein mit dem Toolkit erstellt. Beide liegen unter `src/core/kits/block/` und werden im Paket `@simai-studio/ui` vollständig ausgeliefert: `distr/core/kits/block/sample-quote/` und `distr/core/kits/block/sample-cards/`. Der Host kann sie vom CDN laden, etwa von `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
+`sample.quote` (Zitat mit Autor) und `sample.cards` (Block mit Datenquelle, Katalogeintrag, Varianten, Layoutparametern und benanntem Slot) wurden allein mit dem Toolkit erstellt. Beide liegen unter `src/core/kits/block/` und werden im Paket `@simai-studio/ui` vollständig ausgeliefert: `distr/core/kits/block/sample-quote/` und `distr/core/kits/block/sample-cards/`. Der Host kann sie vom CDN laden, etwa von `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/kits/block/sample-quote/type.json`.
 
 ## Schnellstart
 
@@ -87,6 +87,19 @@ Jeder Parameter und jeder skalare Pflichtschlüssel der Daten benötigt ein Feld
 | Ganzzahl | `integer` 1 | entfällt, `min` und `max` sind erforderlich | Zahlenfeld |
 | Text | `string` 2 | entfällt, `max_length` (bis 2000) ist erforderlich | Textfeld |
 | Schalter | `boolean` 1 | entfällt | Schalter, `false` wird weggelassen |
+
+Zwei optionale Feldschlüssel:
+
+- `property.format: "media"` – das Feld enthält eine Adresse, die der Host aus seinem
+  Speicher füllen kann: Ein Upload liefert einen Verweis `media:<id>`. Eine gewöhnliche Adresse ist in einem solchen
+  Feld ebenfalls gültig. So sind `src` bei `content.figure` und `content.media` sowie
+  `href` bei `content.file` deklariert.
+- `each: "column"` – ein Wert je Tabellenspalte: ein Array mit einem Eintrag für jede
+  Spalte des Tabellenfelds des Blocks, jeder Eintrag in der Art des Felds. Das ist nur bei
+  Auswahl und Ganzzahl möglich (sonst `editor_each_kind`), und das Tabellenfeld muss
+  daneben stehen, nicht das Feld selbst sein (`editor_each_no_table`). Ein solches Feld wird
+  zusammen mit der Tabelle bearbeitet: Es hat kein Ersatzfeld im Formular. Ein einzelner Wert
+  statt eines Arrays wird akzeptiert und gilt als dieser Wert für jede Spalte.
 
 `owner` bezeichnet den Inhaber des Blocks (`<produkt>/<name>`). Bei integrierten Feldern ist es `simai/framework`. Ein abweichender Wert führt zu `editor_owner_foreign`. Die Feldbeschriftungen stehen im Sprachwörterbuch. Für jede Sprache liefert `words.json` die Texte zu `label_key`, `help_key` und `<label_key>.<choice>` für jede Auswahloption. Der Host registriert diese Texte wie bei anderen Komponenten:
 

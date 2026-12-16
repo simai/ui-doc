@@ -6,7 +6,7 @@ profile: reference
 
 # 원형 진행률 표시기
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 도구 모음, 목록 행 또는 아바타 주위에 컨트롤 크기의 링으로 0~100 값을 표시합니다. CSS 전용 컴포넌트로 블록의 변수로 값을 지정합니다. 작업 진행에 따라 값을 갱신할 때는 같은 마크업과 값, 역할, 이름을 관리하는 [원형 진행률 표시기](/ko/smart/feedback/progress-ring/) Smart 컴포넌트가 편리합니다. 본문의 긴 작업에는 [진행률 표시줄](/ko/components/feedback/progress-bar/)가 적합합니다.
 

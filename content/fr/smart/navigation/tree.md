@@ -5,7 +5,7 @@ description: "Présentez une hiérarchie de dossiers ou de rubriques avec des br
 
 # Arborescence
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[2.5.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=2.7.0 variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 L’arborescence présente des dossiers et leurs fichiers, des rubriques ou des catégories de catalogue. Ouvrez les branches et sélectionnez les entrées au clavier ou à la souris. Chaque entrée correspond à un [Nœud de l’arborescence](#nœud-de-l-arborescence) `<sf-tree-item>`. Pour une courte liste sans hiérarchie, utilisez une liste simple. Pour indiquer le chemin vers la page active, utilisez [Fil d’Ariane](/fr/smart/navigation/breadcrumbs/).
 
@@ -113,6 +113,18 @@ Chaque ligne comporte un chevron et une icône de type. L’icône explicite `ic
 :::example {id="smart-components/tree/sizes" label="Trois tailles"}
 :::
 
+### Densité
+
+`data-sf-density` • [densité](/fr/guide/size-and-type/density/)
+
+En densité compacte (`data-sf-density="compact"` à la racine de l’écran ou
+du panneau), les lignes de l’arbre descendent d’un palier avec les boutons et les champs. Il
+n’existe pas d’attribut de densité distinct ; un `size` explicite l’emporte sur la densité.
+Sur téléphone, les deux exemples sont identiques : la densité ne s’y applique pas.
+
+:::example {id="smart-components/tree/density" label="Normale et compacte" preview=inline}
+:::
+
 ### Arborescence statique
 
 `static` • [référence](#attributs)
@@ -123,6 +135,16 @@ Chaque ligne comporte un chevron et une icône de type. L’icône explicite `ic
 :::
 
 ## Comportement
+
+### Données d’une source
+
+`data-sf-source` • `data-sf-fields`
+
+Avec l’attribut `data-sf-source`, l’arbre lit lui-même la source sur le serveur et déplie les branches par de nouvelles lectures. Tant que la première portion est en cours de chargement, une ligne « Chargement… » et `aria-busy` s’affichent. Si la lecture échoue : « Impossible de charger l’arbre » avec « Réessayer » (événement `sf-tree-retry` avec `{id: null}`), « Accès refusé » ou la phrase du serveur ; une réponse sans enregistrements donne un arbre vide, et non une erreur. Sans source, le réglage `loading` et la méthode `loadFailed()` activent la même chose. Pour en savoir plus, voir [Données de la page](/fr/guide/smart-components/data/#données-de-la-page-data-sf-source).
+
+```html
+<sf-tree aria-label="Sections" data-sf-source="sections" data-sf-endpoint="/data"></sf-tree>
+```
 
 ### Entrées fournies par des données
 
@@ -220,6 +242,7 @@ En attendant les données, le composant affiche un squelette dérivé de son exe
 | `size` | chaîne de caractères | `1` | `1/2`, `1`, `2` | Taille des lignes : la largeur de la colonne du chevron et l’icône suivent la taille d’icône du palier. La ligne prend la hauteur de contrôle et la police correspondantes. Le retrait d’un niveau correspond à la colonne plus l’espacement. |
 | `static` | oui/non | non | — | Structure statique pour la documentation. La liste imbriquée montre tous les niveaux sans rôle tree, chevron, arrêt Tab ni survol. Les lignes ont la hauteur du texte, les noms sont à chasse fixe et peuvent être suivis d’une explication. Classe correspondante : .sf-tree--static. |
 | `reorder` | oui/non | non | — | Permet de déposer une entrée avant ou après une autre ligne, ou dans un dossier ou une page. L’arborescence émet move avec {ids, parent, before}. L’application effectue le déplacement. |
+| `loading` | oui/non | non | — | Première lecture en cours : à la place d’un arbre vide, une ligne « Chargement… » (sf-empty-state processing inline, mot `loading`) et `aria-busy`. `items` et `load-failed` y mettent fin ; la source sf.data (`data-sf-source`) la pose elle-même. |
 | `accept-records` | oui/non | non | — | Accepte des entrées déposées depuis une liste (application/x-sf-records+json). |
 | `accept-files` | oui/non | non | — | Accepte des fichiers déposés depuis l’ordinateur. |
 | `selected` | chaîne de caractères | vide | — | Identifiant de l’entrée courante. Avec `selection` many, il s’agit de la dernière entrée activée. |
@@ -246,6 +269,7 @@ En attendant les données, le composant affiche un squelette dérivé de son exe
 | `focusEntry(args: object)` | objet | Place le focus sur l’entrée après avoir rendu sa ligne si elle est hors de la zone affichée. |
 | `expandAll()` | objet | Déplie toutes les branches disponibles. Chaque branche dépliée émet toggle. |
 | `collapseAll()` | objet | Replie toutes les branches ouvertes. |
+| `loadFailed(args: object)` | objet | La première lecture a échoué et il n’y a rien à montrer : à la place d’un arbre vide, une erreur, comme pour sf-list (sf-empty-state). `error` : source indisponible, « Réessayer » envoie `retry {id: null}` ; `no-access` : accès refusé ; `refused` : phrase de l’hôte (`text`), rien à cliquer. Les `items` suivants l’effacent. La source sf.data (`data-sf-source`) l’appelle elle-même. |
 | `onToggle(handler: function, options?: object\|boolean)` | objet | Abonne un gestionnaire à sf-tree-toggle pour toutes les entrées. Il reçoit (element, detail, event). |
 
 #### Événements
@@ -257,7 +281,7 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | `sf-tree-open` | `{ id: any, value: string }` | L’utilisateur a activé le libellé ou appuyé sur Entrée sur une feuille sans lien. |
 | `sf-tree-select` | `{ ids: array, id: any, selected: boolean }` | La sélection a changé : ids contient tous les identifiants sélectionnés, id désigne l’entrée modifiée et selected indique son nouvel état. |
 | `sf-tree-toggle` | `{ id: any, open: boolean, value: string }` | La branche s’est ouverte ou s’est fermée. |
-| `sf-tree-retry` | `{ id: any, value: string }` | « Réessayer » sur la ligne d’erreur d’une branche à chargement différé rétablit « Chargement… ». L’application recharge ses enfants et fournit les nouvelles données via items. |
+| `sf-tree-retry` | `{ id: any, value: string }` | « Réessayer » (vocabulaire §5, `retry`) : sur la ligne d’erreur d’une branche à chargement différé, `{id, value}` ; la branche rétablit « Chargement… », et l’hôte recharge ses enfants et fournit de nouveaux `items`. Dans l’erreur de tout l’arbre (`load-failed error`), `{id: null, value: null}` ; l’arbre affiche la ligne de chargement et l’hôte relit l’arbre (la source sf.data fait l’un et l’autre elle-même). Annuler l’événement laisse la ligne d’erreur ou l’erreur. |
 | `sf-tree-move` | `{ ids: array, parent: any, before: any, source: string }` | Des entrées d’une liste ont été déposées sur un nœud, ou un nœud a été déplacé. L’application traite la demande de déplacement vers parent (null pour le premier niveau), avant before (null pour la fin). |
 | `sf-tree-attach` | `{ files: array, parent: any }` | Des fichiers ont été déposés sur un nœud. L’application reçoit une demande de pièces jointes et gère le transfert. |
 | `sf-tree-window` | `{ first: number, last: number }` | Lorsque plus de 300 entrées sont visibles, indique lesquelles ont été rendues. |
@@ -266,13 +290,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-tree>`, contrat `smart.tree`, version `2.5.0` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-tree>`, contrat `smart.tree`, version `2.7.0` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Le serveur réserve de l’espace avec un squelette de menu (`data-sf-skeleton="menu"`). Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Annoncé comme une arborescence nommée. Fournissez un libellé ou `aria-label`. Commandes : `Tab`, `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `Espace` et recherche par saisie. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree` |
 
 ### `<sf-tree-item>`
 
@@ -338,13 +362,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-tree-item>`, contrat `smart.tree-item`, version `1.3.5` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-tree-item>`, contrat `smart.tree-item`, version `1.4.0` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement, le serveur réserve une ligne avec `data-sf-skeleton="line"`. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Annoncé comme une entrée d’arborescence. Fournissez un libellé ou `aria-label`. Commandes clavier : `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter` et `Espace`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree-item` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree-item` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree-item` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree-item` |
 
 ## Voir aussi
 

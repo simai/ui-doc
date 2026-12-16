@@ -6,7 +6,7 @@ profile: reference
 
 # Tasten
 
-:badge[sf-kbd]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-kbd]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 Stellen Sie Tasten oder Tastenkombinationen wie eine Tastenbeschriftung dar, etwa „Drücken Sie `Ctrl` + `S`“. Verwenden Sie die Darstellung in Anleitungen, Tooltips und Übersichten zu Tastenkürzeln.
 

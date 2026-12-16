@@ -5,7 +5,7 @@ description: "短いテキスト、補足説明、矢印を備えたツールチ
 
 # ツールチップ
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.5.6 variant=outline scheme=on-surface size=1/2}
 
 スライダーのつまみの値、数値の説明、キーボードショートカットなどを要素のそばに表示します。ツールチップ自身はポインターの位置を監視しません。[範囲スライダー](/ja/smart/forms/range-slider/)など、呼び出し側のコンポーネントが表示と配置を制御します。
 
@@ -21,7 +21,7 @@ description: "短いテキスト、補足説明、矢印を備えたツールチ
 表示するテキストを指定します。
 
 ```html
-<sf-tooltip appearance="dark" arrow="bottom-center" text="変更を保存"
+<sf-tooltip appearance="dark" text="変更を保存"
   supporting-text="Ctrl + S"></sf-tooltip>
 ```
 
@@ -99,12 +99,12 @@ description: "短いテキスト、補足説明、矢印を備えたツールチ
 | | |
 |:---|:---|
 | タグ | `<sf-tooltip>`、契約 `smart.tooltip`、バージョン `1.5.6` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | リリース済み。製品で使用されています。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ツールチップとして読み上げられ、名前は自動で設定されます。Esc で閉じてもフォーカスは移動しません。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tooltip` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tooltip` |
 
 ## 関連項目
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Botões de opção
 
-:badge[sf-radio-button]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio-button]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 Use botões de opção quando todas as alternativas precisam ficar visíveis e o usuário pode selecionar somente uma. Para opções independentes, use [caixas de seleção](/pt-br/components/forms/checkbox/). Para listas longas, use uma lista suspensa.
 

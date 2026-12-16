@@ -6,7 +6,7 @@ profile: reference
 
 # Switch
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 A switch applies its setting as soon as the user activates it. If the value is submitted with a form after confirmation, use a [checkbox](/en/components/forms/checkbox/).
 

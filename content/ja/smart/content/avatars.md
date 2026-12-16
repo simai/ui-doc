@@ -5,7 +5,7 @@ description: "出典付きの人物表示、グループ、2行のラベル、�
 
 # アバターの組み合わせ
 
-:badge[sf-avatar-group]{variant=outline scheme=on-surface size=1/2} :badge[1.5.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar-group]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 出典付きの人物、残り人数付きのグループ、2行のラベル付きアバター、プロフィール用アバターをテンプレートから選べます。単独のアバター、ラベル付きアバター、カードには[アバター](/ja/smart/content/avatar/)を使ってください。読み上げ用の名前と全サイズ段階に対応しています。
 
@@ -96,12 +96,12 @@ JavaScript を使わずにアバター、グループ、ラベル、カードを
 | | |
 |:---|:---|
 | タグ | `<sf-avatar-group>`、契約 `smart.avatar-group`、バージョン `1.5.3` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | グループとして読み上げられ、名前はコンポーネントが設定します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar-group` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar-group` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar-group` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar-group` |
 
 ## 関連項目
 

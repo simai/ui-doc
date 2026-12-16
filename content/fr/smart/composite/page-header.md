@@ -5,7 +5,7 @@ description: "Réunissez le fil d’Ariane, le titre, les favoris, les actions e
 
 # En-tête de page
 
-:badge[sf-header-page]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-page]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 L’en-tête indique quelle page de l’application est ouverte et quelles actions y sont disponibles. Dans une console d’administration, SIMAI Pro ou une messagerie, chaque page commence par cet en-tête dans l’espace de travail à côté du [menu d’administration](/fr/sets/admin/admin-menu/). Le menu situe la rubrique ; l’en-tête réunit le chemin, le titre, l’étoile des favoris, les actions et les onglets de la page. Pour la barre supérieure d’un site, utilisez l’[en-tête de site](/fr/smart/composite/site-header/).
 
@@ -176,12 +176,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-header-page>`, contrat `smart.header-page`, version `1.12.0` |
-| Distribution | Version `ui-22467e65a6a9` de SIMAI Framework. |
+| Distribution | Version `ui-87018fb0417e` de SIMAI Framework. |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant a été documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider. |
 | Avant le chargement du code | Un bloc réserve la place de l’en-tête. Le serveur ajoute `data-sf-skeleton="block"`. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Pas de rôle dédié pour les lecteurs d’écran. Le composant fournit son nom. `Tab` atteint l’étoile et les actions ; `Enter` ou Espace bascule l’étoile. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-page` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-page` |
 
 ## Voir aussi
 

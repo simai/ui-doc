@@ -5,7 +5,7 @@ description: "Zeigt eine Folge von Folien mit Pfeilen, Navigationspunkten und Mi
 
 # Inhaltsslider
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 Der Inhaltsslider zeigt Folien nacheinander. Die Navigation erfolgt per Pfeil, Punkt, Miniaturansicht oder Wischgeste. Verwenden Sie ihn für Inhalte, die sich gut der Reihe nach ansehen lassen. Inhalte zum direkten Vergleich sollten nebeneinander stehen.
 
@@ -188,12 +188,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-slider>`, Vertrag `smart.slider`, Version `1.5.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Blockförmiger Platzhalter, den der Server mit `data-sf-skeleton="block"` ausgibt. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Seitenregion gelesen. Empfohlen ist eine Beschriftung oder `aria-label`. Tastatur: `Tab`. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/slider` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-slider` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/slider` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-slider` |
 
 ## Siehe auch
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Context menu
 
-:badge[sf-context-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.19.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-context-menu]{value=1.19.1 variant=outline scheme=on-surface size=1/2}
 
 A context menu shows a short list of actions for a selected table row, file, or card in a raised panel. Its width adjusts to fit the longest item. To select a form value, use a [dropdown](/en/components/navigation/dropdown/).
 

@@ -5,7 +5,7 @@ description: "Kennzeichnet Kategorien, ausgewählte Werte, Filter oder Status. T
 
 # Tags
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{value=1.13.3 variant=outline scheme=on-surface size=1/2}
 
 Ein Tag zeigt eine kurze Kennzeichnung, etwa eine Kategorie, einen ausgewählten Wert, einen Filter oder einen Status. Es kann statisch sein, sich beim Aktivieren umschalten oder eine eigene Schaltfläche zum Entfernen anbieten. Für eine nicht interaktive Kennzeichnung neben einem Element eignen sich [Badges](/de/smart/feedback/badges/).
 
@@ -213,13 +213,13 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 
 | | |
 |:---|:---|
-| Tag | `<sf-tag>`, Vertrag `smart.tag`, Version `1.13.2` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-tag>`, Vertrag `smart.tag`, Version `1.13.3` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Wird in Produkten verwendet und kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Benötigt eine Beschriftung oder `aria-label`. Tastatur: `Tab`, Eingabe und Leertaste. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag` |
 
 ## Siehe auch
 

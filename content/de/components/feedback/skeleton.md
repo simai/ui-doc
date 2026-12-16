@@ -6,7 +6,7 @@ profile: reference
 
 # Skelettansicht
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Ein Ladeplatzhalter reserviert Platz in der Form des erwarteten Inhalts, etwa für Textzeilen, einen Avatar oder ein Bild. So verschiebt sich die Oberfläche beim Ersetzen nicht. Bei kurzen Vorgängen ohne bekannte Geometrie eignet sich ein [Ladeindikator](/de/components/feedback/spinner/). Wenn keine Daten vorliegen, verwenden Sie einen [Platzhalter für leere Zustände](/de/components/feedback/placeholder/).
 

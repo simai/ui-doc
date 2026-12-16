@@ -5,7 +5,7 @@ description: "Erfasst mehrzeilige Kommentare, Beschreibungen und Rückmeldungen 
 
 # Mehrzeiliges Textfeld
 
-:badge[sf-input-textarea]{variant=outline scheme=on-surface size=1/2} :badge[1.14.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-textarea]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 Das mehrzeilige Textfeld erfasst freie Kommentare, Aufgabenbeschreibungen, Rückmeldungen oder Nachrichten. Beschriftung, Hinweis und Fehlertext funktionieren wie beim [Textfeld](/de/smart/forms/inputs/).
 
@@ -264,12 +264,12 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 | | |
 |:---|:---|
 | Tag | `<sf-input-textarea>`, Vertrag `smart.input-textarea` Version `1.14.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Liest sich wie ein Textfeld; eine Beschriftung oder `aria-label` benötigt wird; mit der Tastatur: `Tab`; eine gewöhnliche Berichtigung des mehrzehnfachen Texts. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-textarea` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-textarea` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-textarea` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-textarea` |
 
 ## Siehe auch
 

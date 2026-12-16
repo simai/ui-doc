@@ -5,7 +5,7 @@ description: "태그 행에 Tab으로 한 번에 접근하고 방향키와 Delet
 
 # 태그 그룹
 
-:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag-group]{value=1.2.3 variant=outline scheme=on-surface size=1/2}
 
 태그 그룹은 제거할 수 있는 선택값, 목록 위의 필터, 표 셀이나 카드의 태그, 문서 태그 등 [태그](/ko/smart/content/tags/)를 한 행에 모읍니다. 그룹이 간격, ‘+N’이 있는 한 줄 배치, 키보드 조작, 스크린 리더용 목록 역할을 처리하므로 페이지는 태그만 작성합니다. 2~5개 옵션 중 하나를 고르는 경우에는 [세그먼트 컨트롤](/ko/smart/actions/segmented/)를 사용하세요.
 
@@ -125,13 +125,13 @@ group.addEventListener('sf-tag-close', (event) => event.target.remove());
 
 | | |
 |:---|:---|
-| 태그 | `<sf-tag-group>`, 계약 `smart.tag-group` 버전 `1.2.2` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-tag-group>`, 계약 `smart.tag-group` 버전 `1.2.3` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 목록으로 읽습니다. 레이블 또는 `aria-label`를 권장합니다. Tab으로 행에 한 번 접근합니다. 좌우 방향키로 태그 및 ‘+N’ 사이를, Home과 End로 행의 양 끝을 이동합니다. 제거 가능한 태그에서 Delete 또는 Backspace로 제거하면 인접 태그로 포커스가 옮겨갑니다. ‘+N’에서 Enter 또는 스페이스로 숨긴 태그를 열고 Escape로 닫습니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag-group` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag-group` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag-group` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag-group` |
 
 ## 함께 보기
 

@@ -5,7 +5,7 @@ description: "Browse email blocks by group, filter by category, search by title 
 
 # Email block library
 
-:badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-library]{value=1.0.8 variant=outline scheme=on-surface size=1/2}
 
 The library groups email blocks by purpose. It provides category chips, search by title and description, and header and footer variants. Each row reports the user’s choice. The application decides where to insert the block and updates the email. Place the library in the left column of the email editor.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Área de texto
 
-:badge[sf-textarea]{variant=outline scheme=on-surface size=1/2} :badge[1.9.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-textarea]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 Un área de texto permite escribir comentarios, descripciones u otro texto libre en varias líneas. Para un valor breve de una sola línea, usa un [campo de texto](/es/components/forms/inputs/).
 

@@ -5,7 +5,7 @@ description: "Collega pagine o passaggi adiacenti, ad esempio capitoli, voci, pa
 
 # Navigazione tra pagine
 
-:badge[sf-pager]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pager]{value=1.4.7 variant=outline scheme=on-surface size=1/2}
 
 La navigazione tra pagine collega elementi adiacenti in una sequenza: due pagine della documentazione, due articoli del blog, due prodotti o due schede di record nell’amministrazione. Per un elenco numerato (1, 2, 3…) usa la [Paginazione](/it/smart/navigation/pagination/). Per le fasi di un processo usa i [Passaggi](/it/smart/navigation/steps/). Per muoverti all’interno della stessa pagina usa il [Sommario](/it/smart/navigation/contents/).
 
@@ -202,12 +202,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-pager>`, contratto `smart.pager` versione `1.4.7` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento compare un segnaposto a blocco. Il server imposta `data-sf-skeleton="block"`. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il componente espone un’area di navigazione con un nome accessibile predefinito. `Tab` percorre i link e i pulsanti in ordine. `Enter` o `Spazio` attivano un pulsante e `Enter` apre un link. Con l’attributo `keys`, `←` e `→` raggiungono il record precedente o quello successivo. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pager` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pager` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pager` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pager` |
 
 ## Vedi anche
 

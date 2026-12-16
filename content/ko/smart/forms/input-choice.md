@@ -5,7 +5,7 @@ description: "이름, 설명, 아이콘, 배지가 있는 카드에서 하나 �
 
 # 카드 선택
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{value=1.12.3 variant=outline scheme=on-surface size=1/2}
 
 카드마다 이름과 설명을 표시하고 필요에 따라 가격, 기간, 이미지, 짧은 배지를 추가합니다. 배송·결제 방식, 요금제, 모듈, 사이트 템플릿처럼 옵션이 적고 각 항목의 차이를 설명해야 할 때 적합합니다. 모든 옵션을 한눈에 볼 수 있으며 휴대전화에서는 세로로 배치합니다.
 
@@ -199,12 +199,12 @@ field.addEventListener('change', (event) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-input-choice>`, 계약 `smart.input-choice` 버전 `1.12.3` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 선택 그룹으로 읽습니다. 레이블 또는 `aria-label`가 필요합니다. 단일 선택은 `Tab`로 선택 카드(없으면 첫 카드)에 진입하고 방향키로 다음 카드를 선택하며 끝에서 처음으로 돌아갑니다. 다중 선택은 `Tab`으로 이동하고 `스페이스`로 체크를 전환합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-choice` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-choice` |
 
 ## 함께 보기
 

@@ -6,7 +6,7 @@ profile: reference
 
 # ドロップダウン
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.18.5 variant=outline scheme=on-surface size=1/2}
 
 プルダウンリストはスペースを節約し、複数の値の中から1つまたは複数を選択できます。表示される項目のラベルは、その実際の値とは別に表示されます。選択肢が少ない場合、画面に収まる範囲であれば[ラジオボタン](/ja/components/forms/radio/)または[チェックボックス](/ja/components/forms/checkbox/)がより便利です。
 

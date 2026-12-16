@@ -6,7 +6,7 @@ profile: reference
 
 # Pulsanti di opzione
 
-:badge[sf-radio-button]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio-button]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 Usa i pulsanti di opzione quando vuoi mostrare tutte le alternative e consentire una sola scelta. Per opzioni indipendenti usa le [caselle di controllo](/it/components/forms/checkbox/). Per elenchi lunghi usa un elenco a discesa.
 

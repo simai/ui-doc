@@ -5,7 +5,7 @@ description: "Crie um sumário que acompanhe a seção visível durante a rolage
 
 # Sumário
 
-:badge[sf-contents]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-contents]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 O sumário reúne links para seções da mesma página e destaca a seção atual durante a rolagem. Seus quatro layouts atendem a páginas de documentação e ajuda, artigos longos e formulários de configurações. Para páginas adjacentes, use [Controle de página anterior e seguinte](/pt-br/smart/navigation/pager/). Para seções do site, use [Menu](/pt-br/smart/navigation/menu/).
 
@@ -251,12 +251,12 @@ Eventos disparam no elemento e bolha. Os nomes de eventos usam o [vocabulário c
 | | |
 |:---|:---|
 | Marca | `<sf-contents>`, contrato `smart.contents` versão `1.9.0` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Pode mudar em versões futuras. Documentado e testado em sua própria situação, com validação do produto pendente. |
 | Antes de carregar o código | O servidor reserva espaço com um esqueleto de blocos (`data-sf-skeleton="block"`). Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Marca de navegação nomeada. O `Tab` se move entre links. O `Enter` rola para uma seção e concentra-a. Entrar ou Espaço abre o botão folha. Escape fecha-o e restaura o foco no botão. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/contents` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-contents` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/contents` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-contents` |
 
 ## Veja também
 

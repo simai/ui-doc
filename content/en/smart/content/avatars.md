@@ -5,7 +5,7 @@ description: "Display preset avatar combinations for a person with a source link
 
 # Avatars
 
-:badge[sf-avatar-group]{variant=outline scheme=on-surface size=1/2} :badge[1.5.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar-group]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 Choose from a person with a source, a group with an overflow count, an avatar with two label lines, or a profile avatar. For a single avatar, a labeled avatar, or a card, use [Avatar](/en/smart/content/avatar/) for its accessible name and full range of sizes.
 
@@ -96,12 +96,12 @@ The component defines no events of its own. See [Component model](/en/guide/smar
 | | |
 |:---|:---|
 | Tag | `<sf-avatar-group>`, contract `smart.avatar-group`, version `1.5.3` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product verification is pending, and future releases may change the component. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a group. The component sets its accessible name. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar-group` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar-group` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar-group` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar-group` |
 
 ## See also
 

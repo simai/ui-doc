@@ -6,7 +6,7 @@ profile: reference
 
 # Enlace de referencia
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.4.3 variant=outline scheme=on-surface size=1/2}
 
 Un enlace de referencia muestra el destino con una breve explicación, como una ruta, una fuente o un identificador de registro. Toda la tarjeta es pulsable. Para un enlace de texto sin explicación, usa un [enlace](/es/components/navigation/link/).
 

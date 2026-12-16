@@ -5,7 +5,7 @@ description: "Guía por un proceso que se completa una sola vez. Indica el paso 
 
 # Asistente por pasos
 
-:badge[sf-wizard]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-wizard]{value=1.5.5 variant=outline scheme=on-surface size=1/2} :badge[sf-wizard-step]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 El asistente de ○ es un proceso de varios pasos, que el hombre pasa una vez, y el producto entre pasos hace el trabajo: la primera configuración del servidor, el instalador, la importación de CSV, la instalación de un paquete, la creación de un sitio. El marco del asistente `sf-wizard` dibuja el paso, el título y la explicación del paso, el cuerpo del paso y una cadena de botones. Cada paso es de las hijas de `sf-wizard-step`, sus hijos son el cuerpo del paso: la forma de los campos del marco, la imagen, el estado, el plan de cambio.
 
@@ -245,12 +245,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-wizard>`, contrato `smart.wizard` versión `1.5.5` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras el código se carga, se ve el diseño de bloque en la posición del componente `data-sf-skeleton="block"`Más detalles [Caja hasta el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un área de página; el nombre del componente lo pone él mismo; desde el teclado: "Tab" llega a "Avanzar más tarde ," los pasos disponibles, los campos de paso, y luego "Atrás," "Perder" y el botón principal; Enter en el campo de paso, envía un paso como el botón principal; Escape sale de la ventana (lugares `modal` y `drawer`) igual que su archivo: "Continuar más tarde" es un borrador, sin pregunta; `close` con `{reason: escape}`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/wizard` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-wizard` |
 
 ### `<sf-wizard-step>`
 
@@ -292,12 +292,12 @@ No hay novedades. No hay novedades generales en el elemento de base en el capít
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-wizard-step>`, contrato `smart.wizard-step` versión `1.0.9` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras el código se carga, se ve el diseño de bloque en la posición del componente `data-sf-skeleton="block"`Más detalles [Caja hasta el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | No hay función para el vector de pantalla; el nombre del componente se pone en el mismo; desde el teclado: `Tab`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/wizard-step` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-wizard-step` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/wizard-step` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-wizard-step` |
 
 ## Véase también
 

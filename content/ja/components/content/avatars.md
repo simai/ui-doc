@@ -6,7 +6,7 @@ profile: reference
 
 # アバター
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.12.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.12.2 variant=outline scheme=on-surface size=1/2}
 
 アバターは、写真、略称、またはマークから人間、組織、またはシステムオブジェクトを迅速に識別できます。アバターはアイデンティティを表すもので、行動を示すものではありません。クリックできるのは、アバターのラップされたリンクまたはボタンだけです。
 
@@ -115,7 +115,7 @@ profile: reference
 
 `sf-avatar-card--square`, `sf-avatar-card--portrait` • [リファレンス](#クラス)
 
-`sf-avatar-card` は、名前（`sf-avatar-card-title`）とともに、その下に文（`sf-avatar-card-row`）を表示する。`sf-avatar-card--square` は画像に 1:1 の比率を、`sf-avatar-card--portrait` は 9:16 の比率を適用する。カードの表面とマージンはユーティリティを定義する。
+`sf-avatar-card` は写真を大きく表示し、その下に名前（`sf-avatar-card-title`）と一行のテキスト（`sf-avatar-card-row`）を置きます。`sf-avatar-card--square` は画像を 1:1、`sf-avatar-card--portrait` は 3:4 の比率にします。カードの背景面と余白はユーティリティで指定します。
 
 :::example {id="components/avatars/cards" label="カード"}
 :::

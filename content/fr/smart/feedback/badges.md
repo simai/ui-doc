@@ -5,7 +5,7 @@ description: "Indiquez un état, une catégorie, une version ou un nombre avec u
 
 # Badges
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.9.1 variant=outline scheme=on-surface size=1/2}
 
 Un badge apporte une précision sur un objet : état d’une fiche, catégorie, version ou nombre de nouveaux événements. Il ne s’active pas. Pour une étiquette à sélectionner ou à supprimer, utilisez [Étiquettes](/fr/smart/content/tags/).
 
@@ -165,13 +165,13 @@ Le composant ne définit pas d’événements spécifiques. Pour les événement
 
 | | |
 |:---|:---|
-| Balise | `<sf-badge>`, contrat `smart.badge`, version `1.9.0` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-badge>`, contrat `smart.badge`, version `1.9.1` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Aucun rôle explicite pour les lecteurs d’écran. Selon le contexte, fournissez un libellé ou un `aria-label`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/badge` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-badge` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/badge` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-badge` |
 
 ## Voir aussi
 

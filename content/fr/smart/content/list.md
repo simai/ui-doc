@@ -5,7 +5,7 @@ description: "Liste interactive alimentée par des données : groupes par jour 
 
 # Liste
 
-:badge[sf-list]{variant=outline scheme=on-surface size=1/2} :badge[1.26.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list]{value=1.27.0 variant=outline scheme=on-surface size=1/2}
 
 Utilisez cette liste pour des conversations, des messages, des modèles, des fichiers, des membres ou des versions sur lesquels l’utilisateur peut agir. Chaque ligne possède un titre et, au besoin, un sous-titre discret. La liste indique la ligne ouverte, partage un menu d’actions entre les lignes, permet le renommage sur place et demande les données suivantes. L’application charge et trie les entrées ; le composant conserve leur ordre et émet un événement pour chaque demande.
 
@@ -102,7 +102,50 @@ Une liste vide affiche [État vide](/fr/smart/feedback/empty-state/). `empty-tex
 :::example {id="smart-components/list/state-empty" label="Aucun message pour le moment"}
 :::
 
+### Erreur de chargement
+
+`loadFailed()` • `sf-list-retry` • [référence](#méthodes)
+
+Si la première page n’est pas arrivée, la liste n’affiche pas l’état vide mais
+une erreur : « Impossible de charger la liste » avec un bouton « Réessayer »
+(`kind: 'error'`), « Accès refusé » sans nouvel essai (`no-access`) ou la phrase
+de l’hôte (`refused`). « Réessayer » affiche de nouveau le chargement et envoie
+`sf-list-retry` ; le `setItems` suivant efface l’erreur.
+
+:::example {id="smart-components/list/state-failed" label="Erreur avec nouvel essai et accès refusé"}
+:::
+
 ## Comportement
+
+### Données d’une source
+
+`data-sf-source` • `data-sf-fields`
+
+Avec l’attribut `data-sf-source`, la liste lit elle-même la source sur le
+serveur : elle affiche le chargement, les lignes, l’état vide ou une erreur avec
+« Réessayer », et relance elle-même la lecture. Les rôles de la source
+déterminent quel champ de l’enregistrement devient le nom, l’adresse et l’image,
+et `data-sf-fields` les redéfinit. Une `sf-pagination` voisine avec
+`data-sf-for` parcourt la même source. Pour en savoir plus, voir
+[Données de la page](/fr/guide/smart-components/data/#données-de-la-page-data-sf-source).
+
+Le serveur peut imprimer la première réponse directement dans la liste, sous
+forme d’îlot `data-sf-data` : la liste affiche alors les lignes tout de suite et
+n’envoie pas de première requête.
+
+```html
+<sf-list label="Courrier" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "Facture de décembre", "from": "Comptabilité"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
 
 ### Ligne ouverte
 
@@ -216,6 +259,7 @@ Chaque méthode renvoie un résultat : `{outcome: 'applied'}` ou `{outcome: 're
 | `detach(args: object\|string)` | objet | Retire une ligne et déplace son focus sur une voisine. |
 | `rename(args: object\|string)` | objet | Commence à renommer une ligne, comme F2. |
 | `openMenu(args: object\|string)` | objet | Ouvre le menu d’actions de la ligne, comme « ⋯ » ou Maj+F10. |
+| `loadFailed(args: object)` | objet | La première lecture a échoué et il n’y a rien à montrer : à la place de l’état vide, une erreur, comme pour sf-search (sf-empty-state). `error` : source indisponible, « Réessayer » envoie `retry` ; `no-access` : accès refusé ; `refused` : phrase de l’hôte (`text`), rien à cliquer. Le `set-items` suivant l’efface. La source sf.data (`data-sf-source`) l’appelle elle-même. |
 | `clearSelection()` | objet | Efface la sélection (`selection` `many`) et émet `select`. Si la sélection est déjà vide, renvoie `empty`. |
 | `toggleChosen(args: object)` | objet | Sélectionne ou désélectionne une ligne comme un clic en mode sélection. `range` sélectionne la plage depuis la dernière ligne activée (Maj). L’opération est refusée si `selection` ne vaut pas `many` ou si la ligne est inconnue ou indisponible. |
 
@@ -228,6 +272,7 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | `sf-list-open` | `{ id: any, trigger: "pointer" \| "keyboard" }` | Demande d’ouverture par clic ou Entrée. L’application ouvre la ligne et renseigne `selected`. |
 | `sf-list-apply` | `{ action: string, scope: "entry" \| "selection", ids: array }` | Une action de ligne fournit `{action, scope: entry, ids}`. Une action de la barre de sélection (`selection` `many`) fournit `{action, scope: selection, ids}` avec les lignes sélectionnées. |
 | `sf-list-rename` | `{ id: any, text: string }` | Une ligne a été renommée sur place. Le nouveau nom est déjà visible. Annulez l’événement pour rétablir l’ancien. |
+| `sf-list-retry` | objet vide | « Réessayer » dans l’erreur (`load-failed error` ; vocabulaire §5, `retry`) : le composant affiche l’indicateur de chargement et l’hôte relance la même requête (la source sf.data le fait elle-même). Annuler l’événement laisse l’erreur. |
 | `sf-list-attach` | `{ files: array, skipped: array }` | Des fichiers ont été déposés sur la liste (`accept-files`). L’application décide comment les joindre. `skipped` identifie les dossiers ignorés. La liste n’envoie elle-même aucun fichier. |
 | `sf-list-select` | `{ chosen: array, count: number, total: number }` | La sélection a changé (`selection` `many`). L’événement contient les identifiants sélectionnés, leur nombre et le nombre total de lignes. Son nom dans le DOM est `sf-list-select`. |
 
@@ -235,13 +280,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-list>`, contrat `smart.list`, version `1.26.0` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-list>`, contrat `smart.list`, version `1.27.0` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Prototype susceptible d’évoluer dans les prochaines versions. Son fonctionnement exige une application connectée via le port. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc provisoire occupe la place du composant (le serveur émet `data-sf-skeleton="block"`). Ensuite, le composant affiche son propre contenu provisoire le temps de recevoir les données. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Annoncé comme une liste. Le composant fournit son nom accessible. Au clavier : `Tab`, `↑`, `↓`, `Home`, `End`, `Enter`, `F2`, `Shift+F10` et `touche de menu contextuel`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list` |
 
 ## Voir aussi
 

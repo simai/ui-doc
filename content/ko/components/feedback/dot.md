@@ -6,7 +6,7 @@ profile: reference
 
 # 상태 점
 
-:badge[sf-dot]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dot]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 상태 점은 사람이나 서비스의 가용성, 작업 진행 여부 및 결과를 색으로 표시합니다. 목록 행처럼 텍스트 [배지](/ko/components/feedback/badges/)를 넣기에 공간이 부족한 곳에 적합합니다.
 

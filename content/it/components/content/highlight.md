@@ -6,7 +6,7 @@ profile: reference
 
 # Evidenziazione del codice
 
-:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-highlight]{value=1.11.4 variant=outline scheme=on-surface size=1/2}
 
 Il componente evidenzia la sintassi nei blocchi `pre code` e aggiunge una superficie con una barra che mostra il nome del linguaggio e il pulsante di copia. Usalo per esempi di codice nella documentazione e nelle interfacce per sviluppatori. Per un identificatore breve all’interno di una frase usa il normale elemento `code`.
 

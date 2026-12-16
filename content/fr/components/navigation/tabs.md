@@ -6,7 +6,7 @@ profile: reference
 
 # Onglets
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Les onglets montrent une des sections liées en place. Gardez les étiquettes courtes et les sections de groupe qui décrivent le même objet. Pour un processus avec étapes commandées, utilisez [étapes](/fr/components/navigation/step/).
 

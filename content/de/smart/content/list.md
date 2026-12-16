@@ -5,7 +5,7 @@ description: "Zeigt interaktive Zeilen mit Gruppen, offener Zeile, Aktionen, Umb
 
 # Liste
 
-:badge[sf-list]{variant=outline scheme=on-surface size=1/2} :badge[1.26.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list]{value=1.27.0 variant=outline scheme=on-surface size=1/2}
 
 Die Liste eignet sich für Unterhaltungen, E-Mails, Vorlagen, Dateien, Mitglieder und Versionen, mit denen Sie arbeiten. Jede Zeile basiert auf Daten und zeigt einen Titel und bei Bedarf eine dezente zweite Zeile. Die Liste markiert die offene Zeile, bündelt Zeilenaktionen in einem Menü, unterstützt Umbenennen vor Ort und fordert weitere Seiten an. Die Anwendung lädt und sortiert die Daten. Die Liste verwendet ihre Reihenfolge und meldet Anfragen als Ereignisse.
 
@@ -102,7 +102,38 @@ Ohne Zeilen zeigt die Liste den [leeren Zustand](/de/smart/feedback/empty-state/
 :::example {id="smart-components/list/state-empty" label="Noch keine E-Mails"}
 :::
 
+### Ladefehler
+
+`loadFailed()` • `sf-list-retry` • [Referenz](#methoden)
+
+Ist die erste Seite nicht angekommen, zeigt die Liste keinen Leerzustand, sondern einen Fehler: „Liste konnte nicht geladen werden“ mit der Schaltfläche „Wiederholen“ (`kind: 'error'`), „Kein Zugriff“ ohne Wiederholung (`no-access`) oder den Satz des Hosts (`refused`). „Wiederholen“ zeigt erneut die Ladeanzeige und sendet `sf-list-retry`; das nächste `setItems` entfernt den Fehler.
+
+:::example {id="smart-components/list/state-failed" label="Fehler mit Wiederholung und kein Zugriff"}
+:::
+
 ## Verhalten
+
+### Daten aus einer Quelle
+
+`data-sf-source` • `data-sf-fields`
+
+Mit dem Attribut `data-sf-source` liest die Liste selbst eine Quelle auf dem Server: Sie zeigt Laden, Zeilen, Leerzustand oder einen Fehler mit „Wiederholen“ und wiederholt das Lesen selbst. Welches Feld eines Eintrags zu Name, Adresse und Bild wird, bestimmen die Rollen der Quelle, `data-sf-fields` überschreibt sie. `sf-pagination` mit `data-sf-for` daneben blättert durch dieselbe Quelle. Mehr dazu unter [Seitendaten](/de/guide/smart-components/data/#seitendaten-data-sf-source).
+
+Der Server kann die erste Antwort direkt in die Liste schreiben, als Insel `data-sf-data`: Dann zeigt die Liste die Zeilen sofort und sendet keine erste Anfrage.
+
+```html
+<sf-list label="Briefe" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "Rechnung für Dezember", "from": "Buchhaltung"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
 
 ### Offene Zeile
 
@@ -216,6 +247,7 @@ Zu jedem Attribut gehört eine Eigenschaft des Elements mit demselben Namen in c
 | `detach(args: object\|string)` | Objekt | Entfernt eine Zeile und setzt den Fokus auf eine benachbarte Zeile. |
 | `rename(args: object\|string)` | Objekt | Startet das Umbenennen wie F2. |
 | `openMenu(args: object\|string)` | Objekt | Öffnet Zeilenaktionen wie „⋯“ oder Umschalt+F10. |
+| `loadFailed(args: object)` | Objekt | Das erste Lesen ist fehlgeschlagen, und es gibt nichts anzuzeigen: statt des Leerzustands ein Fehler wie bei sf-search (sf-empty-state). `error`: Quelle nicht verfügbar, „Wiederholen“ sendet `retry`; `no-access`: kein Zugriff; `refused`: Satz des Hosts (`text`), nichts zu klicken. Das nächste `set-items` entfernt den Fehler. Die sf.data-Quelle (`data-sf-source`) ruft die Methode selbst auf. |
 | `clearSelection()` | Objekt | Hebt alle Auswahlen bei `selection="many"` auf und löst `select` aus. Ohne Auswahl wird `empty` als Ablehnungsgrund gemeldet. |
 | `toggleChosen(args: object)` | Objekt | Wählt eine Zeile aus oder ab. `range` markiert wie die Umschalttaste einen Bereich ab der zuletzt aktivierten Zeile. Die Methode verweigert die Aktion ohne `selection="many"` sowie bei unbekannten oder deaktivierten Zeilen. |
 
@@ -228,6 +260,7 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | `sf-list-open` | `{ id: any, trigger: "pointer" \| "keyboard" }` | Klick oder Eingabe fordert das Öffnen an. Die Anwendung öffnet die Zeile und aktualisiert `selected`. |
 | `sf-list-apply` | `{ action: string, scope: "entry" \| "selection", ids: array }` | Eine Zeilenaktion wurde gewählt (`scope: entry`) oder bei Mehrfachauswahl eine Aktion für die ausgewählten Zeilen (`scope: selection`). |
 | `sf-list-rename` | `{ id: any, text: string }` | Eine Zeile wurde an Ort und Stelle umbenannt. Der neue Name erscheint sofort. Das Abbrechen des Ereignisses stellt den vorherigen Namen wieder her. |
+| `sf-list-retry` | leeres Objekt | „Wiederholen“ im Fehler (`load-failed error`; Wörterbuch §5, `retry`): Die Komponente zeigt die Ladeanzeige, und der Host wiederholt dieselbe Anfrage (die sf.data-Quelle tut das selbst). Ein Abbrechen des Ereignisses lässt den Fehler stehen. |
 | `sf-list-attach` | `{ files: array, skipped: array }` | Dateien wurden auf eine Liste mit `accept-files` gezogen und sollen angehängt werden. `skipped` enthält übersprungene Ordner. Der Upload bleibt der Anwendung überlassen. |
 | `sf-list-select` | `{ chosen: array, count: number, total: number }` | Die Mehrfachauswahl hat sich geändert. Das Ereignis liefert die IDs, die Anzahl der ausgewählten Zeilen und die Gesamtzahl der Zeilen. |
 
@@ -235,13 +268,13 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 
 | | |
 |:---|:---|
-| Tag | `<sf-list>`, Vertrag `smart.list`, Version `1.26.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-list>`, Vertrag `smart.list`, Version `1.27.0` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert nur mit einer über einen Port verbundenen Anwendung und kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Beim Laden des Codes zeigt der Server einen Blockplatzhalter mit `data-sf-skeleton="block"`. Beim Laden der Daten zeigt die Komponente ihren eigenen Platzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Liste gelesen. Die Komponente vergibt den Namen. Tastatur: `Tab`, `↑`, `↓`, Pos1, Ende, Eingabe, F2, Umschalt+F10 und Kontextmenütaste. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list` |
 
 ## Siehe auch
 

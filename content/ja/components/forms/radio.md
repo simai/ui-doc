@@ -6,7 +6,7 @@ profile: reference
 
 # ラジオボタン
 
-:badge[sf-radio-button]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio-button]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 ラジオボタンは、グループ内の正確に1つのオプションを選択するときに使用します。独立したパラメータの場合は[チェックボックス](/ja/components/forms/checkbox/)、長いリストの場合はドロップダウンリストを使用してください。
 

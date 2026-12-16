@@ -42,7 +42,7 @@ description: "按时间列出订单或申请的各个阶段，在上方说明延
 
 ### 订单列表中的状态
 
-订单列表使用色调型[徽标](/zh-hans/components/feedback/badges/)显示状态。八个阶段按含义对应四种状态色：等待用户操作时使用警告色，正常推进时使用信息色，送达时使用成功色，取消时使用错误色。用阶段名称说明状态，颜色用于辅助识别。商品分类使用调色板中的独立固定色，通过 `--sf-badge-background-color` 设置，见[使用调色板颜色的徽标](/zh-hans/components/feedback/badges/#调色板中的颜色)。分类颜色与状态颜色分开使用。
+订单列表使用色调型[徽标](/zh-hans/components/feedback/badges/)显示状态。阶段多于颜色：八个阶段按含义对应四种状态色。等待用户操作时使用警告色，正常推进时使用信息色，送达时使用成功色，取消时使用错误色。阶段名称本身说明状态，颜色只起辅助作用。商品分类使用静态色板中的独立颜色，通过色调类 `sf-badge--<色调>` 设置，见[使用色板颜色的徽标](/zh-hans/components/feedback/badges/#调色板中的颜色)；分类颜色不与状态颜色混用。
 
 | 阶段 | 颜色 |
 |:---|:---|
@@ -93,7 +93,7 @@ description: "按时间列出订单或申请的各个阶段，在上方说明延
 | 紧凑卡片中的圆点标记 | [步骤导航](/zh-hans/smart/navigation/steps/) | `marker="dot"`、`size="1/2"` |
 | 历史记录包含操作者、时间、变更前后的值，可折叠连续操作 | [事件时间线](/zh-hans/smart/content/list-timeline/) | `items[].actor`、`change`、`collapse` |
 | 在阶段上方说明延迟或取消 | [提醒](/zh-hans/smart/feedback/alert/) | `status="warning"` 或 `"error"`，在 `supporting-text` 中说明原因 |
-| 列表中的订单状态与分类颜色 | [徽标](/zh-hans/components/feedback/badges/) | 使用 `sf-badge--tonal` 和对应状态类。分类颜色使用 `--sf-badge-background-color: var(--sf-<hue>-50--alfa-24)` |
+| 订单列表中的状态；分类使用独立颜色 | [徽标](/zh-hans/components/feedback/badges/) | 使用 `sf-badge--tonal` 和状态类；分类使用色调类 `sf-badge--<色调>` |
 
 ## 无障碍
 
@@ -119,7 +119,7 @@ description: "按时间列出订单或申请的各个阶段，在上方说明延
 4. 取消时将中止阶段标为 state: 'error'，在 text 中说明原因；后续阶段标为 state: 'skipped'，以虚线显示。上方用 sf-alert status="error" 显示“订单已于<日期>取消”、原因和退款安排。无需新建状态。
 5. 紧凑卡片使用 marker="dot" size="1/2"。
 6. 历史记录用 sf-list-timeline：actor、time、title、text 或 change {label, before, after}；用 collapse 折叠连续记录。
-7. 订单列表使用 sf-badge sf-badge--tonal 加上对应状态类：等待用户操作用 warning，正常推进用 info，已送达用 success，已取消用 error。分类使用调色板色阶：--sf-badge-background-color: var(--sf-<hue>-50--alfa-24)；--sf-badge-color: var(--sf-on-surface)。避免硬编码颜色。 -->
+7. 订单列表使用 sf-badge sf-badge--tonal 加上对应状态类：等待用户操作用 warning，正常推进用 info，已送达用 success，已取消用 error。分类使用色板色调类 sf-badge--<色调>（sf-badge--sky、sf-badge--pink）；避免硬编码颜色。 -->
 <sf-alert status="error" heading="订单已于 11 月 12 日取消"
   supporting-text="“陶制茶壶”已缺货。款项将在 3 天内退回原卡。"></sf-alert>
 <sf-steps layout="column" aria-label="订单状态" current="1" items='[

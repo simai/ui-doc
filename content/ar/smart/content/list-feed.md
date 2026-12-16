@@ -5,7 +5,7 @@ description: "اعرض المحادثات والتعليقات والأحداث 
 
 # موجز النشاط
 
-:badge[sf-list-feed]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-feed]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 يعرض موجز عمود قابل للتمرير مع إدخالات حديثة في الأسفل. استخدمه للمحادثات أو تعليقات المهام أو سجل الأنشطة أو السجلات أو تقدم المهمة. يحافظ على موضع القراءة عند وصول الإدخالات الأقدم أعلاه. تنتقل الإدخالات الجديدة إلى العرض فقط إذا كان القارئ موجودًا بالفعل في الأسفل أو كان الإدخال الجديد خاصًا به.
 
@@ -54,6 +54,16 @@ feed.setItems({items: await api.comments(taskId), options: {hasMore: true}});
 :::
 
 ## السلوك
+
+### البيانات من مصدر
+
+`data-sf-source` • `data-sf-fields`
+
+مع السمة `data-sf-source` يقرأ الشريط المصدر على الخادم بنفسه. ما دامت الصفحة الأولى قيد التحميل يظهر بدل الحالة الفارغة سطر بمؤشر دوّار «جارٍ تحميل السجلات». إذا فشلت القراءة: «تعذّر تحميل السجلات» مع «إعادة المحاولة» (الحدث `sf-list-feed-retry`)، أو «لا صلاحية وصول»، أو عبارة الخادم؛ والاستجابة بلا سجلات حالة فارغة عادية. من دون مصدر يشغّل الشيءَ نفسه الإعدادُ `loading` والطريقة `loadFailed()`. التفاصيل في [بيانات الصفحة](/ar/guide/smart-components/data/#بيانات-الصفحة-data-sf-source).
+
+```html
+<sf-list-feed label="سجل الطلب" data-sf-source="order-events" data-sf-endpoint="/data"></sf-list-feed>
+```
 
 ### الإدخالات السابقة
 
@@ -118,6 +128,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 |:---|:---|:---|:---|:---|
 | `changes` | string | `content` | `content`, `revision` | كيف يكتب اثنان من إدخال واحد مقارنة ( — 18.4). |
 | `has-more` | boolean | لا | — | التاريخ السابق موجود: يظهر الزر السابق، والوصول إلى القمة يطلب ذلك. |
+| `loading` | نعم/لا | لا | — | الصفحة الأولى قيد التحميل: بدل الحالة الفارغة يظهر sf-empty-state processing inline، ومؤشر دوّار و«جارٍ تحميل السجلات» (`loading-text`)، ولا يظهر أبدًا «لا توجد سجلات بعد». تنهيه `set-items` و`load-failed`. |
 | `label` | string | — | — | اسم المنطقة يمكن الوصول إليها؛ فارغة هي "تغذية" في لغة الصفحة. |
 | `live` | string | `polite` | `polite`, `off` | مؤدب: يتم الإعلان عن الإدخال النهائي من شخص آخر مرة واحدة. إيقاف: المضيف يعلن من خلال advertise ()، أو لا شيء. |
 | `items` | قائمة الكائنات | `[]` | — | الإدخالات في ترتيب العرض، الأقدم أولاً ؛ بيانات واضحة، ولكل منها معرف. |
@@ -145,6 +156,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 | `redraw(args?: object\|string)` | object | ارسم إدخالًا واحدًا مرة أخرى، أو جميعها، بعد تغيير مدخلات العارض الخاصة. |
 | `requestEarlier()` | object | اطلب تاريخًا سابقًا، كما يفعل الزر والوصول إلى القمة ؛ لا شيء أثناء وجود طلب خارج. |
 | `earlierFailed()` | object | المضيف لا يستطيع التحميل سابق التاريخ الزر هو قابل للضغط ثانية. |
+| `loadFailed(args: object)` | كائن | فشلت القراءة الأولى ولا شيء للعرض: بدل الحالة الفارغة يظهر خطأ كما في sf-search (sf-empty-state). `error`: المصدر غير متاح، و«إعادة المحاولة» ترسل `retry`؛ `no-access`: لا صلاحية وصول؛ `refused`: عبارة المضيف (`text`)، ولا شيء للنقر. يزيله `set-items` التالي. يستدعيه مصدر sf.data (`data-sf-source`) بنفسه. |
 | `scrollToLatest(args?: object)` | object | التمرير إلى الإدخال الأخير ؛ مع التركيز، ينتقل التركيز إليه. |
 | `announce(args: object\|string)` | object | قل شيئًا مرة واحدة من خلال منطقة البث المباشر المهذبة (قطع في 240 حرفًا). |
 | `isAtLatest()` | boolean | ما إذا كانت نهاية التغذية في الأفق. |
@@ -156,6 +168,7 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 | الحدث | `detail` | متى يُطلق |
 |:---|:---|:---|
 | `sf-list-feed-load-more` | `{ direction?: any, before: any }` | التاريخ السابق مطلوب:  — الاتجاه: قبل, قبل —. إلغاء هو previerFailed(). |
+| `sf-list-feed-retry` | كائن فارغ | «إعادة المحاولة» في الخطأ (`load-failed error`؛ القاموس §5، `retry`): يعرض المكوّن علامة التحميل، ويعيد المضيف الطلب نفسه (ويفعل مصدر sf.data ذلك بنفسه). إلغاء الحدث يُبقي الخطأ. |
 | `sf-list-feed-begun` | `{ id: any }` | وصل دخول متزايد (المفردات  —  5.2). |
 | `sf-list-feed-chunk` | `{ id: any, revision?: string }` | تغير دخول متزايد وتم رسمه مرة أخرى، في المكان. |
 | `sf-list-feed-completed` | `{ id: any }` | توقفت عن النمو كله. |
@@ -166,13 +179,13 @@ feed.addEventListener('sf-list-feed-load-more', async (event) => {
 
 | | |
 |:---|:---|
-| الوسم | `<sf-list-feed>`، عقد `smart.list-feed`، الإصدار `1.5.5` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-list-feed>`، عقد `smart.list-feed`، الإصدار `1.6.0` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. قد يتغيّر في الإصدارات اللاحقة ويتطلّب تطبيقًا متّصلًا عبر منفذ. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمنطقة صفحة. يحدد المكون اسمه الخاص. لوحة المفاتيح: `Tab`، `Enter`، `Space`، `↑`، `↓`، `Home`، `End`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-feed` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-feed` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-feed` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-feed` |
 
 ## انظر أيضًا
 

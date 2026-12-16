@@ -6,7 +6,7 @@ profile: reference
 
 # 占位符
 
-:badge[sf-placeholder]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-placeholder]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 占位符用于解释暂无数据、无搜索结果或分区尚未填入内容等空状态。若正在等待数据，请使用[骨架屏](/zh-hans/components/feedback/skeleton/)。要显示“准备中”（图标圆圈中显示加载指示器或百分比进度环），或使用内置的原因说明和操作按钮，请参阅[空状态智能组件](/zh-hans/smart/feedback/empty-state/)（`kind="processing"`、`value`）。
 

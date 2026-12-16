@@ -5,7 +5,7 @@ description: "Receba comentários, descrições ou avaliações em várias linha
 
 # Campo de texto multilinha
 
-:badge[sf-input-textarea]{variant=outline scheme=on-surface size=1/2} :badge[1.14.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-textarea]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 Use o campo de texto multilinha para comentários, descrições de tarefas, avaliações e mensagens. O rótulo, a dica e a mensagem de erro seguem o mesmo padrão do [Campo de texto](/pt-br/smart/forms/inputs/).
 
@@ -264,12 +264,12 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 | | |
 | :--- | :--- |
 | Tag | `<sf-input-textarea>`, contrato `smart.input-textarea`, versão `1.14.0` |
-| Distribuição | versão `ui-22467e65a6a9` do Framework |
+| Distribuição | versão `ui-87018fb0417e` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | Enquanto o código carrega, um bloco reserva o espaço do componente. O servidor inclui `data-sf-skeleton="block"` na marcação. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Exposto como campo de texto. Forneça rótulo ou `aria-label`. `Tab` dá acesso à edição multilinha nativa. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-textarea` |
-| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-textarea` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-textarea` |
+| Regra das classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-textarea` |
 
 ## Veja também
 

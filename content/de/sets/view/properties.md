@@ -5,7 +5,7 @@ description: "Zeigt die Felder eines Datensatzes in Abschnitten und Gruppen. Än
 
 # Datensatzkarte
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{value=1.33.2 variant=outline scheme=on-surface size=1/2}
 
 Die Datensatzkarte zeigt ein einzelnes Objekt, etwa eine Bestellung, ein Produkt,
 ein Profil oder die Einstellungen einer Website. Sie gliedert die Felder in
@@ -500,7 +500,7 @@ Weitere Attribute stehen in der API-Referenz.
 ## API-Referenz
 
 Die Referenz stammt aus dem Komponentenmanifest des Pakets `view`, Ausgabe
-`view-b3726e054f88`, für die Framework-Ausgabe `ui-22467e65a6a9`. Sie wird mit
+`view-b3726e054f88`, für die Framework-Ausgabe `ui-87018fb0417e`. Sie wird mit
 der Paketausgabe aktualisiert. Korrigieren Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine Eigenschaft in camelCase, beispielsweise

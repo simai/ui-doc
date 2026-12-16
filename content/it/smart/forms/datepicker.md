@@ -5,7 +5,7 @@ description: "Permette di scegliere data, data e ora, ora del giorno o intervall
 
 # Calendario
 
-:badge[sf-input-date]{variant=outline scheme=on-surface size=1/2} :badge[1.18.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-date]{value=1.18.2 variant=outline scheme=on-surface size=1/2}
 
 Il calendario permette di scegliere una data, un intervallo, una data con ora o un’ora del giorno. Puoi spostarti tra mesi e anni. Usalo quando la data è più facile da trovare nel calendario che da digitare. Se si lavora soprattutto da tastiera basta un [campo di input](/it/smart/forms/inputs/).
 
@@ -349,12 +349,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-input-date>`, contratto `smart.input-date` versione `1.18.2` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Di prova: può variare nelle future versioni; utilizzato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento compare un segnaposto a blocco. Il server imposta `data-sf-skeleton="block"`. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo annuncia una finestra di dialogo. Fornisci un’etichetta o `aria-label`. Comandi da tastiera: `Tab`, `Shift+Tab`, `Enter`, `Spazio`, `Esc`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `PageUp`, `PageDown`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-date` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-date` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-date` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-date` |
 
 ## Vedi anche
 

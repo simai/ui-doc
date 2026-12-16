@@ -6,7 +6,7 @@ profile: reference
 
 # ツリー
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 ツリーは階層的な構造——フォルダ、セクション、カテゴリ——を表示し、ブランチを展開・収めることができます。サイト内のページ間のナビゲーションでサブメニューを使用する場合は、[メニュー](/ja/components/navigation/menu/)を使用し、2段階の階層には通常、[リスト](/ja/smart/content/list-item/)が適しています。
 

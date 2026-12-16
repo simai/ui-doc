@@ -5,7 +5,7 @@ description: "0~100% 범위의 진행률을 연속형 막대로 표시합니다.
 
 # 진행 막대
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.8 variant=outline scheme=on-surface size=1/2}
 
 파일 업로드, 가져오기, 검사처럼 완료 비율을 알 수 있는 작업에는 진행률 막대를 사용하세요. 비율을 모르면 [스피너](/ko/smart/feedback/spinner/)를, 큰 단계로 나누어 보여 주려면 [단계형 진행 표시](/ko/smart/feedback/progress-scale/)를 사용합니다.
 
@@ -162,12 +162,12 @@ upload.addEventListener('load', () => {
 | | |
 |:---|:---|
 | 태그 | `<sf-progress-bar>`, 계약 `smart.progress-bar` 버전 `1.5.8` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 진행률 표시기로 읽습니다. 레이블 또는 `aria-label`가 필요합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-bar` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-bar` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-bar` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-bar` |
 
 ## 함께 보기
 

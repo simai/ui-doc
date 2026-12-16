@@ -5,7 +5,7 @@ description: "Zeigt wenige Aktionen zu einem Objekt und lässt sich mit den übl
 
 # Kontextmenü
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{value=1.29.1 variant=outline scheme=on-surface size=1/2}
 
 Das Kontextmenü zeigt eine kurze Liste von Aktionen für eine Seite, Tabellenzeile, Datei oder ein Profil. Die Einträge kommen aus Daten und lassen sich per Tastatur bedienen. `openFor` öffnet das Menü an einer Schaltfläche und verwaltet es danach. Für eine Formularauswahl verwenden Sie [Dropdown-Liste](/de/smart/navigation/dropdown/), für mehrere Einstellungen [Einstellungen](/de/smart/navigation/settings/).
 
@@ -57,6 +57,18 @@ Punkte können auch Daten in der Eigenschaft von `items` übertragen werden: jed
 Das Menü hat zwei Größen: `size="1/2"` (vorherigermaßen) und `size="1"`. Die Zeilen des Menüs mit der Höhe aus dem gleichen Größenfeld; von der Größe abhängen Text, Ikonen, Rückzüge, Suche und Keller.
 
 :::example {id="smart-components/context-menu/sizes" label="Menügrößen 1/2 und 1"}
+:::
+
+### Dichte
+
+`data-sf-density` • [Dichte](/de/guide/size-and-type/density/)
+
+Bei kompakter Dichte – `data-sf-density="compact"` an der Wurzel des Bildschirms oder des
+Bereichs – sinken die Menüzeilen zusammen mit Schaltflächen und Feldern um eine Stufe. Ein eigenes
+Dichteattribut gibt es nicht; ein ausdrückliches `size` hat Vorrang vor der Dichte. Auf dem Telefon sind beide
+Muster gleich: Dort wirkt die Dichte nicht.
+
+:::example {id="smart-components/context-menu/density" label="Normal und kompakt" preview=inline}
 :::
 
 ## Zustände
@@ -334,13 +346,13 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 
 | | |
 |:---|:---|
-| Tag | `<sf-menu-context>`, Vertrag `smart.menu-context` Version `1.28.2` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-menu-context>`, Vertrag `smart.menu-context` Version `1.29.1` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Es liegen keine Vorlagen vor. Weitere Informationen – [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Lesen Sie als Menü; Sie benötigen eine Beschriftung oder `aria-label`; mit der Taste: `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Leerzeichen`, `Esc`, `Tab`; Suchen Sie nach den ersten Buchstaben. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu-context` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu-context` |
 
 ## Siehe auch
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Quantidade
 
-:badge[sf-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-quantity]{value=1.10.2 variant=outline scheme=on-surface size=1/2}
 
 O campo de quantidade permite digitar um número ou ajustá-lo com os botões de menos e mais. Use-o para quantidades com limites, como itens, lugares ou participantes. Para texto livre, use um [campo de texto](/pt-br/components/forms/inputs/). Para um número com unidade e sem botões, use `sf-quantity--steppers-none`, com a linha `sf-quantity-row` e `sf-quantity-unit` após o número. O [campo de quantidade inteligente](/pt-br/smart/forms/quantity/) gera essa variante com `steppers="none"`. No modo `removable` para linhas do carrinho, o botão de menos vira uma lixeira no limite inferior e a página oferece a ação Desfazer.
 

@@ -5,7 +5,7 @@ description: "在有上下限的刻度上拖动滑块，选择单个数值或一
 
 # 范围滑块
 
-:badge[sf-slider-range]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider-range]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 范围滑块在一条刻度上提供一个或两个滑块，
 适合粗略调整价格、音量或距离。若需要输入精确数值，
@@ -229,12 +229,12 @@ price.setValue([10000, 30000]);
 | | |
 |:---|:---|
 | 标签 | `<sf-slider-range>`，契约 `smart.slider-range` 版本 `1.8.1` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，组件位置会显示块状占位元素（服务端输出 `data-sf-skeleton="block"`）。详见[代码加载前的占位框](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作滑块，须提供标签或 `aria-label`。支持键盘操作：`Tab`、`←`、`→`、`↑`、`↓`、`PageUp`、`PageDown`、`Home`、`End`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/slider-range` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-slider-range` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/slider-range` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-slider-range` |
 
 ## 另请参阅
 

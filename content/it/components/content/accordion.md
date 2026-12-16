@@ -6,7 +6,7 @@ profile: reference
 
 # Fisarmonica
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 La fisarmonica permette di aprire o chiudere ogni sezione dal suo titolo. Usala per accorciare pagine con sezioni indipendenti, come domande frequenti, dettagli o impostazioni, conservando la gerarchia dei titoli. Lascia sempre visibili i messaggi critici e l’azione da compiere quando è l’unica disponibile.
 

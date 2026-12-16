@@ -5,7 +5,7 @@ description: "Affiche les rubriques de la page et suit la lecture au défilement
 
 # Sommaire
 
-:badge[sf-contents]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-contents]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 Le sommaire renvoie aux rubriques d’une même page et indique la rubrique courante au fil du défilement. Ses quatre présentations conviennent à une documentation, une aide, un article long ou un formulaire de réglages. Pour passer à la page voisine, utilisez [Navigation entre pages](/fr/smart/navigation/pager/). Pour parcourir les rubriques du site, utilisez [Menu](/fr/smart/navigation/menu/).
 
@@ -251,12 +251,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-contents>`, contrat `smart.contents`, version `1.9.0` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Repère de navigation nommé par le composant. `Tab` parcourt les liens. `Enter` suit le lien puis place le focus sur la rubrique. Entrée ou Espace ouvre la liste repliable ; Échap la ferme et redonne le focus au bouton. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/contents` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-contents` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/contents` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-contents` |
 
 ## Voir aussi
 

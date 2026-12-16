@@ -5,7 +5,7 @@ description: "Crie o painel de propriedades do bloco selecionado com título, a�
 
 # Painel de propriedades do e-mail
 
-:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-inspector]{value=1.1.5 variant=outline scheme=on-surface size=1/2}
 
 O painel de propriedades permite configurar o bloco selecionado. Inclui cabeçalho, ações, trilha de navegação, abas, seções e os campos do editor. O aplicativo fornece o valor, o erro, a dica e o texto de exemplo de cada campo no idioma do usuário. Também gerencia os dados do e-mail, o armazenamento, as regras de endereço e a validação. O painel informa as ações do usuário e exibe o formulário atualizado. Coloque-o à direita da área de edição.
 

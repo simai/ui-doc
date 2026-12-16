@@ -112,16 +112,9 @@ O padrão antecede algumas implementações de componentes. Use os valores espec
 
 | Componente | Comportamento atual | Padrão |
 |:---|:---|:---|
-| [Lista](/pt-br/smart/content/list/) `sf-list` | A distância do ícone ao texto é de 28 px na densidade normal, 23 px na compacta e 22 px nos celulares, independentemente do tamanho. Na lista com borda, o ícone começa a 25 px da borda. Os títulos dos grupos não se alinham aos ícones nem ao texto. | H2: 12 · 8 · 8 px. H4 com um fundo de 4 px. Alinhar os títulos com os ícones. |
-| [Menu](/pt-br/smart/navigation/menu/) `sf-menu`, vertical | O intervalo entre ícones e textos é de 8 px normalmente e 4 px em densidade compacta. | H2: 12 · 8 · 8 px. |
-| [Retirada](/pt-br/smart/navigation/dropdown/) `sf-dropdown` | O valor inicia 25 px a partir da borda do campo. As opções começam a 16 px a cada tamanho, em um eixo diferente. | H4: 12 · 16 · 20 px para ambos os campos e opções. |
-| [Campos de entrada](/pt-br/smart/forms/inputs/) `sf-input` | Os valores iniciam 22 · 25 · 31 px da borda, com a borda fora do inset. O intervalo entre Ícones e valores é de 8 px. | H4: 12 · 16 · 20 px. H2: 12 px. |
-| [Abas](/pt-br/smart/navigation/tabs/) `sf-tabs`, aparência da linha | As abas têm intervalos de 20 · 24 · 32 px, nenhum espaçamento interno na aba e espaçamento interno separado no rótulo. | Toque em abas, use o espaçamento interno de botão e coloque o indicador sob o texto. |
-| [Controle segmentado](/pt-br/smart/actions/segmented/), faixa | Um segmento de 32 px usa o espaçamento interno do passo 1, colocando o seu texto 28 px da borda da pista. | Use o espaçamento interno de um passo mais compacto para um segmento dentro de uma faixa. |
+| [Lista suspensa](/pt-br/smart/navigation/dropdown/) `sf-dropdown` | O valor no campo fica a 12 · 16 · 20 da borda conforme o tamanho, e os itens da lista a 16 da borda em todos os tamanhos | H4: 12 · 16 · 20 tanto para o campo quanto para os itens |
 | [Tabela de conteúdo](/pt-br/smart/navigation/contents/) `sf-contents`, tamanho `1/2` | Nos telefones, o texto inicia 8 px da borda. A indentação é de 8 px nos telefones e na densidade compacta. | H4: 12 px nos três casos. |
-| [Árvore](/pt-br/smart/navigation/tree/) `sf-tree` | A indentação usa o `--sf-space-3` independentemente das colunas da linha. Nos telefones a seta infantil sobrepõe- se à seta pai. Tamanhos `1/2` e `2` não estão disponíveis. | Indent por uma coluna mais H2. Use tamanhos da escala compartilhada. |
 | Menu multinível | O texto alinha- se sob o texto pai apenas no segundo nível. | Alinhar o texto em todos os níveis. |
-| Menu de contexto e barras de rolamento do painel suspenso | Alça de 4 px e trilha de 12 px. | Use `--sf-scroll-thumb-width` (6 px) na alça e 14 px na trilha. |
 
 Alguns exemplos da documentação também usam `gap-2` (20 px) entre botões ou tags.
 

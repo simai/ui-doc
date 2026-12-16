@@ -6,7 +6,7 @@ profile: reference
 
 # شريط التمرير
 
-:badge[sf-scrollbar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-scrollbar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 كل منطقة قابلة للتمرير في SIMAI Framework تحصل تلقائيًا على نفس شريط التمرير. شريط التمرير هو 14 بكسل: 4 بكسل بين المحتوى والإبهام، وإبهام 6 بكسل، و 4 بكسل على حافة المنطقة. المسار شفاف، والإبهام له نهايات مدورة. يستخدم لون حدود السطح (`--sf-outline`) ويأخذ لون النص الثانوي للسطح أثناء الاحتفاظ به. تحتفظ المنطقة بمساحة للنص المخفي بحيث يبقى في مكانه عند إخفاء شريط التمرير.
 

@@ -5,7 +5,7 @@ description: "Una maniglia sul bordo del pannello regola la larghezza con il tra
 
 # Ridimensionamento
 
-:badge[sf-resizer]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-resizer]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 La maniglia permette di regolare la larghezza trascinando il bordo con il mouse, la penna o il dito, oppure usando le frecce della tastiera. Un doppio clic ripristina la larghezza iniziale. Puoi usarla per una colonna di menu, un pannello laterale o un elenco accanto a una vista di dettaglio.
 
@@ -214,13 +214,13 @@ Chiave `sf-resizer/<storage-key>`, versione del formato `v: 1`. Un «sì» nella
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-resizer>`, contratto `smart.resizer`, versione `1.5.2` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-resizer>`, contratto `smart.resizer`, versione `1.5.3` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle versioni successive. Funziona in Studio e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il lettore di schermo riconosce un separatore. Fornisci un’etichetta o `aria-label`. Comandi da tastiera: `←`, `→`, `Home`, `End`, `PageUp`, `PageDown`, `Enter`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/resizer` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-resizer` |
 
 ## Vedi anche
 

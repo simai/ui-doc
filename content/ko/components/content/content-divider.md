@@ -6,7 +6,7 @@ profile: reference
 
 # 구분선
 
-:badge[sf-divider]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-divider]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 구분선은 인접한 콘텐츠나 동작 그룹을 나눕니다. 단순한 구획에는 `<hr>`이면 충분합니다. ‘또는’이나 섹션 이름 같은 레이블, 버튼 또는 세로 구분선이 필요할 때 이 컴포넌트를 사용하세요.
 

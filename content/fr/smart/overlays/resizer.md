@@ -5,7 +5,7 @@ description: "Redimensionnez un panneau en faisant glisser sa poignée ou au cla
 
 # Redimensionnement
 
-:badge[sf-resizer]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-resizer]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 La poignée au bord du panneau permet de régler sa largeur à la souris, au stylet, au toucher ou avec les flèches du clavier. Un double-clic rétablit la largeur initiale. Elle convient à une colonne de navigation, un panneau latéral ou une liste à côté d’une fiche détaillée.
 
@@ -214,13 +214,13 @@ Clé `sf-resizer/<storage-key>`, version de format `v: 1`. Dans la colonne « Pr
 
 | | |
 |:---|:---|
-| Balise | `<sf-resizer>`, contrat `smart.resizer`, version `1.5.2` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-resizer>`, contrat `smart.resizer`, version `1.5.3` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant fonctionne dans Studio. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un séparateur. Fournissez un libellé ou `aria-label`. Commandes clavier : `←`, `→`, `Home`, `End`, `PageUp`, `PageDown` et `Enter`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/resizer` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-resizer` |
 
 ## Voir aussi
 

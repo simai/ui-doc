@@ -6,7 +6,7 @@ profile: reference
 
 # Schwebende Aktionsschaltfläche
 
-:badge[sf-fab]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-fab]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 Eine schwebende Aktionsschaltfläche (FAB) ist eine runde Schaltfläche mit Symbol für eine wichtige, häufig genutzte Aktion der aktuellen Ansicht, etwa einen Eintrag erstellen oder eine Nachricht verfassen. Für andere Aktionen ohne sichtbare Beschriftung eignet sich eine [Symbolschaltfläche](/de/components/actions/icon-buttons/).
 

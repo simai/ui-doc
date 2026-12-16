@@ -5,7 +5,7 @@ description: "Ermöglicht die Auswahl genau einer sichtbaren Option und übermit
 
 # Optionsfelder
 
-:badge[sf-radio]{variant=outline scheme=on-surface size=1/2} :badge[1.4.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-radio]{value=1.4.6 variant=outline scheme=on-surface size=1/2}
 
 Optionsfelder lassen genau eine Auswahl aus einer Gruppe zu, deren Optionen gleichzeitig sichtbar sind und einander ausschließen. Für unabhängige Optionen verwenden Sie [Kontrollkästchen](/de/smart/forms/checkbox/), für eine lange Liste eine [Dropdown-Liste](/de/smart/navigation/dropdown/).
 
@@ -165,12 +165,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-radio>`, Vertrag `smart.radio`, Version `1.4.6` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Optionsfeld gelesen. Es benötigt eine Beschriftung oder einen zugänglichen Namen. Tastatur: `Tab`, Pfeiltasten und Leertaste. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/radio` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-radio` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/radio` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-radio` |
 
 ## Siehe auch
 

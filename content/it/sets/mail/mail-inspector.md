@@ -5,7 +5,7 @@ description: "Il pannello modifica le proprietà dell’elemento selezionato nel
 
 # Pannello delle proprietà dell’email
 
-:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-inspector]{value=1.1.5 variant=outline scheme=on-surface size=1/2}
 
 Il pannello delle proprietà consente di configurare il blocco selezionato in un modulo con intestazione, azioni, percorso di navigazione, schede, sezioni e campi dell’editor. L’applicazione fornisce valori, errori, suggerimenti e segnaposto nella lingua dell’utente. Gestisce i dati dell’e-mail, l’archiviazione, le regole sugli indirizzi e la convalida. Il pannello comunica le azioni dell’utente e visualizza il modulo che l’applicazione restituisce. Posizionalo a destra dell’area di lavoro.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # مؤشّر الحالة
 
-:badge[sf-dot]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dot]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 تستخدم نقطة الحالة اللون للإشارة إلى ما إذا كان الشخص أو الخدمة متاحين أو كان العمل قيد التنفيذ أو انتهت العملية بنتيجة معينة. استخدمه في صفوف القوائم أو في أماكن أخرى حيث يشغل النص [شارة](/ar/components/feedback/badges/) مساحة كبيرة جدًا.
 

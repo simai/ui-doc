@@ -5,7 +5,7 @@ description: "Déclenchez une action avec un bouton qui associe un libellé, une
 
 # Boutons
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.20.0 variant=outline scheme=on-surface size=1/2}
 
 Un bouton enregistre, envoie ou ouvre une fenêtre. Des attributs règlent son style, sa couleur, sa taille, ses icônes et l’indicateur de chargement. Utilisez le composant lorsqu’un modèle ou un script crée le bouton et que son état évolue pendant l’utilisation.
 
@@ -97,7 +97,7 @@ Un lien conserve son comportement même s’il ressemble à un bouton : Entrée
 :::
 
 ```html
-<sf-button href="/ru/guide/" appearance="outline" text="Guide"></sf-button>
+<sf-button href="/fr/guide/" appearance="outline" text="Guide"></sf-button>
 ```
 
 Une adresse relative, une ancre, une URL HTTP ou HTTPS, une adresse e-mail ou un numéro de téléphone produisent un lien. Un protocole différent, comme FTP, conserve un bouton. Un lien désactivé ou en cours de chargement n’a pas d’adresse et ne permet pas de navigation.
@@ -463,8 +463,8 @@ Les touches représentées visuellement sont masquées aux lecteurs d’écran. 
 | `href` | chaîne de caractères | vide | — | Adresse de destination : le bouton devient un lien qui conserve son style de bouton et le comportement normal d’un lien, y compris l’ouverture dans un nouvel onglet. Les adresses relatives, `#ancre`, `http(s)`, `mailto` et `tel` sont acceptés. Avec une autre adresse, l’élément reste un bouton. `native-type`, `expanded` et `pressed` sont sans effet sur un lien. Un lien désactivé ou en cours de chargement ne permet pas de navigation. |
 | `target` | chaîne de caractères | vide | — | Destination du lien, comme `target` sur un lien natif : `_blank` ouvre un nouvel onglet. Sans effet sur un bouton. |
 | `rel` | chaîne de caractères | vide | — | Relation du lien, comme `rel` sur un lien natif. Un lien ouvert dans un nouvel onglet (`target="_blank"`) sans `rel` reçoit `noopener noreferrer` pour empêcher la nouvelle page de contrôler celle d’origine. Sans effet sur un bouton. |
-| `shortcut` | chaîne de caractères | vide | — | Raccourci affiché à la fin du bouton sous forme de touches discrètes de la couleur du libellé. Séparez les éléments par `+`, par exemple `mod+k` (⌘K sur Mac, Ctrl K ailleurs), `shift+mod+p`, `shift+/`, `/` ou `escape`. `mod` désigne Cmd sur Mac et Ctrl sur les autres systèmes. Le composant met les touches en forme et renseigne également `aria-keyshortcuts`. Laissez vide pour masquer les touches. |
-| `shortcut-listen` | oui/non | non | — | Active le bouton depuis toute la page avec le raccourci défini par `shortcut`. Un raccourci sans `mod`, `ctrl`, `alt` ni `meta` reste inactif pendant la saisie dans un champ. |
+| `shortcut` | chaîne de caractères | vide | — | Raccourci affiché à la fin du bouton sous forme de touches discrètes du composant kbd, de la couleur du libellé. Séparez les mots par +, par exemple `mod+k` (⌘K sur Mac, Ctrl K ailleurs), `shift+mod+p` (⇧⌘P, Ctrl Shift P), `shift+/`, `/` ou `escape`. `mod` désigne Cmd sur les plateformes Apple et Ctrl ailleurs. C’est la seule entrée : la page ne met pas les touches en forme. La valeur est aussi inscrite dans `aria-keyshortcuts` du bouton interne. L’id d’une action enregistrée dans `SF.shortcuts` (`block.duplicate`) affiche les touches de cette action. Laissez vide pour masquer les touches. |
+| `shortcut-listen` | oui/non | non | — | Le bouton écoute son raccourci sur la page et s’active avec lui comme par un clic, via le registre unique de la page (`SF.shortcuts`) : de deux boutons ayant le même raccourci, seul le plus récent parmi ceux qui peuvent être activés l’est. Un raccourci qui produit un caractère n’est pas entendu tant que le focus est dans un champ modifiable ; un id d’action est affiché, mais pas écouté. |
 | `shrink` | chaîne de caractères | `none` | `none`, `icon` | Réduction du bouton lorsque sa barre manque de place. `icon` conserve uniquement l’icône dans un carré de même hauteur au style `ghost`. Le nom est conservé (le texte du bouton sauf si `aria-label` le remplace), ainsi que `aria-keyshortcuts` et l’infobulle du Framework avec le texte et le raccourci (« Recherche ⌘K »). `none` empêche la réduction. `sf-header-site` avec `collapse="auto"` demande cette réduction via `data-shrunk` sur le composant hôte avant de réduire la navigation. Le bouton doit avoir une icône. |
 | `expanded` | oui/non | non | — | Pour un bouton qui ouvre un panneau ou un menu : `true` indique qu’il est ouvert et `false` qu’il est fermé. Les lecteurs d’écran annoncent cet état. Sans l’attribut, aucun état d’ouverture n’est annoncé. |
 | `pressed` | oui/non | non | — | État du bouton à bascule. `aria-pressed` sur le bouton interne s’accompagne d’une apparence enfoncée : fond `primary-container` et couleur associée, bordure `outline` conservée (sauf pour `ghost`, sans bordure) et icône pleine. Pour une bascule neutre, utilisez `outline` ou `ghost`. Un bouton sur fond plein (`default`), quelle que soit sa famille, utilise le niveau enfoncé de celle-ci, sa couleur et une icône pleine. Un autre style garde son apparence avec `aria-pressed` ; la console signale une fois que ce style ne convient pas à une bascule. Pour un choix unique parmi plusieurs options, utilisez sf-segmented. `pressed="false"` indique l’état inactif. Sans attribut, le bouton est ordinaire et aucun état de bascule n’est annoncé. |
@@ -510,14 +510,14 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-button>`, contrat `smart.button`, version `1.18.3` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-button>`, contrat `smart.button`, version `1.20.0` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran annoncent un bouton. Indiquez de préférence un libellé ou `aria-label`. Commandes au clavier : `Tab`, `Enter`, `Espace`, `↓`, `↑`, `Esc`. |
 | [Document de mise en page](/fr/guide/layouts/building/smart-component/#contrat-déclaratif) | nœud `smart.button` ; les propriétés correspondent aux attributs du tableau précédent, sauf `root-class`, `root-style`, `cycle` et `menu` |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button` |
 
 ### Pour les développeurs
 

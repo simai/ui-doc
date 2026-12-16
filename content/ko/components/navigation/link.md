@@ -6,7 +6,7 @@ profile: reference
 
 # 링크
 
-:badge[sf-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-link]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 링크는 다른 페이지나 페이지 안의 섹션, 파일로 이동합니다. 저장, 제출, 대화상자 열기처럼 현재 페이지에서 수행하는 작업에는 [버튼](/ko/components/actions/buttons/)을 사용하세요.
 

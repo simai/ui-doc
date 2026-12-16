@@ -5,7 +5,7 @@ description: "Switch site languages with a button that shows the current code an
 
 # Language selector
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{value=1.10.4 variant=outline scheme=on-surface size=1/2}
 
 The language selector lets visitors switch the site language. In a header, one button with an icon and the current code (“EN ▾”) opens a menu. Search appears at eight languages. On a settings page, show languages inline. In a form, use a field. Common placements include site headers and profile settings.
 
@@ -88,6 +88,18 @@ With `mode="inline"`, `labels="code"` shows codes such as EN · DE · AR. Each s
 Choose `size` from the shared scale: `1/3`, `1/2`, `1` (default), `2`, or `3`. The button and inline list match a [Button](/en/smart/actions/buttons/) of the same size. Menus use compact rows up to `1/2` and taller rows from `1`. In a site header, `1/2` matches the neighboring theme switch.
 
 :::example {id="smart-components/language/sizes" label="Sizes from 1/3 to 3" preview=inline}
+:::
+
+### Density
+
+`data-sf-density` • [density](/en/guide/size-and-type/density/)
+
+In compact density (`data-sf-density="compact"` on the root of a screen or
+panel), the language switcher moves down one step together with buttons and fields. There is no separate
+density attribute; an explicit `size` takes precedence over density. On phones both
+samples look the same: density does not apply there.
+
+:::example {id="smart-components/language/density" label="Regular and compact" preview=inline}
 :::
 
 ## States
@@ -211,7 +223,9 @@ In a crowded header, place Language alongside theme and text size in a [Settings
 
 ### In a footer
 
-In a footer, `trigger="name"` shows the language name as a link that inherits the local color and size. Use `size="1/2"` beside small footer text. It opens the same menu as the header button.
+In a footer, the language sits next to other links: `trigger="name"` shows
+the current language name as a link in the color and size of its place, so the small
+footer text also sets its size. It opens the same menu as the header button.
 
 :::example {id="smart-components/language/footer" label="Language in a footer" preview=sandbox log="change" log_console=true log_open=false}
 :::
@@ -235,10 +249,11 @@ Arabic, Hebrew, Persian, Urdu, and other right-to-left languages set `dir="rtl"`
 
 | Attribute | Type | Default | Values | Description |
 |:---|:---|:---|:---|:---|
-| `languages` | string | empty | — | The languages, as BCP 47 codes separated by spaces or commas: “ru en de ar”, “pt-BR”. Each is named in itself and in English: the names of the 56 languages the component supports ship with it (data/names.json, CLDR), the browser (Intl.DisplayNames) names any other. items, when given, takes its place |
-| `href` | string | empty | — | The address of the site in each language, as a pattern with {code}: “/{code}/” gives /ru/ and /en/. A language with its own href keeps it. A language with an href is followed, not applied in the page |
+| `languages` | string | empty | — | Languages as BCP 47 codes separated by spaces or commas: “ru en de ar”, “pt-BR”. Each is named in its own language and in English: names of the 56 supported languages ship with the component (`data/names.json`, CLDR), and the browser names any other (`Intl.DisplayNames`). A set `published` takes its place, and a set `items` takes the place of both. |
+| `published` | string | empty | — | The site's published languages as codes (“en ru ar”; each a locale, slug, or alias of the SIMAI language registry): the switcher of §6 of the localization standard (1.10.0). The list comes from the registry (`SF.locales`, core): published languages in registry order, each under its registry name in its own language, with the registry slug as the URL segment (zh-Hans becomes zh-hans) and the writing direction from the registry; a code not in the registry is skipped (owner decision C278). Takes the place of `languages`; a set `items` takes the place of both. With a core that does not publish the registry, the codes are read as `languages`. |
+| `href` | string | empty | — | The site URL in each language as a pattern: `{code}` is the BCP 47 language code, `{slug}` is its URL segment (the registry slug, `zh-hans`; otherwise the lowercase code), and `{path}` is the rest of this page's path. “/{code}/” gives /ru/ and /en/; “/{slug}/{path}” is the rule of §6 of the localization standard (1.10.0): on /ru/framework/button/?tab=api#props the English row leads to /en/framework/button/?tab=api#props, with the language segment replaced and the rest of the path, query, and anchor kept (if the page path does not start with a language, nothing is kept). A language with its own `href` keeps it. A language with a URL is navigated to rather than applied on the page, and its menu row is a real link: an anchor with this `href`, `hreflang`, and `aria-current="page"` on the language the page is open in. |
 | `missing` | string | empty | — | List codes whose translations are missing, such as `de fr`. They stay in the menu with a note that selecting one opens its language’s home page. |
-| `home` | string | empty | — | The address of the site's main page in each language, as a pattern with {code} (“/{code}/”): where a language of missing goes. Not set, a missing language goes to its own href |
+| `home` | string | empty | — | The URL of the site's home page in each language, as a pattern with `{code}` or `{slug}` (“/{slug}/”): where a language from `missing` leads. If not set, a missing language leads to its own `href`. |
 | `mode` | string | `auto` | `auto`, `inline`, `menu`, `search`, `field` | The look. auto: two languages and more are a button with the current code (“RU ▾”) and a menu (menu), eight and more the menu with search (search), on a phone a sheet at the bottom -- one button for every count. inline is the segmented switch, for a settings page where every language is in sight (the arrows move, Enter or Space chooses); field is a form field (sf-dropdown with its label above, C142 (8)); menu and search fix those looks. One language draws nothing in every mode |
 | `inline-max` | integer | `1` | 1 or greater | In auto mode, the most languages drawn as a segmented switch; 1, the default since 1.4.0, never: auto draws the button and menu from two languages. A settings page writes mode="inline" for the switch |
 | `search-from` | integer | `8` | 2 or greater | In auto mode, the number of languages from which the menu has a search field |
@@ -276,19 +291,19 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | Event | `detail` | When it fires |
 |:---|:---|:---|
-| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | A language was chosen: the request, sent before anything changes. Cancelled, nothing changes (the switch goes back) -- a site that navigates itself (a router, a Docara page that keeps its path) cancels it and goes. Not cancelled, the value is the code, remember keeps it, and the element goes to href, or with apply page applies the language to the page. The name to bind |
+| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | A language was chosen: the request, sent before anything changes. If canceled, nothing changes (the switcher reverts); a site that navigates itself (a router, a Docara page that keeps its path) cancels it and navigates. If not canceled, the value becomes the code, `remember` stores it, and the element navigates to `href` (a menu link row opened in a new tab does not send change) or, with `apply page`, applies the language to the page. The name to bind to. |
 
 ### About the component
 
 | | |
 |:---|:---|
-| Tag | `<sf-language>`, contract `smart.language` version `1.9.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-language>`, contract `smart.language` version `1.10.4` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a block skeleton (`data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Named radio group. In inline mode Tab reaches the selection, arrows and Home/End move focus, and Enter or Space selects. In menu mode Tab reaches the trigger. Enter or Space opens, arrows move, typing jumps to a language, Enter selects, and Escape restores focus to the trigger. The selected row is kept visible and receives focus without search. With search, the field receives focus and Down reaches the rows. A searchable phone sheet initially focuses the selected row to keep the keyboard closed. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/language` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-language` |
 
 ## See also
 

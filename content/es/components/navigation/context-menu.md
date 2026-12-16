@@ -6,7 +6,7 @@ profile: reference
 
 # Menú contextual
 
-:badge[sf-context-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.19.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-context-menu]{value=1.19.1 variant=outline scheme=on-surface size=1/2}
 
 El menú contextual reúne acciones que se aplican al objeto seleccionado, como una fila, un archivo o una tarjeta. El panel ajusta su ancho a la opción más larga. Para elegir un valor de un formulario, usa una [lista desplegable](/es/components/navigation/dropdown/).
 

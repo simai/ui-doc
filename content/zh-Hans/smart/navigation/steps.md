@@ -5,7 +5,7 @@ description: "显示顺序流程的各个阶段，区分已完成、当前和出
 
 # 步骤条
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.5.1 variant=outline scheme=on-surface size=1/2}
 
 步骤条适用于结账、绑定域名和配置向导等按顺序执行的流程。已完成步骤显示对勾，当前步骤突出显示，其余步骤排在后面。展示服务器任务的完成情况时使用[进度](/zh-hans/smart/feedback/progress-run/)；对于可以任意顺序执行的任务，用普通列表即可。
 
@@ -174,12 +174,12 @@ document.querySelector('#next').addEventListener('click', () => {
 | | |
 | :--- | :--- |
 | 标签 | `<sf-steps>`，契约 `smart.steps`，版本 `1.5.1` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 在加载代码时，智能组件位置显示为“块”模板（服务器输出 `data-sf-skeleton="block"`）。详情请参见 [代码加载前的盒装结构](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作列表，请提供标签或 `aria-label`。支持 `Tab`、`Enter` 和 `空格`。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/steps` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-steps` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/steps` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-steps` |
 
 ## 另请参阅
 

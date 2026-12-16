@@ -5,7 +5,7 @@ description: "마우스, 터치 또는 키보드로 항목 순서를 바꾸고 �
 
 # 드래그 앤 드롭
 
-:badge[sf-sortable]{variant=outline scheme=on-surface size=1/2} :badge[1.7.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-sortable]{value=1.7.6 variant=outline scheme=on-surface size=1/2}
 
 드래그로 목록의 항목을 재정렬하고 같은 그룹에 속한 다른 목록으로 옮기거나 라이브러리에서 복사할 수 있습니다. 마우스, 펜, 터치, 키보드를 지원합니다. 컴포넌트는 사용자의 의도를 알리고 페이지와 데이터는 앱이 변경합니다.
 
@@ -187,12 +187,12 @@ const detach = SF.Sortable.attach(table.tHead.rows[0], {
 | | |
 |:---|:---|
 | 태그 | `<sf-sortable>`, 계약 `smart.sortable` 버전 `1.7.6` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 별도 스크린 리더 역할은 없습니다. 레이블 또는 `aria-label`를 권장합니다. 키보드 조작은 `스페이스`, `Enter`, `↑`, `↓`, `←`, `→`, `Esc`, `Tab`, `+`, `Home`, `End`를 지원합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/sortable` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-sortable` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/sortable` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-sortable` |
 
 ## 함께 보기
 

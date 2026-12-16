@@ -6,7 +6,7 @@ profile: reference
 
 # النافذة الحوارية
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 استخدم مربع حوار مشروط لمهمة واحدة، مثل تأكيد إجراء أو إكمال نموذج قصير. الصفحة التي خلف مربع الحوار غير متوفرة أثناء فتحها. استخدم صفحة منفصلة لسير عمل طويل ومكتفي ذاتيًا أو [نخب](/ar/components/feedback/toast/) لرسالة لا تحتاج إلى قرار.
 

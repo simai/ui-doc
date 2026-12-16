@@ -5,7 +5,7 @@ description: "同一行内显示品牌、栏目、链接和工具，窄屏上使
 
 # 网站顶栏
 
-:badge[sf-header-site]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-site]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 网站顶栏在容器宽度内将品牌、栏目、链接与工具排成一行。在窄屏上，栏目和链接移入侧栏，可通过菜单按钮打开。SIMAI 的效果目录、文档站和门户均可使用同一顶栏。
 
@@ -28,7 +28,7 @@ description: "同一行内显示品牌、栏目、链接和工具，窄屏上使
     <a href="/docara/">Docara</a>
   </nav>
   <a slot="actions" href="https://github.com/simai">GitHub</a>
-  <sf-segmented slot="tools" appearance="track" theme-switch size="1/2" aria-label="主题"></sf-segmented>
+  <sf-segmented slot="tools" appearance="track" theme-switch aria-label="主题"></sf-segmented>
 </sf-header-site>
 ```
 
@@ -174,12 +174,12 @@ HTML 属性对应同名的驼峰式 JavaScript 属性，例如 `icon-start` 对�
 | | |
 |:---|:---|
 | 标签 | `<sf-header-site>`，契约 `smart.header-site`，版本 `1.17.1` |
-| 分发 | Framework 版本 `ui-22467e65a6a9` |
+| 分发 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，服务器通过 `data-sf-skeleton="block"` 显示区块占位。见[代码加载前的占位](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 作为网站顶栏朗读，由组件命名。`Tab` 依次移过标志、栏目、链接和工具。在菜单按钮上按 `Enter` 或空格打开侧栏；按 `Esc` 关闭并将焦点还给按钮。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-site` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-site` |
 
 ## 相关内容
 

@@ -5,7 +5,7 @@ description: "Select, create, rename, delete, and reset profiles in one panel. T
 
 # Profile picker
 
-:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-profile-picker]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 The profile picker manages menu profiles, record views, and other named profiles in one place. When closed, it looks like a field labeled “Profile: Standard.” Users can manage profiles directly in the open panel. The admin menu and Larena’s property view both use it.
 
@@ -140,12 +140,12 @@ Events fire on the element itself and bubble. Event names use verbs from the [sh
 | | |
 |:---|:---|
 | Tag | `<sf-profile-picker>`, contract `smart.profile-picker` version `1.9.3` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Trial component. It works in Studio, has yet to be tested in products, and may change in future releases. |
 | Before the code loads | A block skeleton reserves space while the code loads (the server writes `data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a menu. Provide a label or `aria-label`. Keyboard controls: ↑, ↓, Home, End, Enter, Space, F2, Delete, and Esc. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/profile-picker` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-profile-picker` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/profile-picker` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-profile-picker` |
 
 ## See also
 

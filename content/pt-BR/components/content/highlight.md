@@ -6,7 +6,7 @@ profile: reference
 
 # Destaque de sintaxe
 
-:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-highlight]{value=1.11.4 variant=outline scheme=on-surface size=1/2}
 
 Sintaxe com sinais de cores em blocos `pre code` e adicione uma superfície com uma barra de ferramentas que mostra a língua e um botão de cópia. Use-o para exemplos de código na documentação e interfaces de desenvolvedores. Use um elemento simples `code` para um identificador curto em linha.
 

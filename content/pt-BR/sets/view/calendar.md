@@ -5,7 +5,7 @@ description: "Mostre os registros por mês, semana, dia ou lista. Permita mover 
 
 # Calendário
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 O calendário mostra os registros por data, em uma grade mensal de seis semanas, em uma visão semanal ou diária por hora ou em uma lista agrupada por dia. Use o mouse, o toque ou o teclado para mover um registro ou ajustar sua duração pela borda. O calendário mostra a alteração de imediato. O aplicativo salva a alteração ou explica por que a rejeitou. Use o calendário quando a data for o principal critério de organização dos registros.
 
@@ -64,7 +64,7 @@ A rede tem uma parada de tabulação. Use as teclas de seta para mover por dia o
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `view` no lançamento `view-b3726e054f88`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `view` no lançamento `view-b3726e054f88`, construído contra o lançamento Framework `ui-87018fb0417e`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

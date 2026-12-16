@@ -6,7 +6,7 @@ profile: reference
 
 # 사이드 패널
 
-:badge[sf-drawer]{variant=outline scheme=on-surface size=1/2} :badge[1.22.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-drawer]{value=1.22.6 variant=outline scheme=on-surface size=1/2}
 
 드로어는 화면 가장자리에서 열리는 패널입니다. 기본 모달 패널은 페이지를 어둡게 덮고, `modal="false"`은 비모달, `docked`는 페이지의 고정 열, `placement="bottom"`는 바텀 시트입니다. 필터, 레코드 상세, 폼 도움말, 페이지 편집기의 블록 라이브러리 및 속성에 사용합니다. `modal`는 별도 모드가 아닌 일반 설정입니다.
 
@@ -292,13 +292,13 @@ profile: reference
 
 | | |
 |:---|:---|
-| 태그 | `<sf-drawer>`, 계약 `smart.drawer` 버전 `1.22.2` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-drawer>`, 계약 `smart.drawer` 버전 `1.22.6` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 다음 릴리스에서 변경될 수 있으며 제품에서 사용 중입니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 대화상자로 읽힙니다. 레이블 또는 `aria-label`이 필요합니다. 키보드에서는 `Tab`, `Shift+Tab`, `Esc`를 사용합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/drawer` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-drawer` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/drawer` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-drawer` |
 
 ## 함께 보기
 

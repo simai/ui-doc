@@ -57,7 +57,7 @@ Larena 또는 Pro 관리자 화면에서는 사이트의 설정 섹션마다 별
 | 요소 | 요소 | 설정 |
 |:---|:---|:---|
 | 관리 인터페이스의 디자인 | `sf-admin-shell` (SIMAI Admin 패키지) | `width="read"`; 설정의 섹션 - 콜론 "사이트"의 라인 `sf-admin-menu` |
-| 제목 및 경로 | [페이지 제목](/ko/smart/composite/page-header/) | `heading` - 섹션 이름; 길: 사이트 → "사이트 설정" |
+| 제목 및 경로 | [페이지 헤더](/ko/smart/composite/page-header/) | `heading`은 섹션 이름, 경로는 사이트 → ‘사이트 설정’ |
 | 형태 | [형태](/ko/smart/forms/form/) | `labels="start"`, `footer="sticky"`, `guard`를 사용합니다. `origin`는 안내 문구, 필드에는 `origin: {value}` 또는 `{locked, reason}`, 이메일 주소에는 `propertyType: "email"`를 사용합니다. |
 | 위험한 의미 | [모달 창](/ko/smart/overlays/modal/), [확인](/ko/smart/actions/confirm/) | `size="question"`; `sf-confirm appearance="window" status="danger"` |
 | 게시물 | [상태 표시](/ko/smart/feedback/alert-bar/), [변경 확인](/ko/smart/actions/confirm-change/) | `level: "info"`, `action` “확인”, `acknowledge` “게시” |

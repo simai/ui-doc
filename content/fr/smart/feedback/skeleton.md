@@ -5,7 +5,7 @@ description: "Réservez la place du contenu pendant son chargement avec des form
 
 # Squelette de chargement
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 Le squelette occupe la place du texte, d’un avatar, d’une image ou d’une carte avec des formes grises. Le lecteur reconnaît la disposition avant l’arrivée des données et le contenu apparaît sans décaler la page. Si la disposition est inconnue, utilisez [Indicateur de chargement](/fr/smart/feedback/spinner/). Si vous connaissez la part accomplie, utilisez [Barre de progression](/fr/smart/feedback/progress-bar/).
 
@@ -130,12 +130,12 @@ Le composant ne définit pas d’événements spécifiques. Pour les événement
 | | |
 |:---|:---|
 | Balise | `<sf-skeleton>`, contrat `smart.skeleton`, version `1.3.3` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Aucun rôle explicite pour les lecteurs d’écran. Selon le contexte, fournissez un libellé ou un `aria-label`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/skeleton` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-skeleton` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/skeleton` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-skeleton` |
 
 ## Voir aussi
 

@@ -5,7 +5,7 @@ description: "Présente des paires libellé-valeur pour un site, un serveur, une
 
 # Liste descriptive
 
-:badge[sf-list-description]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-description]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 La liste associe un libellé à chaque valeur : résumé d’un site, caractéristiques d’un serveur, en-tête de fiche, paramètres d’une tâche ou informations de licence. Une valeur peut être un lien, un chemin en caractères à chasse fixe avec un bouton de copie, ou être accompagnée d’un état et d’une précision. La page fournit les données. La liste se charge uniquement de les afficher.
 
@@ -90,7 +90,7 @@ Un trait fin entre les lignes facilite la lecture d’une longue liste ou d’un
 
 ### Valeur vide
 
-`empty-text` • valeur par défaut : « — » • [référence](#attributs)
+`empty-text` • valeur par défaut : « Non renseigné » • [référence](#attributs)
 
 Une valeur vide affiche `empty-text`, sans lien ni bouton de copie.
 
@@ -164,13 +164,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-list-description>`, contrat `smart.list-description`, version `1.4.1` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Balise | `<sf-list-description>`, contrat `smart.list-description`, version `1.4.2` |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme un groupe. Un libellé ou `aria-label` est recommandé. Tab parcourt les actions de section, les aides, les liens des valeurs, les boutons de copie, les actions d’élément et, avec `overflow="truncate"`, les valeurs tronquées. Entrée suit le lien ou active la commande. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-description` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-description` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-description` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-description` |
 
 ## Voir aussi
 

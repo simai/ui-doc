@@ -5,7 +5,7 @@ description: "Affiche le chemin de la racine du site à la page courante et repl
 
 # Fil d’Ariane
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.2.11]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.2.11 variant=outline scheme=on-surface size=1/2}
 
 Le fil d’Ariane situe une page dans la hiérarchie du site. Il présente les liens vers les rubriques parentes, puis le nom de la page courante. Un chemin trop long se replie automatiquement. Définissez-le par une chaîne ou des données structurées. À partir du troisième niveau, il permet de revenir directement à une rubrique parente.
 
@@ -159,12 +159,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-breadcrumbs>`, contrat `smart.breadcrumbs`, version `1.2.11` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement, le serveur réserve une ligne avec `data-sf-skeleton="line"`. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Repère de navigation à nommer par un libellé ou `aria-label`. Au clavier : `Tab` pour parcourir les commandes, `Enter` sur les liens, `Enter` ou `Espace` sur « … ». |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/breadcrumbs` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-breadcrumbs` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/breadcrumbs` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-breadcrumbs` |
 
 ## Voir aussi
 

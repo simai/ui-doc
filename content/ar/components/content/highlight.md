@@ -6,7 +6,7 @@ profile: reference
 
 # تلوين صياغة الشيفرة
 
-:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-highlight]{value=1.11.4 variant=outline scheme=on-surface size=1/2}
 
 بناء الجملة تسليط الضوء على الألوان الرموز في كتل `pre code` ويضيف سطح مع شريط أدوات يظهر اللغة وزر نسخ. استخدامه لأمثلة التعليمات البرمجية في الوثائق واجهات المطور. استخدام عنصر عادي `code` لمعرف مضمنة قصيرة.
 

@@ -5,7 +5,7 @@ description: "국기, 국가 번호, 국가별 입력 마스크로 전화번호�
 
 # 국가 코드
 
-:badge[sf-input-country]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-country]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 국가 번호 입력 필드는 국가 선택 버튼을 제공합니다. 전화번호 앞에 국기와 국가 번호를 표시하고 선택한 국가에 맞게 입력 마스크를 변경합니다. 국가 선택이 필요 없으면 마스크를 지정한 [입력 필드](/ko/smart/forms/inputs/)를 사용하세요.
 
@@ -214,12 +214,12 @@ phone.setState({iso2: 'KZ'});
 | | |
 |:---|:---|
 | 태그 | `<sf-input-country>`, 계약 `smart.input-country` 버전 `1.11.1` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 텍스트 필드로 읽습니다. 레이블 또는 `aria-label`를 권장합니다. 키보드 조작은 `Tab`, `Enter`, `스페이스`, `Esc`, `↓`, `↑`, `Home`, `End`와 첫 글자 검색을 지원합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-country` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-country` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-country` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-country` |
 
 ## 함께 보기
 

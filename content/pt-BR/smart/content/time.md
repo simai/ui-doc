@@ -5,7 +5,7 @@ description: "Apresente horários conforme o contexto: tempo decorrido na primei
 
 # Data e hora
 
-:badge[sf-time]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-time]{value=1.8.4 variant=outline scheme=on-surface size=1/2}
 
 O horário acompanha o contexto: na primeira hora, “28 minutos atrás”; no mesmo dia, a hora; no dia anterior, “ontem, 19h40”; no ano atual, dia e mês; e, para datas anteriores, o ano também. Passe o ponteiro ou pressione `Tab` para ver a data e a hora exatas. Use em mensagens, na indicação “Alterado em…” de um registro, em logs, versões de arquivos ou notificações. Os formatos compartilhados do SIMAI Framework usam o idioma da página.
 
@@ -134,12 +134,12 @@ O componente não define eventos próprios. Consulte [Modelo de componentes](/pt
 | | |
 |:---|:---|
 | Marca | `<sf-time>`, contrato `smart.time`, versão `1.8.4` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Usa o papel `time`. Forneça um rótulo ou `aria-label`. O `Tab` foca um tempo com uma dica de contexto de links ou botões externos e revela o horário completo. O `Escape` esconde-o. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/time` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-time` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/time` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-time` |
 
 ## Veja também
 

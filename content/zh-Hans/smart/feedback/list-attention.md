@@ -5,7 +5,7 @@ description: "列出需要人工处理的问题，最严重的问题排在前面
 
 # 待处理事项
 
-:badge[sf-list-attention]{variant=outline scheme=on-surface size=1/2} :badge[1.4.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-attention]{value=1.4.5 variant=outline scheme=on-surface size=1/2}
 
 在概览页面列出需要人工处理的问题，如服务器异常、站点检查、导入和迁移错误、更新准备情况、存储完整性或表单错误汇总。标题旁显示问题总数；每项包含状态、标题、一行说明和一个操作，严重问题排在前面。如果没有问题，列表可以完全隐藏且不占空间。
 
@@ -158,12 +158,12 @@ list.addEventListener('sf-list-attention-apply', async (event) => {
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-list-attention>`，契约 `smart.list-attention`，版本 `1.4.5` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段，后续版本可能调整。已按组件自身的使用场景编写文档并完成测试，尚未在产品中验证。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为页面区域，由组件设置名称。按 Tab 依次访问每项的对象链接、操作和“⋯”菜单，再到页脚的“重新检查”和“所有问题”。Enter 打开链接，Enter 或空格激活按钮。“⋯”菜单中使用方向键移动、Enter 选择、Escape 关闭并恢复焦点。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-attention` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-attention` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-attention` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-attention` |
 
 ## 另请参阅
 

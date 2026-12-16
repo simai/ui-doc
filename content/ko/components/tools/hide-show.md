@@ -6,7 +6,7 @@ profile: reference
 
 # 표시 및 숨기기
 
-:badge[sf-hide-show]{variant=outline scheme=on-surface size=1/2} :badge[1.0.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-hide-show]{value=1.0.3 variant=outline scheme=on-surface size=1/2}
 
 `sf-hide-show`은 SIMAI Framework에서 지원 종료 예정입니다. 2027년 1월 1일까지는 기존과 같은 모양과 동작을 유지하며, 페이지에서 처음 사용하면 `SF.deprecations`에 기록됩니다. 새 마크업에는 다음 방식을 사용하세요.
 

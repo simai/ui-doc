@@ -6,7 +6,7 @@ profile: reference
 
 # Mengeneingabe
 
-:badge[sf-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-quantity]{value=1.10.2 variant=outline scheme=on-surface size=1/2}
 
 Die Mengeneingabe übernimmt Zahlen von der Tastatur oder ändert sie mit Minus und Plus um die festgelegte Schrittweite. Sie eignet sich für Stückzahlen, Plätze, Personen und andere begrenzte Zahlenwerte. Für freien Text verwenden Sie ein [Textfeld](/de/components/forms/inputs/). Mit `sf-quantity--steppers-none` entsteht ein Feld ohne Schaltflächen und mit Einheit direkt hinter der Zahl (`sf-quantity-row`, `sf-quantity-unit`). Die [Smart-Mengeneingabe](/de/smart/forms/quantity/) erzeugt dieses Feld mit `steppers="none"`. Ihr Warenkorbmodus `removable` zeigt am Mindestwert einen Papierkorb anstelle von Minus. Die Seite kann das Entfernen rückgängig machen lassen.
 

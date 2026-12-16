@@ -5,7 +5,7 @@ description: "Configurez les blocs d’un courriel avec un panneau de propriét�
 
 # Panneau des propriétés du courriel
 
-:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-inspector]{value=1.1.5 variant=outline scheme=on-surface size=1/2}
 
 Le panneau de propriétés permet de configurer le bloc sélectionné avec un en-tête, des actions, un fil d’Ariane, des onglets, des sections et des champs. L’application fournit les valeurs, les erreurs, les indices et les textes de remplacement dans la langue de la personne. Elle gère les données de l’e-mail, le stockage, les règles d’adresse et la validation. Le panneau communique les actions et affiche le formulaire mis à jour. Placez-le à droite de l’aperçu.
 

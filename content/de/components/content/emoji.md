@@ -6,7 +6,7 @@ profile: reference
 
 # Emoji
 
-:badge[sf-emoji]{variant=outline scheme=on-surface size=1/2} :badge[1.1.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-emoji]{value=1.1.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-emoji` wird aus SIMAI Framework entfernt (C187 (8)). Die Komponente behält ihr Verhalten bis zum 2027-01-01 bei. Ihre erste Verwendung auf einer Seite wird in `SF.deprecations` protokolliert. Schreiben Sie Emojis in neuem HTML direkt als Zeichen, ohne CSS-Klasse. Verwenden Sie für Zustände und Aktionen [Symbole](/de/components/content/icons/) und Text.
 

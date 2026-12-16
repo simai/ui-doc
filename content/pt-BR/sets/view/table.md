@@ -5,7 +5,7 @@ description: "Apresente uma coleção do servidor em uma tabela com busca, filtr
 
 # Tabela
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{value=1.42.0 variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{value=1.41.0 variant=outline scheme=on-surface size=1/2}
 
 Use a visualização de dados para comparar muitos registros em uma tabela administrativa. A busca e os filtros aparecem acima da tabela. As linhas oferecem seleção e ações, e os controles de paginação ficam abaixo. O usuário pode personalizar as colunas. O aplicativo gerencia os dados, as permissões e as ações. A tabela mostra os dados recebidos e informa as solicitações do usuário.
 
@@ -226,6 +226,15 @@ A aplicação lida com transporte, sessões e proteção contra falsificação d
 Uma recusa ( `refused` ) significa acesso negado apenas quando o `reason` está ausente ou é `forbidden`, `access_denied`, `scope_denied`, ou uma razão de acolhimento que termina em `_access_denied` ou `_scope_denied`. Isso remove linhas, barra de ferramentas, seleção e Criar. Outras razões indicam um problema de consulta, por exemplo, `query_invalid` para uma pesquisa excessivamente longa ou filtro inválido. A lista exibe o `message` da aplicação ou ”Pedido falhou”, mantendo a barra de ferramentas, pesquisa e filtros disponíveis para correção. Não há notificação de sobreposição.
 - `reason` é uma razão de recusa ou indisponibilidade legível por máquina. A aplicação pode adicionar suas próprias cordas. Sem um host `message`, a vista usa mensagens localizadas para as razões da porta abaixo. O `message` da aplicação tem precedência.
 
+  | `reason` | Texto da visualização |
+  |:---|:---|
+  | `capability-not-provided` | O host não oferece suporte a esta ação. |
+  | `confirm_required` | É necessário confirmar esta ação primeiro. |
+  | `not-confirmed` | A ação foi cancelada. |
+  | `port-not-connected` | A fonte de dados não está conectada. |
+  | `no-base-revision` | As configurações ainda não podem ser salvas: a visualização não tem a versão atual delas. Atualize a visualização. |
+  | `record_invalid` | O registro não foi encontrado. |
+  | `forbidden` | Permissão insuficiente para esta ação. |
 | `reason` | Texto da operação | |:---|:---| | `capability-not-provided` | A aplicação não suporta esta ação. | | `confirm_required` | É necessário confirmar esta ação primeiro. | | `not-confirmed` | A ação foi cancelada. | | `port-not-connected` | A fonte de dados não está conectada. | | `no-base-revision` | As configurações ainda não podem ser salvas: a representação não possui a sua versão atual. Atualize a representação. | | `record_invalid` | O registro não foi encontrado. | | `forbidden` | Permissão insuficiente para esta ação. | | `stale-revision` | Os dados foram alterados. Atualize a representação e repita a ação.
 
 Por outras razões, a visão usa uma mensagem genérica baseada no tipo de resposta, como ”Ação recusada” para `refused`.
@@ -375,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## Referência da API
 
-Esta referência vem dos manifestos componentes no pacote `view`, lançamento `view-b3726e054f88`, construído com base na versão Framework `ui-22467e65a6a9`. Ele é atualizado com o lançamento. Para corrigir uma descrição, atualize o manifesto.
+Esta referência vem dos manifestos componentes no pacote `view`, lançamento `view-b3726e054f88`, construído com base na versão Framework `ui-87018fb0417e`. Ele é atualizado com o lançamento. Para corrigir uma descrição, atualize o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

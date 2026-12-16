@@ -5,7 +5,7 @@ description: "실제 주소로 연결하고 경로, 출처 또는 섹션 번호�
 
 # 참조 링크
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.3.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.3.6 variant=outline scheme=on-surface size=1/2}
 
 참조 링크는 실제 주소로 연결하고 그 옆에 경로, 출처, 문서 번호 같은 짧은 정보를 표시합니다. 독자가 이동할 위치를 미리 알아야 할 때 사용하세요. 본문의 일반 링크나 주소 없는 작업에는 필요하지 않습니다.
 
@@ -26,7 +26,7 @@ description: "실제 주소로 연결하고 경로, 출처 또는 섹션 번호�
 
 `label`는 보이는 링크 텍스트입니다. 동작보다 목적지를 구체적으로 적으세요. `text`는 경로, 도메인, 섹션 번호 등 옆에 표시할 정보입니다. 이동 가능한 링크에는 `href`가 필수입니다. 생략하면 레이블만 표시합니다. `label` 및 `text` 슬롯으로 레이블과 부가 정보를 마크업으로 바꿀 수 있습니다.
 
-`target`로 링크를 열 창을 지정합니다. 기본값은 `_self`입니다. 다른 창을 지정하면 컴포넌트가 `rel="noopener noreferrer"`을 자동으로 추가합니다.
+`target`로 링크를 열 창을 지정합니다. 기본값은 `_self`입니다. 다른 창을 지정하면 컴포넌트가 `rel="noopener noreferrer"`을 자동으로 추가합니다. `target="_blank"`이면 레이블 뒤에 새 탭 아이콘이 나타나고, 접근 가능한 이름에 페이지 언어로 ‘(새 탭에서 열림)’이 추가됩니다.
 
 ## 변형
 
@@ -84,12 +84,15 @@ description: "실제 주소로 연결하고 경로, 출처 또는 섹션 번호�
 
 ### 클릭
 
-`onClick(handler)`는 일반 `click` 이벤트에 핸들러를 등록합니다. 컴포넌트 자체 이벤트는 없습니다.
+`onClick(handler)`는 일반 `click` 이벤트에 핸들러를 등록합니다. 컴포넌트에는 자체 이벤트가 없습니다. 링크를 눌러 보세요. 예제의 핸들러가 이동을 취소하고 주소를 로그에 기록합니다.
+
+:::example {id="smart-components/reference-link/click" label="클릭 핸들러" preview=sandbox log_console=true log_open=false}
+:::
 
 ## 접근성
 
 - 링크의 접근 가능한 이름은 `label`입니다. 옆에 표시되는 `text`의 정보는 이름에 포함되지 않습니다. 이 정보가 없으면 링크를 이해하기 어려울 때는 두 의미를 담은 `aria-label`을 지정하세요.
-- 새 창을 여는 링크에는 두 번째 예제의 ‘소스 코드, 새 탭에서 열림’처럼 `aria-label`로 동작을 알려 주세요.
+- 새 탭에서 열리는 링크(`target="_blank"`)는 이를 직접 알립니다. 링크 이름에 ‘(새 탭에서 열림)’이 추가됩니다.
 - 아이콘은 장식용이며 스크린 리더에서 숨깁니다.
 - 링크에는 `Tab`로 한 번에 접근하고 `Enter`로 이동합니다. 비활성 링크는 `Tab` 순서에서 제외되며 `aria-disabled="true"`로 표시합니다.
 
@@ -137,12 +140,12 @@ description: "실제 주소로 연결하고 경로, 출처 또는 섹션 번호�
 | | |
 |:---|:---|
 | 태그 | `<sf-reference-link>`, 계약 `smart.reference-link` 버전 `1.3.6` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 링크로 읽습니다. 레이블 또는 `aria-label`를 권장합니다. 키보드 조작은 `Tab`입니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/reference-link` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-reference-link` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/reference-link` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-reference-link` |
 
 ## 함께 보기
 

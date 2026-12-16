@@ -5,7 +5,7 @@ description: "Zeigt eine wichtige Kennzahl mit Beschriftung, Änderung zum Vergl
 
 # Kennzahlkachel
 
-:badge[sf-tile-metric]{variant=outline scheme=on-surface size=1/2} :badge[1.6.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tile-metric]{value=1.6.4 variant=outline scheme=on-surface size=1/2}
 
 Eine Kennzahlkachel hebt auf einem Verwaltungsdashboard oder einer Übersichtsseite eine Zahl hervor, zum Beispiel die Serverauslastung, belegten Speicher, Besucherzahlen im Vergleich zur Vorwoche, die Länge einer Warteschlange oder belegte Lizenzplätze. Sie zeigt Beschriftung, Wert und Einheit, Änderung zum Vergleichszeitraum, Grenzwert mit Skala sowie Status und Hinweis.
 
@@ -172,12 +172,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-tile-metric>`, Vertrag `smart.tile-metric`, Version `1.6.4` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Blockförmiger Platzhalter, den der Server mit `data-sf-skeleton="block"` ausgibt. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Gruppe gelesen. Sie benötigt eine Beschriftung oder `aria-label`. Link und Schaltfläche haben einen `Tab`-Stopp. Eingabe öffnet den Link, Eingabe oder Leertaste aktiviert die Schaltfläche. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tile-metric` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tile-metric` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tile-metric` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tile-metric` |
 
 ## Siehe auch
 

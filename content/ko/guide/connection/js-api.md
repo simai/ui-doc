@@ -13,7 +13,7 @@ description: "window.SF에서 사용할 수 있는 공개 함수와 객체를 �
 
 ## 로드 단계별 공개 이름
 
-이 목록은 릴리스 `ui-22467e65a6a9`의 계약 파일 `core/contracts/public-js-api.json`을 기준으로 하며 릴리스와 함께 갱신됩니다.
+이 목록은 릴리스 `ui-87018fb0417e`의 계약 파일 `core/contracts/public-js-api.json`을 기준으로 하며 릴리스와 함께 갱신됩니다.
 
 ### 코어
 
@@ -38,6 +38,7 @@ description: "window.SF에서 사용할 수 있는 공개 함수와 객체를 �
 | `SF.icons` | 사용자가 선택할 수 있는 아이콘 목록을 제공합니다. | [아이콘 선택](/ko/guide/functions/person/icons/) |
 | `SF.language` | 페이지 전체의 언어와 컴포넌트에 추가한 번역을 관리합니다. | [페이지 언어](/ko/guide/functions/text/language/) |
 | `SF.loadRuntime` | 스마트 컴포넌트의 공통 실행 환경을 불러옵니다. 로더가 호출합니다. | [로딩과 공통 실행 환경](/ko/guide/smart-components/runtime/) |
+| `SF.locales` | SIMAI 언어 목록과 그중에서 시스템 언어를 고르는 기능입니다. | [페이지 언어](/ko/guide/functions/text/language/) |
 | `SF.longPress` | 목록, 카드, 보드에서 공통으로 사용하는 길게 누르기 동작을 처리합니다. | [길게 누르기](/ko/guide/functions/screen/long-press/) |
 | `SF.Mask` | 입력 필드에 마스크를 적용하고 값의 형식을 맞춥니다. | [입력 마스크](/ko/guide/functions/text/mask/) |
 | `SF.menu` | 버튼 옆이나 지정한 좌표에 페이지의 작업 메뉴를 열고 선택한 항목을 반환합니다. | [컨텍스트 메뉴](/ko/smart/navigation/context-menu/#페이지-메뉴) |
@@ -56,6 +57,7 @@ description: "window.SF에서 사용할 수 있는 공개 함수와 객체를 �
 | `SF.runtimeModule` | 빌드된 스마트 컴포넌트에 공통 실행 환경의 모듈을 제공합니다. | [로딩과 공통 실행 환경](/ko/guide/smart-components/runtime/) |
 | `SF.safeHref` | 링크 주소를 그대로 사용해도 되는지 확인합니다. | [외부 HTML 처리](/ko/guide/functions/text/sanitize-html/) |
 | `SF.sanitizeHtml` | 외부에서 받은 HTML을 페이지에 삽입하기 전에 정리합니다. | [외부 HTML 처리](/ko/guide/functions/text/sanitize-html/) |
+| `SF.shortcuts` | 페이지의 단축키: 등록, 충돌 처리, 키 기록. | [툴팁: 단축키](/ko/smart/feedback/tooltip/) |
 | `SF.tags` | 이름이 바뀐 스마트 컴포넌트의 이전 태그를 제공합니다. | [이름과 공통 용어](/ko/guide/smart-components/names/) |
 | `SF.workspace` | 목록, 본문, 패널로 구성된 작업 영역을 관리합니다. | [작업 영역 ](/ko/guide/layouts/building/workspace/) |
 

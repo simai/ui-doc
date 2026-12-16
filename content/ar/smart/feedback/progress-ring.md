@@ -5,7 +5,7 @@ description: "اعرض الجزء المكتمل بحلقة بحجم عنصر ا
 
 # حلقة التقدّم
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 تعرض حلقة التقدم قيمة من 0 إلى 100 في بصمة عنصر تحكم في شريط الأدوات أو الشريط الجانبي، أو حول الصورة الرمزية. لمهمة طويلة الأمد في نص الصفحة، استخدم [شريط التقدم](/ar/smart/feedback/progress-bar/). للعمل بدون اكتمال أي جزء معروف، استخدم [الدوارة](/ar/smart/feedback/spinner/).
 
@@ -173,12 +173,12 @@ ring.setAttribute('value-text', 'الملفات التي تم تحميلها');
 | | |
 |:---|:---|
 | الوسم | `<sf-progress-ring>`، عقد `smart.progress-ring` الإصدار `1.8.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كعداد. توريد تسمية أو `aria-label`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-ring` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-ring` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-ring` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-ring` |
 
 ## انظر أيضًا
 

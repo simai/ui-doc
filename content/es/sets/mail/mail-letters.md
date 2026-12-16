@@ -5,7 +5,7 @@ description: "Correos del usuario en el editor: búsqueda por nombre, ordenació
 
 # Lista de correos
 
-:badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-letters]{value=1.1.3 variant=outline scheme=on-surface size=1/2}
 
 La lista muestra los correos del usuario. Permite buscar por nombre, cambiar el orden y abrir un correo desde su fila. El menú ⋯ ofrece las opciones de copiar, cambiar el nombre y eliminar. La lista comunica la selección. La aplicación proporciona, guarda y modifica los correos. Usa la lista en la primera página del editor de correos.
 

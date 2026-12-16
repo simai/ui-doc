@@ -5,7 +5,7 @@ description: "Mostra un breve testo, una spiegazione facoltativa e una freccia. 
 
 # Suggerimento
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.5.6 variant=outline scheme=on-surface size=1/2}
 
 Un suggerimento mostra accanto a un elemento il valore di un cursore, la spiegazione di un numero o una scorciatoia da tastiera. È il componente associato, per esempio il [cursore di intervallo](/it/smart/forms/range-slider/), a rilevare il passaggio del puntatore e a posizionare e mostrare il suggerimento.
 
@@ -21,7 +21,7 @@ Per aprire un suggerimento al passaggio del puntatore su un pulsante o un campo,
 Imposta il testo da visualizzare:
 
 ```html
-<sf-tooltip appearance="dark" arrow="bottom-center" text="Salva le modifiche"
+<sf-tooltip appearance="dark" text="Salva le modifiche"
   supporting-text="Ctrl + S"></sf-tooltip>
 ```
 
@@ -99,12 +99,12 @@ Il componente non emette eventi propri. Per gli eventi comuni vedi [Modello del 
 | | |
 |:---|:---|
 | Tag | `<sf-tooltip>`, contratto `smart.tooltip`, versione `1.5.6` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Rilasciato e utilizzato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Viene annunciato come suggerimento e il componente assegna il nome. `Esc` chiude il suggerimento aperto lasciando il focus sul controllo. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tooltip` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tooltip` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tooltip` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tooltip` |
 
 ## Vedi anche
 

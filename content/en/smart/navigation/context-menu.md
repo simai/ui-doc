@@ -5,7 +5,7 @@ description: "Show a short list of actions for an object with standard menu keyb
 
 # Context menu
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{value=1.29.1 variant=outline scheme=on-surface size=1/2}
 
 A context menu presents a short list of actions for a page, table row, file, or profile. Users can navigate its items with the keyboard. Supply entries as data and call `openFor` to open a self-managed menu beside a button. For form values, use [Dropdown](/en/smart/navigation/dropdown/). For a dedicated settings panel, use [Settings](/en/smart/navigation/settings/).
 
@@ -57,6 +57,18 @@ Alternatively, set `items` to an array of `{component, props}` objects. For `com
 Choose `size="1/2"` (default) or `size="1"`. Rows match a field of the same size. Text, icons, padding, search, and footer scale together. Submenus inherit the parent menu size.
 
 :::example {id="smart-components/context-menu/sizes" label="Menu sizes 1/2 and 1"}
+:::
+
+### Density
+
+`data-sf-density` • [density](/en/guide/size-and-type/density/)
+
+In compact density (`data-sf-density="compact"` on the root of a screen or
+panel), menu rows move down one step together with buttons and fields. There is no separate
+density attribute; an explicit `size` takes precedence over density. On phones both
+samples look the same: density does not apply there.
+
+:::example {id="smart-components/context-menu/density" label="Regular and compact" preview=inline}
 :::
 
 ## States
@@ -334,13 +346,13 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-menu-context>`, contract `smart.menu-context` version `1.28.2` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-menu-context>`, contract `smart.menu-context` version `1.29.1` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Named menu. Supply a label or `aria-label`. Supports `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `Space`, `Esc`, `Tab`, and typeahead. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu-context` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu-context` |
 
 ## See also
 

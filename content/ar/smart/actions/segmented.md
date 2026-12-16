@@ -5,7 +5,7 @@ description: "اختر فترة أو طريقة عرض أو مرشّحًا أو 
 
 # عنصر الاختيار المقسّم
 
-:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{value=1.8.7 variant=outline scheme=on-surface size=1/2}
 
 يحدد عنصر التحكم المجزأ قيمة واحدة بالضبط ويطبقها على الفور، على سبيل المثال فترة إعداد التقارير أو طريقة عرض القائمة أو التصفية أو السمة. يستخدم النمط الافتراضي مسارًا مع مؤشر خلف الجزء المحدد. يستخدم البديل أزرارًا مرتبطة مع ملء على الزر المحدد. كلا النمطين لهما نفس سلوك التحديد وضوابط لوحة المفاتيح والأحداث ودعم النموذج.
 
@@ -389,13 +389,13 @@ group.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| الوسم | `<sf-segmented>`، عقد `smart.segmented` الإصدار `1.8.6` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-segmented>`، عقد `smart.segmented` الإصدار `1.8.7` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمجموعة راديو. توفير تسمية أو `aria-label`. ضوابط لوحة المفاتيح: `Tab`، `←`، `→`، `↑`، `↓`، `Home`، و`End`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/segmented` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-segmented` |
 
 ### ملاحظات للمطوّرين
 

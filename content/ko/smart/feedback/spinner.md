@@ -5,7 +5,7 @@ description: "회전하는 원호와 레이블로 남은 시간을 알 수 없�
 
 # 스피너
 
-:badge[sf-spinner]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-spinner]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 스피너는 서버 요청이나 보고서 준비처럼 진행 중이지만 남은 시간을 알 수 없는 작업을 표시합니다. 완료 비율을 알면 [진행 막대](/ko/smart/feedback/progress-bar/)를, 표시할 콘텐츠의 배치를 알면 [스켈레톤](/ko/smart/feedback/skeleton/)를 사용하세요. 스피너는 SIMAI Framework의 공통 로딩 표시기로, [버튼](/ko/smart/actions/buttons/#로딩) 및 [아이콘 버튼](/ko/smart/actions/icon-buttons/#로딩)도 `loading` 상태에서 같은 스피너를 표시합니다.
 
@@ -92,6 +92,11 @@ report.setAttribute('aria-busy', 'true');
 report.append(spinner);
 ```
 
+‘보고서 준비’를 누르세요. 영역에 `aria-busy="true"`가 설정되고, `announce`가 있는 스피너는 `role="status"`가 되어 화면 낭독기가 ‘보고서를 준비하는 중’을 한 번 읽습니다. 로그에 역할과 레이블이 표시되고, 3초 뒤 스피너 자리에 보고서가 나타납니다.
+
+:::example {id="smart-components/spinner/announce" label="대기 알림" preview=sandbox log_console=true log_open=false}
+:::
+
 ## 접근성
 
 - 레이블은 일반 텍스트로 읽힙니다. 스피너가 나타났을 때 스크린 리더가 레이블을 알리도록 하려면 `announce`를 지정하세요. 요소에 `role="status"` 및 `aria-live="polite"`가 적용됩니다. 목록의 스피너마다 알리는 대신 대기 영역별로 한 번만 알리세요.
@@ -139,12 +144,12 @@ report.append(spinner);
 | | |
 |:---|:---|
 | 태그 | `<sf-spinner>`, 계약 `smart.spinner` 버전 `1.5.4` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 상태 메시지로 읽습니다. 레이블 또는 `aria-label`를 권장합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/spinner` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-spinner` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/spinner` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-spinner` |
 
 ## 함께 보기
 

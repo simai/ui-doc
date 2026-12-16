@@ -5,7 +5,7 @@ description: "Verweist auf eine aufrufbare Adresse und zeigt daneben einen Pfad,
 
 # Referenzlink
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.3.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.3.6 variant=outline scheme=on-surface size=1/2}
 
 Der Referenzlink führt zu einer aufrufbaren Adresse und zeigt daneben eine kurze Zusatzinformation wie Pfad, Quelle oder Dokumentnummer. Verwenden Sie ihn, wenn Leserinnen und Leser das Ziel vorab erkennen sollen. Für gewöhnliche Links im Text oder Aktionen ohne Zieladresse genügt das jeweilige Standardelement.
 
@@ -26,7 +26,7 @@ Der Link braucht eine Beschriftung und eine Adresse:
 
 `label` ist der sichtbare Linktext. Benennen Sie darin das Ziel. `text` ergänzt Angaben wie Pfad, Domain oder Abschnittsnummer. `href` ist für einen aktiven Link erforderlich. Ohne Adresse erscheint die Beschriftung als gewöhnlicher Text. Die Slots `label` und `text` nehmen entsprechendes Markup auf.
 
-`target` legt das Zielfenster fest, standardmäßig `_self`. Für ein anderes Fenster ergänzt die Komponente `rel="noopener noreferrer"`.
+`target` legt das Zielfenster fest, standardmäßig `_self`. Für ein anderes Fenster ergänzt die Komponente `rel="noopener noreferrer"`. Bei `target="_blank"` erscheint nach der Beschriftung ein Symbol für einen neuen Tab, und der zugängliche Name erhält in der Sprache der Seite den Zusatz „(öffnet sich in einem neuen Tab)“.
 
 ## Varianten
 
@@ -84,12 +84,15 @@ Mit `size` (`1/2`, `1`, `2`) erhält der Link dieselbe Größe wie ein Formularf
 
 ### Aktivierung
 
-`onClick(handler)` registriert einen Handler für das gewöhnliche Ereignis `click`. Die Komponente löst keine eigenen Ereignisse aus.
+`onClick(handler)` bindet einen Handler an das gewöhnliche Ereignis `click`; eigene Ereignisse hat die Komponente nicht. Klicken Sie auf den Link: Der Handler des Beispiels bricht die Navigation ab und schreibt die Adresse ins Protokoll.
+
+:::example {id="smart-components/reference-link/click" label="Klick-Handler" preview=sandbox log_console=true log_open=false}
+:::
 
 ## Barrierefreiheit
 
 - `label` bestimmt den zugänglichen Linknamen. Der Zusatz aus `text` steht daneben und ist kein Teil des Namens. Ist der Link ohne diesen Zusatz unverständlich, fassen Sie beides in `aria-label` zusammen.
-- Beim Öffnen in einem neuen Fenster weist `aria-label` darauf hin, etwa im zweiten Beispiel mit „Quellcode, öffnet sich in einem neuen Tab“.
+- Ein Link in einem neuen Tab (`target="_blank"`) weist selbst darauf hin: Sein Name erhält den Zusatz „(öffnet sich in einem neuen Tab)“.
 - Das Symbol ist dekorativ und vor Screenreadern verborgen.
 - Mit `Tab` erreichen Sie den Link, mit `Enter` öffnen Sie ihn. Deaktivierte Links stehen nicht in der Tab-Reihenfolge und haben `aria-disabled="true"`.
 
@@ -137,12 +140,12 @@ Die Komponente löst keine eigenen Ereignisse aus. Gemeinsame Ereignisse stehen 
 | | |
 |:---|:---|
 | Tag | `<sf-reference-link>`, Vertrag `smart.reference-link`, Version `1.3.6` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Die Komponente wird als Link gelesen. Verwenden Sie eine Beschriftung oder `aria-label`. Sie ist mit `Tab` erreichbar. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/reference-link` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-reference-link` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/reference-link` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-reference-link` |
 
 ## Siehe auch
 

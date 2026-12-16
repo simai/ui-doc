@@ -5,7 +5,7 @@ description: "استقبل قيمة من سطر واحد مع تسمية وتل�
 
 # الحقل النصّي
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 يقبل حقل النص اسمًا أو عنوان بريد إلكتروني أو كلمة مرور أو رقم هاتف أو URL أو استعلام بحث على سطر واحد. يوفر تسمية وتلميح ورسالة خطأ ويقدم قيمته مثل حقل النموذج الأصلي.
 
@@ -318,12 +318,12 @@ email.focus();
 |  |  |
 |:--- |:--- |
 | الوسم | `<sf-input>`، عقد `smart.input` الإصدار `1.17.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بمساحة المكون أثناء تحميل الكود. يكتب الخادم `data-sf-skeleton="block"`. انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كحقل نص. قم بتوفير تسمية أو `aria-label`. دعم لوحة المفاتيح: `Tab` وتحرير النص القياسي. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input` |
 
 ## انظر أيضًا
 

@@ -6,7 +6,7 @@ profile: reference
 
 # バッジ
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.15.1 variant=outline scheme=on-surface size=1/2}
 
 バッジは、項目の横にステータス、カテゴリ、件数を短く示します。操作にはボタンやフィルターを、詳しい説明には[アラート](/ja/components/feedback/alerts/)を使います。文字を添えずに状態を示すには[ステータスドット](/ja/components/feedback/dot/)を使います。
 
@@ -52,9 +52,9 @@ profile: reference
 
 ### パレットの色
 
-`--sf-badge-background-color`, `--sf-badge-color` • [参照](#変数)
+`sf-badge--<色名>` • [参照](#クラス)
 
-カタログの分類やプロジェクトのラベルなど、データで色が決まる場合は、静的パレットの色名（`teal`、`pink`、`violet` など）を使います。背景にはトーン 50、アルファ値 24 のトークン（例：`--sf-teal-50--alfa-24`）、文字には `--sf-on-surface` を指定すると、ライトテーマでもダークテーマでも読みやすくなります。`#00838f` のような色コードを直接指定せず、成功やエラーには状態を表すクラスを使います。マークアップは HTML タブで確認できます。
+カタログの分類やプロジェクトのラベルなど、データで色が決まる場合は、[静的パレット](/ja/guide/colour/palettes/#固定パレット)の色を色名のクラスで指定します。`sf-badge--teal`、`sf-badge--pink`、`sf-badge--violet` のように、`red` から `gray` までの十六の色名すべてに使えます。クラスが背景（トーン 50、塗りの段階 24：`--sf-teal-50--alfa-24`）と文字色 `--sf-on-surface` を設定するため、バッジはライトテーマでもダークテーマでも同じように読めます。`#00838f` のような色コードを直接指定せず、成功やエラーなどの状態には状態クラスを使います。状態クラスがあるとき、色名のクラスは効きません。マークアップは HTML タブで確認できます。
 
 :::example {id="components/badges/palette" label="パレットの色を使ったバッジ"}
 :::

@@ -5,7 +5,7 @@ description: "view セットの sf-view-cards はカバー、名前、最大四�
 
 # カード
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 カードビューでは、利用可能な幅に合わせた列数のグリッドにレコードを並べます。各カードの内容はファイルフィールドにある表紙画像、タイトル、最大4つのフィールドです。「もっと表示」を押すと、アプリケーションから追加のレコードを取得し、末尾に追加します。商品、写真、表紙のある文書など、画像で見分けられるレコードに使用してください。
 
@@ -71,7 +71,7 @@ description: "view セットの sf-view-cards はカバー、名前、最大四�
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `view` 放出 `view-b3726e054f88` フレームワークの発行について `ui-87018fb0417e` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

@@ -5,7 +5,7 @@ description: "데이터에서 행을 만들고 날짜 또는 키별 그룹, 열�
 
 # 목록
 
-:badge[sf-list]{variant=outline scheme=on-surface size=1/2} :badge[1.26.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list]{value=1.27.0 variant=outline scheme=on-surface size=1/2}
 
 대화, 메일, 템플릿, 파일, 구성원, 버전처럼 개별 항목에 작업을 수행하는 목록입니다. 데이터에서 제목과 보조 텍스트가 있는 행을 만들고, 열린 행을 표시하며, 행 작업을 공통 메뉴로 모읍니다. 목록 안에서 이름을 바꾸거나 다음 페이지를 요청할 수 있습니다. 사이트가 행을 불러오고 정렬하며 목록은 전달된 순서를 유지하고 요청을 이벤트로 보냅니다.
 
@@ -102,7 +102,38 @@ list.setItems({items: await api.letters(), options: {hasMore: true}});
 :::example {id="smart-components/list/state-empty" label="아직 메일이 없습니다"}
 :::
 
+### 로딩 오류
+
+`loadFailed()` • `sf-list-retry` • [참조](#메서드)
+
+첫 페이지가 도착하지 않으면 목록은 빈 상태 대신 오류를 표시합니다. ‘다시 시도’ 버튼이 있는 ‘목록을 불러오지 못했습니다’(`kind: 'error'`), 다시 시도 없는 ‘접근 권한이 없습니다’(`no-access`) 또는 호스트의 문구(`refused`)입니다. ‘다시 시도’를 누르면 다시 로딩을 표시하고 `sf-list-retry`를 보냅니다. 다음 `setItems`가 오류를 없앱니다.
+
+:::example {id="smart-components/list/state-failed" label="다시 시도가 있는 오류와 접근 권한 없음"}
+:::
+
 ## 동작
+
+### 소스의 데이터
+
+`data-sf-source` • `data-sf-fields`
+
+`data-sf-source` 속성이 있으면 목록이 서버의 소스를 직접 읽습니다. 로딩, 행, 빈 상태 또는 ‘다시 시도’가 있는 오류를 표시하고 읽기도 직접 다시 시도합니다. 레코드의 어떤 필드가 이름, 주소, 이미지가 될지는 소스의 역할이 정하며 `data-sf-fields`로 재정의할 수 있습니다. 옆에 둔 `data-sf-for` 속성의 `sf-pagination`이 같은 소스를 넘깁니다. 자세한 내용은 [페이지 데이터](/ko/guide/smart-components/data/#페이지-데이터-data-sf-source)를 참고하세요.
+
+서버는 첫 응답을 `data-sf-data` 아일랜드로 목록 안에 직접 출력할 수 있습니다. 그러면 목록은 행을 바로 표시하고 첫 요청을 보내지 않습니다.
+
+```html
+<sf-list label="메일" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "12월 청구서", "from": "회계팀"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
 
 ### 열린 행
 
@@ -216,6 +247,7 @@ list.addEventListener('sf-list-open', (event) => {
 | `detach(args: object\|string)` | 객체 | 행 하나를 제거하고 포커스를 인접 행으로 옮깁니다. |
 | `rename(args: object\|string)` | 객체 | F2처럼 목록 안에서 행 이름 변경을 시작합니다. |
 | `openMenu(args: object\|string)` | 객체 | 행의 ⋯ 또는 Shift+F10처럼 작업 메뉴를 엽니다. |
+| `loadFailed(args: object)` | 객체 | 첫 읽기에 실패해 표시할 내용이 없습니다. 빈 상태 대신 sf-search와 같은 오류(sf-empty-state)를 표시합니다. `error`: 소스를 사용할 수 없음, ‘다시 시도’가 `retry`를 보냄. `no-access`: 접근 권한 없음. `refused`: 호스트의 문구(`text`), 누를 버튼 없음. 다음 `set-items`가 오류를 없앱니다. sf.data 소스(`data-sf-source`)는 직접 이 메서드를 호출합니다. |
 | `clearSelection()` | 객체 | 모든 행의 선택(`selection` `many`)을 해제하고 `select`을 보냅니다. 선택된 행이 없으면 거부합니다(`empty`). |
 | `toggleChosen(args: object)` | 객체 | 선택 모드에서 클릭한 것처럼 행을 선택하거나 해제합니다. `range`은 마지막 클릭 행부터 범위를 선택합니다(Shift). `selection`가 `many`이 아니거나 알 수 없는 행, 비활성 행이면 거부합니다. |
 
@@ -228,6 +260,7 @@ list.addEventListener('sf-list-open', (event) => {
 | `sf-list-open` | `{ id: any, trigger: "pointer" \| "keyboard" }` | 클릭 또는 Enter로 행 열기를 요청했습니다. 앱이 행을 열고 `selected`을 설정합니다. |
 | `sf-list-apply` | `{ action: string, scope: "entry" \| "selection", ids: array }` | 행 작업 하나(`{action, scope: entry, ids}`) 또는 선택 막대 작업(`selection` `many`)을 선택했습니다. 후자는 선택한 행과 함께 `{action, scope: selection, ids}`를 보냅니다. |
 | `sf-list-rename` | `{ id: any, text: string }` | 행의 이름이 바뀌었고 새 이름이 즉시 표시됩니다. 이벤트를 취소하면 원래 이름으로 돌아갑니다. |
+| `sf-list-retry` | 빈 객체 | 오류의 ‘다시 시도’(`load-failed error`, 용어집 §5, `retry`): 컴포넌트가 로딩 표시를 보여 주고 호스트가 같은 요청을 다시 보냅니다(sf.data 소스는 직접 처리). 이벤트를 취소하면 오류가 그대로 남습니다. |
 | `sf-list-attach` | `{ files: array, skipped: array }` | 파일을 목록에 끌어 놓았습니다(`accept-files`). 첨부 요청이며 `skipped`는 건너뛴 폴더를 알려 줍니다. 실제 업로드는 앱이 담당합니다. |
 | `sf-list-select` | `{ chosen: array, count: number, total: number }` | 선택이 바뀌었습니다(`selection` `many`). 선택된 행 ID, 선택 수, 전체 행 수를 전달합니다. DOM 이벤트 이름은 `sf-list-select`입니다. |
 
@@ -235,13 +268,13 @@ list.addEventListener('sf-list-open', (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-list>`, 계약 `smart.list` 버전 `1.26.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-list>`, 계약 `smart.list` 버전 `1.27.0` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 기능으로 향후 버전에서 변경될 수 있습니다. 포트를 통해 연결된 앱에서만 작동합니다. |
 | 코드 로드 전 | 코드 로딩 중에는 컴포넌트 위치에 ‘블록’ 자리표시자가 보입니다(서버에서 `data-sf-skeleton="block"` 출력). 데이터를 기다리는 동안에는 컴포넌트의 자체 자리표시자를 표시합니다. 자세한 내용은 [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)를 참고하세요. |
 | 접근성 | 목록으로 읽히며 이름은 컴포넌트가 지정합니다. 키보드에서는 `Tab`, `↑`, `↓`, `Home`, `End`, `Enter`, `F2`, `Shift+F10`, `메뉴 키`를 사용합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list` |
 
 ## 함께 보기
 

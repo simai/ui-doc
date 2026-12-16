@@ -6,7 +6,7 @@ profile: reference
 
 # Karte
 
-:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-card]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 Eine Karte fasst zusammengehörige Inhalte wie Überschrift, Absatz, Liste und Aktion auf einer eigenen Fläche mit dünnem Rahmen und abgerundeten Ecken zusammen. So lassen sich beispielsweise ein Katalogartikel, ein Tarif oder ein Beitrag vom Rest der Seite abheben. Die Komponente benötigt kein eigenes JavaScript.
 

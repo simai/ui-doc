@@ -6,7 +6,7 @@ profile: reference
 
 # 메뉴
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{value=1.10.8 variant=outline scheme=on-surface size=1/2}
 
 메뉴는 사이트, 섹션, 계정 영역을 탐색하고 하위 섹션 그룹을 펼칩니다. 하나의 컴포넌트로 세로 사이드바, 가로 머리글 또는 문서 트리를 표시합니다. 선택한 대상에 대한 작업에는 [상황에 맞는 메뉴](/ko/components/navigation/context-menu/)를 사용하세요. 스마트 컴포넌트 [메뉴](/ko/smart/navigation/menu/)는 데이터로 메뉴를 구성하고 현재 페이지와 분기 상태를 관리합니다. 클래스 기반 스크립트는 스마트 컴포넌트가 생성한 마크업을 건드리지 않습니다.
 

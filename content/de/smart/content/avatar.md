@@ -5,7 +5,7 @@ description: "Stellt eine Person oder Organisation durch Bild, Initialen oder Sy
 
 # Avatar
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.8.8 variant=outline scheme=on-surface size=1/2}
 
 Ein Avatar stellt eine Person oder Organisation durch ein Foto, Initialen oder ein Platzhaltersymbol dar. Er kann Präsenz oder ein verifiziertes Profil kennzeichnen. Für fertige Kombinationen mit Quelle oder Gruppe verwenden Sie die [Avatargruppe](/de/smart/content/avatars/).
 
@@ -100,9 +100,9 @@ Der zugängliche Name enthält immer den genauen Zählerwert, etwa „Anna Berge
 
 `heading`, `meta`, `description` • [Referenz](#attribute)
 
-`template="card"` zeigt eine Karte mit Bild, `heading` und einer Zeile aus `meta` oder `description` mit `meta-icon`. `card-variant` bestimmt mit `square` oder `portrait` das Bildformat und `image-alt` den Alternativtext.
+`template="card"` zeigt eine Karte mit Bild, `heading` und einer Zeile aus `meta` oder `description` mit `meta-icon`. `card-variant` bestimmt mit `square` oder `portrait` das Bildformat und `image-alt` den Alternativtext. Ohne Foto hält die Karte den Bildplatz im selben Seitenverhältnis frei: mit einem Namen in `heading` Initialen auf einem Farbton (`hue="auto"`, wenn `hue` leer ist), ohne Namen ein Personensymbol auf neutraler Fläche.
 
-:::example {id="smart-components/avatar/card" label="Karten square und portrait"}
+:::example {id="smart-components/avatar/card" label="Karten mit und ohne Foto" preview=sandbox}
 :::
 
 ### Farbe der Initialen
@@ -221,13 +221,13 @@ Die Komponente löst keine eigenen Ereignisse aus. Gemeinsame Ereignisse stehen 
 
 | | |
 |:---|:---|
-| Tag | `<sf-avatar>`, Vertrag `smart.avatar`, Version `1.8.7` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-avatar>`, Vertrag `smart.avatar`, Version `1.8.8` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Der Avatar wird standardmäßig als Bild gelesen. Verwenden Sie eine Beschriftung oder `aria-label`. Links und Schaltflächen erreichen Sie mit `Tab`. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar` |
 
 ## Siehe auch
 

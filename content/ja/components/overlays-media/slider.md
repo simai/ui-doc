@@ -6,7 +6,7 @@ profile: reference
 
 # コンテンツスライダー
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[2.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=2.2.0 variant=outline scheme=on-surface size=1/2}
 
 コンテンツスライダーは、画像やカード、またはその他の同等のスライドを1つずつ表示し、矢印やドットでスライドを切り替えます。すべてのスライドを同時に表示する必要がない場合に適しています。通常のリストまたはグリッドとは異なり、スライダーは代替しません。
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Base del menú de administración
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 La navegación lateral de una aplicación de administración muestra secciones con iconos. Permite abrir paneles anidados, buscar una opción por nombre, contraer el menú hasta dejar una columna estrecha y acceder a las opciones que no caben en pantalla. Para el escenario completo con búsqueda y ajustes, usa el [menú de administración Smart](/es/sets/admin/admin-menu/). Para la navegación habitual de un sitio, usa el [menú](/es/components/navigation/menu/).
 

@@ -13,7 +13,7 @@ I set di componenti (pro, view, chat, mail, editor, effects, chart) espongono le
 
 ## Nomi pubblici per livello
 
-Questa sezione deriva dal contratto della release `ui-22467e65a6a9` (`core/contracts/public-js-api.json`) e viene aggiornata con ogni release.
+Questa sezione deriva dal contratto della release `ui-87018fb0417e` (`core/contracts/public-js-api.json`) e viene aggiornata con ogni release.
 
 ### Core
 
@@ -38,6 +38,7 @@ Disponibili appena termina l’esecuzione di `core.js`, senza attese aggiuntive.
 | `SF.icons` | Fornisce le icone tra cui l’utente può scegliere. | [Scelta delle icone](/it/guide/functions/person/icons/) |
 | `SF.language` | Gestisce la lingua della pagina e i testi aggiunti per i componenti. | [Lingua della pagina](/it/guide/functions/text/language/) |
 | `SF.loadRuntime` | Carica il runtime condiviso dei componenti Smart. La funzione viene chiamata dal Loader. | [Caricamento e runtime condiviso](/it/guide/smart-components/runtime/) |
+| `SF.locales` | Elenco delle lingue SIMAI e scelta della lingua di sistema tra queste. | [Lingua della pagina](/it/guide/functions/text/language/) |
 | `SF.longPress` | Gestisce la pressione prolungata su schermi touch per elenchi, schede e bacheche. | [Pressione prolungata](/it/guide/functions/screen/long-press/) |
 | `SF.Mask` | Applica una maschera al campo e formatta il valore in base alla maschera. | [Maschera di immissione](/it/guide/functions/text/mask/) |
 | `SF.menu` | Apre il menu delle azioni accanto a un pulsante o in un punto della pagina e restituisce la voce selezionata. | [Menu contestuale](/it/smart/navigation/context-menu/#un-solo-menu-per-la-pagina) |
@@ -56,6 +57,7 @@ Disponibili appena termina l’esecuzione di `core.js`, senza attese aggiuntive.
 | `SF.runtimeModule` | Modulo runtime condiviso per un componente Smart compilato. | [Caricamento e runtime condiviso](/it/guide/smart-components/runtime/) |
 | `SF.safeHref` | Verifica se è consentito mantenere l’indirizzo di un link. | [HTML da fonti esterne](/it/guide/functions/text/sanitize-html/) |
 | `SF.sanitizeHtml` | Ripulisce l’HTML proveniente da fonti esterne prima di inserirlo nella pagina. | [HTML da fonti esterne](/it/guide/functions/text/sanitize-html/) |
+| `SF.shortcuts` | Scorciatoie da tastiera della pagina: registrazione, conflitti e registrazione dei tasti. | [Suggerimento: scorciatoia da tastiera](/it/smart/feedback/tooltip/) |
 | `SF.tags` | Nomi precedenti dei tag dei componenti Smart rinominati. | [Nomi e termini condivisi](/it/guide/smart-components/names/) |
 | `SF.workspace` | Gestisce l’area di lavoro: elenco, contenuto principale e pannello. | [Area di lavoro](/it/guide/layouts/building/workspace/) |
 

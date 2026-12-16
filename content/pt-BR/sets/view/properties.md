@@ -5,7 +5,7 @@ description: "Consulte e edite os campos de um objeto por seção e área. A apl
 
 # Ficha do registro
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{value=1.33.2 variant=outline scheme=on-surface size=1/2}
 
 A ficha reúne os dados de um único objeto, como pedido, produto, perfil ou configurações do site. Os campos são agrupados em áreas, e as áreas, em seções. A pessoa lê a ficha e altera uma área de cada vez; a aplicação salva os dados da área em uma única operação. Para mostrar vários registros, use [Representação de dados](/pt-br/sets/view/table/).
 
@@ -296,7 +296,7 @@ O componente usa a linguagem da página para botões, dicas e estados. Substitua
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `view` no lançamento `view-b3726e054f88`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `view` no lançamento `view-b3726e054f88`, construído contra o lançamento Framework `ui-87018fb0417e`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # العرض الدوّار
 
-:badge[sf-carousel]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-carousel]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-carousel` هو الاسم السابق لـ [شريط تمرير المحتوى](/ar/components/overlays-media/slider/). يحتوي Framework الآن على شريط تمرير واحد، `sf-slider`. لا يزال دائري متاحًا حتى 2027-01-01. في المرة الأولى التي يتم تحميلها فيها، تضيف إدخالًا واحدًا إلى `SF.deprecations`. استخدم شريط التمرير للعلامات الجديدة.
 

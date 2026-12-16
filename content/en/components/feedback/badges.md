@@ -6,7 +6,7 @@ profile: reference
 
 # Badges
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.15.1 variant=outline scheme=on-surface size=1/2}
 
 A badge displays a short status, category, or count next to an item. It supplements the main content. Use a button, filter, or [alert](/en/components/feedback/alerts/) for those functions. For a status without text, use a [status dot](/en/components/feedback/dot/).
 
@@ -52,9 +52,17 @@ Use a theme role (`sf-badge--neutral`, `sf-badge--primary`, `sf-badge--secondary
 
 ### Palette colors
 
-`--sf-badge-background-color`, `--sf-badge-color` • [variable reference](#variables)
+`sf-badge--<hue>` • [class reference](#classes)
 
-For data-driven colors, such as catalog sections or project labels, select a named hue from the static palette, such as `teal`, `pink`, or `violet`. Set two public variables: use tone 50 at fill step 24 for the background (`--sf-teal-50--alfa-24`) and `--sf-on-surface` for the text. The badge stays legible in light and dark themes. Avoid custom color codes such as `#00838f`. Use status classes for meanings such as success or error. See the HTML tab for markup.
+For data-driven colors, such as catalog sections or project labels, use only
+the [static palette](/en/guide/colour/palettes/#static-palette) through a
+hue class: `sf-badge--teal`, `sf-badge--pink`, `sf-badge--violet`, and so on for
+any of the sixteen names from `red` to `gray`. The class sets the background to
+tone 50 at fill step 24 (`--sf-teal-50--alfa-24`) and the text to
+`--sf-on-surface`, so the badge stays legible in light and dark themes. Avoid
+custom color codes such as `#00838f`. Use status classes for meanings such as
+success or error; a hue has no effect when a status class is present. See the
+HTML tab for markup.
 
 :::example {id="components/badges/palette" label="Badges with palette colors"}
 :::

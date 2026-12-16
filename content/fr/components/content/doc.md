@@ -6,7 +6,7 @@ profile: reference
 
 # Document
 
-:badge[sf-doc]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-doc]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 Ce composant met en forme les éléments d’une documentation : zone d’exemple, code source, paragraphe introductif et fonds qui rendent la transparence visible. Utilisez-le sur les pages de documentation et dans les galeries de composants. Pour présenter un document sous forme de carte dans une application, utilisez les surfaces et les composants d’action habituels.
 

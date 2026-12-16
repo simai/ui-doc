@@ -6,7 +6,7 @@ profile: reference
 
 # 管理者メニューの基盤
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 管理画面のサイドナビゲーションです。利用者はアイコン付きのセクションから子パネルを開き、項目名で検索し、メニューを細いアイコン列に折りたためます。画面に収まらない項目にもアクセスできます。検索や設定まで組み込んだ実装にはスマートコンポーネントの[管理者メニュー](/ja/sets/admin/admin-menu/)を、一般的なサイトのナビゲーションには[メニュー](/ja/components/navigation/menu/)を使用してください。
 

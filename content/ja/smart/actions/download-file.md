@@ -5,7 +5,7 @@ description: "ファイル名、形式、サイズを示し、既存のファイ
 
 # ファイルのダウンロード
 
-:badge[sf-file-download]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-download]{value=1.6.4 variant=outline scheme=on-surface size=1/2}
 
 ダウンロードのアイコン、名前、形式、サイズを一つの行で表示します。URL があるとファイルへのリンク、URL がないとアプリに生成を依頼するボタンになります。
 
@@ -210,13 +210,13 @@ file.addEventListener('sf-file-download-request', async (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-file-download>`、契約 `smart.file-download`、バージョン `1.6.3` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-file-download>`、契約 `smart.file-download`、バージョン `1.6.4` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ファイルへのリンクとして読み上げられます。ラベルまたは aria-label を推奨します。Tab で移動し、リンクは Enter、ボタンは Enter またはスペースで操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-download` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-download` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-download` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-download` |
 
 ## 関連項目
 

@@ -5,7 +5,7 @@ description: "Zeigt für ausgewählte Datensätze die Anzahl, mögliche Sammelak
 
 # Sammelaktionen
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{value=1.4.1 variant=outline scheme=on-surface size=1/2}
 
 Sobald in einer Liste Einträge ausgewählt sind, erscheint die Leiste für Sammelaktionen. Sie zeigt die Anzahl, bis zu drei Aktionsschaltflächen, ein Menü für weitere Aktionen und eine Schaltfläche zum Aufheben der Auswahl. Tabellen, Karten, Galerien, Bäume und einfache Listen können dieselbe Leiste verwenden. Die Liste verwaltet die Auswahl und führt Aktionen aus. Die Leiste zeigt den Stand und meldet die angeforderte Aktion.
 
@@ -185,12 +185,12 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 | | |
 |:---|:---|
 | Tag | `<sf-bulk-actions>`, Vertrag `smart.bulk-actions` in Version `1.4.1` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: mit eigenem Testszenario dokumentiert und geprüft. Die Erprobung in Produkten steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Benannte Region. Geben Sie eine Beschriftung oder ein `aria-label` an. Tab durchläuft Gesamtauswahl, Aktionen, Menü und Aufheben der Auswahl. Eingabe oder Leertaste aktiviert eine Schaltfläche. Escape hebt die Auswahl auf, wenn der Fokus in der Liste oder Leiste außerhalb eines Menüs, Dialogs oder Eingabefelds liegt. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/bulk-actions` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## Siehe auch
 

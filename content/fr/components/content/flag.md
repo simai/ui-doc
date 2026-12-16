@@ -6,7 +6,7 @@ profile: reference
 
 # Drapeau
 
-:badge[sf-flag]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-flag]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Un drapeau identifie un pays dans un champ téléphonique, une liste de pays, un prix ou une adresse. Utilisez une image pour un rendu cohérent sur les plateformes. La police de système rend le drapeau emoji, donc leur apparence varie ou ils peuvent apparaître comme deux lettres, comme sur Windows.
 

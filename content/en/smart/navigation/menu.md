@@ -5,7 +5,7 @@ description: "Build site navigation from data or links, using a column with expa
 
 # Menu
 
-:badge[sf-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.17.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 Use a menu to navigate a site, section, or account area. It displays nested sections, marks the current page, and opens and closes branches. Supply data or nested links. Use it in a header, sidebar, or table of contents. For actions on an object, use [Context menu](/en/smart/navigation/context-menu/). For administrative applications, use [Admin menu](/en/sets/admin/admin-menu/).
 
@@ -155,6 +155,16 @@ Use `disabled: true` to disable an entry.
 
 ## Behavior
 
+### Data from a source
+
+`data-sf-source` • `data-sf-fields`
+
+With the `data-sf-source` attribute, the menu reads its items from a source on the server itself. While they are on their way, a row with a spinner and “Loading menu” and `aria-busy` takes the menu's place; for a menu collapsed into a button, this row is in the button's panel. If the read fails, it shows “Couldn't load menu” with “Retry”, “No access”, or the server's message. Without a source, the `loading` setting and the `loadFailed()` method turn on the same states. See [Page data](/en/guide/smart-components/data/#page-data-data-sf-source) for details.
+
+```html
+<sf-menu label="Sections" data-sf-source="navigation" data-sf-endpoint="/data"></sf-menu>
+```
+
 ### Navigation and events
 
 Before following a link, the menu emits `sf-menu-navigate` with `id`, `href`, and `item`. Cancel it to handle navigation in the page. Modified clicks and middle-clicks bypass the event. `sf-menu-toggle` reports branch expansion or collapse.
@@ -186,6 +196,7 @@ Use `open(id)`, `close(id)`, `toggle(id)`, `isOpen(id)`, and `closeAll()` to man
 
 | Attribute | Type | Default | Values | Description |
 |:---|:---|:---|:---|:---|
+| `loading` | boolean | false | — | First read on its way: instead of an empty menu, a single row with a spinner and “Loading menu” (sf-empty-state processing inline, `loading-text`), with `aria-busy`. `items` and `load-failed` end it; an sf.data source (`data-sf-source`) sets it itself. When the menu is collapsed into a button, the row is in the panel the button opens. |
 | `orientation` | string | `vertical` | `vertical`, `horizontal` | vertical: a column whose branches open in place; horizontal: the first level in a row, each branch a panel below it (deeper ones to the side), placed by the Framework's geometry. |
 | `appearance` | string | `default` | `default`, `documentation-tree`, `rail`, `navigation`, `framed` | `default` draws the site menu as navigation, with borderless rows, a fill for the current page in a column, and a 2 px line in a header row. `documentation-tree` is a borderless tree with an indent at each level. `rail` is a legacy name for `first-level="rail"` until 2027-01-01. It shows first-level icons with their names as tooltips and opens branches in flyout panels. `SF.deprecations` records it under `value-menu-appearance-rail-to-first-level`. `navigation` shows site header sections in a row or column according to `orientation`, with no border or resting fill, a state-layer fill on hover, and a marker for the current page. `framed` shows the former default with a 1 px frame around each row and no current-page marker. It is deprecated until 2027-01-01. `SF.deprecations` records the resulting `sf-menu--framed` class under `class-c238-menu-default-navigation`. The old `compact` value aliases `rail` until 2027-01-01 and is recorded under `value-menu-appearance-compact-to-rail`. Compact now refers to density only. |
 | `first-level` | string | `expanded` | `expanded`, `overlay`, `rail` | Controls the first level on desktop. `expanded` shows names and icons in the normal layout. `overlay` shows an icon rail. Hovering for 300 ms or moving keyboard focus into the rail expands it above the content in the top layer. It closes 150 ms after the pointer leaves. `rail` shows only icons, with names and counts in tooltips and the second level in flyouts. From md to xl, `adapt="auto"` switches `expanded` to `overlay` (R10). On phones, a vertical menu opens in a drawer from the “Menu” button unless `collapse="none"` (R11). On touch screens, `overlay` behaves as `rail` (R14). `data-first-level` reports the rendered mode (`expanded`, `overlay`, `rail`, or `drawer`), and `data-resolved` lists the rules that changed it. |
@@ -230,6 +241,7 @@ Each attribute has a corresponding camelCase property on the element. For exampl
 | `toggle(args: object\|string)` | object | Open the branch if it is closed, close it if it is open. Answers an outcome: applied, or refused with unknown, compact, disabled, already, or fixed for a group that is not collapsible or that a row does not draw. |
 | `closeAll()` | object | Close a row's open panels and the panel of the button a collapsed menu is; a column's groups keep their state. Answers an outcome: applied when anything closed, else refused with already. |
 | `isOpen(id: string)` | boolean | Whether the branch with this id is open. |
+| `loadFailed(args: object)` | object | The first read failed and there is nothing to show: instead of an empty menu, a single error row like in sf-search (sf-empty-state inline). `error`: the source is unavailable, “Couldn't load menu” and “Retry”, which sends `retry`; `no-access`: no access; `refused`: the host's message (`text`), nothing to press. The next `items` clear it. An sf.data source (`data-sf-source`) calls it itself. |
 | `toggleCollapsed()` | object | Performs the same action as Cmd/Ctrl+B for this element. It switches between `expanded` and `rail`, or pins `overlay` in the expanded flow and unpins it again. The state is saved under `remember`. Returns `applied`, or refuses with `drawer` for a phone drawer, `row` for a horizontal menu, or `fixed` for a documentation tree. |
 
 ### Events
@@ -240,6 +252,7 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 |:---|:---|:---|
 | `sf-menu-navigate` | `{ id: any, href: string, item: object }` | A link of the menu is pressed to go to its page in the same tab: id, href and item of the link. Cancel it to route the page yourself; the browser then does not go. A press that opens another tab or window does not fire it. |
 | `sf-menu-toggle` | `{ id: any, open: boolean, source: "user" \| "method" \| "adapt", item: object\|null, layer?: "overlay" \| "drawer" \| "flyout" \| "panel" \| "inline" }` | A branch opened or closed. Includes its `id` and `item` (`null` for the panel opened by a collapsed menu button), `open` and `source`. `user` covers activation, hover or pointer exit, and focus leaving the menu. `method` covers `open`, `close`, `toggle` and `closeAll`. Fires once for each branch that changes state. `layer` identifies what opened: `overlay` or `drawer` with null `id` and `item`, `flyout` with the root item ID, `panel` for a horizontal menu or a panel opened by a button, or `inline` for a vertical branch or a drill-in branch. |
+| `sf-menu-retry` | empty object | “Retry” in the error (`load-failed error`; vocabulary §5, `retry`): the component shows a loading indicator, and the host repeats the same request (an sf.data source does this itself). Canceling the event keeps the error. |
 | `sf-menu-overflow` | `{ hidden: array, fits: boolean }` | A row with overflow more changed which first-level items it shows: hidden, the ids of the items now in “More”, in their order (empty when all fit again); fits, false when no item is left beside “More” -- not even one section and “More” fit the row, so the place it stands in can collapse (sf-header-site collapse auto does). |
 | `sf-menu-search` | `{ query: string, count: number }` | The search field's words changed: query, the words trimmed (empty when cleared), and count, how many item words and group headings match. |
 | `sf-menu-layout` | `{ firstLevel: "expanded" \| "overlay" \| "rail" \| "drawer", branches: "inline" \| "flyout" \| "drill" \| "column" \| "row", panels: "one" \| "two", side: "start" \| "end", collapsed: boolean, resolved: array, source: "user" \| "adapt" \| "method" }` | The rendered menu layout changed. Reports `firstLevel`, `branches`, `panels`, `side`, `collapsed`, and `resolved`, the IDs of rules that changed the configured values. `source` is `user` for Cmd/Ctrl+B or the pin button, `adapt` for a breakpoint or input-mode change, and `method` for `toggleCollapsed()`. The event does not fire on initial render. |
@@ -248,13 +261,13 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-menu>`, contract `smart.menu` version `1.17.2` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-menu>`, contract `smart.menu` version `1.18.0` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a block skeleton (`data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Navigation landmark. Supply a label or `aria-label` where possible. Supports `Tab`, `Enter`, `Space`, and `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu` |
 
 ## See also
 

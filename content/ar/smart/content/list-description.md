@@ -5,7 +5,7 @@ description: "اعرض أزواج التسميات والقيم في ملخّص 
 
 # قائمة الأوصاف
 
-:badge[sf-list-description]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-description]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 استخدم أزواج القيمة  —  التسمية لإلقاء نظرة عامة على الموقع أو تفاصيل الخادم أو رأس السجل أو معلمات المهمة أو تفاصيل الترخيص. يمكن أن تكون القيمة رابطًا أو مسارًا أحاديًا مع زر نسخ. يمكن أن تتضمن أيضًا رمز الحالة وخط النص الداعم. يعرض المكون البيانات التي توفرها الصفحة ولا يجلبها أو يحفظها.
 
@@ -90,7 +90,7 @@ description: "اعرض أزواج التسميات والقيم في ملخّص 
 
 ### قيمة فارغة
 
-`empty-text`  —  الافتراضي " — "  —  [المرجع](#السمات)
+`empty-text` • افتراضيًا «غير محدد» • [المرجع](#السمات)
 
 صف مع قيمة فارغة يعرض `empty-text` دون زر رابط أو نسخ.
 
@@ -164,13 +164,13 @@ facts.addEventListener('sf-list-description-navigate', (event) => {
 
 | | |
 |:---|:---|
-| الوسم | `<sf-list-description>`، عقد `smart.list-description`، الإصدار `1.4.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-list-description>`، عقد `smart.list-description`، الإصدار `1.4.2` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمجموعة. تقديم تسمية أو `aria-label`. علامة التبويب يتبع ترتيب القراءة من خلال إجراءات القسم، علامات المساعدة، وصلات القيمة، أزرار النسخ، إجراءات البند، و، مع `overflow="truncate"`، القيم المجزأة. أدخل يتبع الرابط، نسخ، أو تشغيل الإجراء. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-description` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-description` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-description` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-description` |
 
 ## انظر أيضًا
 

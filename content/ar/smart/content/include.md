@@ -5,7 +5,7 @@ description: "حمّل جزءًا من صفحة فورًا أو عند اقتر�
 
 # تضمين جزء من صفحة عبر رابط
 
-:badge[sf-include]{variant=outline scheme=on-surface size=1/2} :badge[1.2.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-include]{value=1.2.4 variant=outline scheme=on-surface size=1/2}
 
 قم بتحميل المحتوى الذي يقدمه خادم الموقع بشكل منفصل، مثل كتلة الأخبار أو قائمة مقدمة من الخادم أو تذييل يجب تحميله عندما يقوم المستخدم بالتمرير بالقرب منه.
 
@@ -140,12 +140,12 @@ document.querySelector('#news').addEventListener('sf-include-load-failed', (even
 | | |
 |:---|:---|
 | الوسم | `<sf-include>`، عقد `smart.include`، الإصدار `1.2.4` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | أثناء تحميل الشفرة، يشغل الهيكل العظمي الكتلي مساحة المكون. يحدد الخادم `data-sf-skeleton="block"`. انظر [تخطيط قبل تحميل التعليمات البرمجية](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | لا يوجد دور قارئ شاشة صريح. يحدد المكون اسمه الخاص. عندما يكون الخطأ مرئيًا، يصل `Tab` إلى "إعادة المحاولة" ويقوم `Enter` أو `Space` بتنشيطه. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/include` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-include` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/include` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-include` |
 
 ## انظر أيضًا
 

@@ -6,7 +6,7 @@ profile: reference
 
 # 모달 대화상자
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 모달 대화상자는 동작 확인이나 짧은 양식 작성처럼 중요한 작업 하나를 페이지 위에 표시합니다. 열려 있는 동안 배경 페이지는 조작할 수 없습니다. 긴 독립 작업은 별도 페이지에, 선택이 필요 없는 메시지는 [토스트 알림](/ko/components/feedback/toast/)에 표시하세요.
 

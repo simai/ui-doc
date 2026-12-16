@@ -5,7 +5,7 @@ description: "작업 중인 위치에서 결과를 설명하고 두 가지 응�
 
 # 확인
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 사용자는 파일 행에서 파일 삭제를 확인하거나, 구성원을 제외하거나, 섹션 보기를 복원할 수 있습니다. 컴포넌트는 예상되는 결과와 두 가지 응답을 제시하고 대기 상태와 최종 결과를 표시합니다. 버튼은 응답만 알리며 실제 작업은 페이지가 수행합니다.
 
@@ -230,13 +230,13 @@ Tab으로 응답에 이동하고 Enter 또는 스페이스바로 선택합니다
 
 | | |
 |:---|:---|
-| 태그 | `<sf-confirm>`, 계약 `smart.confirm` 버전 `1.6.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-confirm>`, 계약 `smart.confirm` 버전 `1.6.2` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 기능으로 향후 버전에서 변경될 수 있습니다. 포트를 통해 연결된 앱에서만 작동합니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 화면 낭독기는 그룹으로 읽으며 컴포넌트가 이름을 지정합니다. 사용 가능한 키는 `Tab`, `Enter`, `스페이스`, `Esc`입니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm` |
 
 ## 함께 보기
 

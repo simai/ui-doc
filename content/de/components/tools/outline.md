@@ -6,7 +6,7 @@ profile: reference
 
 # Inhaltsverzeichnis
 
-:badge[sf-outline]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-outline]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 `sf-outline` wird aus SIMAI Framework entfernt, weil der Name mit der Farbrolle `--sf-outline` übereinstimmt. Die Klassen behalten ihre Darstellung bis zum 1. Januar 2027. Die erste Verwendung auf einer Seite wird in `SF.deprecations` vermerkt. Für das [Inhaltsverzeichnis](/de/smart/navigation/contents/) einer Seite verwenden Sie `<sf-contents>`. Es markiert beim Scrollen den aktuellen Abschnitt automatisch.
 

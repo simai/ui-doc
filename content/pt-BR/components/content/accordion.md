@@ -6,7 +6,7 @@ profile: reference
 
 # Acordeão
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 O acordeão permite expandir e recolher seções pelos respectivos títulos. Use-o para encurtar uma página com seções independentes, como perguntas frequentes, detalhes ou configurações. Mantenha visíveis as mensagens essenciais e a próxima ação quando houver apenas uma.
 

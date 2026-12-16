@@ -5,7 +5,7 @@ description: "最近の時刻は「28 分前」、当日は時刻、前日は「
 
 # 日時
 
-:badge[sf-time]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-time]{value=1.8.4 variant=outline scheme=on-surface size=1/2}
 
 メッセージの送信時刻、レコードの更新日時、履歴の日時列、ファイルの版、通知など、「いつ」を示す場所で使います。最初の 1 時間は「28 分前」のような相対表記、その日のうちは時刻、前日なら「昨日 19:40」、今年なら月日、それ以前は年付きの日付を表示します。正確な日時はポインターを重ねるか `Tab` キーでフォーカスすると確認できます。SIMAI Framework の共通書式をページの言語で使うため、同じ日時を一貫して表記できます。
 
@@ -134,12 +134,12 @@ description: "最近の時刻は「28 分前」、当日は時刻、前日は「
 | | |
 |:---|:---|
 | タグ | `<sf-time>`、契約 `smart.time`、バージョン `1.8.4` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ロールは `time` です。必要に応じてラベルまたは `aria-label` を付けます。ツールチップ付きの単独の日時には `Tab` で移動して完全な日時を表示し、`Escape` で閉じられます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/time` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-time` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/time` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-time` |
 
 ## 関連項目
 

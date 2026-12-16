@@ -5,7 +5,7 @@ description: "애플리케이션 데이터로 메일 편집기의 작업 버튼�
 
 # 메일 속성 패널
 
-:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-inspector]{value=1.1.5 variant=outline scheme=on-surface size=1/2}
 
 속성 패널에서 제목, 작업, 이동 경로, 탭, 섹션, 편집기 필드로 구성된 양식을 사용해 선택한 블록을 설정합니다. 애플리케이션이 사용자의 언어로 필드의 값, 오류, 도움말, 자리표시자를 제공하고 이메일 데이터, 저장소, 주소 규칙, 검증을 관리합니다. 패널은 사용자의 작업을 알리고 애플리케이션이 반환한 양식을 표시합니다. 이메일 캔버스 오른쪽에 배치하세요.
 

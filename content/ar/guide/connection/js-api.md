@@ -13,7 +13,7 @@ description: "فهرس window.SF: الدوال والكائنات العامة �
 
 ## الأسماء حسب طبقة الإطار
 
-يستند هذا القسم إلى عقد الإصدار `ui-22467e65a6a9` (`core/contracts/public-js-api.json`) ويُحدَّث معه.
+يستند هذا القسم إلى عقد الإصدار `ui-87018fb0417e` (`core/contracts/public-js-api.json`) ويُحدَّث معه.
 
 ### النواة
 
@@ -38,6 +38,7 @@ description: "فهرس window.SF: الدوال والكائنات العامة �
 | `SF.icons` |قائمة الأيقونات المتاحة للمستخدم.|[اختيار الأيقونات](/ar/guide/functions/person/icons/)|
 | `SF.language` |لغة الصفحة والنصوص المسجّلة للمكوّنات.|[لغة الصفحة](/ar/guide/functions/text/language/)|
 | `SF.loadRuntime` |يحمّل البيئة المشتركة للمكوّنات الذكية؛ يستدعيه المحمّل.|[التحميل والبيئة المشتركة](/ar/guide/smart-components/runtime/)|
+| `SF.locales` | قائمة لغات SIMAI واختيار لغة النظام منها. | [لغة الصفحة](/ar/guide/functions/text/language/) |
 | `SF.longPress` |التعامل مع الضغط المطوّل باللمس في القوائم والبطاقات واللوحات.|[الضغط المطوّل](/ar/guide/functions/screen/long-press/)|
 | `SF.Mask` |يضبط قناع الإدخال للحقل وينسّق القيمة وفقًا له.|[قناع الإدخال](/ar/guide/functions/text/mask/)|
 | `SF.menu` |يفتح قائمة إجراءات واحدة للصفحة بجانب زر أو عند نقطة معيّنة ويعيد العنصر المختار.|[قائمة السياق](/ar/smart/navigation/context-menu/#قائمة-واحدة-للصفحة)|
@@ -56,6 +57,7 @@ description: "فهرس window.SF: الدوال والكائنات العامة �
 | `SF.runtimeModule` |وحدة من البيئة المشتركة لمكوّن ذكي مبني مسبقًا.|[التحميل والبيئة المشتركة](/ar/guide/smart-components/runtime/)|
 | `SF.safeHref` |يحدّد ما إذا كان يمكن الإبقاء على عنوان الرابط.|[ترميز HTML من مصدر خارجي](/ar/guide/functions/text/sanitize-html/)|
 | `SF.sanitizeHtml` |ينقّي ترميز HTML القادم من مصدر خارجي قبل إدراجه في الصفحة.|[ترميز HTML من مصدر خارجي](/ar/guide/functions/text/sanitize-html/)|
+| `SF.shortcuts` | اختصارات لوحة المفاتيح في الصفحة: التسجيل والتعارضات وتسجيل المفاتيح. | [تلميح: اختصار لوحة المفاتيح](/ar/smart/feedback/tooltip/) |
 | `SF.tags` |الوسوم السابقة للمكوّنات الذكية التي تغيّرت أسماؤها.|[الأسماء والمصطلحات المشتركة](/ar/guide/smart-components/names/)|
 | `SF.workspace` |يدير مساحة العمل بما فيها القائمة والمحتوى الرئيسي واللوحة.|[مساحة العمل](/ar/guide/layouts/building/workspace/)|
 

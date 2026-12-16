@@ -5,7 +5,7 @@ description: "Build admin navigation from the application’s navigation port, i
 
 # Admin menu
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 The admin menu provides navigation for an admin interface: a section rail, the open section’s column, search, favorites, a notification bell, and a profile. The application decides what to show and which operations to allow. The menu requests and renders that information. Use it in an admin interface or another application with side navigation. The [page header](/en/smart/composite/page-header/) displays the page title, record count, and page actions.
 
@@ -102,7 +102,7 @@ On narrow screens the menu stays collapsed until the page sets `open`, for examp
 
 ## API reference
 
-This reference is generated from the component manifest in `admin` release `admin-5e9efe2d552a` on Framework release `ui-22467e65a6a9`. It updates with each release. To correct a description, edit the manifest.
+This reference is generated from the component manifest in `admin` release `admin-5e9efe2d552a` on Framework release `ui-87018fb0417e`. It updates with each release. To correct a description, edit the manifest.
 
 Each attribute has a matching camelCase property. For example, `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 

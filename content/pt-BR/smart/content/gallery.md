@@ -5,7 +5,7 @@ description: "Exibe imagens em grade ou com miniaturas e abre a imagem seleciona
 
 # Galeria
 
-:badge[sf-gallery]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-gallery]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 A galeria exibe imagens na página. Selecione uma para abri-la em tela cheia. Para uma faixa de conteúdo rolável, use o [carrossel de conteúdo](/pt-br/smart/content/slider/). Para um formulário ou outro conteúdo personalizado, use um [diálogo modal](/pt-br/smart/overlays/modal/).
 
@@ -41,6 +41,16 @@ Forneça legendas e texto alternativo com o conteúdo. O componente não os extr
 :::
 
 ## Comportamento
+
+### Dados de uma fonte
+
+`data-sf-source` • `data-sf-fields`
+
+Com o atributo `data-sf-source`, a galeria lê sozinha as fotos de uma fonte no servidor: a imagem é o campo do papel `image` (sem papéis, o primeiro campo do tipo `file`). Enquanto a primeira porção está a caminho, aparece uma linha com spinner "Carregando fotos". Se a leitura falhar: "Não foi possível carregar as fotos" com "Tentar novamente", "Sem acesso" ou a mensagem do servidor. Com `inline="false"`, a galeria não renderiza nada na página, então nem o carregamento nem o erro aparecem. Sem fonte, o mesmo é ativado pela configuração `loading` e pelo método `loadFailed()`. Mais detalhes em [Dados da página](/pt-br/guide/smart-components/data/#dados-da-página-data-sf-source).
+
+```html
+<sf-gallery data-sf-source="product-photos" data-sf-endpoint="/data"></sf-gallery>
+```
 
 ### Galeria a partir de links
 
@@ -102,6 +112,7 @@ No exemplo, cada link de arquivo abre o visualizador no item correspondente. O f
 | Atributo | Tipo | Padrão | Valores | Comportamento |
 |:---|:---|:---|:---|:---|
 | `layout` | string | `grid` | `grid`, `thumbnails`, `masonry` | Como as imagens estão dispostas (decisão do proprietário C150 (1), (11)). grade, padrão: uma grade de tiles de imagens. miniaturas: a imagem principal, inteira dentro de seu quadro, com uma linha de miniaturas abaixo e o espaço "3 / 12" — um cartão de produto. masonry: o número de colunas e espaçamento da grade, nunca menos de duas, cada imagem em sua forma própria, sem cortes (a proporção não se aplica), cada tile organizado na coluna mais curta, assim, o teclado e o botão de navegação percorrem as linhas, da esquerda para a direita e apenas para baixo; o layout do navegador: grid-lanes organiza conforme possui uma, em outros casos o script da galeria calcula a largura e altura de cada imagem — fornece esses valores, ou a imagem permanece quadrada até que chegue. Uma linha que rola é sf-slider (C143), não o aspecto de uma galeria. |
+| `loading` | booleano | não | — | Primeira leitura a caminho: no lugar da galeria vazia, sf-empty-state processing inline, spinner e "Carregando fotos" (`loading-text`), com `aria-busy`. É encerrado pelas imagens no slot `slide` e por `load-failed`; a fonte sf.data (`data-sf-source`) o define sozinha. Com `inline false`, a galeria não renderiza nada na página, então nem o carregamento nem o erro aparecem. |
 | `tile-size` | string | `m` | `s`, `m`, `l` | O mínimo da grade (C150 (2)): s 6rem (96), m 10rem (160, o padrão), l 15rem (240). Quantas colunas cabem nesse mínimo, nunca menos de três (s), dois (m) ou um (l; dois no olhar de alvenaria), por isso um telefone mantém uma grade. O espaço é de um grupo, --sf-space-1/3 (8; 4 na densidade compacta, C150 (3)). |
 | `ratio` | string | `1/1` | `1/1`, `4/3`, `16/9`, `auto` | Proporção de cada miniatura (C150 (4)). Use 1/1 (padrão), 4/3 ou 16/9 para preencher o espaço em torno do ponto focal. O campo de imagem calcula `object-position` com base nas coordenadas `{x, y}` (C94 (3)). Com `auto`, cada imagem mantém sua proporção original, sem cortes. No layout `thumbnails`, a proporção define a área principal (4/3 por padrão), que exibe a imagem inteira. |
 | `caption` | string | `viewer` | `viewer`, `under` | Onde a legenda de uma imagem mostra (C150 (5)). visualizador, o padrão: somente no visualizador, sob a imagem. abaixo: também sob cada miniatura, linhas pequenas e silenciosas, inteiras (C92 view 8) -- notícias, uma carteira. A legenda é a figcaption da figura, ou a legenda de dados ou título da criança. |
@@ -134,6 +145,7 @@ Cada atributo tem uma propriedade correspondente no elemento em camelCase. Por e
 | `next()` | objeto | goTo (corrente + 1); pára na última imagem, a menos que o loop. Responda a um resultado. |
 | `prev()` | objeto | goTo(current - 1); para na primeira imagem, a menos que o loop. Responda a um resultado. |
 | `clearSelection()` | objeto | Limpa a escolha (selecione muitos) e envia selecionado. Responde a um resultado. |
+| `loadFailed(args: object)` | objeto | A primeira leitura falhou e não há nada para mostrar: no lugar da galeria vazia, um erro como no sf-list (sf-empty-state). `error`: fonte indisponível, "Não foi possível carregar as fotos" e "Tentar novamente", que envia `retry`; `no-access`: sem acesso; `refused`: mensagem do host (`text`), sem nada para clicar. As imagens no slot `slide` o removem. A fonte sf.data (`data-sf-source`) o chama sozinha. |
 
 ### Eventos
 
@@ -145,18 +157,19 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 | `sf-gallery-opened` | `{ current: number, total: number }` | — |
 | `sf-gallery-closed` | `{ current: number, total: number }` | — |
 | `sf-gallery-select` | `{ selected: array, count: number, total: number }` | — |
+| `sf-gallery-retry` | objeto vazio | "Tentar novamente" no erro (`load-failed error`; dicionário §5, `retry`): o componente mostra o indicador de carregamento e o host repete a mesma solicitação (a fonte sf.data faz isso sozinha). Cancelar o evento mantém o erro. |
 
 ### Sobre o componente
 
 | | |
 |:---|:---|
-| Marca | `<sf-gallery>`, contrato `smart.gallery`, versão `1.5.6` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Marca | `<sf-gallery>`, contrato `smart.gallery`, versão `1.6.0` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Enquanto o código carrega, um esqueleto de blocos ocupa o espaço do componente. O servidor define o `data-sf-skeleton="block"`. Veja o [Disposição antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciou como uma lista. Forneça um rótulo ou `aria-label`. Teclado: `Tab`, `Enter`, `Space`, `←`, `→`, `Home`, `End`, `Esc`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/gallery` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-gallery` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/gallery` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-gallery` |
 
 ## Veja também
 

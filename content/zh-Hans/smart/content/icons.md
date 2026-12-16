@@ -5,7 +5,7 @@ description: "显示 Material Symbols 图标，框架加载器只加载所需的
 
 # 图标
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.5 variant=outline scheme=on-surface size=1/2}
 
 图标按名称显示单个 Material Symbols 符号，并仅加载所需的字体子集。尺寸、字族、填充和粗细通过特性设置，使用 SIMAI Framework 的统一尺寸体系。需要可点击的图标时，请使用[图标按钮](/zh-hans/smart/actions/icon-buttons/)。
 
@@ -153,12 +153,12 @@ Framework 加载器跟踪每个 `<sf-icon>`，按需加载页面使用的字体�
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-icon>`，契约 `smart.icon`，版本 `1.4.5` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为图像。建议提供标签或 `aria-label`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/icon` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-icon` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/icon` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-icon` |
 
 ## 另请参阅
 

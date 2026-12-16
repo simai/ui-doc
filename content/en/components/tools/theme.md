@@ -6,6 +6,8 @@ profile: reference
 
 # Theme
 
+:badge[sf-theme-button]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
+
 :badge[sf-theme-button]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
 
 ## Example
@@ -54,6 +56,10 @@ Use a single button in a header when theme selection is a secondary action. Use 
 ## JavaScript
 
 `SF.Loader.setTheme(preference)` accepts `system`, `light`, or `dark` and returns `false` for other values. An explicit choice is stored for 30 days in the `sf-theme` cookie with path `/` and no domain attribute. This shares the preference across pages on the current host and keeps it separate from subdomains. `setTheme('system')` deletes the cookie.
+
+After the theme changes, `window` receives an `sf-theme-change` event with
+`theme` (`light` or `dark`, the active theme) and `preference` (`system`,
+`light`, or `dark`, the selected mode) in `detail`.
 
 ```js
 window.addEventListener('sf-theme-change', (event) => {

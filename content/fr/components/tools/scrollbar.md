@@ -6,7 +6,7 @@ profile: reference
 
 # Barre de défilement
 
-:badge[sf-scrollbar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-scrollbar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Dans SIMAI Framework, toutes les zones défilantes reçoivent automatiquement la même barre de défilement. Sur ses 14 px de largeur, 4 px séparent le contenu de la poignée, 6 px forment la poignée et 4 px la séparent du bord de la zone. La piste est transparente et les extrémités de la poignée sont arrondies. La poignée reprend la couleur de bordure de la surface (`--sf-outline`), puis celle du texte secondaire tant qu’on la maintient enfoncée. La zone réserve cet espace afin que le texte reste en place lorsque la barre apparaît ou disparaît.
 

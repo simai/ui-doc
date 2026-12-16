@@ -6,7 +6,7 @@ profile: reference
 
 # Espace réservé
 
-:badge[sf-placeholder]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-placeholder]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 Un marqueur de place explique un état vide, comme aucune donnée, aucun résultat de recherche, ou une section sans entrées. En attendant des données, montrez un [squelette](/fr/components/feedback/skeleton/). Le [Composante intelligent à l'état vide](/fr/smart/feedback/empty-state/) peut afficher un état de traitement avec un indicateur de chargement ou un anneau de pourcentage dans le cercle d'icônes (`kind="processing"`, `value`). Il fournit également des raisons prédéfinies et des boutons d'action.
 

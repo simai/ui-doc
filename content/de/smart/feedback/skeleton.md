@@ -5,7 +5,7 @@ description: "Reserviert während des Ladens mit passenden Formen den Platz für
 
 # Ladeplatzhalter
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 Graue Formen reservieren den Platz für Textzeilen, Avatare, Bilder oder Karten. So bleibt das Layout stabil, wenn die Daten eintreffen, und Leser erkennen schon vorher den Aufbau. Ist die spätere Anordnung unbekannt, verwenden Sie einen [Ladeindikator](/de/smart/feedback/spinner/). Ist der erledigte Anteil bekannt, verwenden Sie einen [Fortschrittsbalken](/de/smart/feedback/progress-bar/).
 
@@ -130,12 +130,12 @@ Keine komponentenspezifischen Ereignisse. Die gemeinsamen Ereignisse erläutert 
 | | |
 |:---|:---|
 | Tag | `<sf-skeleton>`, Vertrag `smart.skeleton` in Version `1.3.3` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: eigenes Szenario dokumentiert und geprüft, Produkterprobung steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Keine eigene Screenreader-Rolle. Für den umgebenden Bereich wird eine Beschriftung oder ein `aria-label` empfohlen. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/skeleton` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-skeleton` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/skeleton` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-skeleton` |
 
 ## Siehe auch
 

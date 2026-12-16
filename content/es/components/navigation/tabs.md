@@ -6,7 +6,7 @@ profile: reference
 
 # Pestañas
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Las pestañas muestran una de varias secciones relacionadas sin salir de la página. Usa etiquetas cortas que describan distintos aspectos del mismo contenido. Si se trata de etapas sucesivas de un proceso, usa el componente [Pasos](/es/components/navigation/step/).
 

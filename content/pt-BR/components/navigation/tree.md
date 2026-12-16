@@ -6,7 +6,7 @@ profile: reference
 
 # Árvore
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 A árvore apresenta uma hierarquia de pastas, seções ou categorias. O usuário pode expandir e recolher os ramos. Para navegar pelas seções de um site com submenus, use um [menu](/pt-br/components/navigation/menu/). Para dois níveis, geralmente basta um [lista](/pt-br/smart/content/list-item/).
 

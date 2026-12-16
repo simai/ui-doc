@@ -5,7 +5,7 @@ description: "Suivez une tâche longue : étapes, états, durées, sortie, résu
 
 # Suivi d’une opération
 
-:badge[sf-progress-run]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-run]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Le suivi décrit une opération autonome, par exemple créer un site, le mettre à jour, sauvegarder ou restaurer des données, importer, publier ou installer un paquet. Il présente les étapes avec leur état et leur durée, une sortie repliable, le résultat final et les actions disponibles.
 
@@ -200,12 +200,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-progress-run>`, contrat `smart.progress-run`, version `1.6.1` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Région nommée par le composant. Tab parcourt le lien des erreurs, les journaux d’étapes, le bouton de sortie, le journal, les commandes de copie et de téléchargement et les actions. Entrée ou Espace active le bouton ; le journal peut défiler au clavier. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-run` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-run` |
 
 ## Voir aussi
 

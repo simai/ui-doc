@@ -6,7 +6,7 @@ profile: reference
 
 # Anel de progresso
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 O anel de progresso mostra um valor entre 0 e 100 no espaço de um controle, em uma barra de ferramentas, numa linha de lista ou ao redor de um avatar. O componente usa apenas CSS. Defina o valor com uma variável no bloco. Para acompanhar o avanço de uma operação, use [Componente inteligente do anel de progresso](/pt-br/smart/feedback/progress-ring/), que gera a mesma marcação e gerencia o valor, o papel e o nome acessível. Para uma tarefa longa no corpo da página, use [barra de progresso](/pt-br/components/feedback/progress-bar/).
 

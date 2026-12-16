@@ -6,7 +6,7 @@ profile: reference
 
 # Código de verificação
 
-:badge[sf-verification]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-verification]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 O componente recebe o código de uso único enviado por mensagem ou gerado em um aplicativo. Cada caractere aparece em uma célula, mas todas compartilham um campo nativo. Assim, colagem, preenchimento por SMS, gerenciadores de senhas e leitores de tela trabalham com o código inteiro.
 

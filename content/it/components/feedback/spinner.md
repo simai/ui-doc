@@ -6,7 +6,7 @@ profile: reference
 
 # Indicatore di attesa
 
-:badge[sf-loader]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-loader]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 L’indicatore di attesa segnala che è in corso un’operazione di durata sconosciuta. Se conosci la percentuale di completamento, usa una [barra di avanzamento](/it/components/feedback/progress-bar/). Per un modulo o una scheda di cui conosci già la forma, usa un [segnaposto di caricamento](/it/components/feedback/skeleton/).
 

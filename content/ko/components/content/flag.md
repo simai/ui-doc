@@ -6,7 +6,7 @@ profile: reference
 
 # 국기
 
-:badge[sf-flag]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-flag]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 전화번호 필드, 국가 목록, 가격 또는 주소 옆에서 국가를 이미지로 표시합니다. 이모지 국기는 시스템 글꼴에 따라 모양이 달라지고 Windows 등 일부 시스템에서는 두 글자로 표시될 수 있습니다. 이미지 세트의 국기는 모든 환경에서 같은 모양을 유지합니다.
 

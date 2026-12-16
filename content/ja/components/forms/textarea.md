@@ -6,7 +6,7 @@ profile: reference
 
 # テキストエリア
 
-:badge[sf-textarea]{variant=outline scheme=on-surface size=1/2} :badge[1.9.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-textarea]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 複数行のフィールドは、コメントや説明、またはその他の自由なテキストを入力できるもので、改行をサポートします。1行の値には[入力フィールド](/ja/components/forms/inputs/)を使用してください。
 

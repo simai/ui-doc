@@ -6,7 +6,7 @@ profile: reference
 
 # Dateiupload
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 Der Dateiupload nimmt eine oder mehrere Dateien per Dateidialog oder Drag-and-drop entgegen und zeigt die ausgewählten Dateien mit ihrem Übertragungsfortschritt an. Die Anwendung sendet die Dateien mit ihrer eigenen Anfrage.
 

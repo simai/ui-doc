@@ -5,7 +5,7 @@ description: "اعرض المراحل المكتملة والحالية والم
 
 # الخطوات
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.5.1 variant=outline scheme=on-surface size=1/2}
 
 استخدم خطوات لعملية يكملها الأشخاص بالترتيب، مثل الخروج أو إعداد المجال أو معالج الإعداد. تظهر الخطوات المكتملة علامة الاختيار، ويتم تمييز الخطوة الحالية، وتتبع الخطوات التالية. بالنسبة للعمل الذي يؤديه خادم، استخدم [تشغيل التقدم](/ar/smart/feedback/progress-run/). للمهام التي يمكن إكمالها بأي ترتيب، استخدم قائمة.
 
@@ -174,12 +174,12 @@ document.querySelector('#next').addEventListener('click', () => {
 | | |
 |:---|:---|
 | الوسم | `<sf-steps>`، عقد `smart.steps` الإصدار `1.5.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الخادم بمساحة مع هيكل عظمي كتلة (`data-sf-skeleton="block"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | تعرض كقائمة. قم بتزويد ملصق أو `aria-label`. يدعم `Tab` و `Enter` و `Space`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/steps` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-steps` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/steps` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-steps` |
 
 ## انظر أيضًا
 

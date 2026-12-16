@@ -6,7 +6,7 @@ profile: reference
 
 # Platzhalter
 
-:badge[sf-placeholder]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-placeholder]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 Ein Platzhalter erklärt, warum ein Bereich leer ist: Es liegen keine Daten vor, die Suche hat nichts gefunden oder der Bereich wurde noch nicht gefüllt. Verwenden Sie während des Ladens einen [Ladeplatzhalter](/de/components/feedback/skeleton/). Die [Smart-Komponente für leere Zustände](/de/smart/feedback/empty-state/) bietet einen Ladeindikator bzw. einen Ring mit Prozentwert im Symbolbereich sowie vordefinierte Gründe und Aktionen (`kind="processing"`, `value`).
 

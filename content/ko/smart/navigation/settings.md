@@ -5,7 +5,7 @@ description: "간편한 설정 패널: 스위치, 옵션 및 슬라이더를 사
 
 # 설정
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{value=1.13.4 variant=outline scheme=on-surface size=1/2}
 
 설정 – 여러 가지 설정을 포함하는 간결한 패널로, 사용자가 현장에서 직접 변경할 수 있습니다. 여기에는 리더의 텍스트 테마 및 크기, 채팅의 표 밀도, 오디오 설정 등이 포함됩니다. 이러한 설정은 데이터로 설정되며, 자체적으로 값을 저장합니다. 여기서 ’어두운 테마’ 또는 ’밀도 있는 표’와 같은 값의 의미는 페이지에 적용됩니다. 설정 패널은 설정을 위한 적절한 위치를 제공합니다. 일반적으로 메뉴의 한두 가지 설정을 표시하는 것은 [컨텍스트 메뉴](/ko/smart/navigation/context-menu/)으로 표시됩니다.
 
@@ -95,9 +95,18 @@ description: "간편한 설정 패널: 스위치, 옵션 및 슬라이더를 사
 
 `size` • 기본값 `1` • [참조 문서](#속성)
 
-계단 메뉴의 높이: `1` (기본값)은 40px의 높이를, `1/2`는 32px의 높이를 제공합니다. 화면 밀도에 관계없이 패널의 너비는 동일하게 유지됩니다.
+메뉴의 크기 단계: `1`(기본값)은 행 높이 40 px, `1/2`는 32 px입니다. 조밀한 화면은 `size`가 아니라 영역이 정합니다(아래 ‘밀도’ 참조). 패널 너비는 크기와 관계없습니다.
 
 :::example {id="smart-components/settings/sizes" label="크기 1/2 및 1" preview=sandbox}
+:::
+
+### 밀도
+
+`data-sf-density` • [밀도](/ko/guide/size-and-type/density/)
+
+조밀한 밀도(화면 또는 패널의 루트에 `data-sf-density="compact"`)에서는 패널의 행이 버튼, 필드와 함께 한 단계 내려갑니다. 별도의 밀도 속성은 없으며, 명시한 `size`가 밀도보다 우선합니다. 휴대전화에서는 밀도가 적용되지 않으므로 두 예시가 같습니다.
+
+:::example {id="smart-components/settings/density" label="기본과 조밀" preview=inline}
 :::
 
 ## 상태
@@ -291,12 +300,12 @@ applyTheme(settings.values.theme);
 | | |
 |:---|:---|
 | 태그 | `<sf-settings>`, 계약 `smart.settings` 버전 `1.13.4` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 이것은 메뉴처럼 읽히는 인터페이스입니다. `Tab` 키보드에서, 이 명령은 패널에 포커스를 설정합니다 (한 번의 클릭만). `Home`와 `End`은 각각 첫 번째와 마지막 항목으로 이동합니다. `Enter` 또는 `스페이스`은 옵션이나 중첩 목록을 전환하거나 선택합니다. `→`은 내부로 이동하고, `←`과 `Esc`은 이전으로 돌아갑니다. 슬라이더는 `←`과 `→`으로 이동하며, `Esc`은 상단 레벨에서 패널을 닫고 버튼으로 포커스를 되돌립니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/settings` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-settings` |
 
 ## 함께 보기
 

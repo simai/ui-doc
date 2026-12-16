@@ -6,7 +6,7 @@ profile: reference
 
 # Interruptor
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 O interruptor aplica a configuração assim que o usuário o aciona. Se o valor precisar de confirmação e só for enviado com o formulário, use uma [caixa de seleção](/pt-br/components/forms/checkbox/).
 

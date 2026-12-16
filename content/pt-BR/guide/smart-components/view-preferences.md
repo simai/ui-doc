@@ -20,7 +20,7 @@ O componente possui o valor, um objeto simples JSON. Ele lê apenas os campos qu
 
 ## Campos de valores
 
-Estes campos vêm do `persistence.view_preference` nos manifestos para a liberação do `ui-22467e65a6a9` e seus pacotes. Esta referência é atualizada com os manifestos.
+Estes campos vêm do `persistence.view_preference` nos manifestos para a liberação do `ui-87018fb0417e` e seus pacotes. Esta referência é atualizada com os manifestos.
 
 ### `<sf-resizer>`
 

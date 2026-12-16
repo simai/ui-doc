@@ -39,7 +39,7 @@ description: "Framework と製品パッケージを新しいリリースに移�
 
 `ui-source` リポジトリの `scripts/sf-upgrade.mjs` は変更レジストリを読み取り、プロジェクトのソースから非推奨の名前を検出します。対象は HTML、PHP、Blade、Twig、Vue、JavaScript、TypeScript、CSS、SCSS、Markdown、JSON です。ツールとレジストリは公開リポジトリ [`simai/ui-source`](https://github.com/simai/ui-source) にあり、配布物 `ui` には含まれません。リリースのビルド元である `ui-source` のリビジョンは、リリース記録の `build_inputs.source.commit` で確認できます（[リリースとリリース記録](/ja/guide/connection/delivery/#リリースとリリース記録)）。
 
-ツールと変更レジストリには、**移行先**のリリースに対応する `ui-source` のリビジョンを使います（`git checkout <build_inputs.source.commit>`）。それより新しいレジストリには移行先で未対応の正式名が含まれる可能性があり、`--apply` がその名前を書き込むとプロジェクトで使用できません。リリース `ui-22467e65a6a9` に対応するリビジョンは `4b03a636dfc51e23d0976e230eca0d18730b031c` です。
+ツールと変更レジストリには、**移行先**のリリースに対応する `ui-source` のリビジョンを使います（`git checkout <build_inputs.source.commit>`）。それより新しいレジストリには移行先で未対応の正式名が含まれる可能性があり、`--apply` がその名前を書き込むとプロジェクトで使用できません。リリース `ui-87018fb0417e` に対応するリビジョンは `39688984276b8cce34ef32fbf382f658c6909503` です。
 
 必要なのは Node.js のみです。追加の依存関係のインストールは不要です。
 
@@ -167,7 +167,7 @@ AIの利用に関する基本的なルールは[AI の活用](/ja/guide/standard
 
 ## タグ名の変更
 
-`ui-22467e65a6a9`（`@simai-studio/ui`5.20261203.445）のリリース以降、スマートコンポーネントの名称は、まず「ファミリーネーム」、次に「詳細名」（`sf-input-date`、ではなく`sf-datepicker`）で表記されます。旧名称のタグは2027年1月1日まで使用されます。ローダーはそのタグを新しいものへの仮名として認識するため、以前の名前のページが壊れません。まだ開かれた名前は`SF.tags.list()`（詳細は[JavaScript API](/ja/guide/connection/js-api/)を参照）に記載されています。現在のドキュメントページでは、旧タグを使った例が表示されていますが、新しい名前は各ページの参照情報に記載されています。
+リリース `ui-87018fb0417e`（`@simai-studio/ui` 5.20261213.2224）以降、一部のスマートコンポーネントは新しい名前になりました。先にファミリー、次に詳細を書きます（`sf-datepicker` ではなく `sf-input-date`）。旧タグは 2027-01-01 まで動作します。Loader は旧タグを新しい名前の別名として扱うため、旧名を使ったページも壊れません。まだ使える旧名は `SF.tags.list()` で確認できます（[JS API](/ja/guide/connection/js-api/)を参照）。このドキュメントのページでは、例にまだ旧タグを使っています。新しい名前は各ページのリファレンスに記載しています。
 
 |旧タグ|新しいタグ|
 |:---|:---|

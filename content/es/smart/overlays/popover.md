@@ -5,7 +5,7 @@ description: "Abre un panel pequeño junto a un botón para mostrar filtros, aju
 
 # Panel emergente
 
-:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-popover]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 Un panel emergente se abre junto a un botón y puede contener un filtro, opciones de un campo o una lista de elementos para añadir. Pulsa `Escape` o haz clic fuera para cerrarlo y devolver el foco al botón. Usa un [menú contextual](/es/smart/navigation/context-menu/) para las acciones de un objeto, una [lista desplegable](/es/smart/navigation/dropdown/) para elegir el valor de un formulario y una [ventana modal](/es/smart/overlays/modal/) para una tarea que requiera toda la atención del usuario.
 
@@ -145,11 +145,11 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres usan verbos del 
 | | |
 |:---|:---|
 | Etiqueta | `<sf-popover>`, contrato `smart.popover`, versión `1.12.0` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | Sin marcador de posición. Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/popover` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-popover` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/popover` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-popover` |
 
 ## Véase también
 

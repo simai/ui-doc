@@ -6,7 +6,7 @@ profile: reference
 
 # Kontextmenü
 
-:badge[sf-context-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.19.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-context-menu]{value=1.19.1 variant=outline scheme=on-surface size=1/2}
 
 Das Kontextmenü zeigt in einem abgehobenen Panel eine kurze Liste von Aktionen zum ausgewählten Objekt, etwa einer Tabellenzeile, einer Datei oder einer Karte. Seine Breite richtet sich nach dem längsten Eintrag. Für die Auswahl eines Formularwerts verwenden Sie eine [Auswahlliste](/de/components/navigation/dropdown/).
 

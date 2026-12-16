@@ -6,7 +6,7 @@ profile: reference
 
 # Curseur de plage
 
-:badge[sf-range-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-range-slider]{value=1.10.0 variant=outline scheme=on-surface size=1/2}
 
 Faites glisser une poignée le long de l'échelle pour sélectionner une valeur ou les endpoints d'une plage. Utilisez un curseur pour des ajustements approximatifs tels que le prix, le volume ou la distance dans les limites connues. Si la précision compte, ajoutez un [champ de quantité](/fr/components/forms/quantity/) ou [champ texte](/fr/components/forms/inputs/) à côté.
 

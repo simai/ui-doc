@@ -5,7 +5,7 @@ description: "Présentez la réponse d’un assistant avec mise en forme, source
 
 # Message de chat
 
-:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-message]{value=1.8.2 variant=outline scheme=on-surface size=1/2}
 
 Le composant affiche une réponse de l’assistant avec mise en forme, sources, indication de vérification et évaluation, ou une question accompagnée de fichiers. Le modèle `person` affiche les messages échangés entre personnes. Le composant signale chaque action à l’application, qui décide du traitement et assure l’envoi. Utilisez-le dans un fil de discussion que vous composez.
 
@@ -114,7 +114,7 @@ Le composant lit ces variables sans les définir : `--sf-chat-message-width` (la
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-1b76c55e12c8`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-1b76c55e12c8`, pour la version `ui-87018fb0417e` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

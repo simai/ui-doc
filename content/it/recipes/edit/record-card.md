@@ -46,7 +46,7 @@ Per una densità compatta nell'interfaccia di amministrazione, imposta `data-sf-
 
 | Parte | Componente | Configurazione |
 |:---|:---|:---|
-| Pangrattato e titolo | [Intestazione pagina](/it/smart/composite/page-header/) | Usa il nome del record per `heading`. Metti [pangrattato](/it/smart/navigation/breadcrumbs/) nello slot `path`. L'elemento finale non ha alcun collegamento. |
+| Percorso e titolo | [Intestazione della pagina](/it/smart/composite/page-header/) | `heading` con il nome del record; percorso con le [briciole di pane](/it/smart/navigation/breadcrumbs/) nello slot `path`, l’ultima voce senza collegamento |
 | Apri sito | [Pulsante](/it/smart/actions/buttons/) | `appearance="outline"`, `scheme="on-surface"` e `href` |
 | Azioni aggiuntive | [Pulsante icona](/it/smart/actions/icon-buttons/) e [menu contestuale](/it/smart/navigation/context-menu/) | `icon="more_horiz"`, `aria-label`, `aria-haspopup="menu"`. Mettere l'elemento distruttivo ultimo con `danger: true`. |
 | Sezione | [Scheda](/it/components/content/card/) | `section.sf-card` con `h2` e un pulsante Modifica con `appearance="ghost"` e `scheme="on-surface"` |

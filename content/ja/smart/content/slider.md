@@ -5,7 +5,7 @@ description: "スライドを順に表示し、矢印、ドット、サムネイ
 
 # コンテンツスライダー
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 コンテンツを 1 枚ずつ表示し、矢印、ドット、サムネイル、スワイプで切り替えます。順に閲覧する資料に適しています。見比べる必要がある内容は、ページに並べて表示してください。
 
@@ -188,12 +188,12 @@ description: "スライドを順に表示し、矢印、ドット、サムネイ
 | | |
 |:---|:---|
 | タグ | `<sf-slider>`、契約 `smart.slider`、バージョン `1.5.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力し、コードの読み込み中はブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ページ内の領域として読み上げられます。ラベルまたは `aria-label` を指定すると内容が明確になります。ナビゲーションには `Tab` で移動できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/slider` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-slider` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/slider` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-slider` |
 
 ## 関連項目
 

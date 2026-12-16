@@ -48,7 +48,7 @@ Usa densidad compacta en el panel de administración. `data-sf-density="compact"
 
 | Elemento | Componente | Configuración |
 | :--- | :--- | :--- |
-| Título | [Cabecera de página](/es/smart/composite/page-header/) | `heading="Resumen"` y ruta de navegación de la sección resumida |
+| Título | [Encabezado de página](/es/smart/composite/page-header/) | `heading="Resumen"` y ruta de navegación de la sección resumida |
 | Incidencias | [Requiere atención](/es/smart/feedback/list-attention/) | Directamente en la página para que la lista vacía no ocupe espacio. Cada incidencia incluye `status`, `title` y una acción `action`. |
 | Indicadores | [Tarjeta de indicador](/es/smart/content/tile-metric/) | Dentro de `div.sf-tile-metric-grid`, define el ancho de columna con `--sf-tile-metric-min-width`. Aquí `var(--sf-f6)` distribuye cuatro tarjetas en dos filas de dos. `previous` y `period-text` muestran la comparación. `max`, `warning-at` y `error-at` definen el umbral. `href` conduce al informe. |
 | Actividad | [Cronología](/es/smart/content/list-timeline/) dentro de una [tarjeta](/es/components/content/card/) | `size="1/2"` `density="compact"` `group="none"` |

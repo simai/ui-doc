@@ -5,7 +5,7 @@ description: "在对象旁显示简短的非交互式标记，用于表示状态
 
 # 徽标
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.9.1 variant=outline scheme=on-surface size=1/2}
 
 徽标在对象旁显示简短信息，例如记录状态、类别、版本或新事件数。徽标不可点击。需要选择或移除的标记请使用[标签](/zh-hans/smart/content/tags/)。
 
@@ -165,13 +165,13 @@ description: "在对象旁显示简短的非交互式标记，用于表示状态
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-badge>`，契约 `smart.badge`，版本 `1.9.0` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-badge>`，契约 `smart.badge`，版本 `1.9.1` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段，后续版本可能调整。已按组件自身的使用场景编写文档并完成测试，尚未在产品中验证。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 未指定单独的屏幕阅读器角色。建议提供文字标签或 `aria-label`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/badge` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-badge` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/badge` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-badge` |
 
 ## 另请参阅
 

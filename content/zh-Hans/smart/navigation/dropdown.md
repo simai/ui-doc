@@ -5,7 +5,7 @@ description: "从带搜索功能的下拉菜单中选择一个或多个值，支
 
 # 下拉菜单
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.25.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.25.3 variant=outline scheme=on-surface size=1/2}
 
 下拉菜单可以搜索选项并选择一个或多个值。当选项过多，不便全部显示为[单选按钮](/zh-hans/smart/forms/radio/)或[复选框](/zh-hans/smart/forms/checkbox/)，或希望以标签展示已选值时，可使用此组件。
 
@@ -64,6 +64,15 @@ description: "从带搜索功能的下拉菜单中选择一个或多个值，支
 `size`为阶段 `1/2`，`1`（默认）或 `2`，如同表单字段。
 
 :::example {id="smart-components/dropdown/sizes" label="尺寸 1/2、1 和 2"}
+:::
+
+### 密度
+
+`data-sf-density` · [密度](/zh-hans/guide/size-and-type/density/)
+
+在紧凑密度下（在屏幕或面板的根元素上设置 `data-sf-density="compact"`），字段和列表选项与按钮和字段一起降低一级。没有单独的密度属性；显式的 `size` 优先于密度。在手机上两个示例相同：那里密度不生效。
+
+:::example {id="smart-components/dropdown/density" label="常规与紧凑" preview=inline}
 :::
 
 ### 网格点集
@@ -267,12 +276,12 @@ view.value = 'archived';
 | | |
 | :--- | :--- |
 | 标签 | `<sf-dropdown>`，契约 `smart.dropdown`，版本 `1.25.3` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 没有坯件。详情为[到代码的盒装](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间) |
 | 无障碍 | 屏幕阅读器将其读作组合框，请提供标签或 `aria-label`。支持 `Tab`、`↓`、`↑`、`Home`、`End`、`PageDown`、`PageUp`、`Enter`、`空格`、`Esc`。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/dropdown` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-dropdown` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/dropdown` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-dropdown` |
 
 ## 另请参阅
 

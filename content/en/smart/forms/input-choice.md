@@ -5,7 +5,7 @@ description: "Select one or more form values from cards with a title, descriptio
 
 # Choice cards
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{value=1.12.3 variant=outline scheme=on-surface size=1/2}
 
 Use choice cards to select one or more options. Each has a title and description, and can include a price and term, image, or short badge. Use them for a few options that need explanation, such as delivery or payment methods, plans, modules, or site templates. All choices are visible at once and stack vertically on phones.
 
@@ -199,12 +199,12 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 |  |  |
 | :--- | :--- |
 | Tag | `<sf-input-choice>`, contract `smart.input-choice` version `1.12.3` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | No initial placeholder. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a group of choice controls. Supply a label or `aria-label`. For single selection, `Tab` focuses the selected card or the first card. Arrows move to and select adjacent cards, wrapping at the end. For multiple selection, `Tab` visits each card and `Space` toggles it. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-choice` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-choice` |
 
 ## See also
 

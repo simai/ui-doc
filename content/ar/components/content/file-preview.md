@@ -6,7 +6,7 @@ profile: reference
 
 # معاينة الملف
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 تعرض معاينة الملف ملفًا محددًا أو مرفقًا في صف واحد باستخدام رمزه أو صورته المصغرة واسمه وحجمه وإجراءاته. استخدمه في قوائم المرفقات أو قبل إرسال النموذج. استخدم [رفع الملفات](/ar/components/forms/file-upload/) لترقية التحميل وإعادة الإرسال.
 

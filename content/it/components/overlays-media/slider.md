@@ -6,7 +6,7 @@ profile: reference
 
 # Galleria di diapositive
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[2.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=2.2.0 variant=outline scheme=on-surface size=1/2}
 
 La galleria mostra una diapositiva alla volta, ad esempio un’immagine o una scheda. Frecce e punti permettono di scorrere i contenuti, che hanno tutti la stessa importanza. Usala quando non è necessario vederli contemporaneamente. Per confrontarli o consultarli insieme, mantieni un elenco o una griglia.
 

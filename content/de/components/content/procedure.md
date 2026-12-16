@@ -6,7 +6,7 @@ profile: reference
 
 # Anleitungsschritte
 
-:badge[sf-procedure]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-procedure]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Eine Anleitung zeigt nummerierte Schritte von oben nach unten, etwa für Installation, Einrichtung oder Migration. Jeder Schritt kann Absätze, Listen und Code enthalten. Die Nummer steht in einem Kreis auf Höhe der ersten Zeile, eine Linie verbindet sie mit dem nächsten Schritt. CSS-Zähler und Pseudoelemente erzeugen Nummern und Linien ohne JavaScript.
 

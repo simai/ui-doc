@@ -6,7 +6,7 @@ profile: reference
 
 # 树形导航
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 树形导航通过可展开、可折叠的分支呈现文件夹、分区或类别等层级。站点页面的多级导航可使用[菜单](/zh-hans/components/navigation/menu/)，只有两层时通常使用[列表](/zh-hans/smart/content/list-item/)即可。
 

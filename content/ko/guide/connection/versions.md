@@ -5,14 +5,14 @@ description: "프로젝트에서 사용하는 프레임워크 릴리스, 각 제
 
 # 버전
 
-다른 의존성과 함께 프레임워크 릴리스 식별자, 연결한 각 제품 패키지의 빌드 명세서, 각 배포본을 불러오는 주소를 한곳에 기록하세요. 프로젝트 저장소 루트에 `simai-framework.lock.json` 같은 잠금 파일을 두면 편리합니다. 프레임워크는 이 파일을 읽지 않으므로 형식은 프로젝트에서 정합니다. 잠금 파일이 없다면 페이지에서 `distr/`를 불러오는 주소로 릴리스를 확인하세요. CDN을 사용한다면 주소에 지정된 npm 패키지 버전을 확인합니다. 패키지의 `simai` 필드에 릴리스와 커밋이 나옵니다([npm 패키지](/ko/guide/connection/delivery/#npm-패키지)). 자체 호스팅이라면 파일을 복사한 원본의 전체 커밋 해시를 확인합니다. 확인한 릴리스는 바로 잠금 파일에 기록하세요. `VERSION`의 번호만으로는 릴리스를 식별할 수 없습니다. 다음은 릴리스 `ui-22467e65a6a9`와 이 릴리스용으로 빌드된 제품 패키지 `pro`를 고정하는 최소 예시입니다.
+다른 의존성과 함께 프레임워크 릴리스 식별자, 연결한 각 제품 패키지의 빌드 명세서, 각 배포본을 불러오는 주소를 한곳에 기록하세요. 프로젝트 저장소 루트에 `simai-framework.lock.json` 같은 잠금 파일을 두면 편리합니다. 프레임워크는 이 파일을 읽지 않으므로 형식은 프로젝트에서 정합니다. 잠금 파일이 없다면 페이지에서 `distr/`를 불러오는 주소로 릴리스를 확인하세요. CDN을 사용한다면 주소에 지정된 npm 패키지 버전을 확인합니다. 패키지의 `simai` 필드에 릴리스와 커밋이 나옵니다([npm 패키지](/ko/guide/connection/delivery/#npm-패키지)). 자체 호스팅이라면 파일을 복사한 원본의 전체 커밋 해시를 확인합니다. 확인한 릴리스는 바로 잠금 파일에 기록하세요. `VERSION`의 번호만으로는 릴리스를 식별할 수 없습니다. 다음은 릴리스 `ui-87018fb0417e`와 이 릴리스용으로 빌드된 제품 패키지 `pro`를 고정하는 최소 예시입니다.
 
 ```json
 {
   "framework": {
-    "release": "ui-22467e65a6a9",
-    "commit": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
-    "npm": "@simai-studio/ui@5.20261203.445",
+    "release": "ui-87018fb0417e",
+    "commit": "87018fb0417e44798c45131c1a679827e6b441eb",
+    "npm": "@simai-studio/ui@5.20261213.2224",
     "distr_archive_sha256": "<릴리스 기록의 runtime_sources.core.archive_sha256>",
     "distr_tree": "<릴리스 기록의 runtime_sources.core.runtime_tree>"
   },
@@ -20,7 +20,7 @@ description: "프로젝트에서 사용하는 프레임워크 릴리스, 각 제
     "pro": {
       "receipt": "<패키지 빌드 명세서 경로>",
       "source_revision": "cfaab360bb397013e3eadec139b60b9d9b9f14e4",
-      "framework": "ui-22467e65a6a9",
+      "framework": "ui-87018fb0417e",
       "manifest_sha256": "<빌드 명세서의 output.manifest_sha256>"
     }
   }

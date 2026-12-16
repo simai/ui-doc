@@ -6,7 +6,7 @@ profile: reference
 
 # Barra di avanzamento
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 La barra mostra l’avanzamento di un’operazione quando puoi esprimere la parte completata con una percentuale da 0 a 100. Se la percentuale è sconosciuta, usa un [indicatore di attesa](/it/components/feedback/spinner/). Per mostrare segmenti distinti, usa la [scala di avanzamento](/it/components/feedback/progress-scale/).
 

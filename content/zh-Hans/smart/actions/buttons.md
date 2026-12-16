@@ -5,7 +5,7 @@ description: "使用带标签、图标和加载状态的按钮执行操作。"
 
 # 按钮
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.20.0 variant=outline scheme=on-surface size=1/2}
 
 按钮用于执行保存、发送或打开窗口等操作。通过属性设置外观、颜色、尺寸、图标和加载指示器。在模板或代码中创建按钮且需要动态变更其状态时，使用此组件。
 
@@ -463,8 +463,8 @@ menuButton.expanded = true; // aria-expanded="true" 位于组件内的按钮上
 | `href` | 字符串 | 空 | — | 目标地址。设置后，组件变为按钮外观的链接，支持新标签页等普通链接行为。支持相对地址、`#anchor`、`http(s)`、`mailto` 和 `tel`；其他类型仍显示为按钮。链接忽略 `native-type`、`expanded` 和 `pressed`。禁用或加载中的链接不可跳转。 |
 | `target` | 字符串 | 空 | — | 与普通链接的 `target` 相同，用于指定打开位置；`_blank` 表示在新标签页中打开。对按钮无效。 |
 | `rel` | 字符串 | 空 | — | 链接关系，与普通链接的 `rel` 相同。打开新标签页（`target="_blank"`）且未设置 `rel` 时，默认使用 `noopener noreferrer`，阻止新页面控制原页面。对普通按钮无效。 |
-| `shortcut` | 字符串 | 空 | — | 按钮末尾的快捷键使用与标签同色的弱化键帽。键名之间用 `+` 分隔，例如 `mod+k`（Mac 上为 ⌘K，其他系统为 Ctrl K）、`shift+mod+p`、`shift+/`、`/` 或 `escape`。`mod` 在 Mac 上代表 Cmd，在其他系统代表 Ctrl。页面无需为键帽额外设置样式；快捷键还会写入 `aria-keyshortcuts`。留空则不显示键帽。 |
-| `shortcut-listen` | 是/否 | 否 | — | 按 `shortcut` 组合键可从页面任意位置点击按钮。在用户在输入框中输入时，若不按 `mod`、`ctrl`、`alt` 或 `meta`，该组合键将不会生效。 |
+| `shortcut` | 字符串 | 空 | — | 按钮末尾的快捷键，以标签颜色显示为 kbd 组件的弱化按键：键名之间用 + 分隔，例如 `mod+k`（Mac 上为 ⌘K，其他系统为 Ctrl K）、`shift+mod+p`（⇧⌘P、Ctrl Shift P）、`shift+/`、`/` 或 `escape`。`mod` 在 Apple 平台上代表 Cmd，在其他平台代表 Ctrl。这是唯一的入口：页面无需为按键设置样式。快捷键还会写入内部按钮的 `aria-keyshortcuts`。在 `SF.shortcuts` 中注册的操作 id（`block.duplicate`）会显示该操作的按键。留空则不显示按键。 |
+| `shortcut-listen` | 是/否 | 否 | — | 按钮在页面上监听自己的快捷键，并通过页面统一注册表（`SF.shortcuts`）像点击一样被按下：如果两个按钮使用同一快捷键，只按下可用按钮中较晚的那个。会输入字符的快捷键在焦点位于可编辑字段时不生效；操作 id 会显示，但不会被监听。 |
 | `shrink` | 字符串 | `none` | `none`, `icon` | 所在工具栏要求释放空间时如何折叠。`icon` 只显示图标，按钮变为高度不变的方形 `ghost` 按钮。保留无障碍名称（默认取标签文字，除非通过 `aria-label` 覆盖）、`aria-keyshortcuts` 以及显示文字和快捷键的 Framework 工具提示（如“搜索 ⌘K”）。`none` 表示不折叠。使用 `collapse="auto"` 的 `sf-header-site` 会先通过宿主状态 `data-shrunk` 要求按钮折叠，再折叠导航。按钮必须有图标才能折叠。 |
 | `expanded` | 是/否 | 否 | — | 对于打开面板或菜单的按钮：`true` — 已打开，`false` — 已关闭。读屏软件会播报此状态；若无属性则不会播报。 |
 | `pressed` | 是/否 | 否 | — | 切换按钮的开启状态，由内置按钮的 `aria-pressed` 和按下样式共同表示。中性配色的 `outline` 或 `ghost` 按钮在开启时使用 `primary-container` 的背景及其前景色，图标变为实心。`outline` 保留边框，`ghost` 无边框。实心（`default`）按钮可使用任意配色，开启时沿用自身配色的按下色阶和实心图标。其他外观保留原来的样式和 `aria-pressed`，控制台会提示一次该样式不适合作为切换按钮。需要多选一时使用 sf-segmented。`pressed="false"` 表示关闭；省略此属性表示普通按钮，不播报切换状态。 |
@@ -510,14 +510,14 @@ menuButton.expanded = true; // aria-expanded="true" 位于组件内的按钮上
 
 | | |
 |:---|:---|
-| 标签 | `<sf-button>`，契约 `smart.button`，版本 `1.18.3` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 标签 | `<sf-button>`，契约 `smart.button`，版本 `1.20.0` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读作按钮；建议带有标签或 `aria-label`；键盘操作：`Tab`, `Enter`, `空格`, `↓`, `↑`, `Esc`。 |
 | [布局文档](/zh-hans/guide/layouts/building/smart-component/#声明式契约) | 节点 `smart.button`；属性 — 上表中除 `root-class`、`root-style`、`cycle`、`menu` 外的属性 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button` |
 
 ### 为开发者
 

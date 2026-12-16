@@ -6,7 +6,7 @@ profile: reference
 
 # Segnaposto di caricamento
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Durante il caricamento il segnaposto riserva lo spazio del contenuto e ne riproduce la forma: righe di testo, un avatar o un’immagine. Quando arrivano i dati, l’interfaccia mantiene la posizione. Per un’operazione breve di cui non conosci la forma del contenuto, usa un [indicatore di attesa](/it/components/feedback/spinner/). Per l’assenza di dati usa un [segnaposto](/it/components/feedback/placeholder/).
 

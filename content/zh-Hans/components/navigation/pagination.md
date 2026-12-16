@@ -6,7 +6,7 @@ profile: reference
 
 # 分页
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 分页将较长的结果列表拆分成多页，指明当前页，并允许跳至相邻页或指定页。将分页控件放在它所控制的列表之后。
 

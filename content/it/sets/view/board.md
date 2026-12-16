@@ -5,7 +5,7 @@ description: "La bacheca raggruppa i record in colonne e permette di selezionarl
 
 # Bacheca
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 La bacheca raggruppa i record in colonne secondo il valore di un campo, come lo stato di un ordine, un’opzione, la persona responsabile o un valore sì/no. Ogni scheda rappresenta un record. Quando una scheda passa a un’altra colonna, l’applicazione salva il nuovo valore del campo. L’intestazione della colonna mostra il nome, il numero di record e i totali monetari. Nell’interfaccia questa vista si chiama Kanban. Usala quando i record passano attraverso varie fasi.
 
@@ -94,7 +94,7 @@ La scheda ha un arresto della scheda. Spostamento sinistro e destro tra le colon
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-b3726e054f88`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-b3726e054f88`, costruito contro la versione di Framework  `ui-87018fb0417e`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

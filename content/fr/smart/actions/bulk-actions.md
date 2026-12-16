@@ -5,7 +5,7 @@ description: "Barre d’actions pour une sélection : compteur, actions groupé
 
 # Actions groupées
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{value=1.4.1 variant=outline scheme=on-surface size=1/2}
 
 La barre apparaît dès qu’un élément de la liste est sélectionné. Elle indique le nombre d’éléments sélectionnés, affiche jusqu’à trois actions sous forme de boutons, regroupe les autres dans « ⋯ » et propose une croix pour effacer la sélection. Elle convient aux tableaux, aux cartes, aux albums, aux arbres et aux listes simples. La liste conserve la sélection et exécute les actions. La barre présente la sélection, demande confirmation avant les opérations à risque et annonce le résultat.
 
@@ -185,12 +185,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-bulk-actions>`, contrat `smart.bulk-actions`, version `1.4.1` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Les lecteurs d’écran annoncent une région de la page. Fournissez un libellé ou `aria-label`. Tab atteint le composant, chacune de ses actions, le menu « ⋯ » et la croix. Entrée et Espace activent le bouton. Échap efface la sélection depuis la barre ou la liste, sauf si un menu, une fenêtre ou un champ de saisie retient le focus. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/bulk-actions` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## Voir aussi
 

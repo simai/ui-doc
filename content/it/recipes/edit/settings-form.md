@@ -46,7 +46,7 @@ Impostare `data-sf-density="compact"` sulla radice dello schermo per ridurre cam
 
 | Parte | Componente | Configurazione |
 |:---|:---|:---|
-| Denominazione e briciole | [Intestazione pagina](/it/smart/composite/page-header/) | `heading` e un percorso attraverso il record che possiede queste impostazioni |
+| Titolo e percorso | [Intestazione della pagina](/it/smart/composite/page-header/) | `heading` e un percorso attraverso il record a cui appartengono le impostazioni |
 | Sezione | [Scheda](/it/components/content/card/) | `section.sf-card` con una `h2`. Utilizzare `gap-3` tra le carte e la propria imbottitura all'interno. Limitare la colonna del modulo a `max-w-h0`. |
 | Campi di testo | [Campo testo](/it/smart/forms/inputs/), [Area testo](/it/smart/forms/textarea/) | Posizionare `label` sopra il campo. Fornire la guida con `hint` e utilizzare `required` e `error-message` sui campi obbligatori. |
 | Una scelta | [Pulsanti di opzione](/it/smart/forms/radio/) | Raggruppare in una `fieldset` con una `legend`. Dare opzioni a `description`. |

@@ -6,7 +6,7 @@ profile: reference
 
 # Tema
 
-:badge[sf-theme-button]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-theme-button]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 El tema determina si toda la interfaz usa un esquema claro u oscuro. Si no hay una preferencia guardada, el framework sigue la del sistema. El botón de tema permite elegir un esquema de forma explícita.
 

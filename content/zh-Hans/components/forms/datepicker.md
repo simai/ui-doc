@@ -6,7 +6,7 @@ profile: reference
 
 # 日期选择器
 
-:badge[sf-datepicker]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-datepicker]{value=1.12.1 variant=outline scheme=on-surface size=1/2}
 
 日历显示月份的日期、选定日期或日期范围。类没有行为：翻页、选择日期和键盘操作由[智能组件 日历](/zh-hans/smart/forms/datepicker/)处理，它绘制相同的表面。类的作用是展示由自身代码或服务器收集的日历。
 

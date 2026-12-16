@@ -53,7 +53,7 @@ Im Adminbereich verkleinert `data-sf-density="compact"` Illustration, Text und S
 
 | Teil | Komponente | Einstellung |
 |:---|:---|:---|
-| Bereichsüberschrift | [Seitenüberschrift](/de/smart/composite/page-header/) | Solange Einträge fehlen, entfallen `count` und die Schaltfläche in `actions`. Die Aktion steht im Leerzustand |
+| Bereichsüberschrift | [Seitenkopf](/de/smart/composite/page-header/) | Solange Einträge fehlen, entfallen `count` und die Schaltfläche in `actions`. Die Aktion steht im Leerzustand |
 | Leerer Bereich | [Leerzustand](/de/smart/feedback/empty-state/) | `kind="no-data"`, `size="2"`, `heading-level="2"` mit eigenem `heading` und `text` |
 | Erste Aktion | [Schaltfläche](/de/smart/actions/buttons/) | Standarddarstellung im Slot `actions` |
 | Position | Rahmen | `radius-surface border border-outline-variant` an der Stelle der späteren Liste |

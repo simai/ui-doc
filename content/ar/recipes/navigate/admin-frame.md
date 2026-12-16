@@ -55,7 +55,7 @@ description: "استخدم قائمة أقسام جانبية وترويسة ت�
 | مقعد القسم | [القائمة](/ar/smart/navigation/menu/) | `appearance="navigation"`؛ مجموعات `{group: true, label, items}`؛ علامات فقط على المستوى الأول؛ الحالية - `current`؛ البحث - `search` |
 | عرض العمود | قواعد الصفحة | `16rem` في كلا الضيقين؛ بالفعل 60rem - زر القائمة واللوحة |
 | الطريق | [قطعة الخبز](/ar/smart/navigation/breadcrumbs/) | `slot="path"` و`current="none"` — الصفحات السابقة فقط |
-| العنوان، العدد، العمل | [عنوان الصفحة](/ar/smart/composite/page-header/) | `heading`، `count`، الزر الرئيسي في المفاتيح `actions` |
+| العنوان والعدد والإجراء | [ترويسة الصفحة](/ar/smart/composite/page-header/) | `heading`، `count`، والزر الرئيسي في الفتحة `actions` |
 | الفراغ والخطأ | [قسم فارغ](/ar/smart/feedback/empty-state/) | `kind="no-data"`, `kind="error"` |
 | زر القائمة واللوحة | [زر مع أيقونة](/ar/smart/actions/icon-buttons/), [لوحة جانبية](/ar/smart/overlays/drawer/) | `aria-controls` - id لوحة؛ `placement="inline-start"`، `controlled` |
 | الكثافة | `data-sf-density="compact"` | في كل التطبيق |
@@ -128,5 +128,5 @@ description: "استخدم قائمة أقسام جانبية وترويسة ت�
 ## مواضيع ذات صلة
 
 - [القائمة](/ar/smart/navigation/menu/) - المجموعات، المستويات، البحث
-- [عنوان الصفحة](/ar/smart/composite/page-header/) الطريق، العدد، العمل
+- [ترويسة الصفحة](/ar/smart/composite/page-header/): المسار والعدد والإجراءات
 - [لوحة جانبية](/ar/smart/overlays/drawer/) لوحة على الهاتف

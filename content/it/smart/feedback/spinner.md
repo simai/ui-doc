@@ -5,7 +5,7 @@ description: "Un arco rotante con un’etichetta segnala un’operazione di dura
 
 # Indicatore di attesa
 
-:badge[sf-spinner]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-spinner]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 L’indicatore di attesa segnala un’operazione di durata sconosciuta, come una richiesta al server o la preparazione di un rapporto. Se conosci la percentuale completata, usa la [barra di avanzamento](/it/smart/feedback/progress-bar/); se conosci la disposizione del contenuto, usa uno [scheletro di caricamento](/it/smart/feedback/skeleton/). SIMAI Framework usa lo stesso indicatore anche per i [pulsanti](/it/smart/actions/buttons/#caricamento) e i [pulsanti con icona](/it/smart/actions/icon-buttons/#caricamento) nello stato `loading`.
 
@@ -92,6 +92,14 @@ report.setAttribute('aria-busy', 'true');
 report.append(spinner);
 ```
 
+Fai clic su «Prepara il report»: l’area riceve `aria-busy="true"`, lo spinner
+con `announce` riceve `role="status"` e lo screen reader pronuncia una volta
+«Preparazione del report». Il registro mostra il ruolo e l’etichetta; dopo tre
+secondi il report prende il posto dello spinner.
+
+:::example {id="smart-components/spinner/announce" label="Annuncio dell’attesa" preview=sandbox log_console=true log_open=false}
+:::
+
 ## Accessibilità
 
 - L’etichetta viene letta come testo normale. Usa `announce` per farla annunciare quando compare l’indicatore: l’elemento riceve `role="status"` e `aria-live="polite"`. Basta un annuncio per area, anche se l’elenco contiene più indicatori.
@@ -139,12 +147,12 @@ Il componente non emette eventi propri. Per gli eventi comuni vedi [Modello del 
 | | |
 |:---|:---|
 | Tag | `<sf-spinner>`, contratto `smart.spinner`, versione `1.5.4` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Con `announce` viene annunciato come stato. È consigliata un’etichetta o un nome tramite `aria-label`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/spinner` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-spinner` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/spinner` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-spinner` |
 
 ## Vedi anche
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Badge
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.15.1 variant=outline scheme=on-surface size=1/2}
 
 Il badge mostra uno stato breve, una categoria o un contatore accanto a un oggetto. Completa il contenuto principale. Per un’azione, un filtro o un [avviso](/it/components/feedback/alerts/) usa il componente dedicato. Per uno stato privo di etichetta è adatto un [indicatore a punto](/it/components/feedback/dot/).
 
@@ -52,9 +52,9 @@ I colori seguono i ruoli del tema `sf-badge--neutral`, `sf-badge--primary`, `sf-
 
 ### Colore dalla palette
 
-`--sf-badge-background-color`, `--sf-badge-color` • [riferimento](#variabili)
+`sf-badge--<tonalità>` • [riferimento](#classi)
 
-Per un colore derivato dai dati, come la categoria di catalogo o l’etichetta di un progetto, usa una tonalità della tavolozza statica, per esempio `teal`, `pink` o `violet`. Imposta le due variabili pubbliche con il tono 50 al livello di riempimento 24 (`--sf-teal-50--alfa-24`) per lo sfondo e `--sf-on-surface` per il testo. In questo modo il badge rimane leggibile nei temi chiaro e scuro. Evita codici colore arbitrari (`#00838f`). Per esiti come successo o errore usa le classi di stato. La scheda HTML mostra il markup.
+Per un colore derivato dai dati, come la categoria di catalogo o l’etichetta di un progetto, usa solo una tonalità della [tavolozza statica](/it/guide/colour/palettes/#palette-statica) tramite la classe di tonalità: `sf-badge--teal`, `sf-badge--pink`, `sf-badge--violet`, per ognuno dei sedici nomi da `red` a `gray`. La classe imposta da sola lo sfondo, con il tono 50 al livello di riempimento 24 (`--sf-teal-50--alfa-24`), e il testo `--sf-on-surface`, quindi il badge rimane leggibile nei temi chiaro e scuro. Evita codici colore arbitrari (`#00838f`). Per esiti come successo o errore usa le classi di stato: con una classe di stato la tonalità non ha effetto. La scheda HTML mostra il markup.
 
 :::example {id="components/badges/palette" label="Badge con colore dalla palette"}
 :::

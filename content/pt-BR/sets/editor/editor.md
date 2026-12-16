@@ -5,7 +5,7 @@ description: "Edite o layout e o texto de uma página no mesmo documento com o e
 
 # Editor de páginas
 
-:badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 O editor de páginas do SIMAI permite editar o texto e o layout dos blocos no mesmo documento. Clique no texto para digitar ou ao lado dele para selecionar o bloco. Pressione `Esc` para subir um nível ou `Enter` para descer.
 
@@ -130,7 +130,7 @@ A notação corresponde ao atributo `data-sf-shortcut` para [Teclado](/pt-br/com
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `editor` no lançamento `editor-bf638d73f3ea`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `editor` no lançamento `editor-bf638d73f3ea`, construído contra o lançamento Framework `ui-87018fb0417e`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

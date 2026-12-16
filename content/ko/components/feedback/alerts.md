@@ -6,7 +6,7 @@ profile: reference
 
 # 알림
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.3.5 variant=outline scheme=on-surface size=1/2}
 
 페이지나 특정 섹션의 상태를 안내, 경고, 오류 또는 결과로 전달합니다. 알림은 페이지 흐름 안에 배치합니다. 제품 전체의 상태에는 [알림 배너](/ko/smart/feedback/alert-bar/), 동작에 대한 짧은 피드백에는 [토스트 알림](/ko/components/feedback/toast/), 답을 선택해야 하는 질문에는 [확인 대화상자](/ko/smart/actions/confirm/)를 사용하세요.
 

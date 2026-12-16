@@ -6,7 +6,7 @@ profile: reference
 
 # شريط تمرير النطاق
 
-:badge[sf-range-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-range-slider]{value=1.10.0 variant=outline scheme=on-surface size=1/2}
 
 اسحب إبهامًا على طول المقياس لتحديد قيمة واحدة أو نقاط نهاية نطاق. استخدم شريط تمرير لإجراء تعديلات تقريبية مثل السعر أو الحجم أو المسافة ضمن حدود معروفة. إذا كانت الدقة مهمة، أضف [حقل كمية الكمية](/ar/components/forms/quantity/) أو [حقل نص](/ar/components/forms/inputs/) إلى جانبه.
 

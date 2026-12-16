@@ -5,7 +5,7 @@ description: "应用工作页中的路径、标题、返回按钮、收藏、页
 
 # 页面标题栏
 
-:badge[sf-header-page]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-page]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 页面标题栏位于应用工作页顶部，包含路径、标题、收藏星标、页面操作和标签页。管理后台、SIMAI Pro 和邮件等使用侧边菜单的应用没有全局顶栏，每个页面都在[管理菜单](/zh-hans/sets/admin/admin-menu/)旁的工作区内以标题栏开头。菜单标明当前位置，标题栏说明当前页面及可用操作。普通网站使用[网站顶栏](/zh-hans/smart/composite/site-header/)。
 
@@ -176,12 +176,12 @@ HTML 属性对应同名的驼峰式 JavaScript 属性，例如 `icon-start` 对�
 | | |
 |:---|:---|
 | 标签 | `<sf-header-page>`，契约 `smart.header-page`，版本 `1.12.0` |
-| 分发 | Framework 版本 `ui-22467e65a6a9` |
+| 分发 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 代码加载期间，服务器通过 `data-sf-skeleton="block"` 显示区块占位。见[代码加载前的占位](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 无专属读屏角色，由组件提供名称。`Tab` 可移至星标和操作，`Enter` 或空格可切换收藏状态。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-page` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-page` |
 
 ## 相关内容
 

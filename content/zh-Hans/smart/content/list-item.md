@@ -5,7 +5,7 @@ description: "用于下拉选项或通用列表行，支持标签、第二行文
 
 # 列表项
 
-:badge[sf-list-item]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-item]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 列表行定义[下拉列表](/zh-hans/smart/navigation/dropdown/)中的一个选项，包括值、标签及其外观（文本、图标、复选框、头像或颜色标记）。列表、焦点、选择和表单值均由下拉列表管理。同一组件也可在管理界面、聊天和编辑器中用作通用列表行，支持次要文本、选择、键盘操作及 `sf-sortable` 中的重新排序，参见[列表行](#列表项)。
 
@@ -168,13 +168,13 @@ description: "用于下拉选项或通用列表行，支持标签、第二行文
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-list-item>`，契约 `smart.list-item`，版本 `1.7.1` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-list-item>`，契约 `smart.list-item`，版本 `1.7.2` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已用于产品，未来版本中可能调整。 |
 | 代码加载前 | 代码加载期间，组件位置会显示行骨架屏（服务器输出 `data-sf-skeleton="line"`）。详情参见[代码加载前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 组件没有专用的屏幕阅读器角色，需要标签或 `aria-label`。可用按键为 `↓`、`↑`、`Home`、`End`、`→`、`←`、`Enter`、`空格`、`Esc`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-item` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-item` |
 
 ## 另请参阅
 

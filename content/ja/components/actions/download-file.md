@@ -6,7 +6,7 @@ profile: reference
 
 # ファイルのダウンロード
 
-:badge[sf-download-file]{variant=outline scheme=on-surface size=1/2} :badge[1.7.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-download-file]{value=1.7.4 variant=outline scheme=on-surface size=1/2}
 
 コンポーネントは、ファイルへのリンクを個別の操作として表示します：ダウンロードアイコン、ファイル名、サイズを1行で表示します。添付ファイル、レポート、読者自身に保存するドキュメントに使用してください。
 

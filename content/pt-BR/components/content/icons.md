@@ -6,7 +6,7 @@ profile: reference
 
 # Ícones
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 Um ícone ajuda os usuários a reconhecer uma ação ou seção, como um lixo para excluir ou uma engrenagem para Configurações. Coloque-o ao lado de uma etiqueta ou em um botão com um símbolo familiar. Use um [ícone de destaque](/pt-br/components/content/featured-icon/) para adicionar um fundo colorido.
 

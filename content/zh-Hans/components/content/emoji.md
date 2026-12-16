@@ -6,7 +6,7 @@ profile: reference
 
 # 表情符号
 
-:badge[sf-emoji]{variant=outline scheme=on-surface size=1/2} :badge[1.1.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-emoji]{value=1.1.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-emoji` 将从 SIMAI Framework 中移除（C187 (8)）。在 2027-01-01 前它会保持原有显示效果，首次在页面使用时会记入 `SF.deprecations`。编写新标记时，正文中直接输入表情符号；表示状态和操作时使用[图标](/zh-hans/components/content/icons/)和文字。
 

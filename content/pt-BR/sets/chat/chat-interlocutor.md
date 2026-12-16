@@ -5,7 +5,7 @@ description: "Mostre o interlocutor atual no botão e permita escolher outro em 
 
 # Seletor de interlocutor
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 O seletor mostra com quem você está conversando e permite escolher outro interlocutor. O aplicativo fornece a lista, e o seletor informa a escolha. Cada conversa pertence a um único interlocutor. Ao escolher outro, o seletor pede que o aplicativo inicie uma conversa. Coloque-o acima do feed do chat quando houver vários interlocutores disponíveis.
 
@@ -78,7 +78,7 @@ Variáveis públicas: `--sf-chat-interlocutor-color`, `--sf-chat-interlocutor-ic
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-87018fb0417e`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

@@ -5,7 +5,7 @@ description: "Permita marcar uma ou mais opções independentes e envie os valor
 
 # Caixa de seleção
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Cada caixa de seleção pode ser marcada ou desmarcada independentemente das demais. Para selecionar uma única opção de um grupo, use [Botões de opção](/pt-br/smart/forms/radio/). Para uma configuração com efeito imediato, use [Interruptor](/pt-br/smart/forms/switch/).
 
@@ -99,7 +99,10 @@ Para controlar um grupo, informe em `controls` os IDs das caixas, separados por 
 
 ### Grupo de opções
 
-Agrupe as caixas relacionadas em `<fieldset>` e escreva a pergunta comum em `<legend>`. Cada caixa mantém seu próprio rótulo. Use o mesmo `name` para as opções do grupo (`notifications[]` no exemplo) para obter os valores marcados no envio.
+Agrupe caixas de seleção relacionadas em um `<fieldset>`: a pergunta comum vai em `<legend>`, e cada caixa mantém seu próprio rótulo. O mesmo `name` nas caixas do grupo (`notifications[]` no exemplo) reúne os valores marcados em uma única lista ao enviar o formulário. Marque as opções e clique em "Salvar": o registro mostra a lista que será enviada com o formulário.
+
+:::example {id="smart-components/checkbox/group" label="Grupo em um formulário" preview=sandbox log_console=true log_open=false}
+:::
 
 ### Valor no formulário
 
@@ -194,12 +197,12 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 | | |
 | :--- | :--- |
 | Tag | `<sf-checkbox>`, contrato `smart.checkbox`, versão `1.6.2` |
-| Distribuição | versão `ui-22467e65a6a9` do Framework |
+| Distribuição | versão `ui-87018fb0417e` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Exposta como caixa de seleção. Forneça um rótulo ou `aria-label`. Teclas: `Tab` e `Espaço`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/checkbox` |
-| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-checkbox` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/checkbox` |
+| Regra das classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-checkbox` |
 
 ## Veja também
 

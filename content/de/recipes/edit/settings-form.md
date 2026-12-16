@@ -47,7 +47,7 @@ Einstellungen im Adminbereich verwenden kompakte Dichte. `data-sf-density="compa
 
 | Teil | Komponente | Einstellung |
 |:---|:---|:---|
-| Titel und Pfad | [Seitenüberschrift](/de/smart/composite/page-header/) | `heading`. Der Pfad führt über den Datensatz, zu dem die Einstellungen gehören. |
+| Titel und Pfad | [Seitenkopf](/de/smart/composite/page-header/) | `heading`. Der Pfad führt über den Datensatz, zu dem die Einstellungen gehören. |
 | Abschnitt | [Karte](/de/components/content/card/) | `section.sf-card` mit `h2`. Abstand zwischen Karten über `gap-3`. Innenabstände stammen von der Karte. Formularbreite bis `max-w-h0`. |
 | Textfelder | [Textfeld](/de/smart/forms/inputs/), [mehrzeiliges Textfeld](/de/smart/forms/textarea/) | `label` oberhalb des Felds, `hint` als Erklärung, `required` und `error-message` für Pflichtfelder. |
 | Genau eine Option wählen | [Optionsfelder](/de/smart/forms/radio/) | `fieldset` mit `legend`, je Option eine `description`. |

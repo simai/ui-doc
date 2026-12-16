@@ -25,17 +25,17 @@ Los componentes Smart utilizan las clases de los componentes convencionales para
 
 A cada versión le corresponde un commit de compilación en `ui`. Su identificador incorpora los primeros 12 caracteres del hash de ese commit:
 
-| Dato | Valor para la versión `ui-22467e65a6a9` |
+| Dato | Valor para la versión `ui-87018fb0417e` |
 |:---|:---|
-| Identificador de versión | `ui-22467e65a6a9` |
-| Commit completo de `ui` (para servir una copia propia o fijar la versión del proyecto) | `22467e65a6a9c6995d5157fc0ae0c2a9856d2d04` |
-| Versión del paquete npm `@simai-studio/ui` (URL de la CDN) | `5.20261203.445` |
-| Commit de las fuentes en `ui-source` (`framework.lock.json` del paquete) | `4b03a636dfc51e23d0976e230eca0d18730b031c` |
-| Commit de la herramienta `ui-builder` | `58fc73027f3b40a9f6fcc82f67e89542e4f1fb05` |
-| Registro de versión | `contracts/releases/ui-22467e65a6a9.lock.json` en `ui`, añadido en el commit `8bceaf3ebea5a82395242fffb14067a875cfcc43` |
+| Identificador de versión | `ui-87018fb0417e` |
+| Commit completo de `ui` (para servir una copia propia o fijar la versión del proyecto) | `87018fb0417e44798c45131c1a679827e6b441eb` |
+| Versión del paquete npm `@simai-studio/ui` (URL de la CDN) | `5.20261213.2224` |
+| Commit de las fuentes en `ui-source` (`framework.lock.json` del paquete) | `39688984276b8cce34ef32fbf382f658c6909503` |
+| Commit de la herramienta `ui-builder` | `3a4debeb5d0aed2d64b2f7821e8b8f5c522e76bc` |
+| Registro de versión | `contracts/releases/ui-87018fb0417e.lock.json` en `ui`, añadido en el commit `27bb15097d45e54650b6782e134a3e1c380eafb2` |
 | Paquete de producto `pro` compilado para esta versión | Código fuente en `simai/ui-pro`, commit `cfaab360bb397013e3eadec139b60b9d9b9f14e4` (consulta [Paquetes de componentes de productos](/es/guide/introduction/structure/#paquetes-de-componentes-de-productos)) |
 
-**El identificador de versión no es una etiqueta de Git.** Las versiones carecen de etiqueta (el campo `tag` del registro vale `null`), por lo que una dirección como `simai/ui@ui-22467e65a6a9` no existe. Para una copia propia usa el commit completo. Para una CDN, usa la versión del paquete npm (consulta [Paquete npm](#paquete-npm)).
+**El identificador de versión no es una etiqueta de Git.** Las versiones carecen de etiqueta (el campo `tag` del registro vale `null`), por lo que una dirección como `simai/ui@ui-87018fb0417e` no existe. Para una copia propia usa el commit completo. Para una CDN, usa la versión del paquete npm (consulta [Paquete npm](#paquete-npm)).
 
 En `ui/contracts/releases/` encontrarás el **registro de versión** `ui-<revisión>.lock.json` para cada distribución (esquema `contracts/schema/framework-release-lock.v2.schema.json`). Indica la revisión de la versión, el último commit que escribió cada parte (`distr` y `distr/smart`), las revisiones del código fuente y de la herramienta con que se compiló, y las sumas de comprobación de los archivos tar. Con estos datos puedes verificar que el servidor publica exactamente la distribución que superó las pruebas.
 
@@ -63,9 +63,9 @@ Campos del registro:
 **Obtener los archivos.** Extrae `distr/` del commit completo de la versión en `simai/ui` y comprueba los valores contra el registro:
 
 ```bash
-git archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
+git archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | shasum -a 256
 # Debe coincidir con runtime_sources.core.archive_sha256
-git rev-parse 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr
+git rev-parse 87018fb0417e44798c45131c1a679827e6b441eb:distr
 # Debe coincidir con runtime_sources.core.runtime_tree
 ```
 
@@ -77,18 +77,18 @@ El número del archivo `VERSION` sirve como referencia al consultar los cambios.
 
 Cada versión se publica como paquete npm [`@simai-studio/ui`](https://www.npmjs.com/package/@simai-studio/ui). Para cargar Framework con una CDN, jsDelivr y unpkg pueden servir cualquier archivo del paquete desde una URL que incluya la versión.
 
-| CDN | URL del directorio `distr/` de la versión `ui-22467e65a6a9` |
+| CDN | URL del directorio `distr/` de la versión `ui-87018fb0417e` |
 |:---|:---|
-| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/` |
-| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` |
+| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/` |
+| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261213.2224/distr/` |
 
 Asigna la dirección del directorio a `window.sfPath`. Las rutas del estilo y del script del núcleo dentro del directorio son `core/css/core.css` y `core/js/core.js` (consulta [Orden de carga](/es/guide/connection/project-setup/#orden-de-carga)).
 
 **Versión del paquete.** La versión se obtiene de la fecha y hora UTC del commit de la distribución según el patrón `5.<año><mes><día>.<hora><minutos>`. Se omiten los ceros iniciales del último grupo: 09:05 UTC da `905` y 15:59 da `1559`. El commit identifica la distribución y la versión de npm sirve para localizarla. El campo `simai` del `package.json` del paquete indica a qué distribución corresponde:
 
 ```bash
-npm view @simai-studio/ui@5.20261203.445 simai
-# { release: 'ui-22467e65a6a9', commit: '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04' }
+npm view @simai-studio/ui@5.20261213.2224 simai
+# { release: 'ui-87018fb0417e', commit: '87018fb0417e44798c45131c1a679827e6b441eb' }
 ```
 
 **Contenido del paquete.** Incluye el directorio `distr/` de la distribución con dos diferencias respecto a `ui`. El núcleo (`distr/core/`) se incluye completo, en formato legible y minimizado. Las utilidades, los componentes y los componentes Smart solo se incluyen minimizados (`<nombre>.min.css`, `<nombre>.min.js`). Además, se omiten todas las copias `.gz`. Loader ya carga los módulos minimizados por defecto y también los utiliza en modo de depuración si falta la variante legible. Para depurar con módulos legibles, utiliza la distribución completa del repositorio `ui` (consulta [Archivos minimizados](/es/guide/connection/loader/#archivos-minimizados)). Junto a `distr/` está `package-manifest.json`, con la versión de Framework, el commit, la versión de npm y el SHA-256 de cada archivo del paquete en formato `sha256-…`, válido para el atributo `integrity`.

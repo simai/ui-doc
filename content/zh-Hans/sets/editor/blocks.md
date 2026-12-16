@@ -18,7 +18,7 @@ description: "使用区块开发工具包生成并验证自定义节点类型，
 
 SIMAI Framework 仓库的 [`kits/block/` 目录](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block)包含起始模板、生成器和用于检查区块的工具。链接指向构建本文档时采用的发行版本 `ui-1ed6b6c9a040` 的源码。这些工具位于 SIMAI Framework 的源码目录（`src/`）之外，不编入发行包，也不改变模块版本。
 
-两个示例完全使用工具包构建：`sample.quote` 是带作者署名的引文，`sample.cards` 是带数据的区块，包含目录位置、变体、布局参数、命名插槽和宿主绑定。它们位于 `src/core/kits/block/`，并完整收录在 `@simai-studio/ui` 包的 `distr/core/kits/block/sample-quote/` 与 `distr/core/kits/block/sample-cards/` 目录中。宿主也可通过 CDN 加载，例如 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`。
+两个示例完全使用工具包构建：`sample.quote` 是带作者署名的引文，`sample.cards` 是带数据的区块，包含目录位置、变体、布局参数、命名插槽和宿主绑定。它们位于 `src/core/kits/block/`，并完整收录在 `@simai-studio/ui` 包的 `distr/core/kits/block/sample-quote/` 与 `distr/core/kits/block/sample-cards/` 目录中。宿主也可通过 CDN 加载，例如 `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/kits/block/sample-quote/type.json`。
 
 ## 快速入门
 
@@ -87,6 +87,11 @@ node kits/block/check.mjs ../acme-blocks/price-card
 | 整数 | `integer` 版本 1 | 无。必须提供 `min` 和 `max`。 | 数字输入框 |
 | 文本 | `string` 版本 2 | 无。必须提供 `max_length`（最多 2000）。 | 文本输入框 |
 | 开关 | `boolean` 版本 1 | 无 | 开关。写入时省略 `false`。 |
+
+字段的两个可选键：
+
+- `property.format: "media"`：字段中是宿主可以从自己的存储中填写的地址，上传后得到引用 `media:<id>`。此类字段中的普通地址同样有效。`content.figure` 和 `content.media` 的 `src` 以及 `content.file` 的 `href` 即如此声明。
+- `each: "column"`：按表格列设置的值，即一个数组，块中表格字段的每一列对应一项，每项都是该字段的类型。只有选择和整数可以这样设置（否则为 `editor_each_kind`），并且表格字段必须位于旁边，而不能是该字段本身（`editor_each_no_table`）。此类字段与表格一起编辑：它没有备用表单字段。用单个值代替数组也可以接受，并视为每一列都使用该值。
 
 将 `owner` 设为区块的所有者（`<产品>/<名称>`）。内置字段归 `simai/framework` 所有。所有者错误会产生 `editor_owner_foreign`。在 `words.json` 中按语言保存标签：提供 `label_key`、`help_key`，并为每个选项提供 `<label_key>.<choice>`。宿主像注册其他组件的本地化文本一样注册这些条目。例如，词典中已有中文条目时：
 

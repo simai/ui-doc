@@ -56,7 +56,7 @@ Usa la densità regolare solo quando il prodotto lo richiede, ad esempio un’ar
 | Barra laterale della sezione | [Menu](/it/smart/navigation/menu/) | Utilizzare `appearance="navigation"` e gruppi di `{group: true, label, items}`. Usare le icone solo al primo livello, `current` per l'elemento attivo e `search` per il filtraggio. |
 | Larghezza colonna | Regola dello stile della pagina | `16rem` ad entrambe le densità. Sotto 60rem, utilizzare un pulsante di menu e pannello laterale. |
 | Percorso | [Pangrattato](/it/smart/navigation/breadcrumbs/) | Imposta `slot="path"` e `current="none"` per mostrare solo gli antenati. |
-| Titolo, conteggio e azione | [Intestazione pagina](/it/smart/composite/page-header/) | Impostare `heading` e `count`. Mettere il pulsante primario nello slot `actions`. |
+| Titolo, conteggio e azione | [Intestazione della pagina](/it/smart/composite/page-header/) | `heading`, `count` e il pulsante principale nello slot `actions` |
 | Stato vuoto ed errore | [Stato vuoto](/it/smart/feedback/empty-state/) | `kind="no-data"`, `kind="error"` |
 | Pulsante e pannello laterale del menu | [Pulsante icona](/it/smart/actions/icon-buttons/) e [Pannello laterale](/it/smart/overlays/drawer/) | Fare riferimento all'ID del pannello laterale con `aria-controls`. Set `placement="inline-start"` e `controlled`. |
 | Densità | `data-sf-density="compact"` | Applicare durante tutta l’applicazione. |
@@ -129,5 +129,5 @@ Sui telefoni, il pulsante di chiusura del pannello laterale si trova nel suo ang
 ## Vedi anche
 
 - [Menu](/it/smart/navigation/menu/) per gruppi, livelli e ricerca
-- [Intestazione pagina](/it/smart/composite/page-header/) per pangrattato, conta e azioni
+- [Intestazione della pagina](/it/smart/composite/page-header/): percorso, conteggio e azioni
 - [Pannello laterale](/it/smart/overlays/drawer/) per il menu del telefono

@@ -5,7 +5,7 @@ description: "Muestra el valor anterior y el nuevo («Preparado → Enviado a re
 
 # Cambios en un campo
 
-:badge[sf-change]{variant=outline scheme=on-surface size=1/2} :badge[1.2.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-change]{value=1.2.5 variant=outline scheme=on-surface size=1/2}
 
 El componente muestra el valor de un campo antes y después de un cambio: «Preparado → Enviado a reparto». El valor anterior aparece en un color discreto. El nuevo utiliza el color de texto normal y se resalta en negrita. Dos insignias recargarían la línea y un tachado sugeriría un error o una eliminación. Si falta un valor, el componente escribe «vacío». Úsalo en una cronología, en la columna «Cambio» de un registro, en una notificación o en el historial de versiones.
 
@@ -115,12 +115,12 @@ No tiene sus propios eventos. Los eventos generales del elemento básico están 
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-change>`, contrato `smart.change` versión `1.2.5` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | El componente no añade un rol propio para el lector de pantalla. Se recomienda una etiqueta o `aria-label`. Si un valor largo está plegado, `Tab` lleva el foco a «Mostrar cambios». `Enter` o `Barra espaciadora` muestran u ocultan los valores. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/change` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-change` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/change` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-change` |
 
 ## Véase también
 

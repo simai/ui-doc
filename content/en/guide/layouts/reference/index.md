@@ -16,6 +16,7 @@ This section covers the composition API, route value types, custom types, type m
 ## In this section
 
 - [Build and render API](/en/guide/layouts/reference/api/)
+- [Text conversion, edits, and history](/en/guide/layouts/reference/conversion-and-history/)
 - [Route value types](/en/guide/layouts/reference/value-types/)
 - [Custom types](/en/guide/layouts/reference/custom-type/)
 - [Type manifest](/en/guide/layouts/reference/type-manifest/)

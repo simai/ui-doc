@@ -5,7 +5,7 @@ description: "أنشئ قائمة من البيانات مع تجميع البن
 
 # القائمة
 
-:badge[sf-list]{variant=outline scheme=on-surface size=1/2} :badge[1.26.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list]{value=1.27.0 variant=outline scheme=on-surface size=1/2}
 
 استخدم قائمة للعناصر التي يعمل بها الأشخاص، مثل المحادثات أو الرسائل أو القوالب أو الملفات أو الأعضاء أو الإصدارات. توفر البيانات عنوان كل صف وخط دعم صامت. يقوم المكون بتمييز الصف المفتوح، ويوفر قائمة إجراءات مشتركة، ويدعم إعادة تسمية مضمنة، ويطلب الصفحة التالية. يقوم المضيف بتحميل الصفوف وفرزها في ترتيب العرض ويتلقى كل طلب كحدث.
 
@@ -102,7 +102,47 @@ list.setItems({items: await api.letters(), options: {hasMore: true}});
 :::example {id="smart-components/list/state-empty" label="لا رسائل البريد الإلكتروني حتى الآن"}
 :::
 
+### خطأ التحميل
+
+`loadFailed()` • `sf-list-retry` • [المرجع](#الدوالّ)
+
+إذا لم تصل الصفحة الأولى، تعرض القائمة خطأً لا حالةً فارغة: «تعذّر تحميل
+القائمة» مع زر «إعادة المحاولة» (`kind: 'error'`)، أو «لا صلاحية وصول» بلا
+إعادة (`no-access`)، أو عبارة المضيف (`refused`). يعيد «إعادة المحاولة» عرض
+التحميل ويرسل `sf-list-retry`؛ و`setItems` التالي يزيل الخطأ.
+
+:::example {id="smart-components/list/state-failed" label="خطأ مع إعادة المحاولة وانعدام الصلاحية"}
+:::
+
 ## السلوك
+
+### البيانات من مصدر
+
+`data-sf-source` • `data-sf-fields`
+
+مع السمة `data-sf-source` تقرأ القائمة المصدر على الخادم بنفسها: تعرض
+التحميل أو الأسطر أو الحالة الفارغة أو الخطأ مع «إعادة المحاولة»، وتعيد
+القراءة بنفسها. أي حقل من السجل يصبح اسمًا وعنوانًا وصورة تقرّره أدوار المصدر،
+ويعيد `data-sf-fields` تعريفها. ويتصفّح `sf-pagination` ذو `data-sf-for` المجاور
+المصدر نفسه. التفاصيل في
+[بيانات الصفحة](/ar/guide/smart-components/data/#بيانات-الصفحة-data-sf-source).
+
+يمكن للخادم أن يطبع الاستجابة الأولى مباشرة داخل القائمة في جزيرة
+`data-sf-data`: فتعرض القائمة الأسطر فورًا ولا ترسل الطلب الأول.
+
+```html
+<sf-list label="الرسائل" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "فاتورة ديسمبر", "from": "المحاسبة"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
 
 ### صفّ مفتوح
 
@@ -216,6 +256,7 @@ list.addEventListener('sf-list-open', (event) => {
 | `detach(args: object\|string)` | object | انزعوا شيئا واحدا، فالتركيز عليه يذهب إلى جاره. |
 | `rename(args: object\|string)` | object | ابدأ بإعادة تسمية صف في مكانه، كما يفعل F2. |
 | `openMenu(args: object\|string)` | object | افتح إجراءات الصف، مثل زر «⋯» أو Shift+F10. |
+| `loadFailed(args: object)` | كائن | فشلت القراءة الأولى ولا شيء للعرض: بدل الحالة الفارغة يظهر خطأ كما في sf-search (sf-empty-state). `error`: المصدر غير متاح، و«إعادة المحاولة» ترسل `retry`؛ `no-access`: لا صلاحية وصول؛ `refused`: عبارة المضيف (`text`)، ولا شيء للنقر. يزيله `set-items` التالي. يستدعيه مصدر sf.data (`data-sf-source`) بنفسه. |
 | `clearSelection()` | object | يتيح كل صف اختيار الذهاب (اختيار العديد) ويرسل حدد. رفض (فارغ) عندما يتم اختيار أي شيء. |
 | `toggleChosen(args: object)` | object | يختار صفاً أو يسمح له بالذهاب، كما يفعل الصحافة بمجرد اختيار صف؛ يختار النطاق كل صف من آخر صف تم الضغط عليه (Shift). يرفض عندما يكون التحديد غير كثير أو الصف غير معروف أو معطل. |
 
@@ -228,6 +269,7 @@ list.addEventListener('sf-list-open', (event) => {
 | `sf-list-open` | `{ id: any, trigger: "pointer" \| "keyboard" }` | يتم طلب صف (مفردات مفتوحة): صحافة أو أدخل ؛ يفتح المضيف ويكتب المحدد مرة أخرى. |
 | `sf-list-apply` | `{ action: string, scope: "entry" \| "selection", ids: array }` | تم اختيار أحد إجراءات الصف:  —  action, scope: entry, ids — ; أو إجراء من شريط الاختيار (اختيار العديد):  —  action, scope: selection, ids —  مع الصفوف المختارة (تطبق المفردات). |
 | `sf-list-rename` | `{ id: any, text: string }` | تم تغيير اسم الصف إلى مكانه ؛ يظهر النص الجديد في الحال. ألغه للحفاظ على النص القديم. |
+| `sf-list-retry` | كائن فارغ | «إعادة المحاولة» في الخطأ (`load-failed error`؛ القاموس §5، `retry`): يعرض المكوّن علامة التحميل، ويعيد المضيف الطلب نفسه (ويفعل مصدر sf.data ذلك بنفسه). إلغاء الحدث يُبقي الخطأ. |
 | `sf-list-attach` | `{ files: array, skipped: array }` | تم إسقاط الملفات في القائمة (قبول الملفات، قرار المالك C308 FO-1): طلب إرفاقها هناك (المفردات  —  5 مرفق) ؛ تخطي أسماء المجلدات التي تم تركها. القائمة لا تحمل أي شيء بحد ذاته. |
 | `sf-list-select` | `{ chosen: array, count: number, total: number }` | تغير الاختيار (اختيار العديد): معرفات الصفوف المختارة وعددها وعدد الصفوف. اسمها DOM هو sf-list-select. |
 
@@ -235,13 +277,13 @@ list.addEventListener('sf-list-open', (event) => {
 
 | | |
 |:---|:---|
-| الوسم | `<sf-list>`، عقد `smart.list`، الإصدار `1.26.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-list>`، عقد `smart.list`، الإصدار `1.27.0` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. قد يتغيّر في الإصدارات اللاحقة ويتطلّب تطبيقًا متّصلًا عبر منفذ. |
 | قبل تحميل الشيفرة | أثناء تحميل الشفرة، يشغل الهيكل العظمي الكتلي مساحة المكون. يحدد الخادم `data-sf-skeleton="block"`. انظر [تخطيط قبل تحميل التعليمات البرمجية](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | تم الإعلان عن المكون كقائمة. يحدد المكون اسمه الخاص. لوحة المفاتيح: `Tab` و `↑` و `↓` و `Home` و `End` و `Enter` و `F2` و `Shift+F10` ومفتاح قائمة السياق. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list` |
 
 ## انظر أيضًا
 

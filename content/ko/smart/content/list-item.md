@@ -5,7 +5,7 @@ description: "드롭다운 옵션과 일반 목록 행을 구성합니다. 레�
 
 # 목록 행
 
-:badge[sf-list-item]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-item]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 목록 행은 [드롭다운 목록](/ko/smart/navigation/dropdown/)의 옵션 하나를 구성합니다. 값과 레이블을 지정하고 텍스트, 아이콘, 체크박스, 아바타 또는 색상 표시로 꾸밀 수 있습니다. 목록, 포커스, 선택 및 폼 값은 드롭다운이 관리합니다. 같은 행을 관리 화면, 채팅, 편집기의 일반 목록에서도 사용할 수 있습니다. 둘째 줄, 선택, 키보드 탐색 및 `sf-sortable`에서의 순서 변경은 [목록 행](#목록-행)을 참고하세요.
 
@@ -168,13 +168,13 @@ description: "드롭다운 옵션과 일반 목록 행을 구성합니다. 레�
 
 | | |
 |:---|:---|
-| 태그 | `<sf-list-item>`, 계약 `smart.list-item` 버전 `1.7.1` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-list-item>`, 계약 `smart.list-item` 버전 `1.7.2` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 다음 릴리스에서 변경될 수 있으며 제품에서 사용 중입니다. |
 | 코드 로드 전 | 코드를 불러오는 동안 컴포넌트 위치에 ‘행’ 자리표시자가 표시됩니다(서버에서 `data-sf-skeleton="line"` 출력). 자세한 내용은 [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)를 참고하세요. |
 | 접근성 | 고유한 스크린 리더 역할은 없습니다. 레이블 또는 `aria-label`이 필요합니다. 키보드에서는 `↓`, `↑`, `Home`, `End`, `→`, `←`, `Enter`, `스페이스`, `Esc`을 사용합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-item` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-item` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-item` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-item` |
 
 ## 함께 보기
 

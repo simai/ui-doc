@@ -163,6 +163,11 @@ Un componente puede declarar su propio verbo de evento cuando el vocabulario com
 | `sf-admin-menu-intent` | `sf-admin-menu-<verb>` basado en `detail.intent` |
 | `sf-chat-send`, `sf-chat-stop` | `sf-chat-composer-submit`, `sf-chat-composer-stop` — nombradas en honor al etiquetado del compositor |
 
+El chat tiene sus propias palabras, que no pertenecen al vocabulario común: `check`,
+`stop` y el campo de registro `wait`. Siguen el puerto `simai.chat-port` 1.0.0:
+`stop {conversation, id?}` significa «dejar de esperar», y `wait` acepta
+`delayed`, `stopped`, `network` o `none`.
+
 Chat utiliza los verbos adicionales `check` y `stop`, y el campo de registro `wait`. Estos siguen `simai.chat-port` 1.0.0. La solicitud `stop {conversation, id?}` significa “detener la espera”. Los valores permitidos de `wait` son `delayed`, `stopped`, `network` y `none`.
 
 ## Vocabulario de datos
@@ -231,7 +236,7 @@ El feed también dispara cada evento bajo su nombre anterior con el mismo `detai
 
 ### Nombres anteriores por componente
 
-Las tablas a continuación provienen de los manifiestos de la versión `ui-22467e65a6a9` y de sus paquetes, y han sido actualizadas con esos manifiestos. La última columna indica la fecha de corte para el nombre anterior, cuando este se especifique. La columna de estado describe el nivel de compatibilidad y el informe de desprecación. Se utiliza la primera columna en la marcaje nuevo.
+Las tablas a continuación provienen de los manifiestos de la versión `ui-87018fb0417e` y de sus paquetes, y han sido actualizadas con esos manifiestos. La última columna indica la fecha de corte para el nombre anterior, cuando este se especifique. La columna de estado describe el nivel de compatibilidad y el informe de desprecación. Se utiliza la primera columna en la marcaje nuevo.
 
 #### `<sf-accordion>`
 
@@ -249,13 +254,13 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `appearance` | `variant` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="clear"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-alert--error` | `sf-alert--danger` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-alert--neutral` | `sf-alert--clear` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `appearance` | `variant` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="clear"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `sf-alert--error` | `sf-alert--danger` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `sf-alert--neutral` | `sf-alert--clear` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | método `dismiss()` | `close()` | Se admite como alias | — |
 
@@ -271,8 +276,8 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `hue` | `tone` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `tone="pink"` | `tone="rose"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `hue="pink"` | `hue="rose"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
@@ -294,13 +299,13 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status` | `scheme` — solo los valores `info`, `success`, `warning`, `error` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-badge--error` | `sf-badge--danger` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status` | `scheme` — solo los valores `info`, `success`, `warning`, `error` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `sf-badge--error` | `sf-badge--danger` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `icon-only` | `compact` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `sf-badge--icon-only` | `sf-badge--compact` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"`, o bien omitir el atributo (es el valor predeterminado) | `appearance="main"` con un color distinto de `error` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
@@ -315,17 +320,15 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-button--link` | `sf-button--ghost` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `appearance="link"` | `appearance="ghost"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | funciona, se registra en `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | funciona, se registra en `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | funciona, se registra en `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | funciona, se registra en `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | funciona, se registra en `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | funciona, se registra en `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | funciona, se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | funciona, se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | funciona, se registra en `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `status="danger"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
@@ -354,14 +357,14 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `kind` | `variant` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `kind` | `variant` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
@@ -395,8 +398,8 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | evento `sf-chat-threads-open` | `sf-thread-list-select` | Se admite como alias | — |
 | evento `sf-chat-threads-restore` | `sf-thread-list-unarchive` | Se admite como alias | — |
 | evento `sf-chat-threads-apply` | `sf-thread-list-action` | Se admite como alias | — |
@@ -449,8 +452,8 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `status` | `destructive` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | Se añaden `state="waiting"` y el atributo `waiting-text` | Estados existentes: `open`, `pending`, `accepted`, `declined`, `expired` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 
@@ -458,8 +461,8 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | Se añaden `state="waiting"` y el atributo `waiting-text` | Estados existentes: `open`, `pending`, `accepted`, `declined`, `expired` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | evento `sf-confirm-change-answer` | `sf-change-confirm-accept` | Se admite como alias | — |
 | evento `sf-confirm-change-answer` | `sf-change-confirm-decline` | Se admite como alias | — |
@@ -477,11 +480,11 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="small"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `size="1"` | `size="medium"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="large"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `placement="inline-start"` | `placement="left"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `placement="inline-end"` | `placement="right"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="small"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `size="1"` | `size="medium"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="large"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `placement="inline-start"` | `placement="left"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `placement="inline-end"` | `placement="right"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | evento `sf-drawer-open` | `drawer:before-open` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-drawer-opened` | `drawer:after-open` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-drawer-close` | `drawer:before-close` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
@@ -493,9 +496,9 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `appearance="bordered"` | `appearance="outlined"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `appearance=band fill="--sf-surface-container-low (8)"` | `appearance=band fill="--sf-surface-container (12)"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | evento `change` | `sf-dropdown:change` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
@@ -547,9 +550,9 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `kind` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `file-size` | `size` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `kind="auto"` | `kind="default"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `file-size` | `size` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `kind="auto"` | `kind="default"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `target=""` (predeterminado, misma pestaña) | `target="_blank"` de forma predeterminada | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | evento `sf-file-preview-download` | `sf-file-preview:download` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-file-preview-detach` | `sf-file-preview:remove` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
@@ -559,8 +562,8 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="1/3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="1/3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | evento `sf-file-upload-finished` | `sf-file-upload:complete` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-file-upload-attached` | `sf-file-upload:file-add` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-file-upload-completed` | `sf-file-upload:file-complete` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
@@ -582,7 +585,7 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `lightbox-class` | `root-class` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `lightbox-class` | `root-class` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `dots-type="primary-container"` | `dots-type="primary-dark"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `dots-type="primary"` | `dots-type="primary-light"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `dots-type="surface-container"` | `dots-type="light"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
@@ -675,9 +678,9 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | evento `sf-field-reset` | `sf-field:reset` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `invalid` | `error` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `icon-start` | `left-icon` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
@@ -786,7 +789,7 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `kind` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | evento `sf-list-item-open` | `sf-list-item-activate` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-list-timeline>`
@@ -834,13 +837,6 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `sf-modal--position-center` | `sf-modal--positon-center` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-left` | `sf-modal--positon-left` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-right` | `sf-modal--positon-right` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-top` | `sf-modal--positon-top` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-modal-closed` | `modal:after-close` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-modal-minimized` | `modal:after-hide` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-modal-opened` | `modal:after-open` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
@@ -906,7 +902,7 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `surface-role` | `role` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `surface-role` | `role` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-profile-picker>`
 
@@ -922,10 +918,10 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `status` | `tone` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `text-position="top"` | `text-position="bottom"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `text-position="inline-end"` | `text-position="right"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 
@@ -933,8 +929,8 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `status="(no status)"` | `status="primary"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-progress-run>`
@@ -947,10 +943,10 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `status` | `tone` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-radio>`
 
@@ -984,7 +980,7 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `kind` | `variant` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-slider>`
 
@@ -1018,11 +1014,11 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `kind` | `variant` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `size` | `width` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `size` | `height` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `size` | `stroke-width` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `size` | `dot-radius` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `size` | `width` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `size` | `height` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `size` | `stroke-width` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `size` | `dot-radius` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `kind="arc"` | `kind="breathing"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="comet"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="dots"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
@@ -1058,11 +1054,11 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `kind` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `kind="default"` | `kind="quantity"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `kind="default"` | `kind="quantity"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `height` | `spacing` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
 | `sf-tag--appearance-outline` | `sf-tag--appearance-surface` | Se admite y su uso se registra en `SF.deprecations` | 2027-01-01 |
@@ -1073,34 +1069,34 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-toast>`
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `status` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="default"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `status="info"` | `status="primary"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-toast--neutral` | `sf-toast--default` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `sf-toast--info` | `sf-toast--primary` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `status` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="default"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `status="info"` | `status="primary"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `sf-toast--neutral` | `sf-toast--default` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `sf-toast--info` | `sf-toast--primary` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-tooltip>`
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-tree>`
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `selection="one"` | `selection="single"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
-| `selection="many"` | `selection="multiple"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `selection="one"` | `selection="single"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
+| `selection="many"` | `selection="multiple"` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | evento `sf-tree-select` | `sf-tree-selection-change` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-tree-move` | `sf-tree-records-drop` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | evento `sf-tree-attach` | `sf-tree-files-drop` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
@@ -1111,7 +1107,7 @@ Las tablas a continuación provienen de los manifiestos de la versión `ui-22467
 
 | Nombre | Nombre anterior | Estado | Se retirará después del |
 |:---|:---|:---|:---|
-| `kind` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-31 |
 | evento `sf-tree-item-open` | `sf-tree-item-click` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 | `label` | `text` | Se admite y su uso se registra en `SF.deprecations` | 2026-12-01 |
 

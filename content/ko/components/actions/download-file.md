@@ -6,7 +6,7 @@ profile: reference
 
 # 파일 다운로드
 
-:badge[sf-download-file]{variant=outline scheme=on-surface size=1/2} :badge[1.7.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-download-file]{value=1.7.4 variant=outline scheme=on-surface size=1/2}
 
 파일 링크를 다운로드 아이콘, 이름 및 크기가 있는 독립적인 한 줄 항목으로 표시합니다. 독자가 저장할 첨부 파일, 보고서 및 문서에 사용하세요.
 

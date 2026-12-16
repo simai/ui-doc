@@ -13,7 +13,7 @@ Component sets (pro, view, chat, mail, editor, effects, and chart) expose their 
 
 ## API by layer
 
-This index follows `core/contracts/public-js-api.json` for release `ui-22467e65a6a9` and is updated with the release.
+This index follows `core/contracts/public-js-api.json` for release `ui-87018fb0417e` and is updated with the release.
 
 ### Core
 
@@ -38,6 +38,7 @@ These names are available as soon as `core.js` executes.
 | `SF.icons` | Provides a list of icons for the user to choose from. | [Icon selection](/en/guide/functions/person/icons/) |
 | `SF.language` | Provides the page language and additional component translations. | [Page language](/en/guide/functions/text/language/) |
 | `SF.loadRuntime` | Loads the shared smart component runtime. Loader calls this function. | [Loading and shared runtime](/en/guide/smart-components/runtime/) |
+| `SF.locales` | List of SIMAI languages and selection of the system language from it. | [Page language](/en/guide/functions/text/language/) |
 | `SF.longPress` | Handles touch-and-hold gestures for lists, cards, and boards. | [Long press](/en/guide/functions/screen/long-press/) |
 | `SF.Mask` | Applies an input mask to a field and formats values with that mask. | [Input masks](/en/guide/functions/text/mask/) |
 | `SF.menu` | Opens the page's action menu at a button or point and returns the selected item. | [Context menu](/en/smart/navigation/context-menu/#one-menu-for-the-page) |
@@ -56,6 +57,7 @@ These names are available as soon as `core.js` executes.
 | `SF.runtimeModule` | Provides a shared runtime module for a built smart component. | [Loading and shared runtime](/en/guide/smart-components/runtime/) |
 | `SF.safeHref` | Checks whether a link URL can be retained. | [External HTML](/en/guide/functions/text/sanitize-html/) |
 | `SF.sanitizeHtml` | Sanitizes external HTML before insertion into a page. | [External HTML](/en/guide/functions/text/sanitize-html/) |
+| `SF.shortcuts` | Page keyboard shortcuts: registration, conflicts, and key display. | [Tooltip: keyboard shortcut](/en/smart/feedback/tooltip/) |
 | `SF.tags` | Lists legacy tags for renamed smart components. | [Names and shared terminology](/en/guide/smart-components/names/) |
 | `SF.workspace` | Controls the workspace list, main region, and panel. | [Workspace](/en/guide/layouts/building/workspace/) |
 

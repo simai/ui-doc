@@ -5,7 +5,7 @@ description: "ラベルの横の「?」を押すと短い説明を表示しま�
 
 # ヘルプマーク
 
-:badge[sf-help-mark]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-help-mark]{value=1.7.1 variant=outline scheme=on-surface size=1/2}
 
 ラベルの横に「?」を置き、押すとフィールドや設定の意味を表示します。アイコンボタンにポインターを合わせたときにラベルを表示するには、[クラスベースのツールチップ](/ja/components/overlays-media/tooltip/)を使ってください。
 
@@ -137,12 +137,12 @@ description: "ラベルの横の「?」を押すと短い説明を表示しま�
 | | |
 |:---|:---|
 | タグ | `<sf-help-mark>`、契約 `smart.help-mark`、バージョン `1.7.1` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。Studio で動作し、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ボタンとして読み上げられます。ラベルまたは `aria-label` を指定してください。Enter、スペースキー、Esc、Tab で操作できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/help-mark` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-help-mark` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/help-mark` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-help-mark` |
 
 ## 関連項目
 

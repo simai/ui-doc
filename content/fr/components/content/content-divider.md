@@ -6,7 +6,7 @@ profile: reference
 
 # Séparateur
 
-:badge[sf-divider]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-divider]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Un difenêtre sépare le contenu ou les actions adjacentes avec une ligne. Utilisez `<hr>` pour une limite simple entre les sections. Utilisez ce composant pour un difenêtre vertical ou une ligne avec un bouton ou une étiquette, comme.or.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Botón de cierre
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 El botón de cierre permite cerrar una ventana, un panel o una notificación, o quitar una etiqueta. Usa las clases de esta página para escribir tu propio marcado. El componente Smart [Botón de cierre](/es/smart/actions/close/) genera el mismo marcado y asigna al botón el nombre accesible «Cerrar».
 

@@ -5,7 +5,7 @@ description: "現在の会話相手の名前をボタンで表示します。メ
 
 # 会話相手の選択
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 相手の選択欄では、会話中の相手を確認し、別の相手を選べます。候補一覧はアプリケーションが渡し、コンポーネントは選択内容を通知します。1つの会話に対応する相手は1人です。別の相手を選ぶと、アプリケーションに新しい会話の開始を求めます。複数の相手から選べるチャットでは、メッセージフィードの上に配置してください。
 
@@ -78,7 +78,7 @@ picker.addEventListener('sf-chat-interlocutor-select', async (event) => {
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-1b76c55e12c8` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-1b76c55e12c8` フレームワークの発行について `ui-87018fb0417e` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

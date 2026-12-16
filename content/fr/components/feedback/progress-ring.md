@@ -6,7 +6,7 @@ profile: reference
 
 # Anneau de progression
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 L’anneau indique une valeur de 0 à 100 dans l’espace d’un contrôle, par exemple dans une barre d’outils, une ligne de liste ou autour d’un avatar. Le composant fonctionne uniquement en CSS : une variable sur le bloc règle la valeur. Pour faire évoluer l’anneau avec une opération, utilisez [Composante intelligente de le contour de progrès](/fr/smart/feedback/progress-ring/) : il génère le même balisage et gère la valeur, le rôle et le nom. Pour une tâche longue dans le corps de page, utilisez [barre de progression](/fr/components/feedback/progress-bar/).
 

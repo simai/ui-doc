@@ -6,7 +6,7 @@ profile: reference
 
 # 그림
 
-:badge[sf-figure]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-figure]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 이미지, 동영상 또는 삽화를 지정한 비율로 표시하고 아래에 설명을 붙입니다. 글에 이미지 설명을 넣거나 갤러리에서 같은 비율의 프레임이 필요할 때 사용하세요. HTML 기본 요소인 `figure`와 `figcaption`를 사용하며 자체 JavaScript는 없습니다.
 

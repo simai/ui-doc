@@ -6,7 +6,7 @@ profile: reference
 
 # ボタングループ
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 グループは、関連するボタンを1つのコンパクトな要素にまとめるものです。隣接する境界は融合され、外部の角はボタンの円角を維持します。1つのオブジェクトに対して類似した操作を行う場合に使用してください。複数の値の中から1つを選択するには、[スマートコンポーネント セグメントスイッチ](/ja/smart/actions/segmented/)を使用してください：ボタンまたは内蔵のトラック付きラベルで。
 

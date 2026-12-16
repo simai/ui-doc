@@ -5,7 +5,7 @@ description: "Carga un fragmento del sitio de inmediato o al acercarse al área 
 
 # Contenido de una URL
 
-:badge[sf-include]{variant=outline scheme=on-surface size=1/2} :badge[1.2.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-include]{value=1.2.4 variant=outline scheme=on-surface size=1/2}
 
 El componente carga desde una URL un fragmento que el servidor entrega por separado. Puede ser un bloque de noticias, una lista generada en el servidor o el pie de una página que convenga cargar cuando el lector se acerque a él.
 
@@ -140,12 +140,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-include>`, contrato `smart.include` versión `1.2.4` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente aparece una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`); mientras espera datos, el componente muestra su apariencia. Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | No tiene función para el hablante de pantalla; el nombre del componente se establece por sí mismo; desde el teclado: `Tab` llega hasta «Repetir» cuando aparece el error; `Enter` o `Barra espaciadora` presionan «Repetir». |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/include` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-include` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/include` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-include` |
 
 ## Véase también
 

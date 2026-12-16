@@ -5,7 +5,7 @@ description: "Presenta su una linea verticale una breve serie di eventi raggrupp
 
 # Cronologia
 
-:badge[sf-list-timeline]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-timeline]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 Usa una cronologia per una serie di eventi da leggere dall’alto: le ultime attività del server, un registro di audit, la storia di un record, le notifiche o l’esecuzione dei processi. Ogni evento si trova su una linea verticale con indicatore di stato, titolo, ora, autore e descrizione. Gli eventi dello stesso giorno condividono un’intestazione. In fondo può comparire il pulsante «Mostra altro».
 
@@ -172,9 +172,9 @@ Attivando il titolo con un link viene emesso `sf-list-timeline-navigate` con `{i
 | `size` | stringa | `1` | `1/2`, `1`, `2` | Misura della riga e del testo principale; metadati, indicatore .sf-featured-icon e avatar usano una misura inferiore. Per una barra laterale scegli 1/2. |
 | `heading-level` | intero | `3` | da 2 a 6 | Livello semantico dei titoli dei giorni. |
 | `has-more` | booleano | falso | — | Indica che esistono altri eventi. Dopo l’ultimo compare «Mostra altro» che emette sf-list-timeline-load-more. |
-| `loading` | booleano | falso | — | Indica che la pagina successiva è in caricamento e impedisce richieste duplicate. |
+| `loading` | sì/no | no | — | Pagina successiva in arrivo: il pulsante mostra lo stato occupato e non richiede altro. Finché non ci sono eventi (prima pagina), l’elenco mostra tre righe segnaposto e viene annunciato «Caricamento…», non una riga vuota (1.7). |
 | `empty-text` | stringa | — | — | Testo secondario per l’elenco vuoto. In italiano il predefinito è «Ancora nessun evento». |
-| `items` | elenco | `[]` | — | Eventi nell’ordine di visualizzazione: `{id, title, time?, text?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`. I record senza id o titolo e gli id duplicati vengono ignorati. time accetta ISO 8601 con offset o millisecondi ed è reso da sf-time. actor accetta il nome o `{name, avatar?, hue?, system?}`: per una persona mostra sf-avatar e il nome in grassetto, per il sistema solo il nome. success, warning ed error colorano l’indicatore; info è annunciato a parole. L’icona deriva da icon o dal tipo (comment usa chat_bubble, sms usa phone_iphone); in assenza di entrambi compare un punto. Un commento presenta il testo in un riquadro. Con state l’evento diventa una fase e current riceve aria-current=step. change accetta `{label, before, after}` e changes un elenco di modifiche da rendere con sf-change. Con href il titolo diventa un link. items contiene eventi annidati fino a tre livelli, con identificatori univoci nell’intero elenco. summary è il testo del comando di espansione; in sua assenza compare il numero degli eventi. Gli eventi espansi occupano una misura inferiore. slot indica contenuto fornito dalla pagina sotto i dettagli dell’evento, come azioni o una scheda. Fornisci i dati come proprietà o JSON generato dal server e aggiungi le pagine successive allo stesso elenco. |
+| `items` | elenco | `[]` | — | Eventi nell’ordine di visualizzazione (prima i più recenti, come in una cronologia, o prima i più vecchi, come in un registro), ognuno `{id, title, time?, text?, note?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`. `time` accetta data e ora ISO 8601 (con offset) o millisecondi ed è reso da sf-time. `actor` accetta il nome o `{name, avatar?, hue?, system?}`: una riga sf-avatar e il nome in grassetto all’inizio della frase (per un autore di sistema solo il nome). `status` (success, warning, error, info; neutro per impostazione predefinita) tinge l’indicatore: error, warning e success lo colorano, info è annunciato a parole. `icon` è il simbolo sull’indicatore (`.sf-featured-icon`), altrimenti il simbolo del tipo (comment usa chat_bubble, sms usa phone_iphone), altrimenti un punto. Il tipo `comment` mette `text` in un riquadro sotto la riga dei dettagli. `note` (1.7) sono parole dell’host per qualsiasi evento (il motivo della modifica di un campo) nello stesso riquadro sotto la riga dei dettagli. `state` (done, current, upcoming) disegna gli eventi come fasi, current riceve `aria-current=step`. `change {label, before, after}` (o l’elenco `changes`) viene reso con sf-change. `href` trasforma il titolo in un link. `items` sono eventi annidati (stessi campi; id univoci nell’intero elenco; fino a tre livelli): sono compressi sotto una riga di espansione discreta con `summary`, altrimenti «Altri N eventi», e al clic vengono disegnati sul posto un livello più piccoli: tappe di un percorso, spostamenti di un pacco, la parte centrale di un registro lungo. `slot` indica uno slot dell’elemento: contenuto dell’host sotto la riga dei dettagli dell’evento (scheda del corriere, pulsanti). Proprietà o isola JSON stampata dal server; l’host vi aggiunge la pagina successiva. Un evento senza id o titolo, o con un id già incontrato, viene ignorato. |
 
 #### Comuni a tutti i componenti
 
@@ -204,13 +204,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-list-timeline>`, contratto `smart.list-timeline`, versione `1.6.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-list-timeline>`, contratto `smart.list-timeline`, versione `1.7.0` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Elenco identificato da un’etichetta o da aria-label. Tab percorre titoli con link, sf-time con suggerimenti, comandi di espansione e «Mostra altro». Invio segue un link, Invio o la barra spaziatrice attivano i pulsanti ed Escape chiude il suggerimento dell’orario. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-timeline` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-timeline` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-timeline` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-timeline` |
 
 ## Vedi anche
 

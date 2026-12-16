@@ -6,7 +6,7 @@ profile: reference
 
 # 手順
 
-:badge[sf-procedure]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-procedure]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 手順は上から下へと並べられた行動の数値付きリストです。各手順には任意のコンテンツが含まれます：段落、リスト、コードなど。手順の番号は、手順の最初の行に丸括弧で囲まれた形で表示され、その番号から次の手順へ向かう線が引かれます。JavaScriptは存在しません：番号はCSSカウンター、線はポジショニング要素です。
 

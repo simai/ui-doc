@@ -5,7 +5,7 @@ description: "Affiche une date sous une forme adaptée au contexte : « il y a
 
 # Heure
 
-:badge[sf-time]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-time]{value=1.8.4 variant=outline scheme=on-surface size=1/2}
 
 Pour un message, une notification, une version de fichier ou une colonne d’historique, le composant adapte l’affichage à l’ancienneté : « il y a 28 minutes » dans la première heure, l’heure pour aujourd’hui, « hier à 19:40 » pour hier, le jour et le mois dans l’année en cours et la date avec l’année pour les années antérieures. Le survol ou la touche `Tab` révèle la date et l’heure exactes. Les formats communs de SIMAI Framework assurent un affichage cohérent dans la langue de la page.
 
@@ -134,12 +134,12 @@ Le composant ne définit pas d’événements spécifiques. Pour les événement
 | | |
 |:---|:---|
 | Balise | `<sf-time>`, contrat `smart.time`, version `1.8.4` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Rôle `time`. Un libellé ou `aria-label` est recommandé. `Tab` atteint un horaire autonome avec infobulle et affiche l’instant exact. `Escape` masque l’infobulle. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/time` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-time` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/time` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-time` |
 
 ## Voir aussi
 

@@ -5,7 +5,7 @@ description: "데이터 또는 마크업으로 폼 필드 그룹, 설정 패널,
 
 # 아코디언
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.6 variant=outline scheme=on-surface size=1/2}
 
 아코디언은 하나의 콘텐츠를 머리글을 눌러 열고 닫을 수 있는 섹션으로 나눕니다. 레코드 필드 그룹, 설정 섹션, 자주 묻는 질문에 사용할 수 있습니다. 섹션은 데이터 또는 `<details>` 요소로 지정하며 크기, 모양, 표시 아이콘, 단일 열림 모드는 클래스 기반 아코디언과 같습니다. 한 객체의 여러 보기를 전환하려면 [탭](/ko/smart/navigation/tabs/)를 사용하세요.
 
@@ -177,12 +177,12 @@ faq.open(location.hash.slice(1));
 | | |
 |:---|:---|
 | 태그 | `<sf-accordion>`, 계약 `smart.accordion` 버전 `1.2.6` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 컴포넌트가 이름을 지정합니다. 키보드 조작은 `Tab`, `Enter`, `스페이스`, `↓`, `↑`, `Home`, `End`를 지원합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/accordion` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-accordion` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/accordion` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-accordion` |
 
 ## 함께 보기
 

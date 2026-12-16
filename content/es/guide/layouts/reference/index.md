@@ -16,6 +16,7 @@ Aquí se reúnen la API de composición, los tipos de valor de las rutas, los ti
 ## Páginas de esta sección
 
 - [API de construcción y renderizado](/es/guide/layouts/reference/api/)
+- [Transferencia de texto, cambios e historial](/es/guide/layouts/reference/conversion-and-history/)
 - [Tipos de valor de las rutas](/es/guide/layouts/reference/value-types/)
 - [Tipos propios](/es/guide/layouts/reference/custom-type/)
 - [Manifiesto de tipo](/es/guide/layouts/reference/type-manifest/)

@@ -6,7 +6,7 @@ profile: reference
 
 # Placeholder
 
-:badge[sf-placeholder]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-placeholder]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 A placeholder explains an empty state, such as no data, no search results, or a section with no entries. While waiting for data, show a [skeleton](/en/components/feedback/skeleton/). The [Empty state smart component](/en/smart/feedback/empty-state/) can show a processing state with a loading indicator or percentage ring in the icon circle (`kind="processing"`, `value`). It also provides predefined reasons and action buttons.
 

@@ -5,7 +5,7 @@ description: "Render the email editor’s heading, actions, breadcrumb trail, ta
 
 # Email inspector
 
-:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-inspector]{value=1.1.5 variant=outline scheme=on-surface size=1/2}
 
 The inspector lets the user configure the selected block through a form with a heading, actions, breadcrumb trail, tabs, sections, and editor fields. The application supplies the form data, including each field’s value, error, hint, and placeholder in the user’s language. It handles email data, storage, address rules, and validation. The inspector reports user actions and displays the form the application returns. Place it to the right of the email canvas.
 

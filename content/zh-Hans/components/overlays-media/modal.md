@@ -6,7 +6,7 @@ profile: reference
 
 # 模态框
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 模态框将需要专注的任务放在页面上方，例如确认操作或填写简短表单。窗口打开时，不能与背后的页面交互。较长的独立流程适合使用单独页面；仅需报告结果时，可使用[轻提示](/zh-hans/components/feedback/toast/)。
 

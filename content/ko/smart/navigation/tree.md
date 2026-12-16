@@ -5,7 +5,7 @@ description: "폴더 또는 섹션의 계층 구조를 보여주고, 키보드�
 
 # 트리
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[2.5.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=2.7.0 variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 다음과 같은 방식으로 트리 구조를 보여주는 목록입니다: 폴더와 파일, 웹사이트 섹션, 카탈로그 카테고리. 항목들은 마우스와 키보드를 사용하여 확장 및 축소할 수 있으며, 각 항목은 [나무의 단](#나무의-연결-부위) `<sf-tree-item>`로 구성됩니다. 간단한 평면 목록의 경우 일반 목록을 사용하고, 현재 페이지로의 경로의 경우 [이동 경로](/ko/smart/navigation/breadcrumbs/)을 사용합니다.
 
@@ -113,6 +113,15 @@ description: "폴더 또는 섹션의 계층 구조를 보여주고, 키보드�
 :::example {id="smart-components/tree/sizes" label="세 가지 크기 단계"}
 :::
 
+### 밀도
+
+`data-sf-density` • [밀도](/ko/guide/size-and-type/density/)
+
+조밀한 밀도(화면 또는 패널의 루트에 `data-sf-density="compact"`)에서는 트리의 행이 버튼, 필드와 함께 한 단계 내려갑니다. 별도의 밀도 속성은 없으며, 명시한 `size`가 밀도보다 우선합니다. 휴대전화에서는 밀도가 적용되지 않으므로 두 예시가 같습니다.
+
+:::example {id="smart-components/tree/density" label="기본과 조밀" preview=inline}
+:::
+
 ### 정체된 나무
 
 `static` • [참조 문서](#속성)
@@ -123,6 +132,16 @@ description: "폴더 또는 섹션의 계층 구조를 보여주고, 키보드�
 :::
 
 ## 동작
+
+### 소스의 데이터
+
+`data-sf-source` • `data-sf-fields`
+
+`data-sf-source` 속성이 있으면 트리가 서버의 소스를 직접 읽고, 새 읽기로 가지를 펼칩니다. 첫 데이터를 불러오는 동안 ‘불러오는 중…’ 행과 `aria-busy`가 표시됩니다. 읽기에 실패하면 ‘다시 시도’(`{id: null}`이 있는 이벤트 `sf-tree-retry`)가 있는 ‘트리를 불러오지 못했습니다’, ‘접근 권한이 없습니다’ 또는 서버의 문구를 표시합니다. 레코드 없는 응답은 오류가 아니라 빈 트리입니다. 소스가 없으면 `loading` 설정과 `loadFailed()` 메서드로 같은 상태를 켭니다. 자세한 내용은 [페이지 데이터](/ko/guide/smart-components/data/#페이지-데이터-data-sf-source)를 참고하세요.
+
+```html
+<sf-tree aria-label="섹션" data-sf-source="sections" data-sf-endpoint="/data"></sf-tree>
+```
 
 ### 데이터 포인트
 
@@ -220,6 +239,7 @@ tree.items = await fetchFolders();
 | `size` | 문자열 | `1` | `1/2`, `1`, `2` | 행렬 크기 단계의 행 단계: 셸론 열과 타입 기호 – 해당 단계의 기호, 행 – 요소의 높이, 이름 – 해당 텍스트; 레벨 단계는 이러한 요소 뒤에 옵니다 (열 + 행 내의 간격). |
 | `static` | 예/아니요 | 아니요 | — | 문서 본문용 중첩 목록입니다. tree 역할 없이 전체 계층을 표시하며 펼침 화살표, Tab 키 정지점, 포인터 오버 효과가 없습니다. 행 높이는 본문 한 줄이며 고정폭 이름 뒤에 설명을 표시합니다. CSS 클래스는 .sf-tree--static입니다. |
 | `reorder` | 예/아니요 | 아니요 | — | 이 기록을 다른 나무의 위치로 이동할 수 있습니다: 줄의 앞 또는 뒤, 또는 폴더 또는 페이지의 어느 곳으로든. 나무는 move {ids, parent, before} 이벤트로 요청하지만, 실제로 아무것도 이동하지 않습니다. |
+| `loading` | 예/아니요 | 아니요 | — | 첫 읽기 진행 중: 빈 트리 대신 ‘불러오는 중…’ 행(sf-empty-state processing inline, 용어 `loading`)과 `aria-busy`를 표시합니다. `items`와 `load-failed`가 이 상태를 끝냅니다. sf.data 소스(`data-sf-source`)는 직접 이 상태를 설정합니다. |
 | `accept-records` | 예/아니요 | 아니요 | — | 이전에 목록에서 이동된 데이터를 기록합니다 (application/x-sf-records+json). |
 | `accept-files` | 예/아니요 | 아니요 | — | 컴퓨터에서 끌어올린 파일을 수용합니다. |
 | `selected` | 문자열 | 비어 있음 | — | 현재 기록 ID; `selection` 여러 번 누르면 마지막으로 누른 항목. |
@@ -246,6 +266,7 @@ tree.items = await fetchFolders();
 | `focusEntry(args: object)` | 객체 | 그림을 먼저 그려서, 창에 이미지가 표시되지 않는 경우, 녹화에 집중합니다. |
 | `expandAll()` | 객체 | 모든 열리지 않은 브랜치를 표시하고, 각 브랜치가 열릴 때마다 표시합니다. |
 | `collapseAll()` | 객체 | 모든 열려있는 경로를 닫습니다. |
+| `loadFailed(args: object)` | 객체 | 첫 읽기에 실패해 표시할 내용이 없습니다. 빈 트리 대신 sf-list와 같은 오류(sf-empty-state)를 표시합니다. `error`: 소스를 사용할 수 없음, ‘다시 시도’가 `retry {id: null}`을 보냄. `no-access`: 접근 권한 없음. `refused`: 호스트의 문구(`text`), 누를 버튼 없음. 다음 `items`가 오류를 없앱니다. sf.data 소스(`data-sf-source`)는 직접 이 메서드를 호출합니다. |
 | `onToggle(handler: function, options?: object\|boolean)` | 객체 | 어떤 트리 노드의 어느 곳에서든 sf-tree-toggle를 위한 핸들러를 추가합니다. 핸들러는 (아이템, 세부 정보, 이벤트)와 함께 호출됩니다. |
 
 #### 이벤트
@@ -257,7 +278,7 @@ tree.items = await fetchFolders();
 | `sf-tree-open` | `{ id: any, value: string }` | 기록 항목을 클릭하거나, 시트에서 엔터를 누르면 링크 없이. |
 | `sf-tree-select` | `{ ids: array, id: any, selected: boolean }` | 선택이 변경되었습니다: ids는 전체 선택, id는 선택된 항목, selected는 현재 선택되었는지 여부. |
 | `sf-tree-toggle` | `{ id: any, open: boolean, value: string }` | 가지 또는 닫혔습니다. |
-| `sf-tree-retry` | `{ id: any, value: string }` | 무기능한 부분에서, 느린 브랜치에서: 이 브랜치가 다시 ’로딩...’을 표시하고, 앱이 다시 그 하위 항목들을 로드하고 새로운 항목을 설정합니다. |
+| `sf-tree-retry` | `{ id: any, value: string }` | ‘다시 시도’(용어집 §5, `retry`): 지연 로딩 가지의 오류 행에서는 `{id, value}`이며, 가지가 다시 ‘불러오는 중…’을 표시하고 호스트가 하위 항목을 다시 불러와 새 `items`를 전달합니다. 트리 전체의 오류(`load-failed error`)에서는 `{id: null, value: null}`이며, 트리가 로딩 행을 표시하고 호스트가 트리를 다시 읽습니다(sf.data 소스는 두 경우 모두 직접 처리). 이벤트를 취소하면 오류 행 또는 오류가 그대로 남습니다. |
 | `sf-tree-move` | `{ ids: array, parent: any, before: any, source: string }` | 이 목록에서 이동된 기록들은 트리의 기록에 추가되거나, 트리의 기록이 다른 위치로 이동됩니다. 이러한 기록들을 이동하려면, 상위 레벨(null) 또는 끝으로 이동해야 합니다. 트리는 자체적으로 이동하지 않습니다. |
 | `sf-tree-attach` | `{ files: array, parent: any }` | 파일들을 녹음 파일로 옮겨서 보내주세요. 나무는 스스로 아무것도 업로드하지 않습니다. |
 | `sf-tree-window` | `{ first: number, last: number }` | 300개 이상의 명확한 기록이 있는 경우, 그 중 어떤 것들이 그려져 있는지 알려주세요. |
@@ -266,13 +287,13 @@ tree.items = await fetchFolders();
 
 | | |
 |:---|:---|
-| 태그 | `<sf-tree>`, 계약 `smart.tree` 버전 `2.5.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-tree>`, 계약 `smart.tree` 버전 `2.7.0` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로딩되는 동안, 컴포넌트 위치에 ’메뉴’ 예시가 표시됩니다 (서버에서 `data-sf-skeleton="menu"`). 자세한 내용은 [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)를 참조하세요. |
 | 접근성 | 이것은 나무처럼 읽힙니다. 서명을 요청하거나 `aria-label`을 사용하세요. 키보드에서: `Tab`, `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `스페이스`. 첫 글자 검색. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree` |
 
 ### `<sf-tree-item>`
 
@@ -338,13 +359,13 @@ tree.items = await fetchFolders();
 
 | | |
 |:---|:---|
-| 태그 | `<sf-tree-item>`, 계약 `smart.tree-item` 버전 `1.3.5` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-tree-item>`, 계약 `smart.tree-item` 버전 `1.4.0` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드를 불러오는 동안 컴포넌트 위치에 ‘행’ 자리표시자가 표시됩니다(서버에서 `data-sf-skeleton="line"` 출력). 자세한 내용은 [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)를 참고하세요. |
 | 접근성 | 이것은 나무의 항목처럼 읽힙니다. 서명 또는 `aria-label`이 필요합니다. 키보드에서: `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `스페이스`. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree-item` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree-item` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree-item` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree-item` |
 
 ## 함께 보기
 

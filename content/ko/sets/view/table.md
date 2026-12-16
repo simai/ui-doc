@@ -5,7 +5,7 @@ description: "서버 컬렉션을 표로 표시합니다. 검색, 필터, 행 �
 
 # 표
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{value=1.42.0 variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{value=1.41.0 variant=outline scheme=on-surface size=1/2}
 
 관리 화면에서 많은 레코드를 표로 비교할 때 데이터 보기를 사용하세요. 표 위에는 검색과 필터가, 각 행에는 선택과 작업이, 아래에는 페이지 탐색이 표시됩니다. 사용자는 열을 원하는 대로 조정할 수 있습니다. 애플리케이션이 데이터, 권한, 작업을 관리합니다. 표는 전달받은 데이터를 표시하고 사용자의 요청을 알립니다.
 
@@ -384,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## API 레퍼런스
 
-팩의 구성 요소 `view` 출판 `view-b3726e054f88`에서 Framework `ui-22467e65a6a9` 출판을 통해 수집 된 섹션은 출판과 함께 업데이트됩니다.
+팩의 구성 요소 `view` 출판 `view-b3726e054f88`에서 Framework `ui-87018fb0417e` 출판을 통해 수집 된 섹션은 출판과 함께 업데이트됩니다.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

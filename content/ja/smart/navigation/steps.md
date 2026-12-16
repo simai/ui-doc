@@ -5,7 +5,7 @@ description: "順番に進める手続きの各段階を表示し、完了、現
 
 # ステップ
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.5.1 variant=outline scheme=on-surface size=1/2}
 
 購入手続き、ドメインの接続、セットアップウィザードなど、利用者が順番に進める処理を表します。完了した段階はチェックマークを付け、現在の段階を強調し、その後に未着手の段階を並べます。サーバーで行う処理には[処理の進捗](/ja/smart/feedback/progress-run/)を使います。順不同で実行できる作業は通常のリストが適しています。
 
@@ -174,12 +174,12 @@ document.querySelector('#next').addEventListener('click', () => {
 | | |
 |:---|:---|
 | タグ | `<sf-steps>`、契約 `smart.steps`、バージョン `1.5.1` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力し、コードの読み込み中はブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | リストとして読み上げられます。ラベルまたは `aria-label` を付けます。`Tab`、`Enter`、スペースキーで操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/steps` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-steps` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/steps` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-steps` |
 
 ## 関連項目
 

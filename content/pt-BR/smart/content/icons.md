@@ -5,7 +5,7 @@ description: "Exiba ícones do Material Symbols. O Loader do Framework carrega a
 
 # Ícones
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.5 variant=outline scheme=on-surface size=1/2}
 
 Exiba um símbolo do Material Symbols pelo nome e carregue apenas os glifos necessários. Defina o tamanho, a família, o preenchimento e a espessura com atributos que seguem a escala do SIMAI Framework. Para um ícone que executa uma ação, use [botões de ícones](/pt-br/smart/actions/icon-buttons/).
 
@@ -153,12 +153,12 @@ O componente não define eventos próprios. Consulte [Modelo de componentes](/pt
 | | |
 |:---|:---|
 | Marca | `<sf-icon>`, contrato `smart.icon`, versão `1.4.5` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciou como uma imagem. Forneça um rótulo ou `aria-label`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/icon` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-icon` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/icon` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-icon` |
 
 ## Veja também
 

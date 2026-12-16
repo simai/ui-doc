@@ -5,7 +5,7 @@ description: "画像や資料をページ内と全画面で閲覧します。ど
 
 # ギャラリー
 
-:badge[sf-gallery]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-gallery]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 画像、カード、デザイン案などの資料を順番に並べ、ページ内と全画面で同じ位置から閲覧できます。拡大せずに横へ送るだけなら[コンテンツスライダー](/ja/smart/content/slider/)を、ギャラリー以外の内容をダイアログで表示するには[モーダル](/ja/smart/overlays/modal/)を使います。
 
@@ -41,6 +41,16 @@ description: "画像や資料をページ内と全画面で閲覧します。ど
 :::
 
 ## 動作
+
+### データソースからのデータ
+
+`data-sf-source` • `data-sf-fields`
+
+属性 `data-sf-source` を指定すると、ギャラリーはサーバー上のデータソースから自分で写真を読み込みます。画像になるのは役割 `image` のフィールドです（役割がなければ `file` 型の最初のフィールド）。最初のデータを取得している間は、スピナー付きの行「写真を読み込んでいます」が表示されます。読み込みに失敗すると、「写真を読み込めませんでした」と「再試行」、「アクセス権がありません」、またはサーバーのメッセージが表示されます。`inline="false"` のギャラリーはページに何も描画しないため、読み込み表示もエラーも見えません。データソースがない場合は、設定 `loading` とメソッド `loadFailed()` で同じ表示ができます。詳しくは[ページのデータ](/ja/guide/smart-components/data/#ページのデータ-data-sf-source)を参照してください。
+
+```html
+<sf-gallery data-sf-source="product-photos" data-sf-endpoint="/data"></sf-gallery>
+```
 
 ### リンクからギャラリーを開く
 
@@ -102,6 +112,7 @@ viewer.next();
 | 属性 | 型 | 既定値 | 値 | 説明 |
 |:---|:---|:---|:---|:---|
 | `layout` | 文字列 | `grid` | `grid`, `thumbnails`, `masonry` | 表示形式。`grid` はタイル状のグリッドです。`thumbnails` はメイン画像を枠に収め、下にサムネイルと現在位置（例：3 / 12）を表示します。`masonry` は画像を切り抜かず、順番に最も短い列に置きます。最低 2 列で、読み上げ順と Tab 順は左から右、上から下です。対応ブラウザーでは CSS の `display: grid-lanes`、それ以外では画像の縦横比で配置します。寸法を指定すると、読み込み前に正方形の仮スペースが生じるのを防げます。横スクロールの画像列には sf-slider を使います。 |
+| `loading` | 真偽値 | 偽 | — | 最初の読み込み中。空のギャラリーの代わりに sf-empty-state processing inline、スピナーと「写真を読み込んでいます」（`loading-text`）を表示し、`aria-busy` を付けます。スロット `slide` の画像と `load-failed` で終了します。sf.data のデータソース（`data-sf-source`）は自動で設定します。`inline false` のギャラリーはページに何も描画しないため、読み込み表示もエラーも見えません。 |
 | `tile-size` | 文字列 | `m` | `s`, `m`, `l` | 最小のタイル幅は `s` が 6rem（96 px）、`m` が 10rem（160 px）、`l` が 15rem（240 px）。幅に収まる列数で並べ、最小列数は順に 3、2、1（masonry は最低 2）です。モバイルでもグリッドを保ちます。間隔は `--sf-space-1/3`（通常 8 px、コンパクト密度で 4 px）です。 |
 | `ratio` | 文字列 | `1/1` | `1/1`, `4/3`, `16/9`, `auto` | タイルの縦横比。固定比では画像の `object-position`（画像入力の焦点 `{x, y}`）を基準に切り抜きます。`auto` は元の縦横比を保ちます。`thumbnails` ではメイン枠の比率になり、省略時は 4:3。画像全体を枠に収めます。 |
 | `caption` | 文字列 | `viewer` | `viewer`, `under` | キャプションの位置。`viewer` は全画面表示で画像の下にだけ表示します。`under` は各タイルの下にも小さめの控えめなテキストで全文を表示し、作品集やニュースに適しています。`figure` の `figcaption`、または子要素の `data-caption`、`title` を使います。 |
@@ -134,6 +145,7 @@ viewer.next();
 | `next()` | オブジェクト | goTo(current + 1) に相当します。loop が無効なら末尾で止まり、結果を返します。 |
 | `prev()` | オブジェクト | goTo(current - 1) に相当します。loop が無効なら先頭で止まり、結果を返します。 |
 | `clearSelection()` | オブジェクト | 複数選択を解除し、選択イベントを発行して結果を返します。 |
+| `loadFailed(args: object)` | オブジェクト | 最初の読み込みに失敗し、表示するものがない場合。空のギャラリーの代わりに sf-list と同じエラー（sf-empty-state）を表示します。`error`：データソースが利用できない。「写真を読み込めませんでした」と、`retry` を送る「再試行」。`no-access`：アクセス権がない。`refused`：ホストのメッセージ（`text`）、押す操作はありません。スロット `slide` の画像で消えます。sf.data のデータソース（`data-sf-source`）は自動で呼び出します。 |
 
 ### イベント
 
@@ -145,18 +157,19 @@ viewer.next();
 | `sf-gallery-opened` | `{ current: number, total: number }` | 全画面表示を開いたとき。 |
 | `sf-gallery-closed` | `{ current: number, total: number }` | 全画面表示を閉じたとき。 |
 | `sf-gallery-select` | `{ selected: array, count: number, total: number }` | 選択項目が変わったとき。 |
+| `sf-gallery-retry` | 空のオブジェクト | エラー表示の「再試行」（`load-failed error`、辞書 §5、`retry`）。コンポーネントは読み込み表示を出し、ホストが同じリクエストを繰り返します（sf.data のデータソースは自動で行います）。イベントをキャンセルするとエラーのままになります。 |
 
 ### コンポーネント情報
 
 | | |
 |:---|:---|
-| タグ | `<sf-gallery>`、契約 `smart.gallery`、バージョン `1.5.6` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-gallery>`、契約 `smart.gallery`、バージョン `1.6.0` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると、読み込み中はブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 一覧として読み上げられます。見出しまたは aria-label を指定してください。Tab、Enter、スペース、左右矢印、Home、End、Escape で操作できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/gallery` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-gallery` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/gallery` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-gallery` |
 
 ## 関連項目
 

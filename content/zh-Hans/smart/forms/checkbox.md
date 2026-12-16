@@ -5,7 +5,7 @@ description: "可勾选一个或多个相互独立的选项，勾选的值随表
 
 # 复选框
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 每个复选框都可以单独勾选或取消勾选。需要从多个选项中选一项时，使用[单选按钮](/zh-hans/smart/forms/radio/)；要让设置立即生效时，使用[开关](/zh-hans/smart/forms/switch/)。
 
@@ -99,7 +99,10 @@ description: "可勾选一个或多个相互独立的选项，勾选的值随表
 
 ### 选项组
 
-用 `<fieldset>` 包住相关的复选框，并在 `<legend>` 中写出共同的问题。每个复选框保留自己的标签。给组内的复选框设置相同的 `name`（示例中为 `notifications[]`），即可在提交表单时收集所有勾选值。
+将相关的复选框放入 `<fieldset>`：共同的问题写在 `<legend>` 中，每个复选框保留自己的名称。组内复选框使用相同的 `name`（示例中为 `notifications[]`），提交表单时会把选中的值收集成一个列表。勾选选项并点击“保存”：日志会显示随表单发送的列表。
+
+:::example {id="smart-components/checkbox/group" label="表单中的复选框组" preview=sandbox log_console=true log_open=false}
+:::
 
 ### 表单中的值
 
@@ -194,12 +197,12 @@ terms.setChecked(false);
 | | |
 |:---|:---|
 | 标签 | `<sf-checkbox>`，契约 `smart.checkbox`，版本 `1.6.2` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 未提供占位内容。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为复选框。需要可见标签或 `aria-label`。按 `Tab` 聚焦，按空格键切换状态。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/checkbox` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-checkbox` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/checkbox` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-checkbox` |
 
 ## 另请参阅
 

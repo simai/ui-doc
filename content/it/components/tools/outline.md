@@ -6,7 +6,7 @@ profile: reference
 
 # Indice della pagina
 
-:badge[sf-outline]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-outline]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 `sf-outline` è in dismissione in SIMAI Framework perché il nome coincide con quello del ruolo cromatico `--sf-outline`. Le classi mantengono l’aspetto attuale fino al 1º gennaio 2027 e il primo utilizzo su ogni pagina viene registrato in `SF.deprecations`. Per l’indice usa il componente [Indice della pagina](/it/smart/navigation/contents/) `<sf-contents>`, che evidenzia automaticamente la sezione corrente durante lo scorrimento.
 

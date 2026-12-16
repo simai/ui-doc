@@ -6,7 +6,7 @@ profile: reference
 
 # Selettore di data
 
-:badge[sf-datepicker]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-datepicker]{value=1.12.1 variant=outline scheme=on-surface size=1/2}
 
 Il calendario mostra i giorni del mese e una data o un intervallo selezionato. Usa queste classi per un calendario generato dal tuo codice o dal server. Per gestire anche il cambio di mese, la selezione e la tastiera, usa il [calendario smart](/it/smart/forms/datepicker/), che genera la stessa interfaccia.
 

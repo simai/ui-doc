@@ -5,7 +5,7 @@ description: "Permite elegir uno o más valores de una lista que admite búsqued
 
 # Lista desplegable
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.25.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.25.3 variant=outline scheme=on-surface size=1/2}
 
 Usa una lista desplegable para seleccionar uno o varios valores de una lista con búsqueda. Resulta práctica cuando hay demasiadas opciones para [botones de opción](/es/smart/forms/radio/) o [casillas de verificación](/es/smart/forms/checkbox/), o cuando la selección debe mostrarse como etiquetas.
 
@@ -64,6 +64,18 @@ En la selección múltiple, cada opción tiene un cuadro de verificación, así 
 Elige `size` de `1/2`, `1` (predeterminado) o `2` para coincidir con otros campos de formulario.
 
 :::example {id="smart-components/dropdown/sizes" label="Tamaños 1/2, 1 y 2"}
+:::
+
+### Densidad
+
+`data-sf-density` • [densidad](/es/guide/size-and-type/density/)
+
+Con densidad compacta (`data-sf-density="compact"` en la raíz de la pantalla o
+del panel), el campo y los elementos de la lista bajan un nivel junto con los botones y los campos. No hay un
+atributo de densidad propio; un `size` explícito prevalece sobre la densidad. En el
+móvil ambas muestras son iguales: allí la densidad no tiene efecto.
+
+:::example {id="smart-components/dropdown/density" label="Normal y compacta" preview=inline}
 :::
 
 ### Cuadrícula de elementos
@@ -267,12 +279,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 | | |
 |:---|:---|
 | Etiqueta | `<sf-dropdown>`, contrato `smart.dropdown` versión `1.25.3` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | Sin bloque provisional. Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Exposto como una lista desplegable. Proporciona una etiqueta o `aria-label`. Soporta `Tab`, `↓`, `↑`, `Home`, `End`, `PageDown`, `PageUp`, `Enter`, `Space` y `Esc`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/dropdown` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-dropdown` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/dropdown` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-dropdown` |
 
 ## Véase también
 

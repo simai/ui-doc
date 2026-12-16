@@ -53,7 +53,7 @@ L'impostazione di `data-sf-density="compact"` riduce l'illustrazione, il testo e
 
 | Parte | Componente | Configurazione |
 |:---|:---|:---|
-| Denominazione della sezione | [Intestazione pagina](/it/smart/composite/page-header/) | Omettere `count` e il pulsante `actions` mentre non ci sono record. Mettere l'unica azione nello stato vuoto. |
+| Titolo della sezione | [Intestazione della pagina](/it/smart/composite/page-header/) | finché non ci sono record, senza `count` e senza pulsante in `actions`: l’unica azione si trova nello stato vuoto |
 | Stato vuoto | [Stato vuoto](/it/smart/feedback/empty-state/) | `kind="no-data"`, `size="2"`, `heading-level="2"`, e personalizzato `heading` e `text` |
 | Prima azione | [Pulsante](/it/smart/actions/buttons/) | Posizionare nello slot `actions` utilizzando lo stile predefinito. |
 | Slot | Confine | `radius-surface border border-outline-variant` intorno allo spazio riservato alla lista |

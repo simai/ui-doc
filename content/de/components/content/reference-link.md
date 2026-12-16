@@ -6,7 +6,7 @@ profile: reference
 
 # Weiterführender Link
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.4.3 variant=outline scheme=on-surface size=1/2}
 
 Ein weiterführender Link ergänzt das Ziel um eine kurze Erläuterung, etwa Pfad, Quelle oder Datensatzkennung. Die gesamte Karte ist anklickbar. Für einen Verweis im Fließtext ohne Erläuterung verwenden Sie einen [normalen Link](/de/components/navigation/link/).
 

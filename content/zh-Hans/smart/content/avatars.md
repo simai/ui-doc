@@ -5,7 +5,7 @@ description: "展示预设的头像组合：带来源链接的用户、头像组
 
 # 头像组合
 
-:badge[sf-avatar-group]{variant=outline scheme=on-surface size=1/2} :badge[1.5.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar-group]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 头像组合有四种常见形式：带来源的用户、显示剩余人数的头像组、带两行说明的头像以及个人资料头像。单头像、带说明的头像和卡片请使用[头像](/zh-hans/smart/content/avatar/)，它支持屏幕阅读器名称和完整的尺寸档位。
 
@@ -96,12 +96,12 @@ description: "展示预设的头像组合：带来源链接的用户、头像组
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-avatar-group>`，契约 `smart.avatar-group`，版本 `1.5.3` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 作为一个组呈现，组件自行设置无障碍名称。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar-group` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar-group` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar-group` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar-group` |
 
 ## 另请参阅
 

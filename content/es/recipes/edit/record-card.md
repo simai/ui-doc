@@ -46,7 +46,7 @@ En el panel de administración, `data-sf-density="compact"` en la raíz reduce u
 
 | Elemento | Componente | Configuración |
 | :--- | :--- | :--- |
-| Ruta y nombre | [Cabecera de página](/es/smart/composite/page-header/) | `heading` contiene el nombre del registro. La [ruta de navegación](/es/smart/navigation/breadcrumbs/) va en el slot `path` con el último elemento sin enlace. |
+| Ruta y nombre | [Encabezado de página](/es/smart/composite/page-header/) | `heading` contiene el nombre del registro. La [ruta de navegación](/es/smart/navigation/breadcrumbs/) va en el slot `path` con el último elemento sin enlace. |
 | Enlace al sitio | [Botón](/es/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"`, `href` |
 | Otras acciones | [Botón con icono](/es/smart/actions/icon-buttons/) y [menú contextual](/es/smart/navigation/context-menu/) | `icon="more_horiz"`, `aria-label` y `aria-haspopup="menu"`. Pon la acción de riesgo al final con `danger: true`. |
 | Sección | [Tarjeta](/es/components/content/card/) | `section.sf-card` con el título `h2` y el botón «Editar» con `appearance="ghost"` y `scheme="on-surface"` |

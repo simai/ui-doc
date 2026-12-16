@@ -14,17 +14,17 @@ Das Attribut `data-sf-sets` wird ab SIMAI Framework `5.20261103.2154`
 
 ## Mit einer Zeile einbinden
 
-Das Beispiel lädt das Effektpaket mit SIMAI Framework `5.20261203.445`
+Das Beispiel lädt das Effektpaket mit SIMAI Framework `5.20261213.2224`
 und fügt der Seite einen Effekt hinzu:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js" data-sf-sets="effects"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.min.js" data-sf-sets="effects"></script>
 
 <sf-effect effect="aurora-curtain" speed="200"></sf-effect>
 ```
 
-Ersetzen Sie `5.20261203.445` durch die im Projekt festgelegte Version von
+Ersetzen Sie `5.20261213.2224` durch die im Projekt festgelegte Version von
 `@simai-studio/ui` (siehe [Versionen](/de/guide/connection/versions/)). Sie muss
 mindestens `5.20261103.2154` sein. Der Loader wählt aus dem gemeinsamen
 Verzeichnis die neueste passende Paketausgabe. Im Beispiel findet er

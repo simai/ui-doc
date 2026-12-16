@@ -5,7 +5,7 @@ description: "이미지를 격자 또는 썸네일로 배치하고 선택한 이
 
 # 갤러리
 
-:badge[sf-gallery]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-gallery]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 페이지에 표시된 이미지를 선택하면 전체 화면으로 열립니다. 스크롤하는 목록에는 [콘텐츠 슬라이더](/ko/smart/content/slider/)를, 폼 또는 임의의 콘텐츠에는 [모달 창](/ko/smart/overlays/modal/)을 사용하세요.
 
@@ -41,6 +41,16 @@ description: "이미지를 격자 또는 썸네일로 배치하고 선택한 이
 :::
 
 ## 동작
+
+### 소스의 데이터
+
+`data-sf-source` • `data-sf-fields`
+
+`data-sf-source` 속성이 있으면 갤러리가 서버의 소스에서 사진을 직접 읽습니다. `image` 역할의 필드가 이미지가 되며, 역할이 없으면 첫 번째 `file` 유형 필드를 사용합니다. 첫 데이터를 불러오는 동안 ‘사진을 불러오는 중’이라는 스피너 행이 보입니다. 읽기에 실패하면 ‘다시 시도’가 있는 ‘사진을 불러오지 못했습니다’, ‘접근 권한이 없습니다’ 또는 서버의 문구를 표시합니다. `inline="false"`이면 갤러리가 페이지에 아무것도 그리지 않으므로 로딩도 오류도 보이지 않습니다. 소스가 없으면 `loading` 설정과 `loadFailed()` 메서드로 같은 상태를 켭니다. 자세한 내용은 [페이지 데이터](/ko/guide/smart-components/data/#페이지-데이터-data-sf-source)를 참고하세요.
+
+```html
+<sf-gallery data-sf-source="product-photos" data-sf-endpoint="/data"></sf-gallery>
+```
 
 ### 링크 모음
 
@@ -102,6 +112,7 @@ viewer.next();
 | 속성 | 타입 | 기본값 | 값 | 동작 |
 |:---|:---|:---|:---|:---|
 | `layout` | 문자열 | `grid` | `grid`, `thumbnails`, `masonry` | 이미지 배치입니다(C150 (1), (11)). 기본 `grid`는 타일 격자입니다. `thumbnails`는 전체 기본 이미지를 프레임에 맞추고 아래에 썸네일과 ‘3 / 12’ 위치를 표시하는 상품 카드형 배치입니다. `masonry`는 격자의 열과 간격을 사용하며 최소 두 열을 유지합니다. `ratio`는 적용되지 않고 각 이미지의 원래 비율을 유지합니다. 타일을 차례로 가장 짧은 열에 놓아 읽기 및 Tab 순서가 왼쪽에서 오른쪽으로, 위에서 아래로 이어집니다. 지원하는 브라우저는 `display: grid-lanes`로 배치하고 그 밖에는 스크립트가 이미지 너비와 높이로 계산합니다. 크기를 생략하면 로드될 때까지 정사각형으로 표시합니다. 가로로 넘기는 행은 갤러리 유형이 아닌 sf-slider입니다(C143). |
+| `loading` | 예/아니요 | 아니요 | — | 첫 읽기 진행 중: 빈 갤러리 대신 sf-empty-state processing inline, 스피너와 ‘사진을 불러오는 중’(`loading-text`)을 `aria-busy`와 함께 표시합니다. `slide` 슬롯의 이미지와 `load-failed`가 이 상태를 끝냅니다. sf.data 소스(`data-sf-source`)는 직접 이 상태를 설정합니다. `inline false`이면 갤러리가 페이지에 아무것도 그리지 않으므로 로딩도 오류도 보이지 않습니다. |
 | `tile-size` | 문자열 | `m` | `s`, `m`, `l` | 격자 타일의 최소 크기입니다(C150 (2)). `s`은 6rem(96px), 기본 `m`는 10rem(160px), `l`는 15rem(240px)입니다. 이 최소 너비를 수용하는 만큼 열을 만들되 `s`는 최소 3열, `m`는 2열, `l`는 1열(`masonry` 유형은 2열)을 유지하여 휴대전화에서도 격자가 남습니다. 그룹 간격 `--sf-space-1/3`은 기본 8px, 조밀한 모드에서 4px입니다(C150 (3)). |
 | `ratio` | 문자열 | `1/1` | `1/1`, `4/3`, `16/9`, `auto` | 공통 타일 모양입니다(C150 (4)). 기본 `1/1`, `4/3` 또는 `16/9`을 사용하며 이미지가 초점 주위로 타일을 채웁니다. 이미지의 `object-position`는 이미지 필드가 `{x, y}`의 초점으로부터 기록합니다(C94 (3)). `auto`는 원래 비율을 유지하며 자르지 않습니다. `layout` `thumbnails`에서는 지정한 비율이 기본 프레임에 적용되고 생략하면 4/3입니다. 이미지 전체가 프레임 안에 보입니다. |
 | `caption` | 문자열 | `viewer` | `viewer`, `under` | 캡션 위치입니다(C150 (5)). 기본 `viewer`는 뷰어에서만 이미지 아래에 표시합니다. `under`는 뉴스나 포트폴리오처럼 각 타일 아래에도 작은 보조 텍스트로 전체 줄을 표시합니다. 캡션은 `figure`의 `figcaption`에서 가져오며, 없으면 자식 요소의 `data-caption` 또는 `title`을 사용합니다. |
@@ -134,6 +145,7 @@ viewer.next();
 | `next()` | 객체 | `goTo(current + 1)`을 실행합니다. `loop`가 없으면 마지막 이미지에서 멈춥니다. 처리 결과를 반환합니다. |
 | `prev()` | 객체 | `goTo(current - 1)`을 실행합니다. `loop`가 없으면 첫 이미지에서 멈춥니다. 처리 결과를 반환합니다. |
 | `clearSelection()` | 객체 | 선택(`selection` `many`)을 해제하고 `select`을 보냅니다. 처리 결과를 반환합니다. |
+| `loadFailed(args: object)` | 객체 | 첫 읽기에 실패해 표시할 내용이 없습니다. 빈 갤러리 대신 sf-list와 같은 오류(sf-empty-state)를 표시합니다. `error`: 소스를 사용할 수 없음, ‘사진을 불러오지 못했습니다’와 `retry`를 보내는 ‘다시 시도’. `no-access`: 접근 권한 없음. `refused`: 호스트의 문구(`text`), 누를 버튼 없음. `slide` 슬롯의 이미지가 오류를 없앱니다. sf.data 소스(`data-sf-source`)는 직접 이 메서드를 호출합니다. |
 
 ### 이벤트
 
@@ -145,18 +157,19 @@ viewer.next();
 | `sf-gallery-opened` | `{ current: number, total: number }` | — |
 | `sf-gallery-closed` | `{ current: number, total: number }` | — |
 | `sf-gallery-select` | `{ selected: array, count: number, total: number }` | — |
+| `sf-gallery-retry` | 빈 객체 | 오류의 ‘다시 시도’(`load-failed error`, 용어집 §5, `retry`): 컴포넌트가 로딩 표시를 보여 주고 호스트가 같은 요청을 다시 보냅니다(sf.data 소스는 직접 처리). 이벤트를 취소하면 오류가 그대로 남습니다. |
 
 ### 컴포넌트 정보
 
 | | |
 |:---|:---|
-| 태그 | `<sf-gallery>`, 계약 `smart.gallery` 버전 `1.5.6` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-gallery>`, 계약 `smart.gallery` 버전 `1.6.0` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 목록으로 읽힙니다. 레이블 또는 `aria-label` 사용을 권장합니다. 키보드에서는 `Tab`, `Enter`, `스페이스`, `←`, `→`, `Home`, `End`, `Esc`를 사용합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/gallery` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-gallery` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/gallery` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-gallery` |
 
 ## 함께 보기
 

@@ -6,7 +6,7 @@ profile: reference
 
 # 테마
 
-:badge[sf-theme-button]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-theme-button]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 테마는 인터페이스 전체의 밝거나 어두운 색상을 결정합니다. 저장된 선택이 없으면 프레임워크는 사용자의 시스템 설정을 따릅니다. 테마 버튼을 사용하면 원하는 모드를 직접 선택할 수 있습니다.
 

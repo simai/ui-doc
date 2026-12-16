@@ -128,7 +128,7 @@ Le chargeur gère séparément la liste des modules d’une page, les identifian
 
 **Version dans les URL.** Lorsque `cacheVersion` ou `pluginListVersion` est défini, le chargeur ajoute `sf_v=<version>` à chaque URL de fichier. Un nouvel identifiant donne de nouvelles clés de cache au navigateur et au CDN. Le chargeur efface également sa liste de modules enregistrés.
 
-**Choix des identifiants.** Utilisez une chaîne non vide. Le chargeur la compare directement à la valeur enregistrée. En auto-hébergement, utilisez l’identifiant de version, par exemple `ui-22467e65a6a9`, pour les deux clés. Modifiez-les en changeant de version. Voir les [paramètres globaux](/fr/guide/connection/project-setup/#paramètres-globaux).
+**Choix des identifiants.** Utilisez une chaîne non vide. Le chargeur la compare directement à la valeur enregistrée. En auto-hébergement, utilisez l’identifiant de version, par exemple `ui-87018fb0417e`, pour les deux clés. Modifiez-les en changeant de version. Voir les [paramètres globaux](/fr/guide/connection/project-setup/#paramètres-globaux).
 
 **Fichiers introuvables.** Le chargeur mémorise l’absence d’un module JavaScript pour éviter de répéter la requête. En cas d’échec de chargement d’un fichier CSS, il retire la référence incomplète et retente l’opération au prochain chargement de page.
 

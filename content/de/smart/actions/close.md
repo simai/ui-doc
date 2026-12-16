@@ -5,7 +5,7 @@ description: "Schließt ein Fenster, ein Panel oder eine Meldung über ein Kreuz
 
 # Schließen-Schaltfläche
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.8 variant=outline scheme=on-surface size=1/2}
 
 Mit `<sf-button-close>` schließen Sie Fenster, Seitenpanels, Meldungen oder eine Bildansicht. Sie können damit auch ein Tag ausblenden oder ein Suchfeld leeren. Die Schaltfläche erhält den Tastaturfokus, lässt sich mit der Eingabe- oder Leertaste auslösen und trägt standardmäßig den zugänglichen Namen „Schließen“ in der Seitensprache. Die Seite reagiert auf das Ereignis `click`. Bei jeder Größe bleibt das Kreuz mit einer Strichstärke von 2 px lesbar.
 
@@ -102,13 +102,13 @@ Keine komponentenspezifischen Ereignisse. Die gemeinsamen Ereignisse erläutert 
 
 | | |
 |:---|:---|
-| Tag | `<sf-button-close>`, Vertrag `smart.button-close` in Version `1.4.7` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-button-close>`, Vertrag `smart.button-close` in Version `1.4.8` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: eigenes Szenario dokumentiert und geprüft, Produkterprobung steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Als Schaltfläche erkennbar. Beschriftung oder `aria-label` empfohlen. Tastatur: Tabulator, Eingabe, Leertaste. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-close` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-close` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-close` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-close` |
 
 ## Siehe auch
 

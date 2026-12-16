@@ -6,7 +6,7 @@ profile: reference
 
 # タブ
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 タブは、別のページに移らないで、複数の関連するセクションのいずれかを表示します。項目は短く、1つのオブジェクトに該当します。プロセスの段階については、[ステップ](/ja/components/navigation/step/)を使用します。
 

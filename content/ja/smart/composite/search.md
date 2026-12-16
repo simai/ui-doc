@@ -5,7 +5,7 @@ description: "ヘッダーのボタンやショートカットで検索を開き
 
 # サイト内検索
 
-:badge[sf-search]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-search]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 ヘッダーのボタン、Command／Control+K、または「/」で開きます。デスクトップでは薄暗い背景の手前に大きな角丸の検索欄と結果を表示し、携帯画面では戻るボタン付きの全画面になります。結果はサイトが静的 JSON、検索関数、または独自の検索元から提供します。
 
@@ -84,6 +84,11 @@ description: "ヘッダーのボタンやショートカットで検索を開き
 
 応答を待つ間は直前の結果を薄く表示します。1 秒を超えると上部に検索中の表示とスピナーが現れます。0 件なら検索語を示してよく使う候補を下に出します。検索元を利用できない場合は再試行、権限がない場合はアクセス不可の状態を表示します。
 
+例の検索を開いて語を入力してください。「遅い」は 3 秒後に応答し、「空」は何も見つからず、「エラー」は「再試行」付きでデータソースが利用できない状態を、「非公開」はアクセス権がない状態を表示します。ログには、データソースへの各問い合わせとその応答が表示されます。
+
+:::example {id="smart-components/search/states" label="待機、空の応答、エラー" preview=sandbox log="sf-search-intent" log_console=true log_open=false}
+:::
+
 60rem 未満の携帯画面または狭いコンテナでは全画面になり、検索欄の先頭に戻るボタンが付きます。
 
 ### データ
@@ -121,6 +126,17 @@ document.querySelector('sf-search').provider = async (query, {scope, signal}) =>
 - 最後の入力から 120 ミリ秒後に検索します。前の呼び出しは signal で中止します。
 - scope は選んだフィルターのヒントです。各ボタンの件数が正しくなるよう全グループを返し、表示の絞り込みはコンポーネントに任せます。
 - 各項目は id、group、title、path、href または action、icon（Material Symbols 名）、shortcut、text を含められます。text は静的検索用で画面には表示しません。
+
+### データソースからの検索
+
+`data-sf-source` • `data-sf-fields` • `data-sf-scope-field` • `data-sf-more`
+
+属性 `data-sf-source` を指定すると、ページが独自のポートを接続していない場合、検索は自分でサーバー上のデータソースに問い合わせます。入力した語は検索リクエストとして送られ、レコードはデータソースの役割に従って結果になります。`data-sf-scope-field` はフィルターのグループに使うフィールドを指定し（データソースが `aggregate` に対応している場合）、`data-sf-more` はすべての結果を表示するページのアドレスです。データソースが `settings` に対応していれば、最近の検索語はその個人設定に保存されます。このような検索には、よく使われる検索語、入力ミスの修正、プレビュー、コマンドはありません。詳しくは[データソースからの検索](/ja/guide/smart-components/data/#データソースからの検索)を参照してください。
+
+```html
+<sf-search data-sf-source="site-search" data-sf-endpoint="/data"
+           data-sf-scope-field="section" data-sf-more="/search/"></sf-search>
+```
 
 ### 独自の検索元の接続
 
@@ -275,13 +291,13 @@ search.addEventListener('sf-search-navigate', (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-search>`、契約 `smart.search`、バージョン `1.13.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-search>`、契約 `smart.search`、バージョン `1.14.0` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きのダイアログです。キーボードで開閉、結果の選択、コマンドの実行ができます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/search` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-search` |
 
 ## 関連項目
 

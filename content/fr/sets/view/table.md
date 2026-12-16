@@ -5,7 +5,7 @@ description: "Présentez une collection du serveur dans un tableau avec recherch
 
 # Tableau
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{value=1.42.0 variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{value=1.41.0 variant=outline scheme=on-surface size=1/2}
 
 Utilisez cette vue dans une interface d’administration pour comparer de nombreux enregistrements dans un tableau. En haut figurent la recherche et les filtres. Les lignes proposent la sélection et des actions. Les commandes de pagination sont placées en bas. Les utilisateurs peuvent personnaliser les colonnes. L’application gère les données, les autorisations et les actions. Le tableau affiche les données reçues et communique les demandes des utilisateurs.
 
@@ -384,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## Référence de l’API
 
-Cette référence provient des manifestes de composants dans le paquet `view`, release `view-b3726e054f88`, construit sur la publication Framework `ui-22467e65a6a9`. Il met à jour avec la publication. Pour corriger une description, mettre à jour le manifeste.
+Cette référence provient des manifestes de composants dans le paquet `view`, release `view-b3726e054f88`, construit sur la publication Framework `ui-87018fb0417e`. Il met à jour avec la publication. Pour corriger une description, mettre à jour le manifeste.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

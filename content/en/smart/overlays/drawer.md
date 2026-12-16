@@ -6,7 +6,7 @@ profile: reference
 
 # Drawer
 
-:badge[sf-drawer]{variant=outline scheme=on-surface size=1/2} :badge[1.22.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-drawer]{value=1.22.6 variant=outline scheme=on-surface size=1/2}
 
 A drawer slides in from a screen edge. Use it as a modal panel with a backdrop (the default), a nonmodal panel (`modal="false"`), a docked page column (`docked`), or a bottom sheet (`placement="bottom"`). Drawers work well for filters, record details, help beside a form, a block library, or page editor properties. The `modal` setting can be combined with the other settings.
 
@@ -292,13 +292,13 @@ Events fire on the element and bubble. Event names use verbs from the [shared vo
 
 | | |
 |:---|:---|
-| Tag | `<sf-drawer>`, contract `smart.drawer` version `1.22.2` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-drawer>`, contract `smart.drawer` version `1.22.6` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Used in products. May change in future releases. |
 | Before the code loads | No placeholder. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a dialog. Provide a label or `aria-label`. Keyboard controls include `Tab`, `Shift+Tab`, and `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/drawer` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-drawer` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/drawer` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-drawer` |
 
 ## See also
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Anteprima del file
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 L’anteprima mostra in un’unica riga un file selezionato o allegato: icona del tipo o miniatura, nome, dimensioni e azioni. Usala per un elenco di allegati o per mostrare un file selezionato prima dell’invio di un modulo. Per l’avanzamento del trasferimento e i tentativi di invio successivi usa il [caricamento di file](/it/components/forms/file-upload/).
 

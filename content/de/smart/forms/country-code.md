@@ -5,7 +5,7 @@ description: "Erfasst eine Telefonnummer mit Länderauswahl, Flagge, Vorwahl und
 
 # Ländervorwahl
 
-:badge[sf-input-country]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-country]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 Vor der Telefonnummer stehen eine Schaltfläche zur Länderauswahl, die Flagge und die Vorwahl. Die Eingabemaske passt sich an das gewählte Land an. Ohne Länderauswahl genügt ein [Eingabefeld](/de/smart/forms/inputs/) mit Maske.
 
@@ -214,12 +214,12 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 | | |
 |:---|:---|
 | Tag | `<sf-input-country>`, Vertrag `smart.input-country` Version `1.11.1` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Es wird als Textfeld gelesen; eine Beschriftung oder `aria-label` ist wünschenswert; über die Tastatur: `Tab`, `Enter`, `Leerzeichen`, `Esc`, `↓`, `↑`, `Home`, `End`; Suche nach den ersten Buchstaben. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-country` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-country` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-country` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-country` |
 
 ## Siehe auch
 

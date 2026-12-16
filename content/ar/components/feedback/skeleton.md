@@ -6,7 +6,7 @@ profile: reference
 
 # هيكل التحميل
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 يحتفظ الهيكل العظمي بمساحة للمحتوى ويحاكي شكله، مثل أسطر النص أو الصورة الرمزية أو الصورة. استبداله يحافظ على التخطيط مستقرًا. لعملية قصيرة بدون تخطيط يمكن التنبؤ به، استخدم [الدوارة](/ar/components/feedback/spinner/). عندما لا تتوفر بيانات، استخدم [نائب نائب](/ar/components/feedback/placeholder/).
 

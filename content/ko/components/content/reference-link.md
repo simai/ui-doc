@@ -6,7 +6,7 @@ profile: reference
 
 # 참고 링크
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.4.3 variant=outline scheme=on-surface size=1/2}
 
 참조 링크는 대상과 함께 경로, 출처 또는 레코드 식별자 같은 정보를 짧게 표시합니다. 카드 전체를 눌러 이동할 수 있습니다. 본문에 설명 없는 일반 링크를 넣을 때는 [링크](/ko/components/navigation/link/)를 사용하세요.
 

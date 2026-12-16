@@ -5,7 +5,7 @@ description: "Display images in a grid or thumbnail gallery and open an item in 
 
 # Gallery
 
-:badge[sf-gallery]{variant=outline scheme=on-surface size=1/2} :badge[1.5.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-gallery]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 A gallery displays images on the page. Select an image to open it in the full-screen viewer. For a scrolling strip, use the [content slider](/en/smart/content/slider/). To display a form or other custom content in a dialog, use the [modal dialog](/en/smart/overlays/modal/).
 
@@ -41,6 +41,16 @@ Supply captions and alternative text with the content. The component does not de
 :::
 
 ## Behavior
+
+### Data from a source
+
+`data-sf-source` • `data-sf-fields`
+
+With the `data-sf-source` attribute, the gallery reads photos from a source on the server itself: the `image` role field becomes the picture (without roles, the first field of type `file`). While the first batch is on its way, a row with a spinner and “Loading photos” is shown. If the read fails, it shows “Couldn't load photos” with “Retry”, “No access”, or the server's message. With `inline="false"` the gallery renders nothing on the page, so neither loading nor the error is visible. Without a source, the `loading` setting and the `loadFailed()` method turn on the same states. See [Page data](/en/guide/smart-components/data/#page-data-data-sf-source) for details.
+
+```html
+<sf-gallery data-sf-source="product-photos" data-sf-endpoint="/data"></sf-gallery>
+```
 
 ### Gallery from links
 
@@ -102,6 +112,7 @@ In the example, each file link opens the viewer at the corresponding item. Focus
 | Attribute | Type | Default | Values | Behavior |
 |:---|:---|:---|:---|:---|
 | `layout` | string | `grid` | `grid`, `thumbnails`, `masonry` | How the pictures stand (owner decision C150 (1), (11)). grid, the default: a grid of picture tiles. thumbnails: the main picture, whole in its frame, with a row of thumbnails under it and the place “3 / 12” -- a product card. masonry: the grid's columns and gap, never fewer than two, every picture in its own shape, uncropped (ratio does not apply), each tile in order into the shortest column, so reading and Tab go by rows, left to right and only down; the browser's display: grid-lanes lays it out where it has one, elsewhere the gallery's script from each picture's width and height -- give them, or a picture holds a square until it arrives. A row that scrolls is sf-slider (C143), not a gallery look. |
+| `loading` | boolean | false | — | First read on its way: instead of an empty gallery, sf-empty-state processing inline with a spinner and “Loading photos” (`loading-text`), with `aria-busy`. Images in the `slide` slot and `load-failed` end it; an sf.data source (`data-sf-source`) sets it itself. With `inline false` the gallery renders nothing on the page, so neither loading nor the error is visible. |
 | `tile-size` | string | `m` | `s`, `m`, `l` | The grid's tile minimum (C150 (2)): s 6rem (96), m 10rem (160, the default), l 15rem (240). As many columns as fit at that minimum, never fewer than three (s), two (m) or one (l; two in the masonry look), so a phone keeps a grid. The gap is one group's, --sf-space-1/3 (8; 4 in compact density, C150 (3)). |
 | `ratio` | string | `1/1` | `1/1`, `4/3`, `16/9`, `auto` | One shape for every tile (C150 (4)): 1/1 (the default), 4/3 or 16/9, the picture covering the tile around its focus point -- the picture's object-position, which the image field writes from its focus {x, y} (C94 (3)); auto keeps each picture's own shape, uncropped. With layout thumbnails a written ratio is the main frame's (4/3 without one), the picture whole in it. |
 | `caption` | string | `viewer` | `viewer`, `under` | Where a picture's caption shows (C150 (5)). viewer, the default: only in the viewer, under the picture. under: also under each tile, small and muted, whole lines (C92 view 8) -- news, a portfolio. The caption is the figure's figcaption, else the child's data-caption or title. |
@@ -134,6 +145,7 @@ Each attribute has a corresponding element property in camelCase. For example, `
 | `next()` | object | goTo(current + 1); stops at the last picture unless loop. Answers an outcome. |
 | `prev()` | object | goTo(current - 1); stops at the first picture unless loop. Answers an outcome. |
 | `clearSelection()` | object | Clears the choice (selection many) and sends select. Answers an outcome. |
+| `loadFailed(args: object)` | object | The first read failed and there is nothing to show: instead of an empty gallery, an error like in sf-list (sf-empty-state). `error`: the source is unavailable, “Couldn't load photos” and “Retry”, which sends `retry`; `no-access`: no access; `refused`: the host's message (`text`), nothing to press. Images in the `slide` slot clear it. An sf.data source (`data-sf-source`) calls it itself. |
 
 ### Events
 
@@ -145,18 +157,19 @@ Events fire on the element and bubble. Their names use the [shared vocabulary](/
 | `sf-gallery-opened` | `{ current: number, total: number }` | — |
 | `sf-gallery-closed` | `{ current: number, total: number }` | — |
 | `sf-gallery-select` | `{ selected: array, count: number, total: number }` | — |
+| `sf-gallery-retry` | empty object | “Retry” in the error (`load-failed error`; vocabulary §5, `retry`): the component shows a loading indicator, and the host repeats the same request (an sf.data source does this itself). Canceling the event keeps the error. |
 
 ### About this component
 
 | | |
 |:---|:---|
-| Tag | `<sf-gallery>`, contract `smart.gallery`, version `1.5.6` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-gallery>`, contract `smart.gallery`, version `1.6.0` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product verification is pending, and future releases may change the component. |
 | Before the code loads | While the code loads, a block skeleton occupies the component’s space. The server sets `data-sf-skeleton="block"`. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a list. Provide a label or `aria-label`. Keyboard: `Tab`, `Enter`, `Space`, `←`, `→`, `Home`, `End`, `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/gallery` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-gallery` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/gallery` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-gallery` |
 
 ## See also
 

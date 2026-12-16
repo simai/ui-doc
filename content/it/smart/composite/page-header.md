@@ -5,7 +5,7 @@ description: "Riunisce il percorso, il titolo, il pulsante Indietro, i preferiti
 
 # Intestazione della pagina
 
-:badge[sf-header-page]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-page]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 L’intestazione di una pagina di lavoro contiene percorso, titolo, stella dei preferiti, azioni e schede. In un’applicazione con menu laterale, come un pannello di amministrazione, SIMAI Pro o una casella di posta, ogni pagina inizia con questa intestazione nell’area di lavoro, accanto al [menu di amministrazione](/it/sets/admin/admin-menu/). Il menu indica la sezione corrente; l’intestazione identifica la pagina e le azioni disponibili. Per un sito usa l’[intestazione del sito](/it/smart/composite/site-header/).
 
@@ -176,12 +176,12 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | | |
 |:---|:---|
 | Tag | `<sf-header-page>`, contratto `smart.header-page`, versione `1.12.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva un blocco con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | L’intestazione fornisce il titolo e lascia la semantica ai suoi elementi. Tab raggiunge la stella e le azioni; Invio o la barra spaziatrice attivano la stella. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-page` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-page` |
 
 ## Vedi anche
 

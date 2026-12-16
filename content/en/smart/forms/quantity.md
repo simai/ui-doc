@@ -5,7 +5,7 @@ description: "Type a number or adjust it with minus and plus buttons within the 
 
 # Quantity
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{value=1.13.2 variant=outline scheme=on-surface size=1/2}
 
 Use a quantity field for a small number that users adjust in steps, such as items in a cart, guests, or records per page. Users can type the number or adjust it with the minus and plus buttons. It stays within the limits.
 
@@ -13,7 +13,10 @@ For static markup without JavaScript, see [Class-based quantity field](/en/compo
 
 ## Example
 
-Change the quantity in the cart to recalculate the line total and order total. For the pen, the upper limit is the stock remaining. The plus button is disabled at that limit. The log below shows the events.
+Change the quantity in the cart to recalculate the line total and order total. For the pen,
+the upper limit is the stock remaining, and the plus button is disabled at that limit. At the lower limit,
+the minus button becomes a trash button (`removable`): click it, and the line leaves the cart while a
+message offers “Undo”. The log below the example shows the events.
 
 :::example {id="smart-components/quantity/overview" label="Cart" preview=sandbox log_console=true log_open=false}
 :::
@@ -235,13 +238,13 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 
 |  |  |
 | :--- | :--- |
-| Tag | `<sf-input-quantity>`, contract `smart.input-quantity` version `1.13.1` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-input-quantity>`, contract `smart.input-quantity` version `1.13.2` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Works in Studio. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | A block skeleton reserves the component’s space while its code loads. The server writes `data-sf-skeleton="block"`. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a spinbutton. Supply a label or `aria-label`. Keyboard support: `Tab`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, `End`, `Enter`, and `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-quantity` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## See also
 

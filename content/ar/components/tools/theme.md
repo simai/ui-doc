@@ -6,6 +6,8 @@ profile: reference
 
 # السمة
 
+:badge[sf-theme-button]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
+
 :badge[sf-theme-button]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
 
 ## مثال
@@ -54,6 +56,10 @@ profile: reference
 ## JavaScript
 
 يقبل `SF.Loader.setTheme(preference)` `system` أو `light` أو `dark` ويعيد `false` للقيم الأخرى. يتم تخزين خيار صريح لمدة 30 يومًا في ملف تعريف ارتباط `sf-theme` مع مسار `/` ولا توجد سمة نطاق. يشارك هذا التفضيل عبر الصفحات على المضيف الحالي ويبقيه منفصلاً عن النطاقات الفرعية. يحذف `setTheme('system')` ملف تعريف الارتباط.
+
+بعد تغيير السمة يُطلَق على `window` الحدث `sf-theme-change`، وفي `detail`
+الحقلان `theme` (`light` أو `dark`، أي السمة الفعّالة) و`preference`
+(`system` أو `light` أو `dark`، أي الوضع المختار).
 
 ```js
 window.addEventListener('sf-theme-change', (event) => {

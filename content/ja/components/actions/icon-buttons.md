@@ -6,7 +6,7 @@ profile: reference
 
 # アイコンボタン
 
-:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon-button]{value=1.22.1 variant=outline scheme=on-surface size=1/2}
 
 アイコン付きのボタンは、表示されないで動作を実行します。編集、削除、設定を開くなどの操作です。共通のアイコンが使われており、スペースが限られている場合に使用します。アイコンから動作を正確に判断できない場合は、[ボタン](/ja/components/actions/buttons/)にテキストを付与してください。
 

@@ -6,7 +6,7 @@ profile: reference
 
 # القائمة المنسدلة
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.18.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.18.5 variant=outline scheme=on-surface size=1/2}
 
 توفر القائمة المنسدلة مساحة عن طريق الحفاظ على الخيارات المنهارة حتى يختار المستخدم قيمة. كل خيار له تسمية مرئية وقيمة منفصلة قابلة للقراءة آليا. بالنسبة لمجموعة صغيرة تناسب الشاشة، استخدم [أزرار الراديو](/ar/components/forms/radio/) أو [خانات الاختيار](/ar/components/forms/checkbox/).
 

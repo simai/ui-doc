@@ -5,7 +5,7 @@ description: "在长列表中切换页码，支持箭头间的页码输入、每
 
 # 分页
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 分页适用于商品目录、搜索结果和后台表格等长列表，显示当前所在页并支持跳转。应用向组件传入页码与数量，并根据事件加载相应页面的记录。
 
@@ -80,9 +80,18 @@ description: "在长列表中切换页码，支持箭头间的页码输入、每
 
 `size` · 默认值 `1` · [参考](#属性)
 
-`size` 是输入框、按钮和页码的尺寸档位：`1`（默认）或适合后台界面的紧凑档 `1/2`。
+`size` 是输入框、按钮和页码的尺寸档位：`1`（默认）或 `1/2`。后台的密度由区域设置，而不是由 `size` 设置（见下文“密度”）。
 
 :::example {id="smart-components/pagination/sizes" label="两个尺寸等级"}
+:::
+
+### 密度
+
+`data-sf-density` · [密度](/zh-hans/guide/size-and-type/density/)
+
+在紧凑密度下（在屏幕或面板的根元素上设置 `data-sf-density="compact"`），输入框、按钮和页码与按钮和字段一起降低一级。没有单独的密度属性；显式的 `size` 优先于密度。在手机上两个示例相同：那里密度不生效。
+
+:::example {id="smart-components/pagination/density" label="常规与紧凑" preview=inline}
 :::
 
 ## 状态
@@ -113,6 +122,17 @@ description: "在长列表中切换页码，支持箭头间的页码输入、每
 :::
 
 ## 行为
+
+### 来自数据源的数据
+
+`data-sf-source` • `data-sf-for`
+
+分页会自行读取数据源（`data-sf-source`），或跟随旁边的列表：`data-sf-for="<id>"` 取具有该 id 的元素的数据源，显示其页面，翻页、“显示更多”和更改每页条数都读取同一数据源。它的 `page-size` 和当前页决定列表的首次读取，新的查询会让它回到第一页。没有页面数据时，分页不渲染页码并设置 `aria-busy`；错误和“重试”由它所跟随的列表显示。详见[页面数据](/zh-hans/guide/smart-components/data/#页面数据-data-sf-source)。
+
+```html
+<sf-list id="orders" label="订单" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
 
 ### 跳转和事件
 
@@ -185,6 +205,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 | `can-count` | 是/否 | 否 | — | 指示应用能否按需统计记录。未启用时，视图不会显示统计操作或发送统计请求。 |
 | `counting` | 是/否 | 否 | — | 表示正在统计记录，以简短的等待提示代替数量。 |
 | `has-next` | 是/否 | 否 | — | 指示是否还有下一页。未提供总数时，用它决定是否允许前进或显示更多记录。 |
+| `loading` | 是/否 | 否 | — | 第一页加载中：分页不渲染页码——它不知道页数，猜测（根据默认总数显示“1 2”）会显示并不存在的页面——并设置 `aria-busy`。有自己的数据源时显示加载标志；跟随其他元素时由该元素显示。任何值都会清除错误（`load-failed`）；sf.data 数据源（`data-sf-source` 或 `data-sf-for`）会自行设置它，并在第一页到达时清除。 |
 | `show-count-label` | 字符串 | — | — | 请求应用统计记录数量的控件文字。省略时采用页面语言，英文为“Show the number”。 |
 | `counting-label` | 字符串 | — | — | 统计记录时等待提示的无障碍名称。省略时采用页面语言，英文为“Counting”。 |
 | `first-label` | 字符串 | — | — | 跳至首页的控件所用的无障碍名称和工具提示。省略时采用页面语言，英文为“First”。 |
@@ -215,6 +236,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 | :--- | :--- | :--- |
 | `goToPage(args: object\|number)` | 对象 | 跳转到指定页。将页码解析为整数，已知总页数时限制在 1..pageCount，否则只限制下限为 1。页码实际改变时触发 sf-pagination-change。若已知总页数为零，则没有操作。 |
 | `showMore()` | 对象 | 触发 sf-pagination-load-more，携带当前分页参数和传入项，不会发送网络请求或改变状态。 |
+| `loadFailed(args: object)` | 对象 | 首次读取失败且没有可显示的内容：分页不渲染页码并清除加载状态。有自己的数据源时显示错误，数据源不可用时显示“重试”。它所跟随的元素显示自己的错误和“重试”。宿主写入的页面数据（`total`、`has-next`、`count-known`、`current` 或 `page-size` 变化）或 `loading` 设置会清除错误。sf.data 数据源（`data-sf-source` 或 `data-sf-for`）会自行调用它。 |
 | `getTopSection()` | 对象或空值 | 返回顶部区域的元素（.sf-pagination-top），若未渲染则返回 null。 |
 | `getMainSection()` | 对象或空值 | 返回主区域的元素（.sf-pagination-main），若未渲染则返回 null。 |
 | `getBottomSection()` | 对象或空值 | 返回底部区域的元素（.sf-pagination-bottom），若未渲染则返回 null。 |
@@ -231,6 +253,7 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 
 | 事件 | `detail` | 触发时机 |
 | :--- | :--- | :--- |
+| `sf-pagination-retry` | 空对象 | 分页自身数据源错误中的“重试”（`load-failed error`；词表 §5，`retry`）：分页显示加载标志，宿主重复同一请求（sf.data 数据源会自行完成）。取消该事件会保留错误。跟随其他元素（`data-sf-for`）的分页将错误及其“重试”交给该元素，不发送任何内容。 |
 | `sf-pagination-change` | `{ previous: number, current: number, total: number, pageCount: number\|null, pageSize: number }` | — |
 | `sf-pagination-count` | `{ reason: "total" \| "last-page" \| "action-for-all", current: number, pageSize: number }` | — |
 | `sf-pagination-load-more` | `{ direction: any, current: number, total: number, pageSize: number, pageCount: number\|null, hasNext: boolean }` | — |
@@ -239,13 +262,13 @@ pagination.addEventListener('sf-pagination-change', async (event) => {
 
 | | |
 | :--- | :--- |
-| 标签 | `<sf-pagination>`，契约 `smart.pagination`，版本 `1.10.3` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-pagination>`，契约 `smart.pagination`，版本 `1.11.0` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能调整，目前已在产品中使用。 |
 | 脚本加载前 | 在加载代码时，智能组件位置显示为“块”模板（服务器输出 `data-sf-skeleton="block"`）。详情请参见 [代码加载前的盒装结构](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作导航，请提供标签或 `aria-label`。支持的键盘操作：`Tab`。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pagination` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pagination` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pagination` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pagination` |
 
 ## 另请参阅
 

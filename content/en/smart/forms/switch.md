@@ -5,7 +5,7 @@ description: "Turn a setting on or off immediately without separate confirmation
 
 # Switch
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.10.3 variant=outline scheme=on-surface size=1/2}
 
 A switch applies a setting as soon as the user activates it. Label it with the state or feature, such as “Notifications” or “Compact mode.” Its position already indicates whether the setting is on or off. If the value is submitted only after confirmation, use a [checkbox](/en/smart/forms/checkbox/).
 
@@ -176,12 +176,12 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 |  |  |
 | :--- | :--- |
 | Tag | `<sf-switch>`, contract `smart.switch` version `1.10.3` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | No initial placeholder. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a switch. Supply a label or `aria-label`. Keyboard support: `Tab`, `Space`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/switch` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-switch` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/switch` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-switch` |
 
 ## See also
 

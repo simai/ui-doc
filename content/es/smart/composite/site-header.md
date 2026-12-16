@@ -5,7 +5,7 @@ description: "Presenta la marca, las secciones, los enlaces y las herramientas e
 
 # Cabecera del sitio
 
-:badge[sf-header-site]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-site]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 La barra de herramientas de la página web de la barra superior, con una marca, secciones, enlaces e instrumentos, en una sola línea, por el ancho del contenedor. En una pantalla estrecha, las secciones y los enlaces se incorporan al panel lateral que abre el botón del menú. Un sombrero sirve a todos los sitios de SIMAI: catálogo de efectos, sitios de documentación y portal.
 
@@ -28,7 +28,7 @@ En el diseño de la etiqueta y el contenido de los estantes: marca en `brand`, n
     <a href="/docara/">Docara</a>
   </nav>
   <a slot="actions" href="https://github.com/simai">GitHub</a>
-  <sf-segmented slot="tools" appearance="track" theme-switch size="1/2" aria-label="Tema"></sf-segmented>
+  <sf-segmented slot="tools" appearance="track" theme-switch aria-label="Tema"></sf-segmented>
 </sf-header-site>
 ```
 
@@ -174,16 +174,16 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-header-site>`, contrato `smart.header-site` versión `1.17.1` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras el código se carga, se ve el diseño de bloque en la posición del componente `data-sf-skeleton="block"`Más detalles [Caja hasta el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como el sombrero de un sitio web; el nombre del componente se coloca en el mismo; desde el teclado: `Tab` pasa el logotipo, las secciones, las referencias y las herramientas; `Enter` o `Barra espaciadora` abre el panel lateral en el botón del menú; `Esc` cierra el panel lateral y devuelve el foco al botón del menú. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-site` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-site` |
 
 ## Véase también
 
 - [Menú](/es/smart/navigation/menu/) - secciones del sitio en línea y columna.
 - [Panel lateral](/es/smart/overlays/drawer/) ○ El mismo vidrio común de capas.
-- [Título de página](/es/smart/composite/page-header/) Línea sobre el contenido de la página.
+- [Encabezado de página](/es/smart/composite/page-header/): línea sobre el contenido de la página.
 - Recetas: [Cabecera del sitio](/es/recipes/navigate/site-header/)

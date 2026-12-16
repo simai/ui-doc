@@ -11,16 +11,16 @@ The `data-sf-sets` attribute requires SIMAI Framework `5.20261103.2154` (`core.r
 
 ## Load a set with one attribute
 
-This example loads the effects set with SIMAI Framework `5.20261203.445` and places one effect on the page:
+This example loads the effects set with SIMAI Framework `5.20261213.2224` and places one effect on the page:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js" data-sf-sets="effects"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.min.js" data-sf-sets="effects"></script>
 
 <sf-effect effect="aurora-curtain" speed="200"></sf-effect>
 ```
 
-Replace `5.20261203.445` with your project’s pinned `@simai-studio/ui` version, which must be `5.20261103.2154` or later (see [Versions](/en/guide/connection/versions/)). The Loader selects the newest compatible set release from the shared release catalog. In this example it finds `effects` 1.0.0 and loads it from jsDelivr.
+Replace `5.20261213.2224` with your project’s pinned `@simai-studio/ui` version, which must be `5.20261103.2154` or later (see [Versions](/en/guide/connection/versions/)). The Loader selects the newest compatible set release from the shared release catalog. In this example it finds `effects` 1.0.0 and loads it from jsDelivr.
 
 ## Pin a set version
 

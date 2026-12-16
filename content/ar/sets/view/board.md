@@ -5,7 +5,7 @@ description: "يعرض sf-view-board السجلات في أعمدة بحسب ق�
 
 # اللوحة
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 توزّع اللوحة السجلات على أعمدة وفق قيمة حقل واحد، مثل حالة الطلب أو الخيار أو المسؤول أو قيمة نعم/لا. تمثّل كل بطاقة سجلًا. عند نقل البطاقة إلى عمود آخر يحفظ التطبيق قيمة الحقل الجديدة. تعرض ترويسة العمود اسمه وعدد السجلات والإجماليات المالية. تُسمّى هذه الواجهة «كانبان». استخدمها عندما تمرّ السجلات بمراحل متعددة.
 
@@ -94,7 +94,7 @@ board.addEventListener('sf-view-board-move', async (event) => {
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `view`، الإصدار `view-b3726e054f88` المبني على إصدار Framework ‏`ui-22467e65a6a9`، ويُحدّث مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `view`، الإصدار `view-b3726e054f88` المبني على إصدار Framework ‏`ui-87018fb0417e`، ويُحدّث مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة في العنصر بالاسم نفسه بصيغة camelCase. تقابل السمة `search-placeholder` الخاصية `searchPlaceholder`. اسم خاصية السمة `template` هو `templateName`.
 

@@ -5,7 +5,7 @@ description: "누르는 즉시 설정을 켜거나 끕니다. 별도의 확인 �
 
 # 스위치
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.10.3 variant=outline scheme=on-surface size=1/2}
 
 스위치는 누르는 즉시 설정을 켜거나 끕니다. 위치가 켜짐과 꺼짐을 나타내므로 레이블에는 ‘켜기’, ‘끄기’ 같은 동작 대신 ‘알림’, ‘조밀한 모드’처럼 설정이나 기능의 이름을 쓰세요. 확인 후 폼으로 제출하는 값에는 [체크박스](/ko/smart/forms/checkbox/)를 사용하세요.
 
@@ -176,12 +176,12 @@ compact.addEventListener('change', async (event) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-switch>`, 계약 `smart.switch` 버전 `1.10.3` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 스위치로 읽습니다. 레이블 또는 `aria-label`가 필요하며 키보드 조작은 `Tab`, `스페이스`입니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/switch` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-switch` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/switch` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-switch` |
 
 ## 함께 보기
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Figura
 
-:badge[sf-figure]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-figure]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 A figura exibe uma imagem, um vídeo ou uma ilustração na proporção escolhida, com a legenda abaixo. Use-a quando a imagem exigir legenda ou quando os itens de um artigo ou galeria precisarem de molduras com a mesma proporção. Ela usa os elementos nativos `figure` e `figcaption` e dispensa JavaScript.
 

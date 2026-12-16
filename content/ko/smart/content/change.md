@@ -5,7 +5,7 @@ description: "‘포장 완료 → 배송 인계’처럼 필드 변경을 텍�
 
 # 변경 사항
 
-:badge[sf-change]{variant=outline scheme=on-surface size=1/2} :badge[1.2.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-change]{value=1.2.5 variant=outline scheme=on-surface size=1/2}
 
 필드 변경은 ‘포장 완료 → 배송 인계’처럼 이전 값과 새 값을 보여 줍니다. 이전 값은 옅은 색, 새 값은 본문 색의 굵은 글씨입니다. 한 줄에 두 개의 상자가 생기지 않도록 배지를 쓰지 않고, 오류나 삭제처럼 읽히는 취소선도 쓰지 않습니다. 값이 없으면 ‘비어 있음’으로 표시합니다. 타임라인 이벤트, 로그의 ‘변경’ 열, 알림, 버전 기록에서 사용할 수 있습니다.
 
@@ -115,12 +115,12 @@ description: "‘포장 완료 → 배송 인계’처럼 필드 변경을 텍�
 | | |
 |:---|:---|
 | 태그 | `<sf-change>`, 계약 `smart.change` 버전 `1.2.5` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더 전용 역할은 없습니다. 레이블 또는 `aria-label`를 권장합니다. 긴 값이 접혀 있으면 `Tab`로 ‘변경 사항 표시’ 버튼에 접근하고 `Enter` 또는 `스페이스`로 펼치거나 숨깁니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/change` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-change` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/change` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-change` |
 
 ## 함께 보기
 

@@ -5,7 +5,7 @@ description: "Permette di modificare titoli e paragrafi direttamente nella pagin
 
 # Editor in linea
 
-:badge[sf-editor-inline]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor-inline]{value=1.13.5 variant=outline scheme=on-surface size=1/2}
 
 L’editor permette di modificare titoli e paragrafi (`content.heading` e `content.paragraph`) direttamente nella pagina. Supporta le funzioni del modello content: grassetto, corsivo, codice, collegamenti e componenti incorporati (`badge`, `kbd`, `icon`, `button`). Il modello non prevede elenchi. Le modifiche vengono restituite nel formato content.
 
@@ -128,13 +128,13 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 
 | | |
 | :--- | :--- |
-| Tag | `<sf-editor-inline>`, contratto `smart.editor-inline`, versione `1.13.2` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-editor-inline>`, contratto `smart.editor-inline`, versione `1.13.5` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Può cambiare nelle versioni successive. Funziona in Studio e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Durante il caricamento compare un segnaposto a blocco. Il server imposta `data-sf-skeleton="block"`. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Il componente assegna il proprio nome accessibile e non dichiara un ruolo specifico per il lettore di schermo. Comandi da tastiera disponibili: `Ctrl/Cmd+B`, `Ctrl/Cmd+I`, `Ctrl/Cmd+E`, `Ctrl/Cmd+K`, `Ctrl/Cmd+Z`, `Ctrl/Cmd+Shift+Z`, `Ctrl/Cmd+Y`, `Enter`, `Shift+Enter`, `Esc`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-inline` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-inline` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/editor-inline` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-editor-inline` |
 
 ## Vedi anche
 

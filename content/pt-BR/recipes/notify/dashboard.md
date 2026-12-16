@@ -48,7 +48,7 @@ Para um painel de administração, definir `data-sf-density="compact"` reduzir a
 
 | Parte | Componente | Configuração |
 |:---|:---|:---|
-| Cabeçalho | [Cabeçalho de página](/pt-br/smart/composite/page-header/) | Defina `heading="Overview"` e fornecer o caminho para a área que está sendo revista. |
+| Título | [Cabeçalho da página](/pt-br/smart/composite/page-header/) | `heading="Visão geral"` e o caminho até a área analisada |
 | Questões | [Precisa de atenção](/pt-br/smart/feedback/list-attention/) | Coloque diretamente na página para que uma lista vazia não ocupe espaço. Dê a cada edição um `status`, a `title` e um `action`. |
 | Métricas | [telha métrica](/pt-br/smart/content/tile-metric/) | Coloque em `div.sf-tile-metric-grid` com largura da coluna `--sf-tile-metric-min-width`. O exemplo usa `var(--sf-f6)` quatro telhas envolem em dois pares ao invés de três mais um. Uso `previous` e `period-text` para comparação, `max`, `warning-at`, e `error-at` para os limiares, e `href` para o relatório. |
 | Eventos | [Linha do Tempo](/pt-br/smart/content/list-timeline/) Dentro de a [cartão](/pt-br/components/content/card/) | `size="1/2"` `density="compact"` `group="none"` |

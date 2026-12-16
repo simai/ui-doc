@@ -6,7 +6,7 @@ profile: reference
 
 # 컨텍스트 메뉴
 
-:badge[sf-context-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.19.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-context-menu]{value=1.19.1 variant=outline scheme=on-surface size=1/2}
 
 상황에 맞는 메뉴는 표 행, 파일, 카드 등 선택한 항목 옆에 띄우는 작업 목록입니다. 가장 긴 항목에 맞춰 패널 너비가 정해집니다. 폼 값을 선택할 때는 [드롭다운 목록](/ko/components/navigation/dropdown/)을 사용하세요.
 

@@ -5,7 +5,7 @@ description: "Schaltet eine Einstellung direkt nach der Betätigung ein oder aus
 
 # Schalter
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.10.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.10.3 variant=outline scheme=on-surface size=1/2}
 
 Der Schalter aktiviert oder deaktiviert eine Einstellung sofort. Benennen Sie in der Beschriftung den Zustand oder die Funktion, etwa „Benachrichtigungen“ oder „Kompaktmodus“. Ob die Einstellung aktiv ist, zeigt die Schalterposition. Wird der Wert erst mit der Bestätigung eines Formulars übernommen, verwenden Sie ein [Kontrollkästchen](/de/smart/forms/checkbox/).
 
@@ -176,12 +176,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-switch>`, Vertrag `smart.switch`, Version `1.10.3` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft. In Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Ohne Ladeplatzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Schalter gelesen. Benötigt eine Beschriftung oder `aria-label`. Tastatur: `Tab` und Leertaste. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/switch` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-switch` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/switch` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-switch` |
 
 ## Siehe auch
 

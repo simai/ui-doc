@@ -6,7 +6,7 @@ profile: reference
 
 # 多行文本框
 
-:badge[sf-textarea]{variant=outline scheme=on-surface size=1/2} :badge[1.9.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-textarea]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 多行字段接受评论、说明或其他自由文本，并支持换行。对于单行短文本，请使用 [输入字段](/zh-hans/components/forms/inputs/)。
 

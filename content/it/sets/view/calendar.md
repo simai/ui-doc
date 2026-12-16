@@ -5,7 +5,7 @@ description: "Il calendario mostra i record nel tempo e comunica all’applicazi
 
 # Calendario
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 Il calendario mostra i record per data, con una griglia mensile di sei settimane, una vista settimanale o giornaliera per ora oppure un elenco per giorno. Usa il mouse, il tocco o la tastiera per spostare un record o ridimensionarlo trascinandone il bordo. Il calendario mostra subito la nuova posizione. L’applicazione salva la modifica oppure spiega perché la rifiuta. Usa il calendario quando la data è il criterio principale per organizzare i record.
 
@@ -64,7 +64,7 @@ La griglia ha un solo arresto della scheda. Utilizzare i tasti freccia per spost
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-b3726e054f88`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-b3726e054f88`, costruito contro la versione di Framework  `ui-87018fb0417e`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

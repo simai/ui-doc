@@ -6,7 +6,7 @@ profile: reference
 
 # حلقة التقدّم
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 تعرض حلقة التقدم قيمة من 0 إلى 100 ضمن بصمة عنصر تحكم في شريط الأدوات أو صف القائمة أو حول الصورة الرمزية. يستخدم المكوّن CSS وحده. اضبط القيمة مع متغير على الكتلة. بالنسبة إلى الحلقة التي تتغير مع تقدم العمل، استخدم [حلقة التقدم مكون الذكية](/ar/smart/feedback/progress-ring/). يولد نفس الترميز ويدير القيمة والدور والاسم. لمهمة طويلة الأمد في نص الصفحة، استخدم [شريط التقدم](/ar/components/feedback/progress-bar/).
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Struttura di base di Admin Menu
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Il menu laterale di amministrazione mostra le sezioni con le rispettive icone. Permette di aprire pannelli secondari, cercare una voce per nome, ridurre il menu a una striscia di icone e raggiungere le voci che non entrano nello schermo. Per il flusso completo con ricerca e impostazioni, usa il componente smart [Menu di amministrazione](/it/sets/admin/admin-menu/). Per la normale navigazione di un sito usa il [menu](/it/components/navigation/menu/).
 

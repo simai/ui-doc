@@ -5,7 +5,7 @@ description: "Show a labeled rotating arc while the duration of an operation is 
 
 # Spinner
 
-:badge[sf-spinner]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-spinner]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 Use a spinner while work is in progress but the remaining time is unknown, such as during a server request or report preparation. For a known fraction complete, use a [progress bar](/en/smart/feedback/progress-bar/). For a known content layout, use a [skeleton](/en/smart/feedback/skeleton/). The spinner is the shared SIMAI Framework loading indicator, also used by [buttons](/en/smart/actions/buttons/#loading) and [icon buttons](/en/smart/actions/icon-buttons/#loading) in the `loading` state.
 
@@ -92,6 +92,14 @@ report.setAttribute('aria-busy', 'true');
 report.append(spinner);
 ```
 
+Click “Prepare report”: the area gets `aria-busy="true"`, the spinner with
+`announce` gets `role="status"`, and the screen reader says “Preparing report”
+once. The log shows the role and label; after three seconds, the report
+replaces the spinner.
+
+:::example {id="smart-components/spinner/announce" label="Announcing a wait" preview=sandbox log_console=true log_open=false}
+:::
+
 ## Accessibility
 
 - The label is read as ordinary text. To announce it when the spinner appears, set `announce`. The element receives `role="status"` and `aria-live="polite"`. Announce a wait once per region rather than for every spinner in a list.
@@ -139,12 +147,12 @@ The component has no events of its own. For inherited events, see [Base interfac
 | | |
 |:---|:---|
 | Tag | `<sf-spinner>`, contract `smart.spinner` version `1.5.4` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a status region. Provide a label or `aria-label` where appropriate. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/spinner` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-spinner` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/spinner` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-spinner` |
 
 ## See also
 

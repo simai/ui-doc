@@ -6,7 +6,7 @@ profile: reference
 
 # الرابط
 
-:badge[sf-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-link]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 يؤدي الارتباط إلى صفحة أخرى أو قسم من الصفحة الحالية أو ملف. استخدم [زر](/ar/components/actions/buttons/) لتنفيذ إجراء على الصفحة الحالية، مثل حفظ مربع حوار أو إرساله أو فتحه.
 

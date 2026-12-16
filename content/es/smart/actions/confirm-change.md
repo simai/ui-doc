@@ -5,7 +5,7 @@ description: "El cambio preparado espera la respuesta del usuario: fue y será, 
 
 # Confirmación de cambios
 
-:badge[sf-confirm-change]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm-change]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 La confirmación de la modificación muestra al usuario la modificación preparada y espera su «sí» o «no»: cada valor como era y como será, la respuesta principal destacada «Confirmar» y silenciosa «Rechazar», bajo ellas — el plazo hasta el cual se puede responder, y después del respaldo — solo el resultado. Se hace así para pedir aprobación del asistente, corrección de colegas, importación antes del registro. La tarjeta no aplica nada: el clic es un evento.
 
@@ -133,9 +133,9 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-confirm-change>`, contrato `smart.confirm-change` versión `1.11.0` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Probable: puede cambiar en los siguientes números; sólo funciona con una aplicación conectada a través del puerto. |
 | Antes de cargar el código | No hay marcador de posición. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como un área de página; el nombre del componente es el mismo; desde el teclado: `Tab` , `Enter` , `Barra espaciadora`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm-change` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm-change` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm-change` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm-change` |

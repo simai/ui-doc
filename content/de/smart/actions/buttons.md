@@ -5,7 +5,7 @@ description: "Löst Aktionen aus und unterstützt Ladezustände, Formulare, Men�
 
 # Schaltflächen
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.18.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.20.0 variant=outline scheme=on-surface size=1/2}
 
 Eine Schaltfläche löst eine Aktion aus, etwa Speichern, Senden oder das Öffnen eines Dialogs. Über Attribute legen Sie Darstellung, Farbe, Größe, Symbole und Ladeindikator fest. Verwenden Sie die Smart-Komponente, wenn die Schaltfläche in einer Vorlage oder aus einem Skript entsteht und sich ihr Zustand zur Laufzeit ändert.
 
@@ -97,7 +97,7 @@ Bei der Navigation bleibt das Element trotz Schaltflächenoptik ein Link. Eingab
 :::
 
 ```html
-<sf-button href="/ru/guide/" appearance="outline" text="Handbuch"></sf-button>
+<sf-button href="/de/guide/" appearance="outline" text="Handbuch"></sf-button>
 ```
 
 Relative Pfade, Sprungmarken, HTTP- und HTTPS-Adressen sowie E-Mail- und Telefonlinks werden als Links gerendert. Andere Protokolle wie FTP lassen das Element eine Schaltfläche bleiben. Gesperrte oder ladende Links haben keine Zieladresse.
@@ -463,8 +463,8 @@ Die gezeichneten Tastenkappen bleiben für Screenreader verborgen. Das Kürzel w
 | `href` | Zeichenfolge | leer | — | Zieladresse für die Navigation. Relative Pfade, Sprungmarken, HTTP(S), E-Mail und Telefon sind zulässig. Andere Protokolle belassen die Schaltfläche als solche. Links ignorieren `native-type`, `expanded` und `pressed`. Gesperrte oder ladende Links können nicht navigieren. |
 | `target` | Zeichenfolge | leer | — | Linkziel wie bei einem nativen Link. `_blank` öffnet einen neuen Tab. Ohne Wirkung bei Schaltflächen. |
 | `rel` | Zeichenfolge | leer | — | Linkbeziehung. Bei `target="_blank"` ohne explizites `rel` setzt die Komponente `noopener noreferrer`. Bei Schaltflächen ohne Wirkung. |
-| `shortcut` | Zeichenfolge | leer | — | Zeigt ein dezent gezeichnetes Kürzel am Ende der Beschriftung und setzt `aria-keyshortcuts`. Bestandteile mit `+` trennen, zum Beispiel `mod+k`, `shift+mod+p`, `shift+/`, `/` oder `escape`. Ohne Wert entfällt die Anzeige. |
-| `shortcut-listen` | boolesch | nein | — | Aktiviert das Kürzel von überall auf der Seite. Beim Tippen in ein Eingabefeld bleiben Kürzel ohne `mod`, `ctrl`, `alt` oder `meta` ohne Wirkung. |
+| `shortcut` | Zeichenfolge | leer | — | Tastenkürzel am Ende der Schaltfläche – dezente Tasten der Komponente kbd in der Farbe der Beschriftung: Bestandteile mit + trennen, zum Beispiel `mod+k` (⌘K auf dem Mac, Strg K auf anderen Systemen), `shift+mod+p` (⇧⌘P, Strg Umschalt P), `shift+/`, `/` oder `escape`. `mod` bedeutet Cmd auf Apple-Plattformen und Strg auf allen anderen. Dies ist der einzige Eingang: Die Seite gestaltet die Tasten nicht. Wird auch in `aria-keyshortcuts` der inneren Schaltfläche geschrieben. Die id einer in `SF.shortcuts` registrierten Aktion (`block.duplicate`) zeigt die Tasten dieser Aktion. Leer – keine Tasten. |
+| `shortcut-listen` | boolesch | nein | — | Die Schaltfläche hört auf ihr Kürzel auf der Seite und wird dadurch wie per Klick ausgelöst, über das gemeinsame Register der Seite (`SF.shortcuts`): Von zwei Schaltflächen mit demselben Kürzel wird nur die spätere der auslösbaren betätigt. Ein Kürzel, das ein Zeichen eingibt, wird nicht gehört, solange der Fokus in einem bearbeitbaren Feld liegt; eine Aktions-id wird angezeigt, aber nicht abgehört. |
 | `shrink` | Zeichenfolge | `none` | `none`, `icon` | Gibt an, ob die Beschriftung bei Platzmangel zugunsten eines Symbols entfallen darf. Mit icon kann die übergeordnete Leiste sie zu einer quadratischen Symbolschaltfläche in ghost-Darstellung bei gleicher Höhe zusammenziehen. Name und aria-keyshortcuts bleiben erhalten, ein Framework-Tooltip zeigt Name und Tastenkürzel. Der Name stammt aus der Beschriftung oder aria-label. Mit none bleibt die volle Breite erhalten. sf-header-site mit collapse="auto" setzt vor dem Einklappen der Navigation den Hostzustand data-shrunk. Das Zusammenziehen erfordert ein Symbol. |
 | `expanded` | boolesch | nein | — | Gibt für ein gesteuertes Menü oder Panel den ausgeklappten Zustand an. Mit `true` wird „erweitert“, mit `false` „reduziert“ angekündigt. Ohne dieses Attribut erfolgt keine Ansage. |
 | `pressed` | boolesch | nein | — | Zustand einer Umschaltfläche. `true` oder das leere Attribut bedeutet eingeschaltet, `false` ausgeschaltet. Ohne Attribut ist die Schaltfläche kein Schalter. Für eine einzelne Auswahl aus mehreren Optionen verwenden Sie sf-segmented. Die innere Schaltfläche meldet aria-pressed. Eingeschaltete neutrale outline- oder ghost-Schaltflächen erhalten primary-container, die passende Textfarbe und ein gefülltes Symbol. Outline behält den Rahmen. Default verwendet die gedrückte Farbstufe des jeweiligen Schemas und ein gefülltes Symbol. Andere Darstellungen behalten ihr Erscheinungsbild und aria-pressed und geben eine einmalige Warnung aus. |
@@ -510,14 +510,14 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 
 | | |
 |:---|:---|
-| Tag | `<sf-button>`, Vertrag `smart.button` in Version `1.18.3` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-button>`, Vertrag `smart.button` in Version `1.20.0` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: mit eigenem Testszenario dokumentiert und geprüft. Die Erprobung in Produkten steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Als Schaltfläche erkennbar. Beschriftung oder `aria-label` empfohlen. Tastatur: Tabulator, Eingabe, Leertaste, ↓, ↑ und Escape. |
 | [Layoutdokument](/de/guide/layouts/building/smart-component/) | Knoten `smart.button`. Eigenschaften sind die dokumentierten Attribute außer `root-class`, `root-style`, `cycle` und `menu`. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button` |
 
 ### Hinweise zur Implementierung
 

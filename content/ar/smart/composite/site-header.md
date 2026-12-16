@@ -5,7 +5,7 @@ description: "رتّب هوية الموقع وروابطه وأدواته في 
 
 # ترويسة الموقع
 
-:badge[sf-header-site]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-site]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 يمتد رأس الموقع على الحاوية ويعرض العلامات التجارية والتنقّل والروابط والأدوات في صف واحد. على الشاشات الضيقة، يفتح زر القائمة درجًا يحتوي على التنقل والروابط. يستخدم SIMAI هذا الرأس عبر كتالوج التأثيرات ومواقع الوثائق والبوابة.
 
@@ -28,7 +28,7 @@ description: "رتّب هوية الموقع وروابطه وأدواته في 
     <a href="/docara/">Docara</a>
   </nav>
   <a slot="actions" href="https://github.com/simai">GitHub</a>
-  <sf-segmented slot="tools" appearance="track" theme-switch size="1/2" aria-label="السمة"></sf-segmented>
+  <sf-segmented slot="tools" appearance="track" theme-switch aria-label="السمة"></sf-segmented>
 </sf-header-site>
 ```
 
@@ -174,16 +174,16 @@ description: "رتّب هوية الموقع وروابطه وأدواته في 
 | | |
 |:---|:---|
 | الوسم | `<sf-header-site>`، عقد `smart.header-site` الإصدار `1.17.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | مكون التجربة. موثقة ومختبرة في سيناريو خاص بها. لم يتم اختبارها بعد في المنتجات وقد تتغير في الإصدارات المستقبلية. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بمساحة بينما يتم تحميل الكود (يكتب الخادم `data-sf-skeleton="block"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كرأس الموقع. العنصر يوفر اسمها الخاص. علامة التبويب يتحرك من خلال الشعار والتنقّل والروابط والأدوات. أدخل أو مساحة على زر القائمة يفتح الدرج. الهروب يغلقه ويعيد التركيز على الزر. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-site` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-site` |
 
 ## انظر أيضًا
 
 - [القائمة](/ar/smart/navigation/menu/) — أنشئ تنقّل الموقع من البيانات أو الروابط في عمود بفروع قابلة للتوسيع أو في صفّ بلوحات فرعية.
 - [اللوحة الجانبية](/ar/smart/overlays/drawer/) — اعرض لوحة تنزلق من حافة الشاشة، أو عمودًا مثبّتًا أو لوحة سفلية، مع حجب الخلفية أو بدونه.
-- [ترويسة الصفحة](/ar/smart/composite/page-header/) — أضف عنوان الصفحة ومسار التنقّل وزرّ الرجوع والمفضّلة والإجراءات وعلامات التبويب إلى الترويسة.
+- [ترويسة الصفحة](/ar/smart/composite/page-header/): سطر فوق محتوى الصفحة.
 - وصفة: [ترويسة الموقع](/ar/recipes/navigate/site-header/).

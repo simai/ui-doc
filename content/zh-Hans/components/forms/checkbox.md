@@ -6,7 +6,7 @@ profile: reference
 
 # 复选框
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 开关用于启用独立参数或从列表中选择多个值。对于互斥选项中的单选，使用 [单选按钮](/zh-hans/components/forms/radio/)；对于即时启用设置，则使用 [切换开关](/zh-hans/components/forms/switch/)。
 

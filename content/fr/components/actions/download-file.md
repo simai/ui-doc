@@ -6,7 +6,7 @@ profile: reference
 
 # Téléchargement de fichier
 
-:badge[sf-download-file]{variant=outline scheme=on-surface size=1/2} :badge[1.7.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-download-file]{value=1.7.4 variant=outline scheme=on-surface size=1/2}
 
 Présentez un lien de fichier en une seule action avec une icône de téléchargement, un nom et une taille. Utilisez-le pour les pièces jointes, les rapports et les documents que les lecteurs enregistrent sur leurs appareils.
 

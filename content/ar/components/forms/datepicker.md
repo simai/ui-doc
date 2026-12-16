@@ -6,7 +6,7 @@ profile: reference
 
 # منتقي التاريخ
 
-:badge[sf-datepicker]{variant=outline scheme=on-surface size=1/2} :badge[1.12.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-datepicker]{value=1.12.1 variant=outline scheme=on-surface size=1/2}
 
 يعرض التقويم أيام الشهر وتاريخ أو نطاق محدد. استخدم هذه الأصناف لنمط تقويم تم إنشاؤه بواسطة الكود الخاص بك أو تقديمه على الخادم. يستخدم [تاريخ منتقي الذكية مكون](/ar/smart/forms/datepicker/) نفس السطح ويضيف عناصر تحكم التنقل واختيار التاريخ ولوحة المفاتيح.
 

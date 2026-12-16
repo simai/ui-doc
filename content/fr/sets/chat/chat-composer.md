@@ -5,7 +5,7 @@ description: "Saisissez un message et joignez des fichiers. Entrée envoie le me
 
 # Zone de saisie du chat
 
-:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-composer]{value=1.3.1 variant=outline scheme=on-surface size=1/2}
 
 Le champ de saisie permet d’écrire une question et de joindre des fichiers. Il s’étend jusqu’à huit lignes. Appuyez sur Entrée pour envoyer le message et sur Maj+Entrée pour insérer un saut de ligne. Le composant vérifie les fichiers et communique la sélection. L’application les téléverse et décide lesquels accepter. Utilisez ce champ pour composer une interface de discussion. La fenêtre de discussion l’inclut déjà.
 
@@ -95,7 +95,7 @@ Variables disponibles : `--sf-chat-composer-background-color`, `--sf-chat-compos
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-1b76c55e12c8`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `chat`, version `chat-1b76c55e12c8`, pour la version `ui-87018fb0417e` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

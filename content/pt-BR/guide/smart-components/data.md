@@ -1,6 +1,6 @@
 ---
 title: "Dados do servidor"
-description: "Conecte componentes a uma porta do aplicativo. Antecipe solicitações de dados, trate respostas e conflitos e exiba estados, fluxos e contagens aproximadas de registros."
+description: "Conecte componentes a uma porta do aplicativo: adaptador gerado, porta na compilação ou no elemento, primeira resposta e revalidação silenciosa, dados sem solicitação, fonte de dados e páginas, dados da página por data-sf-source, respostas e cancelamento, sete estados de dados, alterações e versões, fluxos e contagens aproximadas «~N»."
 ---
 
 # Dados do servidor
@@ -120,6 +120,82 @@ Numa montagem, a parte atribuída ao papel `source` fornece dados. Os exemplos u
 - Uma nova consulta mantém a página atual, a menos que uma regra retorne a lista para a página um.
 
 Um componente sem o efeito secundário `network` não faz chamadas de rede. Ele recebe dados através de uma porta de fonte ou hospedagem.
+
+## Dados da página: `data-sf-source`
+
+Listas e busca podem obter dados por conta própria, sem código na página: o atributo `data-sf-source` nomeia a fonte no servidor, e o componente a lê no Formato de dados do SIMAI Framework (`sf.data` 1.0). Isso funciona em [`sf-list`](/pt-br/smart/content/list/), [`sf-list-feed`](/pt-br/smart/content/list-feed/), [`sf-pagination`](/pt-br/smart/navigation/pagination/), [`sf-tree`](/pt-br/smart/navigation/tree/), [`sf-menu`](/pt-br/smart/navigation/menu/), [`sf-gallery`](/pt-br/smart/content/gallery/) e [`sf-search`](/pt-br/smart/composite/search/).
+
+```html
+<meta name="sf-data-endpoint" content="/data">
+
+<sf-list id="orders" label="Pedidos" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
+
+- **Endereço do servidor**: o atributo `data-sf-endpoint` do elemento; caso contrário, o `<meta name="sf-data-endpoint">` da página. As solicitações são enviadas por `POST` para esse endereço.
+- **O código de dados só é carregado pelo atributo.** Uma página sem `data-sf-source` não o baixa e é renderizada como antes; dados passados por propriedades e métodos funcionam como antes.
+
+### Primeira porção na página
+
+O servidor pode imprimir a primeira resposta diretamente no elemento, como uma ilha `<script type="application/json" data-sf-data>`. Ela contém a solicitação, sua chave `request_key`, a resposta e a descrição da fonte. O componente usa a ilha uma única vez, no lugar da primeira solicitação com a mesma chave, e não envia nada. A ilha é apenas lida como JSON e nunca executada; o componente lê somente a própria ilha: dentro de si ou aquela cujo id é indicado em seu `data-sf-data`.
+
+```html
+<sf-list label="Mensagens" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "Fatura de dezembro", "from": "Contabilidade"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
+
+O servidor calcula `request_key` pelas regras do formato; uma lista cuja chave da primeira leitura é diferente não usa a ilha e consulta o servidor.
+
+### Qual campo exibe o quê
+
+Um registro da fonte vira linha, item de menu, nó de árvore ou bloco conforme os papéis: `title` é o título, `link` o endereço, `image` a imagem, além de `caption`, `icon`, `badge` e `description`.
+
+- A própria fonte define os papéis em sua visualização (`view.title_field`, `view.columns[].role`).
+- Sem visualização, o endereço é o primeiro campo do tipo `url`, a imagem é o primeiro campo do tipo `file` e o título é o primeiro campo do tipo `string`.
+- A página substitui qualquer papel com o atributo `data-sf-fields="title:name link:url image:photo"`. Um papel com um campo que não existe no esquema é ignorado.
+
+### Paginação ao lado da lista
+
+Um `sf-pagination` com `data-sf-for="<id>"` acompanha a fonte do elemento com esse id: mostra as páginas dele, e a navegação, "Mostrar mais" e a troca do tamanho da página leem a mesma fonte. A primeira leitura dessa lista é a página da paginação: seu `page-size` e sua página atual. Uma nova consulta leva a paginação de volta à primeira página. Um elemento com seu próprio `data-sf-source` não lê o atributo `data-sf-for`.
+
+### Estados da primeira leitura
+
+| Situação da fonte | O que aparece |
+|:---|:---|
+| Primeira página a caminho | Indicador de carregamento no lugar do estado vazio: esqueleto de linhas no `sf-list`, linha com spinner no feed, menu, árvore e galeria; o componente tem `aria-busy` |
+| Resposta sem registros | O [estado vazio](#estado-vazio) normal, não um erro |
+| Fonte indisponível (`unavailable`, falha de rede) | Erro "Não foi possível carregar …" com o botão "Tentar novamente" |
+| Sem acesso (`forbidden`) | "Sem acesso", sem nova tentativa |
+| Outra recusa | Mensagem do servidor, sem nova tentativa |
+| Falha quando os registros já estão exibidos | Os registros permanecem, o novo conteúdo não é exibido |
+
+"Tentar novamente" mostra o carregamento outra vez e lê a mesma solicitação. O componente informa o clique com o evento `<tag>-retry`; a fonte `data-sf-source` repete a leitura sozinha, e sem ela o host repete a solicitação. Cancelar o evento mantém o erro.
+
+Os mesmos estados estão disponíveis sem fonte: o host ativa o carregamento com a configuração `loading` e o erro com o método `loadFailed({kind, text})`, em que `kind` é `error` (com "Tentar novamente"), `no-access` ou `refused` (mensagem `text`). Os dados seguintes (`setItems`, `items`) removem o erro.
+
+O `sf-pagination` sem dados não renderiza páginas: ele não as conhece, e um palpite mostraria uma página inexistente. Se acompanha outro elemento, é esse elemento que mostra o erro e "Tentar novamente".
+
+### Busca a partir de uma fonte
+
+Um `sf-search` com `data-sf-source` responde por conta própria a partir da fonte, se a página não conectou sua própria porta:
+
+- as palavras digitadas são enviadas como `query.search`, e uma resposta atrasada é descartada;
+- um registro vira resultado pelos mesmos papéis: `title`, `link`, `image`, `caption` (caminho), `description` (trecho de texto), `icon`, `badge`;
+- o tipo de resultado é o campo do papel `kind` (`data-sf-fields="kind:type"` ou o papel na visualização da fonte); caso contrário, o campo `kind` do tipo `string` ou `enum`;
+- se a fonte indica que há mais registros, a linha "Todos os resultados" leva ao endereço `data-sf-more` com a consulta `q=`;
+- os grupos de filtro aparecem somente quando a fonte oferece suporte a `aggregate` e a página nomeia o campo de grupo com o atributo `data-sf-scope-field`;
+- as buscas recentes ficam nas configurações pessoais da fonte (`search_recent`) se a fonte oferece suporte a `settings`; caso contrário, no mesmo lugar que nas fontes de busca integradas.
+
+A busca a partir de uma fonte não tem consultas frequentes, correção de erros de digitação, pré-visualização nem comandos: para isso é preciso uma porta de busca própria ([Fonte de resultados própria](/pt-br/smart/composite/search/#fonte-de-resultados-personalizada)).
 
 ## Respostas do aplicativo
 

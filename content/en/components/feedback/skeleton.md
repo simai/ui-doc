@@ -6,7 +6,7 @@ profile: reference
 
 # Skeleton
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 A skeleton reserves space for content and mimics its shape, such as lines of text, an avatar, or an image. Replacing it keeps the layout stable. For a short operation with no predictable layout, use a [spinner](/en/components/feedback/spinner/). When no data is available, use a [placeholder](/en/components/feedback/placeholder/).
 

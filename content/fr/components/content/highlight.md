@@ -6,7 +6,7 @@ profile: reference
 
 # Coloration syntaxique
 
-:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-highlight]{value=1.11.4 variant=outline scheme=on-surface size=1/2}
 
 Syntaxe en surlignant les couleurs des jetons dans les blocs `pre code` et ajoute une surface avec une barre d'outils montrant la langue et un bouton de copie. Utilisez-le pour des exemples de code dans la documentation et les interfaces de développeur. Utilisez un élément `code` simple pour un identifiant en ligne court.
 

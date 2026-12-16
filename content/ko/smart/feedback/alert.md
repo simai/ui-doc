@@ -5,7 +5,7 @@ description: "페이지 본문에서 상태, 메시지, 최대 두 개의 작업
 
 # 알림
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.5.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.5.5 variant=outline scheme=on-surface size=1/2}
 
 알림은 작업 전 경고, 양식 오류, 검사 결과처럼 닫기 전까지 페이지 안에 유지할 메시지를 표시합니다. 인터페이스 위에 잠깐 나타났다가 자동으로 사라질 결과 메시지에는 [토스트 메시지](/ko/smart/feedback/toast/)를 사용하세요.
 
@@ -167,12 +167,12 @@ form.prepend(alert);
 | | |
 |:---|:---|
 | 태그 | `<sf-alert>`, 계약 `smart.alert` 버전 `1.5.5` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 상태 메시지로 읽으며 컴포넌트가 이름을 지정합니다. 키보드 조작은 `Tab`입니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/alert` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-alert` |
 
 ## 함께 보기
 

@@ -5,7 +5,7 @@ description: "여러 가지 옵션 중 정확히 하나의 옵션을 선택할 �
 
 # 세그먼트 컨트롤
 
-:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{value=1.8.7 variant=outline scheme=on-surface size=1/2}
 
 세그먼트 전환은 여러 개의 옵션 중에서 정확히 하나의 옵션을 선택하고 즉시 적용하는 기능을 제공합니다: 보고 기간, 목록 유형, 필터, 테마 스타일 등이 있습니다. 이 기능은 두 가지 형태로 제공됩니다. 첫 번째는 선택된 세그먼트 아래에 패널이 나타나는 기본 형태이고, 두 번째는 선택된 옵션이 색으로 채워진 버튼 형태로 제공됩니다. 두 형태 모두 선택, 키보드 입력, 이벤트 및 폼 작업이 동일합니다.
 
@@ -389,13 +389,13 @@ group.addEventListener('change', (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-segmented>`, 계약 `smart.segmented` 버전 `1.8.6` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-segmented>`, 계약 `smart.segmented` 버전 `1.8.7` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 이것은 스위치 그룹처럼 읽힙니다. 설명이 필요하거나 `aria-label`; 키보드에서: `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End` |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/segmented` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-segmented` |
 
 ### 개발자에게
 

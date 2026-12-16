@@ -6,7 +6,7 @@ profile: reference
 
 # 管理菜单基础
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 在管理应用的侧边导航中，用户可以查看带图标的分区、打开下级面板、按名称搜索菜单项、将菜单收起为窄栏，以及访问未能在屏幕内显示的项目。[管理菜单](/zh-hans/sets/admin/admin-menu/)智能组件提供包含搜索和设置的完整交互。普通站点导航请使用[菜单](/zh-hans/components/navigation/menu/)。
 

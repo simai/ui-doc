@@ -13,7 +13,7 @@ Los paquetes de componentes (pro, view, chat, mail, editor, effects y chart) exp
 
 ## Nombres por nivel
 
-Esta sección se basa en el contrato de la versión `ui-22467e65a6a9` (`core/contracts/public-js-api.json`) y se actualiza con la distribución.
+Esta sección se basa en el contrato de la versión `ui-87018fb0417e` (`core/contracts/public-js-api.json`) y se actualiza con la distribución.
 
 ### Núcleo
 
@@ -38,6 +38,7 @@ Disponibles en cuanto se ejecuta `core.js`, sin esperas.
 | `SF.icons` | Lista de iconos que el usuario puede elegir. | [Selección de iconos](/es/guide/functions/person/icons/) |
 | `SF.language` | Idioma de la página y términos añadidos para los componentes. | [Idioma de la página](/es/guide/functions/text/language/) |
 | `SF.loadRuntime` | Carga el entorno compartido de los componentes Smart. Lo invoca Loader. | [Carga y entorno compartido](/es/guide/smart-components/runtime/) |
+| `SF.locales` | Lista de idiomas de SIMAI y elección del idioma del sistema entre ellos. | [Idioma de la página](/es/guide/functions/text/language/) |
 | `SF.longPress` | Detecta una pulsación prolongada en listas, tarjetas y tableros. | [Pulsación prolongada](/es/guide/functions/screen/long-press/) |
 | `SF.Mask` | Aplica una máscara de entrada y da formato al valor del campo. | [Máscara de entrada](/es/guide/functions/text/mask/) |
 | `SF.menu` | Abre el menú de acciones compartido de la página junto a un botón o en una posición y devuelve la opción elegida. | [Menú contextual](/es/smart/navigation/context-menu/#un-solo-menú-para-la-página) |
@@ -56,6 +57,7 @@ Disponibles en cuanto se ejecuta `core.js`, sin esperas.
 | `SF.runtimeModule` | Módulo del entorno compartido para un componente Smart compilado. | [Carga y entorno compartido](/es/guide/smart-components/runtime/) |
 | `SF.safeHref` | Determina si se puede conservar la dirección de un enlace. | [HTML de terceros](/es/guide/functions/text/sanitize-html/) |
 | `SF.sanitizeHtml` | Sanea HTML de una fuente externa antes de insertarlo en la página. | [HTML de terceros](/es/guide/functions/text/sanitize-html/) |
+| `SF.shortcuts` | Atajos de teclado de la página: registro, conflictos y grabación de teclas. | [Tooltip: atajo de teclado](/es/smart/feedback/tooltip/) |
 | `SF.tags` | Etiquetas anteriores de componentes Smart que han cambiado de nombre. | [Nombres y términos comunes](/es/guide/smart-components/names/) |
 | `SF.workspace` | Gestiona el área de trabajo: lista, contenido principal y panel. | [Área de trabajo](/es/guide/layouts/building/workspace/) |
 

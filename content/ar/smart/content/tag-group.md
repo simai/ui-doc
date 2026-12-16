@@ -5,7 +5,7 @@ description: "اجمع الوسوم ضمن محطة تركيز واحدة وأت
 
 # مجموعة الوسوم
 
-:badge[sf-tag-group]{variant=outline scheme=on-surface size=1/2} :badge[1.2.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag-group]{value=1.2.3 variant=outline scheme=on-surface size=1/2}
 
 تقوم مجموعة العلامات بترتيب [العلامات](/ar/smart/content/tags/) للتحديدات القابلة للإزالة أو مرشحات القوائم أو خلايا الجدول أو البطاقات أو المقالات. تتعامل المجموعة مع التباعد أو تجاوز الصف الواحد بـ " — N" أو عناصر تحكم لوحة المفاتيح أو دلالات القائمة. توفر الصفحة العلامات. للاختيار من بين خيارين إلى خمسة خيارات، استخدم [التحكم المجزأ](/ar/smart/actions/segmented/).
 
@@ -125,13 +125,13 @@ group.addEventListener('sf-tag-close', (event) => event.target.remove());
 
 | | |
 |:---|:---|
-| الوسم | `<sf-tag-group>`، عقد `smart.tag-group`، الإصدار `1.2.2` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-tag-group>`، عقد `smart.tag-group`، الإصدار `1.2.3` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كقائمة. تقديم تسمية أو `aria-label`. علامة التبويب يدخل الصف مرة واحدة. اليسار واليمين التنقل العلامات و " —  N." المنزل والنهاية تصل إما النهاية. حذف أو الخلفية يزيل علامة مركزة قابلة للإزالة ويركز جارتها. أدخل أو الفضاء يفتح " —  N"، ويغلق الهروب عليه. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tag-group` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tag-group` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tag-group` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tag-group` |
 
 ## انظر أيضًا
 

@@ -5,7 +5,7 @@ description: "Navegación del panel de administración mediante un puerto: barra
 
 # Menú de administración
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 El menú de administración organiza la navegación en una barra de secciones y una columna para la sección abierta. Incluye la búsqueda, los favoritos, el icono de notificaciones y el perfil. La aplicación decide qué mostrar y qué operaciones permite. El menú solicita esa información y la presenta. Úsalo en interfaces de administración y en otras aplicaciones con un menú lateral. El [encabezado de página](/es/smart/composite/page-header/) muestra el título, el número de registros y las acciones de la página.
 
@@ -102,7 +102,7 @@ En una pantalla estrecha, el menú está encerrado, hasta que la página no se c
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `admin` en la versión `admin-5e9efe2d552a`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `admin` en la versión `admin-5e9efe2d552a`, que usa SIMAI Framework `ui-87018fb0417e`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 

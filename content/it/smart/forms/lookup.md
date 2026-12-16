@@ -5,7 +5,7 @@ description: "Consente di cercare persone o elementi per nome e di scegliere uno
 
 # Selezione con ricerca
 
-:badge[sf-input-lookup]{variant=outline scheme=on-surface size=1/2} :badge[1.19.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-lookup]{value=1.19.2 variant=outline scheme=on-surface size=1/2}
 
 Questo controllo permette di cercare una persona o un oggetto per nome. I risultati possono mostrare avatar, nome e descrizione. Puoi selezionare un solo elemento o più elementi, ciascuno rappresentato da un’etichetta rimovibile. Con la ricerca fornita dal sito, il controllo può interrogare cataloghi di qualsiasi lunghezza.
 
@@ -269,12 +269,12 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | | |
 |:---|:---|
 | Tag | `<sf-input-lookup>`, contratto `smart.input-lookup`, versione `1.19.2` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva un blocco con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Combobox con etichetta o aria-label. Digita per cercare, usa le frecce per aprire e scorrere, Invio per scegliere ed Escape per chiudere. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-lookup` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-lookup` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-lookup` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-lookup` |
 
 ## Vedi anche
 

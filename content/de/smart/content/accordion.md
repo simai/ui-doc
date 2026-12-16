@@ -5,7 +5,7 @@ description: "Erzeugt aus Daten oder Markup aufklappbare Abschnitte für Feldgru
 
 # Akkordeon
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.6 variant=outline scheme=on-surface size=1/2}
 
 Ein Akkordeon gliedert Inhalte in Abschnitte, die sich über ihre Kopfzeilen öffnen und schließen lassen, etwa Gruppen von Datensatzfeldern, Einstellungen oder häufige Fragen. Die Abschnitte stammen aus Daten oder `<details>`-Elementen. Größen, Varianten, Markierungen und der Modus für einen einzigen geöffneten Abschnitt entsprechen dem Akkordeon mit CSS-Klassen. Um zwischen Ansichten desselben Objekts zu wechseln, verwenden Sie [Registerkarten](/de/smart/navigation/tabs/).
 
@@ -177,12 +177,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-accordion>`, Vertrag `smart.accordion`, Version `1.2.6` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Beim Laden des Codes erscheint ein blockförmiger Platzhalter (der Server setzt `data-sf-skeleton="block"`). Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Die Komponente vergibt den Namen selbst. Tastatur: `Tab`, Eingabe, Leertaste, `↓`, `↑`, Pos1 und Ende. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/accordion` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-accordion` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/accordion` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-accordion` |
 
 ## Siehe auch
 

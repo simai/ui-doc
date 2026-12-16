@@ -5,7 +5,7 @@ description: "Mostre o valor anterior e o novo valor de um campo em uma frase, e
 
 # Variação
 
-:badge[sf-change]{variant=outline scheme=on-surface size=1/2} :badge[1.2.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-change]{value=1.2.5 variant=outline scheme=on-surface size=1/2}
 
 Mostre o valor anterior e o novo valor de um campo, como “Separado → Enviado para entrega”. O valor anterior usa uma cor discreta. O novo aparece em seminegrito na cor normal do texto. O componente usa texto simples para evitar o excesso de selos e a impressão de erro ou exclusão que um texto riscado pode causar. Valores ausentes aparecem como “vazio”. Use-o em eventos de uma linha do tempo, na coluna de alterações de um registro, em notificações ou no histórico de versões.
 
@@ -115,12 +115,12 @@ O componente não define eventos próprios. Consulte [Modelo de componentes](/pt
 | | |
 |:---|:---|
 | Marca | `<sf-change>`, contrato `smart.change`, versão `1.2.5` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Sem papel de leitor de tela explícito. Forneça um rótulo ou `aria-label`. Quando valores longos são colapsados, `Tab` atinge "Mostrar alterações". `Enter` ou `Space` exibe ou oculta os valores. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/change` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-change` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/change` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-change` |
 
 ## Veja também
 

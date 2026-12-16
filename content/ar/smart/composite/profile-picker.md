@@ -5,7 +5,7 @@ description: "أتح اختيار الملفات الشخصية وإنشاءها
 
 # محدّد الملف الشخصي
 
-:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-profile-picker]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 يدير منتقي الملفات الشخصية ملفات تعريف القائمة، وتسجيل المشاهدات، وملفات تعريف أخرى مسماة في مكان واحد. عند إغلاقه، يبدو وكأنه حقل بعنوان "الملف الشخصي: قياسي". يمكن للمستخدمين إدارة الملفات الشخصية مباشرة في اللوحة المفتوحة. تستخدم قائمة المشرف وعرض خاصية Larena كلاهما.
 
@@ -140,12 +140,12 @@ picker.addEventListener('sf-profile-picker-select', (event) => openProfile(event
 | | |
 |:---|:---|
 | الوسم | `<sf-profile-picker>`، عقد `smart.profile-picker` الإصدار `1.9.3` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | مكون التجربة. يعمل في Studio، ولم يتم اختباره بعد في المنتجات، وقد يتغير في الإصدارات المستقبلية. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بمساحة بينما يتم تحميل الكود (يكتب الخادم `data-sf-skeleton="block"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كقائمة. تقديم تسمية أو `aria-label`. عناصر التحكم في لوحة المفاتيح:  — ,  — , الصفحة الرئيسية, نهاية, أدخل, الفضاء, F2, حذف, وECC. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/profile-picker` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-profile-picker` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/profile-picker` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-profile-picker` |
 
 ## انظر أيضًا
 

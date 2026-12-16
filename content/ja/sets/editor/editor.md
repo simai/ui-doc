@@ -5,7 +5,7 @@ description: "テキストとレイアウトを一つの文書で編集するブ
 
 # ページエディター
 
-:badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 SIMAIのページエディターでは、同じ文書でページのレイアウトとテキストを編集できます。テキストをクリックすると入力でき、その横をクリックするとブロックを選択できます。`Esc` キーで1階層上がり、`Enter` キーで1階層下がります。
 
@@ -130,7 +130,7 @@ editor.addEventListener('sf-editor-page-action', (event) => event.detail.action 
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `editor` 放出 `editor-bf638d73f3ea` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `editor` 放出 `editor-bf638d73f3ea` フレームワークの発行について `ui-87018fb0417e` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

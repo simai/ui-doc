@@ -6,7 +6,7 @@ profile: reference
 
 # Barra de desplazamiento
 
-:badge[sf-scrollbar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-scrollbar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Cada zona desplazable de SIMAI Framework recibe la misma barra automáticamente. La barra ocupa 14 px: deja 4 px entre el contenido y el control de arrastre, que mide 6 px, y otros 4 px hasta el borde. La pista es transparente y los extremos del control son redondos. El control usa el color de borde local (`--sf-outline`) y, mientras se arrastra, el del texto secundario. Como se reserva el espacio de la barra, el texto no se mueve al mostrarse u ocultarse.
 

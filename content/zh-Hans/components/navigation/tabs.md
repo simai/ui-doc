@@ -6,7 +6,7 @@ profile: reference
 
 # 选项卡
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 选项卡可在原位置展示多个相关分区中的一个，无需打开新页面。各选项的名称应简短，并围绕同一对象。如果各部分是按顺序进行的流程阶段，请使用[步骤](/zh-hans/components/navigation/step/)。
 

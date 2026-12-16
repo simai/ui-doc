@@ -5,7 +5,7 @@ description: "Consultez et modifiez les champs d’un enregistrement par rubriqu
 
 # Fiche d’enregistrement
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{value=1.33.2 variant=outline scheme=on-surface size=1/2}
 
 Une fiche de propriétés présente un objet : commande, produit, profil ou paramètres du site. Les champs sont regroupés en zones, puis les zones en sections. L’utilisateur consulte la fiche et modifie une zone à la fois. L’application enregistre toute la zone en une opération. Pour une collection d’enregistrements, utilisez [vue de données](/fr/sets/view/table/).
 
@@ -296,7 +296,7 @@ Le composant utilise le langage de page pour les boutons, les conseils et les é
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-b3726e054f88`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `view`, version `view-b3726e054f88`, pour la version `ui-87018fb0417e` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

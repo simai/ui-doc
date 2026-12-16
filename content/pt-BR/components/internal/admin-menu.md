@@ -6,7 +6,7 @@ profile: reference
 
 # Base do menu administrativo
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 A navegação lateral permite percorrer as seções de um aplicativo administrativo pelos ícones, abrir painéis internos, localizar itens pelo nome, recolher o menu em uma faixa estreita e revelar itens que não cabem na tela. Para um menu completo com busca e configurações, use [Administrar o componente inteligente do menu](/pt-br/sets/admin/admin-menu/). Para a navegação de um site, use [Menu](/pt-br/components/navigation/menu/).
 

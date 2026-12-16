@@ -6,7 +6,7 @@ profile: reference
 
 # Casella di controllo
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Una casella di controllo permette di attivare un'opzione o di selezionare più valori da un elenco. Per scegliere una sola opzione tra alternative che si escludono a vicenda, usa un [pulsante di opzione](/it/components/forms/radio/). Per applicare subito un'impostazione, usa un [interruttore](/it/components/forms/switch/).
 

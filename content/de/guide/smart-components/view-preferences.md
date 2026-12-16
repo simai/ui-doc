@@ -20,7 +20,7 @@ Wert – ein normaler JSON-Objekt, das vom Komponenten-Modul besitzt; es liest n
 
 ## Bestandteile des Werts
 
-Der Abschnitt wird aus den Manifesten der Version `ui-22467e65a6a9` und Paketen zusammengesetzt und wird gemeinsam mit ihnen aktualisiert. Die Felder deklarieren `persistence.view_preference`.
+Der Abschnitt wird aus den Manifesten der Version `ui-87018fb0417e` und Paketen zusammengesetzt und wird gemeinsam mit ihnen aktualisiert. Die Felder deklarieren `persistence.view_preference`.
 
 ### `<sf-resizer>`
 

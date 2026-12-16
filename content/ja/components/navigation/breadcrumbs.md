@@ -6,7 +6,7 @@ profile: reference
 
 # パンくずリスト
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.3.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.3.7 variant=outline scheme=on-surface size=1/2}
 
 パンクイックは、メインページから現在のページまでのパスを表示し、任意の親レベルに移動できるようにします。これは二次ナビゲーションです。[メニュー](/ja/components/navigation/menu/)を補完するものであり、その代替ではありません。サイトの構造を説明するものであり、遷移履歴を示すものではありません。
 

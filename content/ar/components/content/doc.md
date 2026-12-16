@@ -6,7 +6,7 @@ profile: reference
 
 # المستند
 
-:badge[sf-doc]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-doc]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 هذا المكوّن أنماط وثائق الأسطح: مثال المنطقة، شفرة المصدر، فقرة الرصاص، والخلفيات التي تكشف الشفافية. استخدامه على صفحات الوثائق وفي صالات العرض المكوّنة. استخدم الأسطح القياسية ومكونات الإجراءات لبطاقات المستندات في واجهات التطبيق.
 

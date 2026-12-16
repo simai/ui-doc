@@ -6,7 +6,7 @@ profile: reference
 
 # 滚动条
 
-:badge[sf-scrollbar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-scrollbar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 SIMAI Framework 会自动为所有可滚动区域添加相同的滚动条，无需单独启用。总宽度为 14 像素：滑块宽 6 像素，与内容及区域外缘各相距 4 像素。轨道透明，滑块两端为圆形。滑块通常使用所在区域的边框色（`--sf-outline`），按住时使用该区域的次要文字色。滚动条的空间始终保留，显示或隐藏时不会使文字移位。
 

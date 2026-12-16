@@ -5,7 +5,7 @@ description: "输入来自短信、身份验证器或电子邮件的一次性验
 
 # 验证码
 
-:badge[sf-input-code]{variant=outline scheme=on-surface size=1/2} :badge[1.9.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-code]{value=1.9.5 variant=outline scheme=on-surface size=1/2}
 
 验证码输入框用于输入短信、身份验证器或电子邮件提供的一次性验证码。每个字符单独显示在一个格子里，表单提交时只有一个值。用户可以手动输入或粘贴收到的验证码。用户自行设置的 PIN 码或密码应使用带 `input-type="password"` 的[文本输入框](/zh-hans/smart/forms/inputs/)。
 
@@ -208,12 +208,12 @@ code.addEventListener('sf-input-code-completed', async (event) => {
 | | |
 |:---|:---|
 | 标签 | `<sf-input-code>`，契约 `smart.input-code` 版本 `1.9.5` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能调整。已可在 Studio 中使用，尚未在产品中验证。 |
 | 代码加载前 | 代码加载期间，组件位置会显示块状占位元素（服务端输出 `data-sf-skeleton="block"`）。详见[代码加载前的占位框](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作一组；须提供标签或 `aria-label`。支持键盘操作：`Tab`、`Backspace`、`Delete`、`←`、`→`、`Home`、`End`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-code` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-code` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-code` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-code` |
 
 ## 另请参阅
 

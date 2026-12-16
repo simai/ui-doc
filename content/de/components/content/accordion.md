@@ -6,7 +6,7 @@ profile: reference
 
 # Akkordeon
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 Ein Akkordeon klappt Inhaltsabschnitte unter ihren Überschriften auf und zu. Damit lässt sich eine lange Seite mit eigenständigen Abschnitten wie Fragen und Antworten, Details oder Einstellungen verkürzen, ohne die Überschriftenstruktur zu verlieren. Wichtige Meldungen und der einzige nächste Handlungsschritt sollten immer sichtbar bleiben.
 

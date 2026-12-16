@@ -5,7 +5,7 @@ description: "Consulta y edición de los campos de un objeto por secciones y zon
 
 # Ficha de registro
 
-:badge[sf-view-properties]{variant=outline scheme=on-surface size=1/2} :badge[1.33.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-properties]{value=1.33.2 variant=outline scheme=on-surface size=1/2}
 
 La vista de propiedades presenta la ficha de un único objeto: un pedido, un producto, un perfil o la configuración de un sitio. Los campos se agrupan en áreas y estas en secciones. El usuario puede editar un área completa y la aplicación guarda sus cambios en una sola operación. Para mostrar varios registros, utiliza la [vista de datos](/es/sets/view/table/).
 
@@ -296,7 +296,7 @@ El componente obtiene las etiquetas, las indicaciones y los mensajes de estado d
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-87018fb0417e`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 

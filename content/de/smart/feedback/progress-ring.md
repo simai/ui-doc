@@ -5,7 +5,7 @@ description: "Zeigt einen bekannten Anteil als Ring in Bedienelementgröße, etw
 
 # Fortschrittsring
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 Der Ring zeigt Werte von 0 bis 100 an und passt in eine Werkzeugleiste oder Seitenleiste oder um einen Avatar. Für einen längeren Vorgang im Hauptteil der Seite eignet sich ein [Fortschrittsbalken](/de/smart/feedback/progress-bar/). Ist nur bekannt, dass ein Vorgang läuft, verwenden Sie einen [Ladeindikator](/de/smart/feedback/spinner/).
 
@@ -173,12 +173,12 @@ Keine komponentenspezifischen Ereignisse. Die gemeinsamen Ereignisse erläutert 
 | | |
 |:---|:---|
 | Tag | `<sf-progress-ring>`, Vertrag `smart.progress-ring` in Version `1.8.1` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: eigenes Szenario dokumentiert und geprüft, Produkterprobung steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Wird als Indikator vorgelesen. Eine Beschriftung oder ein `aria-label` ist erforderlich. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-ring` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-ring` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-ring` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-ring` |
 
 ## Siehe auch
 

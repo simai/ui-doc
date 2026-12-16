@@ -5,7 +5,7 @@ description: "Crie uma lista interativa com dados agrupados por dia ou chave, se
 
 # Lista
 
-:badge[sf-list]{variant=outline scheme=on-surface size=1/2} :badge[1.26.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list]{value=1.27.0 variant=outline scheme=on-surface size=1/2}
 
 Use a lista para trabalhar com conversas, mensagens, modelos, arquivos, membros ou versões. Cada linha recebe um título e uma linha de apoio em tom discreto. O componente indica a linha aberta, fornece um menu de ações, permite renomear na própria linha e solicita a próxima página. O aplicativo carrega e ordena as linhas na sequência de exibição e recebe as solicitações por eventos.
 
@@ -102,7 +102,38 @@ Sem linhas, a lista exibe o [estado vazio](/pt-br/smart/feedback/empty-state/). 
 :::example {id="smart-components/list/state-empty" label="Nenhuma mensagem"}
 :::
 
+### Erro de carregamento
+
+`loadFailed()` • `sf-list-retry` • [referência](#métodos)
+
+Se a primeira página não chegou, a lista mostra um erro em vez do estado vazio: "Não foi possível carregar a lista" com o botão "Tentar novamente" (`kind: 'error'`), "Sem acesso" sem nova tentativa (`no-access`) ou a mensagem do host (`refused`). "Tentar novamente" mostra o carregamento outra vez e envia `sf-list-retry`; o próximo `setItems` remove o erro.
+
+:::example {id="smart-components/list/state-failed" label="Erro com nova tentativa e sem acesso"}
+:::
+
 ## Comportamento
+
+### Dados de uma fonte
+
+`data-sf-source` • `data-sf-fields`
+
+Com o atributo `data-sf-source`, a lista lê sozinha a fonte no servidor: mostra o carregamento, as linhas, o estado vazio ou um erro com "Tentar novamente" e repete a leitura sozinha. Os papéis da fonte decidem qual campo do registro vira título, endereço e imagem, e `data-sf-fields` os substitui. Um `sf-pagination` com `data-sf-for` ao lado pagina a mesma fonte. Mais detalhes em [Dados da página](/pt-br/guide/smart-components/data/#dados-da-página-data-sf-source).
+
+O servidor pode imprimir a primeira resposta diretamente na lista, com uma ilha `data-sf-data`: a lista mostra as linhas imediatamente e não envia a primeira solicitação.
+
+```html
+<sf-list label="Mensagens" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "Fatura de dezembro", "from": "Contabilidade"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
 
 ### Linha aberta
 
@@ -216,6 +247,7 @@ Cada atributo tem uma propriedade correspondente no elemento em camelCase. Por e
 | `detach(args: object\|string)` | objeto | Tire um item; o foco nele vai para o seu vizinho. |
 | `rename(args: object\|string)` | objeto | Comece a renomear uma linha no lugar, como F2. |
 | `openMenu(args: object\|string)` | objeto | Abra as ações de uma linha, como o “⋯” e Shift+F10 fazem. |
+| `loadFailed(args: object)` | objeto | A primeira leitura falhou e não há nada para mostrar: no lugar do estado vazio, um erro como no sf-search (sf-empty-state). `error`: fonte indisponível, "Tentar novamente" envia `retry`; `no-access`: sem acesso; `refused`: mensagem do host (`text`), sem nada para clicar. O próximo `set-items` o remove. A fonte sf.data (`data-sf-source`) o chama sozinha. |
 | `clearSelection()` | objeto | Deixa ir cada linha escolhida (selecione muitos) e envia selecione. Recusado (vazio) quando nada é escolhido. |
 | `toggleChosen(args: object)` | objeto | Escolhe uma linha ou deixa-a ir, como faz uma pressão uma vez que uma linha é escolhida; o intervalo escolhe cada linha da última pressionada (Matriz). Rejeitada quando a seleção não é muitas ou a linha está desconhecida ou desativada. |
 
@@ -228,6 +260,7 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 | `sf-list-open` | `{ id: any, trigger: "pointer" \| "keyboard" }` | Uma linha é solicitada (vocabulário aberto): uma imprensa ou Enter; o hospedeiro abre e escreve de volta selecionado. |
 | `sf-list-apply` | `{ action: string, scope: "entry" \| "selection", ids: array }` | Uma das ações da linha foi escolhida: {ação, escopo: entrada, ids}; ou uma ação da barra da escolha (selecção de muitos): {ação, escopo: seleção, ids} com as linhas escolhidas (aplice o vocabulário). |
 | `sf-list-rename` | `{ id: any, text: string }` | Uma linha foi renomeada no lugar; o novo texto é mostrado imediatamente. Cancelá-lo para manter o texto antigo. |
+| `sf-list-retry` | objeto vazio | "Tentar novamente" no erro (`load-failed error`; dicionário §5, `retry`): o componente mostra o indicador de carregamento e o host repete a mesma solicitação (a fonte sf.data faz isso sozinha). Cancelar o evento mantém o erro. |
 | `sf-list-attach` | `{ files: array, skipped: array }` | Os arquivos foram retirados na lista (dos arquivos de aceitação, decisão do proprietário C308 FO-1): o pedido para anexar lá (vocabulário §5 anexa); pulou nomes das pastas deixadas para fora. A lista não carrega nada por si mesma. |
 | `sf-list-select` | `{ chosen: array, count: number, total: number }` | A escolha mudou (selecione muitos): os ids das linhas escolhidas, a sua contagem e o número de linhas. Seu nome DOM é sf-list- selecionado. |
 
@@ -235,13 +268,13 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 
 | | |
 |:---|:---|
-| Marca | `<sf-list>`, contrato `smart.list`, versão `1.26.0` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Marca | `<sf-list>`, contrato `smart.list`, versão `1.27.0` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Requer um aplicativo host conectado através de uma porta e pode mudar em futuras versões. |
 | Antes de carregar o código | Enquanto o código carrega, um esqueleto de blocos ocupa o espaço do componente. O servidor define o `data-sf-skeleton="block"`. Veja o [Disposição antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciado como uma lista. O componente define seu próprio nome. Teclado: `Tab`, `↑`, `↓`, `Home`, `End`, `Enter`, `F2`, `Shift+F10` e a tecla do menu de contexto. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list` |
 
 ## Veja também
 

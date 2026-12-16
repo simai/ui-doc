@@ -6,7 +6,7 @@ profile: reference
 
 # Interrupteur
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 Un commutateur applique son réglage dès que l'utilisateur l'active. Si la valeur est envoyée avec un formulaire après confirmation, utilisez un [case à cocher](/fr/components/forms/checkbox/).
 

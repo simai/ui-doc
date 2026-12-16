@@ -5,7 +5,7 @@ description: "紧凑的设置面板，通过开关、选项和滑块就地更改
 
 # 设置
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{value=1.13.4 variant=outline scheme=on-surface size=1/2}
 
 设置面板将多个可就地更改的选项集中展示，例如阅读器的主题和字号、表格密度或聊天提示音。通过数据定义设置项。组件保存这些值，由页面负责应用其含义（例如启用深色主题或紧凑表格）。需要独立设置区域时使用面板；如果只有一两项并位于通用操作菜单中，可将其放进[上下文菜单](/zh-hans/smart/navigation/context-menu/)。
 
@@ -95,9 +95,18 @@ description: "紧凑的设置面板，通过开关、选项和滑块就地更改
 
 `size` · 默认值 `1` · [参考](#属性)
 
-菜单的尺寸档位。`1`（默认）的行高为 40 px，`1/2`为32 px，适用于紧凑界面。面板宽度与尺寸档位无关。
+菜单的尺寸档位：`1`（默认）的行高为 40 px，`1/2` 为 32 px。紧凑界面由区域设置（见下文“密度”），而不是由 `size` 设置。面板宽度与尺寸无关。
 
 :::example {id="smart-components/settings/sizes" label="尺寸 1/2 和 1" preview=sandbox}
+:::
+
+### 密度
+
+`data-sf-density` · [密度](/zh-hans/guide/size-and-type/density/)
+
+在紧凑密度下（在屏幕或面板的根元素上设置 `data-sf-density="compact"`），面板行与按钮和字段一起降低一级。没有单独的密度属性；显式的 `size` 优先于密度。在手机上两个示例相同：那里密度不生效。
+
+:::example {id="smart-components/settings/density" label="常规与紧凑" preview=inline}
 :::
 
 ## 状态
@@ -291,12 +300,12 @@ applyTheme(settings.values.theme);
 | | |
 | :--- | :--- |
 | 标签 | `<sf-settings>`，契约 `smart.settings`，版本 `1.13.4` |
-| 发行版本 | Framework 发行版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：未来版本可能调整。已提供文档并通过专用场景测试，尚未在实际产品中验证。 |
 | 脚本加载前 | 在加载代码时，智能组件位置显示为“块”模板（服务器输出 `data-sf-skeleton="block"`）。详情请参见 [代码加载前的盒装结构](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作菜单，组件自动命名。`Tab` 将焦点移到面板（一个停靠点），方向键浏览各行，`Home` 和 `End` 跳至首行和末行。`Enter` 或 `空格` 切换开关、选择项目或展开子列表。`→` 进入下一级，`←` 和 `Esc` 返回。`←` 和 `→` 调整滑块，顶层按 `Esc` 关闭面板并将焦点还给按钮。 |
-| 源码 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
-| CSS 类规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
+| 源码 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/settings` |
+| CSS 类规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-settings` |
 
 ## 另请参阅
 

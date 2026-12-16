@@ -6,7 +6,7 @@ profile: reference
 
 # 스위치
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 스위치는 누르는 즉시 설정을 켜거나 끕니다. 확인 후 폼을 제출할 때 값을 전송해야 한다면 [체크박스](/ko/components/forms/checkbox/)를 사용하세요.
 

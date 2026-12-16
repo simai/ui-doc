@@ -6,7 +6,7 @@ profile: reference
 
 # Modaler Dialog
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 Ein modaler Dialog legt eine wichtige Aufgabe über die Seite, etwa eine Aktion bestätigen oder ein kurzes Formular ausfüllen. Solange er geöffnet ist, lässt sich die Seite im Hintergrund nicht bedienen. Verwenden Sie für längere eigenständige Abläufe eine eigene Seite und für Meldungen ohne erforderliche Auswahl eine [Toast-Meldung](/de/components/feedback/toast/).
 

@@ -6,7 +6,7 @@ profile: reference
 
 # カルーセル
 
-:badge[sf-carousel]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-carousel]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-carousel` は[コンテンツスライダー](/ja/components/overlays-media/slider/)の旧名称です。現在の Framework では `sf-slider` に統一されています。カルーセルは 2027-01-01 まで動作し、初回の読み込み時に 1 度だけ `SF.deprecations` に記録されます。新規のマークアップにはスライダーを使用してください。
 

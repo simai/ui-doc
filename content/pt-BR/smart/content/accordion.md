@@ -5,7 +5,7 @@ description: "Crie seções expansíveis a partir de dados ou marcação para ag
 
 # Acordeão
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.6 variant=outline scheme=on-surface size=1/2}
 
 O acordeão organiza o conteúdo em seções que se expandem ou se recolhem ao ativar o título. Use-o para campos de um registro, configurações ou perguntas frequentes. Defina as seções com dados ou elementos `<details>`. Tamanhos, aparência, marcadores e o modo de seção única seguem o acordeão baseado em classes. Para alternar entre visualizações do mesmo objeto, use [abas](/pt-br/smart/navigation/tabs/).
 
@@ -177,12 +177,12 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 | | |
 |:---|:---|
 | Marca | `<sf-accordion>`, contrato `smart.accordion`, versão `1.2.6` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Funciona no Estúdio e pode mudar nas futuras versões. A verificação em produtos está pendente. |
 | Antes de carregar o código | Enquanto o código carrega, um esqueleto de blocos ocupa o espaço do componente. O servidor define o `data-sf-skeleton="block"`. Veja o [Disposição antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | O componente define o próprio nome acessível. Controles com teclado: `Tab`, `Enter`, `Space`, `↓`, `↑`, `Home`, `End`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/accordion` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-accordion` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/accordion` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-accordion` |
 
 ## Veja também
 

@@ -6,7 +6,7 @@ profile: reference
 
 # 図版
 
-:badge[sf-figure]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-figure]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 図は、指定された比率で画像、動画、またはイラストを表示し、その下にラベルを付与します。記事やギャラリーで画像にラベルを付けたり、一定の比率の縦横比を持つ均一な枠を必要とする場合に使用します。このコンポーネントは、本家 `figure` および `figcaption` をベースに構築されており、JavaScriptは内蔵していません。
 

@@ -5,7 +5,7 @@ description: "مثّل شخصًا أو مؤسسة بصورة أو أحرف أو�
 
 # الصورة الرمزية
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.8.8 variant=outline scheme=on-surface size=1/2}
 
 تحدد الصورة الرمزية شخصًا واحدًا أو منظمة واحدة من خلال صورة أو الأحرف الأولى أو رمز عنصر نائب. يمكن أن تظهر أيضًا وجود أو علامة ملف تعريف تم التحقق منها. راجع [الصور الرمزية](/ar/smart/content/avatars/) للحصول على مجموعات محددة مسبقًا مع رابط أو مجموعة.
 
@@ -100,9 +100,14 @@ description: "مثّل شخصًا أو مؤسسة بصورة أو أحرف أو�
 
 `heading`, `meta`, `description` • [المرجع](#السمات)
 
-يعرض `template="card"` صورة، `heading` و`meta` (أو `description`) مع `meta-icon`. يحدد `card-variant` نسب الصورة إلى `square` أو `portrait`. اضبط `image-alt` للنص البديل.
+`template="card"` بطاقة: صورة و`heading` وسطر `meta` (أو
+`description`) مع الأيقونة `meta-icon`. يحدّد `card-variant` نسب الصورة:
+`square` أو `portrait`، ويحدّد `image-alt` نصها البديل. من دون صورة تحتفظ
+البطاقة بمكان الصورة بالنسبة نفسها: مع اسم في `heading` تظهر الأحرف الأولى على
+درجة لونية (`hue="auto"` إذا كان `hue` فارغًا)، ومن دون اسم أيقونة شخص على
+تعبئة محايدة.
 
-:::example {id="smart-components/avatar/card" label="بطاقات مربّعة وأخرى عمودية"}
+:::example {id="smart-components/avatar/card" label="بطاقات بصورة ومن دون صورة" preview=sandbox}
 :::
 
 ### لون الأحرف الأولى
@@ -220,13 +225,13 @@ avatar.addEventListener('click', () => openProfile('anna'));
 
 | | |
 |:---|:---|
-| الوسم | `<sf-avatar>`، عقد `smart.avatar`، الإصدار `1.8.7` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-avatar>`، عقد `smart.avatar`، الإصدار `1.8.8` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كصورة. تقديم تسمية أو `aria-label`. لوحة المفاتيح: `Tab`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar` |
 
 ## انظر أيضًا
 

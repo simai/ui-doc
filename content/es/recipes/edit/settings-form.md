@@ -46,7 +46,7 @@ En el panel de administración, `data-sf-density="compact"` en la raíz reduce u
 
 | Elemento | Componente | Configuración |
 | :--- | :--- | :--- |
-| Título y ruta | [Cabecera de página](/es/smart/composite/page-header/) | `heading` con una ruta que pasa por el registro correspondiente |
+| Título y ruta | [Encabezado de página](/es/smart/composite/page-header/) | `heading` con una ruta que pasa por el registro correspondiente |
 | Sección | [Tarjeta](/es/components/content/card/) | `section.sf-card` con el título `h2`. Usa `gap-3` entre tarjetas y el espaciado propio dentro de cada una. Limita la columna del formulario a `max-w-h0`. |
 | Campos de texto | [Campo de texto](/es/smart/forms/inputs/) y [campo multilínea](/es/smart/forms/textarea/) | `label` sobre el campo. `hint` añade ayuda. Usa `required` y `error-message` para los campos obligatorios. |
 | Selección única | [Botones de opción](/es/smart/forms/radio/) | Dentro de `fieldset` con `legend`. Aplica `description` a cada opción. |

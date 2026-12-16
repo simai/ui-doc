@@ -6,7 +6,7 @@ profile: reference
 
 # 面包屑导航
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.3.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.3.7 variant=outline scheme=on-surface size=1/2}
 
 面包屑显示从首页到当前页面的路径，用户可以跳转至任意上级分区。它是对[菜单](/zh-hans/components/navigation/menu/)的补充，反映站点结构，而非用户的浏览历史。
 

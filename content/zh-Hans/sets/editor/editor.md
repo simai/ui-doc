@@ -5,7 +5,7 @@ description: "在同一份文档中编辑页面布局与文字，通过进入或
 
 # 页面编辑器
 
-:badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 SIMAI 页面编辑器可在同一份文档中编辑区块布局和文字。点击文字可输入，点击文字旁边可选中区块。按 `Esc` 返回上一层，按 `Enter` 进入下一层。
 
@@ -130,7 +130,7 @@ editor.addEventListener('sf-editor-page-action', (event) => event.detail.action 
 
 ## API 参考
 
-本节来自 `editor` 组件包发布版本 `editor-bf638d73f3ea` 的组件清单，对应框架版本 `ui-22467e65a6a9`，并随发布版本更新。要修正说明，请修改清单。
+本节来自 `editor` 组件包发布版本 `editor-bf638d73f3ea` 的组件清单，对应框架版本 `ui-87018fb0417e`，并随发布版本更新。要修正说明，请修改清单。
 
 HTML 属性对应同名的驼峰式元素属性，例如 `search-placeholder` 对应 `searchPlaceholder`。例外是 `template`，其元素属性名为 `templateName`。
 

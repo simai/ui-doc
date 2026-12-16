@@ -6,7 +6,7 @@ profile: reference
 
 # 骨架屏
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 骨架预先占据可加载内容的位置，并重复其形态：文本行、头像、图片。在内容替换时界面不会发生偏移。对于没有已知几何结构的短时操作，请使用 [spinner](/zh-hans/components/feedback/spinner/)，对于无数据情况，请使用 [placeholder](/zh-hans/components/feedback/placeholder/)。
 

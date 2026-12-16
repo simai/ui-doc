@@ -5,7 +5,7 @@ description: "Link to neighboring pages or steps using documentation cards, arti
 
 # Pager
 
-:badge[sf-pager]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pager]{value=1.4.7 variant=outline scheme=on-surface size=1/2}
 
 A pager takes users to a neighboring item in a sequence, such as a documentation page, blog post, product, or administrative record. For a numbered list (1, 2, 3…), use [Pagination](/en/smart/navigation/pagination/). For stages in a process, use [Steps](/en/smart/navigation/steps/). For sections of one page, use [Table of contents](/en/smart/navigation/contents/).
 
@@ -202,12 +202,12 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 | | |
 |:---|:---|
 | Tag | `<sf-pager>`, contract `smart.pager` version `1.4.7` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a block skeleton (`data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Named navigation landmark. `Tab` moves through links and buttons. `Enter` or `Space` activates a button. `Enter` follows a link. With `keys`, `←` and `→` navigate to adjacent records. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/pager` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-pager` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/pager` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-pager` |
 
 ## See also
 

@@ -5,7 +5,7 @@ description: "Selecione um período, uma visualização, um filtro ou um tema us
 
 # Controle segmentado
 
-:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{value=1.8.7 variant=outline scheme=on-surface size=1/2}
 
 O controle segmentado permite selecionar exatamente um valor e aplica a escolha imediatamente. Use-o para períodos de relatório, visualizações de lista, filtros ou temas. O estilo padrão tem uma faixa com um indicador atrás do segmento selecionado. A alternativa usa botões unidos e preenche o botão selecionado. Os dois estilos têm o mesmo comportamento de seleção, comandos de teclado, eventos e suporte a formulários.
 
@@ -389,13 +389,13 @@ Os eventos são disparados no elemento e se propagam pela árvore do DOM. Seus n
 
 | | |
 |:---|:---|
-| Tag | `<sf-segmented>`, contrato `smart.segmented` versão `1.8.6` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-segmented>`, contrato `smart.segmented` versão `1.8.7` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, sujeito a mudanças nas próximas versões. Funciona no Studio e ainda não foi verificado em produtos. |
 | Antes do código carregar | No placeholder. Veja [Layout antes do carregamento do código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Os leitores de tela anunciam o componente como um grupo de opções. Forneça um rótulo ou `aria-label`. Teclas de navegação: `Tab`, `←`, `→`, `↑`, `↓`, `Home` e `End`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/segmented` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-segmented` |
 
 ### Notas do desenvolvedor
 

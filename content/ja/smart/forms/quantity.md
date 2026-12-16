@@ -5,7 +5,7 @@ description: "範囲と刻み幅を指定し、数値を直接入力するか、
 
 # 数量入力
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{value=1.13.2 variant=outline scheme=on-surface size=1/2}
 
 カートの商品数、利用人数、1 ページの表示件数など、少しずつ増減する数値に使います。数値を直接入力したり、「−」「＋」で指定の範囲内を移動したりできます。
 
@@ -13,7 +13,7 @@ description: "範囲と刻み幅を指定し、数値を直接入力するか、
 
 ## 使用例
 
-カート内の数量を変えると、各商品の小計と合計が更新されます。ペンの上限は在庫数で、達すると「＋」が無効になります。例の下にイベントを表示します。
+カート内の数量を変えると、各商品の小計と合計が更新されます。ペンの上限は在庫数で、達すると「＋」が無効になります。下限では「−」がごみ箱（`removable`）に変わります。押すと行がカートから削除され、メッセージで「元に戻す」が提示されます。例の下にイベントを表示します。
 
 :::example {id="smart-components/quantity/overview" label="カートの数量" preview=sandbox log_console=true log_open=false}
 :::
@@ -235,13 +235,13 @@ setValue()、clear()、stepUp()、stepDown() はイベントを送らず値を�
 
 | | |
 |:---|:---|
-| タグ | `<sf-input-quantity>`、契約 `smart.input-quantity`、バージョン `1.13.1` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-input-quantity>`、契約 `smart.input-quantity`、バージョン `1.13.2` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。Studio で使用しています。他の製品での検証はこれからで、今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると、読み込み中にブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ラベルまたは aria-label を持つ数値入力です。Tab、上下矢印、PageUp、PageDown、Home、End、Enter、Escape で操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-quantity` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## 関連項目
 

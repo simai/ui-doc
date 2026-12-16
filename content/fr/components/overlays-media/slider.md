@@ -6,7 +6,7 @@ profile: reference
 
 # Diaporama
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[2.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=2.2.0 variant=outline scheme=on-surface size=1/2}
 
 Un curseur de contenu affiche des images, des cartes ou d'autres éléments d'égale importance un à la fois. Les utilisateurs naviguent avec des flèches et des points. Utilisez-les lorsque les utilisateurs peuvent parcourir les éléments individuellement. Gardez une liste ou une grille lorsque les utilisateurs ont besoin de voir les éléments ensemble.
 

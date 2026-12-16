@@ -5,7 +5,7 @@ description: "ボタンの隣に小さなパネルを表示：フィルター、
 
 # ポップオーバー
 
-:badge[sf-popover]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-popover]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 ポップオーバーはボタンのそばに開く小さなパネルです。フィルター、フィールド設定、追加できる項目の一覧などに使います。`Escape` キーまたはパネルの外のクリックで閉じ、ボタンにフォーカスを戻します。対象に対する操作を並べるなら[コンテキストメニュー](/ja/smart/navigation/context-menu/)、フォームの値を選ぶなら[ドロップダウン](/ja/smart/navigation/dropdown/)、一つのタスクに集中してもらうなら[モーダルダイアログ](/ja/smart/overlays/modal/)を使います。
 
@@ -145,11 +145,11 @@ popover.addEventListener('sf-popover-closed', () => {
 | | |
 |:---|:---|
 | タグ | `<sf-popover>`、契約 `smart.popover`、バージョン `1.12.0` |
-| 提供バージョン | Framework リリース `ui-22467e65a6a9` |
+| 提供バージョン | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。今後のリリースで仕様が変わる場合があります。専用のシナリオによる文書化と動作確認が済んでいます。製品への組み込みは未検証です。 |
 | コードの読み込み前 | 読み込み前のプレースホルダーはありません。詳しくは[読み込み前の領域の確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/popover` |
-| クラスの定義 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-popover` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/popover` |
+| クラスの定義 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-popover` |
 
 ## 関連項目
 

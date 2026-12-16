@@ -5,7 +5,7 @@ description: "대시보드의 주요 수치 하나를 표시합니다. 레이블
 
 # 지표 타일
 
-:badge[sf-tile-metric]{variant=outline scheme=on-surface size=1/2} :badge[1.6.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tile-metric]{value=1.6.4 variant=outline scheme=on-surface size=1/2}
 
 지표 타일은 관리자 대시보드나 요약 페이지에서 중요한 수치 하나를 보여 줍니다. 서버 부하, 디스크 할당량 사용량, 지난주 대비 방문자 수, 대기열 길이, 라이선스 좌석 수 등이 그 예입니다. 타일에는 레이블과 단위가 있는 값, 기간별 변화, 한도 게이지, 상태 및 짧은 설명을 표시할 수 있습니다.
 
@@ -172,12 +172,12 @@ description: "대시보드의 주요 수치 하나를 표시합니다. 레이블
 | | |
 |:---|:---|
 | 태그 | `<sf-tile-metric>`, 계약 `smart.tile-metric` 버전 `1.6.4` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 그룹으로 읽히며 레이블이나 `aria-label`이 필요합니다. 링크 타일과 버튼 타일은 `Tab`으로 한 번에 포커스를 받습니다. `Enter`은 링크를 열고 `Enter` 또는 `스페이스`는 버튼을 누릅니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tile-metric` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tile-metric` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tile-metric` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tile-metric` |
 
 ## 함께 보기
 

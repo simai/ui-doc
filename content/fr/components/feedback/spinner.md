@@ -6,7 +6,7 @@ profile: reference
 
 # Indicateur de chargement
 
-:badge[sf-loader]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-loader]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Un spinner indique qu'une opération est en cours lorsque le pourcentage complet est inconnu. Si le pourcentage est connu, utilisez un [barre de progression](/fr/components/feedback/progress-bar/). Pour un formulaire ou une carte avec une mise en page prévisible, utilisez un [squelette](/fr/components/feedback/skeleton/).
 

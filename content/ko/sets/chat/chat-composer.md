@@ -5,7 +5,7 @@ description: "질문을 입력하고 파일을 첨부합니다. Enter로 전송�
 
 # 채팅 입력 필드
 
-:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-composer]{value=1.3.1 variant=outline scheme=on-surface size=1/2}
 
 채팅 입력란에서 질문을 작성하고 파일을 첨부할 수 있습니다. 입력란은 최대 8줄까지 늘어납니다. Enter 키로 전송하고 Shift+Enter 키로 줄을 바꿉니다. 컴포넌트는 파일을 검사하고 선택 내용을 알립니다. 파일을 업로드하고 수락 여부를 결정하는 것은 애플리케이션입니다. 채팅을 개별 컴포넌트로 구성할 때 사용하세요. 채팅 창에는 입력란이 이미 포함되어 있습니다.
 
@@ -95,7 +95,7 @@ composer.files = [{id: 'att_1', name: '계약서.pdf', bytes: 48213}];
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-87018fb0417e`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

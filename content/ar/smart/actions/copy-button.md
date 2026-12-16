@@ -5,7 +5,7 @@ description: "انسخ قيمة أو نصّ عنصر، وأظهر علامة ن�
 
 # زرّ النسخ
 
-:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-copy]{value=1.7.9 variant=outline scheme=on-surface size=1/2}
 
 ينسخ زر النسخ قيمة، مثل مفتاح أو أمر أو رابط، إلى الحافظة. يصبح رمزها لفترة وجيزة علامة اختيار، وتعلن قارئات الشاشة "محمية". إذا كانت الحافظة غير متوفرة، فإن الزر يحدد النص حتى يتمكن المستخدم من نسخه يدويًا.
 
@@ -246,12 +246,12 @@ document.addEventListener('sf-button-copy-copied', (event) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-button-copy>`، عقد `smart.button-copy` الإصدار `1.7.9` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كزر. توفير تسمية أو `aria-label` حيثما أمكن. عناصر التحكم في لوحة المفاتيح: `Tab` و `Enter` و `Space`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-copy` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-copy` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-copy` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-copy` |
 
 ## انظر أيضًا
 

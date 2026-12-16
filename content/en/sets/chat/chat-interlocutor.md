@@ -5,7 +5,7 @@ description: "Show the current chat partner on a button and select another from 
 
 # Chat partner selector
 
-:badge[sf-chat-interlocutor]{variant=outline scheme=on-surface size=1/2} :badge[1.0.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-interlocutor]{value=1.0.9 variant=outline scheme=on-surface size=1/2}
 
 The chat partner selector shows the current chat partner and lets the user choose another. The application supplies the list, and the selector reports the choice. Each conversation belongs to one partner, so choosing another asks the application to start a new conversation. Place the selector above the chat feed when users can talk to multiple partners.
 
@@ -78,7 +78,7 @@ Public variables: `--sf-chat-interlocutor-color`, `--sf-chat-interlocutor-icon-c
 
 ## API reference
 
-This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-22467e65a6a9`. It updates with each release. To correct a description, edit the manifest.
+This reference comes from the `chat` package’s component manifest in release `chat-1b76c55e12c8`, built against Framework release `ui-87018fb0417e`. It updates with each release. To correct a description, edit the manifest.
 
 Each attribute has a corresponding camelCase property on the element, for example `search-placeholder` becomes `searchPlaceholder`. The property for `template` is `templateName`.
 

@@ -5,7 +5,7 @@ description: "أدخل العدد أو عدّله بزرّي الطرح والج
 
 # حقل الكمّية
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{value=1.13.2 variant=outline scheme=on-surface size=1/2}
 
 استخدم حقل كمية لعدد صغير يقوم المستخدمون بتعديله بخطوات، مثل العناصر الموجودة في عربة أو ضيوف أو سجلات لكل صفحة. يمكن للمستخدمين كتابة الرقم أو ضبطه باستخدام أزرار ناقص و زائد. يبقى ضمن الحدود.
 
@@ -13,7 +13,10 @@ description: "أدخل العدد أو عدّله بزرّي الطرح والج
 
 ## مثال
 
-تغيير الكمية في سلة التسوق لإعادة حساب إجمالي الخط ومجموع الطلب. بالنسبة للقلم، الحد الأعلى هو المخزون المتبقي. يتم تعطيل زر الجمع عند هذا الحد. يظهر السجل أدناه الأحداث.
+غيّر الكمية في السلة: يُعاد حساب مجموع السطر والإجمالي. للقلم حدّ أعلى هو
+المتبقي في المستودع، و«+» عنده غير متاح. عند الحد الأدنى يصبح «−» سلة مهملات
+(`removable`): انقره فيخرج السطر من السلة، وتعرض رسالة «استعادة». يعرض السجل
+أسفل المثال الأحداث.
 
 :::example {id="smart-components/quantity/overview" label="سلّة التسوّق" preview=sandbox log_console=true log_open=false}
 :::
@@ -235,13 +238,13 @@ guests.addEventListener('change', (event) => {
 
 |  |  |
 |:--- |:--- |
-| الوسم | `<sf-input-quantity>`، عقد `smart.input-quantity` الإصدار `1.13.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-input-quantity>`، عقد `smart.input-quantity` الإصدار `1.13.2` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الهيكل العظمي للكتلة بمساحة المكون أثناء تحميل الكود. يكتب الخادم `data-sf-skeleton="block"`. انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كزر الدوران. توريد تسمية أو `aria-label`. دعم لوحة المفاتيح: `Tab`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, `End`, `Enter`—  و `Esc`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-quantity` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## انظر أيضًا
 

@@ -124,7 +124,7 @@ Die Placeholder ist sichtbar, solange der Element nicht definiert ist (`:not(:de
 
 ### Grundformen der Komponenten
 
-Der Abschnitt wird aus den Manifest-Dateien der Version `ui-22467e65a6a9` und Paketen zusammengesetzt und wird gemeinsam mit ihnen aktualisiert. Die Form deklariert `presentation.skeleton.shape` und das Skelett beim Laden der Daten – `while_loading: template`.
+Der Abschnitt wird aus den Manifest-Dateien der Version `ui-87018fb0417e` und Paketen zusammengesetzt und wird gemeinsam mit ihnen aktualisiert. Die Form deklariert `presentation.skeleton.shape` und das Skelett beim Laden der Daten – `while_loading: template`.
 
 | Formular | Komponenten |
 | :--- | :--- |

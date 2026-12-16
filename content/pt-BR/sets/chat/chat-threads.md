@@ -5,7 +5,7 @@ description: "Agrupe conversas por dia da última alteração, destaque a conver
 
 # Lista de conversas
 
-:badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-threads]{value=2.0.5 variant=outline scheme=on-surface size=1/2}
 
 A lista mostra as conversas da pessoa com assistentes ou com outras pessoas, da mais recente para a mais antiga. Ela agrupa as conversas pela data da última alteração, destaca a conversa aberta e permite renomear ou arquivar conversas na própria lista. Quando o usuário chega ao fim da lista, ela solicita a próxima página. O aplicativo fornece as conversas. Coloque a lista na coluna lateral do chat.
 
@@ -92,7 +92,7 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-87018fb0417e`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

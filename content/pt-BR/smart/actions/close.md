@@ -5,7 +5,7 @@ description: "Feche uma janela, um painel ou uma mensagem com o botão de ícone
 
 # Botão de fechar
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.8 variant=outline scheme=on-surface size=1/2}
 
 Use o mesmo botão de fechar em janelas, painéis laterais, avisos, banners, rótulos, campos de busca e visualizadores de fotos. `<sf-button-close>` recebe foco pelo teclado e responde a Enter e Espaço. Seu nome acessível padrão é “Fechar”, no idioma da página. Para tratar o acionamento, escute `click`. O traço da cruz mede 2 px em todos os tamanhos para continuar legível mesmo em botões pequenos.
 
@@ -102,13 +102,13 @@ Nenhum evento específico do componente. Veja o [base interface](/pt-br/guide/sm
 
 | | |
 |:---|:---|
-| Tag | `<sf-button-close>`, contrato `smart.button-close` versão `1.4.7` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-button-close>`, contrato `smart.button-close` versão `1.4.8` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, sujeito a mudanças nas próximas versões. Seu comportamento foi documentado e testado no cenário próprio do componente. A integração em produtos ainda precisa ser verificada. |
 | Antes do código carregar | No placeholder. Veja [Layout antes do carregamento do código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Os leitores de tela anunciam o componente como um botão. Forneça um rótulo ou `aria-label` sempre que possível. Teclas de navegação: `Tab`, `Enter` e `Space`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-close` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-close` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-close` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-close` |
 
 ## Veja também
 

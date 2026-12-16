@@ -6,7 +6,7 @@ profile: reference
 
 # 툴팁
 
-:badge[sf-tooltip]{variant=outline scheme=on-surface size=1/2} :badge[1.8.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tooltip]{value=1.8.3 variant=outline scheme=on-surface size=1/2}
 
 툴팁은 호버 또는 키보드 포커스 시 짧은 설명을 표시합니다. 터치스크린에서는 길게 눌러야 볼 수 있으므로 동작을 수행하는 데 꼭 필요한 정보를 툴팁에만 넣지 마세요.
 

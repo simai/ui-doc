@@ -20,13 +20,17 @@ description: "العثور على مصادر الإطار القابلة للق�
 | إصدار الوثائق | `/ai/framework-lock.json` | الإصدار الموثق من قبل الموقع: معرف الإصدار في `runtime.pair_id`، مراجعات التوزيع، والتجزئة. ينتمي ملف القفل هذا إلى موقع التوثيق. المسارات في `runtime.boot` (`core.css`، `core.js`، `smart-base.js`) تحدد الملفات القابلة للقراءة. صفحات الإنتاج تحميل الملفات المصغر المجاورة. انظر [ملفات مصغرة](/ar/guide/connection/loader/#الملفات-المصغّرة). كل `package_projections.<name>.receipt` هو تمثيل مختصر مع حقول `schema` و `framework_source`. للحصول على تنسيق `package-receipt.json` الكامل، راجع [حزم مكوّنات المنتج](/ar/guide/introduction/structure/#حزم-مكوّنات-المنتجات). |
 | المعايير | `/ai/standards/<id>/<version>/` | المظاريف، مخطط العقد القياسي، مخططات البيانات، المنافذ، وصف الشظايا، وقوائم التأثير، ومجموعة الوصفات التركيبية. يتم نشر الملفات تحت نسختها، على سبيل المثال `/ai/standards/simai.interface-fragment/1.1.1/standard.json`، `/ai/standards/simai.effect/1.5.0/standard.json`، `/ai/standards/interface-fragment-schema/1.2.0/descriptor.schema.json`، و `/ai/standards/effect-schema/1.3.0/effect.schema.json`. |
 | المنافذ والمنافذ | `distr/core/contracts/ports/<port>/<version>/` في `ui`، أو `/ai/ports/<port>/<version>/` على موقع التوثيق | كل إعلان المنفذ ومجموعة المطابقة. يحتوي التوزيع على جميع الإصدارات المنشورة. |
-| بيانات المكوّن | `smart.manifest.json` في دليل المكوّنات: `distr/smart/<folder>/` في `ui` أو `src/smart/<folder>/` في مصادر حزمة المنتج. لا ينشر موقع التوثيق بيانات المكوّن. الإصدار URL هو `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/smart/<folder>/smart.manifest.json`. بالنسبة إلى `pro`، استخدم `components/src/smart/<folder>/smart.manifest.json` في `simai/ui-pro` عند الالتزام بالحزمة المذكورة في الإيصال. | عقد مكوّن وقسم `ai_guidance`. |
+| بيانات المكوّنات | `smart.manifest.json` في مجلد المكوّن: `distr/smart/<folder>/` في `ui`، و`src/smart/<folder>/` في مصدر حزمة المنتج. لا ينشر موقع التوثيق بيانات المكوّنات؛ العنوان للإصدار هو `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/smart/<folder>/smart.manifest.json`، وللحزمة `pro` هو `components/src/smart/<folder>/smart.manifest.json` في `simai/ui-pro` عند إيداع الحزمة المذكور في الإيصال | عقد المكوّن والقسم `ai_guidance` |
 | مرجع الحزمة | `distr/core/contracts/packages/<name>.package.json` في `ui` | العناصر التي توفرها الحزمة وما يتطلبه كل منها من الإطار. |
 | سجل التغيير | `contracts/changes/journal.json` في مستودع `simai/ui-source` العام. انظر [سجل التغيير](/ar/guide/connection/change-lifecycle/#سجل-التغييرات). | الأسماء السابقة والحالية وتواريخ الإزالة وتعليمات الهجرة. |
 | قواعد التحميل | `distr/core/js/core-rules.js` و `distr/rule/` في `ui` | علامات الخرائط إلى المجلدات. تسرد قاعدة `cl-<folder>` علاماتها في `tags`. على سبيل المثال، يسرد `cl-buttons` `sf-button`، الذي يعيش في `distr/smart/buttons/`. |
 | تقرير الترقية | تشغيل `node scripts/sf-upgrade.mjs <project> --json` من الخروج `simai/ui-source` في مصدر الإصدار ارتكاب. انظر [أداة ترقية sf](/ar/guide/connection/updating/#أداة-sf-upgrade). | مواقع الأسماء السابقة في المشروع وكيفية ترحيلها. |
 
-اقرأ إصدار المشروع من [لوكفيل](/ar/guide/connection/versions/) الخاص به. قارن هذا الإصدار مع `runtime.pair_id` في `/ai/framework-lock.json` في موقع التوثيق (على سبيل المثال، `ui-22467e65a6a9`). إذا كانت المعرّفات مختلفة، فأخبر أن الموقع يصف إصدارًا آخر قبل استخدام وثائقه.
+`/ai/framework-lock.json` وملف قفل المشروع (انظر [الإصدارات: كيف تثبّت إصدارًا](/ar/guide/connection/versions/)) ملفان
+مختلفان. يُؤخذ إصدار المشروع من ملف قفل المشروع. يقارنه الذكاء الاصطناعي بالحقل
+`runtime.pair_id` في الملف `/ai/framework-lock.json` (مثلًا
+`ui-87018fb0417e`): إذا اختلف الإصداران، فتوثيق الموقع يصف إصدارًا آخر، ويبلّغ
+الذكاء الاصطناعي عن ذلك بدلًا من تطبيقه بصمت.
 
 يحتوي قسم `ai_guidance` في البيان على:
 

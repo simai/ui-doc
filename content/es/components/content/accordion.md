@@ -6,7 +6,7 @@ profile: reference
 
 # Acordeón
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 Un acordeón permite expandir y contraer cada sección desde su encabezado. Úsalo para organizar preguntas frecuentes, detalles o ajustes en una página larga sin perder la jerarquía de encabezados. Mantén los mensajes críticos y el siguiente paso imprescindible fuera de las secciones plegadas.
 

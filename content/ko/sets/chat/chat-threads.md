@@ -5,7 +5,7 @@ description: "사용자의 대화를 최신순으로 표시합니다. 날짜별 
 
 # 대화 목록
 
-:badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-threads]{value=2.0.5 variant=outline scheme=on-surface size=1/2}
 
 대화 목록은 어시스턴트 또는 다른 사람과 나눈 대화를 최신순으로 표시합니다. 마지막 변경 날짜별로 묶고, 현재 열린 대화를 표시하며, 목록에서 바로 이름을 바꾸거나 보관할 수 있습니다. 목록의 끝이 보이면 다음 페이지를 요청합니다. 대화 데이터는 애플리케이션이 제공합니다. 채팅의 사이드바에 배치하세요.
 
@@ -92,7 +92,7 @@ list.addEventListener('sf-chat-threads-load-more', async () => {
 
 ## API 레퍼런스
 
-이 절은 Framework 릴리스 `ui-22467e65a6a9`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
+이 절은 Framework 릴리스 `ui-87018fb0417e`를 기반으로 한 `chat` 패키지의 `chat-1b76c55e12c8` 릴리스에 포함된 컴포넌트 매니페스트에서 생성되며 패키지 릴리스와 함께 갱신됩니다. 설명을 고치려면 매니페스트를 수정하세요.
 
 HTML 속성에는 같은 이름의 camelCase 요소 프로퍼티가 대응합니다. 예: `search-placeholder` → `searchPlaceholder`. `template` 속성의 프로퍼티 이름은 `templateName`입니다.
 

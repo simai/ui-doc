@@ -13,7 +13,7 @@ Les ensembles de composants (pro, view, chat, mail, editor, effects et chart) ex
 
 ## API par couche
 
-Cet index suit `core/contracts/public-js-api.json` pour la version `ui-22467e65a6a9` et est mis à jour avec elle.
+Cet index suit `core/contracts/public-js-api.json` pour la version `ui-87018fb0417e` et est mis à jour avec elle.
 
 ### Core
 
@@ -38,6 +38,7 @@ Ces noms sont disponibles dès l’exécution de `core.js`.
 | `SF.icons` | Fournit une liste d’icônes parmi lesquelles choisir. | [Sélection d’icônes](/fr/guide/functions/person/icons/) |
 | `SF.language` | Fournit la langue de la page et les traductions complémentaires des composants. | [Langue de la page](/fr/guide/functions/text/language/) |
 | `SF.loadRuntime` | Charge le socle commun des composants intelligents. Le chargeur appelle cette fonction. | [Chargement et socle commun](/fr/guide/smart-components/runtime/) |
+| `SF.locales` | Liste des langues SIMAI et choix de la langue du système parmi elles. | [Langue de la page](/fr/guide/functions/text/language/) |
 | `SF.longPress` | Gère l’appui prolongé sur les listes, les cartes et les tableaux. | [Appui prolongé](/fr/guide/functions/screen/long-press/) |
 | `SF.Mask` | Applique un masque de saisie à un champ et formate les valeurs en conséquence. | [Masques de saisie](/fr/guide/functions/text/mask/) |
 | `SF.menu` | Ouvre le menu d’actions de la page près d’un bouton ou d’un point et renvoie l’élément choisi. | [Menu contextuel](/fr/smart/navigation/context-menu/#menu-d-actions-partagé-par-la-page) |
@@ -56,6 +57,7 @@ Ces noms sont disponibles dès l’exécution de `core.js`.
 | `SF.runtimeModule` | Fournit un module partagé à un composant intelligent compilé. | [Chargement et socle commun](/fr/guide/smart-components/runtime/) |
 | `SF.safeHref` | Vérifie si l’URL d’un lien peut être conservée. | [HTML externe](/fr/guide/functions/text/sanitize-html/) |
 | `SF.sanitizeHtml` | Assainit le HTML externe avant son insertion dans la page. | [HTML externe](/fr/guide/functions/text/sanitize-html/) |
+| `SF.shortcuts` | Raccourcis clavier de la page : enregistrement, conflits et saisie des touches. | [Infobulle : raccourci clavier](/fr/smart/feedback/tooltip/) |
 | `SF.tags` | Répertorie les anciennes balises des composants intelligents renommés. | [Noms et terminologie commune](/fr/guide/smart-components/names/) |
 | `SF.workspace` | Pilote la liste, la zone principale et le panneau d’un espace de travail. | [Espace de travail](/fr/guide/layouts/building/workspace/) |
 

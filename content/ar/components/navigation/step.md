@@ -6,7 +6,7 @@ profile: reference
 
 # الخطوات
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 تُظهر الخطوات تقدم المستخدم من خلال الخروج أو النشر أو الإعداد أو أي عملية أخرى عن طريق وضع علامات على المراحل المكتملة والحالية والقادمة. استخدمها لثلاث مراحل أو أكثر في ترتيب ثابت. استخدم [الألسنة](/ar/components/navigation/tabs/) للأقسام دون طلب مطلوب. للحصول على تعليمات مرقمة مثل "1. افتح الإعدادات، 2. انقر فوق..."، استخدم [الإجراء](/ar/components/content/procedure/). تشبه أرقامها علامات الخطوات دون الحاجة إلى ترميز `sf-steps`.
 

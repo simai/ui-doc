@@ -6,7 +6,7 @@ profile: reference
 
 # Content slider
 
-:badge[sf-slider]{variant=outline scheme=on-surface size=1/2} :badge[2.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-slider]{value=2.2.0 variant=outline scheme=on-surface size=1/2}
 
 A content slider displays images, cards, or other items of equal importance one at a time. Users navigate with arrows and dots. Use it when users can browse the items individually. Keep a list or grid when users need to see the items together.
 

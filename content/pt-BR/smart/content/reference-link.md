@@ -5,7 +5,7 @@ description: "Abra um endereço e mostre junto ao link uma referência curta, co
 
 # Link de referência
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.3.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.3.6 variant=outline scheme=on-surface size=1/2}
 
 O link de referência exibe um caminho, uma fonte ou o número de um documento ao lado de um link funcional. Use-o quando o leitor precisar conhecer o contexto do destino. Um link simples no texto ou uma ação sem destino dispensa esse componente.
 
@@ -26,7 +26,7 @@ Forneça um rótulo e um destino:
 
 O `label` fornece o texto visível do link. Nomeie o destino. Utilize o `text` para detalhes de suporte, como um caminho, domínio ou número de seção. Um link funcional exige o `href`. Sem ele, o rótulo aparece como texto comum. Utilize os slots `label` e `text` para fornecer marcação para cada parte.
 
-`target` define a janela de destino e padroniza para `_self`. Quando o destino é outra janela, o componente adiciona `rel="noopener noreferrer"` automaticamente.
+`target` define a janela de destino e o padrão é `_self`. Quando o destino é outra janela, o componente adiciona `rel="noopener noreferrer"` automaticamente. Com `target="_blank"`, um ícone de nova aba aparece após o rótulo, e as palavras "(abre em uma nova aba)" no idioma da página são adicionadas ao nome acessível.
 
 ## Variantes
 
@@ -84,12 +84,15 @@ O `disabled` exibe o rótulo como texto, remove-o da ordem de foco e suprime cli
 
 ### Clique
 
-O `onClick(handler)` inscreve-se no evento padrão `click`. O componente não possui eventos personalizados.
+`onClick(handler)` inscreve um manipulador no evento `click` comum; o componente não tem eventos próprios. Clique no link: o manipulador do exemplo cancela a navegação e grava o endereço no registro.
+
+:::example {id="smart-components/reference-link/click" label="Manipulador de clique" preview=sandbox log_console=true log_open=false}
+:::
 
 ## Acessibilidade
 
 - `label` nomeia o link. O suporte a `text` é adjacente e está fora do seu nome. Se for essencial para compreender o link, defina um `aria-label` que transmite ambos.
-- Para um link que abre uma nova janela, informe com `aria-label`, como no segundo exemplo: “Código-fonte, abre em uma nova aba.”
+- Um link que abre em nova aba (`target="_blank"`) informa isso sozinho: as palavras "(abre em uma nova aba)" são adicionadas ao seu nome.
 - O ícone é decorativo e oculto para leitores de tela.
 - O `Tab` foca o link uma vez. O `Enter` o segue. Links desabilitados têm o `aria-disabled="true"` e permanecem fora da ordem `Tab`.
 
@@ -137,12 +140,12 @@ O componente não define eventos próprios. Consulte [Modelo de componentes](/pt
 | | |
 |:---|:---|
 | Marca | `<sf-reference-link>`, contrato `smart.reference-link`, versão `1.3.6` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciou como um link. Forneça uma etiqueta ou `aria-label`. Teclado: `Tab`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/reference-link` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-reference-link` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/reference-link` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-reference-link` |
 
 ## Veja também
 

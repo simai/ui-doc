@@ -112,16 +112,9 @@ El estándar se adoptó antes de completar los ajustes de los componentes. Mient
 
 | Componente | Comportamiento actual | Estándar |
 |:---|:---|:---|
-| [Lista](/es/smart/content/list/) `sf-list` | Del icono al texto: 28 px en densidad normal, 23 en compacta y 22 en teléfono, independientemente del tamaño. En una lista con borde, el icono queda a 25 px del borde. El encabezado del grupo no se alinea con iconos ni texto | H2: 12 · 8 · 8. H4 con fondo a 4 px. Encabezado sobre los iconos |
-| [Menú](/es/smart/navigation/menu/) `sf-menu`, vertical | Del icono al texto: 8 px o 4 en densidad compacta | H2: 12 · 8 · 8 |
-| [Lista desplegable](/es/smart/navigation/dropdown/) `sf-dropdown` | El valor está a 25 px del borde y las opciones a 16, por lo que quedan desalineados. Las opciones tienen 16 px en todos los tamaños | H4: 12 · 16 · 20 tanto para el campo como para las opciones |
-| [Campos de entrada](/es/smart/forms/inputs/) `sf-input` | Valor a 22 · 25 · 31 px del borde, con el borde fuera de esa medida. Del icono al valor: 8 px | H4: 12 · 16 · 20. H2: 12 |
-| [Pestañas](/es/smart/navigation/tabs/) `sf-tabs`, con línea | Separación de 20 · 24 · 32 px, relleno de pestaña 0 y relleno propio en la etiqueta | Pestañas contiguas, relleno como el botón y línea bajo las letras |
-| [Control segmentado](/es/smart/actions/segmented/), pista | Segmento de 32 px de alto con relleno del nivel 1: el texto queda a 28 px del borde de la pista | Segmentos un nivel más compactos en la pista |
+| [Lista desplegable](/es/smart/navigation/dropdown/) `sf-dropdown` | valor en el campo a 12 · 16 · 20 del borde según el tamaño, y elementos de la lista a 16 del borde en todos los tamaños | H4: 12 · 16 · 20 tanto para el campo como para los elementos |
 | [Índice](/es/smart/navigation/contents/) `sf-contents`, tamaño `1/2` | Texto a 8 px del borde en teléfono. Sangría de 8 px en teléfono y densidad compacta | H4: 12 en todos los casos |
-| [Árbol](/es/smart/navigation/tree/) `sf-tree` | El incremento `--sf-space-3` es independiente de la columna. En teléfono, la flecha del hijo se superpone a la del padre. Faltan los tamaños `1/2` y `2` | Incremento = columna + H2. Tamaños según la escala |
 | Menú con niveles | La alineación de texto bajo texto solo se aplica al segundo nivel | En todos los niveles |
-| Desplazamiento de menú contextual y panel desplegable | Tirador de 4 px y barra de 12 px | Tirador `--sf-scroll-thumb-width` (6 px), barra de 14 px |
 
 Los ejemplos de documentación también se están adaptando. Algunos todavía utilizan `gap-2` (20 px) entre botones y etiquetas.
 

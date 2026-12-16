@@ -6,7 +6,7 @@ profile: reference
 
 # 图标按钮
 
-:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon-button]{value=1.22.1 variant=outline scheme=on-surface size=1/2}
 
 带有图标按钮执行无明确标签的操作：编辑、删除、打开设置。当图标为通用且空间有限时使用该按钮；若无法通过图标明确识别操作，则需使用带有文本的[按钮](/zh-hans/components/actions/buttons/)。
 

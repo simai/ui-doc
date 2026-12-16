@@ -6,7 +6,7 @@ profile: reference
 
 # Fil d’Ariane
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.3.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.3.7 variant=outline scheme=on-surface size=1/2}
 
 Les fil d'Ariane tracent le chemin de la page d'accueil à la page actuelle et laissent les utilisateurs sauter à n'importe quel niveau parent. Ils complètent le [menu](/fr/components/navigation/menu/) en montrant la hiérarchie du site indépendamment de l'historique de navigation de l'utilisateur.
 

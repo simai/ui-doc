@@ -5,7 +5,7 @@ description: "Mostra un avanzamento noto con dieci segmenti per una percentuale 
 
 # Scala di avanzamento
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{value=1.5.1 variant=outline scheme=on-surface size=1/2}
 
 La scala visualizza la percentuale completata con dieci segmenti. Con `steps` indica invece un livello su una scala da 2 a 10 segmenti. Usala per valori che si leggono meglio a grandi passi: il completamento di un profilo, le fasi di preparazione o lo spazio occupato. Per seguire un caricamento in modo continuo usa la [barra di avanzamento](/it/smart/feedback/progress-bar/).
 
@@ -135,12 +135,12 @@ Il componente non emette eventi propri. Per gli eventi comuni vedi [Modello del 
 | | |
 |:---|:---|
 | Tag | `<sf-progress-scale>`, contratto `smart.progress-scale`, versione `1.5.1` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Viene annunciata come indicatore di avanzamento. È necessaria un’etichetta o un nome tramite `aria-label`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-scale` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-scale` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-scale` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-scale` |
 
 ## Vedi anche
 

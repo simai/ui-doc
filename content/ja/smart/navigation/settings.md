@@ -5,7 +5,7 @@ description: "スイッチ、選択肢、スライダーをまとめ、ボタン
 
 # 設定パネル
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{value=1.13.4 variant=outline scheme=on-surface size=1/2}
 
 閲覧テーマ、文字サイズ、表の密度、チャットの通知音など、その場で切り替える設定をまとめます。各設定はデータとして値を持ち、ページがその値をテーマや表示密度に反映します。コマンドの中に一つ二つの設定を置く場合は[コンテキストメニュー](/ja/smart/navigation/context-menu/)の設定行を使えます。
 
@@ -95,9 +95,18 @@ look="panel" はリストや表のフィルター、列、順序に使えます�
 
 `size` • 既定値 `1` • [属性の一覧](#属性)
 
-既定の 1 は行高 40 px、1/2 はコンパクトな 32 px です。パネルの幅はサイズとは独立しています。
+メニューのサイズ段階です。`1`（既定）は行の高さ 40 px、`1/2` は 32 px です。コンパクトな画面は `size` ではなく領域で指定します（下の「密度」を参照）。パネルの幅はサイズとは独立しています。
 
 :::example {id="smart-components/settings/sizes" label="サイズ 1/2 と 1" preview=sandbox}
+:::
+
+### 密度
+
+`data-sf-density` • [表示密度](/ja/guide/size-and-type/density/)
+
+コンパクト密度（画面またはパネルのルートに `data-sf-density="compact"`）では、パネルの行がボタンや入力欄とともに一段階小さくなります。専用の密度属性はなく、明示した `size` が密度より優先されます。スマートフォンでは密度が効かないため、二つの例は同じ表示になります。
+
+:::example {id="smart-components/settings/density" label="標準密度とコンパクト" preview=inline}
 :::
 
 ## 状態
@@ -291,12 +300,12 @@ applyTheme(settings.values.theme);
 | | |
 |:---|:---|
 | タグ | `<sf-settings>`、契約 `smart.settings`、バージョン `1.13.4` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが data-sf-skeleton="block" を出力し、コードの読み込み中に領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きメニューです。矢印と Home・End で移動、Enter・スペースで操作、右で入り左・Esc で戻り、最上位の Esc で閉じてトリガーに戻ります。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/settings` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-settings` |
 
 ## 関連項目
 

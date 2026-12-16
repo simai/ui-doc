@@ -5,7 +5,7 @@ description: "アシスタントの書式付き回答と出典・評価、利用
 
 # チャットメッセージ
 
-:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-message]{value=1.8.2 variant=outline scheme=on-surface size=1/2}
 
 チャットメッセージは、書式、出典、確認済みマーク、評価を含むアシスタントの回答や、添付ファイル付きの質問を表示します。`person` テンプレートでは、利用者同士の会話のメッセージを表示できます。コンポーネントは利用者の操作をアプリケーションに通知します。処理や送信を担当するのはアプリケーションです。チャットフィードを組み立てるときに使用してください。
 
@@ -114,7 +114,7 @@ log.renderMessage = (message, {view}) => {
 
 ## API リファレンス
 
-パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-1b76c55e12c8` フレームワークの発行について `ui-22467e65a6a9` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
+パッケージの構成要素のマニファストから収集されたセクション `chat` 放出 `chat-1b76c55e12c8` フレームワークの発行について `ui-87018fb0417e` 編集とともに更新されます. 説明を修正するには、マニフェストを修正します。
 
 各属性は、CamelCase で同じ名前の要素の属性と一致します: `search-placeholder` - `searchPlaceholder`. 属性 `template`は `templateName`と呼ばれます。
 

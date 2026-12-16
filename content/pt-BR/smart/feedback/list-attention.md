@@ -5,7 +5,7 @@ description: "Apresente os problemas por ordem de gravidade, com status, descri�
 
 # Itens que exigem atenção
 
-:badge[sf-list-attention]{variant=outline scheme=on-surface size=1/2} :badge[1.4.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-attention]{value=1.4.5 variant=outline scheme=on-surface size=1/2}
 
 Em uma tela de resumo, liste os problemas que exigem intervenção, como falhas no servidor, erros de importação, problemas no armazenamento ou campos inválidos de um formulário. O título informa o total. Os itens aparecem por ordem de gravidade, cada um com status, nome, descrição e uma ação. Se não houver problemas, o componente não ocupa espaço.
 
@@ -158,12 +158,12 @@ O próprio elemento dispara os eventos, que se propagam pelo DOM. Os verbos dos 
 | | |
 | :--- | :--- |
 | Tag | `<sf-list-attention>`, contrato `smart.list-attention`, versão `1.4.5` |
-| Distribuição | versão `ui-22467e65a6a9` do Framework |
+| Distribuição | versão `ui-87018fb0417e` do Framework |
 | [Maturidade](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. O componente tem documentação e testes para seu cenário de uso. Ainda não foi validado em produtos e pode mudar nas próximas versões. |
 | Antes de carregar o código | O componente não reserva espaço antes do carregamento. Consulte [Espaço reservado antes do carregamento](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Lê-se como uma região da página; o nome do componente é definido pelo próprio componente; com teclado: Tab navega pela ligação do objeto, ação e «⋯» de cada item na sequência, depois por «Verificar novamente» e «Todos os problemas» no final; Enter navega pela ligação, Enter ou espaço pressiona o botão; no menu «⋯» as setas movem a seleção, Enter seleciona, Escape fecha e retorna o foco. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-attention` |
-| Regra das classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-attention` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-attention` |
+| Regra das classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-attention` |
 
 ## Veja também
 

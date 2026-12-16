@@ -6,7 +6,7 @@ profile: reference
 
 # 数量入力
 
-:badge[sf-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-quantity]{value=1.10.2 variant=outline scheme=on-surface size=1/2}
 
 数値のフィールドは、キーボードから数値を入力するか、または「−」と「+」のボタンを使って指定されたステップで値を変更できます。商品数、席数、参加者数などの制限された数値に適しています。任意のテキストの入力には、[テキストフィールド](/ja/components/forms/inputs/)を使用してください。ボタンのないシンプルな数値フィールドは、フィールド内に単位を表示し、クラス `sf-quantity--steppers-none`（行 `sf-quantity-row`、単位 `sf-quantity-unit`、数値の後に表示）を適用します。このようなフィールドは [スマート数値フィールド](/ja/smart/forms/quantity/)（`steppers="none"`）と呼ばれます。同様の設定で、カートモード（行 `removable`）が利用可能です。下限では「−」の代わりにカートが表示され、ページでは「戻す」のオプションが提供されます。
 

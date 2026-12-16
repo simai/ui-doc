@@ -6,7 +6,7 @@ profile: reference
 
 # مسار التنقّل
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.3.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.3.7 variant=outline scheme=on-surface size=1/2}
 
 تتبع فتات الخبز المسار من الصفحة الرئيسية إلى الصفحة الحالية وتسمح للمستخدمين بالقفز إلى أي مستوى أصلي. وهي تكمل [القائمة](/ar/components/navigation/menu/) من خلال إظهار التسلسل الهرمي للموقع بشكل مستقل عن سجل تصفح المستخدم.
 

@@ -5,7 +5,7 @@ description: "Escreva perguntas, anexe arquivos e acompanhe a contagem de caract
 
 # Campo de mensagem
 
-:badge[sf-chat-composer]{variant=outline scheme=on-surface size=1/2} :badge[1.3.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-composer]{value=1.3.1 variant=outline scheme=on-surface size=1/2}
 
 O campo de mensagem permite digitar perguntas e anexar arquivos. O campo de texto cresce até oito linhas. Pressione Enter para enviar ou Shift+Enter para inserir uma quebra de linha. O componente valida os arquivos e informa a seleção. O aplicativo envia os arquivos e decide quais aceitar. Use este campo para montar um chat personalizado. A janela de chat já o inclui.
 
@@ -95,7 +95,7 @@ Variáveis abertas: `--sf-chat-composer-background-color`, `--sf-chat-composer-b
 
 ## Referência da API
 
-Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-22467e65a6a9`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
+Esta referência vem do manifesto componente do pacote `chat` no lançamento `chat-1b76c55e12c8`, construído contra o lançamento Framework `ui-87018fb0417e`. Ele é atualizado a cada lançamento. Para corrigir uma descrição, edite o manifesto.
 
 Cada atributo corresponde a uma propriedade de mesmo nome em camelCase. Por exemplo, `search-placeholder` corresponde a `searchPlaceholder`. A propriedade do atributo `template` se chama `templateName`.
 

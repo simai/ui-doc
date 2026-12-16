@@ -46,7 +46,7 @@ Le schermate di amministrazione utilizzano una densità compatta. Metti `data-sf
 
 | Parte | Componente | Configurazione |
 |:---|:---|:---|
-| Intestazione, percorso e conteggio | [Intestazione pagina](/it/smart/composite/page-header/) | `heading` e `count`. Metti [pangrattato](/it/smart/navigation/breadcrumbs/) nello slot `path`. |
+| Titolo, percorso e conteggio | [Intestazione della pagina](/it/smart/composite/page-header/) | `heading`, `count`; percorso con le [briciole di pane](/it/smart/navigation/breadcrumbs/) nello slot `path` |
 | Azione primaria | [Pulsante](/it/smart/actions/buttons/) | Nello slot `actions`, utilizzare una volta sullo schermo la variante di default riempita di primari. |
 | Azione secondaria | [Pulsante](/it/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"` |
 | Cerca | [Campo testo](/it/smart/forms/inputs/) | `input-type="search"`, `icon-start="search"`, `aria-label` |

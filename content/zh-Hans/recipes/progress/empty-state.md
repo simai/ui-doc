@@ -53,7 +53,7 @@ description: "栏目暂无记录、筛选无结果或数据加载失败时，说
 
 | 部分 | 组件 | 设置 |
 |:---|:---|:---|
-| 栏目标题 | [页面标题栏](/zh-hans/smart/composite/page-header/) | 没有记录时省略 `count` 和 `actions` 中的按钮，只在空状态中提供操作 |
+| 栏目标题 | [页面标题栏](/zh-hans/smart/composite/page-header/) | 没有记录时省略 `count` 和 `actions` 中的按钮，只在空状态中提供唯一的操作 |
 | 空状态 | [空状态](/zh-hans/smart/feedback/empty-state/) | `kind="no-data"`、`size="2"`、`heading-level="2"`，并指定 `heading` 和 `text` |
 | 首次操作 | [按钮](/zh-hans/smart/actions/buttons/) | 在 `actions` 插槽中使用默认样式 |
 | 预留区域 | 边框 | 在将来放置列表的位置使用 `radius-surface border border-outline-variant` |

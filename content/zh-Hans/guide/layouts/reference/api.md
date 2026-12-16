@@ -57,7 +57,7 @@ const result = await SF.Composition.render(assembled.document, {registry});
 | `options` | 校验和规范化选项。`limits` 覆盖默认限制；`supportedExtensions` 列出处理器理解的必需扩展；`ports` 提供 `layout.scope` 的路由端口清单。`unknown` 控制如何处理未注册类型：默认 `'refuse'` 会以 `type_unknown` 判定文档无效；编辑器画布可使用 `'placeholder'`，将错误降为提示，渲染标有类型名的 `.sf-composition-unknown` 占位符，不显示节点数据和区域。如果页面已有主要区域（例如编辑器画布），可设置 `embedded: true`：`layout.page` 和主 `layout.region` 渲染为带 `data-sf-composition-landmark="main"` 的普通元素，确保页面只有一个 `<main>`。`embedded` 默认为 `false`，非布尔值会报错 |
 | `resolveBinding` | 可选函数 `(binding, {document, node})`。其结果通过 `resolvedBindings` 提供给渲染器，以绑定的 `target` 字段为键 |
 | `resolveSource` | 由自行托管图片的宿主提供的可选函数 `(src, {node})`。`content.figure` 和 `content.media` 存储宿主的资源名称（如 `media:<id>`），渲染时由函数返回地址。地址须符合文档地址规则，也可使用页面同源的 `blob:` 地址。不合法的地址不会渲染，并在 `diagnostics` 中记录 `unsafe_url` |
-| `media` | 可选函数 `(ref, {node, field})`，解析文档端口的媒体引用。`content.figure` 和 `content.media` 的 `src` 以及 `content.file` 的 `href` 可保存 `media:<id>`，缺少函数时文档仍有效。渲染器校验函数返回的地址。未提供函数或地址时，以占位符展示：图片为空白的等比例区域（无比例时为 16:9），文件显示名称而不附链接。`diagnostics` 记录 `media_unresolved`，页面其余部分仍完整渲染 |
+| `media` | 可选函数 `(ref, {node, field})`，解析文档端口的媒体引用。`content.figure` 和 `content.media` 的 `src` 以及 `content.file` 的 `href` 可保存 `media:<id>` 形式的引用，缺少函数时文档仍有效。渲染时函数返回地址，该地址按同一地址规则校验。未提供函数或地址时，块以占位符展示：图片为空白的等比例区域（无比例时为 16:9），文件显示为不带链接的名称行，没有名称的文件在页面上完全不渲染（在编辑器中显示为名称为空的一行）；引用本身不会代替名称显示。`diagnostics` 记录 `media_unresolved`，页面仍完整渲染 |
 
 智能节点的语言由组件在页面上自行确定，无需通过上下文传入。`validate(document, registry, options)` 和 `normalize(document, registry, options)` 接受相同的 `registry` 和 `options`。
 

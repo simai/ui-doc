@@ -5,7 +5,7 @@ description: "Come mostrare le conversazioni disponibili, indicare quella aperta
 
 # Elenco delle conversazioni
 
-:badge[sf-chat-threads]{variant=outline scheme=on-surface size=1/2} :badge[2.0.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-threads]{value=2.0.5 variant=outline scheme=on-surface size=1/2}
 
 L’elenco mostra le conversazioni con assistenti o altre persone, a partire dalle più recenti. Raggruppa le conversazioni per data dell’ultima modifica, contrassegna quella aperta e consente di rinominarla o archiviarla direttamente. Quando si raggiunge la fine dell’elenco, chiede la pagina successiva. L’applicazione fornisce le conversazioni. Posiziona l’elenco nella colonna laterale della chat.
 
@@ -92,7 +92,7 @@ In `avatar`, `shape` ammette `circle` (predefinito, una persona) o `square` (gru
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-87018fb0417e`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

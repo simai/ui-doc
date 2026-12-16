@@ -6,7 +6,7 @@ profile: reference
 
 # 確認コード
 
-:badge[sf-verification]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-verification]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 認証コードは、メッセージまたはアプリから一時的なコードを取得し、個別のセルに表示します。セルの下にはネイティブフィールドが存在するため、挿入、メッセージからの自動入力、パスワードマネージャー、画面読み上げソフトウェアがそのコード全体に対して動作します。
 

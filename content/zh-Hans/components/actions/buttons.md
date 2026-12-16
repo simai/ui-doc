@@ -6,7 +6,7 @@ profile: reference
 
 # 按钮
 
-:badge[sf-button]{variant=outline scheme=on-surface size=1/2} :badge[1.23.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button]{value=1.25.0 variant=outline scheme=on-surface size=1/2}
 
 启动按钮在当前页面执行操作：保存更改、提交表单或确认选择。要跳转到其他页面，请使用链接，对于无确认的纯操作，请使用[带有图标按钮](/zh-hans/components/actions/icon-buttons/)。
 
@@ -212,7 +212,7 @@ whenLoader(() => SF.Loader.ready('Buttons', (Buttons) => {
 | :--- | :--- |
 | 区块 | `sf-button` |
 | 组成部分 | `sf-button-shortcut`, `sf-button-spinner`, `sf-button-spinner--overlay`, `sf-button-split`, `sf-button-split--full-width`, `sf-button-state-loading`, `sf-button-text-container` |
-| 修饰类 | `sf-button--danger`, `sf-button--default`, `sf-button--full-width`, `sf-button--ghost`, `sf-button--height-high`, `sf-button--height-highest`, `sf-button--height-low`, `sf-button--loading`, `sf-button--on-surface`, `sf-button--outline`, `sf-button--plain`, `sf-button--pressed`, `sf-button--primary`, `sf-button--tonal`, `sf-button--truncate` |
+| 修饰类 | `sf-button--danger`, `sf-button--default`, `sf-button--full-width`, `sf-button--ghost`, `sf-button--height-high`, `sf-button--height-highest`, `sf-button--height-low`, `sf-button--hyphens`, `sf-button--loading`, `sf-button--on-surface`, `sf-button--outline`, `sf-button--plain`, `sf-button--pressed`, `sf-button--primary`, `sf-button--tonal`, `sf-button--truncate` |
 | 尺寸 | `sf-button--size-1`, `sf-button--size-1/2`, `sf-button--size-1/3`, `sf-button--size-2`, `sf-button--size-3` |
 
 类名和变量取自当前版本的 CSS，并随版本同步更新。
@@ -265,8 +265,8 @@ whenLoader(() => SF.Loader.ready('Buttons', (Buttons) => {
 | `--sf-button--join-ink` | 未指定，由修饰类设置，例如 `.sf-button.sf-button--default.sf-button--primary`：`var(--sf-button-color, var(--sf-on-primary))` | `border-inline-end-color` |
 | `--sf-button--on-place-ink` | 未指定，由修饰类设置，例如 `.sf-button.sf-button--default:is(.sf-button--on-surface, .sf-button--secondary, .sf-button--surface:where(:not(.sf-button--danger):not(.sf-button--error)))`：`color-mix(in srgb, var(--sf-on-primary), var(--sf-place--ink) 0%)` | `--sf-button-text-container--color`, `--sf-icon--color`, `--sf-button--join-ink`, `--sf-button--focus-ink` |
 | `--sf-button--padding-bottom` | 未指定，由修饰类设置，例如 `.sf-button--size-1`：`var(--sf-button-padding-block, var(--sf-ui-1--space-y-tightness-default))` | `padding-bottom`, `--sf-button--padding-inline-end` |
-| `--sf-button--padding-inline-end` | 未指定，由修饰类设置，例如 `.sf-button--size-1`：`var(--sf-button-padding-inline, var(--sf-ui-1--space-x))` | `padding-inline-end` |
-| `--sf-button--padding-inline-start` | 未指定，由修饰类设置，例如 `.sf-button--size-1`：`var(--sf-button-padding-inline, var(--sf-ui-1--space-x))` | `padding-inline-start` |
+| `--sf-button--padding-inline-end` | 未指定，由修饰类设置，例如 `.sf-button--size-1`：`var(--sf-button-padding-inline, var(--sf-ui-1--space-x))` | `padding-inline-end`, `min-width`, `min-inline-size` |
+| `--sf-button--padding-inline-start` | 未指定，由修饰类设置，例如 `.sf-button--size-1`：`var(--sf-button-padding-inline, var(--sf-ui-1--space-x))` | `padding-inline-start`, `min-width`, `min-inline-size` |
 | `--sf-button--padding-top` | 未指定，由修饰类设置，例如 `.sf-button--size-1`：`var(--sf-button-padding-block, var(--sf-ui-1--space-y-tightness-default))` | `padding-top`, `--sf-button--padding-inline-start`, `--sf-button--padding-inline-end` |
 | `--sf-button--radius` | `var(--sf-button-radius, var(--sf-radius--ui))` | `border-end-end-radius`, `border-end-start-radius`, `border-start-end-radius`, `border-start-start-radius` |
 | `--sf-button-spinner--size` | `var(--sf-icon-size-3)` | `--sf-loader-svg-width`, `--sf-loader-svg-height`, `width`, `inline-size`, `height`, `block-size` |

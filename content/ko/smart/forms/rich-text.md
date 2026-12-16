@@ -5,7 +5,7 @@ description: "제목, 목록, 링크, 인용문이 있는 글을 작성합니다
 
 # 서식 있는 텍스트
 
-:badge[sf-input-rich]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-rich]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 서식 있는 텍스트 필드는 문단, 2~4단계 제목, 굵게, 기울임, 링크, 목록, 인용문을 지원합니다. 도구 모음에서 서식을 적용하거나 실행 취소 및 다시 실행을 할 수 있습니다. 필드 값은 허용된 태그만 포함한 HTML입니다. 서식 없는 텍스트에는 [여러 줄 텍스트](/ko/smart/forms/textarea/)를 사용하세요.
 
@@ -223,12 +223,12 @@ field.addEventListener('change', () => save(field.value));
 | | |
 |:---|:---|
 | 태그 | `<sf-input-rich>`, 계약 `smart.input-rich` 버전 `1.11.1` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 텍스트 필드로 읽습니다. 레이블 또는 `aria-label`가 필요합니다. `Tab`로 도구 모음에 한 번 정지한 뒤 본문에 들어가고 필드를 벗어납니다. `←`, `→`, `Home`, `End`로 도구 버튼을 이동합니다. `Ctrl/Cmd+B`과 `Ctrl/Cmd+I`은 굵게와 기울임을 전환하고 `Ctrl/Cmd+K`는 링크 입력란을 엽니다. `Ctrl/Cmd+Z`은 실행 취소, `Ctrl/Cmd+Shift+Z`와 `Ctrl/Cmd+Y`는 다시 실행입니다. 링크 필드에서 `Enter`은 URL을 적용하고 `Esc`는 닫습니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-rich` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-rich` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-rich` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-rich` |
 
 ## 함께 보기
 

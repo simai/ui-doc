@@ -6,7 +6,7 @@ profile: reference
 
 # 开关
 
-:badge[sf-switch]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-switch]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 切换开关在点击后立即启用或禁用设置。如果值在确认表单后随表单一同消失，请使用 [复选框](/zh-hans/components/forms/checkbox/)。
 

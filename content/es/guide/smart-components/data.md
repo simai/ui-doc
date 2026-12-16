@@ -1,6 +1,6 @@
 ---
 title: "Datos del servidor"
-description: "Cómo consultar y modificar datos del host mediante puertos y adaptadores, gestionar la primera respuesta, revalidar datos, paginar y resolver conflictos."
+description: "Cómo consultar y modificar datos del host mediante puertos y adaptadores, gestionar la primera respuesta, revalidar datos, leer datos de la página con data-sf-source, paginar y resolver conflictos."
 ---
 
 # Datos del servidor
@@ -120,6 +120,129 @@ En una composición, la pieza asignada al rol `source` proporciona datos. Los ej
 - Una nueva consulta mantiene la página actual a menos que una regla devuelva la lista a la página uno.
 
 Un componente sin efecto secundario `network` no realiza llamadas a red. Recibe datos a través de un puerto de origen o anfitrión.
+
+## Datos de la página: `data-sf-source`
+
+Las listas y la búsqueda pueden obtener los datos por sí mismas, sin código en
+la página: el atributo `data-sf-source` nombra un origen en el servidor, y el
+componente lo lee en el Formato de datos de SIMAI Framework (`sf.data` 1.0).
+Esto lo admiten
+[`sf-list`](/es/smart/content/list/), [`sf-list-feed`](/es/smart/content/list-feed/),
+[`sf-pagination`](/es/smart/navigation/pagination/), [`sf-tree`](/es/smart/navigation/tree/),
+[`sf-menu`](/es/smart/navigation/menu/), [`sf-gallery`](/es/smart/content/gallery/)
+y [`sf-search`](/es/smart/composite/search/).
+
+```html
+<meta name="sf-data-endpoint" content="/data">
+
+<sf-list id="orders" label="Pedidos" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
+
+- **Dirección del servidor**: el atributo `data-sf-endpoint` del elemento o, si
+  no existe, `<meta name="sf-data-endpoint">` de la página. Las peticiones se
+  envían con `POST` a esa dirección.
+- **El código de datos solo se carga con el atributo.** Una página sin
+  `data-sf-source` no lo descarga y se dibuja como antes; los datos pasados
+  mediante propiedades y métodos funcionan como siempre.
+
+### Primera porción en la página
+
+El servidor puede imprimir la primera respuesta directamente en el elemento,
+como un islote `<script type="application/json" data-sf-data>`. Contiene la
+petición, su clave `request_key`, la respuesta y la descripción del origen. El
+componente toma el islote una sola vez, en lugar de la primera petición con la
+misma clave, y no envía nada. El islote solo se lee como JSON y nunca se
+ejecuta; el componente lee únicamente su propio islote: el que está dentro de
+él o aquel cuyo id indica su `data-sf-data`.
+
+```html
+<sf-list label="Correos" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "Factura de diciembre", "from": "Contabilidad"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
+
+`request_key` lo calcula el servidor según las reglas del formato; una lista
+cuya clave de primera lectura es distinta no toma el islote y consulta al
+servidor.
+
+### Qué campo muestra qué
+
+Un registro del origen se convierte en fila, elemento de menú, nodo de árbol o
+mosaico según los roles: `title` es el nombre, `link` la dirección, `image` la
+imagen, además de `caption`, `icon`, `badge` y `description`.
+
+- Los roles los define el propio origen en su vista (`view.title_field`,
+  `view.columns[].role`).
+- Sin vista, la dirección es el primer campo de tipo `url`, la imagen el primer
+  campo de tipo `file` y el nombre el primer campo de tipo `string`.
+- La página redefine cualquier rol con el atributo
+  `data-sf-fields="title:name link:url image:photo"`. Un rol con un campo que no
+  existe en el esquema se omite.
+
+### Paginación junto a la lista
+
+`sf-pagination` con `data-sf-for="<id>"` sigue el origen del elemento con ese
+id: muestra sus páginas, y el cambio de página, «Mostrar más» y el cambio de
+tamaño de página leen el mismo origen. La primera lectura de esa lista es la
+página de la paginación: su `page-size` y su página actual. Una nueva consulta
+devuelve la paginación a la primera página. Un elemento con su propio
+`data-sf-source` no lee el atributo `data-sf-for`.
+
+### Estados de la primera lectura
+
+| Qué pasa con el origen | Qué se ve |
+|:---|:---|
+| primera página en camino | indicador de carga en lugar del estado vacío: esqueleto de filas en `sf-list`, fila con spinner en el feed, el menú, el árbol y la galería; el componente tiene `aria-busy` |
+| respuesta sin registros | el [estado vacío](#estado-vacío) habitual, no un error |
+| origen no disponible (`unavailable`, fallo de red) | error «No se pudo cargar …» con el botón «Reintentar» |
+| sin acceso (`forbidden`) | «Acceso denegado», sin reintento |
+| otro rechazo | el mensaje del servidor, sin reintento |
+| fallo cuando ya se muestran registros | los registros se mantienen y no se muestra lo nuevo |
+
+«Reintentar» vuelve a mostrar la carga y lee la misma petición. El componente
+avisa de la pulsación con el evento `<etiqueta>-retry`; el origen
+`data-sf-source` repite la lectura por sí mismo y, sin él, la petición la repite
+el anfitrión. Cancelar el evento deja el error.
+
+Los mismos estados están disponibles sin origen: el anfitrión activa la carga
+con el ajuste `loading` y el error con el método `loadFailed({kind, text})`,
+donde `kind` es `error` (con «Reintentar»), `no-access` o `refused` (mensaje
+`text`). Los datos siguientes (`setItems`, `items`) quitan el error.
+
+`sf-pagination` sin datos no dibuja páginas: no las conoce, y una suposición
+mostraría una página que no existe. Si sigue a otro elemento, el error y
+«Reintentar» los muestra ese elemento.
+
+### Búsqueda desde un origen
+
+`sf-search` con `data-sf-source` se responde a sí mismo desde el origen si la
+página no ha conectado su propio puerto:
+
+- las palabras escritas se envían como `query.search` y una respuesta tardía se descarta;
+- un registro se convierte en resultado según los mismos roles: `title`, `link`,
+  `image`, `caption` (la ruta), `description` (un fragmento de texto), `icon`, `badge`;
+- el tipo de resultado es el campo del rol `kind` (`data-sf-fields="kind:type"` o
+  el rol en la vista del origen) o, si no, el campo `kind` de tipo `string` o `enum`;
+- si el origen indica que hay más registros, la fila «Todos los resultados» lleva
+  a la dirección `data-sf-more` con la consulta `q=`;
+- los grupos de filtro aparecen solo cuando el origen admite `aggregate` y la
+  página ha nombrado el campo de grupo con el atributo `data-sf-scope-field`;
+- las consultas recientes se guardan en los ajustes personales del origen
+  (`search_recent`) si el origen admite `settings`; si no, en el mismo lugar
+  que en los orígenes de búsqueda integrados.
+
+La búsqueda desde un origen no tiene consultas frecuentes, corrección de
+erratas, vista previa ni comandos: para eso hace falta un puerto de búsqueda
+propio ([Origen de resultados propio](/es/smart/composite/search/#su-fuente-de-resultados)).
 
 ## Respuestas del anfitrión
 

@@ -5,7 +5,7 @@ description: "Display a timestamp in context: minutes ago within the first hour,
 
 # Time
 
-:badge[sf-time]{variant=outline scheme=on-surface size=1/2} :badge[1.8.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-time]{value=1.8.4 variant=outline scheme=on-surface size=1/2}
 
 Time formats a timestamp for its context: “28 minutes ago” within the first hour, a time today, “yesterday, 7:40 PM” for the previous day, a month and day within the current year, or a date with the year for earlier dates. Hover or press `Tab` to see the exact date and time. Use it for message times, a record’s “Modified …” heading, a log’s When column, file versions, or notifications. Shared SIMAI Framework formats use the page language to display timestamps consistently.
 
@@ -134,12 +134,12 @@ The component defines no events of its own. See [Component model](/en/guide/smar
 | | |
 |:---|:---|
 | Tag | `<sf-time>`, contract `smart.time`, version `1.8.4` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product verification is pending, and future releases may change the component. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Uses the `time` role. Provide a label or `aria-label`. `Tab` focuses a time with a tooltip outside links or buttons and reveals the full timestamp. `Escape` hides it. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/time` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-time` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/time` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-time` |
 
 ## See also
 

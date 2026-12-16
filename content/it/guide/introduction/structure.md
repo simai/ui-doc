@@ -19,8 +19,6 @@ Lo sviluppo avviene nel repository dei sorgenti. I progetti utilizzano distribuz
 | [`@simai-studio/ui`](https://www.npmjs.com/package/@simai-studio/ui) (npm) | La stessa release distribuita via CDN come pacchetto npm, con Core completo e moduli minimizzati. Vedi [Pacchetto npm](/it/guide/connection/delivery/#pacchetto-npm). | Pubblicata da `ui` |
 | [`simai/ui-doc`](https://github.com/simai/ui-doc) | Documentazione pubblica | Qui si modifica la documentazione |
 
-La distribuzione `ui` contiene tutto ciò che serve alla pagina. **Core** (`distr/core`) include gli stili di base, i token, i temi, il Loader e la base comune dei componenti smart (`core/js/smart-base.js`). Tutti i componenti smart della pagina condividono la stessa base. Le altre directory contengono le utilità (`distr/utility`), i componenti (`distr/component`), le regole di caricamento (`distr/rule`) e i componenti smart (`distr/smart`). Per funzionare, i componenti smart richiedono Core.
-
 La distribuzione `ui` si genera dai sorgenti. La build successiva sovrascrive le modifiche apportate direttamente ai file distribuiti.
 
 Ogni release di `ui` è disponibile anche come pacchetto npm `@simai-studio/ui`. La versione deriva dalla data e dall’ora del commit della release, che identifica a sua volta il commit. Vedi [Pacchetto npm](/it/guide/connection/delivery/#pacchetto-npm).
@@ -78,13 +76,13 @@ Un pacchetto del prodotto è organizzato come segue.
     "package": "shop",
     "source": {
       "repository": "simai/ui-source",
-      "revision": "4b03a636dfc51e23d0976e230eca0d18730b031c"
+      "revision": "39688984276b8cce34ef32fbf382f658c6909503"
     }
   }
   ```
 
-  Usa esattamente il valore di `schema` mostrato sopra. Imposta `source.repository` su `simai/ui-source` e `source.revision` sul commit completo dei sorgenti usati per compilare la tua release. Lo trovi in `build_inputs.source.commit` nel [record della release](/it/guide/connection/delivery/#release-e-relativa-scheda). L’esempio usa la revisione dei sorgenti di `ui-22467e65a6a9`. Il campo facoltativo `package`, se presente, deve coincidere con il nome del pacchetto nella build. Lo strumento non legge altri campi.
-- **Regola del componente.** Definisci una sola regola chiamata `cl-<folder>` in `src/smart/<folder>/rule.js`. Usa dati semplici, senza espressioni regolari, funzioni o il campo `package`.
+  Usa esattamente il valore di `schema` mostrato sopra. Imposta `source.repository` su `simai/ui-source` e `source.revision` sul commit completo dei sorgenti usati per compilare la release del framework scelta. Lo trovi in `build_inputs.source.commit` nel [record della release](/it/guide/connection/delivery/#release-e-relativa-scheda). L’esempio usa la revisione dei sorgenti di `ui-87018fb0417e`. Il campo facoltativo `package`, se presente, deve coincidere con il nome del pacchetto nella build. Lo strumento non legge altri campi.
+- **Regola del componente.** Definisci una sola regola chiamata `cl-<folder>` in `src/smart/<folder>/rule.js`. Usa dati semplici, senza espressioni regolari, funzioni o il campo `package`:
 
   ```js
   SF.RuleLoader['cl-catalog'] = {
@@ -116,7 +114,6 @@ Un pacchetto del prodotto è organizzato come segue.
     assert.equal(manifest.custom_element, 'acme-counter');
   });
   ```
-
 - **Build.** Lo [strumento sf-build](#compilare-un-pacchetto-con-sf-build) di `ui-builder` sovrappone il pacchetto ai sorgenti fissati e lo compila due volte. Le due build devono coincidere byte per byte. La directory risultante `smart/` contiene `rule.js` e una directory per componente con `<folder>/js/<folder>.js` e, per i componenti con stili, `<folder>/css/<folder>.css`. Per impostazione predefinita il Loader usa le corrispondenti versioni minimizzate `.min.js` e `.min.css`. Apporta le modifiche nei sorgenti e rigenera i file.
 - **Distribuzione.** Il prodotto distribuisce la directory compilata `smart/` insieme alla release del framework usata per la build. Gli artefatti sono distribuiti al di fuori di Git, senza un repository di build separato. Per `pro` usa la distribuzione Larena o una [release precompilata del pacchetto](#pacchetto-pro-precompilato) dal repository dei sorgenti `simai/ui-pro`. La ricevuta identifica la release del framework richiesta. Dichiara il pacchetto nella pagina con `SF_BOOT_CONFIG.packages.<name> = {base: '<path>/smart'}`. Il Loader recupera [il file delle regole](/it/guide/connection/loader/#pacchetti-di-componenti) in `<base>/rule.js`. Durante la distribuzione colloca `smart/` in un percorso che includa `package_source.revision` dalla ricevuta. Scrivi quel percorso nella configurazione della pagina o nel template che genera `SF_BOOT_CONFIG`. In questo modo il percorso di base e la ricevuta rimangono allineati.
 - **Ricevuta del pacchetto.** Ogni build del pacchetto include una ricevuta, che i progetti usano per fissare il pacchetto come descritto di seguito.
@@ -329,11 +326,11 @@ tar -xf package-pro.tar -C "public/assets/pro/$commit"
 
 Senza `gh`, scarica gli stessi file da `https://github.com/simai/ui-pro/releases/download/<release>/<file>`. Verifica il checksum prima di estrarre l’archivio. Al suo interno si trova una directory `smart/`. Dichiara il suo URL come `SF_BOOT_CONFIG.packages.pro = {base: '/assets/pro/<package-commit>/smart'}`. Se il checksum non coincide, interrompi l’operazione prima di estrarre l’archivio.
 
-Puoi riprodurre la build con `sf-build package` nelle stesse condizioni. L’archivio deve coincidere byte per byte con quello pubblicato e avere lo stesso checksum SHA-256. Servono le revisioni fissate di tre repository pubblici: `simai/ui-builder` (per l’installazione e l’uso vedi il [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)), `simai/ui-source` alla revisione indicata in `components/framework.lock.json` del pacchetto (`4b03a636dfc51e23d0976e230eca0d18730b031c` per questa release) e `simai/ui-pro` per i sorgenti del pacchetto. L’esempio riproduce la release `ui-22467e65a6a9`. Sostituisci `<ui-builder>`, `<ui-source>` e `<ui>` con i percorsi delle rispettive copie di lavoro. Per `<ui>` usa il ramo `main` attuale.
+Puoi riprodurre la build con `sf-build package` nelle stesse condizioni. L’archivio deve coincidere byte per byte con quello pubblicato e avere lo stesso checksum SHA-256. Servono le revisioni fissate di tre repository pubblici: `simai/ui-builder` (per l’installazione e l’uso vedi il [README](https://github.com/simai/ui-builder#using-sf-build-in-a-product)), `simai/ui-source` alla revisione indicata in `components/framework.lock.json` del pacchetto (`39688984276b8cce34ef32fbf382f658c6909503` per questa release) e `simai/ui-pro` per i sorgenti del pacchetto. L’esempio riproduce la release `ui-87018fb0417e`. Sostituisci `<ui-builder>`, `<ui-source>` e `<ui>` con i percorsi delle rispettive copie di lavoro. Per `<ui>` usa il ramo `main` attuale.
 
 1. **Compila il pacchetto.** Usa la directory `components` di `simai/ui-pro`. Nella ricevuta, `package_source.revision` identifica l’ultimo commit che ha modificato quella directory per questa build. Vedi [Release e relativo record](/it/guide/connection/delivery/#release-e-relativa-scheda).
 
-   Seleziona il commit dello strumento di build indicato nella ricevuta del pacchetto. Può essere successivo a quello usato per la release del framework. Per questo pacchetto esegui `git -C <ui-builder> checkout 58fc73027f3b40a9f6fcc82f67e89542e4f1fb05`.
+   Seleziona il commit dello strumento di build indicato nella ricevuta del pacchetto. Può essere successivo a quello usato per la release del framework. Per questo pacchetto esegui `git -C <ui-builder> checkout 3a4debeb5d0aed2d64b2f7821e8b8f5c522e76bc`.
 
    ```bash
    git clone https://github.com/simai/ui-pro.git
@@ -345,7 +342,7 @@ Puoi riprodurre la build con `sf-build package` nelle stesse condizioni. L’arc
      --ui-source <ui-source> --ui <ui> --out build/pro --json
    ```
 
-2. **Verifica la ricevuta.** Il comando deve restituire il codice di uscita `0` e `status: "PASS"`. In `build/pro/package-receipt.json` verifica che `framework.release` sia `ui-22467e65a6a9`, che `package_source.revision` coincida con il commit del primo passaggio e che `package_reference.status` sia `agrees`.
+2. **Verifica la ricevuta.** Il comando deve restituire il codice di uscita `0` e `status: "PASS"`. In `build/pro/package-receipt.json` verifica che `framework.release` sia `ui-87018fb0417e`, che `package_source.revision` coincida con il commit del primo passaggio e che `package_reference.status` sia `agrees`.
 3. **Carica il pacchetto.** Colloca `build/pro/smart` in un percorso pubblico che includa il commit del pacchetto, ad esempio `public/assets/pro/cfaab360bb397013e3eadec139b60b9d9b9f14e4/smart/`. Dichiara il percorso prima di caricare `core.js`.
 
    ```js

@@ -5,7 +5,7 @@ description: "Fragt vor einer Aktion nach, erklärt die Folgen und zeigt anschli
 
 # Bestätigung
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Stellen Sie die Frage dort, wo die Person arbeitet: vor dem Löschen einer Datei in ihrer Zeile, beim Entfernen eines Teilnehmers oder beim Zurücksetzen einer Ansicht. Die Komponente zeigt die Folgen, zwei Antworten, den Fortschritt und das Ergebnis an. Die Anwendung führt die Aktion aus. Das Aktivieren einer Schaltfläche meldet die Antwort.
 
@@ -230,14 +230,13 @@ Die Namen der öffentlichen CSS-Variablen sind stabil. Setzen Sie die Werte am E
 
 | | |
 |:---|:---|
-| Tag | `<sf-confirm>`, Vertrag `smart.confirm` in Version `1.6.0` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-confirm>`, Vertrag `smart.confirm` in Version `1.6.2` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: Änderungen in späteren Ausgaben sind möglich. Für den Einsatz muss eine Anwendung über einen Port angebunden sein. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Benannte Gruppe. Die Komponente vergibt den Namen. Tastatur: Tabulator, Eingabe, Leertaste, Escape. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
-
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm` |
 
 ## Siehe auch
 

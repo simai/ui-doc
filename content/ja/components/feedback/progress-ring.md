@@ -6,7 +6,7 @@ profile: reference
 
 # プログレスリング
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 進行円は、0から100までの値を円の形で表示します。ツールバー、リストの行、アバターの周囲に表示されます。このコンポーネントはスタイルのみで構成されています。値はブロックに変数として設定されます。スクリプトは必要ありません。進行中のタスクでは、[進行円](/ja/smart/feedback/progress-ring/)をスマートコンポーネントとして使用できます。同じ構造のHTMLを生成し、値、役割、名前を自動で管理します。ページ内の長いタスクには[進行](/ja/components/feedback/progress-bar/)が適しています。
 

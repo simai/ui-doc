@@ -6,7 +6,7 @@ profile: reference
 
 # 수량
 
-:badge[sf-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-quantity]{value=1.10.2 variant=outline scheme=on-surface size=1/2}
 
 수량 입력란은 키보드 입력과 감소·증가 버튼을 지원합니다. 상품 수량, 좌석 수, 참가자 수처럼 범위가 정해진 값에 사용하세요. 임의 텍스트에는 [텍스트 입력란](/ko/components/forms/inputs/)을 사용합니다. 버튼 없이 단위가 있는 숫자 입력란은 `sf-quantity--steppers-none` 클래스(`sf-quantity-row` 행, 숫자 뒤 `sf-quantity-unit` 단위)로 표시하고 [스마트 수량 입력란](/ko/smart/forms/quantity/)(`steppers="none"`)가 구성합니다. 장바구니 행 모드 `removable`에서는 최솟값일 때 감소 버튼 대신 삭제 아이콘을 표시하고 페이지에서 복구를 제공합니다.
 

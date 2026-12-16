@@ -5,7 +5,7 @@ description: "Mostra un valore importante con etichetta, variazione nel periodo,
 
 # Riquadro di una metrica
 
-:badge[sf-tile-metric]{variant=outline scheme=on-surface size=1/2} :badge[1.6.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tile-metric]{value=1.6.4 variant=outline scheme=on-surface size=1/2}
 
 Un riquadro mette in evidenza un numero in un pannello di amministrazione o in una panoramica: carico del server, spazio su disco, visitatori rispetto alla settimana precedente, lunghezza di una coda o posti utilizzati in una licenza. Può contenere etichetta, valore e unità, variazione nel periodo, limite con scala e stato con un breve testo.
 
@@ -172,12 +172,12 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | | |
 |:---|:---|
 | Tag | `<sf-tile-metric>`, contratto `smart.tile-metric`, versione `1.6.4` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva un blocco con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Gruppo con nome da etichetta o `aria-label`. Un riquadro interattivo riceve il focus una volta. Invio segue il link; Invio o la barra spaziatrice attivano il pulsante. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tile-metric` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tile-metric` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tile-metric` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tile-metric` |
 
 ## Vedi anche
 

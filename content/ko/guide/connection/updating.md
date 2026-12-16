@@ -39,7 +39,7 @@ description: "변경 기록과 sf-upgrade로 이전 이름을 찾고, 프레임�
 
 `ui-source` 저장소의 `scripts/sf-upgrade.mjs`는 변경 기록을 읽고 프로젝트 소스에서 이전 이름을 찾습니다. HTML, PHP와 Blade, Twig, Vue, JavaScript와 TypeScript, CSS와 SCSS, Markdown, JSON을 검사합니다. 도구와 변경 기록은 공개 저장소 [`simai/ui-source`](https://github.com/simai/ui-source)에 있으며 `ui` 배포본에서는 제공하지 않습니다. 빌드에 사용한 소스 커밋은 [릴리스 기록](/ko/guide/connection/delivery/#릴리스와-릴리스-기록)의 `build_inputs.source.commit`에서 확인하세요.
 
-도구와 변경 기록은 **대상 릴리스**의 소스에서 가져오세요. `ui-source`에서 `git checkout <build_inputs.source.commit>`을 실행합니다. 더 최신인 기록에는 대상 릴리스에 없는 새 이름이 포함될 수 있습니다. 이를 사용해 `--apply`를 실행하면 해당 릴리스가 인식할 수 없는 이름으로 바뀝니다. 릴리스 `ui-22467e65a6a9`의 소스 커밋은 `4b03a636dfc51e23d0976e230eca0d18730b031c`입니다.
+도구와 변경 기록은 **대상 릴리스**의 소스에서 가져오세요. `ui-source`에서 `git checkout <build_inputs.source.commit>`을 실행합니다. 더 최신인 기록에는 대상 릴리스에 없는 새 이름이 포함될 수 있습니다. 이를 사용해 `--apply`를 실행하면 해당 릴리스가 인식할 수 없는 이름으로 바뀝니다. 릴리스 `ui-87018fb0417e`의 소스 커밋은 `39688984276b8cce34ef32fbf382f658c6909503`입니다.
 
 Node.js만 필요하며 별도로 의존성을 설치할 필요는 없습니다.
 
@@ -136,6 +136,8 @@ AI로 업데이트할 때 다음 규칙을 따르세요.
 <sf-button type="outline" text="취소"></sf-button>
 ```
 
+각 단계에서 일어나는 일:
+
 1. **페이지 동작 확인.** 호환 단계에서는 컴포넌트가 `type`을 `appearance`로 읽기 때문에 버튼은 계속 작동합니다. `SF.deprecations.list()`에는 컴포넌트 `sf-button`, 이전 이름 `type`, 표준 이름 `appearance`가 나옵니다.
 2. **보고서 확인.** `node scripts/sf-upgrade.mjs ../my-product`를 실행합니다. 보고서가 파일과 줄 번호, `type`에서 `appearance`로의 변경, 자동 치환 항목 `attribute-type-to-appearance`를 표시합니다.
 3. **치환.** `--apply`를 적용하면 마크업이 다음과 같이 바뀝니다.
@@ -144,8 +146,8 @@ AI로 업데이트할 때 다음 규칙을 따르세요.
    <sf-button appearance="outline" text="취소"></sf-button>
    ```
 
-   두 속성이 이미 함께 있으면 `type`을 지우고 `appearance`를 유지합니다.
-4. **검증.** `sf-upgrade`를 다시 실행해 발견 항목이 없는지 확인합니다. 페이지에서도 `SF.deprecations.list()`가 빈 목록을 반환해야 합니다.
+   태그에 두 속성이 모두 있었다면 `type`은 삭제되고 `appearance`는 그대로 남습니다.
+4. **검증.** `sf-upgrade`를 다시 실행하면 아무것도 발견되지 않고, 이 페이지의 `SF.deprecations.list()` 결과도 비어 있습니다.
 
 사람이 직접 수정하거나 AI를 활용할 때 모두 기록의 `to` 필드에서 새 이름을 가져오세요.
 
@@ -167,7 +169,7 @@ AI로 업데이트할 때 다음 규칙을 따르세요.
 
 ## 새 태그 이름
 
-릴리스 `ui-22467e65a6a9`(`@simai-studio/ui` 5.20261203.445)부터 일부 스마트 컴포넌트 태그는 종류를 먼저, 세부 유형을 뒤에 씁니다. 예를 들어 `sf-datepicker`의 새 이름은 `sf-input-date`입니다. 2027-01-01까지는 로더가 이전 태그를 별칭으로 등록하므로 기존 마크업도 작동합니다. 사용 가능한 이전 이름은 `SF.tags.list()`로 확인하세요([JavaScript API](/ko/guide/connection/js-api/)). 문서 예시에는 이전 태그를 쓰는 경우가 있으며, 새 태그는 각 참조 페이지에서 확인할 수 있습니다.
+릴리스 `ui-87018fb0417e`(`@simai-studio/ui` 5.20261213.2224)부터 일부 스마트 컴포넌트 태그는 종류를 먼저, 세부 유형을 뒤에 씁니다. 예를 들어 `sf-datepicker`의 새 이름은 `sf-input-date`입니다. 2027-01-01까지는 로더가 이전 태그를 별칭으로 등록하므로 기존 마크업도 작동합니다. 사용 가능한 이전 이름은 `SF.tags.list()`로 확인하세요([JavaScript API](/ko/guide/connection/js-api/)). 문서 예시에는 이전 태그를 쓰는 경우가 있으며, 새 태그는 각 참조 페이지에서 확인할 수 있습니다.
 
 | 이전 태그 | 새 태그 |
 |:---|:---|
@@ -211,8 +213,6 @@ AI로 업데이트할 때 다음 규칙을 따르세요.
 
 이름 변경은 `sf-upgrade`로 자동 치환할 수 있습니다. 아래의 높이 클래스와 색상 그림자는 직접 수정해야 합니다.
 
-그림자 클래스:
-
 | 이전 클래스 | 새 클래스 |
 |:---|:---|
 | `shadow-0` | `shadow-flat` |
@@ -223,8 +223,6 @@ AI로 업데이트할 때 다음 규칙을 따르세요.
 | `drop-shadow-1` | `drop-shadow-raised` |
 | `drop-shadow-2`, `drop-shadow-3` | `drop-shadow-overlay` |
 | `drop-shadow-4`, `drop-shadow-5` | `drop-shadow-modal` |
-
-`hover:` 접두사에도 같은 규칙을 적용합니다. 예를 들어 `hover:shadow-1`은 `hover:shadow-raised`로 바뀝니다.
 
 `elevation-0`부터 `elevation-5`까지도 2027-01-01까지 지원하는 이전 이름입니다. 각각 해당 위치의 배경 클래스와 그림자 클래스 두 개로 바뀝니다. `sf-upgrade`는 항목을 찾아 주지만 한 클래스를 두 개로 자동 치환하지는 않습니다.
 

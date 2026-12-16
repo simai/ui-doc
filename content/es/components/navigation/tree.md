@@ -6,7 +6,7 @@ profile: reference
 
 # Árbol
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 El árbol organiza carpetas, secciones o categorías en una jerarquía. La persona puede expandir o contraer sus ramas. Para navegar entre páginas mediante submenús, usa un [menú](/es/components/navigation/menu/). Para elementos sin jerarquía, usa una [lista](/es/smart/content/list-item/).
 

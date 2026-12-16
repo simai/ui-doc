@@ -6,7 +6,7 @@ profile: reference
 
 # Breadcrumbs
 
-:badge[sf-breadcrumbs]{variant=outline scheme=on-surface size=1/2} :badge[1.3.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-breadcrumbs]{value=1.3.7 variant=outline scheme=on-surface size=1/2}
 
 Breadcrumbs trace the path from the home page to the current page and let users jump to any parent level. They supplement the [menu](/en/components/navigation/menu/) by showing the site hierarchy independently of the user’s browsing history.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Barra di scorrimento
 
-:badge[sf-scrollbar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-scrollbar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Ogni area scorrevole di SIMAI Framework riceve automaticamente la stessa barra. La larghezza complessiva è di 14 px: 4 px tra il contenuto e il cursore, 6 px per il cursore e 4 px fino al bordo. La pista è trasparente e le estremità del cursore sono arrotondate. Il cursore usa il colore del bordo della superficie (`--sf-outline`) e, mentre viene trascinato, il colore del testo secondario. Il layout riserva lo spazio della barra, così il testo resta fermo quando questa compare o scompare.
 

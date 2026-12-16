@@ -5,13 +5,13 @@ description: "パッケージのインストールやビルドツール、バッ
 
 # クイックスタート
 
-最初のページを作るのに必要なのは、ブラウザー、エディター、ローカル HTTP サーバーです。Framework のファイルはブラウザーが CDN から読み込みます。
+最初のページを作るのに必要なのは、ブラウザー、エディター、ローカル HTTP サーバーです。Framework のファイルはブラウザーが CDN から読み込みます。ページは UTF-8 で保存してください。SIMAI Framework が対応するのは UTF-8 だけで、windows-1251 などほかのエンコーディングには対応していません。
 
 ## Core を使ったページ
 
 まず、スタイル、トークン、ユーティリティ、CSS クラスを使ったコンポーネントが動作する最小構成のページを作ります。
 
-空のフォルダーを作り、次の内容を `index.html` として保存してください。CDN が配信するのは npm パッケージ `@simai-studio/ui` のファイルです。この例はリリース `ui-22467e65a6a9` に固定しています。3 つの URL に含まれる `5.20261203.445` が対応するパッケージバージョンです。別のリリースを使うときは、3 か所すべてを変更してください。[バージョンの固定方法](/ja/guide/connection/versions/)も参照してください。
+空のフォルダーを作り、次の内容を `index.html` として保存してください。CDN が配信するのは npm パッケージ `@simai-studio/ui` のファイルです。この例はリリース `ui-87018fb0417e` に固定しています。3 つの URL に含まれる `5.20261213.2224` が対応するパッケージバージョンです。別のリリースを使うときは、3 か所すべてを変更してください。[バージョンの固定方法](/ja/guide/connection/versions/)も参照してください。
 
 ```html
 <!doctype html>
@@ -21,7 +21,7 @@ description: "パッケージのインストールやビルドツール、バッ
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SIMAI Framework で作る最初のページ</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.css">
 </head>
 <body>
   <main class="p-4">
@@ -37,8 +37,8 @@ description: "パッケージのインストールやビルドツール、バッ
   </main>
 
   <script>window.SF_BOOT_CONFIG = {preloader: {enabled: false}};</script>
-  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
+  <script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+  <script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.js"></script>
 </body>
 </html>
 ```

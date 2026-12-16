@@ -5,7 +5,7 @@ description: "在句子或字段列表中以“已配齐 → 已交付配送”�
 
 # 变更记录
 
-:badge[sf-change]{variant=outline scheme=on-surface size=1/2} :badge[1.2.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-change]{value=1.2.5 variant=outline scheme=on-surface size=1/2}
 
 变更记录展示字段更新前后的值，例如“已配齐 → 已交付配送”。旧值颜色较浅，新值使用正文色和半粗体。不加徽标或删除线，避免行内出现多余框线，或让读者误以为旧值有误或已删除。空值显示为“空”。可用于时间线事件、日志的“变更”列、通知和版本历史。
 
@@ -115,12 +115,12 @@ description: "在句子或字段列表中以“已配齐 → 已交付配送”�
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-change>`，契约 `smart.change`，版本 `1.2.5` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 组件没有专用的屏幕阅读器角色；建议提供标签或 `aria-label`。长值折叠时，按 `Tab` 可聚焦“显示更改”按钮；按 `Enter` 或 `空格` 展开或收起值。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/change` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-change` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/change` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-change` |
 
 ## 另请参阅
 

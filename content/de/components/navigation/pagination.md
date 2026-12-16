@@ -6,7 +6,7 @@ profile: reference
 
 # Seitennavigation
 
-:badge[sf-pagination]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-pagination]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 Die Seitennavigation teilt lange Ergebnislisten auf, kennzeichnet die aktuelle Seite und ermöglicht den Wechsel zu einer benachbarten oder bestimmten Seite. Platzieren Sie sie direkt unter der Liste, zu der sie gehört.
 

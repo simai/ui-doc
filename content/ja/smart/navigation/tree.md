@@ -5,7 +5,7 @@ description: "フォルダーやサイト内セクションを階層で表示し
 
 # ツリー
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[2.5.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=2.7.0 variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 フォルダーとファイル、サイトのセクション、カタログのカテゴリーなどの階層を表示します。枝の開閉や項目の選択にはマウスとキーボードを使えます。各項目は[ツリーノード](#ツリーノード)です。短い平坦な一覧には通常のリスト、現在位置を示すパスには[パンくずリスト](/ja/smart/navigation/breadcrumbs/)を使います。
 
@@ -113,6 +113,15 @@ size は 1/2、1、2 の行高・文字・矢印・アイコンを決めます�
 :::example {id="smart-components/tree/sizes" label="三つのサイズ"}
 :::
 
+### 密度
+
+`data-sf-density` • [表示密度](/ja/guide/size-and-type/density/)
+
+コンパクト密度（画面またはパネルのルートに `data-sf-density="compact"`）では、ツリーの行がボタンや入力欄とともに一段階小さくなります。専用の密度属性はなく、明示した `size` が密度より優先されます。スマートフォンでは密度が効かないため、二つの例は同じ表示になります。
+
+:::example {id="smart-components/tree/density" label="標準密度とコンパクト" preview=inline}
+:::
+
 ### 静的なツリー
 
 `static` • [属性の一覧](#属性)
@@ -123,6 +132,16 @@ static は文書内の構造を全階層が見える入れ子リストで表示�
 :::
 
 ## 動作
+
+### データソースからのデータ
+
+`data-sf-source` • `data-sf-fields`
+
+属性 `data-sf-source` を指定すると、ツリーはサーバー上のデータソースを自分で読み込み、ブランチを開くたびに新たに読み込みます。最初のデータを取得している間は「読み込み中…」の行が表示され、`aria-busy` が付きます。読み込みに失敗すると、「ツリーを読み込めませんでした」と「再試行」（`{id: null}` を持つイベント `sf-tree-retry`）、「アクセス権がありません」、またはサーバーのメッセージが表示されます。レコードのない応答はエラーではなく空のツリーになります。データソースがない場合は、設定 `loading` とメソッド `loadFailed()` で同じ表示ができます。詳しくは[ページのデータ](/ja/guide/smart-components/data/#ページのデータ-data-sf-source)を参照してください。
+
+```html
+<sf-tree aria-label="セクション" data-sf-source="sections" data-sf-endpoint="/data"></sf-tree>
+```
 
 ### データとして渡す項目
 
@@ -220,6 +239,7 @@ items の到着を待つ間は行のスケルトンを表示します。マニ�
 | `size` | 文字列 | `1` | `1/2`, `1`, `2` | 行高、文字、アイコン、開閉矢印、階層の余白を揃えます。 |
 | `static` | 真偽値 | 偽 | — | ドキュメント内の構造を常に展開した入れ子リストで表示します。操作用の tree ロール、矢印、Tab 停止点はありません。 |
 | `reorder` | 真偽値 | 偽 | — | 行の前後やフォルダー内へ項目をドラッグして移動を要求できます。 |
+| `loading` | 真偽値 | 偽 | — | 最初の読み込み中。空のツリーの代わりに「読み込み中…」の行（sf-empty-state processing inline、語 `loading`）を表示し、`aria-busy` を付けます。`items` と `load-failed` で終了します。sf.data のデータソース（`data-sf-source`）は自動で設定します。 |
 | `accept-records` | 真偽値 | 偽 | — | 一覧からドラッグした application/x-sf-records+json のレコードを受け付けます。 |
 | `accept-files` | 真偽値 | 偽 | — | 端末からドロップしたファイルを受け付けます。 |
 | `selected` | 文字列 | 空 | — | 現在項目の ID。many の場合は最後に操作した項目。 |
@@ -246,6 +266,7 @@ items の到着を待つ間は行のスケルトンを表示します。マニ�
 | `focusEntry(args: object)` | オブジェクト | 行を必要に応じて描画し、フォーカスします。 |
 | `expandAll()` | オブジェクト | 無効な枝以外をすべて開き、開いた枝ごとに toggle を送ります。 |
 | `collapseAll()` | オブジェクト | 開いている枝をすべて閉じます。 |
+| `loadFailed(args: object)` | オブジェクト | 最初の読み込みに失敗し、表示するものがない場合。空のツリーの代わりに sf-list と同じエラー（sf-empty-state）を表示します。`error`：データソースが利用できない。「再試行」が `retry {id: null}` を送ります。`no-access`：アクセス権がない。`refused`：ホストのメッセージ（`text`）、押す操作はありません。次の `items` で消えます。sf.data のデータソース（`data-sf-source`）は自動で呼び出します。 |
 | `onToggle(handler: function, options?: object\|boolean)` | オブジェクト | sf-tree-toggle を購読し、行要素を最初の引数に渡します。 |
 
 #### イベント
@@ -257,7 +278,7 @@ items の到着を待つ間は行のスケルトンを表示します。マニ�
 | `sf-tree-open` | `{ id: any, value: string }` | 項目を開いたとき。 |
 | `sf-tree-select` | `{ ids: array, id: any, selected: boolean }` | 選択が変わったとき。ids は全選択、id は操作項目、selected は変更後の状態。 |
 | `sf-tree-toggle` | `{ id: any, open: boolean, value: string }` | 枝の開閉。 |
-| `sf-tree-retry` | `{ id: any, value: string }` | 遅延読み込みのエラーから再試行。アプリが子を読み込み新しい items を渡します。 |
+| `sf-tree-retry` | `{ id: any, value: string }` | 「再試行」（辞書 §5、`retry`）。遅延読み込みのブランチのエラー行では `{id, value}` で、ブランチは再び「読み込み中…」を表示し、ホストが子を読み込み直して新しい `items` を渡します。ツリー全体のエラー（`load-failed error`）では `{id: null, value: null}` で、ツリーは読み込みの行を表示し、ホストがツリーを読み直します（sf.data のデータソースはどちらも自動で行います）。イベントをキャンセルするとエラー行またはエラーのままになります。 |
 | `sf-tree-move` | `{ ids: array, parent: any, before: any, source: string }` | レコードの移動要求。parent が null なら最上位、before が null なら末尾です。 |
 | `sf-tree-attach` | `{ files: array, parent: any }` | ノードにファイルをドロップしたとき。 |
 | `sf-tree-window` | `{ first: number, last: number }` | 表示対象が 300 行を超えるツリーで描画範囲が変わったとき。 |
@@ -266,13 +287,13 @@ items の到着を待つ間は行のスケルトンを表示します。マニ�
 
 | | |
 |:---|:---|
-| タグ | `<sf-tree>`、契約 `smart.tree`、バージョン `2.5.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-tree>`、契約 `smart.tree`、バージョン `2.7.0` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="menu"` を出力すると読み込み中の領域を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ツリーとして読み上げられます。Tab、矢印、Home、End、Enter、スペース、先頭文字で操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree` |
 
 ### `<sf-tree-item>`
 
@@ -338,13 +359,13 @@ items の到着を待つ間は行のスケルトンを表示します。マニ�
 
 | | |
 |:---|:---|
-| タグ | `<sf-tree-item>`、契約 `smart.tree-item`、バージョン `1.3.5` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-tree-item>`、契約 `smart.tree-item`、バージョン `1.4.0` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="line"` を出力すると読み込み中の行を確保します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きのツリー項目です。矢印、Home、End、Enter、スペースで操作できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree-item` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree-item` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree-item` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree-item` |
 
 ## 関連項目
 

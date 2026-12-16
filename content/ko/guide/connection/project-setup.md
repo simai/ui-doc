@@ -56,6 +56,8 @@ distr/
 
 나머지 프레임워크 CSS와 JavaScript는 로더가 연결합니다.
 
+SIMAI Framework는 UTF-8 인코딩 페이지(`<meta charset="utf-8">`)만 지원합니다. windows-1251 같은 다른 인코딩은 지원하지 않습니다.
+
 ### 전역 설정
 
 | 설정 | 용도 | 기본값 |
@@ -72,14 +74,14 @@ distr/
 
 **코어 구성 파일은 `core.js`를 로드한 위치에서 가져옵니다.** 작은 진입 스크립트인 `core.js`는 규칙, 로더, 스마트 컴포넌트 기반을 자신과 같은 디렉터리에서 추가로 불러옵니다. `core.min.js`는 축소본을, `core.js`는 읽기 쉬운 파일을 선택합니다. 반면 로더는 유틸리티와 컴포넌트 모듈을 `sfPath`에서 가져옵니다. 서로 다른 배포본을 가리키면 한 페이지에 프레임워크 두 버전이 섞입니다. 두 주소 모두 같은 `distr/`를 가리키도록 하세요.
 
-**자체 호스팅 시에는 릴리스 식별자를 캐시 버전으로 사용하세요.** `cacheVersion`과 `pluginListVersion`에는 비어 있지 않은 문자열을 지정할 수 있습니다. 로더가 이 문자열을 `localStorage`의 값과 그대로 비교합니다([캐시와 URL 버전](/ko/guide/connection/loader/#캐시와-url-버전)). 프로젝트에 복사한 배포본에는 두 값 모두 `ui-22467e65a6a9` 같은 릴리스 식별자를 넣으세요. 릴리스를 바꿀 때 두 값도 함께 바꾸면 로더가 저장된 모듈 목록을 지우고 모듈 주소에 새 `sf_v` 매개변수를 붙입니다.
+**자체 호스팅 시에는 릴리스 식별자를 캐시 버전으로 사용하세요.** `cacheVersion`과 `pluginListVersion`에는 비어 있지 않은 문자열을 지정할 수 있습니다. 로더가 이 문자열을 `localStorage`의 값과 그대로 비교합니다([캐시와 URL 버전](/ko/guide/connection/loader/#캐시와-url-버전)). 프로젝트에 복사한 배포본에는 두 값 모두 `ui-87018fb0417e` 같은 릴리스 식별자를 넣으세요. 릴리스를 바꿀 때 두 값도 함께 바꾸면 로더가 저장된 모듈 목록을 지우고 모듈 주소에 새 `sf_v` 매개변수를 붙입니다.
 
 ```html
 <script>
   window.sfPath = '/assets/simai-framework/ui/distr/';
   window.SF_BOOT_CONFIG = {
-    cacheVersion: 'ui-22467e65a6a9',
-    pluginListVersion: 'ui-22467e65a6a9',
+    cacheVersion: 'ui-87018fb0417e',
+    pluginListVersion: 'ui-87018fb0417e',
   };
 </script>
 ```
@@ -109,11 +111,11 @@ SIMAI Framework: window.sfPath is not set and Core could not tell where it was l
 
 ```bash
 git clone https://github.com/simai/ui.git simai-ui
-git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
-# simai-ui/contracts/releases/ui-22467e65a6a9.lock.json의 runtime_sources.core.archive_sha256 및
+git -C simai-ui archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | shasum -a 256
+# simai-ui/contracts/releases/ui-87018fb0417e.lock.json의 runtime_sources.core.archive_sha256 및
 # 이 사이트 /ai/framework-lock.json의 runtime.ui.sha256 값과 비교합니다.
 mkdir -p public/assets/simai-framework/ui
-git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | tar -x -C public/assets/simai-framework/ui
+git -C simai-ui archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | tar -x -C public/assets/simai-framework/ui
 ```
 
 이제 배포본이 `public/assets/simai-framework/ui/distr/`에 있습니다.
@@ -121,12 +123,12 @@ git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 di
 CDN에 연결할 때는 npm 패키지 `@simai-studio/ui`의 버전을 아래 세 주소에 모두 동일하게 지정하세요.
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.js"></script>
 ```
 
-`5.20261203.445`은 릴리스 `ui-22467e65a6a9`의 npm 패키지 버전입니다. 다른 릴리스의 버전을 확인하고 커밋에서 버전을 계산하는 방법은 [npm 패키지](/ko/guide/connection/delivery/#npm-패키지)를 참고하세요. unpkg도 `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` 형식의 주소로 같은 파일을 제공합니다. 완성된 페이지는 빠른 시작의 [Core로 페이지 만들기](/ko/guide/introduction/quick-start/#core로-페이지-만들기)에서 확인하세요.
+`5.20261213.2224`은 릴리스 `ui-87018fb0417e`의 npm 패키지 버전입니다. 다른 릴리스의 버전을 확인하고 커밋에서 버전을 계산하는 방법은 [npm 패키지](/ko/guide/connection/delivery/#npm-패키지)를 참고하세요. unpkg도 `https://unpkg.com/@simai-studio/ui@5.20261213.2224/distr/` 형식의 주소로 같은 파일을 제공합니다. 완성된 페이지는 빠른 시작의 [Core로 페이지 만들기](/ko/guide/introduction/quick-start/#core로-페이지-만들기)에서 확인하세요.
 
 npm 패키지는 유틸리티, 일반 컴포넌트, 스마트 컴포넌트 모듈의 축소본만 제공하며 `.gz` 파일은 제공하지 않습니다. CDN에서 코어는 어느 형태로 연결해도 됩니다. 디버그 모드(`?sf-debug`, `data-sf-debug`, `minified: false`)도 작동합니다. 모듈의 읽기 쉬운 파일이 없으면 로더가 축소본을 사용합니다. 디버깅용 모듈 파일이 필요하면 전체 배포본을 자체 호스팅하세요([축소된 파일](/ko/guide/connection/loader/#축소된-파일)). 제품 패키지는 제품 배포본에 포함되며 [컴포넌트 패키지](/ko/guide/connection/loader/#컴포넌트-패키지)로 선언합니다.
 

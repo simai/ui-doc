@@ -6,7 +6,7 @@ profile: reference
 
 # Envoi de fichiers
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 Le contrôle de téléchargement de fichier accepte un ou plusieurs fichiers par le système de sélection ou de glisser et déposer. Il liste les fichiers sélectionnés et affiche leur progression de téléchargement. L'application envoie les fichiers dans sa propre demande.
 

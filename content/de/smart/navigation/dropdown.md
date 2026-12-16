@@ -5,7 +5,7 @@ description: "Einen oder mehrere Werte aus einer durchsuchbaren Liste mit Gruppe
 
 # Auswahlliste
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.25.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.25.3 variant=outline scheme=on-surface size=1/2}
 
 Mit einer durchsuchbaren Auswahlliste wählen Sie einen oder mehrere Werte aus. Sie eignet sich für mehr Optionen, als sich übersichtlich mit [Optionsfeldern](/de/smart/forms/radio/) oder [Kontrollkästchen](/de/smart/forms/checkbox/) darstellen lassen, und für ausgewählte Werte, die als Tags erscheinen sollen.
 
@@ -64,6 +64,18 @@ Bei Mehrfachauswahl hat jede Option ein Kontrollkästchen. Dadurch ist die Auswa
 Passen Sie das Feld mit `size="1/2"`, `1` (Standard) oder `2` an die übrigen Formularfelder an.
 
 :::example {id="smart-components/dropdown/sizes" label="Größen 1/2, 1 und 2"}
+:::
+
+### Dichte
+
+`data-sf-density` • [Dichte](/de/guide/size-and-type/density/)
+
+Bei kompakter Dichte – `data-sf-density="compact"` an der Wurzel des Bildschirms oder des
+Bereichs – sinken das Feld und die Listeneinträge zusammen mit Schaltflächen und Feldern um eine Stufe. Ein eigenes
+Dichteattribut gibt es nicht; ein ausdrückliches `size` hat Vorrang vor der Dichte. Auf dem Telefon sind beide
+Muster gleich: Dort wirkt die Dichte nicht.
+
+:::example {id="smart-components/dropdown/density" label="Normal und kompakt" preview=inline}
 :::
 
 ### Optionen im Raster
@@ -267,12 +279,12 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 | | |
 |:---|:---|
 | Tag | `<sf-dropdown>`, Vertrag `smart.dropdown`, Version `1.25.3` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Funktioniert in Studio, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Kein Ladeplatzhalter. Siehe [Platz vor dem Laden reservieren](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Wird als Kombinationsfeld angekündigt. Geben Sie eine Beschriftung oder ein `aria-label` an. Unterstützt Tab, Pfeil abwärts und aufwärts, Pos1, Ende, Bild ab, Bild auf, Eingabe, Leertaste und Escape. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/dropdown` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-dropdown` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/dropdown` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-dropdown` |
 
 ## Siehe auch
 

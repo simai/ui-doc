@@ -5,7 +5,7 @@ description: "Select independent options and submit the checked values with a fo
 
 # Checkbox
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Each checkbox can be selected or cleared independently. Use [radio buttons](/en/smart/forms/radio/) to select one option from a group or a [switch](/en/smart/forms/switch/) for a setting that takes effect immediately.
 
@@ -99,7 +99,14 @@ On a checkbox without `controls`, `indeterminate` displays the mixed state witho
 
 ### Option group
 
-Group related checkboxes in a `<fieldset>`. Put the shared question in `<legend>` and give each checkbox its own label. Using the same `name` for the group (`notifications[]` in the example) submits the checked values as a single list.
+Group related checkboxes in a `<fieldset>`: put the shared question in
+`<legend>`, and each checkbox keeps its own label. The same `name` on the
+checkboxes of a group (`notifications[]` in the example) collects the checked values into
+one list when the form is submitted. Check some options and click “Save”:
+the log shows the list that the form will send.
+
+:::example {id="smart-components/checkbox/group" label="Group in a form" preview=sandbox log_console=true log_open=false}
+:::
 
 ### Form value
 
@@ -194,12 +201,12 @@ Events fire on the element and bubble. The verbs in their names follow the [shar
 |  |  |
 | :--- | :--- |
 | Tag | `<sf-checkbox>`, contract `smart.checkbox` version `1.6.2` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product use has yet to be verified, and future releases may change its behavior. |
 | Before code loads | No initial placeholder. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a checkbox. Supply a label or `aria-label`. Keyboard support: `Tab`, `Space`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/checkbox` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-checkbox` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/checkbox` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-checkbox` |
 
 ## See also
 

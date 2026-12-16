@@ -6,7 +6,7 @@ profile: reference
 
 # Icône mise en avant
 
-:badge[sf-featured-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-featured-icon]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Une icône présente place un [icône](/fr/components/content/icons/) sur un fond coloré pour introduire une carte, une section, un état ou un état vide. Utilisez-en une au début d'un bloc de contenu. Une icône à l'intérieur d'une ligne de texte ou de bouton n'a pas besoin d'arrière-plan séparé.
 

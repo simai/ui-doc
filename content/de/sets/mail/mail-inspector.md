@@ -5,7 +5,7 @@ description: "Zeigt Kopfleiste, Pfad, Registerkarten, Abschnitte und Felder eine
 
 # E-Mail-Eigenschaften
 
-:badge[sf-mail-inspector]{variant=outline scheme=on-surface size=1/2} :badge[1.1.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-inspector]{value=1.1.5 variant=outline scheme=on-surface size=1/2}
 
 Im Eigenschaftenbereich konfigurieren Sie den ausgewählten Block in einem Formular mit Kopfzeile, Aktionen, Pfad, Tabs, Abschnitten und den Feldern des Editors. Die Anwendung liefert Werte, Fehler, Hilfetexte und Platzhalter in der Sprache der Person. Sie verwaltet die E-Mail-Daten und die Speicherung und prüft die Adressen. Der Eigenschaftenbereich meldet die Aktionen und zeigt das aktualisierte Formular an. Platzieren Sie ihn rechts neben der E-Mail-Arbeitsfläche.
 

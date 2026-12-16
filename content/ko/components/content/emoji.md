@@ -6,7 +6,7 @@ profile: reference
 
 # 이모지
 
-:badge[sf-emoji]{variant=outline scheme=on-surface size=1/2} :badge[1.1.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-emoji]{value=1.1.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-emoji`은 SIMAI Framework에서 지원 종료 예정입니다(C187 (8)). 2027년 1월 1일까지 기존 모양을 유지하며 페이지에서 처음 사용하면 `SF.deprecations`에 기록됩니다. 새 마크업에서는 텍스트 안에 이모지 문자를 그대로 넣으세요. 상태와 동작은 [아이콘](/ko/components/content/icons/)과 텍스트로 전달하세요.
 

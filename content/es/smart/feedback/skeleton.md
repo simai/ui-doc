@@ -5,7 +5,7 @@ description: "Reserva el espacio del contenido con figuras de la misma forma mie
 
 # Esqueleto de carga
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 El esqueleto de carga reserva el espacio del contenido mediante figuras grises para las líneas de texto, los avatares, las imágenes o las tarjetas. El lector ve la disposición desde el principio y la página conserva su posición cuando llegan los datos. Para esperar sin conocer la disposición, usa un [Indicador de carga](/es/smart/feedback/spinner/). Si conoces el porcentaje completado, usa una [Barra de progreso](/es/smart/feedback/progress-bar/).
 
@@ -130,12 +130,12 @@ El componente solo emite los eventos comunes del elemento base, descritos en [Mo
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-skeleton>`, contrato `smart.skeleton`, versión `1.3.3` |
-| Distribución | Versión de SIMAI Framework `ui-22467e65a6a9` |
+| Distribución | Versión de SIMAI Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No reserva espacio. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Carece de rol específico para el lector de pantalla. Añade una etiqueta o `aria-label` cuando haga falta contexto. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/skeleton` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-skeleton` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/skeleton` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-skeleton` |
 
 ## Véase también
 

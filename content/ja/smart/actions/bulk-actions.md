@@ -5,7 +5,7 @@ description: "選択件数と一括操作を一覧に表示します。全件選
 
 # 一括操作
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{value=1.4.1 variant=outline scheme=on-surface size=1/2}
 
 一覧で項目を選ぶと、選択した件数、最大三つの操作ボタン、残りをまとめる「⋯」メニュー、選択解除ボタンを表示します。表、カード、ギャラリー、ツリー、リストで共通に使えます。選択や操作の実行は一覧側が担当し、バーは選択状況、危険な操作の確認、結果を表示します。
 
@@ -185,12 +185,12 @@ preventDefault() でイベントをキャンセルすると要求は受理され
 | | |
 |:---|:---|
 | タグ | `<sf-bulk-actions>`、契約 `smart.bulk-actions`、バージョン `1.4.1` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きの領域です。Tab で全件選択、各操作、その他、選択解除へ移動し、Enter・スペースで実行します。メニューやダイアログ、入力欄の操作中を除き、一覧またはバー内の Escape で選択を解除します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/bulk-actions` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## 関連項目
 

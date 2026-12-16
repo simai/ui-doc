@@ -5,7 +5,7 @@ description: "Permite escribir un número o ajustarlo con los botones «−» y 
 
 # Cantidad
 
-:badge[sf-input-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.13.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-quantity]{value=1.13.2 variant=outline scheme=on-surface size=1/2}
 
 Este campo permite ajustar una cantidad pequeña en pasos: unidades en una cesta, número de invitados o registros por página. Puedes escribir el número o utilizar los botones «−» y «+». El control respeta los límites definidos.
 
@@ -13,7 +13,7 @@ Para marcado estático sin JavaScript, consulta [Cantidad con clases CSS](/es/co
 
 ## Ejemplo
 
-Cambie la cantidad en el carrito para volver a calcular el total de línea y el total de pedido. Para la pluma, el límite superior es el stock restante. El botón más está desactivado en ese límite. El registro de abajo muestra los eventos.
+Cambia la cantidad en el carrito para volver a calcular el total de línea y el total del pedido. Para el bolígrafo, el límite superior es el stock restante y el botón «+» está desactivado en ese límite. En el límite inferior, «−» se convierte en una papelera (`removable`): púlsala y la línea saldrá del carrito, y un mensaje ofrecerá «Deshacer». El registro de abajo muestra los eventos.
 
 :::example {id="smart-components/quantity/overview" label="Canasta" preview=sandbox log_console=true log_open=false}
 :::
@@ -235,13 +235,13 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 
 | | |
 | :--- | :--- |
-| Etiqueta | `<sf-input-quantity>`, contrato `smart.input-quantity` versión `1.13.1` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-input-quantity>`, contrato `smart.input-quantity` versión `1.13.2` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | De prueba: puede cambiar en las próximas versiones; funciona en la Estudio, no ha sido verificado en los productos. |
 | Antes de cargar el código | Mientras se carga el código, en el lugar del componente se muestra una plantilla «bloque» (el servidor escribe `data-sf-skeleton="block"`). Más detalles — [Caja antes del código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Suministrar una etiqueta o `aria-label`. Soporte de teclado: `Tab`, `↑`, `↓`, `PageUp`, `PageDown`, `Home`, `End`, `Enter` y `Esc`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-quantity` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-quantity` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-quantity` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-quantity` |
 
 ## Véase también
 

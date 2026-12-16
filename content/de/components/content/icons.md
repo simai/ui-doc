@@ -6,7 +6,7 @@ profile: reference
 
 # Symbole
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 Ein Symbol erleichtert das Erkennen einer Aktion oder eines Bereichs, etwa ein Papierkorb für „Löschen“ oder ein Zahnrad für „Einstellungen“. Verwenden Sie es neben einer Beschriftung oder allein in einer Schaltfläche, wenn es eindeutig verständlich ist. Für ein Symbol auf farbiger Fläche eignet sich das [hervorgehobene Symbol](/de/components/content/featured-icon/).
 

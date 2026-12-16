@@ -6,7 +6,7 @@ profile: reference
 
 # Sumário
 
-:badge[sf-outline]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-outline]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 O SIMAI Framework está descontinuando `sf-outline` porque seu nome coincide com a função de cor `--sf-outline`. As classes mantêm a aparência atual até 2027-01-01. O primeiro uso em cada página fica registrado em `SF.deprecations`. Para o sumário de uma página, use [Sumário](/pt-br/smart/navigation/contents/) (`<sf-contents>`), que indica a seção atual durante a rolagem.
 

@@ -5,7 +5,7 @@ description: "Il componente mostra il messaggio in composizione e permette di se
 
 # Area di lavoro dell’email
 
-:badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-canvas]{value=1.1.10 variant=outline scheme=on-surface size=1/2}
 
 L’area di lavoro mostra l’e-mail come apparirà ai destinatari. Comprende un’anteprima in un riquadro che impedisce l’esecuzione di script, un selettore della larghezza e avvisi per un’anteprima non aggiornata o un’e-mail troppo pesante. Sopra l’anteprima appaiono i contorni dei blocchi, una barra delle azioni e un albero navigabile da tastiera. L’applicazione fornisce l’HTML renderizzato e i relativi dati. L’area di lavoro comunica le azioni dell’utente. Posizionala al centro dell’editor di e-mail.
 

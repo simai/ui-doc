@@ -5,7 +5,7 @@ description: "Un pulsante accanto all’etichetta apre una breve spiegazione, an
 
 # Pulsante di aiuto «?»
 
-:badge[sf-help-mark]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-help-mark]{value=1.7.1 variant=outline scheme=on-surface size=1/2}
 
 Il pulsante «?» si trova accanto a un’etichetta. Premendolo si apre una breve spiegazione del campo o dell’impostazione. Per mostrare invece il nome di un pulsante con icona al passaggio del puntatore, usa le classi del [suggerimento](/it/components/overlays-media/tooltip/).
 
@@ -137,12 +137,12 @@ Gli eventi vengono emessi dall’elemento e risalgono il DOM. I verbi dei nomi s
 | | |
 |:---|:---|
 | Tag | `<sf-help-mark>`, contratto `smart.help-mark`, versione `1.7.1` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. Funziona in Studio. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Viene annunciato come pulsante. È consigliata un’etichetta o un nome tramite `aria-label`. Tasti supportati: `Invio`, barra spaziatrice, `Esc`, `Tab`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/help-mark` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-help-mark` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/help-mark` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-help-mark` |
 
 ## Vedi anche
 

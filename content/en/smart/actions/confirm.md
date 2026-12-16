@@ -5,7 +5,7 @@ description: "Ask for confirmation in context, explain the consequences, offer t
 
 # Confirmation
 
-:badge[sf-confirm]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-confirm]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Ask for confirmation where the user is working, for example before deleting a file in its row, removing a participant, or restoring a section’s appearance. Show what will happen, offer two answers, and indicate progress and the outcome. The page performs the action. A button click only reports the response.
 
@@ -230,13 +230,13 @@ Public variable names are stable. Set their values on the element or any ancesto
 
 | | |
 |:---|:---|
-| Tag | `<sf-confirm>`, contract `smart.confirm` version `1.6.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-confirm>`, contract `smart.confirm` version `1.6.2` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. The component may change in future releases and requires an application connected through a port. |
 | Before the code loads | No placeholder. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a group. The component supplies its own name. Keyboard controls: `Tab`, `Enter`, `Space`, and `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/confirm` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-confirm` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/confirm` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-confirm` |
 
 ## See also
 

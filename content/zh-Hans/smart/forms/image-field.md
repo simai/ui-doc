@@ -5,7 +5,7 @@ description: "提供选择一张图片：缩略图、名称和文件大小，替
 
 # 图片字段
 
-:badge[sf-input-image]{variant=outline scheme=on-surface size=1/2} :badge[1.10.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-image]{value=1.10.8 variant=outline scheme=on-surface size=1/2}
 
 图片字段接受一张图片，例如标志、封面、商品照片或员工头像。它显示缩略图、文件名、大小和“替换…”与“移除”按钮，支持拖入或粘贴文件。在字段内还可裁剪图片、设置焦点并填写说明。要处理多个文件，请使用[文件上传](/zh-hans/smart/forms/file-upload/)。
 
@@ -242,12 +242,12 @@ logo.addEventListener('sf-input-image-attach', async (event) => {
 | | |
 |:---|:---|
 | 标签 | `<sf-input-image>`，契约 `smart.input-image` 版本 `1.10.8` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：后续版本可能调整。已可在 Studio 中使用，尚未在产品中验证。 |
 | 代码加载前 | 代码加载期间，组件位置会显示块状占位元素（服务端输出 `data-sf-skeleton="block"`）。详见[代码加载前的占位框](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作一组。建议提供标签或 `aria-label`，支持 `Tab`、`Enter` 和空格键。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-image` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-image` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-image` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-image` |
 
 ## 另请参阅
 

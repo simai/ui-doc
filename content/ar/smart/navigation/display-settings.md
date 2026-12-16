@@ -5,7 +5,7 @@ description: "أتِح للزائر ضبط حجم النصّ ونظام الأل
 
 # إعدادات العرض
 
-:badge[sf-display-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-display-settings]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 يمكن للزوار تكبير النص، تبديل الألوان، زيادة التباعد، عرض الصور بتدرج رمادي أو إخفائها، وإيقاف الحركة عندما لا تلبي إعدادات الجهاز احتياجاتهم. توفر اللوحة كل خيار. يطبقها جوهر SIMAI Framework عبر الموقع، بما في ذلك الصفحات التي لا تحتوي على لوحة. استخدمه على المدارس أو المكتبات أو المواقع الحكومية التي تقدم وضع عرض منخفض الرؤية، أو حيثما يستفيد الزوار من التحكم في حجم النص والتباين. راجع [إعدادات العرض](/ar/guide/accessibility/display-settings/) لدوره في إمكانية الوصول إلى الموقع.
 
@@ -131,12 +131,12 @@ panel.addEventListener('sf-display-settings-change', (event) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-display-settings>`، عقد `smart.display-settings` الإصدار `1.3.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | تعرض كمجموعة. قم بتزويد تسمية أو `aria-label`. يصل علامة التبويب إلى الزناد وكل زر لوحة. أدخل أو الفضاء ينشطها. في وضع `disclosure`، يغلق Escape اللوحة المفتوحة ويعيد التركيز إلى الزناد. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/display-settings` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-display-settings` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/display-settings` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-display-settings` |
 
 ## انظر أيضًا
 

@@ -6,7 +6,7 @@ profile: reference
 
 # مقياس التقدّم
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 يقسم مقياس التقدم العملية إلى عشرة قطاعات، واحد لكل عشر نقاط مئوية. استخدمه عندما يكون شريط مستمر تجريديًا للغاية، مثل إكمال الملف الشخصي أو خطوات الإعداد. للحصول على قيمة متغيرة بسلاسة، استخدم [شريط التقدم](/ar/components/feedback/progress-bar/). مع `data-steps`، يعرض المقياس مستوى في 2  —  10 شرائح، مثل "4 of 5".
 

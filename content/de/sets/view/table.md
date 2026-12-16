@@ -5,7 +5,7 @@ description: "Zeigt serverseitige Datensätze in einer Tabelle mit Suche, Filter
 
 # Tabelle
 
-:badge[sf-view]{variant=outline scheme=on-surface size=1/2} :badge[1.42.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{variant=outline scheme=on-surface size=1/2} :badge[1.41.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view]{value=1.42.0 variant=outline scheme=on-surface size=1/2} :badge[sf-view-table]{value=1.41.0 variant=outline scheme=on-surface size=1/2}
 
 Die Datenansicht eignet sich für eine Verwaltungstabelle, in der viele Datensätze verglichen werden. Über der Tabelle stehen Suche und Filter, in den Zeilen die Auswahl und Aktionen und darunter die Seitennavigation. Benutzer können die Spalten anpassen. Die Anwendung verwaltet die Daten, Berechtigungen und Aktionen. Die Tabelle zeigt die gelieferten Daten an und meldet Benutzeranfragen.
 
@@ -384,7 +384,7 @@ table.addEventListener('sf-view-table-apply', async (event) => {
 
 ## API-Referenz
 
-Dieser Abschnitt stammt aus den Manifesten des Pakets `view` im Release `view-b3726e054f88` auf Basis des Framework-Releases `ui-22467e65a6a9`. Er wird mit dem Release aktualisiert. Korrigieren Sie die Beschreibung im Manifest.
+Dieser Abschnitt stammt aus den Manifesten des Pakets `view` im Release `view-b3726e054f88` auf Basis des Framework-Releases `ui-87018fb0417e`. Er wird mit dem Release aktualisiert. Korrigieren Sie die Beschreibung im Manifest.
 
 Zu jedem Attribut gehört eine gleichnamige Elementeigenschaft in camelCase. `search-placeholder` wird zu `searchPlaceholder`. Die Eigenschaft für `template` heißt `templateName`.
 

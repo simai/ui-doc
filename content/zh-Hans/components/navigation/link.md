@@ -6,7 +6,7 @@ profile: reference
 
 # 链接
 
-:badge[sf-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-link]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 链接指向其他页面、页内章节或文件。要在当前页面保存、提交或打开窗口，请使用[按钮](/zh-hans/components/actions/buttons/)。
 

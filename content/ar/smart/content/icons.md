@@ -5,7 +5,7 @@ description: "اعرض أيقونة من Material Symbols. يحمّل Loader ا�
 
 # الأيقونات
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.5 variant=outline scheme=on-surface size=1/2}
 
 عرض رمز رمز مادي واحد بالاسم وتحميل مجموعة الخطوط الفرعية المطلوبة فقط. تعيين الحجم والأسرة والتعبئة والوزن مع سمات على مقياس SIMAI Framework. للحصول على رمز قابل للتنفيذ، استخدم [أزرار أيقونة](/ar/smart/actions/icon-buttons/).
 
@@ -153,12 +153,12 @@ Framework Loader يشاهد كل `<sf-icon>` ويحمّل الخطوط التي 
 | | |
 |:---|:---|
 | الوسم | `<sf-icon>`، عقد `smart.icon`، الإصدار `1.4.5` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كصورة. تقديم تسمية أو `aria-label`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/icon` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-icon` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/icon` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-icon` |
 
 ## انظر أيضًا
 

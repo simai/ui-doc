@@ -46,7 +46,7 @@ Der Adminbereich verwendet kompakte Dichte. `data-sf-density="compact"` am Wurze
 
 | Teil | Komponente | Einstellung |
 |:---|:---|:---|
-| Titel, Pfad und Anzahl | [Seitenüberschrift](/de/smart/composite/page-header/) | `heading` und `count`. Den Pfad liefert [Breadcrumb-Navigation](/de/smart/navigation/breadcrumbs/) im Slot `path`. |
+| Titel, Pfad und Anzahl | [Seitenkopf](/de/smart/composite/page-header/) | `heading` und `count`. Den Pfad liefert die [Brotkrumennavigation](/de/smart/navigation/breadcrumbs/) im Slot `path`. |
 | Hauptaktion | [Schaltfläche](/de/smart/actions/buttons/) | In Slot `actions` mit gefülltem Hintergrund in der Primärfarbe. Eine solche Hauptaktion pro Seite. |
 | Zweitaktion | [Schaltfläche](/de/smart/actions/buttons/) | `appearance="outline"` `scheme="on-surface"` |
 | Suche | [Textfeld](/de/smart/forms/inputs/) | `input-type="search"`, `icon-start="search"`, `aria-label` |

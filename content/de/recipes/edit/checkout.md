@@ -72,6 +72,7 @@ Der Bestellabschluss auf der Website verwendet die normale Dichte. Wenn ein Mita
 | Schritte anzeigen und zu besuchten Schritten zurückkehren | [Schrittanzeige](/de/smart/navigation/steps/) | `navigation="visited"`, `current`. Auf dem Smartphone `layout="count"`. |
 | Versand und Zahlung in einer Liste, Preis und Dauer am Zeilenende | [Auswahl mit Karten](/de/smart/forms/input-choice/) | `layout="list"`, `items[].price`, `term`, `caption`, `badge` |
 | Nur verfügbare Tage anzeigen | [Datum](/de/smart/forms/datepicker/) | `min-date`, `max-date` |
+| Feiertag oder lagerfreier Tag im Kalender | [Datum](/de/smart/forms/datepicker/) | `holidays` – `{date, kind, name?}`: Der Tag wird mit einem Punkt markiert, sein Name steht als Zeile unter dem Raster |
 | Telefonnummer mit Flagge und Landesvorwahl | [Telefon](/de/smart/forms/country-code/) | `iso2="de"`, `preferred` |
 | Felder in einer Spalte | Seitenraster | `max-w-g8` |
 | „Zurück“ am Anfang, „Weiter“ am Ende | [Schaltfläche](/de/smart/actions/buttons/) | „Zurück“ verwendet `appearance="ghost"` und `scheme="on-surface"`. „Weiter“ ist die Hauptaktion. |

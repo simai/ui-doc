@@ -6,7 +6,7 @@ profile: reference
 
 # Area di testo
 
-:badge[sf-textarea]{variant=outline scheme=on-surface size=1/2} :badge[1.9.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-textarea]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 Usa un’area di testo per commenti, descrizioni o altri testi liberi con interruzioni di riga. Per un valore breve su una sola riga usa un [campo di testo](/it/components/forms/inputs/).
 

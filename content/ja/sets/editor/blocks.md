@@ -18,7 +18,7 @@ description: "独自のノード型を作成するためのテンプレート、
 
 SIMAI Frameworkのレポジトリに、[`kits/block/`](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block)：テンプレート、導入から始めるためのもの、生成ツール、開発者が自身のブロックで実行する検証が含まれています。このドキュメントは、`ui-1ed6b6c9a040`の元のファイルにまとめられています。これらのツールは、SIMAI Frameworkの元のファイル (`src/`)の外にあり、製品には含まれず、モジュールのバージョンも変更されません。
 
-これらの、完全に組込み機能で作成されたブロックの例は、`sample.quote`（著者からの引用）と`sample.cards`（データブロック：カタログ内の位置、バリエーション、レイアウトパラメータ、命名された場所、およびホストへの関連）です。これらは`src/core/kits/block/`にあり、提供範囲に含まれています：`distr/core/kits/block/sample-quote/`と`distr/core/kits/block/sample-cards/`が、`@simai-studio/ui`のパッケージに含まれています。ホストは、例えば`https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`のようなCDNからダウンロードできます。
+セットの機能だけで作られたブロックの例として、`sample.quote`（著者付きの引用）と `sample.cards`（データを持つブロック：カタログ内の位置、バリエーション、レイアウトのパラメーター、名前付きの配置場所、ホストとの連携）があります。これらは `src/core/kits/block/` にあり、配布物にそのまま含まれます。`@simai-studio/ui` パッケージの `distr/core/kits/block/sample-quote/` と `distr/core/kits/block/sample-cards/` です。ホストは CDN から読み込めます。例：`https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/kits/block/sample-quote/type.json`。
 
 ## クイックスタート
 
@@ -87,6 +87,11 @@ node kits/block/check.mjs ../acme-blocks/price-card
 | 全数 | `integer` 1 | 必要ない、必要ない。 `min` で、 `max` | 数のフィールド |
 | テキスト | `string` 2 | 必要ない、必要ない。 `max_length` (2000年まで) | テキストフィールド |
 | スイッチ | `boolean` 1 | ノー | スイッチ; `false` 記録されない |
+
+フィールドには二つの任意のキーがあります。
+
+- `property.format: "media"` — フィールドには、ホストが自分のストレージから入力できるアドレスが入ります。アップロードすると `media:<id>` 形式のリンクになります。このフィールドに通常のアドレスを入れても有効です。`content.figure` と `content.media` の `src`、`content.file` の `href` がこのように宣言されています。
+- `each: "column"` — 表の列ごとの値です。配列で、ブロックの表フィールドの列ごとに一つの要素を持ち、各要素はフィールドの種類に従います。使えるのは選択と整数だけで（それ以外は `editor_each_kind`）、表フィールドは同じブロック内の別フィールドである必要があり、そのフィールド自身であってはなりません（`editor_each_no_table`）。このフィールドは表と一緒に編集され、代わりのフォームフィールドはありません。配列の代わりに一つの値を指定することもでき、すべての列にその値を指定したものとして読み取られます。
 
 `owner` にはブロックの所有者（`<製品>/<名前>`）を指定します。組み込みフィールドの所有者は `simai/framework` です。別の所有者を指定すると `editor_owner_foreign` になります。ラベルはマニフェストに直接書かず、`words.json` に言語ごとの `label_key`、`help_key` と各選択肢の `<label_key>.<choice>` を定義します。ホストは他のコンポーネントと同じ方法でこれらの文言を登録します。
 

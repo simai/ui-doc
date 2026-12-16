@@ -233,7 +233,7 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 ### 按组件列出的旧名称
 
-本节根据 `ui-22467e65a6a9` 和各软件包发行版本的清单生成，随发行版同步更新。旧名称在最后一列所示日期前有效，使用情况会记入 `SF.deprecations`。新标记应使用第一列中的名称。
+本节根据 `ui-87018fb0417e` 和各软件包发行版本的清单生成，随发行版同步更新。旧名称在最后一列所示日期前有效，使用情况会记入 `SF.deprecations`。新标记应使用第一列中的名称。
 
 #### `<sf-accordion>`
 
@@ -251,13 +251,13 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `appearance` | `variant` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="clear"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-alert--error` | `sf-alert--danger` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-alert--neutral` | `sf-alert--clear` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `appearance` | `variant` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="clear"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `sf-alert--error` | `sf-alert--danger` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `sf-alert--neutral` | `sf-alert--clear` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 方法 `dismiss()` | `close()` | 用作别名 | — |
 
@@ -273,8 +273,8 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `hue` | `tone` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `tone="pink"` | `tone="rose"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `hue="pink"` | `hue="rose"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
@@ -296,13 +296,13 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status` | `scheme`：仅 `info`、`success`、`warning`、`error` 的值 | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-badge--error` | `sf-badge--danger` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status` | `scheme`：仅 `info`、`success`、`warning`、`error` 的值 | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `sf-badge--error` | `sf-badge--danger` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `icon-only` | `compact` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `sf-badge--icon-only` | `sf-badge--compact` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal" (or no appearance: tonal is the default)` | `appearance="main" (with a colour other than error)` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
@@ -317,17 +317,15 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-button--link` | `sf-button--ghost` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `appearance="link"` | `appearance="ghost"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `status="danger"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
@@ -356,14 +354,14 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `kind` | `variant` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `kind` | `variant` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
@@ -397,8 +395,8 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | 事件 `sf-chat-threads-open` | `sf-thread-list-select` | 用作别名 | — |
 | 事件 `sf-chat-threads-restore` | `sf-thread-list-unarchive` | 用作别名 | — |
 | 事件 `sf-chat-threads-apply` | `sf-thread-list-action` | 用作别名 | — |
@@ -451,8 +449,8 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `status` | `destructive` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | 新增 `state="waiting"` 和 `waiting-text` 属性 | 原有状态： `open`, `pending`, `accepted`, `declined`, `expired` | 仍可使用，使用情况记入 `SF.deprecations` | 2027-01-01 |
 
@@ -460,8 +458,8 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | 新增 `state="waiting"` 和 `waiting-text` 属性 | 原有状态： `open`, `pending`, `accepted`, `declined`, `expired` | 仍可使用，使用情况记入 `SF.deprecations` | 2027-01-01 |
 | 事件 `sf-confirm-change-answer` | `sf-change-confirm-accept` | 用作别名 | — |
 | 事件 `sf-confirm-change-answer` | `sf-change-confirm-decline` | 用作别名 | — |
@@ -479,11 +477,11 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="small"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `size="1"` | `size="medium"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="large"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `placement="inline-start"` | `placement="left"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `placement="inline-end"` | `placement="right"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="small"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `size="1"` | `size="medium"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="large"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `placement="inline-start"` | `placement="left"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `placement="inline-end"` | `placement="right"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | 事件 `sf-drawer-open` | `drawer:before-open` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 事件 `sf-drawer-opened` | `drawer:after-open` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 事件 `sf-drawer-close` | `drawer:before-close` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
@@ -495,9 +493,9 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `appearance="bordered"` | `appearance="outlined"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `appearance=band fill="--sf-surface-container-low (8)"` | `appearance=band fill="--sf-surface-container (12)"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | 事件 `change` | `sf-dropdown:change` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
@@ -549,9 +547,9 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `kind` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `file-size` | `size` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `kind="auto"` | `kind="default"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `file-size` | `size` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `kind="auto"` | `kind="default"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `target=""" (default, same tab)"` | `target="_blank (default)"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | 事件 `sf-file-preview-download` | `sf-file-preview:download` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 事件 `sf-file-preview-detach` | `sf-file-preview:remove` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
@@ -561,8 +559,8 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="1/3"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="1/3"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | 事件 `sf-file-upload-finished` | `sf-file-upload:complete` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 事件 `sf-file-upload-attached` | `sf-file-upload:file-add` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 事件 `sf-file-upload-completed` | `sf-file-upload:file-complete` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
@@ -584,7 +582,7 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `lightbox-class` | `root-class` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `lightbox-class` | `root-class` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `dots-type="primary-container"` | `dots-type="primary-dark"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `dots-type="primary"` | `dots-type="primary-light"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `dots-type="surface-container"` | `dots-type="light"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
@@ -677,9 +675,9 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | 事件 `sf-field-reset` | `sf-field:reset` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | `invalid` | `error` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | `icon-start` | `left-icon` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
@@ -788,7 +786,7 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `kind` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | 事件 `sf-list-item-open` | `sf-list-item-activate` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-list-timeline>`
@@ -836,13 +834,6 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `sf-modal--position-center` | `sf-modal--positon-center` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-left` | `sf-modal--positon-left` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-right` | `sf-modal--positon-right` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-top` | `sf-modal--positon-top` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 事件 `sf-modal-closed` | `modal:after-close` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 事件 `sf-modal-minimized` | `modal:after-hide` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 事件 `sf-modal-opened` | `modal:after-open` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
@@ -908,7 +899,7 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `surface-role` | `role` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `surface-role` | `role` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-profile-picker>`
 
@@ -924,10 +915,10 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `status` | `tone` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `text-position="top"` | `text-position="bottom"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `text-position="inline-end"` | `text-position="right"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 
@@ -935,8 +926,8 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `status="(no status)"` | `status="primary"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-progress-run>`
@@ -949,10 +940,10 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `status` | `tone` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-radio>`
 
@@ -986,7 +977,7 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `kind` | `variant` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-slider>`
 
@@ -1020,11 +1011,11 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `kind` | `variant` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `size` | `width` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `size` | `height` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `size` | `stroke-width` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `size` | `dot-radius` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `size` | `width` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `size` | `height` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `size` | `stroke-width` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `size` | `dot-radius` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `kind="arc"` | `kind="breathing"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="comet"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="dots"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
@@ -1060,11 +1051,11 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `kind` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `kind="default"` | `kind="quantity"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `kind="default"` | `kind="quantity"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `height` | `spacing` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
 | `sf-tag--appearance-outline` | `sf-tag--appearance-surface` | 正常运行，见 `SF.deprecations` | 2027-01-01 |
@@ -1075,34 +1066,34 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-toast>`
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `status` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="default"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `status="info"` | `status="primary"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-toast--neutral` | `sf-toast--default` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `sf-toast--info` | `sf-toast--primary` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `status` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="default"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `status="info"` | `status="primary"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `sf-toast--neutral` | `sf-toast--default` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `sf-toast--info` | `sf-toast--primary` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-tooltip>`
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-tree>`
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `selection="one"` | `selection="single"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
-| `selection="many"` | `selection="multiple"` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `selection="one"` | `selection="single"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
+| `selection="many"` | `selection="multiple"` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | 事件 `sf-tree-select` | `sf-tree-selection-change` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 事件 `sf-tree-move` | `sf-tree-records-drop` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | 事件 `sf-tree-attach` | `sf-tree-files-drop` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
@@ -1113,7 +1104,7 @@ ui-admin、bx-simai.main、bx-simai.property 和 Larena 的宿主代码仍监听
 
 | 名称 | 旧名称 | 状态 | 移除后 |
 |:---|:---|:---|:---|
-| `kind` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | 正常运行，见 `SF.deprecations` | 2026-12-31 |
 | 事件 `sf-tree-item-open` | `sf-tree-item-click` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 | `label` | `text` | 正常运行，见 `SF.deprecations` | 2026-12-01 |
 

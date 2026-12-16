@@ -6,7 +6,7 @@ profile: reference
 
 # File upload
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 The file upload control accepts one or more files through the system file picker or drag and drop. It lists selected files and displays their upload progress. The application sends the files in its own request.
 

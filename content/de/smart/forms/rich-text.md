@@ -5,7 +5,7 @@ description: "Erfasst Text mit Überschriften, Listen, Links und Zitaten. Das Er
 
 # Formatierter Text
 
-:badge[sf-input-rich]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-rich]{value=1.11.1 variant=outline scheme=on-surface size=1/2}
 
 Dieses Formularfeld bearbeitet Absätze, Überschriften der Ebenen 2 bis 4, Fett- und Kursivschrift, Links, Listen und Zitate. Die Werkzeugleiste bietet außerdem Rückgängig und Wiederholen. Der Wert enthält ausschließlich die erlaubten HTML-Tags. Für unformatierten Text verwenden Sie ein [mehrzeiliges Textfeld](/de/smart/forms/textarea/).
 
@@ -223,12 +223,12 @@ Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen dem [g
 | | |
 |:---|:---|
 | Tag | `<sf-input-rich>`, Vertrag `smart.input-rich` Version `1.11.1` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Experimentell: Kann sich in künftigen Versionen ändern. Die Komponente ist dokumentiert und mit einem eigenen Testszenario geprüft. Die Erprobung in Produkten steht noch aus. |
 | Vor dem Laden | Während der Code lädt, erscheint ein blockförmiger Platzhalter, wenn der Server `data-sf-skeleton="block"` ausgibt. Details: [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Der Screenreader liest das Element als Textfeld. Geben Sie eine Beschriftung oder `aria-label` an. `Tab` führt zur Werkzeugleiste (ein Tabstopp), danach zum Text und anschließend aus dem Feld heraus. `←`, `→`, `Home` und `End` wechseln die Schaltflächen. `Ctrl/Cmd+B` und `Ctrl/Cmd+I` schalten Fett und Kursiv um, `Ctrl/Cmd+K` öffnet das Linkfeld. `Ctrl/Cmd+Z` macht einen Schritt rückgängig, `Ctrl/Cmd+Shift+Z` und `Ctrl/Cmd+Y` wiederholen ihn. `Enter` übernimmt die Adresse im Linkfeld und `Esc` schließt das Feld. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-rich` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-rich` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-rich` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-rich` |
 
 ## Siehe auch
 

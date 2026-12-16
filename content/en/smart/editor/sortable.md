@@ -5,7 +5,7 @@ description: "Reorder items, move them between lists, or copy them from a librar
 
 # Drag and drop
 
-:badge[sf-sortable]{variant=outline scheme=on-surface size=1/2} :badge[1.7.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-sortable]{value=1.7.6 variant=outline scheme=on-surface size=1/2}
 
 Users can reorder list items, move them between lists in the same group, and copy them from a library using a mouse, pen, touch, or the keyboard. The component reports the user’s intent. The application updates the page and data.
 
@@ -187,12 +187,12 @@ Events bubble from the element. Event names use verbs from the [shared vocabular
 | | |
 |:---|:---|
 | Tag | `<sf-sortable>`, contract `smart.sortable` version `1.7.6` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Works in Studio and may change in future releases. Product use has yet to be verified. |
 | Before code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | The list has no intrinsic screen reader role. Supply a label or `aria-label`. Keyboard controls: `Space`, `Enter`, `↑`, `↓`, `←`, `→`, `Esc`, `Tab`, `+`, `Home`, and `End`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/sortable` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-sortable` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/sortable` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-sortable` |
 
 ## See also
 

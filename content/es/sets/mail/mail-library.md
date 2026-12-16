@@ -5,7 +5,7 @@ description: "Bloques para añadir al correo, agrupados por categoría y con bú
 
 # Biblioteca de bloques de correo
 
-:badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-library]{value=1.0.8 variant=outline scheme=on-surface size=1/2}
 
 La biblioteca agrupa por función los bloques disponibles. Ofrece filtros de categoría, búsqueda por nombre y descripción, y variantes de cabecera y pie. Al pulsar una fila, la biblioteca comunica la selección. La aplicación decide dónde insertar el bloque y modifica el correo. Coloca la biblioteca en la columna izquierda del editor.
 

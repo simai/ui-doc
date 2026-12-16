@@ -6,7 +6,7 @@ profile: reference
 
 # علامات التبويب
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.7.3 variant=outline scheme=on-surface size=1/2}
 
 تعرض علامات التبويب واحدة من عدة لوحات نظير في نفس المساحة. قم بتوفير سلسلة قصيرة أو ترميز طفل أو بيانات منظمة. تدعم علامات التبويب لوحة المفاتيح وتصفح قارئ الشاشة.
 
@@ -61,6 +61,18 @@ profile: reference
 استخدم `size` من `1/2` أو `1` (افتراضي) أو `2`. مع `type="underline"`، يحتوي التسمية على خط تحتي ولا يوجد حشو جانبي. الفجوات هي 20 و 24 و 32 بكسل على التوالي. يمكن النقر على ارتفاع التحكم 32 أو 40 أو 48 بكسل بالكامل، ويكون سمك الخط 2 أو 3 بكسل.
 
 :::example {id="smart-components/tabs/sizes" label="الحجم"}
+:::
+
+### الكثافة
+
+`data-sf-density` • [الكثافة](/ar/guide/size-and-type/density/)
+
+في الكثافة المضغوطة (`data-sf-density="compact"` على جذر الشاشة أو
+اللوحة) تنزل علامات التبويب درجة واحدة مع الأزرار والحقول. لا توجد سمة كثافة
+منفصلة؛ و`size` الصريح أقوى من الكثافة. على الهاتف النموذجان متطابقان: الكثافة
+لا تعمل هناك.
+
+:::example {id="smart-components/tabs/density" label="عادية ومضغوطة" preview=inline}
 :::
 
 ### الاتجاه
@@ -287,13 +299,13 @@ window.addEventListener('popstate', () => tabs.goTo(fromAddress()));
 
 | | |
 |:---|:---|
-| الوسم | `<sf-tabs>`، عقد `smart.tabs` الإصدار `1.7.0` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| الوسم | `<sf-tabs>`، عقد `smart.tabs` الإصدار `1.7.3` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | يحتفظ الخادم بمساحة مع هيكل عظمي كتلة (`data-sf-skeleton="block"`). انظر [المساحة المحجوزة قبل تحميل الكود](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | تعرض كعلامات تبويب. قم بتزويد ملصق أو `aria-label`. يدعم `Tab` و `←` و `→` و `↑` و `↓` و `Home` و `End` و `Enter` و `Space`. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tabs` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tabs` |
 
 ## انظر أيضًا
 

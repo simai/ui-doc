@@ -6,7 +6,7 @@ profile: reference
 
 # Finestra modale
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 Una finestra modale concentra l’attenzione su una sola attività, come confermare un’azione o compilare un breve modulo. Finché la finestra è aperta, la pagina sottostante non è accessibile. Per un processo lungo e autonomo usa una pagina dedicata. Per comunicare un messaggio senza richiedere una scelta usa una [notifica temporanea](/it/components/feedback/toast/).
 

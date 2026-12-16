@@ -6,7 +6,7 @@ profile: reference
 
 # Tabs
 
-:badge[sf-tabs]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tabs]{value=1.7.3 variant=outline scheme=on-surface size=1/2}
 
 Tabs show one of several peer panels in the same space. Supply a shorthand string, child markup, or structured data. Tabs support keyboard and screen reader navigation.
 
@@ -61,6 +61,18 @@ Choose between two styles.
 Use `size` of `1/2`, `1` (default), or `2`. With `type="underline"`, the label has an underline and no side padding. Gaps are 20, 24, and 32 px respectively. The whole 32, 40, or 48 px control height is clickable, and the underline is 2, 2, or 3 px thick.
 
 :::example {id="smart-components/tabs/sizes" label="Size"}
+:::
+
+### Density
+
+`data-sf-density` • [density](/en/guide/size-and-type/density/)
+
+In compact density (`data-sf-density="compact"` on the root of a screen or
+panel), tabs move down one step together with buttons and fields. There is no separate
+density attribute; an explicit `size` takes precedence over density. On phones both
+samples look the same: density does not apply there.
+
+:::example {id="smart-components/tabs/density" label="Regular and compact" preview=inline}
 :::
 
 ### Orientation
@@ -287,13 +299,13 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-tabs>`, contract `smart.tabs` version `1.7.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-tabs>`, contract `smart.tabs` version `1.7.3` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a block skeleton (`data-sf-skeleton="block"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Exposed as tabs. Supply a label or `aria-label`. Supports `Tab`, `←`, `→`, `↑`, `↓`, `Home`, `End`, `Enter`, and `Space`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tabs` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tabs` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tabs` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tabs` |
 
 ## See also
 

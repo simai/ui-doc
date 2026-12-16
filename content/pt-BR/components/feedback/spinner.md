@@ -6,7 +6,7 @@ profile: reference
 
 # Indicador giratório
 
-:badge[sf-loader]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-loader]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 O indicador giratório mostra que uma operação está em andamento quando a porcentagem concluída é desconhecida. Se ela for conhecida, use [barra de progresso](/pt-br/components/feedback/progress-bar/). Para um formulário ou cartão com layout previsível, use [esqueleto](/pt-br/components/feedback/skeleton/).
 

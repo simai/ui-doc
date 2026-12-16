@@ -6,7 +6,7 @@ profile: reference
 
 # 徽标
 
-:badge[sf-badge]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-badge]{value=1.15.1 variant=outline scheme=on-surface size=1/2}
 
 徽标在对象旁边显示简短状态、类别或计数器。它补充了主要内容，但不会替代按钮、过滤器或[通知](/zh-hans/components/feedback/alerts/)；对于无文本状态，可使用[状态点](/zh-hans/components/feedback/dot/)。
 
@@ -52,9 +52,9 @@ profile: reference
 
 ### 调色板中的颜色
 
-`--sf-badge-background-color`、`--sf-badge-color` · [参考](#变量)
+`sf-badge--<色调>` · [参考](#类名)
 
-从数据中获取的颜色——即目录分组、项目标签——请仅从静态色板中按色调名称获取：`teal`, `pink`, `violet`。徽标通过两个公共变量获取该颜色：填充——50色调在24级填充度（`--sf-teal-50--alfa-24`），文字——`--sf-on-surface`。因此徽标在浅色和深色主题下均能正确显示。徽标中不设置颜色代码（`#00838f`），状态（如成功、错误）请保留为状态类。布局信息请参见HTML选项卡。
+来自数据的颜色（如目录分组、项目标签）只能从[静态色板](/zh-hans/guide/colour/palettes/#静态调色板)中取，并使用色调类：`sf-badge--teal`、`sf-badge--pink`、`sf-badge--violet`，适用于从 `red` 到 `gray` 的十六个名称中的任意一个。该类自行设置填充——50 色调、填充级 24（`--sf-teal-50--alfa-24`）——以及文字颜色 `--sf-on-surface`，因此徽标在浅色和深色主题下显示一致。不要在徽标中使用自定义颜色代码（`#00838f`）；状态（成功、错误）请交给状态类：设置状态类时色调不生效。标记见 HTML 选项卡。
 
 :::example {id="components/badges/palette" label="配色板中的颜色徽标"}
 :::

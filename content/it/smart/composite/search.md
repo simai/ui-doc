@@ -5,7 +5,7 @@ description: "Apre una finestra con ricerca, filtri, risultati e azioni rapide t
 
 # Ricerca nel sito
 
-:badge[sf-search]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-search]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 La ricerca nel sito si apre dal pulsante nell’intestazione o con Comando/Ctrl+K e /. Mostra un campo arrotondato e i risultati su uno sfondo leggermente oscurato. Su telefono occupa tutto lo schermo con il campo in alto e un pulsante Indietro. Il sito fornisce i risultati tramite un indice JSON, una funzione o una sorgente collegata.
 
@@ -84,6 +84,14 @@ Quando il campo è vuoto sono disponibili ricerche recenti, ricerche frequenti e
 
 Durante la ricerca i risultati precedenti restano visibili con minore enfasi. Dopo un secondo compare «Ricerca…» con un indicatore; una risposta rapida li sostituisce subito. Una risposta vuota mostra «Nessun risultato per …» e propone ricerche frequenti. Una sorgente indisponibile permette di riprovare. Un rifiuto per mancanza di permessi mostra il relativo messaggio.
 
+Apri la ricerca nell’esempio e digita una parola: «медленно» risponde dopo tre
+secondi, «пусто» non trova nulla, «ошибка» mostra una sorgente non disponibile
+con «Riprova», «закрыто» mostra lo stato «accesso negato». Il registro mostra
+ogni richiesta alla sorgente e la sua risposta.
+
+:::example {id="smart-components/search/states" label="Attesa, risposta vuota ed errore" preview=sandbox log="sf-search-intent" log_console=true log_open=false}
+:::
+
 Sotto 60rem, su telefono o in un contenitore stretto, la finestra occupa tutto lo spazio e mostra «Indietro» accanto al campo.
 
 ### Dati
@@ -121,6 +129,17 @@ document.querySelector('sf-search').provider = async (query, {scope, signal}) =>
 - Dopo la digitazione viene chiamata con una pausa di 120 ms; la richiesta precedente viene annullata tramite signal.
 - scope indica il filtro scelto. Restituisci comunque tutti i gruppi per mantenere corretti i conteggi. Il componente applica il filtro.
 - Ogni risultato può avere id, group, title, path, href o action, icon (Material Symbols), shortcut e text. Il testo serve all’indice statico per cercare e non è visualizzato.
+
+### Ricerca da una sorgente dati
+
+`data-sf-source` • `data-sf-fields` • `data-sf-scope-field` • `data-sf-more`
+
+Con l’attributo `data-sf-source` la ricerca interroga da sola una sorgente sul server, se la pagina non ha collegato una propria porta: le parole vengono inviate come query di ricerca, i record diventano risultati secondo i ruoli della sorgente, `data-sf-scope-field` indica il campo dei gruppi filtro (se la sorgente supporta `aggregate`) e `data-sf-more` l’indirizzo della pagina con tutti i risultati. La sorgente salva le ricerche recenti nelle impostazioni personali, se supporta `settings`. Questa ricerca non offre ricerche frequenti, correzione dei refusi, anteprima e comandi. Per i dettagli vedi [Ricerca dalla sorgente](/it/guide/smart-components/data/#ricerca-dalla-sorgente).
+
+```html
+<sf-search data-sf-source="site-search" data-sf-endpoint="/data"
+           data-sf-scope-field="section" data-sf-more="/search/"></sf-search>
+```
 
 ### Collegare una sorgente di risultati
 
@@ -275,13 +294,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-search>`, contratto `smart.search`, versione `1.13.0` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-search>`, contratto `smart.search`, versione `1.14.0` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Dialogo con campo combobox e risultati in una listbox. Le frecce selezionano i risultati, Invio apre ed Escape cancella o chiude. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/search` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-search` |
 
 ## Vedi anche
 

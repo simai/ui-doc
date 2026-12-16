@@ -5,7 +5,7 @@ description: "Muestra las etapas de un proceso en orden, con los pasos completad
 
 # Pasos
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.5.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.5.1 variant=outline scheme=on-surface size=1/2}
 
 Usa los pasos para las etapas de un proceso que se completa en orden, como una compra, la configuración de un dominio o un asistente de instalación. Los pasos completados muestran una marca, el actual aparece resaltado y a continuación se muestran los pendientes. Para tareas que ejecuta un servidor, usa [Progreso de una ejecución](/es/smart/feedback/progress-run/). Para tareas que pueden completarse en cualquier orden, usa una lista.
 
@@ -174,12 +174,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 | | |
 |:---|:---|
 | Etiqueta | `<sf-steps>`, contrato `smart.steps` versión `1.5.1` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | El servidor reserva espacio mediante un bloque provisional (`data-sf-skeleton="block"`). Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Exponido como una lista. Proporciona una etiqueta o `aria-label`. Soporta `Tab`, `Enter` y `Space`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/steps` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-steps` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/steps` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-steps` |
 
 ## Véase también
 

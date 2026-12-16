@@ -5,7 +5,7 @@ description: "브랜드, 섹션 링크와 도구를 한 줄에 배치하는 사�
 
 # 사이트 헤더
 
-:badge[sf-header-site]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-site]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 사이트 헤더는 컨테이너 너비에 맞춰 브랜드, 섹션, 링크와 도구를 한 줄에 놓습니다. 좁은 화면에서는 섹션과 링크가 메뉴 버튼으로 여는 측면 패널로 이동합니다. 효과 카탈로그, 문서 사이트, 포털 등 SIMAI 사이트에서 같은 헤더를 사용합니다.
 
@@ -28,7 +28,7 @@ description: "브랜드, 섹션 링크와 도구를 한 줄에 배치하는 사�
     <a href="/docara/">Docara</a>
   </nav>
   <a slot="actions" href="https://github.com/simai">GitHub</a>
-  <sf-segmented slot="tools" appearance="track" theme-switch size="1/2" aria-label="테마"></sf-segmented>
+  <sf-segmented slot="tools" appearance="track" theme-switch aria-label="테마"></sf-segmented>
 </sf-header-site>
 ```
 
@@ -174,16 +174,16 @@ description: "브랜드, 섹션 링크와 도구를 한 줄에 배치하는 사�
 | | |
 |:---|:---|
 | 태그 | `<sf-header-site>`, 계약 `smart.header-site` 버전 `1.17.1` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 사이트 헤더로 읽으며 컴포넌트가 이름을 지정합니다. `Tab`으로 로고, 섹션, 링크, 도구를 차례로 이동합니다. 메뉴 버튼에서 `Enter` 또는 `스페이스`으로 패널을 열고 `Esc`로 닫아 포커스를 버튼으로 되돌립니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-site` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-site` |
 
 ## 함께 보기
 
 - [메뉴](/ko/smart/navigation/menu/) — 사이트 섹션을 가로나 세로로 배치
 - [사이드 패널](/ko/smart/overlays/drawer/) — 같은 공통 레이어 스택
-- [페이지 제목](/ko/smart/composite/page-header/) — 페이지 콘텐츠 위의 바
+- [페이지 헤더](/ko/smart/composite/page-header/) — 페이지 콘텐츠 위의 행입니다.
 - 레시피: [사이트 헤더](/ko/recipes/navigate/site-header/)

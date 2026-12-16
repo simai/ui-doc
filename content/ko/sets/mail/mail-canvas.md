@@ -5,7 +5,7 @@ description: "코드를 실행하지 않는 프레임에서 완성된 메일을 
 
 # 메일 캔버스
 
-:badge[sf-mail-canvas]{variant=outline scheme=on-surface size=1/2} :badge[1.1.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-canvas]{value=1.1.10 variant=outline scheme=on-surface size=1/2}
 
 캔버스는 수신자가 보게 될 이메일을 미리 보여 줍니다. 스크립트를 실행하지 않는 프레임에 미리보기를 표시하고, 위쪽에 너비 선택기와 미리보기가 오래되었거나 이메일 용량이 큰 경우의 알림을 표시합니다. 블록 테두리, 작업 표시줄, 키보드로 탐색할 수 있는 트리가 미리보기 위에 표시됩니다. 애플리케이션이 렌더링된 HTML과 관련 데이터를 제공하고, 캔버스는 사용자의 작업을 알립니다. 이메일 편집기 가운데에 배치하세요.
 

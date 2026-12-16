@@ -5,7 +5,7 @@ description: "Agrupe os blocos por categoria, permita buscá-los e escolha varia
 
 # Biblioteca de blocos de e-mail
 
-:badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-library]{value=1.0.8 variant=outline scheme=on-surface size=1/2}
 
 A biblioteca agrupa por finalidade os blocos disponíveis para um e-mail. Inclui filtros por categoria, busca por nome e descrição e variações de cabeçalho e rodapé. Cada linha informa a escolha do usuário. O aplicativo decide onde inserir o bloco e atualiza o e-mail. Coloque a biblioteca na coluna esquerda do editor.
 

@@ -5,7 +5,7 @@ description: "현재 언어 코드를 표시하는 버튼으로 사이트 언어
 
 # 언어 선택
 
-:badge[sf-language]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-language]{value=1.10.4 variant=outline scheme=on-surface size=1/2}
 
 헤더에서는 아이콘과 현재 언어 코드가 있는 버튼(예: ‘KO ▾’)으로 언어 메뉴를 엽니다. 언어가 8개 이상이면 검색창이 나타납니다. 설정 페이지에서는 모든 언어를 한 줄에 표시하거나 폼 필드로 배치할 수 있습니다. 사이트 헤더와 프로필 설정에 적합합니다.
 
@@ -88,6 +88,15 @@ BCP 47 언어 코드를 공백이나 쉼표로 구분해 전달합니다.
 `size`은 공통 크기 단계 `1/3`, `1/2`, `1`(기본), `2`, `3` 중 하나입니다. 버튼과 가로 전환기는 같은 크기의 [버튼](/ko/smart/actions/buttons/)와 높이가 같습니다. 메뉴 행은 `1/2`까지 낮은 단계, `1`부터 높은 단계를 사용합니다. 사이트 헤더에서는 인접한 테마 전환기와 같은 높이인 `1/2`을 사용하세요.
 
 :::example {id="smart-components/language/sizes" label="계단이 1/3 까지 3" preview=inline}
+:::
+
+### 밀도
+
+`data-sf-density` • [밀도](/ko/guide/size-and-type/density/)
+
+조밀한 밀도(화면 또는 패널의 루트에 `data-sf-density="compact"`)에서는 언어 전환기가 버튼, 필드와 함께 한 단계 내려갑니다. 별도의 밀도 속성은 없으며, 명시한 `size`가 밀도보다 우선합니다. 휴대전화에서는 밀도가 적용되지 않으므로 두 예시가 같습니다.
+
+:::example {id="smart-components/language/density" label="기본과 조밀" preview=inline}
 :::
 
 ## 상태
@@ -211,7 +220,7 @@ picker.addEventListener('change', (event) => {
 
 ### 지하실
 
-푸터에서는 `trigger="name"`이 현재 언어 이름을 주변 링크와 같은 크기와 색의 링크로 표시합니다. `size="1/2"`는 작은 푸터 글자에 맞습니다. 열리는 메뉴는 헤더 버튼과 같습니다.
+푸터에서는 언어가 다른 링크 옆에 놓입니다. `trigger="name"`은 현재 언어 이름을 그 자리의 색과 크기를 따르는 링크로 표시하므로, 작은 푸터 글자가 링크 크기도 정합니다. 열리는 메뉴는 헤더 버튼과 같습니다.
 
 :::example {id="smart-components/language/footer" label="지하실의 언어" preview=sandbox log="change" log_console=true log_open=false}
 :::
@@ -235,10 +244,11 @@ picker.addEventListener('change', (event) => {
 
 | 속성 | 타입 | 기본값 | 값 | 동작 |
 |:---|:---|:---|:---|:---|
-| `languages` | 문자열 | 비어 있음 | — | BCP 47 코드를 공백 또는 쉼표로 구분합니다(예: ru en de ar, pt-BR). 언어 자체 이름과 영어 이름을 제공합니다. 지원 언어는 번들(data/names.json, CLDR)에서, 나머지는 브라우저의 Intl.DisplayNames에서 가져옵니다. items가 있으면 이 속성을 대체합니다. |
-| `href` | 문자열 | 비어 있음 | — | 언어별 URL 템플릿에 `{code}`을 사용합니다. 예를 들어 /{code}/는 `/ru/`와 `/en/`이 됩니다. 항목의 `href`가 있으면 그대로 사용합니다. 주소가 있으면 현재 페이지 언어만 바꾸는 대신 해당 URL로 이동합니다. |
+| `languages` | 문자열 | 비어 있음 | — | 언어: 공백이나 쉼표로 구분한 BCP 47 코드(‘ru en de ar’, ‘pt-BR’). 각 언어는 자기 언어와 영어로 이름을 표시합니다. 지원하는 56개 언어의 이름은 컴포넌트에 포함되어 있고(`data/names.json`, CLDR), 그 밖의 언어는 브라우저가 이름을 정합니다(`Intl.DisplayNames`). `published`를 지정하면 이 속성을 대신하고, `items`를 지정하면 두 속성을 모두 대신합니다. |
+| `published` | 문자열 | 비어 있음 | — | 사이트에 게시된 언어 코드(‘en ru ar’, 각각 SIMAI 언어 등록부의 로캘, slug 또는 별칭): 현지화 표준(1.10.0) §6의 전환기입니다. 목록은 등록부(`SF.locales`, 코어)에서 가져옵니다. 게시된 언어를 등록부 순서대로, 각각 등록부에 있는 자기 언어 이름으로 표시하며, 등록부의 slug를 주소 세그먼트로(zh-Hans는 zh-hans), 등록부의 쓰기 방향을 사용합니다. 등록부에 없는 코드는 건너뜁니다(소유자 결정 C278). `languages`를 대신하며, `items`를 지정하면 두 속성을 모두 대신합니다. 등록부를 게시하지 않는 코어에서는 코드를 `languages`처럼 읽습니다. |
+| `href` | 문자열 | 비어 있음 | — | 각 언어의 사이트 주소 템플릿: `{code}`는 BCP 47 언어 코드, `{slug}`는 그 주소 세그먼트(등록부의 slug, `zh-hans`, 없으면 소문자 코드), `{path}`는 이 페이지 경로의 나머지입니다. ‘/{code}/’는 /ru/와 /en/이 됩니다. ‘/{slug}/{path}’는 현지화 표준(1.10.0) §6의 규칙입니다. /ru/framework/button/?tab=api#props에서 영어 행은 /en/framework/button/?tab=api#props로 이동합니다. 언어 세그먼트만 바뀌고 경로의 나머지, 쿼리, 앵커는 유지됩니다(페이지 경로가 언어로 시작하지 않으면 아무것도 유지하지 않음). 자체 `href`가 있는 언어는 그 값을 유지합니다. 주소가 있는 언어는 페이지에 적용하지 않고 그 주소로 이동하며, 메뉴 행은 실제 링크입니다. 이 `href`, `hreflang`을 가진 앵커이며 현재 페이지 언어에는 `aria-current="page"`가 붙습니다. |
 | `missing` | 문자열 | 비어 있음 | — | 현재 페이지 번역이 없는 언어 코드입니다(예: de fr). 해당 언어는 목록에 남고 ‘번역 없음 — 홈으로 이동’이 표시됩니다. 선택하면 해당 언어의 홈을 엽니다. |
-| `home` | 문자열 | 비어 있음 | — | missing에 지정된 언어의 홈 URL입니다. {code}가 있는 템플릿(예: /{code}/)입니다. 생략하면 해당 언어의 href로 이동합니다. |
+| `home` | 문자열 | 비어 있음 | — | 각 언어의 사이트 홈 주소를 `{code}` 또는 `{slug}`가 있는 템플릿(‘/{slug}/’)으로 지정합니다. `missing`에 있는 언어가 이동할 곳입니다. 생략하면 없는 언어는 자신의 `href`로 이동합니다. |
 | `mode` | 문자열 | `auto` | `auto`, `inline`, `menu`, `search`, `field` | 모드입니다. auto는 언어 두 개부터 코드 버튼과 메뉴(menu)를 표시하고, 여덟 개부터 검색 있는 메뉴(search)를 표시합니다. 휴대전화의 검색 메뉴는 하단 패널입니다. inline은 모든 언어가 보이는 세그먼트 전환기이며 방향키로 이동하고 Enter나 스페이스바로 선택합니다. field는 상단 레이블이 있는 폼 필드(sf-dropdown)입니다. menu와 search로 특정 모드를 고정할 수 있습니다. 모든 모드에서 언어가 하나면 표시하지 않습니다. |
 | `inline-max` | 정수 | `1` | 1부터 | auto에서 세그먼트 전환기를 표시할 최대 언어 수입니다. 기본값 1이면 두 언어부터 메뉴를 표시하므로 자동 세그먼트는 나타나지 않습니다. 설정 페이지에서 전환기를 표시하려면 mode=’inline’을 지정하세요. |
 | `search-from` | 정수 | `8` | 2 | `auto` 모드에서 검색 필드를 표시할 최소 언어 수입니다. |
@@ -276,19 +286,19 @@ picker.addEventListener('change', (event) => {
 
 | 이벤트 | `detail` | 발생 시점 |
 |:---|:---|:---|
-| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | 선택이 적용되기 전의 요청입니다. 취소하면 이전 언어로 돌아갑니다. 자체 라우터나 경로를 보존하는 Docara 페이지는 이를 취소하고 직접 이동합니다. 취소하지 않으면 선택한 코드가 값이 되고 `remember`이 저장합니다. 컴포넌트는 `href`로 이동하거나 `apply="page"`이면 페이지에 언어를 적용합니다. 이 이벤트를 구독하세요. |
+| `change` | `{ value: string, previous: string, href: string, dir: "ltr" \| "rtl", reason: "press" \| "api" }` | 언어가 선택되었습니다. 변경이 적용되기 전에 보내는 요청입니다. 취소하면 아무것도 바뀌지 않습니다(전환기가 되돌아감). 자체 라우터나 경로를 보존하는 Docara 페이지처럼 직접 이동하는 사이트는 이를 취소하고 이동합니다. 취소하지 않으면 값이 코드가 되고 `remember`가 이를 저장하며, 요소는 `href`로 이동하거나(새 탭에서 연 메뉴 링크 행은 change를 보내지 않음) `apply page`이면 페이지에 언어를 적용합니다. 연결할 이벤트 이름입니다. |
 
 ### 컴포넌트 정보
 
 | | |
 |:---|:---|
-| 태그 | `<sf-language>`, 계약 `smart.language` 버전 `1.9.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-language>`, 계약 `smart.language` 버전 `1.10.4` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 접근 가능한 이름이 지정된 전환기 그룹입니다. inline에서는 Tab으로 현재 항목에 진입하고 방향키와 Home/End로 포커스만 이동한 뒤 Enter나 스페이스바로 선택합니다. 메뉴에서는 Tab으로 버튼에 진입해 Enter 또는 스페이스바로 열고 방향키·글자로 이동해 Enter로 선택합니다. Escape로 닫으면 버튼으로 돌아갑니다. 열 때 선택 항목이 보이며 검색 없는 메뉴에서는 해당 행에, 검색 있는 메뉴에서는 검색창에 포커스가 갑니다. 아래쪽 화살표로 검색창에서 행으로 이동합니다. 휴대전화의 하단 패널(search-from 이상)에서는 키보드가 열리지 않도록 선택된 행에 포커스를 줍니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/language` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-language` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/language` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-language` |
 
 ## 함께 보기
 

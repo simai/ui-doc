@@ -6,7 +6,7 @@ profile: reference
 
 # Pasos de una instrucción
 
-:badge[sf-procedure]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-procedure]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Los pasos de una instrucción presentan una secuencia que se lee de arriba abajo, por ejemplo para instalar, configurar o migrar un sistema. Cada paso admite párrafos, listas, código u otro contenido. Un marcador circular en la primera línea contiene el número y una línea lo une con el siguiente marcador. No se necesita JavaScript: un contador CSS genera los números y un pseudoelemento dibuja la línea.
 

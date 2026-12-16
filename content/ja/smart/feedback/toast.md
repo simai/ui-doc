@@ -5,7 +5,7 @@ description: "作業を中断せずに、画面に重ねた短いメッセージ
 
 # トースト
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.4.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.4.11 variant=outline scheme=on-surface size=1/2}
 
 「変更を保存しました」「ファイルを削除しました — 元に戻す」のように、利用者の操作に対する短い結果を画面の隅に表示します。表示時間を指定すると自動で閉じます。
 
@@ -155,13 +155,13 @@ toast.onClose(() => console.log('通知を閉じました'));
 
 | | |
 |:---|:---|
-| タグ | `<sf-toast>`、契約 `smart.toast`、バージョン `1.4.10` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-toast>`、契約 `smart.toast`、バージョン `1.4.11` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ステータスメッセージとして読み上げられます。名前は自動で設定され、ボタンには `Tab` で移動できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/toast` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-toast` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/toast` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-toast` |
 
 ## 関連項目
 

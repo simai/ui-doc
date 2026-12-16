@@ -5,7 +5,7 @@ description: "人物や組織を写真、頭文字、アイコンで表します
 
 # アバター
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.8.8 variant=outline scheme=on-surface size=1/2}
 
 人物または組織の写真、頭文字、代替アイコンを表示します。接続状態や認証済みプロフィールの印も付けられます。リンク付き表示やグループには[アバターの組み合わせ](/ja/smart/content/avatars/)を使えます。
 
@@ -100,9 +100,9 @@ template="label" はアバターの横に heading の名前と description の 2
 
 `heading`, `meta`, `description` • [属性の一覧](#属性)
 
-template="card" では画像、heading、meta（または description）と meta-icon を組み合わせます。card-variant は square（正方形）または portrait（縦長）です。
+`template="card"` はカードです。画像、`heading`、アイコン `meta-icon` 付きの行 `meta`（または `description`）で構成します。`card-variant` は画像の比率を `square` または `portrait` で指定し、`image-alt` はその代替テキストです。写真がない場合も、カードは同じ比率で画像の領域を確保します。`heading` に名前があれば色付きの背景にイニシャルを表示し（`hue` が空なら `hue="auto"`）、名前がなければニュートラルな背景に人物のアイコンを表示します。
 
-:::example {id="smart-components/avatar/card" label="正方形と縦長のカード"}
+:::example {id="smart-components/avatar/card" label="写真ありと写真なしのカード" preview=sandbox}
 :::
 
 ### 頭文字の色
@@ -220,13 +220,13 @@ avatar.setAttribute('href', '/profiles/aoki/');
 
 | | |
 |:---|:---|
-| タグ | `<sf-avatar>`、契約 `smart.avatar`、バージョン `1.8.7` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-avatar>`、契約 `smart.avatar`、バージョン `1.8.8` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 操作のない場合は名前付き画像です。ラベルまたは aria-label を指定し、リンクやトリガーの場合は Tab で移動できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar` |
 
 ## 関連項目
 

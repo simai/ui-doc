@@ -5,7 +5,7 @@ description: "Rappresenta una persona o un’organizzazione con un’immagine, l
 
 # Avatar
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.8.8 variant=outline scheme=on-surface size=1/2}
 
 L’avatar identifica una persona o un’organizzazione tramite foto, iniziali o icona. Può indicare la presenza o un profilo verificato. Per collegamenti e gruppi di avatar già composti vedi [Gruppi di avatar](/it/smart/content/avatars/).
 
@@ -100,9 +100,9 @@ Con `template="label"` l’avatar è affiancato dal nome in `heading` e da una s
 
 `heading`, `meta`, `description` • [attributi](#attributi)
 
-Con `template="card"` ottieni una scheda con immagine, `heading` e una riga `meta` (o `description`), preceduta da `meta-icon`. Imposta `card-variant` su `square` o `portrait` per le proporzioni dell’immagine. Usa `image-alt` per il testo alternativo.
+Con `template="card"` ottieni una scheda con immagine, `heading` e una riga `meta` (o `description`), preceduta da `meta-icon`. Imposta `card-variant` su `square` o `portrait` per le proporzioni dell’immagine. Usa `image-alt` per il testo alternativo. Senza foto la scheda mantiene lo spazio dell’immagine con le stesse proporzioni: con un nome in `heading` mostra le iniziali su una tonalità (`hue="auto"` se `hue` è vuoto), senza nome un’icona di persona su un riempimento neutro.
 
-:::example {id="smart-components/avatar/card" label="Schede quadrate e verticali"}
+:::example {id="smart-components/avatar/card" label="Schede con e senza foto" preview=sandbox}
 :::
 
 ### Colore delle iniziali
@@ -220,13 +220,13 @@ Il componente non emette eventi propri. Per gli eventi comuni vedi [Modello del 
 
 | | |
 |:---|:---|
-| Tag | `<sf-avatar>`, contratto `smart.avatar`, versione `1.8.7` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-avatar>`, contratto `smart.avatar`, versione `1.8.8` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Un avatar statico è un’immagine con nome accessibile. La versione link o pulsante riceve il focus con Tab. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar` |
 
 ## Vedi anche
 

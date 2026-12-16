@@ -5,7 +5,7 @@ description: "データやマークアップから開閉できるセクション
 
 # アコーディオン
 
-:badge[sf-accordion]{variant=outline scheme=on-surface size=1/2} :badge[1.2.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-accordion]{value=1.2.6 variant=outline scheme=on-surface size=1/2}
 
 レコードの入力欄、設定、よくある質問など、一まとまりのコンテンツを複数のセクションに分け、見出しを押して個別に開閉できます。セクションはデータまたは `<details>` 要素で指定します。サイズ、外観、マーカー、一つだけ開くモードは CSS クラス版と共通です。同じ対象の異なるビューを切り替えるには[タブ](/ja/smart/navigation/tabs/)を使います。
 
@@ -177,12 +177,12 @@ faq.open(location.hash.slice(1));
 | | |
 |:---|:---|
 | タグ | `<sf-accordion>`、契約 `smart.accordion`、バージョン `1.2.6` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。Studio で動作します。製品での検証はこれからで、今後変更される場合があります。 |
 | コードの読み込み前 | コードの読み込み中は、サーバーが `data-sf-skeleton="block"` を出力してブロック状のプレースホルダーを表示します。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | アクセシブルな名前は自動で付きます。`Tab`、`Enter`、スペースキー、上下矢印キー、`Home`、`End` で操作できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/accordion` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-accordion` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/accordion` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-accordion` |
 
 ## 関連項目
 

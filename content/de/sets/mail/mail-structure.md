@@ -5,7 +5,7 @@ description: "Zeigt E-Mail-Einstellungen, Blockzeilen in Dokumentreihenfolge und
 
 # E-Mail-Struktur
 
-:badge[sf-mail-structure]{variant=outline scheme=on-surface size=1/2} :badge[1.1.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-structure]{value=1.1.2 variant=outline scheme=on-surface size=1/2}
 
 Der Strukturbereich zeigt die E-Mail-Einstellungen, eine Zeile pro Block in der Reihenfolge der E-Mail und eine Schaltfläche zum Hinzufügen von Blöcken. Er meldet die angeforderten Aktionen. Die Anwendung aktualisiert die E-Mail und liefert die Zeilen zurück. Platzieren Sie den Strukturbereich in der linken Spalte des Editors gleich neben der Bibliothek.
 

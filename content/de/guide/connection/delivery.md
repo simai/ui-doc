@@ -25,17 +25,17 @@ Smart-Komponenten verwenden für die Darstellung die Klassen der regulären Komp
 
 Ein Release entspricht einem Build-Commit in `ui`. Seine Kennung enthält die ersten zwölf Zeichen des Commit-Hashes:
 
-| Merkmal | Wert für Release `ui-22467e65a6a9` |
+| Merkmal | Wert für Release `ui-87018fb0417e` |
 | :--- | :--- |
-| Release-Kennung | `ui-22467e65a6a9` |
-| Vollständiger Commit von `ui` (eigene Kopie der Distribution und Festschreibung im Projekt) | `22467e65a6a9c6995d5157fc0ae0c2a9856d2d04` |
-| Version des npm-Pakets `@simai-studio/ui` (CDN-Adresse) | `5.20261203.445` |
-| Quellcommit von `ui-source` (`framework.lock.json` des Pakets) | `4b03a636dfc51e23d0976e230eca0d18730b031c` |
-| Commit des Build-Werkzeugs `ui-builder` | `58fc73027f3b40a9f6fcc82f67e89542e4f1fb05` |
-| Release-Eintrag | `contracts/releases/ui-22467e65a6a9.lock.json` im Repository `ui`, hinzugefügt mit Commit `8bceaf3ebea5a82395242fffb14067a875cfcc43` |
+| Release-Kennung | `ui-87018fb0417e` |
+| Vollständiger Commit von `ui` (eigene Kopie der Distribution und Festschreibung im Projekt) | `87018fb0417e44798c45131c1a679827e6b441eb` |
+| Version des npm-Pakets `@simai-studio/ui` (CDN-Adresse) | `5.20261213.2224` |
+| Quellcommit von `ui-source` (`framework.lock.json` des Pakets) | `39688984276b8cce34ef32fbf382f658c6909503` |
+| Commit des Build-Werkzeugs `ui-builder` | `3a4debeb5d0aed2d64b2f7821e8b8f5c522e76bc` |
+| Release-Eintrag | `contracts/releases/ui-87018fb0417e.lock.json` im Repository `ui`, hinzugefügt mit Commit `27bb15097d45e54650b6782e134a3e1c380eafb2` |
 | Für diesen Release gebautes Produktpaket `pro` | Quelle: `simai/ui-pro`, Commit `cfaab360bb397013e3eadec139b60b9d9b9f14e4` (siehe [Komponentenpakete für Produkte](/de/guide/introduction/structure/#komponentenpakete-für-produkte)) |
 
-**Die Release-Kennung ist kein Git-Tag.** Releases haben keinen Tag (im Release-Eintrag ist `tag` gleich `null`). Eine Adresse der Form `simai/ui@ui-22467e65a6a9` existiert daher nicht. Für die eigene Kopie verwenden Sie den vollständigen Commit, für CDN-Adressen die npm-Paketversion des Releases (siehe [npm-Paket](#npm-paket)).
+**Die Release-Kennung ist kein Git-Tag.** Releases haben keinen Tag (im Release-Eintrag ist `tag` gleich `null`). Eine Adresse der Form `simai/ui@ui-87018fb0417e` existiert daher nicht. Für die eigene Kopie verwenden Sie den vollständigen Commit, für CDN-Adressen die npm-Paketversion des Releases (siehe [npm-Paket](#npm-paket)).
 
 Für jeden Release enthält `ui/contracts/releases/` einen **Release-Eintrag** unter `ui-<Revision>.lock.json` (Schema `contracts/schema/framework-release-lock.v2.schema.json`). Er nennt die Release-Revision, den letzten schreibenden Commit für jeden Teil der Distribution (`distr` und `distr/smart`), die Revisionen des Quellcodes und des Build-Werkzeugs sowie die Prüfsummen der Archive. Damit lässt sich belegen, dass die Dateien auf dem Server genau dem geprüften Release entsprechen.
 
@@ -63,9 +63,9 @@ Die wichtigsten Felder im Release-Eintrag:
 **Release-Dateien abrufen.** Entnehmen Sie dem Repository `simai/ui` das Verzeichnis `distr/` beim vollständigen Release-Commit und gleichen Sie es mit dem Release-Eintrag ab:
 
 ```bash
-git archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
+git archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | shasum -a 256
 # entspricht runtime_sources.core.archive_sha256
-git rev-parse 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr
+git rev-parse 87018fb0417e44798c45131c1a679827e6b441eb:distr
 # entspricht runtime_sources.core.runtime_tree
 ```
 
@@ -77,18 +77,18 @@ Jeder **Build eines Produktpakets** erhält einen Paketnachweis mit den Prüfsum
 
 Jeder Release erscheint als npm-Paket [`@simai-studio/ui`](https://www.npmjs.com/package/@simai-studio/ui). Für die CDN-Einbindung liefern jsDelivr und unpkg die Dateien dieses Pakets unter Adressen mit der jeweiligen Paketversion aus.
 
-| CDN | Adresse des Verzeichnisses `distr/` im Release `ui-22467e65a6a9` |
+| CDN | Adresse des Verzeichnisses `distr/` im Release `ui-87018fb0417e` |
 | :--- | :--- |
-| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/` |
-| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/` |
+| jsDelivr | `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/` |
+| unpkg | `https://unpkg.com/@simai-studio/ui@5.20261213.2224/distr/` |
 
 Die Verzeichnisadresse wird als `window.sfPath` gesetzt. Darin liegen das Stylesheet und das Skript des Kerns unter `core/css/core.css` und `core/js/core.js` (siehe [Reihenfolge der Einbindung](/de/guide/connection/project-setup/#reihenfolge-der-einbindung)).
 
 **Paketversion.** Sie ergibt sich nach der Regel `5.<Jahr><Monat><Tag>.<Stunden><Minuten>` aus Datum und Uhrzeit des Release-Commits in UTC. Der letzte Teil hat keine führenden Nullen: Aus 09:05 UTC wird `905`, aus 15:59 UTC wird `1559`. Der Commit bestimmt den Release, die Version dient als seine Adresse in npm. Welcher Release einer Version entspricht, steht im Feld `simai` der Paketdatei `package.json`:
 
 ```bash
-npm view @simai-studio/ui@5.20261203.445 simai
-# { release: 'ui-22467e65a6a9', commit: '22467e65a6a9c6995d5157fc0ae0c2a9856d2d04' }
+npm view @simai-studio/ui@5.20261213.2224 simai
+# { release: 'ui-87018fb0417e', commit: '87018fb0417e44798c45131c1a679827e6b441eb' }
 ```
 
 **Paketinhalt.** Das Paket enthält das Release-Verzeichnis `distr/` mit zwei Unterschieden zum Repository `ui`. Der Kern (`distr/core/`) liegt vollständig in lesbarer und minifizierter Form vor. Module für Hilfsklassen, reguläre Komponenten und Smart-Komponenten gibt es nur minifiziert (`<Name>.min.css`, `<Name>.min.js`). Kopien mit der Endung `.gz` fehlen. Der Loader lädt Module standardmäßig minifiziert. Auch die Fehlersuche funktioniert: Fehlt eine lesbare Moduldatei, verwendet er die minifizierte. Lesbare Module erhalten Sie in der vollständigen Distribution im Repository `ui` (siehe [Minifizierte Dateien](/de/guide/connection/loader/#minifizierte-dateien)). Neben `distr/` liegt `package-manifest.json` mit Release, Commit, Version und SHA-256-Prüfsumme jeder Paketdatei im Format `sha256-…` für das Attribut `integrity`.

@@ -5,7 +5,7 @@ description: "view 组件集的 sf-view-board 按一个字段的值将记录分�
 
 # 看板
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 看板根据一个字段的值把记录分到不同列，例如按订单状态、选项、负责人或是/否分组。每张卡片代表一条记录。卡片移到另一列后，应用保存新的字段值。列标题区域显示名称、记录数和金额合计。记录需要按阶段流转时，可用看板来展示。
 
@@ -94,7 +94,7 @@ board.addEventListener('sf-view-board-move', async (event) => {
 
 ## API 参考
 
-本节根据组件集 `view` 的发行版 `view-b3726e054f88` 中的组件清单生成，对应的 Framework 发行标识为 `ui-22467e65a6a9`。本节随发行版更新，如需修正说明，请修改组件清单。
+本节根据组件集 `view` 的发行版 `view-b3726e054f88` 中的组件清单生成，对应的 Framework 发行标识为 `ui-87018fb0417e`。本节随发行版更新，如需修正说明，请修改组件清单。
 
 每个 HTML 属性都有对应的驼峰式元素属性，例如 `search-placeholder` 对应 `searchPlaceholder`。`template` 对应的元素属性名为 `templateName`。
 

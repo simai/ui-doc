@@ -6,7 +6,7 @@ profile: reference
 
 # Checkbox
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Use a checkbox to toggle an independent option or select multiple values from a list. For mutually exclusive choices, use [radio buttons](/en/components/forms/radio/). To apply a setting immediately, use a [switch](/en/components/forms/switch/).
 

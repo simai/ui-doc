@@ -5,7 +5,7 @@ description: "Présentez les rubriques de l’administration, le volet de naviga
 
 # Menu d’administration
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 Le menu d’administration organise la navigation autour d’une barre de sections et d’une colonne pour la section ouverte. Il donne accès à la recherche, aux favoris, aux notifications et au profil. L’application décide des informations et des actions disponibles. Le menu les demande et les affiche. Utilisez-le dans une interface d’administration ou dans une autre application à menu latéral. L’[en-tête de page](/fr/smart/composite/page-header/) affiche le titre, le nombre d’enregistrements et les actions de la page.
 
@@ -102,7 +102,7 @@ Sur un petit écran, le menu reste replié jusqu’à ce que la page définisse 
 
 ## Référence de l’API
 
-Cette référence est générée à partir du manifeste du composant dans le paquet `admin`, version `admin-5e9efe2d552a`, pour la version `ui-22467e65a6a9` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
+Cette référence est générée à partir du manifeste du composant dans le paquet `admin`, version `admin-5e9efe2d552a`, pour la version `ui-87018fb0417e` du framework. Corrigez les descriptions dans le manifeste pour qu’elles soient reprises à la prochaine publication.
 
 Chaque attribut correspond à une propriété de l’élément écrite en camelCase : `search-placeholder` donne `searchPlaceholder`. Pour l’attribut `template`, la propriété s’appelle `templateName`.
 

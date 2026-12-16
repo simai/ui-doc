@@ -5,7 +5,7 @@ description: "Reúne la ruta, el título, el botón para volver, los favoritos, 
 
 # Encabezado de página
 
-:badge[sf-header-page]{variant=outline scheme=on-surface size=1/2} :badge[1.12.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-page]{value=1.12.0 variant=outline scheme=on-surface size=1/2}
 
 La cabeza de la página de trabajo de la aplicación es el camino, el título, la estrella de la página seleccionada, las acciones de la página y sus pestañas SIMAI Pro, el correo no tiene barra superior: cada página comienza con este sombrero de trabajo, cerca de la zona de trabajo [El menú del administrador](/es/sets/admin/admin-menu/)El menú muestra dónde está la sección, el sombrero de la página y lo que se puede hacer en ella [El sombrero del sitio](/es/smart/composite/site-header/).
 
@@ -176,12 +176,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-header-page>`, contrato `smart.header-page` versión `1.12.0` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | Mientras el código se carga, se ve el diseño de bloque en la posición del componente `data-sf-skeleton="block"`Más detalles [Caja hasta el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | No hay función para el vector de pantalla; el nombre del componente lo pone él mismo; desde el teclado: `Tab` llega a la estrella y a la acción; `Enter` o `Barra espaciadora` pone y filma la estrella. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-page` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-page` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-page` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-page` |
 
 ## Véase también
 

@@ -5,7 +5,7 @@ description: "Affichez la part accomplie dans un anneau de la taille d’un cont
 
 # Anneau de progression
 
-:badge[sf-progress-ring]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-ring]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 L’anneau affiche une valeur de 0 à 100 dans un espace compact, par exemple dans un panneau latéral ou autour d’un avatar. Pour une tâche longue dans le corps de la page, utilisez [Barre de progression](/fr/smart/feedback/progress-bar/). Si vous savez seulement que le travail est en cours, utilisez [Indicateur de chargement](/fr/smart/feedback/spinner/).
 
@@ -173,12 +173,12 @@ Le composant ne définit pas d’événements spécifiques. Pour les événement
 | | |
 |:---|:---|
 | Balise | `<sf-progress-ring>`, contrat `smart.progress-ring`, version `1.8.1` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme une jauge. Donnez-lui un libellé ou un `aria-label`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-ring` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-ring` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-ring` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-ring` |
 
 ## Voir aussi
 

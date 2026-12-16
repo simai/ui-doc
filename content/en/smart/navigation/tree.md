@@ -5,7 +5,7 @@ description: "Display folders or sections in a hierarchy with expandable branche
 
 # Tree
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[2.5.0]{variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=2.7.0 variant=outline scheme=on-surface size=1/2} :badge[sf-tree-item]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 A tree presents a nested list, such as folders and files, site sections, or catalog categories. Users can expand branches and select items with a mouse or keyboard. Each entry is a [tree node](#tree-node), `<sf-tree-item>`. For a short flat collection, use an ordinary list. For the current page’s path, use [Breadcrumbs](/en/smart/navigation/breadcrumbs/).
 
@@ -113,6 +113,18 @@ Use `size` of `1/2`, `1` (default), or `2` for row height, text, arrows, and ico
 :::example {id="smart-components/tree/sizes" label="Three sizes"}
 :::
 
+### Density
+
+`data-sf-density` • [density](/en/guide/size-and-type/density/)
+
+In compact density (`data-sf-density="compact"` on the root of a screen or
+panel), tree rows move down one step together with buttons and fields. There is no separate
+density attribute; an explicit `size` takes precedence over density. On phones both
+samples look the same: density does not apply there.
+
+:::example {id="smart-components/tree/density" label="Regular and compact" preview=inline}
+:::
+
 ### Static tree
 
 `static` • [attribute reference](#attributes)
@@ -123,6 +135,16 @@ Use `static` for a directory structure in documentation. All levels appear in a 
 :::
 
 ## Behavior
+
+### Data from a source
+
+`data-sf-source` • `data-sf-fields`
+
+With the `data-sf-source` attribute, the tree reads a source on the server itself and expands branches with new reads. While the first batch is on its way, a “Loading…” row and `aria-busy` are shown. If the read fails, it shows “Couldn't load tree” with “Retry” (the `sf-tree-retry` event with `{id: null}`), “No access”, or the server's message; a response without records shows an empty tree, not an error. Without a source, the `loading` setting and the `loadFailed()` method turn on the same states. See [Page data](/en/guide/smart-components/data/#page-data-data-sf-source) for details.
+
+```html
+<sf-tree aria-label="Sections" data-sf-source="sections" data-sf-endpoint="/data"></sf-tree>
+```
 
 ### Items from data
 
@@ -220,6 +242,7 @@ While waiting for records, the component shows a skeleton derived from its examp
 | `size` | string | `1` | `1/2`, `1`, `2` | The rows' step on the size ladder: the chevron's column and the type icon are the icon of the step, the row its control height, the name its text; the level step follows (column + row gap) |
 | `static` | boolean | false | — | A structure shown in text, for documentation: a nested list (not role tree), every level shown, no chevrons, no Tab stop, no hover, rows the height of a text line, names in the code face, notes after them. The class markup is .sf-tree--static |
 | `reorder` | boolean | false | — | An entry can be dragged to another place in the tree: before or after a row, or into a folder or a page; the tree asks with move {ids, parent, before} and moves nothing itself |
+| `loading` | boolean | false | — | First read on its way: instead of an empty tree, a “Loading…” row (sf-empty-state processing inline, the `loading` word) and `aria-busy`. `items` and `load-failed` end it; an sf.data source (`data-sf-source`) sets it itself. |
 | `accept-records` | boolean | false | — | An entry takes records dragged from a list (application/x-sf-records+json) |
 | `accept-files` | boolean | false | — | An entry takes files dragged from the computer |
 | `selected` | string | empty | — | The current entry's id (§18.2); with selection many, the one pressed last |
@@ -246,6 +269,7 @@ Each attribute has a corresponding camelCase property on the element. For exampl
 | `focusEntry(args: object)` | object | Moves the focus to an entry, drawing it first when the window holds it out |
 | `expandAll()` | object | Opens every branch that is not disabled; toggle for each that opened |
 | `collapseAll()` | object | Closes every open branch |
+| `loadFailed(args: object)` | object | The first read failed and there is nothing to show: instead of an empty tree, an error like in sf-list (sf-empty-state). `error`: the source is unavailable, “Retry” sends `retry {id: null}`; `no-access`: no access; `refused`: the host's message (`text`), nothing to press. The next `items` clear it. An sf.data source (`data-sf-source`) calls it itself. |
 | `onToggle(handler: function, options?: object\|boolean)` | object | Adds a listener for sf-tree-toggle from any item in the tree; the handler is called with (item, detail, event). |
 
 #### Events
@@ -257,7 +281,7 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 | `sf-tree-open` | `{ id: any, value: string }` | A press on an entry's name, or Enter on a leaf without a link (vocabulary 1.1.5 §5 open) |
 | `sf-tree-select` | `{ ids: array, id: any, selected: boolean }` | The selection changed: ids is the whole selection, id the entry pressed and selected whether it is now selected (vocabulary §5 select) |
 | `sf-tree-toggle` | `{ id: any, open: boolean, value: string }` | A branch opened or closed (vocabulary §5 toggle) |
-| `sf-tree-retry` | `{ id: any, value: string }` | Retry on a lazy branch’s error row returns it to Loading. The host loads its children again and supplies new items. |
+| `sf-tree-retry` | `{ id: any, value: string }` | “Retry” (vocabulary §5, `retry`): in the error row of a lazy branch, `{id, value}`; the branch shows “Loading…” again, and the host loads its children again and supplies new `items`. In the error of the whole tree (`load-failed error`), `{id: null, value: null}`; the tree shows a loading row, and the host reads the tree again (an sf.data source does both itself). Canceling the event keeps the error row or the error. |
 | `sf-tree-move` | `{ ids: array, parent: any, before: any, source: string }` | Records dragged from a list were dropped on an entry, or an entry of the tree was dragged to another place (reorder): the request to move them -- into parent (null: the top level), before the entry before (null: at the end) (vocabulary §5 move); the tree moves nothing itself |
 | `sf-tree-attach` | `{ files: array, parent: any }` | Files were dropped on an entry: the request to attach them there (vocabulary §5 attach); the tree uploads nothing itself |
 | `sf-tree-window` | `{ first: number, last: number }` | With more than 300 visible entries, which of them are drawn (§18.4) |
@@ -266,13 +290,13 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-tree>`, contract `smart.tree` version `2.5.0` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-tree>`, contract `smart.tree` version `2.7.0` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a menu skeleton (`data-sf-skeleton="menu"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Named tree. Supply a label or `aria-label`. Supports `Tab`, `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `Space`, and typeahead. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree` |
 
 ### `<sf-tree-item>`
 
@@ -338,13 +362,13 @@ Events fire on the element and bubble. Event names use the [shared vocabulary](/
 
 | | |
 |:---|:---|
-| Tag | `<sf-tree-item>`, contract `smart.tree-item` version `1.3.5` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-tree-item>`, contract `smart.tree-item` version `1.4.0` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. May change in future releases. Documented and tested in its own scenario, with product verification pending. |
 | Before the code loads | The server reserves space with a line skeleton (`data-sf-skeleton="line"`). See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Tree item. Supply a label or `aria-label`. Supports `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, and `Space`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/tree-item` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-tree-item` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/tree-item` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-tree-item` |
 
 ## See also
 

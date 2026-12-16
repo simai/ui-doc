@@ -5,7 +5,7 @@ description: "Represent a person or organization with an image, initials, or ico
 
 # Avatar
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.8.8 variant=outline scheme=on-surface size=1/2}
 
 An avatar identifies one person or organization by a photo, initials, or a placeholder icon. It can also show presence or a verified profile mark. See [Avatars](/en/smart/content/avatars/) for preset combinations with a link or group.
 
@@ -100,9 +100,14 @@ The phrase becomes part of the button name, such as “Anna Bell, 3 unread.” T
 
 `heading`, `meta`, `description` • [reference](#attributes)
 
-`template="card"` displays an image, `heading`, and `meta` (or `description`) with a `meta-icon`. `card-variant` sets the image proportions to `square` or `portrait`. Set `image-alt` for alternative text.
+`template="card"` displays an image, `heading`, and a `meta` line (or
+`description`) with a `meta-icon`. `card-variant` sets the image
+proportions to `square` or `portrait`, and `image-alt` sets its alternative
+text. Without a photo, the card keeps the image area at the same proportions: with
+a name in `heading`, it shows initials on a hue (`hue="auto"` if `hue` is empty); without
+a name, a person icon on a neutral fill.
 
-:::example {id="smart-components/avatar/card" label="Square and portrait cards"}
+:::example {id="smart-components/avatar/card" label="Cards with and without a photo" preview=sandbox}
 :::
 
 ### Initials color
@@ -220,13 +225,13 @@ The component defines no events of its own. See [Component model](/en/guide/smar
 
 | | |
 |:---|:---|
-| Tag | `<sf-avatar>`, contract `smart.avatar`, version `1.8.7` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-avatar>`, contract `smart.avatar`, version `1.8.8` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product verification is pending, and future releases may change the component. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as an image. Provide a label or `aria-label`. Keyboard: `Tab`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar` |
 
 ## See also
 

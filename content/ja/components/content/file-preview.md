@@ -6,7 +6,7 @@ profile: reference
 
 # ファイルプレビュー
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 プレビューでは、選択またはアップロードされたファイルを1行で表示します：ファイルの種類アイコンまたはサムネイル、ファイル名、サイズ、およびファイルに関する操作。フォームの送信前に選択されたファイルや添付ファイルの一覧表示に使用します。アップロード中の進捗や再送は、[ファイルのアップロード](/ja/components/forms/file-upload/)で表示されます。
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Arborescence
 
-:badge[sf-tree]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tree]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Une arborescence représente une hiérarchie de dossiers, de rubriques ou de catégories. L’utilisateur peut déplier ou replier chaque branche. Pour la navigation du site avec des sous-menus, utilisez [menu](/fr/components/navigation/menu/). Pour deux niveaux, [liste](/fr/smart/content/list-item/) suffit généralement.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # プレースホルダー
 
-:badge[sf-placeholder]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-placeholder]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 フィルダは空の状態を説明します：データが存在しない、検索結果が見つからない、またはセクションが未入力です。データの読み込みを待つ際には、[スケルトン](/ja/components/feedback/skeleton/)を使用し、空の状態は使用しないでください。準備中（ロード中）の状態は、ロードインジケーターまたはパーセンテージを表す円のサインを使用し、準備完了の理由はボタン付きの[スマートコンポーネント「空の状態」](/ja/smart/feedback/empty-state/)（`kind="processing"`, `value`）で表示します。
 

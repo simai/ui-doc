@@ -56,6 +56,10 @@ Dans la couche `sf.base`, la feuille définit pour `body` le fond `--sf-surface-
 
 Le chargeur récupère les autres fichiers CSS et JavaScript du framework.
 
+SIMAI Framework ne prend en charge que les pages encodées en UTF-8
+(`<meta charset="utf-8">`) ; les autres encodages, par exemple windows-1251, ne
+sont pas pris en charge.
+
 ### Paramètres globaux
 
 | Paramètre | Rôle | Valeur par défaut |
@@ -72,14 +76,14 @@ Ces paramètres déterminent la provenance des ressources et la gestion du cache
 
 **Core charge ses modules au même emplacement que `core.js`.** Le petit script d’entrée charge les règles, le chargeur et le socle commun depuis son dossier. Une entrée minifiée charge des modules minifiés et une entrée lisible des modules lisibles. Le chargeur utilise `sfPath` pour les utilitaires et les composants. Pointez les deux URL vers le même dossier `distr/` pour éviter de mélanger deux versions dans une page.
 
-**Pour vos fichiers hébergés, utilisez l’identifiant de version pour les deux clés de cache.** Le chargeur accepte des chaînes non vides pour `cacheVersion` et `pluginListVersion` et les compare directement aux valeurs de `localStorage`. Affectez aux deux l’identifiant de version, par exemple `ui-22467e65a6a9`. Modifiez les deux à chaque mise à jour. Le chargeur efface alors les listes de modules enregistrées et ajoute un nouveau paramètre `sf_v` aux URL. Voir le [cache et les versions des URL](/fr/guide/connection/loader/#cache-et-versions-des-url).
+**Pour vos fichiers hébergés, utilisez l’identifiant de version pour les deux clés de cache.** Le chargeur accepte des chaînes non vides pour `cacheVersion` et `pluginListVersion` et les compare directement aux valeurs de `localStorage`. Affectez aux deux l’identifiant de version, par exemple `ui-87018fb0417e`. Modifiez les deux à chaque mise à jour. Le chargeur efface alors les listes de modules enregistrées et ajoute un nouveau paramètre `sf_v` aux URL. Voir le [cache et les versions des URL](/fr/guide/connection/loader/#cache-et-versions-des-url).
 
 ```html
 <script>
   window.sfPath = '/assets/simai-framework/ui/distr/';
   window.SF_BOOT_CONFIG = {
-    cacheVersion: 'ui-22467e65a6a9',
-    pluginListVersion: 'ui-22467e65a6a9',
+    cacheVersion: 'ui-87018fb0417e',
+    pluginListVersion: 'ui-87018fb0417e',
   };
 </script>
 ```
@@ -109,11 +113,11 @@ Récupérez les fichiers depuis `simai/ui` au commit de publication complet. Ava
 
 ```bash
 git clone https://github.com/simai/ui.git simai-ui
-git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | shasum -a 256
-# correspond à runtime_sources.core.archive_sha256 dans simai-ui/contracts/releases/ui-22467e65a6a9.lock.json
+git -C simai-ui archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | shasum -a 256
+# correspond à runtime_sources.core.archive_sha256 dans simai-ui/contracts/releases/ui-87018fb0417e.lock.json
 # et à runtime.ui.sha256 dans le fichier /ai/framework-lock.json du site de documentation
 mkdir -p public/assets/simai-framework/ui
-git -C simai-ui archive --format=tar 22467e65a6a9c6995d5157fc0ae0c2a9856d2d04 distr | tar -x -C public/assets/simai-framework/ui
+git -C simai-ui archive --format=tar 87018fb0417e44798c45131c1a679827e6b441eb distr | tar -x -C public/assets/simai-framework/ui
 ```
 
 Le dossier obtenu est `public/assets/simai-framework/ui/distr/`.
@@ -121,12 +125,12 @@ Le dossier obtenu est `public/assets/simai-framework/ui/distr/`.
 Pour le CDN, utilisez la même version de `@simai-studio/ui` dans les trois URL :
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.css">
-<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/';</script>
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.css">
+<script>window.sfPath = 'https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/';</script>
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.js"></script>
 ```
 
-La version `5.20261203.445` correspond à `ui-22467e65a6a9`. Le [paquet npm](/fr/guide/connection/delivery/#paquet-npm) décrit la règle de correspondance entre commits de publication et numéros de version. Le même paquet est disponible sur unpkg avec des URL telles que `https://unpkg.com/@simai-studio/ui@5.20261203.445/distr/`. Le [démarrage rapide](/fr/guide/introduction/quick-start/#créer-une-page-avec-core) donne une page complète.
+La version `5.20261213.2224` correspond à `ui-87018fb0417e`. Le [paquet npm](/fr/guide/connection/delivery/#paquet-npm) décrit la règle de correspondance entre commits de publication et numéros de version. Le même paquet est disponible sur unpkg avec des URL telles que `https://unpkg.com/@simai-studio/ui@5.20261213.2224/distr/`. Le [démarrage rapide](/fr/guide/introduction/quick-start/#créer-une-page-avec-core) donne une page complète.
 
 Le paquet npm contient uniquement les modules minifiés des utilitaires, des composants et des composants intelligents. Il omet les copies `.gz`. Vous pouvez charger les deux variantes de Core depuis un CDN. Le débogage (`?sf-debug`, `data-sf-debug` ou `minified: false`) fonctionne aussi avec l’URL du paquet. Le chargeur utilise le module minifié si le fichier lisible est absent. Pour les [modules lisibles](/fr/guide/connection/loader/#fichiers-minifiés), hébergez la distribution complète. Les paquets produits sont livrés avec le produit et déclarés comme [paquets de composants](/fr/guide/connection/loader/#paquets-de-composants).
 
@@ -147,6 +151,8 @@ Le serveur peut attribuer une longue durée de cache aux fichiers de la distribu
 Le framework fournit le socle des composants personnalisés. **Le projet conserve la responsabilité de ses fichiers de composants.**
 
 Le chargeur reconnaît les règles du framework et celles des [paquets de composants](/fr/guide/connection/loader/#paquets-de-composants) déclarés. Il cherche les fichiers uniquement dans la distribution et les dossiers de ces paquets. Gardez les fichiers du projet hors de [`distr/`](/fr/guide/connection/delivery/#sources-et-fichiers-compilés) et choisissez une approche :
+
+Ce dont dispose le projet :
 
 - **Composant intelligent personnalisé.** Chargez le script du projet, attendez `SF.ready`, appelez `SF.loadSmartBase()`, étendez `SF.smart.SfBaseElement` et enregistrez une balise telle que `ProjectGreeting.define('project-greeting')`. Préférez un préfixe propre au projet pour éviter les conflits avec de futures balises `sf-` du framework. Pour les noms absents des [règles des paquets](/fr/guide/connection/loader/#paquets-de-composants), `SF.whenDefined()` et `SF.create()` ajoutent `sf-`. Pour attendre une balise du projet, utilisez `customElements.whenDefined('project-greeting')`. Pour que le chargeur puisse charger le composant par sa balise, distribuez-le sous forme de [paquet de composants du produit](/fr/guide/introduction/structure/#paquets-de-composants-des-produits).
 - **Modèle externe d’un composant intelligent du framework.** Pour adapter l’apparence en conservant le comportement, placez le modèle dans un dossier du projet et réglez `window.SF_SMART_TEMPLATE_PATH` sur ce dossier. `<sf-button template="compact">` chargera alors `<directory>/button/compact/index.js`. Le modèle s’exécute avec les privilèges du code du projet.

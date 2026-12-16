@@ -6,7 +6,7 @@ profile: reference
 
 # Modaler Dialog
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.11.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.11.6 variant=outline scheme=on-surface size=1/2}
 
 Ein modaler Dialog dient einer abgegrenzten Aufgabe, etwa einer Bestätigung, einem kurzen Formular oder einer Detailansicht. Solange er offen ist, bleibt der Fokus im Dialog und die Seite dahinter ist gesperrt. Beim Schließen kehrt der Fokus zum vorherigen Element zurück. Die Anwendung liefert Daten und Aktionen. Für einen längeren eigenständigen Ablauf eignet sich eine eigene Seite.
 
@@ -264,13 +264,13 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-modal>`, Vertrag `smart.modal`, Version `1.11.4` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-modal>`, Vertrag `smart.modal`, Version `1.11.6` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Für das eigene Szenario dokumentiert und geprüft, wurde in Produkten noch nicht geprüft und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Kein Ladeplatzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Wird als Dialog angekündigt. Vergeben Sie eine Überschrift oder `aria-label`. Tab und Umschalt+Tab bleiben im Dialog. Escape schließt die oberste Ebene und stellt den Fokus wieder her. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/modal` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-modal` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/modal` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-modal` |
 
 ## Siehe auch
 

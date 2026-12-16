@@ -6,7 +6,7 @@ profile: reference
 
 # Resaltado de código
 
-:badge[sf-highlight]{variant=outline scheme=on-surface size=1/2} :badge[1.11.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-highlight]{value=1.11.4 variant=outline scheme=on-surface size=1/2}
 
 El resaltado de código aplica colores de sintaxis a los bloques `pre code`. La barra superior indica el lenguaje y ofrece un botón para copiar el código. Úsalo para ejemplos de código en documentación o interfaces para desarrolladores. Para un identificador breve en un párrafo basta con el elemento `code`.
 

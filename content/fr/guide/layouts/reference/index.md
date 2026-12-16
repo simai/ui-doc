@@ -16,6 +16,7 @@ Cette section présente l’API de composition, les types de valeurs de route, l
 ## Dans cette section
 
 - [API de construction et de rendu](/fr/guide/layouts/reference/api/)
+- [Conversion de texte, modifications et historique](/fr/guide/layouts/reference/conversion-and-history/)
 - [Types des valeurs de route](/fr/guide/layouts/reference/value-types/)
 - [Types personnalisés](/fr/guide/layouts/reference/custom-type/)
 - [Manifeste de type](/fr/guide/layouts/reference/type-manifest/)

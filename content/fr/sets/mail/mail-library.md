@@ -5,7 +5,7 @@ description: "Parcourez les blocs d’un courriel par groupe ou par catégorie. 
 
 # Bibliothèque de blocs
 
-:badge[sf-mail-library]{variant=outline scheme=on-surface size=1/2} :badge[1.0.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-library]{value=1.0.8 variant=outline scheme=on-surface size=1/2}
 
 La bibliothèque regroupe les blocs disponibles par fonction. Elle propose des filtres de catégorie, la recherche par titre et description, et des variantes d’en-tête et de pied de page. Chaque ligne communique la sélection. L’application choisit où insérer le bloc et met à jour l’e-mail. Placez la bibliothèque dans la colonne de gauche de l’éditeur.
 

@@ -5,7 +5,7 @@ description: "Modifica interruttori, opzioni e cursori in un pannello compatto v
 
 # Impostazioni
 
-:badge[sf-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.13.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-settings]{value=1.13.4 variant=outline scheme=on-surface size=1/2}
 
 Usa il pannello delle impostazioni per preferenze che si modificano sul posto: tema e dimensione del testo di un lettore, densità di una tabella o suoni di una chat. Ogni impostazione contiene il proprio valore. La pagina applica il risultato, ad esempio cambia tema o aggiorna la tabella. Per affiancare una o due preferenze ai comandi di un oggetto usa il [menu contestuale](/it/smart/navigation/context-menu/).
 
@@ -95,9 +95,21 @@ Usa `look="panel"` per filtri, colonne e ordinamento di elenchi o tabelle. Inser
 
 `size` • predefinito `1` • [attributi](#attributi)
 
-Le righe sono alte 40 px con `size="1"` e 32 px con `size="1/2"`. La larghezza del pannello è indipendente.
+Livello della scala delle dimensioni del menu: `1` (predefinito) produce righe alte 40 px, `1/2` righe di 32 px. Una schermata compatta è data dall’area (vedi «Densità» più avanti), non da `size`. La larghezza del pannello è indipendente dalla dimensione.
 
 :::example {id="smart-components/settings/sizes" label="Taglie 1/2 e 1" preview=sandbox}
+:::
+
+### Densità
+
+`data-sf-density` • [densità](/it/guide/size-and-type/density/)
+
+Nella densità compatta, con `data-sf-density="compact"` sulla radice della
+schermata o del pannello, le righe del pannello scendono di un livello insieme a pulsanti e campi. Non
+esiste un attributo di densità separato; un `size` esplicito prevale sulla
+densità. Sul telefono i due esempi sono uguali: lì la densità non ha effetto.
+
+:::example {id="smart-components/settings/density" label="Normale e compatta" preview=inline}
 :::
 
 ## Stati
@@ -291,12 +303,12 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | | |
 |:---|:---|
 | Tag | `<sf-settings>`, contratto `smart.settings`, versione `1.13.4` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva lo spazio con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Menu con nome accessibile. Frecce, Home ed End percorrono le righe; Invio e Spazio attivano. Esc torna indietro o chiude e riporta il focus al pulsante. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/settings` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-settings` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/settings` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-settings` |
 
 ## Vedi anche
 

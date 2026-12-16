@@ -6,7 +6,7 @@ profile: reference
 
 # Control deslizante de rango
 
-:badge[sf-range-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-range-slider]{value=1.10.0 variant=outline scheme=on-surface size=1/2}
 
 El control deslizante permite elegir un valor o los dos extremos de un intervalo arrastrando el control sobre la escala. Resulta apropiado para ajustar de manera aproximada el precio, el volumen o una distancia con límites conocidos. Si necesitas introducir una cifra exacta, añade al lado un [campo de cantidad](/es/components/forms/quantity/) o un [campo de texto](/es/components/forms/inputs/).
 

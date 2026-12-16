@@ -6,7 +6,7 @@ profile: reference
 
 # 絵文字
 
-:badge[sf-emoji]{variant=outline scheme=on-surface size=1/2} :badge[1.1.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-emoji]{value=1.1.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-emoji` は SIMAI Framework（C187（8））から離れます。2027-01-01 までそのように描画し、ページ上での最初の使用は `SF.deprecations` に記録されます。新しい構成ではこれを取り除きます。テキスト内のエモジはクラスなしで直接シンボルで表示され、ステータスおよび操作は [アイコン](/ja/components/content/icons/) および言葉で伝えられます。
 

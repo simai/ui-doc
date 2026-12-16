@@ -6,7 +6,7 @@ profile: reference
 
 # تنزيل ملف
 
-:badge[sf-download-file]{variant=outline scheme=on-surface size=1/2} :badge[1.7.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-download-file]{value=1.7.4 variant=outline scheme=on-surface size=1/2}
 
 قدم رابط ملف كإجراء واحد مع رمز التنزيل والاسم والحجم. استخدمه للمرفقات والتقارير والمستندات التي يحفظها القراء على أجهزتهم.
 

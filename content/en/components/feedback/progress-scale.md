@@ -6,7 +6,7 @@ profile: reference
 
 # Progress scale
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 A progress scale divides an operation into ten segments, one per ten percentage points. Use it when a continuous bar would be too abstract, such as for profile completion or setup steps. For a smoothly changing value, use a [progress bar](/en/components/feedback/progress-bar/). With `data-steps`, the scale displays a level in 2–10 segments, such as “4 of 5.”
 

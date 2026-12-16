@@ -5,7 +5,7 @@ description: "Permite ajustar el tamaño del texto, el esquema de color y el esp
 
 # Ajustes de visualización
 
-:badge[sf-display-settings]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-display-settings]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Si los ajustes del dispositivo no bastan, los visitantes pueden ampliar el texto, cambiar el esquema de color, aumentar el espaciado, ver las imágenes en escala de grises u ocultarlas y detener el movimiento. El panel guarda cada preferencia. El núcleo SIMAI Framework la aplica en todo el sitio, incluidas las páginas que no muestran el panel. Úsalo en sitios de centros educativos, bibliotecas o administraciones con un modo para personas con baja visión, o donde convenga ofrecer ajustes de tamaño y contraste. Consulta su función en la accesibilidad del sitio en [Ajustes de visualización](/es/guide/accessibility/display-settings/).
 
@@ -131,12 +131,12 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres siguen el [vocab
 | | |
 |:---|:---|
 | Etiqueta | `<sf-display-settings>`, contrato `smart.display-settings` versión `1.3.0` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Está documentado y probado en su propio escenario. Sigue pendiente su validación en productos y puede cambiar en versiones futuras. |
 | Antes de cargar el código | Sin bloque provisional. Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Exponido como un grupo. Proporciona una etiqueta o `aria-label`. El botón de pestaña llega al control de apertura y a cada botón del panel. Presionar Enter o Space activa el elemento. En modo `disclosure`, Escape cierra el panel abierto y restablece el foco en su control de apertura. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/display-settings` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-display-settings` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/display-settings` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-display-settings` |
 
 ## Véase también
 

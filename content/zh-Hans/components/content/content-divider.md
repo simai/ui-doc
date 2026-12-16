@@ -6,7 +6,7 @@ profile: reference
 
 # 分隔线
 
-:badge[sf-divider]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-divider]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 分隔线用于区分相邻的内容区域或操作组。只需在章节之间添加普通边界时，可直接使用 `<hr>`。要在线上显示标签（如“或”或章节名称）、放置按钮或使用垂直分隔线，请使用此组件。
 

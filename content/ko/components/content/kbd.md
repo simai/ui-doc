@@ -6,7 +6,7 @@ profile: reference
 
 # 키보드 키
 
-:badge[sf-kbd]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-kbd]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 ‘`Ctrl` + `S`를 누르세요’처럼 사용자가 눌러야 할 키를 키캡 모양으로 표시합니다. 사용 안내, 툴팁 및 단축키 도움말에 사용하세요.
 

@@ -5,7 +5,7 @@ description: "Choose one period, list view, filter, or theme using joined button
 
 # Segmented control
 
-:badge[sf-segmented]{variant=outline scheme=on-surface size=1/2} :badge[1.8.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-segmented]{value=1.8.7 variant=outline scheme=on-surface size=1/2}
 
 A segmented control selects exactly one value and applies it immediately, for example a reporting period, list view, filter, or theme. The default style uses a track with an indicator behind the selected segment. The alternative uses joined buttons with a fill on the selected button. Both styles have the same selection behavior, keyboard controls, events, and form support.
 
@@ -389,13 +389,13 @@ Events fire on the element and bubble. Event names use verbs from the [shared vo
 
 | | |
 |:---|:---|
-| Tag | `<sf-segmented>`, contract `smart.segmented` version `1.8.6` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-segmented>`, contract `smart.segmented` version `1.8.7` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. The component may change in future releases. It works in Studio and has yet to be verified in products. |
 | Before the code loads | No placeholder. See [Layout before the code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a radio group. Provide a label or `aria-label`. Keyboard controls: `Tab`, `←`, `→`, `↑`, `↓`, `Home`, and `End`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/segmented` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-segmented` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/segmented` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-segmented` |
 
 ### Developer notes
 

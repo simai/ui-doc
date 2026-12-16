@@ -6,7 +6,7 @@ profile: reference
 
 # حقل الكمّية
 
-:badge[sf-quantity]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-quantity]{value=1.10.2 variant=outline scheme=on-surface size=1/2}
 
 استخدم حقل كمية لكتابة رقم أو ضبطه باستخدام أزرار سالبة و موجبة. يعمل على كميات محدودة مثل العناصر أو المقاعد أو المشاركين. لنص النموذج الحر، استخدم [حقل نص](/ar/components/forms/inputs/). لإدخال رقمي بسيط مع وحدة وبدون أزرار، استخدم `sf-quantity--steppers-none`، مع صف `sf-quantity-row` و `sf-quantity-unit` بعد الرقم. يبني [حقل الكمية الذكية](/ar/smart/forms/quantity/) هذا الإصدار مع `steppers="none"`. يحل رمز سلة المهملات `removable` الخاص به محل وضع الصف السفلي.
 

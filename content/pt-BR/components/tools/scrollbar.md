@@ -6,7 +6,7 @@ profile: reference
 
 # Barra de rolagem
 
-:badge[sf-scrollbar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-scrollbar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Todas as áreas com rolagem no SIMAI Framework recebem automaticamente a mesma barra. Ela ocupa 14 px: há 4 px entre o conteúdo e o cursor, 6 px para o cursor e 4 px até a borda da área. A trilha é transparente e as extremidades do cursor são arredondadas. Ele usa a cor de borda da superfície (`--sf-outline`) e, ao ser arrastado, assume a cor secundária do texto. A área reserva espaço para a barra, evitando que o texto mude de posição quando ela aparece ou desaparece.
 

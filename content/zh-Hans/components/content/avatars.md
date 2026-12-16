@@ -6,7 +6,7 @@ profile: reference
 
 # 头像
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.12.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.12.2 variant=outline scheme=on-surface size=1/2}
 
 头像可帮助用户快速通过照片、首字母或图标识别人物、组织或系统对象。它表示的是身份，而非操作：只有包裹链接或按钮本身是可点击的。
 
@@ -115,7 +115,7 @@ profile: reference
 
 `sf-avatar-card--square`、`sf-avatar-card--portrait` · [参考](#类名)
 
-`sf-avatar-card` 显示了带有名称（`sf-avatar-card-title`）的放大照片，其下方有一行文字（`sf-avatar-card-row`）。`sf-avatar-card--square` 使图像比例为 1:1，`sf-avatar-card--portrait`为9:16。卡片的表面和边距定义了工具的布局。
+`sf-avatar-card` 以大图显示照片，下方是名称（`sf-avatar-card-title`）和一行文字（`sf-avatar-card-row`）。`sf-avatar-card--square` 使图像比例为 1:1，`sf-avatar-card--portrait` 为 3:4。卡片的表面和内边距由工具类设置。
 
 :::example {id="components/avatars/cards" label="卡片"}
 :::

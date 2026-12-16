@@ -63,6 +63,7 @@ Admin reports use compact density. The booking site uses regular density.
 | Part | Component | Configuration |
 |:---|:---|:---|
 | Period | [Date picker](/en/smart/forms/datepicker/) | `range`, `start-value`, and `end-value`. Use the locale’s input mask and show weekends in red. |
+| Holidays and transferred days | [Date picker](/en/smart/forms/datepicker/) | `holidays` for the site's special days `{date, kind, name?}`: `holiday` and `day-off` in the weekend color, `working-day` in the weekday color, each with a dot under the number and a name below the grid; the framework does not ship national calendars |
 | Presets | [Date picker](/en/smart/forms/datepicker/) | Set `presets` to `{id, label, relative}` entries with short labels such as “7 days” and “30 days.” Set `preset="last-7-days"`. |
 | Reporting interval | [Segmented control](/en/smart/actions/segmented/) | Daily, Weekly, and Monthly. Match the field height. |
 | Limit | [Date picker](/en/smart/forms/datepicker/) | Set `max-date` to today. Use `invalid` and `error-message` for a range that is too long. |

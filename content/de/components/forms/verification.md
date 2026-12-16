@@ -6,7 +6,7 @@ profile: reference
 
 # Bestätigungscode
 
-:badge[sf-verification]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-verification]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 Das Codefeld nimmt einen Einmalcode aus einer Nachricht oder App entgegen und verteilt seine Zeichen auf sichtbare Zellen. Darunter liegt ein einziges natives Eingabefeld. Einfügen, automatisches Ausfüllen, Passwortmanager und Screenreader arbeiten deshalb mit dem gesamten Code.
 

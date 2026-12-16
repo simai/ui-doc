@@ -18,7 +18,7 @@ Custom blocks use existing SIMAI Framework formats:
 
 The [`kits/block/` directory](https://github.com/simai/ui-source/tree/acc113415d98032041f3fdbf3e2ba622c48465a1/kits/block) in the SIMAI Framework repository contains a starting template, a generator, and a checker to run against your block. The link points to the source for release `ui-1ed6b6c9a040`, used to build this documentation. These tools live outside the SIMAI Framework source directory (`src/`). They are excluded from distribution builds and do not change module versions.
 
-Two examples use only the kit: `sample.quote` (a quotation with an author) and `sample.cards` (a data-backed block with catalog placement, variants, layout parameters, a named slot, and a host binding). The examples live in `src/core/kits/block/`. The `@simai-studio/ui` package ships them in full under `distr/core/kits/block/sample-quote/` and `distr/core/kits/block/sample-cards/`. The host can load them from a CDN, for example `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/kits/block/sample-quote/type.json`.
+Two examples use only the kit: `sample.quote` (a quotation with an author) and `sample.cards` (a data-backed block with catalog placement, variants, layout parameters, a named slot, and a host binding). The examples live in `src/core/kits/block/`. The `@simai-studio/ui` package ships them in full under `distr/core/kits/block/sample-quote/` and `distr/core/kits/block/sample-cards/`. The host can load them from a CDN, for example `https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/kits/block/sample-quote/type.json`.
 
 ## Quick start
 
@@ -87,6 +87,19 @@ Provide a field for each parameter and each scalar data key the node requires. A
 | Integer | `integer` 1 | None. Requires `min` and `max`. | Number field |
 | Text | `string` 2 | None. Requires `max_length` (up to 2000). | Text field |
 | Switch | `boolean` 1 | None | Switch. Omit `false` when writing the value. |
+
+Two optional field keys:
+
+- `property.format: "media"`: the field holds a URL that the host can fill from
+  its storage; an upload produces a `media:<id>` reference. A regular URL in such a
+  field is also valid. This is how `src` on `content.figure` and `content.media` and
+  `href` on `content.file` are declared.
+- `each: "column"`: a value per table column: an array with one entry per
+  column of the block's table field, each entry of the field's kind. Only
+  choice and integer fields can do this (otherwise `editor_each_kind`), and the table field must
+  be a sibling, not the field itself (`editor_each_no_table`). Such a field
+  is edited together with the table and has no fallback form field. A single value
+  instead of an array is accepted and read as that value for every column.
 
 Set `owner` to the block’s owner (`<product>/<name>`). Built-in fields belong to `simai/framework`. An incorrect owner produces `editor_owner_foreign`. Store labels in `words.json`. For each language, supply `label_key`, `help_key`, and `<label_key>.<choice>` for each choice. The host registers them like any component’s localized strings:
 

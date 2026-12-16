@@ -5,7 +5,7 @@ description: "Mostra le azioni disponibili per un oggetto in un menu compatto ut
 
 # Menu contestuale
 
-:badge[sf-menu-context]{variant=outline scheme=on-surface size=1/2} :badge[1.28.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-menu-context]{value=1.29.1 variant=outline scheme=on-surface size=1/2}
 
 Il menu contestuale raggruppa le azioni su una pagina, riga di tabella, file o profilo. Puoi percorrere le voci con la tastiera. Fornisci i dati e chiama `openFor` per aprire il menu accanto a un pulsante. Per scegliere un valore in un modulo usa l’[elenco a discesa](/it/smart/navigation/dropdown/). Per un pannello dedicato alle preferenze usa [Impostazioni](/it/smart/navigation/settings/).
 
@@ -57,6 +57,18 @@ In alternativa, passa a `items` un array di `{component, props}`. Per `component
 Le taglie sono `size="1/2"` (predefinita) e `"1"`. Le righe hanno l’altezza dei campi di pari taglia. Testo, icone, spaziature, ricerca e piè di pagina si ridimensionano insieme. I sottomenu ereditano la taglia.
 
 :::example {id="smart-components/context-menu/sizes" label="Taglie del menu"}
+:::
+
+### Densità
+
+`data-sf-density` • [densità](/it/guide/size-and-type/density/)
+
+Nella densità compatta, con `data-sf-density="compact"` sulla radice della
+schermata o del pannello, le righe del menu scendono di un livello insieme a pulsanti e campi. Non
+esiste un attributo di densità separato; un `size` esplicito prevale sulla
+densità. Sul telefono i due esempi sono uguali: lì la densità non ha effetto.
+
+:::example {id="smart-components/context-menu/density" label="Normale e compatta" preview=inline}
 :::
 
 ## Stati
@@ -334,13 +346,13 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 
 | | |
 |:---|:---|
-| Tag | `<sf-menu-context>`, contratto `smart.menu-context`, versione `1.28.2` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-menu-context>`, contratto `smart.menu-context`, versione `1.29.1` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Menu con nome accessibile. Supporta frecce, Home, End, Invio, Spazio, Esc, Tab e ricerca per iniziale. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/menu-context` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-menu-context` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/menu-context` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-menu-context` |
 
 ## Vedi anche
 

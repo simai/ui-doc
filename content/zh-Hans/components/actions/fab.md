@@ -6,7 +6,7 @@ profile: reference
 
 # 悬浮操作按钮
 
-:badge[sf-fab]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-fab]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 浮动按钮（FAB）—— 一个带有图标圆形按钮，用于屏幕上的主要且常用操作：创建条目、发送消息。对于无文字说明的普通操作，请使用 [带图标的按钮](/zh-hans/components/actions/icon-buttons/)。
 

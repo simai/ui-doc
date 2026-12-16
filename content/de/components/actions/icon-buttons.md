@@ -6,7 +6,7 @@ profile: reference
 
 # Symbolschaltflächen
 
-:badge[sf-icon-button]{variant=outline scheme=on-surface size=1/2} :badge[1.22.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon-button]{value=1.22.1 variant=outline scheme=on-surface size=1/2}
 
 Eine Symbolschaltfläche löst ohne sichtbare Textbeschriftung eine Aktion aus, etwa Bearbeiten, Löschen oder Einstellungen öffnen. Verwenden Sie sie bei wenig Platz und einem vertrauten Symbol. Wenn die Bedeutung des Symbols mehrdeutig ist, verwenden Sie eine [Schaltfläche](/de/components/actions/buttons/) mit Text.
 

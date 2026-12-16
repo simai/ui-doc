@@ -6,7 +6,7 @@ profile: reference
 
 # Cursore di intervallo
 
-:badge[sf-range-slider]{variant=outline scheme=on-surface size=1/2} :badge[1.10.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-range-slider]{value=1.10.0 variant=outline scheme=on-surface size=1/2}
 
 Trascina una manopola per impostare un valore oppure due manopole per selezionare un intervallo. Il controllo è adatto a regolazioni approssimative come prezzo, volume o distanza. Per inserire un numero preciso affianca un [campo quantità](/it/components/forms/quantity/) o un [campo di testo](/it/components/forms/inputs/).
 

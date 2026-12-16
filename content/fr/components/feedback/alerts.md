@@ -6,7 +6,7 @@ profile: reference
 
 # Alertes
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.3.5 variant=outline scheme=on-surface size=1/2}
 
 Une alerte apparaît dans le flux de la page et donne un tip, met en garde contre un problème, signale une erreur, ou confirme un résultat pour la page ou la section courante. Utilisez un [Barre d'alerte](/fr/smart/feedback/alert-bar/) pour l'état du produit, un [toast](/fr/components/feedback/toast/) pour un bref retour d'information sur une action, ou un [boîte de dialogue de confirmation](/fr/smart/actions/confirm/) pour demander à l'utilisateur de faire un choix.
 

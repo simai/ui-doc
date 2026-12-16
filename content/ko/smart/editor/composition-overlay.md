@@ -5,7 +5,7 @@ description: "렌더링된 페이지 위에 테두리, 레이블, 작업 도구 
 
 # 편집기 오버레이
 
-:badge[sf-editor-overlay]{variant=outline scheme=on-surface size=1/2} :badge[1.12.12]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor-overlay]{value=1.12.13 variant=outline scheme=on-surface size=1/2}
 
 편집기 오버레이로 별도 폼 없이 페이지에서 직접 편집할 수 있습니다. Composition Document로 렌더링한 페이지 위에 포인터 및 선택 테두리, 블록 레이블과 아이콘, 작업 도구 모음, 블록 사이 삽입 지점, 키보드용 구조 트리를 표시합니다. 오버레이는 페이지 자체를 변경하지 않으므로 편집기를 열거나 닫아도 게시될 콘텐츠의 모양은 같습니다.
 
@@ -183,13 +183,13 @@ overlay.addEventListener('sf-editor-overlay-apply', (event) => {
 
 | | |
 |:---|:---|
-| 태그 | `<sf-editor-overlay>`, 계약 `smart.editor-overlay` 버전 `1.12.12` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 태그 | `<sf-editor-overlay>`, 계약 `smart.editor-overlay` 버전 `1.12.13` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. Studio에서 동작하며 제품에서는 아직 검증하지 않았습니다. |
 | 코드 로드 전 | 초기 마크업은 없습니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 스크린 리더는 트리로 읽습니다. 레이블 또는 `aria-label`를 권장합니다. 키보드 조작은 `↑`, `↓`, `←`, `→`, `Home`, `End`, `Enter`, `스페이스`, `Esc`를 지원합니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/editor-overlay` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-editor-overlay` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/editor-overlay` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-editor-overlay` |
 
 ## 함께 보기
 

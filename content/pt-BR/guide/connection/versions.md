@@ -5,14 +5,14 @@ description: "Registre o ID da versão do framework, os comprovantes de compila�
 
 # Versões
 
-Guarde o ID da versão do framework, o comprovante de compilação de cada pacote de produto e as URLs usadas para carregá-los junto às demais dependências. Um local conveniente é um arquivo de lock, como `simai-framework.lock.json` na raiz do repositório. O projeto escolhe o formato e mantém esse arquivo. Se ainda não houver um, identifique a versão pela origem de `distr/`. Para uma URL de CDN, consulte a versão do pacote npm: o campo `simai` indica a versão do framework e o commit (veja [Pacote npm](/pt-br/guide/connection/delivery/#pacote-npm)). Para uma cópia local, use o hash completo do commit de origem. Registre o resultado no arquivo de lock. O número em `VERSION` não é suficiente para identificar a versão. Este exemplo contém os dados mínimos para a versão `ui-22467e65a6a9` e um pacote `pro` compilado para ela:
+Guarde o ID da versão do framework, o comprovante de compilação de cada pacote de produto e as URLs usadas para carregá-los junto às demais dependências. Um local conveniente é um arquivo de lock, como `simai-framework.lock.json` na raiz do repositório. O projeto escolhe o formato e mantém esse arquivo. Se ainda não houver um, identifique a versão pela origem de `distr/`. Para uma URL de CDN, consulte a versão do pacote npm: o campo `simai` indica a versão do framework e o commit (veja [Pacote npm](/pt-br/guide/connection/delivery/#pacote-npm)). Para uma cópia local, use o hash completo do commit de origem. Registre o resultado no arquivo de lock. O número em `VERSION` não é suficiente para identificar a versão. Este exemplo contém os dados mínimos para a versão `ui-87018fb0417e` e um pacote `pro` compilado para ela:
 
 ```json
 {
   "framework": {
-    "release": "ui-22467e65a6a9",
-    "commit": "22467e65a6a9c6995d5157fc0ae0c2a9856d2d04",
-    "npm": "@simai-studio/ui@5.20261203.445",
+    "release": "ui-87018fb0417e",
+    "commit": "87018fb0417e44798c45131c1a679827e6b441eb",
+    "npm": "@simai-studio/ui@5.20261213.2224",
     "distr_archive_sha256": "<runtime_sources.core.archive_sha256 do registro de versão>",
     "distr_tree": "<runtime_sources.core.runtime_tree do registro de versão>"
   },
@@ -20,7 +20,7 @@ Guarde o ID da versão do framework, o comprovante de compilação de cada pacot
     "pro": {
       "receipt": "<caminho do comprovante do pacote>",
       "source_revision": "cfaab360bb397013e3eadec139b60b9d9b9f14e4",
-      "framework": "ui-22467e65a6a9",
+      "framework": "ui-87018fb0417e",
       "manifest_sha256": "<output.manifest_sha256 do comprovante>"
     }
   }

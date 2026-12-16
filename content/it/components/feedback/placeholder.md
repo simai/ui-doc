@@ -6,7 +6,7 @@ profile: reference
 
 # Segnaposto
 
-:badge[sf-placeholder]{variant=outline scheme=on-surface size=1/2} :badge[1.2.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-placeholder]{value=1.2.0 variant=outline scheme=on-surface size=1/2}
 
 Il segnaposto spiega perché un’area è vuota, ad esempio quando mancano dati, una ricerca non restituisce risultati o una sezione deve ancora essere compilata. Se i dati sono in caricamento, usa un [segnaposto di caricamento](/it/components/feedback/skeleton/). Il [componente smart per lo stato vuoto](/it/smart/feedback/empty-state/) (`kind="processing"`, `value`) include anche le cause predefinite con pulsanti e lo stato di preparazione, con un indicatore di attesa o un anello percentuale nell’area dell’icona.
 

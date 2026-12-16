@@ -42,7 +42,15 @@ Quando lo stato è una delle molte parti di una carta richiesta, utilizzare marc
 
 ### Stato in una lista di ordini
 
-In un elenco di ordini, mostra lo stato come [distintivo](/it/components/feedback/badges/) tonale. Mappa otto fasi a quattro colori di stato nel senso: avviso per un'azione che l'utente deve intraprendere, informazioni per il normale progresso, successo per la consegna ed errore per la cancellazione. Utilizzare nomi di fase espliciti in modo che il colore serva solo come segnale. Assegnare un colore della tavolozza statica separato alla sezione del catalogo con `--sf-badge-background-color`, come in [Colori tavolozza](/it/components/feedback/badges/#colore-dalla-palette).
+In un elenco di ordini lo stato è un [badge](/it/components/feedback/badges/) tonale.
+Le fasi sono più dei colori: otto fasi corrispondono a quattro colori di stato
+in base al significato. In attesa di un’azione della persona: avviso; in corso
+normalmente: informazione; consegnato: successo; annullato: errore. Il nome
+della fase parla da sé, il colore è solo un suggerimento. La sezione del
+catalogo ha un proprio colore della tavolozza statica tramite la classe di
+tonalità `sf-badge--<tonalità>`, come nei [badge con colore della
+tavolozza](/it/components/feedback/badges/#colore-dalla-palette); non si mescola con
+i colori di stato.
 
 | Fase | Colore |
 |:---|:---|
@@ -93,7 +101,7 @@ Imposta `data-sf-density="compact"` sulla radice dello schermo per ridurre le fa
 | Marcatori punti per lo stato in una scheda compatta | [Passi](/it/smart/navigation/steps/) | `marker="dot"`, `size="1/2"` |
 | Storia con chi ha cambiato cosa e quando, prima e dopo i valori, e le lunghe tirature sono crollate | [Cronologia eventi](/it/smart/content/list-timeline/) | `items[].actor`, `change`, `collapse` |
 | Ritardo o cancellazione sopra le fasi | [Avviso](/it/smart/feedback/alert/) | `status="warning"` o `"error"`, con il motivo in `supporting-text` |
-| Stato dell’ordine in un elenco e un colore separato per la sezione catalogo | [Distintivi](/it/components/feedback/badges/) | `sf-badge--tonal` e una classe di stato. Per la sezione, impostare `--sf-badge-background-color: var(--sf-<hue>-50--alfa-24)`. |
+| Stato in un elenco di ordini; sezione con un colore proprio | [Badge](/it/components/feedback/badges/) | `sf-badge--tonal` e una classe di stato; per la sezione, la classe di tonalità `sf-badge--<tonalità>` |
 
 ## Accessibilità
 
@@ -119,7 +127,7 @@ Regole:
 4. Per un annullamento usa state: 'error' sulla fase annullata e spiegane la causa in text. Imposta state: 'skipped' sulle fasi successive per ottenere indicatori tratteggiati. Sopra le fasi mostra sf-alert status="error" con «Ordine annullato il <data>», il motivo e l’esito del pagamento. Usa gli stati esistenti.
 5. Per una scheda compatta usa marker="dot" size="1/2".
 6. Usa sf-list-timeline per la cronologia con actor, time, title e text, oppure change {label, before, after}. Usa collapse per sequenze di eventi.
-7. Negli elenchi ordini usa sf-badge sf-badge--tonal con stato semantico: warning per un’azione richiesta, info per l’avanzamento normale, success per la consegna ed error per l’annullamento. Per le sezioni del catalogo usa --sf-badge-background-color: var(--sf-<hue>-50--alfa-24) e --sf-badge-color: var(--sf-on-surface). Evita colori fissi. -->
+7. Negli elenchi ordini usa sf-badge sf-badge--tonal con stato semantico: warning per un’azione richiesta, info per l’avanzamento normale, success per la consegna ed error per l’annullamento. Per le sezioni del catalogo usa la classe di tonalità della tavolozza sf-badge--<hue> (sf-badge--sky, sf-badge--pink). Evita colori fissi. -->
 <sf-alert status="error" heading="Ordine annullato il 12 novembre"
   supporting-text="La teiera in argilla era esaurita. La tua carta sarà rimborsata entro 3 giorni."></sf-alert>
 <sf-steps layout="column" aria-label="Stato dell’ordine" current="1" items='[

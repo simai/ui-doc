@@ -5,7 +5,7 @@ description: "Placez un bandeau pleine largeur au-dessus de l’en-tête pour si
 
 # Bandeau de notification
 
-:badge[sf-alert-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert-bar]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 Le bandeau surplombe l’en-tête de la page ou de l’administration. Il rassemble les situations à traiter sans attendre : disque presque plein, échec d’une sauvegarde, site indisponible ou mise à jour disponible. Il affiche en premier la situation la plus grave et en reprend la couleur.
 
@@ -169,12 +169,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-alert-bar>`, contrat `smart.alert-bar`, version `1.8.0` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Pendant le chargement du code, un bloc réserve l’emplacement du composant. Le serveur écrit `data-sf-skeleton="block"`. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Région nommée par le composant. Tab parcourt le lien d’action, la confirmation de lecture, l’horodatage et son infobulle, « N autres », puis la fermeture ou la réduction. Dans la liste déployée, Tab parcourt les actions, confirmations et fermetures ; les horodatages y sont du texte ordinaire. `Enter` et `Espace` activent un bouton. `Enter` suit le lien. Échap ferme la liste et replace le focus sur « N autres ». |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert-bar` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert-bar` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/alert-bar` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-alert-bar` |
 
 ## Voir aussi
 

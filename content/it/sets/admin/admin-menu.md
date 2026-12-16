@@ -5,7 +5,7 @@ description: "Il menu costruisce la navigazione dalle risposte dell’applicazio
 
 # Menu di amministrazione
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 Il menu di amministrazione organizza la navigazione in una barra delle sezioni e in una colonna per la sezione aperta. Include ricerca, preferiti, notifiche e profilo. L’applicazione decide cosa mostrare e quali operazioni consentire. Il menu richiede le informazioni e le visualizza. Usalo in un’interfaccia di amministrazione o in un’altra applicazione con menu laterale. L’[intestazione di pagina](/it/smart/composite/page-header/) mostra il titolo, il numero di record e le azioni della pagina.
 
@@ -102,7 +102,7 @@ Su schermi ristretti il menu rimane bloccato fino a quando la pagina non imposta
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `admin`  manifesto nella versione  `admin-5e9efe2d552a`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `admin`  manifesto nella versione  `admin-5e9efe2d552a`, costruito contro la versione di Framework  `ui-87018fb0417e`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

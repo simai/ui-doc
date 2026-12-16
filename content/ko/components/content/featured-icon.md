@@ -6,7 +6,7 @@ profile: reference
 
 # 강조 아이콘
 
-:badge[sf-featured-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-featured-icon]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 강조 아이콘은 유색 배경 위에 [아이콘](/ko/components/content/icons/)을 배치하여 카드, 섹션, 상태 또는 빈 상태 화면의 주제를 나타냅니다. 콘텐츠 블록을 시작하는 아이콘에 사용하세요. 텍스트 줄이나 버튼 안의 아이콘에는 별도 배경이 필요하지 않습니다.
 

@@ -1,6 +1,6 @@
 ---
 title: "サーバーから取得するデータ"
-description: "スマートコンポーネントがホストのデータを取得、変更する仕組みを説明します。ポート、自動生成アダプター、複合コンポーネント内と要素上のポート、初回応答とバックグラウンド再確認、リクエストを伴わないデータ、データソースとページ、応答と中断、七つのデータ状態、変更とバージョン、ストリーム、概算件数「~N」を扱います。"
+description: "スマートコンポーネントがホストのデータを取得、変更する仕組みを説明します。ポート、自動生成アダプター、複合コンポーネント内と要素上のポート、初回応答とバックグラウンド再確認、リクエストを伴わないデータ、データソースとページ、data-sf-source によるページのデータ、応答と中断、七つのデータ状態、変更とバージョン、ストリーム、概算件数「~N」を扱います。"
 ---
 
 # サーバーから取得するデータ
@@ -120,6 +120,82 @@ const answer = (early && await early) || await post(intent, payload);
 - 新しい要求を送るだけではページ番号は変わりません。先頭のページに戻すのはルールの役割です。
 
 `network` の副作用を宣言していないコンポーネントは通信しません。データはデータソースまたはホストのポートを通じてのみ受け取ります。
+
+## ページのデータ：`data-sf-source`
+
+リストと検索は、ページにコードを書かなくても自分でデータを取得できます。属性 `data-sf-source` がサーバー上のデータソースを指定し、コンポーネントはそれを SIMAI Framework のデータ形式（`sf.data` 1.0）で読み取ります。これに対応しているのは [`sf-list`](/ja/smart/content/list/)、[`sf-list-feed`](/ja/smart/content/list-feed/)、[`sf-pagination`](/ja/smart/navigation/pagination/)、[`sf-tree`](/ja/smart/navigation/tree/)、[`sf-menu`](/ja/smart/navigation/menu/)、[`sf-gallery`](/ja/smart/content/gallery/)、[`sf-search`](/ja/smart/composite/search/) です。
+
+```html
+<meta name="sf-data-endpoint" content="/data">
+
+<sf-list id="orders" label="注文" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
+
+- **サーバーのアドレス**は要素の属性 `data-sf-endpoint`、なければページの `<meta name="sf-data-endpoint">` です。リクエストはこのアドレスに `POST` で送られます。
+- **データ用のコードは属性があるときだけ読み込まれます。** `data-sf-source` のないページはこのコードをダウンロードせず、これまでどおり描画されます。プロパティやメソッドで渡すデータも従来どおり動作します。
+
+### ページ内の最初のデータ
+
+サーバーは最初の応答を要素の中に直接出力できます。アイランド `<script type="application/json" data-sf-data>` で、リクエスト、そのキー `request_key`、応答、データソースの説明を含みます。コンポーネントは、同じキーを持つ最初のリクエストの代わりにアイランドを一度だけ使い、何も送信しません。アイランドは JSON として読み取られるだけで、実行されることはありません。コンポーネントが読むのは自分のアイランドだけで、自身の内側にあるもの、または `data-sf-data` で id を指定したものです。
+
+```html
+<sf-list label="メール" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "12月分の請求書", "from": "経理部"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
+
+`request_key` はサーバーが形式の規則に従って計算します。最初の読み込みのキーが異なるリストはアイランドを使わず、サーバーに問い合わせます。
+
+### どのフィールドが何を表示するか
+
+データソースのレコードは、役割に応じて行、メニュー項目、ツリーのノード、タイルになります。`title` は名前、`link` はアドレス、`image` は画像で、ほかに `caption`、`icon`、`badge`、`description` があります。
+
+- 役割はデータソース自身がビューで指定します（`view.title_field`、`view.columns[].role`）。
+- ビューがない場合は、`url` 型の最初のフィールドがアドレス、`file` 型の最初のフィールドが画像、`string` 型の最初のフィールドが名前になります。
+- ページは属性 `data-sf-fields="title:name link:url image:photo"` で任意の役割を上書きできます。スキーマにないフィールドを指定した役割は無視されます。
+
+### リストの隣のページネーション
+
+`data-sf-for="<id>"` を持つ `sf-pagination` は、その id を持つ要素のデータソースに従います。そのページを表示し、ページ移動、「さらに表示」、ページサイズの変更は同じデータソースを読み取ります。このようなリストの最初の読み込みはページネーションのページ、つまりその `page-size` と現在のページです。新しいリクエストを送るとページネーションは最初のページに戻ります。自分の `data-sf-source` を持つ要素は属性 `data-sf-for` を読みません。
+
+### 最初の読み込みの状態
+
+| データソースの状況 | 表示 |
+|:---|:---|
+| 最初のページを取得中 | 空の状態の位置に読み込み表示：`sf-list` では行のスケルトン、フィード、メニュー、ツリー、ギャラリーではスピナー付きの行。コンポーネントには `aria-busy` |
+| レコードのない応答 | エラーではなく通常の[空の状態](#空の状態) |
+| データソースが利用できない（`unavailable`、ネットワーク障害） | 「…を読み込めませんでした」というエラーと「再試行」ボタン |
+| アクセス権がない（`forbidden`） | 「アクセス権がありません」、再試行なし |
+| その他の拒否 | サーバーのメッセージ、再試行なし |
+| レコード表示後の障害 | レコードはそのまま、新しいものは表示されない |
+
+「再試行」を押すと再び読み込み表示になり、同じリクエストを読み直します。コンポーネントは押されたことをイベント `<tag>-retry` で通知します。`data-sf-source` のデータソースは自分で読み直し、ない場合はホストがリクエストを繰り返します。イベントをキャンセルするとエラーのままになります。
+
+同じ状態はデータソースがなくても使えます。ホストは設定 `loading` で読み込み表示を、メソッド `loadFailed({kind, text})` でエラーを表示します。`kind` は `error`（「再試行」付き）、`no-access`、`refused`（メッセージ `text`）のいずれかです。次のデータ（`setItems`、`items`）を渡すとエラーは消えます。
+
+`sf-pagination` はページのデータがなければ描画しません。データを知らないまま推測すると、存在しないページを表示してしまうためです。別の要素に従う場合、エラーと「再試行」はその要素が表示します。
+
+### データソースからの検索
+
+`data-sf-source` を持つ `sf-search` は、ページが独自のポートを接続していなければ、データソースから自分で結果を返します。
+
+- 入力した語は `query.search` として送られ、遅れて届いた応答は破棄されます。
+- レコードは同じ役割で結果になります。`title`、`link`、`image`、`caption`（パス）、`description`（テキストの抜粋）、`icon`、`badge` です。
+- 結果の種類は役割 `kind` のフィールド（`data-sf-fields="kind:type"` またはデータソースのビューの役割）、なければ `string` 型または `enum` 型のフィールド `kind` です。
+- データソースがほかにもレコードがあると伝えた場合、「すべての結果」の行が `q=` クエリ付きのアドレス `data-sf-more` に移動します。
+- フィルターのグループは、データソースが `aggregate` に対応し、ページが属性 `data-sf-scope-field` でグループのフィールドを指定したときだけ表示されます。
+- 最近の検索語は、データソースが `settings` に対応していればその個人設定（`search_recent`）に保存され、そうでなければ組み込みの検索データソースと同じ場所に保存されます。
+
+データソースからの検索には、よく使われる検索語、入力ミスの修正、プレビュー、コマンドはありません。これらには独自の検索ポートが必要です（[独自の結果ソース](/ja/smart/composite/search/#独自の検索元の接続)）。
 
 ## ホストからの応答
 

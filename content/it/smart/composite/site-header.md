@@ -5,7 +5,7 @@ description: "Riunisce marchio, sezioni, link e strumenti in una barra e sposta 
 
 # Intestazione del sito
 
-:badge[sf-header-site]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-site]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 L’intestazione del sito riunisce marchio, sezioni, link e strumenti su una riga larga quanto il contenitore. Quando lo spazio si riduce, il pulsante Menu apre le sezioni e i link in un pannello laterale. La stessa intestazione serve il catalogo degli effetti, i siti di documentazione e il portale SIMAI.
 
@@ -28,7 +28,7 @@ Inserisci il marchio in `brand`, la navigazione nello slot senza nome, i link in
     <a href="/docara/">Docara</a>
   </nav>
   <a slot="actions" href="https://github.com/simai">GitHub</a>
-  <sf-segmented slot="tools" appearance="track" theme-switch size="1/2" aria-label="Tema"></sf-segmented>
+  <sf-segmented slot="tools" appearance="track" theme-switch aria-label="Tema"></sf-segmented>
 </sf-header-site>
 ```
 
@@ -174,16 +174,16 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | | |
 |:---|:---|
 | Tag | `<sf-header-site>`, contratto `smart.header-site`, versione `1.17.1` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Il server riserva un blocco con `data-sf-skeleton="block"`. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Intestazione del sito. Tab percorre marchio, sezioni, link e strumenti; Invio o la barra spaziatrice aprono il pannello dal pulsante Menu. Escape lo chiude e riporta il focus al pulsante. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-site` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-site` |
 
 ## Vedi anche
 
 - [Menu](/it/smart/navigation/menu/) — sezioni del sito in riga o colonna.
 - [Pannello laterale](/it/smart/overlays/drawer/) — usa la stessa gestione dei livelli.
-- [Intestazione della pagina](/it/smart/composite/page-header/) — riga sopra il contenuto della pagina di lavoro.
+- [Intestazione della pagina](/it/smart/composite/page-header/): riga sopra il contenuto della pagina.
 - Ricetta: [Intestazione del sito](/it/recipes/navigate/site-header/).

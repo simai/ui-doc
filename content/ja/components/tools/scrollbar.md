@@ -6,7 +6,7 @@ profile: reference
 
 # スクロールバー
 
-:badge[sf-scrollbar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-scrollbar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 SIMAI Framework では、スクロール可能な領域に共通のスクロールバーが自動で適用されます。幅は 14 px で、コンテンツ側に 4 px の余白、中央に幅 6 px のつまみ、領域の端に 4 px の余白があります。トラックは透明で、つまみの両端は丸くなります。通常は境界色（`--sf-outline`）、ドラッグ中はその領域の補助テキスト色になります。バー用の領域は常に確保されるため、表示・非表示を切り替えてもテキストがずれません。
 

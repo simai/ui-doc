@@ -112,16 +112,9 @@ Die Regel wurde vor der Korrektur der Komponenten angenommen. Solange in der Tab
 
 | Komponente | Aktuell | Nach dem Standard |
 | :--- | :--- | :--- |
-| [Liste](/de/smart/content/list/) `sf-list` | Symbol → Text 28 (normalerweise), 23 (dicht), 22 (Telefon), unabhängig von der Größe; in der Rahmenmitte Symbol ab der Kante 25; Überschrift der Gruppe nicht über den Symbolen, nicht über dem Text | H2: 12 · 8 · 8; H4 mit Substrat 4; Überschrift über den Symbole |
-| [Menü](/de/smart/navigation/menu/) `sf-menu`, Spalte | Symbol → Text 8, in der dichten Region 4 | H2: 12 · 8 · 8 |
-| [Auswahlliste](/de/smart/navigation/dropdown/) `sf-dropdown` | Wert im Feld 25 von der Kante, Punkte 16 – nicht auf derselben Achse; Punkte 16 auf allen Abmessungen | H4: 12 · 16 · 20 sowohl für das Feld als auch für die Einträge |
-| [Eingabefelder](/de/smart/forms/inputs/) `sf-input` | Wert am Rand bei 22 · 25 · 31, Rahmen außerhalb der Abstandszone; Symbol → Wert 8 | H4: 12 · 16 · 20; H2: 12 |
-| [Registerblätter](/de/smart/navigation/tabs/) `sf-tabs`, Zeile | Abstand zwischen Tabs: 20 · 24 · 32; der Tab selbst hat keinen Innenabstand, die Beschriftung hat einen eigenen | Ohne Zwischenraum, Innenabstand wie bei einer Schaltfläche, Linie unter dem Text |
-| [Segment-Schalter](/de/smart/actions/segmented/), Leitungsbahn | Abschnitt mit einer Höhe von 32 und einem Feld der Stufe 1: Buchstaben an der Stelle 28 vom Rand der Spur | Segment in der Spur – eine Stufe dichter |
+| [Auswahlliste](/de/smart/navigation/dropdown/) `sf-dropdown` | Wert im Feld je nach Größe 12 · 16 · 20 vom Rand, Listeneinträge in allen Größen 16 vom Rand | H4: 12 · 16 · 20 für Feld und Einträge |
 | [Inhalt](/de/smart/navigation/contents/) `sf-contents`, Größe `1/2` | Text am Rand des Telefons; Schritt der Verkettung 8 am Telefon und in der dichten Zone | H4: 12 überall |
-| [Baum](/de/smart/navigation/tree/) `sf-tree` | Schritt der Ebene `--sf-space-3`, nicht aus der Spalte der Zeile; auf dem Telefon fährt die Kinderpfeil auf den Elternpfeil; keine Größen `1/2` und `2` | Schrittweite = Spaltenbreite + H2; Größen aus der Größenskala |
 | Menü mit Ebenen | Die Regel „Text unter Text“ gilt nur für die zweite Ebene. | auf allen Ebenen |
-| Contextmenü und Dropdown-Panel, Scrollbar | Schieber: 4, Spur: 12 | Läufer `--sf-scroll-thumb-width` (6), Spur 14 |
 
 Beispiele der Dokumentation werden ebenfalls auf diese Rollen übersetzt: In den Beispielen der Buttons und Tags stehen die Platzhalter noch über `gap-2` (20).
 

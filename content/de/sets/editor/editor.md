@@ -5,7 +5,7 @@ description: "Ein Editor für Layout und Text im selben Seitendokument. Die Bear
 
 # Seiteneditor
 
-:badge[sf-editor]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-editor]{value=1.6.3 variant=outline scheme=on-surface size=1/2}
 
 Der Seiteneditor von SIMAI vereint Layout und Text in einem Dokument. Klicken Sie auf den Text, um zu schreiben, oder daneben, um den Block auszuwählen. Mit `Esc` gehen Sie eine Ebene nach oben, mit `Enter` eine Ebene nach unten.
 
@@ -130,7 +130,7 @@ Die Kürzel verwenden die Schreibweise von `data-sf-shortcut` für [Tastenkombin
 
 ## API-Referenz
 
-Dieser Abschnitt stammt aus dem Komponentenmanifest des Pakets `editor` in Ausgabe `editor-bf638d73f3ea` auf Basis der Framework-Ausgabe `ui-22467e65a6a9`. Er wird mit der Ausgabe aktualisiert. Ändern Sie Beschreibungen im Manifest.
+Dieser Abschnitt stammt aus dem Komponentenmanifest des Pakets `editor` in Ausgabe `editor-bf638d73f3ea` auf Basis der Framework-Ausgabe `ui-87018fb0417e`. Er wird mit der Ausgabe aktualisiert. Ändern Sie Beschreibungen im Manifest.
 
 Zu jedem Attribut gehört eine gleichnamige Eigenschaft in camelCase, zum Beispiel `searchPlaceholder` für `search-placeholder`. Die Eigenschaft zu `template` heißt `templateName`.
 

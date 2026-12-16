@@ -5,7 +5,7 @@ description: "显示可下载文件的名称和大小，并在点击时发送事
 
 # 文件下载
 
-:badge[sf-file-download]{variant=outline scheme=on-surface size=1/2} :badge[1.6.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-download]{value=1.6.4 variant=outline scheme=on-surface size=1/2}
 
 文件下载组件显示下载图标、文件名、类型和大小。指定地址时，它是一个普通文件链接；省略地址时，它是一个按钮，点击后由应用生成文件。
 
@@ -210,13 +210,13 @@ file.addEventListener('sf-file-download-request', async (event) => {
 
 | | |
 |:---|:---|
-| 标签 | `<sf-file-download>`，契约 `smart.file-download`，版本 `1.6.3` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 标签 | `<sf-file-download>`，契约 `smart.file-download`，版本 `1.6.4` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读屏软件将其识别为链接。建议提供标签或 `aria-label`。支持 `Tab`、`Enter` 和空格。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/file-download` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-file-download` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/file-download` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-file-download` |
 
 ## 另请参阅
 

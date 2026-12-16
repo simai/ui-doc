@@ -5,7 +5,7 @@ description: "Copie um valor ou o texto de um elemento, mostre a confirmação v
 
 # Botão de copiar
 
-:badge[sf-button-copy]{variant=outline scheme=on-surface size=1/2} :badge[1.7.9]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-copy]{value=1.7.9 variant=outline scheme=on-surface size=1/2}
 
 O botão copia um valor, como chave, comando ou link, para a área de transferência. O ícone muda brevemente para uma marca de confirmação, e os leitores de tela anunciam “Copiado”. Se a área de transferência estiver indisponível, o botão seleciona o texto para que o usuário possa copiá-lo manualmente.
 
@@ -246,12 +246,12 @@ Os nomes das variáveis públicas estão estáveis. Defina os seus valores no el
 | | |
 |:---|:---|
 | Tag | `<sf-button-copy>`, contrato `smart.button-copy` versão `1.7.9` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente experimental, sujeito a mudanças nas próximas versões. Funciona no Studio e ainda não foi verificado em produtos. |
 | Antes do código carregar | No placeholder. Veja [Layout antes do carregamento do código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Os leitores de tela anunciam o componente como um botão. Forneça um rótulo ou `aria-label` sempre que possível. Teclas de navegação: `Tab`, `Enter` e `Space`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-copy` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-copy` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-copy` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-copy` |
 
 ## Veja também
 

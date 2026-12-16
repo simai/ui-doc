@@ -5,7 +5,7 @@ description: "Link to a destination and show a short reference next to it, such 
 
 # Reference link
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.3.6]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.3.6 variant=outline scheme=on-surface size=1/2}
 
 A reference link shows context such as a path, source, or document number alongside a working link. Use it when readers need to see where they will go. Ordinary inline links and actions without destinations do not need this component.
 
@@ -26,7 +26,10 @@ Provide a label and destination:
 
 `label` supplies the visible link text. Name the destination. Use `text` for supporting details such as a path, domain, or section number. A working link requires `href`. Without it, the label appears as plain text. Use the `label` and `text` slots to provide markup for either part.
 
-`target` sets the target window and defaults to `_self`. When targeting another window, the component adds `rel="noopener noreferrer"` automatically.
+`target` sets the target window and defaults to `_self`. When targeting another window,
+the component adds `rel="noopener noreferrer"` automatically. With `target="_blank"`, a new-tab
+icon appears after the label, and the words “(opens in a new tab)” in the
+page language are added to the accessible name.
 
 ## Variants
 
@@ -84,12 +87,18 @@ Provide a label and destination:
 
 ### Click
 
-`onClick(handler)` subscribes to the standard `click` event. The component has no custom events.
+`onClick(handler)` subscribes a handler to the regular `click` event; the
+component has no events of its own. Click the link: the example's handler cancels navigation
+and writes the URL to the log.
+
+:::example {id="smart-components/reference-link/click" label="Click handler" preview=sandbox log_console=true log_open=false}
+:::
 
 ## Accessibility
 
 - `label` names the link. Supporting `text` is adjacent and outside its name. If it is essential to understanding the link, set an `aria-label` that conveys both.
-- For a link opening a new window, announce it with `aria-label`, as in the second example: “Source code, opens in a new tab.”
+- A link that opens in a new tab (`target="_blank"`) announces this itself: the words
+  “(opens in a new tab)” are added to its name.
 - The icon is decorative and hidden from screen readers.
 - `Tab` focuses the link once. `Enter` follows it. Disabled links have `aria-disabled="true"` and stay outside the `Tab` order.
 
@@ -137,12 +146,12 @@ The component defines no events of its own. See [Component model](/en/guide/smar
 | | |
 |:---|:---|
 | Tag | `<sf-reference-link>`, contract `smart.reference-link`, version `1.3.6` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Documented and tested in its own scenario. Product verification is pending, and future releases may change the component. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a link. Provide a label or `aria-label`. Keyboard: `Tab`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/reference-link` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-reference-link` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/reference-link` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-reference-link` |
 
 ## See also
 

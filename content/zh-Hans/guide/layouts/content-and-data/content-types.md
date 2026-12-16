@@ -42,16 +42,16 @@ description: "使用 structured-content 配置描述文章页面，了解各种�
 | `content.quote` | | | `default` | `blockquote` |
 | `content.code` | `code` | `lang`、`title`、`numbers` | | `highlight` 组件 |
 | `content.divider` | | | | [分隔线](/zh-hans/components/content/content-divider/)组件 |
-| `content.table` | `rows`（单元格包含文本）、`caption` | `header`（row、column、both、none）、`align` | | `table-frame` 工具类 |
+| `content.table` | `rows`（单元格为文本）、`caption` | `header`（row、column、both、none）、`align`（start、center、end，按列）、`widths`（每列的相对权重，用于页面输出） | | `table-frame` 工具类 |
 | `content.figure` | `src`、`alt`、`width`、`height`、`caption` | `ratio`（auto、1/1、4/3、3/2、16/9、21/9、3/4）、`fit`（cover、contain） | | [插图](/zh-hans/components/content/figure/)组件 |
-| `content.file` | `href`、`label`、`mime`、`size`（字节）、`value`（存储键） | | | 一行 [`sf-file-download`](/zh-hans/smart/actions/download-file/)，显示类型图标、名称和大小 |
+| `content.file` | `href`、`label`、`mime`、`size`（字节）、`value`（存储键） | | | 一行 [`sf-file-download`](/zh-hans/smart/actions/download-file/)：按类型显示图标、名称和大小；既无地址又无名称时不显示任何内容 |
 | `content.alert` | `title`（文本） | `status`（neutral、info、success、warning、error）、`appearance`（default、outlined、flat） | `default` | `sf-alert` 类 |
 | `content.details` | `summary`（文本） | `open`、`layout`（surface、lines） | `default` | `details`，无需脚本即可展开 |
 | `content.tabs` | `label` | | `tabs`：`content.tab` | `tabs` 组件 |
 | `content.tab` | `label` | | `default` | 标签页面板 |
 | `content.steps` | | `current`、`layout`（timeline、list） | `steps`：`content.step` | [操作步骤](/zh-hans/components/content/procedure/)组件 |
 | `content.step` | `title`（文本） | | `default` | 单个操作步骤 |
-| `content.grid` | | `columns`（1–4）、`gap`（0–4） | `default` | `grid` 工具类，手机上为单列 |
+| `content.grid` | | `columns`（1–4）、`gap`（0–4） | `default` | `grid` 工具类，手机上为单列；不渲染任何内容的块不占用单元格 |
 | `content.card` | `title`（文本）、`action_icon`、`action_label`、`action_href`。卡片页头包括标题和末尾的图标按钮，仅在三个操作字段齐全时显示按钮 | `variant`（default、plain） | `default` | [卡片](/zh-hans/components/content/card/)组件 |
 | `content.media` | `src`、`alt`、`width`、`height` | `side`（left、right）、`ratio` | `default` | `grid` 工具类与 `figure` 组件 |
 | `content.html` | `markup` | | | html@1 子集 |
@@ -60,6 +60,8 @@ description: "使用 structured-content 配置描述文章页面，了解各种�
 | `content.outlet` | | | | 布局渲染外部页面的位置 |
 
 文本字段（`content`、`title`、`summary`、`caption` 和表格单元格）采用[结构化文本](/zh-hans/guide/layouts/content-and-data/structured-text/)。每个链接和图片地址都必须符合文档地址规则，否则会返回 `unsafe_url`。
+
+没有数据的块不显示任何内容。既无地址又无名称的文件在页面上不渲染，就像空段落一样：它不占位置，不成为网格单元格，也不影响相邻元素的间距。存储地址（`media:<id>`）绝不会代替名称显示。在编辑器中，这样的文件仍显示为带图标、名称为空的一行，以便看出需要填写什么。网格（`content.grid` 和 `layout.grid`）不会为不渲染任何内容的块分配单元格。
 
 ## 类型模式之外的规则
 
@@ -98,3 +100,5 @@ const { html } = await SF.Composition.render(layout, { content: pageDocument });
 ## 编辑器中的参数
 
 带有参数的类型都有编辑器清单。每个参数对应一个字段，包含 `key`、`choices`、`default` 和可见性条件。字段采用已发布的类型之一：选择、整数、文本或开关。内容编辑器据此生成内容块的参数表单。
+
+`content.table` 的对齐方式 `align` 和宽度 `widths` 按列设置：在清单中它们是带 `each: "column"` 的字段，编辑器直接在表格中修改。用单个值代替列表（`"align": "center"`、`"widths": 40`）时，该值适用于每一列，校验不会改写文档本身。图片和文件的地址字段标有 `property.format: "media"`：编辑器可以在此提供上传，而普通地址依然有效。详见[编辑器清单](/zh-hans/sets/editor/blocks/#编辑器清单)。

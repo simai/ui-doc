@@ -13,7 +13,7 @@ Komponentenpakete (pro, view, chat, mail, editor, effects, chart) stellen ihre F
 
 ## Namen nach Ebene
 
-Diese Übersicht folgt dem Vertrag des Releases `ui-22467e65a6a9` (`core/contracts/public-js-api.json`) und wird mit jedem Release aktualisiert.
+Diese Übersicht folgt dem Vertrag des Releases `ui-87018fb0417e` (`core/contracts/public-js-api.json`) und wird mit jedem Release aktualisiert.
 
 ### Kern
 
@@ -38,6 +38,7 @@ Unmittelbar nach der Ausführung von `core.js` verfügbar.
 | `SF.icons` | Liste der Symbole, aus denen der Benutzer wählen kann. | [Symbolauswahl](/de/guide/functions/person/icons/) |
 | `SF.language` | Sprache der gesamten Seite und zusätzlich registrierte Komponententexte. | [Seitensprache](/de/guide/functions/text/language/) |
 | `SF.loadRuntime` | Lädt die gemeinsame Laufzeitumgebung der Smart-Komponenten. Wird vom Loader aufgerufen. | [Laden und gemeinsame Laufzeitumgebung](/de/guide/smart-components/runtime/) |
+| `SF.locales` | Liste der SIMAI-Sprachen und Auswahl der Systemsprache daraus. | [Sprache der Seite](/de/guide/functions/text/language/) |
 | `SF.longPress` | Einheitliche Erkennung von langem Drücken auf Listen, Karten und Boards. | [Langes Drücken](/de/guide/functions/screen/long-press/) |
 | `SF.Mask` | Eingabemaske eines Felds und Formatierung seines Werts anhand der Maske. | [Eingabemaske](/de/guide/functions/text/mask/) |
 | `SF.menu` | Öffnet das Aktionsmenü der Seite an einer Schaltfläche oder Position und gibt den gewählten Eintrag zurück. | [Kontextmenü](/de/smart/navigation/context-menu/#ein-menü-für-die-ganze-seite) |
@@ -56,6 +57,7 @@ Unmittelbar nach der Ausführung von `core.js` verfügbar.
 | `SF.runtimeModule` | Modul der gemeinsamen Laufzeitumgebung für eine gebaute Smart-Komponente. | [Laden und gemeinsame Laufzeitumgebung](/de/guide/smart-components/runtime/) |
 | `SF.safeHref` | Prüft, ob eine Linkadresse beibehalten werden darf. | [HTML aus fremden Quellen](/de/guide/functions/text/sanitize-html/) |
 | `SF.sanitizeHtml` | Bereinigt externes HTML vor dem Einfügen in die Seite. | [HTML aus fremden Quellen](/de/guide/functions/text/sanitize-html/) |
+| `SF.shortcuts` | Tastenkürzel der Seite: Registrierung, Konflikte und Aufzeichnung von Tasten. | [Tooltip: Tastenkürzel](/de/smart/feedback/tooltip/) |
 | `SF.tags` | Frühere Tags umbenannter Smart-Komponenten. | [Namen und gemeinsame Begriffe](/de/guide/smart-components/names/) |
 | `SF.workspace` | Verwaltet den Arbeitsbereich mit Liste, Hauptbereich und Seitenpanel. | [Arbeitsbereich](/de/guide/layouts/building/workspace/) |
 

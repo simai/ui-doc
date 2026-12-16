@@ -6,7 +6,7 @@ profile: reference
 
 # File preview
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 A file preview shows a selected or attached file on one row with its type icon or thumbnail, name, size, and actions. Use it in attachment lists or before a form submission. Use [File upload](/en/components/forms/file-upload/) for upload progress and retries.
 

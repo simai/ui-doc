@@ -5,7 +5,7 @@ description: "数据加载期间，用与待显示内容形状相同的占位元
 
 # 骨架屏
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 数据加载期间，骨架屏用灰色文本行、头像、图片或卡片轮廓为内容预留位置。读者能提前了解布局，数据到达时页面也不会跳动。未来布局未知时使用[加载指示器](/zh-hans/smart/feedback/spinner/)；已知完成比例时使用[进度条](/zh-hans/smart/feedback/progress-bar/)。
 
@@ -130,12 +130,12 @@ region.removeAttribute('aria-busy');
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-skeleton>`，契约 `smart.skeleton`，版本 `1.3.3` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段，后续版本可能调整。已按组件自身的使用场景编写文档并完成测试，尚未在产品中验证。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 未指定单独的屏幕阅读器角色。建议提供文字标签或 `aria-label`。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/skeleton` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-skeleton` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/skeleton` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-skeleton` |
 
 ## 另请参阅
 

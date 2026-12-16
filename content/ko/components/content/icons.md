@@ -6,7 +6,7 @@ profile: reference
 
 # 아이콘
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 아이콘은 ‘삭제’ 옆 휴지통이나 ‘설정’ 옆 톱니바퀴처럼 동작이나 섹션을 쉽게 식별하게 합니다. 레이블 옆이나 널리 알려진 기호로 동작을 설명할 수 있는 버튼 안에 사용하세요. 독립적으로 강조할 때는 [강조 아이콘](/ko/components/content/featured-icon/)을 사용하세요.
 

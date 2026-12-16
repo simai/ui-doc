@@ -5,7 +5,7 @@ description: "Alignez la marque, la navigation et les outils dans une barre qui 
 
 # En-tête de site
 
-:badge[sf-header-site]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-site]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 L’en-tête occupe toute la largeur de son conteneur. Il réunit la marque, les rubriques, les liens et les outils sur une ligne. Quand l’espace se réduit, un bouton ouvre un panneau latéral contenant les rubriques et les liens. Cet en-tête équipe le catalogue d’effets SIMAI, les sites de documentation et le portail.
 
@@ -28,7 +28,7 @@ Placez la marque dans `brand`, la navigation dans l’emplacement par défaut, l
     <a href="/docara/">Docara</a>
   </nav>
   <a slot="actions" href="https://github.com/simai">GitHub</a>
-  <sf-segmented slot="tools" appearance="track" theme-switch size="1/2" aria-label="Thème"></sf-segmented>
+  <sf-segmented slot="tools" appearance="track" theme-switch aria-label="Thème"></sf-segmented>
 </sf-header-site>
 ```
 
@@ -174,12 +174,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-header-site>`, contrat `smart.header-site`, version `1.17.1` |
-| Distribution | Version `ui-22467e65a6a9` de SIMAI Framework. |
+| Distribution | Version `ui-87018fb0417e` de SIMAI Framework. |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer. |
 | Avant le chargement du code | Le serveur réserve un bloc avec `data-sf-skeleton="block"`. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Annoncé comme un en-tête de site. Le composant fournit son nom. Tab parcourt le logo, la navigation, les liens et les outils. Entrée ou Espace ouvre le panneau depuis son bouton. Échap le ferme et ramène le focus au bouton. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-site` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-site` |
 
 ## Voir aussi
 

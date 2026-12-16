@@ -72,6 +72,7 @@ description: "分步完成购物车核对、配送、付款和确认。每种配
 | 查看进度、返回已完成的步骤 | [步骤条](/zh-hans/smart/navigation/steps/) | 使用 `navigation="visited"` 和 `current`，手机端设置 `layout="count"` |
 | 逐行列出配送或付款方式，行末显示价格和时效 | [卡片选择器](/zh-hans/smart/forms/input-choice/) | 使用 `layout="list"` 及 `items[].price`、`term`、`caption`、`badge` |
 | 仅选择可送达的日期 | [日期选择器](/zh-hans/smart/forms/datepicker/) | `min-date`、`max-date` |
+| 日历中的节假日或仓库休息日 | [日期](/zh-hans/smart/forms/datepicker/) | `holidays` 为 `{date, kind, name?}`：该日以圆点标记，其名称显示在网格下方的一行中 |
 | 带国旗和国家区号的电话号码 | [电话号码输入框](/zh-hans/smart/forms/country-code/) | `iso2="ru"`、`preferred` |
 | 单列字段 | 页面网格 | `max-w-g8` |
 | 行首“上一步”，行尾“下一步” | [按钮](/zh-hans/smart/actions/buttons/) | “上一步”使用 `appearance="ghost"` 和 `scheme="on-surface"`，“下一步”使用主按钮 |
@@ -131,8 +132,6 @@ description: "分步完成购物车核对、配送、付款和确认。每种配
 ## 注意事项
 
 用 `min-date` 和 `max-date` 限定可配送的日期范围，用 `weekend` 指定周末。
-
-本例中的 `iso2="ru"` 只指定默认国家和区号（俄罗斯，+7）。在独立的预览框中，将示例容器的 `lang` 设为 `zh-Hans`，国家列表、搜索框和屏幕阅读器使用的名称就会以中文显示。
 
 ## 另请参阅
 

@@ -5,7 +5,7 @@ description: "Mostra passaggi, tempi, output e risultato di un’attività lunga
 
 # Avanzamento di un’attività
 
-:badge[sf-progress-run]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-run]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Mostra a che punto è un’attività lunga, per esempio la creazione di un sito, un aggiornamento, un backup e ripristino, un’importazione, una pubblicazione o l’installazione di un pacchetto. Ogni passaggio ha uno stato e una durata. L’utente può aprire l’output, leggere l’esito finale e usare i comandi «Annulla», «Riprova» e «Nascondi».
 
@@ -200,12 +200,12 @@ Gli eventi vengono emessi sull’elemento e risalgono nel DOM. I loro nomi seguo
 | | |
 |:---|:---|
 | Tag | `<sf-progress-run>`, contratto `smart.progress-run`, versione `1.6.1` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Regione con nome. Tab percorre il link agli errori, i registri dei passaggi, il comando Output, il registro generale, i pulsanti di copia e download e le azioni. Invio o la barra spaziatrice attivano i pulsanti; Invio segue il link agli errori. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-run` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-run` |
 
 ## Vedi anche
 

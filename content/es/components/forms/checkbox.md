@@ -6,7 +6,7 @@ profile: reference
 
 # Casilla de verificación
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Una casilla de verificación activa una opción independiente o permite seleccionar varios valores de una lista. Para elegir una sola opción entre varias excluyentes, usa [botones de opción](/es/components/forms/radio/). Para aplicar un ajuste de inmediato, usa un [interruptor](/es/components/forms/switch/).
 

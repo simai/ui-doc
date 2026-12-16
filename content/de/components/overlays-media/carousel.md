@@ -6,7 +6,7 @@ profile: reference
 
 # Karussell
 
-:badge[sf-carousel]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-carousel]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 `sf-carousel` ist der frühere Name des [Inhalts-Sliders](/de/components/overlays-media/slider/). Im Framework gibt es jetzt einen Slider, `sf-slider`. Das Karussell funktioniert bis zum 1. Januar 2027. Die erste Initialisierung wird einmal in `SF.deprecations` vermerkt. Verwenden Sie für neues HTML den Slider.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Hervorgehobenes Symbol
 
-:badge[sf-featured-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-featured-icon]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Ein [Symbol](/de/components/content/icons/) auf farbiger Fläche hebt das Thema einer Karte, eines Abschnitts, eines Status oder eines leeren Zustands hervor. Verwenden Sie es als Einstieg in einen Inhaltsblock. Symbole im Text oder in einer Schaltfläche benötigen diese Fläche nicht.
 

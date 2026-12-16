@@ -6,7 +6,7 @@ profile: reference
 
 # Close button
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Use a close button to dismiss a dialog, panel, or alert, or to remove a tag. This page describes the classes for custom markup. For most uses, the [Close button smart component](/en/smart/actions/close/) builds the same markup and supplies the accessible name “Close.”
 

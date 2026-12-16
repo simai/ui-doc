@@ -6,7 +6,7 @@ profile: reference
 
 # ステップ
 
-:badge[sf-steps]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-steps]{value=1.6.0 variant=outline scheme=on-surface size=1/2}
 
 ステップは注文、公開、初期設定など、利用者が順に進める作業で完了済み・現在・今後の工程を示します。順序が決まった 3 工程以上の作業に適しています。順序のないセクションには[タブ](/ja/components/navigation/tabs/)を使います。「1. 設定を開く、2. ボタンを押す」のように読むための[手順](/ja/components/content/procedure/)には専用のコンポーネントがあります。番号の外観は似ていますが、`sf-steps` で組み立てる必要はありません。
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Teclas
 
-:badge[sf-kbd]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-kbd]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 Mostre a tecla ou combinação a pressionar com rótulos que reproduzem as teclas do teclado, como em “Pressione `Ctrl` + `S`”. Use-os em instruções, dicas e listas de atalhos.
 

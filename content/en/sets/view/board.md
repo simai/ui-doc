@@ -5,7 +5,7 @@ description: "The view set’s sf-view-board groups records by one field. Moving
 
 # Board
 
-:badge[sf-view-board]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-board]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 The board groups records into columns by a field such as order status, choice, assignee, or yes/no. Each card represents a record. Moving a card to another column changes its field value, and the application saves the change. Each column header shows its name, record count, and monetary totals. The interface calls this view Kanban. Use it when records move through stages.
 
@@ -94,7 +94,7 @@ The board has one Tab stop. Left and Right move between columns. Up, Down, Home,
 
 ## API reference
 
-This reference comes from the `view` package component manifest in release `view-b3726e054f88`, built on Framework release `ui-22467e65a6a9`. It updates with the release. To correct a description, update the manifest.
+This reference comes from the `view` package component manifest in release `view-b3726e054f88`, built on Framework release `ui-87018fb0417e`. It updates with the release. To correct a description, update the manifest.
 
 Each attribute has a corresponding camelCase element property, for example `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 

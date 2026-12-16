@@ -6,7 +6,7 @@ profile: reference
 
 # الرابط المرجعي
 
-:badge[sf-reference-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-reference-link]{value=1.4.3 variant=outline scheme=on-surface size=1/2}
 
 يجمع الرابط المرجعي بين رابط وشرح قصير، مثل مسار أو مصدر أو معرف سجل. البطاقة بأكملها قابلة للنقر. استخدم [رابط](/ar/components/navigation/link/) عادي للنص المضمن دون شرح.
 

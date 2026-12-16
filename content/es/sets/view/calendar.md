@@ -5,7 +5,7 @@ description: "sf-view-calendar muestra los registros por fecha en vistas de mes,
 
 # Calendario
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 El calendario sitúa los registros en su fecha. Ofrece una cuadrícula mensual de seis semanas, una vista semanal o diaria por horas y una lista por días. Puedes mover un registro a otro día u hora, o cambiar su duración desde el borde con el ratón, el dedo o el teclado. El calendario muestra el cambio de inmediato. La aplicación lo guarda o explica por qué lo rechaza. Úsalo si la fecha es el criterio principal para organizar los registros.
 
@@ -64,7 +64,7 @@ La cuadrícula tiene una sola parada de tabulación. Las flechas cambian de día
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `view` en la versión `view-b3726e054f88`, que usa SIMAI Framework `ui-87018fb0417e`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Avatares
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.12.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.12.2 variant=outline scheme=on-surface size=1/2}
 
 Un avatar identifica a una persona, una organización o una entidad del sistema mediante una foto, unas iniciales o un icono. Representa una identidad. Si además permite realizar una acción, envuélvelo en el control adecuado.
 
@@ -115,7 +115,7 @@ El badge separa al anillo del avatar según el color de la superficie en la que 
 
 `sf-avatar-card--square`, `sf-avatar-card--portrait` · [Referencia](#clases)
 
-`sf-avatar-card` muestra una fotografía ampliada con nombre (`sf-avatar-card-title`) y una línea (`sf-avatar-card-row`) debajo de ella. `sf-avatar-card--square` proporciona al imagen una proporción 1:1, `sf-avatar-card--portrait` — 9:16. La superficie y los márgenes de la tarjeta definen los componentes.
+`sf-avatar-card` muestra una fotografía ampliada con nombre (`sf-avatar-card-title`) y una línea (`sf-avatar-card-row`) debajo de ella. `sf-avatar-card--square` proporciona al imagen una proporción 1:1, `sf-avatar-card--portrait` — 3:4. La superficie y los márgenes de la tarjeta definen los componentes.
 
 :::example {id="components/avatars/cards" label="Tarjeta"}
 :::

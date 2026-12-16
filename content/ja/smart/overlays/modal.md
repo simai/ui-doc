@@ -6,7 +6,7 @@ profile: reference
 
 # モーダルダイアログ
 
-:badge[sf-modal]{variant=outline scheme=on-surface size=1/2} :badge[1.11.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-modal]{value=1.11.6 variant=outline scheme=on-surface size=1/2}
 
 モーダルウィンドウは、ページ上に一時的に表示される限定されたタスク（承認、短いフォーム、詳細など）を提供します。このウィンドウが開いている間は、その背面のページは非表示になり、フォーカスはウィンドウ内に留まり、閉じた後には元の位置に戻ります。操作の意味や内部データはアプリケーションの行動を定義します。長時間の処理は別ページで実行する方が適切です。
 
@@ -265,13 +265,13 @@ modal.open();
 
 | | |
 |:---|:---|
-| タグ | `<sf-modal>`、契約 `smart.modal`、バージョン `1.11.4` |
-| 提供バージョン | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-modal>`、契約 `smart.modal`、バージョン `1.11.6` |
+| 提供バージョン | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。今後のリリースで仕様が変わる場合があります。専用のシナリオによる文書化と動作確認が済んでいます。製品への組み込みは未検証です。 |
 | コードの読み込み前 | 読み込み前のプレースホルダーはありません。詳しくは[読み込み前の領域の確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ダイアログウィンドウとして読み込まれます；サブミットが必要ですまたは `aria-label`；キーボードから： `Tab`, `Shift+Tab`, `Esc`. |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/modal` |
-| クラスの定義 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-modal` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/modal` |
+| クラスの定義 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-modal` |
 
 ## 関連項目
 

@@ -46,7 +46,7 @@ Use densidade compacta para configurações de administração. Defina `data-sf-
 
 | Parte | Componente | Configuração |
 |:---|:---|:---|
-| Cabeça e migalhas | [Cabeçalho de página](/pt-br/smart/composite/page-header/) | `heading` e uma trilha através do registro que possui essas configurações |
+| Título e caminho | [Cabeçalho da página](/pt-br/smart/composite/page-header/) | `heading` e um caminho pelo registro ao qual as configurações pertencem |
 | Seção | [Cartão](/pt-br/components/content/card/) | `section.sf-card` com um `h2`. Use `gap-3` entre os cartões e o seu próprio preenchimento no interior. Limite a coluna do formulário a `max-w-h0`. |
 | Campos de texto | [Campo de texto](/pt-br/smart/forms/inputs/), [Área de texto](/pt-br/smart/forms/textarea/) | Lugar `label` acima do campo. Orientação de fornecimento com `hint` e uso `required` e `error-message` campos obrigatórios. |
 | Uma escolha | [Botões de rádio](/pt-br/smart/forms/radio/) | Grupo em a `fieldset` com a `legend`. Dar opções a `description`. |

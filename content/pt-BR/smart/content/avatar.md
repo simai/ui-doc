@@ -5,7 +5,7 @@ description: "Represente pessoas e organizações com uma foto, iniciais ou íco
 
 # Avatar
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.8.8 variant=outline scheme=on-surface size=1/2}
 
 O avatar identifica uma pessoa ou organização por foto, iniciais ou ícone. Também pode indicar disponibilidade ou perfil verificado. Para combinações prontas com links ou grupos, consulte [Avatares](/pt-br/smart/content/avatars/).
 
@@ -100,9 +100,9 @@ A frase torna-se parte do nome do botão, como “Anna Bell, 3 não lidos”. O 
 
 `heading`, `meta`, `description` • [referência](#atributos)
 
-`template="card"` exibe uma imagem, `heading`, e `meta` (ou `description`) com um `meta-icon`. `card-variant` define as proporções da imagem para `square` ou `portrait`. Defina `image-alt` para texto alternativo.
+`template="card"` exibe um cartão: uma imagem, `heading` e a linha `meta` (ou `description`) com o ícone `meta-icon`. `card-variant` define as proporções da imagem como `square` ou `portrait`, e `image-alt` define seu texto alternativo. Sem foto, o cartão mantém o espaço da imagem na mesma proporção: com um nome em `heading`, mostra as iniciais sobre um matiz (`hue="auto"` se `hue` estiver vazio); sem nome, um ícone de pessoa sobre um preenchimento neutro.
 
-:::example {id="smart-components/avatar/card" label="Cartões quadrados e verticais"}
+:::example {id="smart-components/avatar/card" label="Cartões com e sem foto" preview=sandbox}
 :::
 
 ### Cor das iniciais
@@ -220,13 +220,13 @@ O componente não define eventos próprios. Consulte [Modelo de componentes](/pt
 
 | | |
 |:---|:---|
-| Marca | `<sf-avatar>`, contrato `smart.avatar`, versão `1.8.7` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Marca | `<sf-avatar>`, contrato `smart.avatar`, versão `1.8.8` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciou como uma imagem. Forneça um rótulo ou `aria-label`. Teclado: `Tab`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/avatar` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-avatar` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/avatar` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-avatar` |
 
 ## Veja também
 

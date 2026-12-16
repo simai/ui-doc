@@ -5,7 +5,7 @@ description: "اعرض عدد العناصر المحدّدة والإجراءا
 
 # الإجراءات الجماعية
 
-:badge[sf-bulk-actions]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-bulk-actions]{value=1.4.1 variant=outline scheme=on-surface size=1/2}
 
 يظهر شريط الإجراءات الأكبر عندما تقوم قائمة بتحديد العناصر. يظهر "N المحدد"، ما يصل إلى ثلاثة أزرار عمل، قائمة تجاوز ( — ) للإجراءات المتبقية، وعبر لمسح التحديد. استخدم نفس الشريط للجداول والبطاقات والمعارض والأشجار والقوائم العادية. تمتلك القائمة التحديد وتنفذ الإجراءات. يعرض الشريط التحديد، ويطلب التأكيد قبل الإجراءات المدمرة، ويبلغ عن النتيجة.
 
@@ -185,12 +185,12 @@ bar.addEventListener('sf-bulk-actions-action', async (event) => {
 | | |
 |:---|:---|
 | الوسم | `<sf-bulk-actions>`، عقد `smart.bulk-actions` الإصدار `1.4.1` |
-| التوزيعة | إصدار SIMAI Framework `ui-22467e65a6a9` |
+| التوزيعة | إصدار SIMAI Framework `ui-87018fb0417e` |
 | [الجاهزية](/ar/guide/smart-components/quality/#استعداد-العنصر) | تجريبي. للمكوّن سيناريو موثّق ومختبَر، وما زال التحقّق من استخدامه داخل منتج قائم مطلوبًا. قد يتغيّر في الإصدارات اللاحقة. |
 | قبل تحميل الشيفرة | لا يوجد عنصر نائب. راجع [حجز المساحة قبل تحميل الشيفرة](/ar/guide/smart-components/first-paint/#المساحة-المحجوزة-قبل-تحميل-الكود). |
 | إمكانية الوصول | أعلن كمنطقة صفحة. توفير تسمية أو `aria-label`. علامة التبويب تصل إلى خيار تحديد الكل، كل إجراء، زر تجاوز، والصليب. أدخل أو مساحة ينشط زر. الهروب يزيل التحديد عندما يكون التركيز في القائمة أو الشريط وخارج القائمة أو الحوار أو الإدخال. |
-| المصدر | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/bulk-actions` |
-| قاعدة الصنف | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-bulk-actions` |
+| المصدر | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/bulk-actions` |
+| قاعدة الصنف | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-bulk-actions` |
 
 ## انظر أيضًا
 

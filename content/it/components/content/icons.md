@@ -6,7 +6,7 @@ profile: reference
 
 # Icone
 
-:badge[sf-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.4.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-icon]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 Una piccol’icona aiuta a riconoscere un’azione o una sezione, ad esempio il cestino per «Elimina» o l’ingranaggio per «Impostazioni». Posizionala accanto all’etichetta o in un pulsante con un simbolo riconoscibile. Per metterla in evidenza su uno sfondo colorato, usa l’[icona in evidenza](/it/components/content/featured-icon/).
 

@@ -5,7 +5,7 @@ description: "페이지 안의 섹션을 링크로 나열하고 스크롤 위치
 
 # 목차
 
-:badge[sf-contents]{variant=outline scheme=on-surface size=1/2} :badge[1.9.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-contents]{value=1.9.0 variant=outline scheme=on-surface size=1/2}
 
 목차는 한 페이지의 섹션으로 이동하는 링크를 제공하고 읽고 있는 섹션을 표시합니다. 문서, 도움말, 긴 글, 긴 설정 폼에 맞는 네 가지 모양을 제공합니다. 인접 페이지로 이동하려면 [페이지 이동](/ko/smart/navigation/pager/), 사이트 섹션을 탐색하려면 [메뉴](/ko/smart/navigation/menu/)를 사용하세요.
 
@@ -251,12 +251,12 @@ contents.addEventListener('sf-contents-change', ({detail}) => {
 | | |
 |:---|:---|
 | 태그 | `<sf-contents>`, 계약 `smart.contents` 버전 `1.9.0` |
-| 배포 | Framework 릴리스 `ui-22467e65a6a9` |
+| 배포 | Framework 릴리스 `ui-87018fb0417e` |
 | [준비 상태](/ko/guide/smart-components/quality/#컴포넌트-사용-준비-상태) | 시험 단계입니다. 이후 릴리스에서 바뀔 수 있습니다. 명세를 작성하고 컴포넌트 자체 시나리오를 검증했으며 제품에서의 검증은 아직 이루어지지 않았습니다. |
 | 코드 로드 전 | 코드가 로드되는 동안 컴포넌트 위치에 블록 자리표시자를 표시합니다. 서버는 `data-sf-skeleton="block"`을 출력합니다. [코드 로드 전의 영역](/ko/guide/smart-components/first-paint/#코드가-도착하기-전에-확보하는-공간)을 참조하세요. |
 | 접근성 | 탐색 랜드마크로 읽습니다. 컴포넌트가 이름을 지정합니다. `Tab`은 링크를 차례로 이동하고 `Enter`는 선택한 섹션으로 스크롤한 뒤 포커스를 줍니다. 목록 버튼에서 Enter 또는 스페이스바로 열고 Escape로 닫으면 버튼에 포커스가 돌아옵니다. |
-| 소스 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/contents` |
-| 클래스 규칙 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-contents` |
+| 소스 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/contents` |
+| 클래스 규칙 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-contents` |
 
 ## 함께 보기
 

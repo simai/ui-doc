@@ -6,7 +6,7 @@ profile: reference
 
 # Abbildung
 
-:badge[sf-figure]{variant=outline scheme=on-surface size=1/2} :badge[1.7.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-figure]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 Eine Abbildung zeigt ein Bild, Video oder eine Illustration in einem definierten Seitenverhältnis und mit einer Beschriftung darunter. Sie eignet sich für beschriftete Bilder oder einheitliche Bildrahmen in Artikeln und Galerien. Die Komponente basiert auf den nativen Elementen `figure` und `figcaption` und hat kein eigenes JavaScript.
 

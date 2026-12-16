@@ -5,7 +5,7 @@ description: "エラーや警告など、すぐに対応が必要な状態をペ
 
 # 通知バー
 
-:badge[sf-alert-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert-bar]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 ディスクの空き容量不足、バックアップの失敗、サイトの応答停止、更新版の公開など、すぐに対応してほしい状態をページや管理画面のヘッダー上に全幅で表示します。複数の通知を一つのバーにまとめ、最も重大な通知を先頭に表示して、その通知の色を使います。
 
@@ -169,12 +169,12 @@ bar.addEventListener('sf-alert-bar-close', (event) => {
 | | |
 |:---|:---|
 | タグ | `<sf-alert-bar>`、契約 `smart.alert-bar`、バージョン `1.8.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると、スクリプトの読み込み中にブロック状のプレースホルダーが表示されます。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 名前付きの領域です。Tab で操作リンク、既読ボタン、現在の通知の時刻（ツールチップ）、残り件数、閉じる／折りたたみへ移動し、開いた一覧では各行の操作、既読、閉じるへ進みます。一覧の時刻は通常のテキストです。ボタンは Enter またはスペース、リンクは Enter で操作します。バーか一覧で Escape を押すと一覧を閉じ、残り件数ボタンに戻ります。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/alert-bar` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-alert-bar` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/alert-bar` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-alert-bar` |
 
 ## 関連項目
 

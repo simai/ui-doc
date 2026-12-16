@@ -5,7 +5,7 @@ description: "Zeigt Schritte, Laufzeiten, Protokoll und Ergebnis einer länger l
 
 # Aufgabenfortschritt
 
-:badge[sf-progress-run]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-run]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 Verwenden Sie die Komponente für längere Aufgaben wie das Anlegen einer Website, Updates, Sicherungen und Wiederherstellungen, Importe, Veröffentlichungen oder Paketinstallationen. Sie zeigt die Schritte mit Status und Dauer, die ein- und ausklappbare Ausgabe, das Ergebnis und passende Aktionen zum Abbrechen, Wiederholen oder Ausblenden.
 
@@ -200,12 +200,12 @@ Die Ereignisse werden am Element ausgelöst und steigen im DOM auf. Die Verben f
 | | |
 |:---|:---|
 | Tag | `<sf-progress-run>`, Vertrag `smart.progress-run` in Version `1.6.1` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: mit eigenem Testszenario dokumentiert und geprüft. Die Erprobung in Produkten steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Benannte Region. Tab durchläuft Fehlerlink, Schrittprotokolle, Ausgabeschalter, Ausgabe, Kopieren, Herunterladen und Aktionen. Eingabe oder Leertaste aktiviert Schaltflächen. Eingabe folgt dem Fehlerlink. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-run` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-run` |
 
 ## Siehe auch
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Bouton de fermeture
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 Utilisez un bouton de fermeture pour rejeter une boîte de dialogue, un panneau ou une alerte, ou pour supprimer une balise. Cette page décrit les classes pour le balisage personnalisé. Pour la plupart des utilisations, le [Complément intelligent bouton Fermer](/fr/smart/actions/close/) construit le même balisage et fournit le nom accessible.Fermer.
 

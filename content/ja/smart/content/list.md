@@ -5,7 +5,7 @@ description: "データから行を生成し、日付やキーでグループ化
 
 # リスト
 
-:badge[sf-list]{variant=outline scheme=on-surface size=1/2} :badge[1.26.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list]{value=1.27.0 variant=outline scheme=on-surface size=1/2}
 
 会話、メール、テンプレート、ファイル、メンバー、バージョンなど、項目を開いたり操作したりする一覧に使います。各行にはデータからタイトルと補足を表示します。開いた行の表示、共有の行メニュー、名前の変更、次ページの要求に対応します。並び順とデータの取得はアプリ側が担当し、操作の要求はイベントで通知します。
 
@@ -102,7 +102,38 @@ list.setItems({items: await api.letters(), options: {hasMore: true}});
 :::example {id="smart-components/list/state-empty" label="メールがないとき"}
 :::
 
+### 読み込みエラー
+
+`loadFailed()` • `sf-list-retry` • [メソッド](#メソッド)
+
+最初のページが届かなかった場合、リストは空の状態ではなくエラーを表示します。「リストを読み込めませんでした」と「再試行」ボタン（`kind: 'error'`）、再試行なしの「アクセス権がありません」（`no-access`）、またはホストのメッセージ（`refused`）です。「再試行」を押すと再び読み込み表示になり、`sf-list-retry` を送ります。次の `setItems` でエラーは消えます。
+
+:::example {id="smart-components/list/state-failed" label="再試行付きのエラーとアクセス権なし"}
+:::
+
 ## 動作
+
+### データソースからのデータ
+
+`data-sf-source` • `data-sf-fields`
+
+属性 `data-sf-source` を指定すると、リストはサーバー上のデータソースを自分で読み込みます。読み込み表示、行、空の状態、または「再試行」付きのエラーを表示し、読み直しも自分で行います。レコードのどのフィールドが名前、アドレス、画像になるかはデータソースの役割で決まり、`data-sf-fields` で上書きできます。隣に置いた `data-sf-for` 付きの `sf-pagination` は同じデータソースのページを切り替えます。詳しくは[ページのデータ](/ja/guide/smart-components/data/#ページのデータ-data-sf-source)を参照してください。
+
+サーバーは最初の応答をアイランド `data-sf-data` としてリストの中に直接出力できます。その場合、リストはすぐに行を表示し、最初のリクエストを送りません。
+
+```html
+<sf-list label="メール" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "12月分の請求書", "from": "経理部"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
 
 ### 開いている行
 
@@ -216,6 +247,7 @@ list.addEventListener('sf-list-open', (event) => {
 | `detach(args: object\|string)` | オブジェクト | 指定行を取り除き、フォーカスを隣の行に移します。 |
 | `rename(args: object\|string)` | オブジェクト | F2 と同じインライン編集を開始します。 |
 | `openMenu(args: object\|string)` | オブジェクト | 「⋯」や Shift+F10 と同じ行メニューを開きます。 |
+| `loadFailed(args: object)` | オブジェクト | 最初の読み込みに失敗し、表示するものがない場合。空の状態の代わりに sf-search と同じエラー（sf-empty-state）を表示します。`error`：データソースが利用できない。「再試行」が `retry` を送ります。`no-access`：アクセス権がない。`refused`：ホストのメッセージ（`text`）、押す操作はありません。次の `set-items` で消えます。sf.data のデータソース（`data-sf-source`）は自動で呼び出します。 |
 | `clearSelection()` | オブジェクト | many の選択をすべて解除して select を通知します。選択がなければ empty です。 |
 | `toggleChosen(args: object)` | オブジェクト | 行の選択を切り替えます。range は最後に選んだ行からの範囲を選択します。many 以外、未知の行、無効な行では拒否します。 |
 
@@ -228,6 +260,7 @@ list.addEventListener('sf-list-open', (event) => {
 | `sf-list-open` | `{ id: any, trigger: "pointer" \| "keyboard" }` | クリックまたは Enter で行を開く要求。アプリが行を開いて selected を設定します。 |
 | `sf-list-apply` | `{ action: string, scope: "entry" \| "selection", ids: array }` | 行または選択ツールバーの操作を選んだとき。scope はそれぞれ entry または selection です。 |
 | `sf-list-rename` | `{ id: any, text: string }` | 名前を編集した直後。キャンセルすると元の名前に戻します。 |
+| `sf-list-retry` | 空のオブジェクト | エラー表示の「再試行」（`load-failed error`、辞書 §5、`retry`）。コンポーネントは読み込み表示を出し、ホストが同じリクエストを繰り返します（sf.data のデータソースは自動で行います）。イベントをキャンセルするとエラーのままになります。 |
 | `sf-list-attach` | `{ files: array, skipped: array }` | accept-files が有効な一覧にファイルをドロップしたとき。skipped は対象外のフォルダーです。アップロード自体はアプリが行います。 |
 | `sf-list-select` | `{ chosen: array, count: number, total: number }` | 複数行選択が変わったとき。選択中の ID、その数、行の総数を通知します。 |
 
@@ -235,13 +268,13 @@ list.addEventListener('sf-list-open', (event) => {
 
 | | |
 |:---|:---|
-| タグ | `<sf-list>`、契約 `smart.list`、バージョン `1.26.0` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| タグ | `<sf-list>`、契約 `smart.list`、バージョン `1.27.0` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。ポートで接続したアプリと組み合わせて使用します。今後変更される場合があります。 |
 | コードの読み込み前 | サーバーが `data-sf-skeleton="block"` を出力すると初期領域を確保し、データ待ちはコンポーネント独自のスケルトンになります。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | 読み上げ名付きの一覧です。Tab、上下矢印、Home、End、Enter、F2、Shift+F10、メニューキーで操作できます。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list` |
 
 ## 関連項目
 

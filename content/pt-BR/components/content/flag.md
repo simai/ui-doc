@@ -6,7 +6,7 @@ profile: reference
 
 # Bandeira
 
-:badge[sf-flag]{variant=outline scheme=on-surface size=1/2} :badge[1.3.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-flag]{value=1.3.0 variant=outline scheme=on-surface size=1/2}
 
 Uma bandeira identifica um país em um campo de telefone, lista de países, preço ou endereço. Use uma imagem para renderização consistente em todas as plataformas. A fonte do sistema renderiza o emoji da bandeira, por isso a sua aparência varia ou pode aparecer como duas letras, como no Windows.
 

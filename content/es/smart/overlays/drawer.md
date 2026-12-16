@@ -6,7 +6,7 @@ profile: reference
 
 # Panel lateral
 
-:badge[sf-drawer]{variant=outline scheme=on-surface size=1/2} :badge[1.22.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-drawer]{value=1.22.6 variant=outline scheme=on-surface size=1/2}
 
 Un panel lateral se abre desde un borde de la pantalla. Puede ser modal con fondo atenuado (valor predeterminado), no modal (`modal="false"`), una columna acoplada a la página (`docked`) o un panel inferior (`placement="bottom"`). Úsalo para filtros, detalles de un registro, ayuda junto a un formulario, una biblioteca de bloques o las propiedades de un editor de páginas. Puedes combinar `modal` con las demás opciones.
 
@@ -292,13 +292,13 @@ Los eventos se emiten en el elemento y se propagan. Sus nombres usan verbos del 
 
 | | |
 |:---|:---|
-| Etiqueta | `<sf-drawer>`, contrato `smart.drawer`, versión `1.22.2` |
-| Distribución | Versión del framework `ui-22467e65a6a9` |
+| Etiqueta | `<sf-drawer>`, contrato `smart.drawer`, versión `1.22.6` |
+| Distribución | Versión del framework `ui-87018fb0417e` |
 | [Estado](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Se utiliza en productos. Puede cambiar en versiones futuras. |
 | Antes de cargar el código | Sin marcador de posición. Véase [Espacio reservado antes de que se cargue el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como un diálogo. Proporciona una etiqueta o `aria-label`. Admite las teclas `Tab`, `Shift+Tab` y `Esc`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/drawer` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-drawer` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/drawer` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-drawer` |
 
 ## Véase también
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Grupo de botões
 
-:badge[sf-button-group]{variant=outline scheme=on-surface size=1/2} :badge[1.7.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-group]{value=1.7.2 variant=outline scheme=on-surface size=1/2}
 
 O grupo reúne botões relacionados em um controle compacto. Os botões adjacentes compartilham a borda e os cantos externos mantêm o arredondamento. Use-o para ações sobre o mesmo objeto. Para selecionar apenas um valor, use o [controle segmentado inteligente](/pt-br/smart/actions/segmented/), com botões ou com um indicador sobre um trilho rebaixado.
 

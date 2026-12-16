@@ -6,7 +6,7 @@ profile: reference
 
 # 파일 업로드
 
-:badge[sf-file-upload]{variant=outline scheme=on-surface size=1/2} :badge[1.8.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-upload]{value=1.8.1 variant=outline scheme=on-surface size=1/2}
 
 파일 선택 창이나 드래그 앤 드롭으로 하나 이상의 파일을 받아 선택 목록과 진행률을 표시합니다. 실제 전송 요청은 애플리케이션이 보냅니다.
 

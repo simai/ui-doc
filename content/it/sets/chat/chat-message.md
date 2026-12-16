@@ -5,7 +5,7 @@ description: "Il componente mostra un messaggio, i suoi allegati e le azioni dis
 
 # Messaggio di chat
 
-:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-message]{value=1.8.2 variant=outline scheme=on-surface size=1/2}
 
 Il componente mostra un singolo messaggio: una risposta dell’assistente con formattazione, fonti, un indicatore di verifica e una valutazione oppure una domanda dell’utente con allegati. Il modello `person` mostra un messaggio durante una conversazione tra persone. Il componente comunica ciascuna azione dell’utente all’applicazione, che si occupa delle decisioni e dell’invio. Usalo in un flusso di chat personalizzato.
 
@@ -114,7 +114,7 @@ Il componente legge queste variabili pubbliche senza impostarle:  `--sf-chat-mes
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `chat`  manifesto nella versione  `chat-1b76c55e12c8`, costruito contro la versione di Framework  `ui-87018fb0417e`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

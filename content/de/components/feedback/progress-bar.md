@@ -6,7 +6,7 @@ profile: reference
 
 # Fortschrittsbalken
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 Ein Fortschrittsbalken zeigt den erledigten Anteil eines Vorgangs zwischen 0 und 100 Prozent. Ist der Anteil unbekannt, verwenden Sie einen [Ladeindikator](/de/components/feedback/spinner/). Für einzelne Stufen eignet sich die [Fortschrittsskala](/de/components/feedback/progress-scale/).
 

@@ -6,7 +6,7 @@ profile: reference
 
 # Telefone com DDI
 
-:badge[sf-country-code]{variant=outline scheme=on-surface size=1/2} :badge[1.13.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-country-code]{value=1.13.3 variant=outline scheme=on-surface size=1/2}
 
 O campo aceita um telefone com o código internacional de discagem (DDI). A bandeira identifica o país, a lista permite alterá-lo e a máscara opcional formata o número. Se o formulário aceitar números de apenas um país conhecido, basta um [campo de texto](/pt-br/components/forms/inputs/) com máscara.
 

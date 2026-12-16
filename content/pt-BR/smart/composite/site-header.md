@@ -5,7 +5,7 @@ description: "Reúne marca, navegação, links e ferramentas em uma linha. Em te
 
 # Cabeçalho do site
 
-:badge[sf-header-site]{variant=outline scheme=on-surface size=1/2} :badge[1.17.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-header-site]{value=1.17.1 variant=outline scheme=on-surface size=1/2}
 
 O cabeçalho ocupa a largura do contêiner e reúne a marca, a navegação, os links e as ferramentas em uma linha. Em telas estreitas, o botão do menu abre um painel lateral com a navegação e os links. A SIMAI usa esse cabeçalho no catálogo de efeitos, nos sites de documentação e no portal.
 
@@ -28,7 +28,7 @@ Insira a marca em `brand`, a navegação no slot padrão, os links em `actions` 
     <a href="/docara/">Docara</a>
   </nav>
   <a slot="actions" href="https://github.com/simai">GitHub</a>
-  <sf-segmented slot="tools" appearance="track" theme-switch size="1/2" aria-label="Tema"></sf-segmented>
+  <sf-segmented slot="tools" appearance="track" theme-switch aria-label="Tema"></sf-segmented>
 </sf-header-site>
 ```
 
@@ -174,16 +174,16 @@ Os eventos são disparados no elemento e se propagam pela árvore do DOM. Seus n
 | | |
 |:---|:---|
 | Tag | `<sf-header-site>`, contrato `smart.header-site` versão `1.17.1` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Componente de teste. Documentado e testado em sua própria cena. Ainda não foi testado em produtos e pode sofrer alterações em versões futuras. |
 | Antes do código carregar | Um bloco de carregamento reserva espaço enquanto o código é carregado. O servidor escreve `data-sf-skeleton="block"`. Consulte [Espaço reservado antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Leitores de tela anunciam o cabeçalho do site. O componente fornece o próprio nome. Tab percorre logotipo, navegação, links e ferramentas. Com foco no botão do menu, Enter ou Espaço abre o painel. Escape o fecha e devolve o foco ao botão. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/header-site` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-header-site` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/header-site` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-header-site` |
 
 ## Veja também
 
 - [Menu](/pt-br/smart/navigation/menu/) — seções do site em fileira ou coluna.
 - [Painel deslizante](/pt-br/smart/overlays/drawer/) — utiliza a mesma pilha de overlay.
-- [Cabeçalho da página](/pt-br/smart/composite/page-header/) — a linha acima do conteúdo da página de aplicativo.
+- [Cabeçalho da página](/pt-br/smart/composite/page-header/): a linha acima do conteúdo da página.
 - Recipe: [Cabeçalho do site](/pt-br/recipes/navigate/site-header/).

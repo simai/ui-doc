@@ -5,7 +5,7 @@ description: "Sélectionnez une ou plusieurs valeurs dans une liste avec recherc
 
 # Liste déroulante
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.25.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.25.3 variant=outline scheme=on-surface size=1/2}
 
 La liste déroulante permet de rechercher et de sélectionner une ou plusieurs valeurs. Utilisez-la lorsque les options sont trop nombreuses pour des [boutons radio](/fr/smart/forms/radio/) ou des [cases à cocher](/fr/smart/forms/checkbox/), ou pour afficher la sélection sous forme d’étiquettes.
 
@@ -64,6 +64,18 @@ Avec `multiple`, chaque entrée comporte une case : la sélection se distingue a
 Choisissez `size` de `1/2`, `1` (par défaut), ou `2` pour correspondre à d’autres champs de formulaire.
 
 :::example {id="smart-components/dropdown/sizes" label="Tailles 1/2, 1 et 2"}
+:::
+
+### Densité
+
+`data-sf-density` • [densité](/fr/guide/size-and-type/density/)
+
+En densité compacte (`data-sf-density="compact"` à la racine de l’écran ou
+du panneau), le champ et les options de la liste descendent d’un palier avec les boutons et les champs. Il
+n’existe pas d’attribut de densité distinct ; un `size` explicite l’emporte sur la densité.
+Sur téléphone, les deux exemples sont identiques : la densité ne s’y applique pas.
+
+:::example {id="smart-components/dropdown/density" label="Normale et compacte" preview=inline}
 :::
 
 ### Grille d’options
@@ -267,12 +279,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-dropdown>`, contrat `smart.dropdown`, version `1.25.3` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncé comme une liste combinée. Fournissez un libellé ou `aria-label`. Commandes clavier : `Tab`, `↓`, `↑`, `Home`, `End`, `PageDown`, `PageUp`, `Enter`, `Espace` et `Esc`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/dropdown` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-dropdown` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/dropdown` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-dropdown` |
 
 ## Voir aussi
 

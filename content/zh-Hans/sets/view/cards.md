@@ -5,7 +5,7 @@ description: "view 组件集的 sf-view-cards 以网格展示记录，每张卡�
 
 # 卡片
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 卡片视图将记录排成网格，列数随可用宽度变化。每张卡片包含文件字段中的封面图片、标题和最多四个字段。点击“显示更多”会向应用请求下一批记录，并追加到网格末尾。适合商品、照片和带封面的文档等容易通过图片识别的记录。
 
@@ -71,7 +71,7 @@ description: "view 组件集的 sf-view-cards 以网格展示记录，每张卡�
 
 ## API 参考
 
-本节根据组件集 `view` 的组件清单生成，对应发行版 `view-b3726e054f88` 和 Framework 发行版 `ui-22467e65a6a9`，随版本同步更新。如需修正说明，请修改清单。
+本节根据组件集 `view` 的组件清单生成，对应发行版 `view-b3726e054f88` 和 Framework 发行版 `ui-87018fb0417e`，随版本同步更新。如需修正说明，请修改清单。
 
 每个 HTML 属性都对应元素上同名的 camelCase 属性。例如，`search-placeholder` 对应 `searchPlaceholder`。`template` 对应的属性名为 `templateName`。
 

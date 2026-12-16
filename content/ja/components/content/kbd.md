@@ -6,7 +6,7 @@ profile: reference
 
 # キーボードのキー
 
-:badge[sf-kbd]{variant=outline scheme=on-surface size=1/2} :badge[1.7.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-kbd]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 押すべきキーまたはキーの組み合わせを示す。キーの上に表示されているようなテキストのように、「 `Ctrl` + `S` 」と読み取れるようにする。ショートカットキーのインストラクション、ヒント、ヘルプに使用する。
 

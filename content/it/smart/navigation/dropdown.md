@@ -5,7 +5,7 @@ description: "Permette di scegliere uno o più valori in un elenco con ricerca, 
 
 # Elenco a discesa
 
-:badge[sf-dropdown]{variant=outline scheme=on-surface size=1/2} :badge[1.25.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-dropdown]{value=1.25.3 variant=outline scheme=on-surface size=1/2}
 
 L’elenco a discesa permette di cercare e scegliere uno o più valori. Usalo quando le opzioni sono troppe per un gruppo di [pulsanti di opzione](/it/smart/forms/radio/) o di [caselle di controllo](/it/smart/forms/checkbox/), oppure quando vuoi presentare i valori scelti come tag.
 
@@ -64,6 +64,18 @@ Con `multiple`, una casella di controllo accanto a ogni voce indica la selezione
 Scegli una taglia coerente con gli altri campi del modulo. L’esempio confronta `1/2`, `1` (predefinita) e `2`.
 
 :::example {id="smart-components/dropdown/sizes" label="Dimensioni 1/2, 1 e 2"}
+:::
+
+### Densità
+
+`data-sf-density` • [densità](/it/guide/size-and-type/density/)
+
+Nella densità compatta, con `data-sf-density="compact"` sulla radice della
+schermata o del pannello, il campo e le voci dell’elenco scendono di un livello insieme a pulsanti e campi. Non
+esiste un attributo di densità separato; un `size` esplicito prevale sulla
+densità. Sul telefono i due esempi sono uguali: lì la densità non ha effetto.
+
+:::example {id="smart-components/dropdown/density" label="Normale e compatta" preview=inline}
 :::
 
 ### Griglia delle voci
@@ -267,12 +279,12 @@ L’elemento emette gli eventi, che risalgono nel DOM. I verbi nei nomi seguono 
 | | |
 | :--- | :--- |
 | Tag | `<sf-dropdown>`, contratto `smart.dropdown` versione `1.25.3` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Non è previsto un segnaposto. Vedi [Ingombro prima del caricamento](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Campo con elenco, identificato da `label` o `aria-label`. Comandi da tastiera: Tab, frecce, Home, End, PageDown, PageUp, Invio, Spazio ed Esc. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/dropdown` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-dropdown` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/dropdown` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-dropdown` |
 
 ## Vedi anche
 

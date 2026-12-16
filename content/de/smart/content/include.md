@@ -5,7 +5,7 @@ description: "Lädt ein Seitenfragment sofort oder in der Nähe des sichtbaren B
 
 # Seitenfragment per URL
 
-:badge[sf-include]{variant=outline scheme=on-surface size=1/2} :badge[1.2.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-include]{value=1.2.4 variant=outline scheme=on-surface size=1/2}
 
 Die Komponente lädt Inhalte, die der Server separat ausliefert, etwa einen Nachrichtenblock, eine auf dem Server zusammengestellte Liste oder einen Abschnitt weiter unten auf der Seite, den Sie erst beim Scrollen laden möchten.
 
@@ -140,12 +140,12 @@ Die Ereignisse entstehen am Element und steigen im DOM auf. Die Verben folgen de
 | | |
 |:---|:---|
 | Tag | `<sf-include>`, Vertrag `smart.include`, Version `1.2.4` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Die Komponente ist dokumentiert und mit einem eigenen Szenario geprüft, in Produkten steht die Prüfung noch aus. Sie kann sich in späteren Ausgaben ändern. |
 | Vor dem Laden | Beim Laden des Komponentencodes ist ein blockförmiger Platzhalter sichtbar (der Server setzt `data-sf-skeleton="block"`). Solange die Daten fehlen, zeigt die Komponente ihren eigenen Platzhalter. Weitere Informationen unter [Ladeplatzhalter](/de/guide/smart-components/first-paint/#ladeplatzhalter). |
 | Barrierefreiheit | Keine eigene Rolle für Screenreader. Die Komponente vergibt den Namen selbst. Bei einem Fehler gelangt der Fokus mit `Tab` zu „Erneut versuchen“. `Enter` oder die Leertaste aktivieren die Schaltfläche. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/include` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-include` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/include` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-include` |
 
 ## Siehe auch
 

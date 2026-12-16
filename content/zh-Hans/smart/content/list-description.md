@@ -5,7 +5,7 @@ description: "用“标签—值”对展示站点摘要、服务器信息、记
 
 # 描述列表
 
-:badge[sf-list-description]{variant=outline scheme=on-surface size=1/2} :badge[1.4.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-description]{value=1.4.2 variant=outline scheme=on-surface size=1/2}
 
 以“标签—值”对显示信息，例如站点概览、服务器详情、记录页头、任务参数和许可证数据。值可以是链接、带复制按钮的等宽路径，也可以带有状态图标和说明行。列表只显示页面已有的数据，不负责加载或保存。
 
@@ -90,7 +90,7 @@ description: "用“标签—值”对展示站点摘要、服务器信息、记
 
 ### 空值
 
-`empty-text` · 默认值：«—» · [参考](#属性)
+`empty-text` · 默认值：“未指定” · [参考](#属性)
 
 空值显示为 `empty-text`；它没有链接，也没有复制按钮。
 
@@ -164,13 +164,13 @@ facts.addEventListener('sf-list-description-navigate', (event) => {
 
 |  |  |
 | :--- | :--- |
-| 标签 | `<sf-list-description>`，契约 `smart.list-description`，版本 `1.4.1` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 标签 | `<sf-list-description>`，契约 `smart.list-description`，版本 `1.4.2` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其识别为组，建议提供标签或 `aria-label`。按 Tab 按阅读顺序依次聚焦各区段操作、帮助标记、值链接、复制按钮和条目操作。设置 `overflow="truncate"` 后，截断的值也能获得焦点。按 Enter 打开链接、复制或执行操作。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-description` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-description` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-description` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-description` |
 
 ## 另请参阅
 

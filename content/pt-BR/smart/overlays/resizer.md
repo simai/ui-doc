@@ -5,7 +5,7 @@ description: "Ajuste a largura de um painel com o mouse ou o teclado. Um clique 
 
 # Redimensionador
 
-:badge[sf-resizer]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-resizer]{value=1.5.3 variant=outline scheme=on-surface size=1/2}
 
 Um resizer é uma alça no limite de um painel. Arraste-o com o mouse, caneta ou dedo, redimensione com as teclas de seta ou clique duas vezes para restaurar a largura. Utilize-o para uma coluna de menu, drawer ou lista ao lado de uma exibição detalhada.
 
@@ -214,13 +214,13 @@ A chave é `sf-resizer/<storage-key>` e a versão do formato é `v: 1`. "Sim" na
 
 | | |
 |:---|:---|
-| Tag | `<sf-resizer>`, contrato `smart.resizer` versão `1.5.2` |
-| Distribuição | Framework release `ui-22467e65a6a9` |
+| Tag | `<sf-resizer>`, contrato `smart.resizer` versão `1.5.3` |
+| Distribuição | Framework release `ui-87018fb0417e` |
 | [Prontidão](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Utilizado no Studio. A validação do produto está pendente e o componente pode ser modificado em versões futuras. |
 | Antes do código carregar | No placeholder. Veja [Espaço reservado antes do código carregar](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciado como separador. Forneça um rótulo ou `aria-label`. Controles de teclado incluem `←`, `→`, `Home`, `End`, `PageUp`, `PageDown` e `Enter`. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/resizer` |
-| Regra de classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-resizer` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/resizer` |
+| Regra de classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-resizer` |
 
 ## Veja também
 

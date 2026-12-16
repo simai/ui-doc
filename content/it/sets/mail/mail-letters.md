@@ -5,7 +5,7 @@ description: "Come mostrare e selezionare i messaggi da aprire nell’editor."
 
 # Elenco delle email
 
-:badge[sf-mail-letters]{variant=outline scheme=on-surface size=1/2} :badge[1.1.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-mail-letters]{value=1.1.3 variant=outline scheme=on-surface size=1/2}
 
 L’elenco mostra le e-mail dell’utente. Consente di cercare per titolo, cambiare l’ordinamento e aprire un’e-mail dalla sua riga. Il menu ⋯ offre le azioni per copiare, rinominare ed eliminare. Il componente comunica la scelta. L’applicazione fornisce, salva e aggiorna le e-mail. Usa l’elenco nella prima pagina dell’editor di e-mail.
 

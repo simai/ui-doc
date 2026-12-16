@@ -5,7 +5,7 @@ description: "Stellt einen bekannten Fortschritt von 0 bis 100 Prozent als durch
 
 # Fortschrittsbalken
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.8 variant=outline scheme=on-surface size=1/2}
 
 Der Balken zeigt an, welcher Anteil eines Vorgangs bereits abgeschlossen ist, etwa bei einem Upload, Import oder einer Prüfung. Für eine Wartezeit unbekannter Dauer verwenden Sie einen [Ladeindikator](/de/smart/feedback/spinner/). Sind grobe Stufen übersichtlicher, verwenden Sie die [Fortschrittsskala](/de/smart/feedback/progress-scale/).
 
@@ -162,12 +162,12 @@ Keine komponentenspezifischen Ereignisse. Die gemeinsamen Ereignisse erläutert 
 | | |
 |:---|:---|
 | Tag | `<sf-progress-bar>`, Vertrag `smart.progress-bar` in Version `1.5.8` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Verfügbarkeit](/de/guide/smart-components/quality/#verfügbarkeit-des-komponenten) | Erprobung: eigenes Szenario dokumentiert und geprüft, Produkterprobung steht aus. Änderungen in späteren Ausgaben sind möglich. |
 | Vor dem Laden | Kein Platzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Wird als Indikator vorgelesen. Eine Beschriftung oder ein `aria-label` ist erforderlich. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-bar` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-bar` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-bar` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-bar` |
 
 ## Siehe auch
 

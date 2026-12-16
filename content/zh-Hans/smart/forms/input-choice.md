@@ -5,7 +5,7 @@ description: "在带名称、说明、图标和徽标的卡片中选择一项或
 
 # 选项卡片
 
-:badge[sf-input-choice]{variant=outline scheme=on-surface size=1/2} :badge[1.12.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input-choice]{value=1.12.3 variant=outline scheme=on-surface size=1/2}
 
 此表单字段允许用户从卡片中选择一项或多项。
 每张卡片都有名称和说明，也可以显示价格和期限、
@@ -201,12 +201,12 @@ field.addEventListener('change', (event) => {
 | | |
 |:---|:---|
 | 标签 | `<sf-input-choice>`，契约 `smart.input-choice` 版本 `1.12.3` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪条件](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已有说明并通过专用场景测试，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 未提供占位内容。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将其读作选项组，须提供标签或 `aria-label`。单选时，`Tab` 聚焦选中卡片（或第一张），方向键移动并选择相邻卡片，可从末尾循环到开头。多选时，`Tab` 依次聚焦各卡片，空格键切换选中状态。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/input-choice` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-input-choice` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/input-choice` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-input-choice` |
 
 ## 另请参阅
 

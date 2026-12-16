@@ -6,7 +6,7 @@ profile: reference
 
 # Hinweise
 
-:badge[sf-alert]{variant=outline scheme=on-surface size=1/2} :badge[1.3.5]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-alert]{value=1.3.5 variant=outline scheme=on-surface size=1/2}
 
 Eine Benachrichtigung steht im Seitenfluss und beschreibt den Zustand der Seite oder eines Abschnitts: Hinweis, Warnung, Fehler oder Bestätigung. Für den Zustand des gesamten Produkts eignet sich die [Benachrichtigungsleiste](/de/smart/feedback/alert-bar/), für eine kurze Rückmeldung nach einer Aktion eine [Toast-Meldung](/de/components/feedback/toast/) und für eine Frage mit Auswahl ein [Bestätigungsdialog](/de/smart/actions/confirm/).
 

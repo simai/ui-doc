@@ -5,7 +5,7 @@ description: "Indica una espera de duración desconocida mediante un arco girato
 
 # Indicador de carga
 
-:badge[sf-spinner]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-spinner]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 El indicador giratorio comunica una espera de duración desconocida, como una petición al servidor o la preparación de un informe. Si conoces el avance, usa una [Barra de progreso](/es/smart/feedback/progress-bar/). Si conoces la disposición del contenido, usa un [Esqueleto de carga](/es/smart/feedback/skeleton/). Los [Botones](/es/smart/actions/buttons/#carga) y [Botones con icono](/es/smart/actions/icon-buttons/#carga) de SIMAI Framework utilizan el mismo indicador en el estado `loading`.
 
@@ -92,6 +92,14 @@ report.setAttribute('aria-busy', 'true');
 report.append(spinner);
 ```
 
+Pulsa «Preparar informe»: el área recibe `aria-busy="true"`, el spinner con
+`announce` recibe `role="status"`, y el lector de pantalla anuncia una vez
+«Preparando el informe». El registro muestra el rol y la etiqueta; a los tres
+segundos, el informe ocupa el lugar del spinner.
+
+:::example {id="smart-components/spinner/announce" label="Anuncio de espera" preview=sandbox log_console=true log_open=false}
+:::
+
 ## Accesibilidad
 
 - La etiqueta se lee como texto normal. Para anunciarla al aparecer el indicador, asigna `announce`. El elemento recibe `role="status"` y `aria-live="polite"`. Emite un solo anuncio por región en espera.
@@ -139,12 +147,12 @@ El componente solo emite los eventos comunes del elemento base, descritos en [Mo
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-spinner>`, contrato `smart.spinner`, versión `1.5.4` |
-| Distribución | Versión de SIMAI Framework `ui-22467e65a6a9` |
+| Distribución | Versión de SIMAI Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | Experimental. Puede cambiar en versiones futuras. Su comportamiento está documentado y se ha probado en un escenario propio. Queda pendiente probarlo en productos. |
 | Antes de cargar el código | No reserva espacio. Consulta [Reservar espacio antes de cargar el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se anuncia como una región de estado. Proporciona una etiqueta o `aria-label`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/spinner` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-spinner` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/spinner` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-spinner` |
 
 ## Véase también
 

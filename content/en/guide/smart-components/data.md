@@ -1,6 +1,6 @@
 ---
 title: "Server data"
-description: "Connect smart components to a host port, request data early, handle host responses and conflicts, and display data states, streams, and approximate record counts."
+description: "Connect smart components to a host port, request data early, read page data through data-sf-source, handle host responses and conflicts, and display data states, streams, and approximate record counts."
 ---
 
 # Server data
@@ -120,6 +120,126 @@ In an assembly, the part assigned to the `source` role supplies data. The exampl
 - A new query keeps the current page unless a rule returns the list to page one.
 
 A component without the `network` side effect makes no network calls. It receives data through a source or host port.
+
+## Page data: `data-sf-source`
+
+Lists and search can fetch data on their own, without page code: the
+`data-sf-source` attribute names a source on the server, and the component reads it in
+the SIMAI Framework data format (`sf.data` 1.0). This works for
+[`sf-list`](/en/smart/content/list/), [`sf-list-feed`](/en/smart/content/list-feed/),
+[`sf-pagination`](/en/smart/navigation/pagination/), [`sf-tree`](/en/smart/navigation/tree/),
+[`sf-menu`](/en/smart/navigation/menu/), [`sf-gallery`](/en/smart/content/gallery/),
+and [`sf-search`](/en/smart/composite/search/).
+
+```html
+<meta name="sf-data-endpoint" content="/data">
+
+<sf-list id="orders" label="Orders" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
+
+- **Server URL**: the element's `data-sf-endpoint` attribute, otherwise the
+  page's `<meta name="sf-data-endpoint">`. Requests are sent as `POST` to this
+  URL.
+- **The data code loads only with the attribute.** A page without `data-sf-source`
+  does not download it and renders as before; data passed through properties and
+  methods works as before.
+
+### First batch in the page
+
+The server can print the first response directly inside the element as an
+island: `<script type="application/json" data-sf-data>`. It contains the request, its
+`request_key`, the response, and the source description. The component uses the island once,
+in place of the first request with the same key, and sends nothing. The island is only
+read as JSON and is never executed; a component reads only its own
+island, either inside itself or the one whose id its `data-sf-data` names.
+
+```html
+<sf-list label="Messages" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "December invoice", "from": "Accounting"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
+
+The server computes `request_key` according to the format rules; a list whose
+first-read key differs ignores the island and asks the server.
+
+### Which field shows what
+
+A source record becomes a row, a menu item, a tree node, or a tile
+by role: `title` is the name, `link` is the URL, `image` is the picture, plus `caption`,
+`icon`, `badge`, and `description`.
+
+- The source sets the roles in its own view (`view.title_field`,
+  `view.columns[].role`).
+- Without a view, the first `url` field becomes the URL, the first
+  `file` field becomes the picture, and the first `string` field becomes the name.
+- The page overrides any role with the attribute
+  `data-sf-fields="title:name link:url image:photo"`. A role mapped to a field
+  that is not in the schema is skipped.
+
+### Pagination next to a list
+
+`sf-pagination` with `data-sf-for="<id>"` follows the source of the element with that
+id: it shows its pages, and navigation, “Show more”, and page size changes
+read the same source. The first read of such a list is the pagination's
+page: its `page-size` and its current page. A new query returns the
+pagination to the first page. An element with its own `data-sf-source` ignores
+the `data-sf-for` attribute.
+
+### First read states
+
+| Source state | What is shown |
+|:---|:---|
+| first page on its way | a loading indicator in place of the empty state: skeleton rows in `sf-list`, a row with a spinner in the feed, menu, tree, and gallery; `aria-busy` on the component |
+| response without records | the regular [empty state](#empty-state), not an error |
+| source unavailable (`unavailable`, network failure) | the error “Couldn't load …” with a “Retry” button |
+| no access (`forbidden`) | “No access”, without retry |
+| other refusal | the server's message, without retry |
+| failure after records are already shown | the records stay; nothing new is shown |
+
+“Retry” shows loading again and reads the same request. The component
+reports the click with a `<tag>-retry` event; a `data-sf-source` source
+retries the read itself, and without one the host repeats the request. Canceling the event
+keeps the error.
+
+The same states are available without a source: the host turns on loading
+with the `loading` setting and the error with the `loadFailed({kind, text})` method, where
+`kind` is `error` (with “Retry”), `no-access`, or `refused` (the `text` message).
+The next data (`setItems`, `items`) clears the error.
+
+`sf-pagination` without page data renders no pages: it does not know them, and a guess
+would show a page that does not exist. If it follows another element, that element
+shows the error and “Retry”.
+
+### Search from a source
+
+`sf-search` with `data-sf-source` answers itself from the source if the page
+has not connected its own port:
+
+- typed words are sent as `query.search`, and a late response is discarded;
+- a record becomes a result by the same roles: `title`, `link`, `image`,
+  `caption` (the path), `description` (a text snippet), `icon`, `badge`;
+- the result kind comes from the `kind` role field (`data-sf-fields="kind:type"` or a role in
+  the source view), otherwise from a `kind` field of type `string` or `enum`;
+- if the source reports more records, an “All results” row leads to the
+  `data-sf-more` URL with a `q=` query;
+- filter groups appear only when the source supports `aggregate` and the
+  page names the group field with the `data-sf-scope-field` attribute;
+- recent queries are stored in the source's personal settings (`search_recent`)
+  if the source supports `settings`; otherwise, in the same place as for the built-in
+  search sources.
+
+Search from a source has no popular queries, typo correction, preview, or
+commands: those need your own search port
+([Custom result source](/en/smart/composite/search/#custom-results-source)).
 
 ## Host responses
 

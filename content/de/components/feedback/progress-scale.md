@@ -6,7 +6,7 @@ profile: reference
 
 # Fortschrittsskala
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 Die Skala gliedert den Fortschritt in zehn Abschnitte, einen je zehn Prozentpunkte. So lassen sich etwa die Profilvervollständigung oder Einrichtungsschritte anschaulicher darstellen. Bei kontinuierlich wechselnden Werten eignet sich ein [Fortschrittsbalken](/de/components/feedback/progress-bar/). Mit `data-steps` lassen sich zwei bis zehn Stufen darstellen, etwa „4 von 5“.
 

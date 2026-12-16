@@ -6,7 +6,7 @@ profile: reference
 
 # 标签
 
-:badge[sf-tag]{variant=outline scheme=on-surface size=1/2} :badge[1.10.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-tag]{value=1.10.1 variant=outline scheme=on-surface size=1/2}
 
 标签组件简洁地展示类别、选定值、过滤器或状态。标签本身只是文本，而非操作：只有真正可选的标签才会变成按钮，而可删除的值则拥有独立的删除按钮。对于数字或状态，会在另一个元素的角落显示[徽标](/zh-hans/components/feedback/badges/)。
 

@@ -5,7 +5,7 @@ description: "The view set’s sf-view-calendar displays records by date in mont
 
 # Calendar
 
-:badge[sf-view-calendar]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-calendar]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 The calendar displays records by date in a six-week month grid, an hourly week or day view, or a list grouped by day. Use a mouse, touch, or the keyboard to move a record or resize it by its edge. The calendar immediately displays the new position. The application saves the change or explains why it rejected it. Use the calendar when the date is the main way to organize records.
 
@@ -64,7 +64,7 @@ The grid has one Tab stop. Use arrow keys to move by day or week, Home and End f
 
 ## API reference
 
-This reference comes from the `view` package component manifest in release `view-b3726e054f88`, built on Framework release `ui-22467e65a6a9`. It updates with the release. To correct a description, update the manifest.
+This reference comes from the `view` package component manifest in release `view-b3726e054f88`, built on Framework release `ui-87018fb0417e`. It updates with the release. To correct a description, update the manifest.
 
 Each attribute has a corresponding camelCase element property, for example `search-placeholder` maps to `searchPlaceholder`. The property for `template` is `templateName`.
 

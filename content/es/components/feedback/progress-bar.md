@@ -6,7 +6,7 @@ profile: reference
 
 # Barra de progreso
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 El indicador de progreso muestra el avance de una operación cuando el porcentaje completado puede expresarse entre 0 y 100 por ciento. Para operaciones sin un porcentaje conocido, utilice un [spinner](/es/components/feedback/spinner/), para operaciones divididas en etapas — una [barra de progreso](/es/components/feedback/progress-scale/).
 

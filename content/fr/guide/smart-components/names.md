@@ -163,6 +163,11 @@ Un composant peut déclarer son propre verbe d'événement lorsque le vocabulair
 | `sf-admin-menu-intent` | `sf-admin-menu-<verb>` basé sur `detail.intent` |
 | `sf-chat-send`, `sf-chat-stop` | `sf-chat-composer-submit`, `sf-chat-composer-stop` — nommé d'après le tag compositeur |
 
+Le chat a ses propres mots, hors du vocabulaire commun : `check`, `stop` et le
+champ d’enregistrement `wait`. Ils suivent le port `simai.chat-port` 1.0.0 :
+`stop {conversation, id?}` signifie « cesser d’attendre », et `wait` accepte
+`delayed`, `stopped`, `network` ou `none`.
+
 Le chat utilise les verbes supplémentaires `check` et `stop`, et le champ d'enregistrement `wait`. Ceux-ci suivent `simai.chat-port` 1.0.0. La requête `stop {conversation, id?}` signifie . . stop attente. . Les valeurs autorisées de `wait` sont `delayed`, `stopped`, `network`, et `none`.
 
 ## Termes des données
@@ -231,7 +236,7 @@ Le flux expédie également chaque événement sous son nom précédent avec le 
 
 ### Noms antérieurs par composante
 
-Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9` et de ses paquets et sont mis à jour avec ces manifestes. La dernière colonne donne la date de coupure pour le nom précédent, là où spécifié. La colonne d'état décrit la compatibilité et les rapports de déprécation. Utilisez la première colonne dans le nouveau balisage.
+Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-87018fb0417e` et de ses paquets et sont mis à jour avec ces manifestes. La dernière colonne donne la date de coupure pour le nom précédent, là où spécifié. La colonne d'état décrit la compatibilité et les rapports de déprécation. Utilisez la première colonne dans le nouveau balisage.
 
 #### `<sf-accordion>`
 
@@ -249,13 +254,13 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `appearance` | `variant` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="clear"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-alert--error` | `sf-alert--danger` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-alert--neutral` | `sf-alert--clear` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `appearance` | `variant` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="clear"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `sf-alert--error` | `sf-alert--danger` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `sf-alert--neutral` | `sf-alert--clear` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | Méthode `dismiss()` | `close()` | Appuyé en tant qu'alias | — |
 
@@ -271,8 +276,8 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `hue` | `tone` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `tone="pink"` | `tone="rose"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `hue="pink"` | `hue="rose"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
@@ -294,13 +299,13 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status` | `scheme` — uniquement les valeurs `info`, `success`, `warning`, `error` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-badge--error` | `sf-badge--danger` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status` | `scheme` — uniquement les valeurs `info`, `success`, `warning`, `error` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `sf-badge--error` | `sf-badge--danger` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `icon-only` | `compact` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `sf-badge--icon-only` | `sf-badge--compact` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal" (or no appearance: tonal is the default)` | `appearance="main" (with a colour other than error)` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
@@ -315,17 +320,15 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `icon-start` | `icon-left` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `icon-end` | `icon-right` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-button--link` | `sf-button--ghost` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `appearance="link"` | `appearance="ghost"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | fonctionne, signalé dans `SF.deprecations` | 2026-12-31 |
+| `icon-start` | `icon-left` | fonctionne, signalé dans `SF.deprecations` | 2026-12-31 |
+| `icon-end` | `icon-right` | fonctionne, signalé dans `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | fonctionne, signalé dans `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | fonctionne, signalé dans `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | fonctionne, signalé dans `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | fonctionne, signalé dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | fonctionne, signalé dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | fonctionne, signalé dans `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `status="danger"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
@@ -354,14 +357,14 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `kind` | `variant` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `spacing` | `tightness` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `spacing="compact"` | `tightness="low"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `spacing="comfortable"` | `tightness="high"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `spacing="spacious"` | `tightness="highest"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `kind` | `variant` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `spacing` | `tightness` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `spacing="compact"` | `tightness="low"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `spacing="comfortable"` | `tightness="high"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `spacing="spacious"` | `tightness="highest"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `status="danger"` | `status="error"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `appearance="ghost"` | `appearance="link"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `appearance="tonal"` | `appearance="surface"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
@@ -395,8 +398,8 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | événement `sf-chat-threads-open` | `sf-thread-list-select` | Appuyé en tant qu'alias | — |
 | événement `sf-chat-threads-restore` | `sf-thread-list-unarchive` | Appuyé en tant qu'alias | — |
 | événement `sf-chat-threads-apply` | `sf-thread-list-action` | Appuyé en tant qu'alias | — |
@@ -449,8 +452,8 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `status` | `destructive` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | Ajout de `state="waiting"` et de l’attribut `waiting-text` | États existants : `open`, `pending`, `accepted`, `declined`, `expired` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 
@@ -458,8 +461,8 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | Ajout de `state="waiting"` et de l’attribut `waiting-text` | États existants : `open`, `pending`, `accepted`, `declined`, `expired` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | événement `sf-confirm-change-answer` | `sf-change-confirm-accept` | Appuyé en tant qu'alias | — |
 | événement `sf-confirm-change-answer` | `sf-change-confirm-decline` | Appuyé en tant qu'alias | — |
@@ -477,11 +480,11 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="small"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `size="1"` | `size="medium"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="large"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `placement="inline-start"` | `placement="left"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `placement="inline-end"` | `placement="right"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="small"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `size="1"` | `size="medium"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="large"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `placement="inline-start"` | `placement="left"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `placement="inline-end"` | `placement="right"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | événement `sf-drawer-open` | `drawer:before-open` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | événement `sf-drawer-opened` | `drawer:after-open` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | événement `sf-drawer-close` | `drawer:before-close` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
@@ -493,9 +496,9 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `appearance="bordered"` | `appearance="outlined"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `appearance=band fill="--sf-surface-container-low (8)"` | `appearance=band fill="--sf-surface-container (12)"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | événement `change` | `sf-dropdown:change` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
@@ -547,9 +550,9 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `kind` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `file-size` | `size` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `kind="auto"` | `kind="default"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `file-size` | `size` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `kind="auto"` | `kind="default"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `target=""" (default, same tab)"` | `target="_blank (default)"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | événement `sf-file-preview-download` | `sf-file-preview:download` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | événement `sf-file-preview-detach` | `sf-file-preview:remove` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
@@ -559,8 +562,8 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `size="1/2"` | `size="1/3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `size="1/2"` | `size="1/3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | événement `sf-file-upload-finished` | `sf-file-upload:complete` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | événement `sf-file-upload-attached` | `sf-file-upload:file-add` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | événement `sf-file-upload-completed` | `sf-file-upload:file-complete` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
@@ -582,7 +585,7 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `lightbox-class` | `root-class` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `lightbox-class` | `root-class` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `dots-type="primary-container"` | `dots-type="primary-dark"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `dots-type="primary"` | `dots-type="primary-light"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `dots-type="surface-container"` | `dots-type="light"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
@@ -675,9 +678,9 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `size="1/2"` | `size="1/3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `size="2"` | `size="3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `size="1/2"` | `size="1/3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `size="2"` | `size="3"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | événement `sf-field-reset` | `sf-field:reset` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | `invalid` | `error` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | `icon-start` | `left-icon` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
@@ -786,7 +789,7 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `kind` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | événement `sf-list-item-open` | `sf-list-item-activate` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-list-timeline>`
@@ -834,13 +837,6 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `sf-modal--position-center` | `sf-modal--positon-center` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-left` | `sf-modal--positon-left` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-right` | `sf-modal--positon-right` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-start` | `sf-modal--positon-inline-start` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-inline-end` | `sf-modal--positon-inline-end` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-top` | `sf-modal--positon-top` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-modal--position-bottom` | `sf-modal--positon-bottom` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | événement `sf-modal-closed` | `modal:after-close` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | événement `sf-modal-minimized` | `modal:after-hide` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | événement `sf-modal-opened` | `modal:after-open` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
@@ -906,7 +902,7 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `surface-role` | `role` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `surface-role` | `role` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-profile-picker>`
 
@@ -922,10 +918,10 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `status` | `tone` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `text-position="top"` | `text-position="bottom"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `text-position="inline-end"` | `text-position="right"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 
@@ -933,8 +929,8 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `status="(no status)"` | `status="primary"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 
 #### `<sf-progress-run>`
@@ -947,10 +943,10 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `status` | `tone` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="primary"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `status` | `tone` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="primary"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-radio>`
 
@@ -984,7 +980,7 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `kind` | `variant` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-slider>`
 
@@ -1018,11 +1014,11 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `kind` | `variant` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `size` | `width` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `size` | `height` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `size` | `stroke-width` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `size` | `dot-radius` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `kind` | `variant` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `size` | `width` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `size` | `height` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `size` | `stroke-width` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `size` | `dot-radius` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `kind="arc"` | `kind="breathing"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="comet"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `kind="arc"` | `kind="dots"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
@@ -1058,11 +1054,11 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `kind` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `kind="default"` | `kind="quantity"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `kind="default"` | `kind="quantity"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `height` | `spacing` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `appearance="outline"` | `appearance="surface"` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
 | `sf-tag--appearance-outline` | `sf-tag--appearance-surface` | Pris en charge, consigné dans `SF.deprecations` | 2027-01-01 |
@@ -1073,34 +1069,34 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-toast>`
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `status` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="neutral"` | `status="default"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `status="info"` | `status="primary"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-toast--neutral` | `sf-toast--default` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `sf-toast--info` | `sf-toast--primary` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `status` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="danger"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="error"` | `status="critical"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="neutral"` | `status="default"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `status="info"` | `status="primary"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `sf-toast--neutral` | `sf-toast--default` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `sf-toast--info` | `sf-toast--primary` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | `heading` | `title` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 
 #### `<sf-tooltip>`
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `appearance` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `appearance` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 
 #### `<sf-tree>`
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `selection="one"` | `selection="single"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
-| `selection="many"` | `selection="multiple"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `selection="one"` | `selection="single"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
+| `selection="many"` | `selection="multiple"` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | événement `sf-tree-select` | `sf-tree-selection-change` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | événement `sf-tree-move` | `sf-tree-records-drop` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | événement `sf-tree-attach` | `sf-tree-files-drop` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
@@ -1111,7 +1107,7 @@ Les tableaux ci-dessous proviennent des manifestes de sortie de `ui-22467e65a6a9
 
 | Nom | Nom précédent | État | Supprimer après |
 |:---|:---|:---|:---|
-| `kind` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
+| `kind` | `type` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-31 |
 | événement `sf-tree-item-open` | `sf-tree-item-click` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 | `label` | `text` | Pris en charge, consigné dans `SF.deprecations` | 2026-12-01 |
 

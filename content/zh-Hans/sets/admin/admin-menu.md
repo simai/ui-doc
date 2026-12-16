@@ -5,7 +5,7 @@ description: "通过导航端口提供应用数据，在管理后台显示分区
 
 # 管理菜单
 
-:badge[sf-admin-menu]{variant=outline scheme=on-surface size=1/2} :badge[1.18.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-admin-menu]{value=1.18.0 variant=outline scheme=on-surface size=1/2}
 
 管理菜单通过分区导航栏和当前分区栏组织管理界面的导航，并提供搜索、收藏、通知和个人资料入口。应用决定显示哪些内容、允许哪些操作，菜单负责请求并展示结果。可在管理界面或其他带侧边菜单的应用中使用。[页面页眉](/zh-hans/smart/composite/page-header/)显示页面标题、记录数和页面操作。
 
@@ -102,7 +102,7 @@ document.addEventListener('sf-admin-menu-navigate', (event) => {
 
 ## API 参考
 
-本节根据 `admin-5e9efe2d552a` 版本的 `admin` 包组件清单整理，对应的框架版本为 `ui-22467e65a6a9`。参考内容随版本更新。如需修正说明，请修改清单。
+本节根据 `admin-5e9efe2d552a` 版本的 `admin` 包组件清单整理，对应的框架版本为 `ui-87018fb0417e`。参考内容随版本更新。如需修正说明，请修改清单。
 
 每个属性都对应一个同名的驼峰式元素属性，例如 `search-placeholder` 对应 `searchPlaceholder`。`template` 对应的元素属性名为 `templateName`。
 

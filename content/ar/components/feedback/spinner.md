@@ -6,7 +6,7 @@ profile: reference
 
 # مؤشّر الانتظار الدوّار
 
-:badge[sf-loader]{variant=outline scheme=on-surface size=1/2} :badge[1.5.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-loader]{value=1.5.2 variant=outline scheme=on-surface size=1/2}
 
 يشير الدوار إلى أن العملية قيد التشغيل عندما تكون النسبة المئوية للاكتمال غير معروفة. إذا كانت النسبة المئوية معروفة، فاستخدم [شريط التقدم](/ar/components/feedback/progress-bar/). بالنسبة إلى نموذج أو بطاقة ذات تخطيط يمكن التنبؤ به، استخدم [الهيكل العظمي](/ar/components/feedback/skeleton/).
 

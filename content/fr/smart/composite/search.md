@@ -5,7 +5,7 @@ description: "Ouvrez la recherche depuis l’en-tête ou avec un raccourci clavi
 
 # Recherche sur le site
 
-:badge[sf-search]{variant=outline scheme=on-surface size=1/2} :badge[1.13.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-search]{value=1.14.0 variant=outline scheme=on-surface size=1/2}
 
 Un bouton de l’en-tête, `Commande/Ctrl+K` ou la touche `/` ouvre la recherche. Un grand champ arrondi et une carte de résultats apparaissent sur un voile léger. Sur téléphone, le dialogue occupe tout l’écran, avec une flèche de retour à côté du champ. Le site fournit les résultats par un index JSON statique, une fonction ou une source connectée.
 
@@ -60,7 +60,7 @@ Toutes les rubriques sont activées par défaut. Sur un petit site, désactivez 
 
 ### Source connectée
 
-La source déclare les fonctions qu’elle prend en charge. Cet exemple fournit une proposition de correction et un volet d’aperçu. Modifiez la largeur du cadre de démonstration pour voir le volet apparaître. Voir [Source de résultats personnalisée](#source-de-résultats-personnalisée).
+La source déclare les fonctions qu’elle prend en charge. Cet exemple fournit une proposition de correction et un volet d’aperçu. Modifiez la largeur du cadre de démonstration pour voir le volet apparaître. Voir [Source de résultats personnalisée](#votre-propre-source-de-résultats).
 
 :::example {id="smart-components/search/host" label="Source de recherche connectée"}
 :::
@@ -83,6 +83,14 @@ Un champ vide affiche les recherches récentes, les recherches populaires et les
 | `keys` | Aide en pied de dialogue : ↑↓ pour choisir, Entrée pour ouvrir, Échap pour effacer ou fermer |
 
 Pendant la recherche, les résultats précédents restent visibles avec un contraste réduit. Après une seconde, une ligne « Recherche en cours… » avec indicateur animé apparaît au-dessus. Une réponse rapide les remplace directement. Sans correspondance, le dialogue affiche un message avec la requête, puis les recherches populaires. Si la source est indisponible, il propose de réessayer. Un refus de la source affiche un message d’accès refusé.
+
+Ouvrez la recherche dans l’exemple et tapez un mot : « медленно » (lent) répond
+au bout de trois secondes, « пусто » (vide) ne trouve rien, « ошибка » (erreur)
+affiche une source indisponible avec « Réessayer », « закрыто » (fermé) affiche
+l’état « accès refusé ». Le journal montre chaque appel à la source et sa réponse.
+
+:::example {id="smart-components/search/states" label="Attente, réponse vide et erreur" preview=sandbox log="sf-search-intent" log_console=true log_open=false}
+:::
 
 Sous 60rem, sur téléphone ou dans un conteneur étroit, le dialogue occupe toute la place et un bouton de retour précède le champ.
 
@@ -122,9 +130,22 @@ document.querySelector('sf-search').provider = async (query, {scope, signal}) =>
 - `scope` indique le filtre sélectionné. Renvoyez tous les groupes pour conserver les bons décomptes ; le composant filtre localement.
 - Les entrées comprennent `id`, `group`, `title`, `path`, `href` ou `action`, `icon` (nom Material Symbols), `shortcut` (raccourci de commande) et `text` (texte indexé, masqué dans le dialogue).
 
-### Source de résultats personnalisée
+### Recherche depuis une source de données
 
-Le composant interroge le port `simai.search-port` version 1.0.0. Les sources intégrées `index` et `provider` utilisent ce même port. Pour une recherche côté serveur, utilisez `connectPort` : la source connectée est prioritaire. Voir l’[exemple de source connectée](#source-connectée).
+`data-sf-source` • `data-sf-fields` • `data-sf-scope-field` • `data-sf-more`
+
+Avec l’attribut `data-sf-source`, la recherche interroge elle-même la source sur le serveur si la page n’a pas branché son propre port : les mots partent comme requête de recherche, les enregistrements deviennent des résultats selon les rôles de la source, `data-sf-scope-field` nomme le champ des groupes-filtres (si la source prend en charge `aggregate`), et `data-sf-more` l’adresse de la page de tous les résultats. La source conserve les requêtes récentes dans les réglages personnels si elle prend en charge `settings`. Une telle recherche ne propose ni requêtes fréquentes, ni correction des fautes de frappe, ni aperçu, ni commandes. Pour en savoir plus, voir [Recherche depuis une source](/fr/guide/smart-components/data/#recherche-depuis-une-source).
+
+```html
+<sf-search data-sf-source="site-search" data-sf-endpoint="/data"
+           data-sf-scope-field="section" data-sf-more="/search/"></sf-search>
+```
+
+### Votre propre source de résultats
+
+La recherche demande les résultats par le port `simai.search-port` 1.0.0. `index` et `provider` sont deux sources intégrées de ce même port. Une recherche côté serveur se branche avec la méthode `connectPort` : la source connectée remplace les deux.
+
+L’exemple en direct se trouve dans la section [Source connectée](#source-connectée).
 
 ```js
 search.connectPort({
@@ -273,13 +294,13 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 
 | | |
 |:---|:---|
-| Balise | `<sf-search>`, contrat `smart.search`, version `1.13.0` |
-| Distribution | Version `ui-22467e65a6a9` de SIMAI Framework. |
+| Balise | `<sf-search>`, contrat `smart.search`, version `1.14.0` |
+| Distribution | Version `ui-87018fb0417e` de SIMAI Framework. |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer. |
 | Avant le chargement du code | Aucun emplacement réservé. Voir [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code). |
 | Accessibilité | Annoncé comme un dialogue nommé. Ctrl/Commande+K ou / hors champ ouvre la recherche. Les flèches choisissent un résultat, Entrée l’ouvre et Échap efface la requête ou ferme le dialogue vide en restituant le focus. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/search` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-search` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/search` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-search` |
 
 ## Voir aussi
 

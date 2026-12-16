@@ -5,7 +5,7 @@ description: "عرض رسالة واحدة: ردّ المساعد مع التن�
 
 # رسالة المحادثة
 
-:badge[sf-chat-message]{variant=outline scheme=on-surface size=1/2} :badge[1.8.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-message]{value=1.8.2 variant=outline scheme=on-surface size=1/2}
 
 يعرض مكوّن الرسالة ردًا من المساعد يتضمّن التنسيق والمصادر وعلامة التحقّق والتقييم، أو سؤالًا فيه مرفقات. ويعرض قالب `person` رسالة بين شخصين. يبلّغ المكوّن التطبيق بكل إجراء يتّخذه المستخدم، ويتولّى التطبيق المعالجة والإرسال. استخدمه عند تركيب موجز الرسائل.
 
@@ -114,7 +114,7 @@ log.renderMessage = (message, {view}) => {
 
 ## مرجع API
 
-يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-1b76c55e12c8` المبني على Framework ‏`ui-22467e65a6a9`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
+يُنشأ هذا القسم من بيان المكوّن في حزمة `chat`، الإصدار `chat-1b76c55e12c8` المبني على Framework ‏`ui-87018fb0417e`. يُحدّث القسم مع الإصدار. لتصحيح وصف، عدّل البيان.
 
 لكل سمة خاصية مناظرة بالاسم نفسه بصيغة camelCase. تقابل `search-placeholder` الخاصية `searchPlaceholder`. تقابل السمة `template` الخاصية `templateName`.
 

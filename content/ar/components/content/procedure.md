@@ -6,7 +6,7 @@ profile: reference
 
 # خطوات الإجراء
 
-:badge[sf-procedure]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-procedure]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 يعرض الإجراء سلسلة من الإجراءات من أعلى إلى أسفل، مثل التثبيت أو التكوين أو الترحيل. يمكن أن تحتوي كل خطوة على فقرات أو قوائم أو رمز أو محتوى آخر. تتوافق علامة الأرقام الدائرية مع السطر الأول من كل خطوة، مع خط يربطها بالعلامة التالية. يوفر عداد CSS الأرقام ويرسم عنصر زائف الخط. لا يلزم وجود JavaScript.
 

@@ -5,7 +5,7 @@ description: "一つのアイコンとアクセシブルな名前で操作を表
 
 # アイコンボタン
 
-:badge[sf-button-icon]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-icon]{value=1.14.3 variant=outline scheme=on-surface size=1/2}
 
 編集、共有、閉じる、メニューを開くといった操作をアイコンで表します。ツールバーや表の行など、ラベルを置ける幅が限られ、アイコンだけで操作がわかる場合に使います。意味が曖昧なら[ラベル付きボタン](/ja/smart/actions/buttons/)を使ってください。
 
@@ -352,12 +352,12 @@ Framework のツールチップに操作名を表示します。ホバー 0.5 �
 | | |
 |:---|:---|
 | タグ | `<sf-button-icon>`、契約 `smart.button-icon`、バージョン `1.14.3` |
-| 配布 | Framework リリース `ui-22467e65a6a9` |
+| 配布 | Framework リリース `ui-87018fb0417e` |
 | [利用前の確認](/ja/guide/smart-components/quality/#コンポーネントの利用開始条件) | 試験段階。専用シナリオで検証済みですが、製品での検証はこれからです。今後変更される場合があります。 |
 | コードの読み込み前 | プレースホルダーはありません。[コード読み込み前の領域確保](/ja/guide/smart-components/first-paint/#コード読み込み前の領域確保)を参照してください。 |
 | アクセシビリティ | ボタンとして読み上げます。操作名を付け、Tab、Enter、スペースで操作します。 |
-| ソース | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-icon` |
-| クラス規則 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-icon` |
+| ソース | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-icon` |
+| クラス規則 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-icon` |
 
 ### 開発時の注意点
 

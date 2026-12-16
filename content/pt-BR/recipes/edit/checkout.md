@@ -72,6 +72,7 @@ O checkout da loja usa a densidade padrão. Use a densidade compacta somente qua
 | Mostrar progresso e revisitar etapas concluídas | [Etapas](/pt-br/smart/navigation/steps/) | `navigation="visited"` e `current`. No celular, use `layout="count"`. |
 | Opções de entrega e pagamento em um quadro, com preço e tempo no final de cada linha | [Cartões de seleção](/pt-br/smart/forms/input-choice/) | `layout="list"`, `items[].price`, `term`, `caption`, `badge` |
 | Escolha apenas uma data disponível | [Seletor de datas](/pt-br/smart/forms/datepicker/) | `min-date`, `max-date` |
+| Feriado ou folga do armazém no calendário | [Data](/pt-br/smart/forms/datepicker/) | `holidays`: `{date, kind, name?}`; o dia é marcado com um ponto e seu nome aparece em uma linha abaixo da grade |
 | Campo de telefone com bandeira do país e código de chamada | [Celular](/pt-br/smart/forms/country-code/) | `iso2="br"`, `preferred` |
 | Campos de coluna única | Grade da página | `max-w-g8` |
 | No início, depois no fim | [Botão](/pt-br/smart/actions/buttons/) | Utilização de costas `appearance="ghost"` e `scheme="on-surface"`. O próximo é primário. |

@@ -1,6 +1,6 @@
 ---
 title: "서버 데이터"
-description: "스마트 컴포넌트가 호스트 데이터를 읽고 변경하는 방법을 설명합니다. 포트와 생성된 어댑터, 복합 컴포넌트 안의 포트, 요소에 선언한 포트, 첫 응답과 백그라운드 재검증, 푸시 데이터, 데이터 소스와 페이지, 호스트 응답과 취소, 데이터의 일곱 상태, 변경과 버전, 스트림 및 근삿값 ‘~N’을 다룹니다."
+description: "스마트 컴포넌트가 호스트 데이터를 읽고 변경하는 방법을 설명합니다. 포트와 생성된 어댑터, 복합 컴포넌트 안의 포트, 요소에 선언한 포트, 첫 응답과 백그라운드 재검증, 푸시 데이터, 데이터 소스와 페이지, data-sf-source를 통한 페이지 데이터, 호스트 응답과 취소, 데이터의 일곱 상태, 변경과 버전, 스트림 및 근삿값 ‘~N’을 다룹니다."
 ---
 
 # 서버 데이터
@@ -120,6 +120,82 @@ const answer = (early && await early) || await post(intent, payload);
 - 새 요청 자체는 페이지를 이동시키지 않습니다. 첫 페이지로 돌아가도록 하는 것은 규칙입니다.
 
 `network` 부수 효과가 없는 컴포넌트는 네트워크 요청을 하지 않습니다. 데이터는 소스나 호스트 포트로만 들어옵니다.
+
+## 페이지 데이터: `data-sf-source`
+
+목록과 검색은 페이지 코드 없이 직접 데이터를 가져올 수 있습니다. `data-sf-source` 속성이 서버의 소스를 지정하면 컴포넌트가 SIMAI Framework 데이터 형식(`sf.data` 1.0)으로 소스를 읽습니다. [`sf-list`](/ko/smart/content/list/), [`sf-list-feed`](/ko/smart/content/list-feed/), [`sf-pagination`](/ko/smart/navigation/pagination/), [`sf-tree`](/ko/smart/navigation/tree/), [`sf-menu`](/ko/smart/navigation/menu/), [`sf-gallery`](/ko/smart/content/gallery/), [`sf-search`](/ko/smart/composite/search/)가 이 방식을 지원합니다.
+
+```html
+<meta name="sf-data-endpoint" content="/data">
+
+<sf-list id="orders" label="주문" data-sf-source="orders"></sf-list>
+<sf-pagination data-sf-for="orders" page-size="20"></sf-pagination>
+```
+
+- **서버 주소**는 요소의 `data-sf-endpoint` 속성이며, 없으면 페이지의 `<meta name="sf-data-endpoint">`입니다. 요청은 이 주소로 `POST` 방식으로 보냅니다.
+- **데이터 코드는 속성이 있을 때만 불러옵니다.** `data-sf-source`가 없는 페이지는 이 코드를 내려받지 않고 이전과 같이 그려집니다. 프로퍼티와 메서드로 전달한 데이터도 그대로 동작합니다.
+
+### 페이지에 포함된 첫 데이터
+
+서버는 첫 응답을 요소 안에 `<script type="application/json" data-sf-data>` 아일랜드로 직접 출력할 수 있습니다. 아일랜드에는 요청, 요청 키 `request_key`, 응답, 소스 설명이 들어 있습니다. 컴포넌트는 같은 키의 첫 요청 대신 아일랜드를 한 번 사용하고 아무것도 보내지 않습니다. 아일랜드는 JSON으로 읽기만 하며 실행하지 않습니다. 컴포넌트는 자신의 아일랜드만 읽습니다. 요소 안에 있는 아일랜드나 `data-sf-data`에 id를 지정한 아일랜드입니다.
+
+```html
+<sf-list label="메일" data-sf-source="letters" data-sf-endpoint="/data">
+  <script type="application/json" data-sf-data>
+    {"request_key": "sq1:…", "request": {"format": "sf.data/1.0", "op": "read", "source": "letters"},
+     "response": {"format": "sf.data/1.0", "answer": "applied", "locale": "ru",
+       "records": [{"id": "m1", "subject": "12월 청구서", "from": "회계팀"}],
+       "schema": {"revision": "s1", "fields": {"subject": {"type": "string"}, "from": {"type": "string"}}},
+       "view": {"title_field": "subject", "columns": [{"field": "from", "role": "caption"}]},
+       "page": {"size": 20, "has_more": false}, "echo": {"page": {"size": 20}},
+       "cache": {"key": "sd1:…", "tags": ["src:letters"], "scope": "public"}}}
+  </script>
+</sf-list>
+```
+
+`request_key`는 서버가 형식 규칙에 따라 계산합니다. 첫 읽기 키가 다른 목록은 아일랜드를 사용하지 않고 서버에 요청합니다.
+
+### 어떤 필드가 무엇을 표시하는가
+
+소스의 레코드는 역할에 따라 행, 메뉴 항목, 트리 노드 또는 타일이 됩니다. `title`은 이름, `link`는 주소, `image`는 이미지이며 그 밖에 `caption`, `icon`, `badge`, `description`이 있습니다.
+
+- 역할은 소스가 자신의 뷰(`view.title_field`, `view.columns[].role`)에서 지정합니다.
+- 뷰가 없으면 첫 번째 `url` 유형 필드가 주소, 첫 번째 `file` 유형 필드가 이미지, 첫 번째 `string` 유형 필드가 이름이 됩니다.
+- 페이지는 `data-sf-fields="title:name link:url image:photo"` 속성으로 어떤 역할이든 재정의할 수 있습니다. 스키마에 없는 필드를 지정한 역할은 건너뜁니다.
+
+### 목록 옆의 페이지네이션
+
+`data-sf-for="<id>"`가 있는 `sf-pagination`은 해당 id 요소의 소스를 따릅니다. 그 소스의 페이지를 표시하고, 페이지 이동, ‘더 보기’, 페이지 크기 변경도 같은 소스를 읽습니다. 이런 목록의 첫 읽기는 페이지네이션의 페이지, 즉 페이지네이션의 `page-size`와 현재 페이지를 사용합니다. 새 요청이 오면 페이지네이션은 첫 페이지로 돌아갑니다. 자체 `data-sf-source`가 있는 요소는 `data-sf-for` 속성을 읽지 않습니다.
+
+### 첫 읽기의 상태
+
+| 소스 상황 | 표시되는 내용 |
+|:---|:---|
+| 첫 페이지를 불러오는 중 | 빈 상태 자리에 로딩 표시: `sf-list`는 스켈레톤 행, 피드·메뉴·트리·갤러리는 스피너가 있는 행. 컴포넌트에 `aria-busy` |
+| 레코드 없는 응답 | 오류가 아닌 일반 [빈 상태](#빈-상태) |
+| 소스를 사용할 수 없음(`unavailable`, 네트워크 오류) | ‘다시 시도’ 버튼이 있는 ‘…을(를) 불러오지 못했습니다’ 오류 |
+| 접근 권한 없음(`forbidden`) | 다시 시도 없이 ‘접근 권한이 없습니다’ |
+| 그 밖의 거부 | 다시 시도 없이 서버의 문구 |
+| 레코드를 이미 표시한 뒤의 오류 | 레코드는 그대로 두고 새 데이터는 표시하지 않음 |
+
+‘다시 시도’를 누르면 다시 로딩을 표시하고 같은 요청을 읽습니다. 컴포넌트는 누른 사실을 `<tag>-retry` 이벤트로 알립니다. `data-sf-source` 소스는 직접 다시 읽고, 소스가 없으면 호스트가 요청을 다시 보냅니다. 이벤트를 취소하면 오류가 그대로 남습니다.
+
+소스가 없어도 같은 상태를 사용할 수 있습니다. 호스트는 `loading` 설정으로 로딩을 켜고, `loadFailed({kind, text})` 메서드로 오류를 표시합니다. `kind`는 `error`(‘다시 시도’ 포함), `no-access` 또는 `refused`(문구 `text`)입니다. 다음 데이터(`setItems`, `items`)가 오면 오류가 사라집니다.
+
+`sf-pagination`은 페이지 데이터가 없으면 페이지를 그리지 않습니다. 페이지 수를 모르는 상태에서 추측하면 존재하지 않는 페이지를 보여 줄 수 있기 때문입니다. 다른 요소를 따르는 경우 오류와 ‘다시 시도’는 그 요소가 표시합니다.
+
+### 소스 기반 검색
+
+`data-sf-source`가 있는 `sf-search`는 페이지가 자체 포트를 연결하지 않았다면 소스에서 직접 결과를 가져옵니다.
+
+- 입력한 단어는 `query.search`로 보내고, 늦게 도착한 응답은 버립니다.
+- 레코드는 같은 역할에 따라 결과가 됩니다. `title`, `link`, `image`, `caption`은 경로, `description`은 텍스트 일부, 그리고 `icon`, `badge`입니다.
+- 결과 유형은 `kind` 역할의 필드(`data-sf-fields="kind:type"` 또는 소스 뷰의 역할)이며, 없으면 `string` 또는 `enum` 유형의 `kind` 필드입니다.
+- 소스가 레코드가 더 있다고 알리면 ‘모든 결과’ 행이 `q=` 쿼리와 함께 `data-sf-more` 주소로 이동합니다.
+- 필터 그룹은 소스가 `aggregate`를 지원하고 페이지가 `data-sf-scope-field` 속성으로 그룹 필드를 지정한 경우에만 나타납니다.
+- 최근 검색어는 소스가 `settings`를 지원하면 소스의 개인 설정(`search_recent`)에 저장하고, 그렇지 않으면 내장 검색 소스와 같은 곳에 저장합니다.
+
+소스 기반 검색에는 인기 검색어, 오타 교정, 미리 보기, 명령이 없습니다. 이런 기능에는 자체 검색 포트가 필요합니다([자체 결과 소스](/ko/smart/composite/search/#사용자-정의-검색-결과-소스)).
 
 ## 호스트 응답
 

@@ -5,7 +5,7 @@ description: "Comunicano brevemente l’esito di un’azione sopra l’interfacc
 
 # Messaggi temporanei
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.4.10]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.4.11 variant=outline scheme=on-surface size=1/2}
 
 Un messaggio temporaneo (toast) comunica l’esito di un’azione, per esempio «Modifiche salvate» o «File spostato nel cestino — Ripristina». Appare in un angolo dello schermo e può scomparire automaticamente.
 
@@ -155,13 +155,13 @@ Gli eventi vengono emessi dall’elemento e risalgono il DOM. I verbi dei nomi s
 
 | | |
 |:---|:---|
-| Tag | `<sf-toast>`, contratto `smart.toast`, versione `1.4.10` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Tag | `<sf-toast>`, contratto `smart.toast`, versione `1.4.11` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Può essere annunciato come stato; il componente assegna il nome e i pulsanti sono raggiungibili con `Tab`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/toast` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-toast` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/toast` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-toast` |
 
 ## Vedi anche
 

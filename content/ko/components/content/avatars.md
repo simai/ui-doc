@@ -6,7 +6,7 @@ profile: reference
 
 # 아바타
 
-:badge[sf-avatar]{variant=outline scheme=on-surface size=1/2} :badge[1.12.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-avatar]{value=1.12.2 variant=outline scheme=on-surface size=1/2}
 
 아바타는 사진, 이니셜 또는 아이콘으로 사람, 조직, 시스템 객체를 빠르게 알아보게 합니다. 대상을 식별하는 요소이며 실제 동작이 있을 때만 링크나 버튼으로 만드세요.
 
@@ -115,7 +115,7 @@ profile: reference
 
 `sf-avatar-card--square`, `sf-avatar-card--portrait` • [참조](#클래스)
 
-`sf-avatar-card`은 큰 사진 아래에 이름(`sf-avatar-card-title`)과 설명 줄(`sf-avatar-card-row`)을 표시합니다. `sf-avatar-card--square`는 1:1, `sf-avatar-card--portrait`는 9:16 비율입니다. 카드 표면과 여백은 유틸리티로 지정하세요.
+`sf-avatar-card`은 큰 사진 아래에 이름(`sf-avatar-card-title`)과 설명 줄(`sf-avatar-card-row`)을 표시합니다. `sf-avatar-card--square`는 1:1, `sf-avatar-card--portrait`는 3:4 비율입니다. 카드 표면과 여백은 유틸리티로 지정하세요.
 
 :::example {id="components/avatars/cards" label="카드"}
 :::

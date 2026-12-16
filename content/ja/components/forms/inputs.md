@@ -6,7 +6,7 @@ profile: reference
 
 # テキストフィールド
 
-:badge[sf-input]{variant=outline scheme=on-surface size=1/2} :badge[1.14.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-input]{value=1.14.4 variant=outline scheme=on-surface size=1/2}
 
 テキストフィールドは1行で短い値を受け取ります。名前、メールアドレス、パスワード、または検索キーワードなどです。改行が含まれるテキストは、[多行フィールド](/ja/components/forms/textarea/)を使用してください。ステップ付きの数値は、[数値フィールド](/ja/components/forms/quantity/)を使用してください。
 

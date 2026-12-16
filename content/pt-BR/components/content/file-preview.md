@@ -6,7 +6,7 @@ profile: reference
 
 # Prévia de arquivo
 
-:badge[sf-file-preview]{variant=outline scheme=on-surface size=1/2} :badge[1.5.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-file-preview]{value=1.5.0 variant=outline scheme=on-surface size=1/2}
 
 Uma visualização de arquivo mostra um arquivo selecionado ou anexado em uma linha com seu ícone de tipo ou miniatura, nome, tamanho e ações. Use-o em listas de anexos ou antes de uma submissão de formulário. Use o [Arquivo carregado](/pt-br/components/forms/file-upload/) para carregar progressos e tentar replicar.
 

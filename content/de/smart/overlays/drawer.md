@@ -6,7 +6,7 @@ profile: reference
 
 # Seitenpanel
 
-:badge[sf-drawer]{variant=outline scheme=on-surface size=1/2} :badge[1.22.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-drawer]{value=1.22.6 variant=outline scheme=on-surface size=1/2}
 
 Ein Seitenpanel öffnet sich vom Bildschirmrand. Es kann als modale Fläche mit abgedunkeltem Hintergrund (Standard), als nichtmodales Panel (`modal="false"`), als angedockte Spalte (`docked`) oder als von unten einfahrende Fläche (`placement="bottom"`) erscheinen. Typische Inhalte sind Filter, Details eines Datensatzes, Formularhilfen, eine Blockbibliothek oder Eigenschaften im Seiteneditor. Die Einstellung `modal` lässt sich mit den übrigen Einstellungen kombinieren.
 
@@ -292,13 +292,13 @@ Die Ereignisse steigen vom Element im DOM auf. Die Verben folgen dem [gemeinsame
 
 | | |
 |:---|:---|
-| Tag | `<sf-drawer>`, Vertrag `smart.drawer`, Version `1.22.2` |
-| Auslieferung | Framework-Ausgabe `ui-22467e65a6a9` |
+| Tag | `<sf-drawer>`, Vertrag `smart.drawer`, Version `1.22.6` |
+| Auslieferung | Framework-Ausgabe `ui-87018fb0417e` |
 | [Reifegrad](/de/guide/smart-components/quality/) | Erprobung: Wird in Produkten eingesetzt und kann sich in folgenden Ausgaben ändern. |
 | Vor dem Laden | Kein Ladeplatzhalter. Siehe [Platzbedarf vor dem Laden des Codes](/de/guide/smart-components/first-paint/#platzbedarf-vor-dem-laden-des-codes). |
 | Barrierefreiheit | Wird als Dialog angekündigt. Vergeben Sie `label` oder `aria-label`. Tastatur: Tab, Umschalt+Tab und Escape. |
-| Quelle | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/drawer` |
-| Klassenregel | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-drawer` |
+| Quelle | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/drawer` |
+| Klassenregel | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-drawer` |
 
 ## Siehe auch
 

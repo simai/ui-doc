@@ -6,7 +6,7 @@ profile: reference
 
 # Scheda di contenuto
 
-:badge[sf-card]{variant=outline scheme=on-surface size=1/2} :badge[1.11.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-card]{value=1.11.0 variant=outline scheme=on-surface size=1/2}
 
 Una scheda riunisce titolo, paragrafo, elenco e azione in un’area con un bordo sottile e angoli arrotondati. Usala per distinguere un gruppo di contenuti dal resto della pagina, ad esempio un prodotto nel catalogo, un piano tariffario o un elemento del feed. La scheda non richiede JavaScript.
 

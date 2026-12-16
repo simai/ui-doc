@@ -6,7 +6,7 @@ profile: reference
 
 # リンク
 
-:badge[sf-link]{variant=outline scheme=on-surface size=1/2} :badge[1.4.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-link]{value=1.4.0 variant=outline scheme=on-surface size=1/2}
 
 リンクは別のページ、ページのセクション、またはファイルに進みます。現在のページで動作を行う場合（保存、送信、ウィンドウを開く）には、[ボタン](/ja/components/actions/buttons/)を使用します。
 

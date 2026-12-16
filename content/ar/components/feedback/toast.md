@@ -6,7 +6,7 @@ profile: reference
 
 # الإشعار العابر
 
-:badge[sf-toast]{variant=outline scheme=on-surface size=1/2} :badge[1.9.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-toast]{value=1.9.2 variant=outline scheme=on-surface size=1/2}
 
 نخب تقارير موجزة نتيجة إجراء فوق واجهة دون مقاطعة المستخدم. للحصول على رسالة مستمرة في تدفق الصفحة، استخدم [تنبيه](/ar/components/feedback/alerts/). إذا كان يجب على المستخدم الاختيار قبل المتابعة، استخدم [حوار مشروط](/ar/components/overlays-media/modal/).
 

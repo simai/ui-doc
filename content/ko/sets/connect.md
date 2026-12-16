@@ -11,16 +11,16 @@ SIMAI Framework `5.20261103.2154`(`core.runtime` 1.25.0) 이상의 Loader에서 
 
 ## 한 줄로 연결하기
 
-다음 예제는 SIMAI Framework `5.20261203.445` 릴리스에 효과 세트를 연결하고 페이지에 효과 하나를 추가합니다.
+다음 예제는 SIMAI Framework `5.20261213.2224` 릴리스에 효과 세트를 연결하고 페이지에 효과 하나를 추가합니다.
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/css/core.min.css">
-<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261203.445/distr/core/js/core.min.js" data-sf-sets="effects"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/js/core.min.js" data-sf-sets="effects"></script>
 
 <sf-effect effect="aurora-curtain" speed="200"></sf-effect>
 ```
 
-실제 프로젝트에서는 `5.20261203.445` 자리에 프로젝트가 고정한 `@simai-studio/ui` 패키지 버전을 지정합니다. `5.20261103.2154` 이상이 필요합니다([버전](/ko/guide/connection/versions/) 참고). Loader는 공통 릴리스 카탈로그에서 해당 SIMAI Framework와 호환되는 가장 최신 세트 릴리스를 선택합니다. 예제에서는 `effects` 1.0.0을 찾아 jsDelivr에서 로드합니다.
+실제 프로젝트에서는 `5.20261213.2224` 자리에 프로젝트가 고정한 `@simai-studio/ui` 패키지 버전을 지정합니다. `5.20261103.2154` 이상이 필요합니다([버전](/ko/guide/connection/versions/) 참고). Loader는 공통 릴리스 카탈로그에서 해당 SIMAI Framework와 호환되는 가장 최신 세트 릴리스를 선택합니다. 예제에서는 `effects` 1.0.0을 찾아 jsDelivr에서 로드합니다.
 
 ## 세트 버전 고정
 

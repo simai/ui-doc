@@ -47,7 +47,7 @@ description: "了解页面、区段和组件的分层，以及框架提供的节
 | `layout.section` | 语义区段，`default` 插槽 | `<section>` |
 | `layout.columns` | 分栏，`columns` 插槽，`columns` 可设为 1–12 | 列网格 |
 | `layout.container` | 区段内具有独立宽度的容器，`default` 插槽 | 带容器样式的 `<div>` |
-| `layout.grid` | 等宽网格，`default` 插槽；默认所有屏幕均为三列，间距为 5 | 带网格样式的 `<div>` |
+| `layout.grid` | 块网格（目录中的名称）：等宽单元格，`default` 插槽；默认所有屏幕均为三列，间距为 5；不渲染任何内容的块不占用单元格 | 带网格样式的 `<div>` |
 | `layout.spacer` | 垂直留白，`size` 为 1–8 | 空 `<div>` |
 | `layout.area` | 布局中供作者写入内容的位置 | `<div>` |
 | `content.heading` | 包含结构化文本的 1–6 级标题 | `<h1>`–`<h6>` |
@@ -56,6 +56,8 @@ description: "了解页面、区段和组件的分层，以及框架提供的节
 | `layout.scope` | 通过路由连接组件的公共父节点（见[布局中的复合组件](/zh-hans/guide/layouts/building/composite-smart-component/)） | `<sf-composition-scope>` |
 | `element.button`、`element.button-icon`、`element.badge`、`element.icon` | 按钮（带 `href` 时为按钮外观的链接）、图标按钮、徽标、图标 | `<sf-button>`、`<sf-button-icon>`、`<sf-badge>`、`<sf-icon>` |
 | `form.form`、`form.input`、`form.textarea`、`form.checkbox`、`form.switch`、`form.select`、`form.button-submit` | 包含内容块的表单（`method` 为 `post` 或 `get`）及其字段。无标签字段按名称（`name`、`phone`、`email`、`message`）取标签，否则使用文档语言的“字段” | `<form>`、`<sf-input>`、`<sf-input-textarea>`、`<sf-checkbox>`、`<sf-switch>`、`<sf-dropdown>`、用于提交表单的 `<sf-button>` |
+
+编辑器目录中两个块不会同名，按名称搜索会插入的正是那个块：`layout.grid` 为“块网格”，`form.select` 为“下拉列表”，`form.textarea` 为“多行字段”。
 
 区段（`layout.section`）的 `accent` 变体设置 `accent` 背景，即 `bg-primary color-on-primary`，内部文字使用 `on-primary` 角色。
 

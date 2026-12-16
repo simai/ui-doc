@@ -6,7 +6,7 @@ profile: reference
 
 # テーマ
 
-:badge[sf-theme-button]{variant=outline scheme=on-surface size=1/2} :badge[1.3.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-theme-button]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 テーマはインターフェイス全体の明るい還是暗い外観を設定します。保存されていない選択の場合は、フレームワークがユーザーのシステム設定に従います。テーマボタンを使用して、明確にスケジュールを選択できます。
 

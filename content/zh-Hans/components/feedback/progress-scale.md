@@ -6,7 +6,7 @@ profile: reference
 
 # 进度刻度
 
-:badge[sf-progress-scale]{variant=outline scheme=on-surface size=1/2} :badge[1.8.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-scale]{value=1.8.0 variant=outline scheme=on-surface size=1/2}
 
 刻度将操作过程划分为十个区间，每个区间代表百分之十。当普通条形进度显示过于抽象时，例如在轮廓填充、设置步骤中，刻度能更直观地表达进度：如果值变化平滑，可使用[进度指示器](/zh-hans/components/feedback/progress-bar/)。搭配属性 `data-steps` 后，刻度变为 2–10 区间的等级，例如“4 out of 5”。
 

@@ -5,7 +5,7 @@ description: "Permite seleccionar, crear, renombrar, eliminar y restablecer perf
 
 # Selector de perfil
 
-:badge[sf-profile-picker]{variant=outline scheme=on-surface size=1/2} :badge[1.9.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-profile-picker]{value=1.9.3 variant=outline scheme=on-surface size=1/2}
 
 La selección del perfil le da un lugar a los perfiles: perfiles de menús, tipos de grabación y todos los que tienen perfiles. El botón que está cerrado es similar al campo: & Profile: Normal; y en el panel abierto todo se hace en el lugar. El menú del administrador y la presentación de las propiedades de Larena se usa en el menú.
 
@@ -140,12 +140,12 @@ Los eventos llegan al propio elemento y se propagan; los verbos en los nombres p
 | | |
 | :--- | :--- |
 | Etiqueta | `<sf-profile-picker>`, contrato `smart.profile-picker` versión `1.9.3` |
-| Distribución | Lanzamiento de Framework `ui-22467e65a6a9` |
+| Distribución | Lanzamiento de Framework `ui-87018fb0417e` |
 | [Grado de preparación](/es/guide/smart-components/quality/#grado-de-preparación-del-componente) | De prueba: puede cambiar en las próximas versiones; funciona en la Estudio, no ha sido verificado en los productos. |
 | Antes de cargar el código | Mientras el código se carga, se ve el diseño de bloque en la posición del componente `data-sf-skeleton="block"`Más detalles [Caja hasta el código](/es/guide/smart-components/first-paint/#reservar-espacio-antes-de-cargar-el-código). |
 | Accesibilidad | Se lee como menú; se desea firmar o `aria-label`; con teclado: `↑` , `↓` , `Home` , `End` , `Enter` , `Barra espaciadora` , `F2` , `Delete` , `Esc`. |
-| Código fuente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/profile-picker` |
-| Regla de clases | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-profile-picker` |
+| Código fuente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/profile-picker` |
+| Regla de clases | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-profile-picker` |
 
 ## Véase también
 

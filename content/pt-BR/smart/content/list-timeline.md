@@ -5,7 +5,7 @@ description: "Apresente um histórico breve de eventos em uma linha vertical org
 
 # Linha do tempo
 
-:badge[sf-list-timeline]{variant=outline scheme=on-surface size=1/2} :badge[1.6.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-list-timeline]{value=1.7.0 variant=outline scheme=on-surface size=1/2}
 
 Use a linha do tempo para um histórico curto lido de cima para baixo: atividades do servidor, auditoria, histórico de registros, notificações ou tarefas. Cada evento aparece em uma linha vertical com marcador de status, título, horário, autor e descrição. Eventos do mesmo dia compartilham um título. No fim da lista há um botão “Mostrar mais”.
 
@@ -172,9 +172,9 @@ Ao ativar um título vinculado, primeiro dispara `sf-list-timeline-navigate` com
 | `size` | string | `1` | `1/2`, `1`, `2` | A escada: a frase é a linha e o tipo do degrau, a meta- linha e a marcação do comentário o degrau abaixo, o marcador (.`sf-featured-icon`) e a linha do avatar o degrau abaixo. 1/2 para um painel lateral |
 | `heading-level` | inteiro | `3` | 2 a 6 | O nível dos títulos do dia no contorno da página |
 | `has-more` | booleano | não | — | Mais eventos estão disponíveis. Um botão "Mostrar mais" após o último evento dispara `sf-list-timeline-load-more`. |
-| `loading` | booleano | não | — | A próxima página está a caminho: o botão mostra que está ocupada e não pergunta mais nada |
+| `loading` | booleano | não | — | A próxima página está a caminho: o botão mostra que está ocupado e não pede mais nada. Enquanto não há eventos (primeira página), a lista mostra três linhas de espaço reservado e anuncia "Carregando…", em vez de uma linha vazia (1.7). |
 | `empty-text` | string | — | — | Linha escura exibida quando a lista está vazia. O valor padrão localizado é “No events yet” em inglês. |
-| `items` | lista | `[]` | — | Eventos em ordem de exibição, mais recente ou mais antigo primeiro: `{id, title, time?, text?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`. `sf-time` exibe um ISO 8601 `time` com deslocamento ou milissegundos. `actor` é um nome ou `{name, avatar?, hue?, system?}`. Exibe um sf-avatar e o nome em negrito no início, ou apenas o nome para atores de sistema. `status` defaulta a neutro. `success`, `warning` e `error` coloram o marcador. `info` é anunciado em palavras. O marcador usa `icon` (`.sf-featured-icon`), caso contrário o ícone de tipo (`chat_bubble` para `comment`, `phone_iphone` para `sms`), caso contrário um ponto. Um `comment` exibe texto em uma caixa abaixo dos detalhes. `state` exibe etapas (`done`, `current`, `upcoming`) com `aria-current=step` para a etapa atual. `change` (`{label, before, after}`) ou um array `changes` exibe sf-change. `href` vincula o título. Sub-entradas `items` possuem os mesmos campos, IDs únicos dentro da lista e até três níveis. Um controle moderado com rótulo `summary` ou "Mais N eventos" expande os filhos no local, um nível menor, útil para paradas de rota, movimentação de documentos ou log longo. `slot` nomeia o conteúdo hospedeiro abaixo dos detalhes, como um cartão de entregador ou botões. Forneça uma propriedade ou um JSON renderizado no servidor e anexe páginas subsequentes. Entradas sem ID ou título, ou com ID duplicado, são ignoradas |
+| `items` | lista | `[]` | — | Eventos em ordem de exibição (mais recentes primeiro, como em um histórico, ou mais antigos primeiro, como em um registro), cada um `{id, title, time?, text?, note?, actor?, status?, icon?, href?, kind?, state?, change?, changes?, items?, summary?, slot?}`. `time` é data e hora ISO 8601 (com deslocamento) ou milissegundos, exibido por sf-time. `actor` é um nome ou `{name, avatar?, hue?, system?}`: exibe um sf-avatar e o nome em negrito no início da frase (para um autor de sistema, apenas o nome). `status` (success, warning, error, info; neutro por padrão) colore o marcador: error, warning e success o colorem, info é anunciado em palavras. `icon` é o ícone no marcador (`.sf-featured-icon`); caso contrário, o ícone do tipo (comment: chat_bubble, sms: phone_iphone); caso contrário, um ponto. O tipo `comment` coloca `text` em uma caixa abaixo da linha de detalhes. `note` (1.7) são palavras do host para qualquer evento (o motivo da alteração de um campo), na mesma caixa abaixo da linha de detalhes. `state` (done, current, upcoming) exibe os eventos como etapas, com `aria-current=step` em current. `change {label, before, after}` (ou a lista `changes`) exibe sf-change. `href` transforma o título em link. `items` são eventos aninhados (mesmos campos; ids únicos em toda a lista; até três níveis): ficam recolhidos sob uma linha discreta de expansão com `summary`, caso contrário "Mais N eventos", e ao clicar são exibidos no lugar, um nível menor: paradas de rota, movimentação de encomendas, o meio de um registro longo. `slot` nomeia um slot do elemento: conteúdo do host abaixo da linha de detalhes do evento (cartão do entregador, botões). Uma propriedade ou ilha JSON impressa pelo servidor; o host acrescenta a próxima página a ela. Um evento sem id ou título, ou com um id já visto, é ignorado. |
 
 #### Comum a todos os componentes
 
@@ -204,13 +204,13 @@ Os eventos são disparados no elemento e propagam. Seus nomes utilizam [vocabul�
 
 | | |
 |:---|:---|
-| Marca | `<sf-list-timeline>`, contrato `smart.list-timeline`, versão `1.6.0` |
-| Distribuição | Release Framework `ui-22467e65a6a9` |
+| Marca | `<sf-list-timeline>`, contrato `smart.list-timeline`, versão `1.7.0` |
+| Distribuição | Release Framework `ui-87018fb0417e` |
 | [Preparação](/pt-br/guide/smart-components/quality/#prontidão-do-componente) | Experimental. Documentado e testado em sua própria situação. A verificação do produto está pendente, e as versões futuras podem alterar o componente. |
 | Antes de carregar o código | Não há esqueleto. Veja [Espaço reservado antes das cargas de código](/pt-br/guide/smart-components/first-paint/#espaço-reservado-antes-do-carregamento-do-código). |
 | Acessibilidade | Anunciado como uma lista. Forneça um rótulo ou `aria-label`. O `Tab` segue títulos vinculados, cada `sf-time` com uma dica de tooltip, "N mais" linhas, e o botão "Mostrar mais" na sequência. O `Enter` segue um link. O `Enter` ou `Space` ativa um botão. O `Escape` oculta a dica de tempo. |
-| Origem | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/list-timeline` |
-| Regra da classe | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-list-timeline` |
+| Origem | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/list-timeline` |
+| Regra da classe | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-list-timeline` |
 
 ## Veja também
 

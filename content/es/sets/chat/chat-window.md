@@ -5,7 +5,7 @@ description: "Chat completo conectado al puerto del host: lista de conversacione
 
 # Ventana de chat
 
-:badge[sf-chat-window]{variant=outline scheme=on-surface size=1/2} :badge[1.15.0]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-chat-window]{value=1.15.0 variant=outline scheme=on-surface size=1/2}
 
 La ventana de chat reúne la lista de conversaciones, la conversación abierta, el cuadro de entrada, el selector de interlocutor y «Mis archivos». El cargador trae sus componentes de forma automática: [Lista de conversaciones](/es/sets/chat/chat-threads/), [Lista de mensajes](/es/smart/content/list-feed/), [Cuadro de entrada](/es/sets/chat/chat-composer/), [Selector de interlocutor](/es/sets/chat/chat-interlocutor/) y [Mensaje de chat](/es/sets/chat/chat-message/). Úsala si necesitas un chat completo.
 
@@ -128,7 +128,7 @@ Las intenciones — `member.add`, `member.remove`, `member.role`, `member.transf
 
 ## Referencia de la API
 
-Esta referencia se genera a partir del manifiesto del componente del paquete `chat` en la versión `chat-1b76c55e12c8`, que usa SIMAI Framework `ui-22467e65a6a9`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
+Esta referencia se genera a partir del manifiesto del componente del paquete `chat` en la versión `chat-1b76c55e12c8`, que usa SIMAI Framework `ui-87018fb0417e`. Se actualiza con cada versión. Para corregir una descripción, modifica el manifiesto.
 
 Cada atributo tiene una propiedad equivalente en camelCase. Por ejemplo, `search-placeholder` corresponde a `searchPlaceholder`. La propiedad de `template` se llama `templateName`.
 

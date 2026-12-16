@@ -5,7 +5,7 @@ description: "Riserva lo spazio del contenuto con forme delle stesse dimensioni 
 
 # Scheletro di caricamento
 
-:badge[sf-skeleton]{variant=outline scheme=on-surface size=1/2} :badge[1.3.3]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-skeleton]{value=1.3.3 variant=outline scheme=on-surface size=1/2}
 
 Lo scheletro riserva lo spazio di testo, avatar, immagini e schede con sagome grigie. Il lettore vede subito la disposizione della pagina e il contenuto non si sposta quando arrivano i dati. Se non conosci ancora la disposizione, usa un [indicatore di attesa](/it/smart/feedback/spinner/). Se conosci la percentuale completata, usa una [barra di avanzamento](/it/smart/feedback/progress-bar/).
 
@@ -130,12 +130,12 @@ Il componente non emette eventi propri. Per gli eventi comuni vedi [Modello del 
 | | |
 |:---|:---|
 | Tag | `<sf-skeleton>`, contratto `smart.skeleton`, versione `1.3.3` |
-| Distribuzione | Versione del Framework `ui-22467e65a6a9` |
+| Distribuzione | Versione del Framework `ui-87018fb0417e` |
 | [Maturità](/it/guide/smart-components/quality/#idoneità-del-componente-al-rilascio) | Sperimentale. È documentato e verificato con uno scenario dedicato. Può cambiare nelle prossime versioni e deve ancora essere verificato nei prodotti. |
 | Prima del caricamento del codice | Nessun segnaposto. Vedi [Spazio riservato prima del caricamento del codice](/it/guide/smart-components/first-paint/#spazio-riservato-prima-del-caricamento-del-codice). |
 | Accessibilità | Non espone un ruolo specifico ai lettori di schermo. È consigliata un’etichetta o un nome tramite `aria-label`. |
-| Sorgente | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/skeleton` |
-| Regola delle classi | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-skeleton` |
+| Sorgente | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/skeleton` |
+| Regola delle classi | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-skeleton` |
 
 ## Vedi anche
 

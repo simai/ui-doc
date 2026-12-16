@@ -5,7 +5,7 @@ description: "La vista a schede mostra una raccolta di record con le informazion
 
 # Schede
 
-:badge[sf-view-cards]{variant=outline scheme=on-surface size=1/2} :badge[1.5.4]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-view-cards]{value=1.5.4 variant=outline scheme=on-surface size=1/2}
 
 La vista a schede dispone i record in una griglia che adatta il numero di colonne allo spazio disponibile. Ogni scheda ha un’immagine di copertina proveniente da un campo file, un titolo e fino a quattro campi. Mostra altro chiede all’applicazione un altro gruppo di record e li aggiunge alla fine della griglia. Usa le schede per record riconoscibili dall’immagine, come prodotti, foto o documenti con copertina.
 
@@ -71,7 +71,7 @@ I tasti freccia navigano nella griglia per riga. Invio apre un record, Spazio se
 
 ## Riferimento API
 
-Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-b3726e054f88`, costruito contro la versione di Framework  `ui-22467e65a6a9`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
+Questo riferimento proviene dal componente del pacchetto  `view`  manifesto nella versione  `view-b3726e054f88`, costruito contro la versione di Framework  `ui-87018fb0417e`. Si aggiorna con ogni versione. Per correggere una descrizione, modificare il manifesto.
 
 A ogni attributo corrisponde una proprietà dell’elemento in camelCase: per esempio, a `search-placeholder` corrisponde `searchPlaceholder`. La proprietà di `template` si chiama `templateName`.
 

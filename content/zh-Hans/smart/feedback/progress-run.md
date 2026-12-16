@@ -5,7 +5,7 @@ description: "展示耗时任务的各个步骤、状态、用时、输出及结
 
 # 任务进度
 
-:badge[sf-progress-run]{variant=outline scheme=on-surface size=1/2} :badge[1.6.1]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-run]{value=1.6.1 variant=outline scheme=on-surface size=1/2}
 
 用于展示耗时任务，例如创建网站、更新、备份与恢复、导入、发布或安装软件包。用户可以查看各步骤的状态和用时、展开输出、查看最终结果，并使用“取消”“重试”和“隐藏”操作。
 
@@ -200,12 +200,12 @@ run.addEventListener('sf-progress-run-retry', () => job.start());
 |  |  |
 | :--- | :--- |
 | 标签 | `<sf-progress-run>`，契约 `smart.progress-run`，版本 `1.6.1` |
-| 发行版本 | Framework 版本 `ui-22467e65a6a9` |
+| 发行版本 | Framework 版本 `ui-87018fb0417e` |
 | [可用程度](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段，后续版本可能调整。已按组件自身的使用场景编写文档并完成测试，尚未在产品中验证。 |
 | 代码加载前 | 没有占位视图。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 屏幕阅读器将任务识别为页面区域，名称由组件设置。Tab 依次移至错误链接、步骤日志、输出开关、输出内容、复制、下载和各操作按钮。按 Enter 或空格激活按钮；在错误链接上按 Enter 可打开链接。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-run` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-run` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-run` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-run` |
 
 ## 另请参阅
 

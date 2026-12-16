@@ -72,6 +72,7 @@ Store checkout uses standard density. Use compact density only when a manager ma
 | Show progress and revisit completed steps | [Steps](/en/smart/navigation/steps/) | `navigation="visited"` and `current`. On phones, use `layout="count"`. |
 | Delivery and payment options in one frame, with price and time at the end of each row | [Choice cards](/en/smart/forms/input-choice/) | `layout="list"`, `items[].price`, `term`, `caption`, `badge` |
 | Choose only an available date | [Date picker](/en/smart/forms/datepicker/) | `min-date`, `max-date` |
+| Warehouse holiday or day off in the calendar | [Date picker](/en/smart/forms/datepicker/) | `holidays` as `{date, kind, name?}`: the day is marked with a dot, and its name appears as a line below the grid |
 | Telephone field with country flag and calling code | [Phone](/en/smart/forms/country-code/) | `iso2="ru"`, `preferred` |
 | Single-column fields | Page grid | `max-w-g8` |
 | Back at the start, Next at the end | [Button](/en/smart/actions/buttons/) | Back uses `appearance="ghost"` and `scheme="on-surface"`. Next is primary. |

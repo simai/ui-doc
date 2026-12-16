@@ -5,7 +5,7 @@ description: "Permet de cocher des options indépendantes et d’envoyer les val
 
 # Case à cocher
 
-:badge[sf-checkbox]{variant=outline scheme=on-surface size=1/2} :badge[1.6.2]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-checkbox]{value=1.6.2 variant=outline scheme=on-surface size=1/2}
 
 Chaque case se coche ou se décoche indépendamment des autres. Pour sélectionner une seule option dans un groupe, utilisez [Boutons radio](/fr/smart/forms/radio/). Pour un réglage qui prend effet immédiatement, utilisez [Interrupteur](/fr/smart/forms/switch/).
 
@@ -99,7 +99,15 @@ Sur une case sans `controls`, `indeterminate` indique visuellement un état mixt
 
 ### Groupe d’options
 
-Regroupez les cases liées dans un `<fieldset>`. Placez la question commune dans `<legend>` et donnez à chaque case son propre libellé. Un même `name` pour toutes les cases (`notifications[]` dans l’exemple) permet de recueillir les valeurs cochées sous un même nom à l’envoi du formulaire.
+Regroupez les cases à cocher liées dans un `<fieldset>` : la question commune
+s’écrit dans `<legend>`, et chaque case garde son propre libellé. Un même
+`name` pour les cases du groupe (`notifications[]` dans l’exemple) réunit les
+valeurs cochées dans une seule liste à l’envoi du formulaire. Cochez des
+options et cliquez sur « Enregistrer » : le journal affichera la liste envoyée
+avec le formulaire.
+
+:::example {id="smart-components/checkbox/group" label="Groupe dans un formulaire" preview=sandbox log_console=true log_open=false}
+:::
 
 ### Valeur du formulaire
 
@@ -194,12 +202,12 @@ Les événements sont émis sur l’élément et remontent dans le DOM. Les verb
 | | |
 |:---|:---|
 | Balise | `<sf-checkbox>`, contrat `smart.checkbox`, version `1.6.2` |
-| Distribution | version `ui-22467e65a6a9` de SIMAI Framework |
+| Distribution | version `ui-87018fb0417e` de SIMAI Framework |
 | [Maturité](/fr/guide/smart-components/quality/#maturité-des-composants) | Expérimental. Le composant est documenté et testé dans son propre scénario. Son utilisation dans des produits reste à valider et il peut évoluer au fil des versions. |
 | Avant le chargement du code | Aucun emplacement réservé. Consultez [Espace réservé avant le chargement du code](/fr/guide/smart-components/first-paint/#espace-réservé-avant-les-charges-de-code) pour en savoir plus. |
 | Accessibilité | Annoncée comme une case à cocher. Fournissez un libellé ou `aria-label`. Commandes clavier : `Tab` et `Espace`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/checkbox` |
-| Convention de nommage des classes | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-checkbox` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/checkbox` |
+| Convention de nommage des classes | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-checkbox` |
 
 ## Voir aussi
 

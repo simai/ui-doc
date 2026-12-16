@@ -5,7 +5,7 @@ description: "Show measured progress on a continuous bar from 0 to 100 percent."
 
 # Progress bar
 
-:badge[sf-progress-bar]{variant=outline scheme=on-surface size=1/2} :badge[1.5.8]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-progress-bar]{value=1.5.8 variant=outline scheme=on-surface size=1/2}
 
 Use a progress bar for a process with a known fraction complete, such as uploading a file, importing data, or running a check. Use a [spinner](/en/smart/feedback/spinner/) when the fraction is unknown or a [progress scale](/en/smart/feedback/progress-scale/) when larger increments are easier to read.
 
@@ -162,12 +162,12 @@ The component has no events of its own. For inherited events, see [Base interfac
 | | |
 |:---|:---|
 | Tag | `<sf-progress-bar>`, contract `smart.progress-bar` version `1.5.8` |
-| Distribution | Framework release `ui-22467e65a6a9` |
+| Distribution | Framework release `ui-87018fb0417e` |
 | [Readiness](/en/guide/smart-components/quality/#component-readiness) | Experimental. Covered by its own documented test scenario. Product validation is pending and the component may change in later releases. |
 | Before the code loads | No skeleton. See [Space reserved before code loads](/en/guide/smart-components/first-paint/#space-reserved-before-code-loads). |
 | Accessibility | Announced as a progress indicator. Supply a label or `aria-label`. |
-| Source | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/progress-bar` |
-| Class rule | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-progress-bar` |
+| Source | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/progress-bar` |
+| Class rule | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-progress-bar` |
 
 ## See also
 

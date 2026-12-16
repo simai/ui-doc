@@ -5,7 +5,7 @@ description: "用叉号按钮关闭窗口、面板或消息。"
 
 # 关闭按钮
 
-:badge[sf-button-close]{variant=outline scheme=on-surface size=1/2} :badge[1.4.7]{variant=outline scheme=on-surface size=1/2}
+:badge[sf-button-close]{value=1.4.8 variant=outline scheme=on-surface size=1/2}
 
 关闭按钮适用于窗口、侧栏、通知、提示条、标签、清空字段和照片预览。`<sf-button-close>` 是可通过键盘聚焦的按钮，支持 Enter 和空格，默认无障碍名称为页面语言中的“关闭”。页面可监听按钮的 `click`。叉号的线宽始终为 2 px，小号按钮上也清晰可见。
 
@@ -102,13 +102,13 @@ description: "用叉号按钮关闭窗口、面板或消息。"
 
 | | |
 |:---|:---|
-| 标签 | `<sf-button-close>`，契约 `smart.button-close`，版本 `1.4.7` |
-| 发行版本 | Framework 发行版 `ui-22467e65a6a9` |
+| 标签 | `<sf-button-close>`，契约 `smart.button-close`，版本 `1.4.8` |
+| 发行版本 | Framework 发行版 `ui-87018fb0417e` |
 | [就绪状态](/zh-hans/guide/smart-components/quality/#组件是否可投入使用) | 试用阶段：已编写文档并通过专门的场景检查，尚未在产品中验证，后续版本可能变更。 |
 | 代码加载前 | 没有占位元素。详见[代码运行前预留空间](/zh-hans/guide/smart-components/first-paint/#代码运行前预留空间)。 |
 | 无障碍 | 读屏软件将其识别为按钮。建议提供标签或 `aria-label`。支持 `Tab`、`Enter` 和空格。 |
-| 源文件 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/smart/button-close` |
-| 类名规则 | `simai/ui@22467e65a6a9c6995d5157fc0ae0c2a9856d2d04:distr/rule/rule.json#name=cl-button-close` |
+| 源文件 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/smart/button-close` |
+| 类名规则 | `simai/ui@87018fb0417e44798c45131c1a679827e6b441eb:distr/rule/rule.json#name=cl-button-close` |
 
 ## 另请参阅
 
