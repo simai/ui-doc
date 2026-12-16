@@ -40890,8 +40890,9 @@
             "source_sha256": "7d3dc4ab1679ad53803800c485663b4fe61213772c612197cba885597fa15cc0",
             "source_structure_sha256": "ea32015fdfcec78c1e25dcd74970d02851a75fbe9712b5b92baa268df5d6f5c8",
             "target_path": "content/fr/guide/standards/ports.md",
-            "target_sha256": "0a9287a0fd7a3a54881f23ab5724942dc12a380e82bfc5f70f1399f404d717d2",
-            "target_structure_sha256": "ea32015fdfcec78c1e25dcd74970d02851a75fbe9712b5b92baa268df5d6f5c8"
+            "target_sha256": "33e601d3c9518495dd4b0ab9c5c3bf9c18d2baee4fcd96bd90648e448066a1f9",
+            "target_structure_sha256": "ea32015fdfcec78c1e25dcd74970d02851a75fbe9712b5b92baa268df5d6f5c8",
+            "translated_at": "2026-12-16"
         },
         {
             "key": "guide/standards/project-checks.md",
