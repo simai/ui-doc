@@ -1,0 +1,14 @@
+<div class="grid gap-4">
+  <sf-tabs aria-label="Ressources du projet" items="Vue d’ensemble|Indisponible::disabled|Historique">
+    <p slot="panel-0">Informations générales sur le projet. Changez d’onglet avec les flèches ou à la souris.</p>
+    <p slot="panel-2">Historique des modifications du projet.</p>
+  </sf-tabs>
+  <sf-tabs variant="icons" aria-label="Présentation des ressources" items="Vue d’ensemble::icon=home|Historique::icon=history">
+    <p slot="panel-0">Aperçu des ressources.</p>
+    <p slot="panel-1">Historique des ressources.</p>
+  </sf-tabs>
+  <sf-tabs type="vertical" aria-label="Paramètres du projet" items="Données|Accès">
+    <p slot="panel-0">Données principales du projet.</p>
+    <p slot="panel-1">Paramètres d’accès au projet.</p>
+  </sf-tabs>
+</div>

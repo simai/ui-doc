@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="لا توجد مواقع بعد" text="أنشئ موقعك الأول ليظهر في هذه القائمة."><sf-button slot="actions" icon-start="add" text="إنشاء موقع"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">عند عدم وجود سجلات أتح إجراءً واحدًا لإنشاء السجل الأول</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="لم نعثر على نتائج" text="البحث عن «مدونة 2023» لم يُرجع أي موقع."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="عرض الكل"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">لا توجد نتائج: بيّن عبارة البحث وطريقة إظهار الجميع</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="جارٍ التحميل">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">التحميل: هياكل مؤقتة للصفوف مكان القائمة</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="تعذّر تحميل القائمة" supporting-text="لم يستجب الخادم. أعد المحاولة." action-text="إعادة المحاولة" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">خطأ: وضّح ما حدث وأتح «إعادة المحاولة»</span>
+    </div>
+  </div>
+</div>

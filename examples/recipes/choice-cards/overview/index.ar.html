@@ -1,0 +1,8 @@
+<form id="order" class="flex flex-col gap-2" novalidate>
+  <sf-input-choice id="delivery" name="delivery" label="التوصيل" layout="list" value="pickup" hint="تُحسب المدة من وقت الدفع." items='[{"value":"courier","label":"التوصيل مع مندوب","caption":"نوصّل خلال الفترة التي تناسبك ونتصل قبل الوصول بساعة","price":"350 ر.س.","term":"2–3 أيام"},{"value":"pickup","label":"نقطة استلام","caption":"أكثر من 2 000 نقاط استلام؛ مدة الاحتفاظ 7 أيام","price":"150 ر.س.","term":"1–2 أيام","badge":"أوفر"},{"value":"self","label":"الاستلام من المستودع","caption":"الرياض، شارع المستودعات, 1, من 9 حتى 20","price":"مجانًا","term":"اليوم"},{"value":"post","label":"البريد السعودي","caption":"غير متاح مؤقتًا للمضخات التي يزيد وزنها على 20 كغ","disabled":true}]'></sf-input-choice>
+  <sf-input-choice id="payment" name="payment" label="الدفع" layout="list" required items='[{"value":"card","label":"بطاقة مصرفية عبر الإنترنت","caption":"مدى, Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"الدفع الفوري","caption":"إلى QR-من تطبيق البنك","icon":"qr_code_2"},{"value":"cash","label":"الدفع عند الاستلام","caption":"بالبطاقة أو نقدًا عند التسليم","icon":"payments"}]'></sf-input-choice>
+  <div class="flex flex-wrap items-cross-center gap-1/3">
+    <sf-button text="تأكيد الطلب" native-type="submit" form="order"></sf-button>
+    <span id="order-total" class="m-inline-start-auto weight-medium">الإجمالي 12٬640 ر.س.</span>
+  </div>
+</form>

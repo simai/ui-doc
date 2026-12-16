@@ -1,0 +1,4 @@
+/* 플래시의 반지름과 세그먼트의 반지름; 이 경로는 이를 더하여 자신의 여백을 더합니다.. */
+.segmented-soft-corners {
+  --sf-button-group-radius: 0.75rem;
+}

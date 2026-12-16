@@ -1,0 +1,5 @@
+/* تفتح اللوحة في هذا المثال داخل هذه الكتلة
+   (data-sf-overlay-container) واستخدام ارتفاعه الكامل. */
+[data-sf-overlay-container] {
+  min-block-size: 24rem;
+}

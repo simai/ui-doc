@@ -1,0 +1,38 @@
+<div class="grid grid-col-1 cq-lg:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="栏目" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton size="3" width="40%"></sf-skeleton><sf-list label="页面" size="1/2" loading></sf-list></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">首次加载：服务器立即返回菜单，仅在内容区显示骨架屏</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="栏目" appearance="navigation" current="orders"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="订单"><sf-breadcrumbs slot="path" current="none" items='[{"label":"商城","href":"#shop"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="no-data" size="1/2" icon="shopping_bag" heading="暂无订单" text="客户首次下单后，订单将显示在这里。"></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">空栏目：保留页面框架，在内容区显示首次使用提示</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="栏目" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="页面"><sf-breadcrumbs slot="path" current="none" items='[{"label":"网站","href":"#site"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="error" size="1/2" heading="无法加载页面" text="服务器未响应。其他栏目仍可使用。"></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">出错：菜单仍可使用，错误仅显示在内容区</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="admin" label="栏目" appearance="navigation" current="filters" search></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="水过滤器" count="36"><sf-breadcrumbs slot="path" current="none" items='[{"label":"产品目录","href":"#c"},{"label":"家用和庭院设备","href":"#c1"},{"label":"供水","href":"#c2"},{"label":"净水","href":"#c3"},{"label":"厨下式和管道式过滤器","href":"#c4"}]'></sf-breadcrumbs></sf-header-page>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">项目较多：在侧栏上方显示搜索框，用“…”折叠较长路径的中间部分</figcaption>
+  </figure>
+</div>

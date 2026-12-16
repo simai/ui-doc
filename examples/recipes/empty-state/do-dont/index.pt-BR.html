@@ -1,0 +1,38 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recomendado</b> — uma ação que resolve o estado vazio</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state kind="no-data" size="1/2" heading-level="4" heading="Ainda não há produtos" text="Adicione seu primeiro produto.">
+          <sf-button slot="actions" icon-start="add" text="Adicionar produto"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Evite</b> — três botões igualmente proeminentes tornam difícil saber por onde começar</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state kind="no-data" size="1/2" heading-level="4" heading="Ainda não há produtos" text="Adicione seu primeiro produto.">
+          <sf-button slot="actions" icon-start="add" text="Adicionar"></sf-button>
+          <sf-button slot="actions" icon-start="upload" text="Importação"></sf-button>
+          <sf-button slot="actions" icon-start="help" text="Ajuda"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recomendado</b> — quando os filtros causarem um resultado vazio, explique-o e ofereça-se para limpá-los</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state kind="nothing-found" size="1/2" heading-level="4" text="Nenhum produto corresponde ao filtro “Fora de estoque”.">
+          <sf-button slot="actions" appearance="outline" scheme="on-surface" text="Filtros claros"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Evite</b> — “Nenhum produto” com um filtro ativo faz parecer que os produtos foram excluídos</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state kind="no-data" size="1/2" heading-level="4" heading="Ainda não há produtos" text="Adicione seu primeiro produto.">
+          <sf-button slot="actions" icon-start="add" text="Adicionar produto"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+  </div>
+</div>

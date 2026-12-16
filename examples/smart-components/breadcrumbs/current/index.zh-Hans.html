@@ -1,0 +1,13 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-3">
+    <div class="flex flex-col gap-1">
+      <sf-breadcrumbs aria-label="文章路径" items='[{"label":"博客","href":"#blog"},{"label":"选购指南","href":"#tips"},{"label":"如何选择平底锅"}]'></sf-breadcrumbs>
+      <span class="text-1/2 color-on-surface-variant">current="last" — 最后一项是当前页面</span>
+    </div>
+    <div class="flex flex-col gap-1">
+      <sf-breadcrumbs current="none" aria-label="标题上方的分区" items='[{"label":"博客","href":"#blog"},{"label":"选购指南","href":"#tips"}]'></sf-breadcrumbs>
+      <h3 class="m-0 title-5">如何选择平底锅</h3>
+      <span class="text-1/2 color-on-surface-variant">current="none" — 标题上方只显示上级分区，每一项都是链接</span>
+    </div>
+  </div>
+</div>

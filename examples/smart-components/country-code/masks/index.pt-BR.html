@@ -1,0 +1,14 @@
+<div class="grid grid-col-1 gap-3">
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="Sem máscara" iso2="BR" value="+55 11912345678"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">sem use-mask</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="Máscara do país" iso2="BR" value="+55 11912345678" use-mask="true"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">use-mask="true"</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="Padrão comum" iso2="BR" value="+55 11912345678" use-mask="true" fixed-mask mask-pattern="+00 (00) 00000-0000"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">fixed-mask mask-pattern="+00 (00) 00000-0000"</code>
+  </div>
+</div>

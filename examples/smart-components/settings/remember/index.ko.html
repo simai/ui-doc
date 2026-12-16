@@ -1,0 +1,22 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-wrap gap-2">
+    <sf-button data-redraw size="1/2" appearance="outline" scheme="on-surface" icon-start="refresh" text="다시 그리기"></sf-button>
+  </div>
+  <template id="settings-remember-template">
+    <sf-settings remember="docs-example" look="rows" label="표의 종류">
+      <script type="application/json" data-sf-settings>
+        {"items": [
+          {"type": "group", "text": "표의 종류", "items": [
+            {"id": "density", "type": "choice", "text": "밀도", "value": "normal", "options": [{"id": "compact", "text": "밀착"}, {"id": "normal", "text": "일반적으로"}]},
+            {"id": "align", "type": "choice", "text": "정렬", "value": "start", "options": [{"id": "start", "text": "왼쪽으로", "icon": "format_align_left"}, {"id": "center", "text": "가운데", "icon": "format_align_center"}, {"id": "end", "text": "오른쪽 모서리", "icon": "format_align_right"}]},
+            {"id": "wrap", "type": "switch", "text": "줄을 이동합니다.", "value": false},
+            {"id": "stripes", "type": "switch", "text": "줄을 따라 선 무늬", "value": true}
+          ]},
+          {"type": "separator"},
+          {"id": "scale", "type": "range", "text": "확대/축소", "value": 100, "min": 80, "max": 140, "step": 10, "unit": "%"}
+        ]}
+      </script>
+    </sf-settings>
+  </template>
+  <div id="settings-remember-place" class="flex flex-col items-cross-center gap-2"></div>
+</div>

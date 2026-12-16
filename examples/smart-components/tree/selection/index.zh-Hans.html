@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-2" data-tree-selection-demo>
+  <sf-tree aria-label="保存文件夹" selection="one">
+    <sf-tree-item label="收件箱" value="inbox" selected></sf-tree-item>
+    <sf-tree-item label="项目" value="projects" open open-label="展开" close-label="折叠">
+      <sf-tree-item label="企业网站" value="site"></sf-tree-item>
+      <sf-tree-item label="移动应用" value="app"></sf-tree-item>
+    </sf-tree-item>
+    <sf-tree-item label="归档" value="archive"></sf-tree-item>
+  </sf-tree>
+  <p class="m-0" role="status" data-tree-selection-result>已选文件夹：收件箱</p>
+</div>

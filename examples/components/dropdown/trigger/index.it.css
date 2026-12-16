@@ -1,0 +1,5 @@
+/* L’elenco si apre sotto il pulsante icona. L’esempio lascia spazio
+   sufficiente per mostrarlo interamente nell’anteprima. */
+.sf-dropdown-example-stage {
+  min-block-size: 26rem;
+}

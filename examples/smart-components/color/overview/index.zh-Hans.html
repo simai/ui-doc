@@ -1,0 +1,20 @@
+<div class="flex flex-col gap-3">
+  <sf-input-color
+    id="brand-colour"
+    name="brand"
+    label="主色"
+    value="#005bbe"
+    swatches="#005bbe|蓝色, #006e17|绿色, #7345b7|紫色, #9f4200|橙色"
+    clearable>
+  </sf-input-color>
+
+  <sf-input-color
+    id="accent-colour"
+    name="accent"
+    label="强调色"
+    inherited-value="#005bbe"
+    clearable>
+  </sf-input-color>
+
+  <p id="colour-status" class="m-0 color-on-surface-variant" aria-live="polite">更改颜色后，此处会显示事件返回的值。</p>
+</div>

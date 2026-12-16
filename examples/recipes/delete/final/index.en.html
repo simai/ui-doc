@@ -1,0 +1,23 @@
+<div id="final-root" data-sf-overlay-container data-sf-density="compact">
+  <div class="flex flex-col gap-2 items-cross-start">
+    <section class="sf-card w-full max-w-h0" aria-labelledby="final-heading">
+      <h2 id="final-heading" class="m-0 text-1 weight-medium">Delete site</h2>
+      <p class="m-0 color-on-surface-variant">Deletes the site shop-example along with all its files, databases and backups.</p>
+      <div><sf-button status="danger" appearance="outline" icon-start="delete" text="Delete site" data-sf-modal-open="final-modal"></sf-button></div>
+    </section>
+    <p id="final-result" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+  </div>
+  <sf-modal modal-id="final-modal" heading="Delete site shop-example?" show-footer="false" width="var(--sf-g4)">
+    <form slot="content" data-final-form class="flex flex-col" novalidate>
+      <div class="bg-surface-container radius-surface p-1 flex flex-col gap-1/2">
+        <p class="m-0">This will delete the site, 3 databases, 1.2 GB of files and 14 backups. Visitors will see a 404 error.</p>
+        <p class="m-0 weight-medium">This can’t be undone.</p>
+      </div>
+      <div class="m-top-2"><sf-input name="confirm" label="To confirm, type shop-example" autocomplete="off" error-message="Enter shop-example to confirm deletion"></sf-input></div>
+      <div class="m-top-3 flex flex-wrap gap-2">
+        <sf-button native-type="submit" status="danger" text="Delete site"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="Cancel" data-sf-modal-close="final-modal"></sf-button>
+      </div>
+    </form>
+  </sf-modal>
+</div>

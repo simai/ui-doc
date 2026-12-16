@@ -1,0 +1,15 @@
+<sf-button id="wizard-csv-open" text="가져오기 CSV" appearance="outline" scheme="on-surface"></sf-button>
+<sf-wizard place="modal" for="wizard-csv-open" heading="연락처 가져오기" later>
+  <sf-wizard-step name="source" label="소스" type="form"
+    description="어디서 연락처를 구할 수 있을까요?.">
+    <form>
+      <sf-input name="url" label="파일 위치" input-type="url" placeholder="https://example.ru/contacts.csv" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="fields" label="들판" type="info">
+    <p class="m-0">파일의 열 머리(헤더)는 다음 필드와 일치합니다: 이름, 이메일, 전화번호.</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="완료" type="result">
+    <p class="m-0">무역이 대기열에 진입했습니다..</p>
+  </sf-wizard-step>
+</sf-wizard>

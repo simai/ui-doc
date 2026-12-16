@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-toast status="info" icon="delete" heading="文件已移至回收站" action-text="撤销" action="undo"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">单个操作与正文同行显示</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-toast status="success" icon="check_circle" heading="报告已生成" supporting-text="11 月份的报告已生成，可前往“报告”查看。" action-text="打开" action="open" actions-layout="under"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">actions-layout="under"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-toast status="warning" icon="warning" heading="部分邮件未能发出" supporting-text="有 3 个地址未响应。" action-text="重试" action="retry" secondary-action-text="查看地址" secondary-action="list"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">两个操作位于正文下方</span>
+    </div>
+  </div>
+</div>

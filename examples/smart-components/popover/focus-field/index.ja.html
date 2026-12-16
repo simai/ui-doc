@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-2 items-cross-start">
+  <sf-popover id="popover-focus-field" label="タスクによる検索" placement="bottom-start">
+    <sf-button slot="trigger" appearance="outline" scheme="on-surface" icon-start="search" text="タスクを検索する"></sf-button>
+    <div slot="content" class="flex flex-col gap-1 p-2">
+      <label class="sf-input sf-input--size-1 sf-input--bordered flex flex-col"><span class="sf-input-label flex"><span class="sf-input-text">名前から語</span></span><span class="sf-input-field items-cross-center transition flex"><input type="search" name="query"></span></label>
+    </div>
+  </sf-popover>
+  <ul class="flex flex-col gap-1/2 m-0 p-inline-start-3" id="popover-focus-list">
+    <li>仕入れ先と契約を準備する</li>
+    <li>メインページのマーカーを調整する</li>
+    <li>注文のアーカイブを移動します</li>
+    <li>価格リストを更新する</li>
+  </ul>
+</div>

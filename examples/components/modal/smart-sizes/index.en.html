@@ -1,0 +1,20 @@
+<div class="flex flex-wrap gap-2">
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-size-question"><span class="sf-button-text-container">question</span></button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-size-form"><span class="sf-button-text-container">form</span></button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-size-wide"><span class="sf-button-text-container">wide</span></button>
+</div>
+
+<sf-modal modal-id="modal-size-question" heading="Cancel order #1042?" size="question">
+  <p slot="content" class="m-0">The customer will receive a cancellation email.</p>
+  <sf-button slot="footer" text="Cancel order" status="danger"></sf-button>
+  <sf-button slot="footer" text="Keep order" appearance="ghost" scheme="on-surface" data-sf-modal-close></sf-button>
+</sf-modal>
+<sf-modal modal-id="modal-size-form" heading="New warehouse">
+  <p slot="content" class="m-0">Default dialog: a short task with at most five to seven fields.</p>
+  <sf-button slot="footer" text="Save"></sf-button>
+  <sf-button slot="footer" text="Cancel" appearance="ghost" scheme="on-surface" data-sf-modal-close></sf-button>
+</sf-modal>
+<sf-modal modal-id="modal-size-wide" heading="Compare shipping rates" size="wide">
+  <p slot="content" class="m-0">Wide dialog for reading, tables, or comparisons.</p>
+  <sf-button slot="footer" text="Close" appearance="ghost" scheme="on-surface" data-sf-modal-close></sf-button>
+</sf-modal>

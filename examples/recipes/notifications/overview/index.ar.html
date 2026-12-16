@@ -1,0 +1,21 @@
+<div id="notify-root" data-sf-density="compact">
+  <div class="flex items-cross-center gap-2 p-x-2 p-y-1 radius-surface border border-outline-variant">
+    <span class="flex-1 weight-medium">متجر «نسيم الشمال»</span>
+    <sf-avatar text="ل ب" size="1/2" aria-label="ليلى بلال"></sf-avatar>
+    <sf-popover id="notify-popover" label="الإشعارات" placement="bottom-end" width="min(var(--sf-g4), calc(100vw - var(--sf-space-4)))" open>
+      <sf-button-icon slot="trigger" id="notify-bell" icon="notifications" appearance="ghost" scheme="on-surface" badge-count="3" badge-label="3 غير مقروءة" aria-label="الإشعارات"></sf-button-icon>
+      <div slot="content" class="flex flex-col">
+        <div class="flex items-cross-center gap-2 p-x-2 p-top-2 p-bottom-1">
+          <h2 class="flex-1 m-0 text-1 weight-medium">الإشعارات</h2>
+          <sf-button id="notify-read-all" appearance="ghost" scheme="on-surface" size="1/2" text="تعليم الكل كمقروء"></sf-button>
+        </div>
+        <div class="p-x-2 p-bottom-1">
+          <sf-segmented id="notify-filter" size="1/2" full-width aria-label="الإشعارات المعروضة" value="all" items='[{"value":"all","label":"الكل"},{"value":"unread","label":"غير المقروءة","count":3}]'></sf-segmented>
+        </div>
+        <div class="max-h-g4 overflow-auto p-x-1 p-bottom-1">
+          <sf-list id="notify-list" label="الإشعارات" group-by="day" heading-level="3" size="1/2" empty-text="لا توجد إشعارات غير مقروءة"></sf-list>
+        </div>
+      </div>
+    </sf-popover>
+  </div>
+</div>

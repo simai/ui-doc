@@ -1,0 +1,8 @@
+<form id="choice-form" class="flex flex-col gap-4">
+  <sf-input-choice layout="list" label="التوصيل" name="delivery" required items='[{"value": "courier", "label": "مندوب التوصيل", "caption": "سوف نقوم بتسليم ضمن الفترة الزمنية المفضلة لديك", "price": "350 روبل", "term": "2–3 أيام"}, {"value": "pickup", "label": "موقع الاستلام", "caption": "أكثر من 2 000 مواقع على الصعيد الوطني", "price": "150 روبل", "term": "1–2 أيام"}]'></sf-input-choice>
+  <sf-input-choice label="وجهة النسخ الاحتياطي" name="targets" multiple value="local" items='[{"value": "local", "label": "هذا الخادوم", "caption": "سريع ، ولكن يتم فقدان النسخ الاحتياطية إذا فشل الخادم"}, {"value": "s3", "label": "التخزين S3", "caption": "منفصلة عن الخادم"}]'></sf-input-choice>
+  <div class="flex gap-2">
+    <sf-button native-type="submit" text="إرسال"></sf-button>
+    <sf-button native-type="reset" appearance="outline" scheme="on-surface" text="إعادة تعيين"></sf-button>
+  </div>
+</form>

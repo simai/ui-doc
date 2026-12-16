@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list label="Bandeja de entrada" loading></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Carga inicial: marcadores del tamaño de los registros</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="empty-list" label="Bandeja de entrada" empty-text="La bandeja de entrada está vacía"></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Estado vacío: una línea indica que no hay mensajes</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-empty-state kind="error" size="1/2" heading="No se han podido cargar los mensajes" text="El servidor de correo no responde. Tus mensajes siguen guardados."></sf-empty-state></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Error: motivo y estado de los mensajes</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="many-list" label="Conversaciones" group-by="day" no-wrap has-more></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Lista larga: mensajes fijados arriba, «Pendiente» y «Mostrar más»</figcaption>
+  </figure>
+</div>

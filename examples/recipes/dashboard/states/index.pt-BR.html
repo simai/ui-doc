@@ -1,0 +1,22 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="sf-tile-metric-grid"><sf-tile-metric label="Pedidos" loading></sf-tile-metric><sf-tile-metric label="Receita" loading></sf-tile-metric></div>
+      <span class="text-1/2 color-on-surface-variant">Loading: os azulejos mantêm o seu espaço</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="sf-tile-metric-grid"><sf-tile-metric label="Pedidos" value="0" format="integer" period-text="esta semana"></sf-tile-metric></div>
+      <span class="text-1/2 color-on-surface-variant">Não mostrar zero em vez de um espaço em branco</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-attention label="Precisa de atenção">
+        <script type="application/json" data-sf-settings>{"items": []}</script>
+      </sf-list-attention>
+      <span class="text-1/2 color-on-surface-variant">Tudo claro: nada precisa de atenção</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Não foi possível carregar o resumo" supporting-text="As peças mostrarão dados quando o servidor responder." action-text="Tentar novamente" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Erro: uma mensagem para toda a vista</span>
+    </div>
+  </div>
+</div>

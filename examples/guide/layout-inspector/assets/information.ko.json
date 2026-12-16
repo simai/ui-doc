@@ -1,0 +1,48 @@
+{
+  "schema": "simai.composition.document",
+  "schema_version": 1,
+  "id": "information",
+  "profile": "ui-layout",
+  "locale": "ko",
+  "root": {
+    "id": "page",
+    "type": "layout.page",
+    "slots": {
+      "default": [
+        {
+          "id": "intro",
+          "type": "layout.section",
+          "slots": {
+            "default": [
+              {
+                "id": "title",
+                "type": "content.heading",
+                "data": {
+                  "level": 2,
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "회사 소개"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "text",
+                "type": "content.paragraph",
+                "data": {
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "사용자를 위한 인터페이스를 만듭니다."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

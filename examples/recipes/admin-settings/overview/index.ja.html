@@ -1,0 +1,33 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar lang="ja" id="admin-settings-bar" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "publish", "level": "info", "text": "現在、この二つの変更は管理者だけに表示されています。公開すると訪問者にも表示されます.", "source": "サイト設定", "action": {"label": "見る", "href": "#publish"}, "acknowledge": {"label": "公開する"}, "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-header-page lang="ja" heading="基本">
+    <sf-breadcrumbs lang="ja" slot="path" current="none" items='[{"label":"simai.example.jp","href":"#site"},{"label":"サイト設定","href":"#settings"}]'></sf-breadcrumbs>
+  </sf-header-page>
+  <p class="m-0 text-1/2 color-on-surface-variant">変更の適用先： <b>simai.example.jp</b>。印のない値は「すべてのサイト」の設定を引き継ぎます。</p>
+  <sf-form lang="ja" id="admin-settings-form" label="基本" labels="start" footer="sticky" guard>
+    <script type="application/json" data-sf-settings>
+      {"origin": {"own": "このサイトの設定値： simai.example.jp", "above": "全サイトの共通値"},
+       "fields": [
+         {"key": "name", "label": "サイト名", "propertyType": "string", "required": true, "width": "medium", "hint": "ブラウザーのタブとメールに表示されます。"},
+         {"key": "from", "label": "送信元メールアドレス", "propertyType": "email", "required": true, "width": "medium"},
+         {"key": "tz", "label": "タイムゾーン", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "tokyo", "label": "東京, UTC+9"}, {"value": "singapore", "label": "シンガポール, UTC+8"}, {"value": "brisbane", "label": "ブリスベン, UTC+10"}],
+          "origin": {"value": "tokyo"}},
+         {"key": "lang", "label": "サイトの言語", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "ja", "label": "日本語"}, {"value": "en", "label": "English"}],
+          "origin": {"locked": true, "reason": "「すべてのサイト」で固定されています。変更できるのはシステム管理者だけです。"}},
+         {"key": "maint", "label": "メンテナンスモード", "propertyType": "boolean", "hint": "訪問者にはメンテナンス中の案内が表示されます。管理者は通常どおりサイトを閲覧できます。"}],
+       "value": {"name": "SIMAI", "from": "noreply@simai.example.jp", "tz": "singapore", "lang": "ja", "maint": false}}
+    </script>
+  </sf-form>
+  <sf-modal lang="ja" id="admin-settings-publish" heading="変更を公開?">
+    <div slot="content">
+      <sf-confirm-change lang="ja" id="admin-settings-change" heading="訪問者が見るもの" change-id="publish" accept-text="公開する" decline-text="いまではない"
+        changes='[{"label":"サイト名","before":"SIMAI","after":"SIMAI Group"},{"label":"タイムゾーン","before":"東京, UTC+9","after":"シンガポール, UTC+8"}]'></sf-confirm-change>
+    </div>
+  </sf-modal>
+</div>

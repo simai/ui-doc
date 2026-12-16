@@ -1,0 +1,50 @@
+<div style="max-inline-size: var(--sf-g0)">
+  <sf-menu label="사이트 섹션" appearance="navigation" bordered search current="console" items='[
+    {"id": "catalog", "label": "카탈로그", "href": "#catalog", "children": [
+      {"id": "pumps", "label": "펌프 장비", "href": "#pumps", "children": [
+        {"id": "centrifugal", "label": "원심 펌프", "href": "#centrifugal", "children": [
+          {"id": "console", "label": "콘솔", "href": "#console"},
+          {"id": "multistage", "label": "다단계", "href": "#multistage"},
+          {"id": "monoblock", "label": "모노블록", "href": "#monoblock"}
+        ]},
+        {"id": "drainage", "label": "배수 및 배설 관련", "href": "#drainage", "children": [
+          {"id": "drain", "label": "배수", "href": "#drain"},
+          {"id": "sewage", "label": "오수용", "href": "#sewage"}
+        ]},
+        {"id": "stations", "label": "급수 시설", "href": "#stations"}
+      ]},
+      {"id": "valves", "label": "파이프라인 부품", "href": "#valves", "children": [
+        {"id": "gate", "label": "잠금장치", "href": "#gate"},
+        {"id": "ball", "label": "구형 밸브", "href": "#ball"},
+        {"id": "check", "label": "역방 밸브", "href": "#check"}
+      ]},
+      {"id": "heat", "label": "열교환기", "href": "#heat"},
+      {"id": "parts", "label": "부품 및 소모품", "href": "#parts"}
+    ]},
+    {"id": "services", "label": "서비스", "href": "#services", "children": [
+      {"id": "selection", "label": "장비 선택", "href": "#selection"},
+      {"id": "mount", "label": "마운트 및 시운전", "href": "#mount"},
+      {"id": "service", "label": "서비스 유지 보수", "href": "#service"}
+    ]},
+    {"id": "projects", "label": "프로젝트", "href": "#projects"},
+    {"id": "about", "label": "회사 소개", "href": "#about", "children": [
+      {"id": "history", "label": "이력", "href": "#history"},
+      {"id": "jobs", "label": "채용 공고", "href": "#jobs"},
+      {"id": "details", "label": "정보", "href": "#details"}
+    ]},
+    {"id": "partners", "label": "파트너들에게", "href": "#partners"},
+    {"id": "news", "label": "뉴스", "href": "#news"},
+    {"id": "contacts", "label": "연락처", "href": "#contacts"}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

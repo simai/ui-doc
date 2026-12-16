@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list label="Posteingang" loading></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Erster Aufruf: Zeilenplatzhalter haben die Höhe der Einträge.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="empty-list" label="Posteingang" empty-text="Der Posteingang ist leer"></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Leerer Posteingang: Eine Zeile weist darauf hin.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-empty-state kind="error" size="1/2" heading="E-Mails konnten nicht geladen werden" text="Der Mailserver hat nicht geantwortet. Ihre E-Mails bleiben erhalten."></sf-empty-state></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Fehler: Ursache nennen und den Zustand der E-Mails erklären.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="many-list" label="Unterhaltungen" group-by="day" no-wrap has-more></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Viele Einträge: Angeheftetes steht oben. Die Liste zeigt „Offen“ und „Mehr anzeigen“.</figcaption>
+  </figure>
+</div>

@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="خطوات أفقية" layout="row" items='[{"label":"سلّة التسوّق"},{"label":"التوصيل"},{"label":"الدفع"},{"label":"التأكيد"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="row"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="خطوات، عمودي" layout="column" items='[{"label":"سلّة التسوّق","text":"3 البنود"},{"label":"التوصيل","text":"مندوب التوصيل, 12 تشرين الثاني/نوفمبر"},{"label":"الدفع","text":"بواسطة البطاقة أو الفاتورة"},{"label":"التأكيد"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="column"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="خطوات، عد" layout="count" items='[{"label":"سلّة التسوّق"},{"label":"التوصيل"},{"label":"الدفع"},{"label":"التأكيد"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="count"</span>
+    </div>
+  </div>
+</div>

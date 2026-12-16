@@ -1,0 +1,25 @@
+<div id="settings-theme-scheme">
+  <div id="settings-theme-page" class="flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface" data-sf-theme-palette>
+    <div class="flex items-cross-center gap-2">
+      <span class="text-1 flex-grow">Port du Nord</span>
+      <sf-settings id="settings-theme-menu" look="drill" label="Réglages">
+        <sf-button-icon icon="tune" appearance="outline" scheme="on-surface" size="1/2" aria-label="Réglages"></sf-button-icon>
+        <script type="application/json" data-sf-settings>
+          {"items": [
+            {"id": "theme", "type": "choice", "text": "Thème", "icon": "contrast", "value": "system", "options": [{"id": "system", "text": "Comme sur l’appareil", "icon": "computer"}, {"id": "light", "text": "Clair", "icon": "light_mode"}, {"id": "dark", "text": "Sombre", "icon": "dark_mode"}]},
+            {"id": "color", "type": "color", "text": "Couleur du thème", "value": "blue"}
+          ]}
+        </script>
+      </sf-settings>
+    </div>
+    <div class="flex flex-col gap-2">
+      <h3 class="text-2 m-0">Obtenir un laissez-passer pour le port</h3>
+      <p class="m-0">Déposez la demande un jour à l’avance. Le laissez-passer apparaît dans votre espace personnel et reste valable jusqu’à la fin du service.</p>
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button text="Déposer une demande"></sf-button>
+        <sf-button appearance="tonal" text="Modèle"></sf-button>
+      </div>
+      <p class="m-0 text-1/2 color-on-surface-variant" id="settings-theme-state" role="status"></p>
+    </div>
+  </div>
+</div>

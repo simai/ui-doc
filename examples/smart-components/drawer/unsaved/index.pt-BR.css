@@ -1,0 +1,5 @@
+/* Exemplo mantém sua panela: ela se abre dentro desse bloco
+   (data-sf-overlay-container) a altura dele. */
+[data-sf-overlay-container] {
+  min-block-size: 24rem;
+}

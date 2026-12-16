@@ -1,0 +1,38 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="North Wind Store">
+      <sf-breadcrumbs slot="path" aria-label="Breadcrumbs" items='[{"label":"Hosting","href":"#hosting"},{"label":"Sites","href":"#sites"},{"label":"North Wind Store"}]'></sf-breadcrumbs>
+      <sf-button slot="actions" appearance="outline" scheme="on-surface" icon-start="open_in_new" text="Open site" href="#site"></sf-button>
+      <sf-button-icon slot="actions" id="record-more" icon="more_horiz" appearance="outline" scheme="on-surface" aria-label="More site actions" aria-haspopup="menu"></sf-button-icon>
+    </sf-header-page>
+    <sf-menu-context id="record-menu" popup aria-label="Site actions"></sf-menu-context>
+    <div class="grid grid-col-1 md:grid-col-3 gap-3 items-cross-start">
+      <section class="sf-card md:col-span-2" aria-labelledby="record-facts">
+        <div class="flex items-cross-center gap-2">
+          <h2 id="record-facts" class="flex-1 m-0 text-1 weight-medium">Details</h2>
+          <sf-button appearance="ghost" scheme="on-surface" icon-start="edit" text="Edit"></sf-button>
+        </div>
+        <sf-list-description empty-text="Not specified">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"label": "Address", "value": "north-wind.example", "href": "#site"},
+            {"label": "Type", "value": "Store"},
+            {"label": "Certificate", "value": "Valid through December 14", "status": "success", "hint": "Renews automatically"},
+            {"label": "Backup", "value": "Today at 04:00, 1.2 GB", "status": "success"},
+            {"label": "Site root", "value": "/var/www/north-wind/public", "mono": true, "copy": true},
+            {"label": "Owner", "value": ""}
+          ]}</script>
+        </sf-list-description>
+      </section>
+      <section class="sf-card" aria-labelledby="record-history">
+        <h2 id="record-history" class="m-0 text-1 weight-medium">History</h2>
+        <sf-list-timeline size="1/2" now="2026-11-10T12:00:00+03:00" label="Site history">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"id": "h1", "time": "2026-11-10T04:00:00+03:00", "status": "success", "title": "Backup created", "text": "1.2 GB"},
+            {"id": "h2", "time": "2026-11-09T18:12:00+03:00", "title": "Site type changed", "actor": "Anna Belova"},
+            {"id": "h3", "time": "2026-11-07T10:30:00+03:00", "status": "warning", "title": "Site responded slowly", "text": "12 minutes, up to 4 seconds per response"}
+          ]}</script>
+        </sf-list-timeline>
+      </section>
+    </div>
+  </div>
+</div>

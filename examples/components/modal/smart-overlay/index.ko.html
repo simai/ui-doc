@@ -1,0 +1,9 @@
+<div class="flex flex-wrap gap-2">
+  <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-open="modal-overlay-default"><span class="sf-button-text-container">일반 배경</span></button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-overlay-focus"><span class="sf-button-text-container">흐림 효과로 강조</span></button>
+  <button type="button" class="sf-button sf-button--ghost sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-fullscreen"><span class="sf-button-text-container">전체 화면</span></button>
+</div>
+
+<sf-modal modal-id="modal-overlay-default" heading="일반 배경" overlay-preset="default" show-footer="false"><p slot="content" class="m-0">기본 어두운 배경, 미사용 옵션 blur.</p></sf-modal>
+<sf-modal modal-id="modal-overlay-focus" heading="포커스" overlay-preset="focus" show-footer="false"><p slot="content" class="m-0">어두운 배경을 유지하고 뒤의 페이지를 흐리게 합니다.</p></sf-modal>
+<sf-modal modal-id="modal-fullscreen" heading="전체 화면 작업" fullscreen="true" show-footer="false"><p slot="content" class="m-0">뷰포트 전체가 필요한 한정된 작업에 사용하세요.</p></sf-modal>

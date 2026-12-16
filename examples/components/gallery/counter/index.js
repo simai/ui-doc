@@ -5,7 +5,7 @@ const initialize = async () => {
   if (!gallery || gallery.dataset.exampleReady === 'true') return;
   gallery.dataset.exampleReady = 'true';
 
-  // The counter follows every change: arrows, dots, the full-screen view, open().
+  // Счётчик показывает позицию и общее число изображений из события change.
   gallery.addEventListener('change', (event) => {
     counter.textContent = `${event.detail.current} из ${event.detail.total}`;
   });

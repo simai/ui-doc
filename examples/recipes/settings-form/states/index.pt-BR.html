@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="Nome do site" required invalid default-value="" error-message="Digite um nome para a guia do navegador e os resultados da pesquisa"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">Erro de campo: mostrar a correção abaixo do campo</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="Salvar" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Cancelar" disabled></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">O botão ocupado impede outra submissão</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="Configurações salvas" supporting-text="As mudanças são visíveis para os visitantes imediatamente."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Salvo: breve confirmação</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Não salva" supporting-text="O servidor não respondeu. Suas alterações ainda estão no formulário." action-text="Tentar novamente" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Falha: mantenha as edições do usuário</span>
+    </div>
+  </div>
+</div>

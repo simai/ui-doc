@@ -1,0 +1,29 @@
+<div id="overview-root" data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="Overview">
+      <sf-breadcrumbs slot="path" aria-label="Breadcrumbs" items='[{"label":"North Wind Store"}]'></sf-breadcrumbs>
+    </sf-header-page>
+    <sf-list-attention id="overview-attention" label="Needs attention">
+      <script type="application/json" data-sf-settings>{"items": [
+        {"id": "backup", "status": "error", "title": "Backup failed", "text": "Today, 04:00 · not enough disk space", "action": {"label": "View backups", "href": "#backups"}},
+        {"id": "cert", "status": "warning", "title": "Certificate expires in 5 days", "action": {"label": "Renew", "event": "renew"}}
+      ]}</script>
+    </sf-list-attention>
+    <div class="sf-tile-metric-grid">
+      <sf-tile-metric label="Visitors" value="12480" previous="11020" format="integer" period-text="compared with last week" href="#visitors"></sf-tile-metric>
+      <sf-tile-metric label="Orders" value="214" previous="236" format="integer" period-text="compared with last week" href="#orders"></sf-tile-metric>
+      <sf-tile-metric label="Revenue" value="1284000" previous="1190000" format="currency-RUB" period-text="compared with last week" href="#revenue"></sf-tile-metric>
+      <sf-tile-metric label="Disk" value="91" max="100" format="integer" unit="GB" limit-text="91 GB of 100 GB" warning-at="80" error-at="95" hint="Not enough space for backups" href="#disk"></sf-tile-metric>
+    </div>
+    <section class="sf-card" aria-labelledby="overview-events">
+      <h2 id="overview-events" class="m-0 text-1 weight-medium">Recent activity</h2>
+      <sf-list-timeline size="1/2" density="compact" now="2026-11-10T12:00:00+03:00" group="none" label="Recent activity">
+        <script type="application/json" data-sf-settings>{"items": [
+          {"id": "e1", "time": "2026-11-10T11:42:00+03:00", "title": "New order 1042", "text": "3,490 RUB"},
+          {"id": "e2", "time": "2026-11-10T10:05:00+03:00", "status": "success", "title": "Published product “Travel mug”"},
+          {"id": "e3", "time": "2026-11-10T04:00:00+03:00", "status": "error", "title": "Backup failed"}
+        ]}</script>
+      </sf-list-timeline>
+    </section>
+  </div>
+</div>

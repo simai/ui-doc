@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="flex flex-wrap content-main-center gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="報告期間" value="week" items="day::日|week::週|month::月"></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">短い記述</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="ビュー" value="list" items='[{"value":"list","label":"リスト","icon":"list"},{"value":"grid","label":"タイル","icon":"grid_view"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">配列 JSON</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="言語" value="ru" items='[{"value":"ru","label":"ロシア語"},{"value":"de","label":"Deutsch","lang":"de"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">lang</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-2" data-tree-selection-demo>
+  <sf-tree aria-label="احفظ إلى مجلد" selection="one">
+    <sf-tree-item label="علبة الوارد" value="inbox" selected></sf-tree-item>
+    <sf-tree-item label="مشاريعنا" value="projects" open open-label="توسيع" close-label="طيّ">
+      <sf-tree-item label="موقع الشركة" value="site"></sf-tree-item>
+      <sf-tree-item label="تطبيق الجوال" value="app"></sf-tree-item>
+    </sf-tree-item>
+    <sf-tree-item label="أرشيف" value="archive"></sf-tree-item>
+  </sf-tree>
+  <p class="m-0" role="status" data-tree-selection-result>المجلد المحدد: Inbox</p>
+</div>

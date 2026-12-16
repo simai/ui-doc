@@ -1,0 +1,12 @@
+<div class="flex flex-wrap gap-2">
+  <sf-button text="Delete menu" appearance="outline" status="danger" data-sf-modal-open="confirm-window-menu"></sf-button>
+</div>
+
+<sf-modal modal-id="confirm-window-menu" heading="Delete the Main menu?" size="question">
+  <sf-confirm slot="content" id="confirm-window" appearance="window" status="danger"
+      question="Delete the Main menu?" confirm-id="menu-1" accept-text="Delete menu"
+      consequence="30 days in the trash. You can restore the menu during that time.">
+    <p slot="description">The menu will be removed from three sites: shop, b2b and blog. Two views that reference it will revert to the default.</p>
+    <sf-checkbox slot="options" name="menu-now" label="Delete permanently without moving to trash"></sf-checkbox>
+  </sf-confirm>
+</sf-modal>

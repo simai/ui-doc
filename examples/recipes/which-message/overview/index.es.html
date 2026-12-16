@@ -1,0 +1,41 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-1/3" role="group" aria-label="Qué ha ocurrido" id="what">
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="bar" text="El disco del servidor está lleno"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="alert" text="Sección en modo de solo lectura" pressed></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="toast" text="Registro guardado"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="form" text="Errores en el formulario"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="centre" text="Actividad del día"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="confirm" text="Eliminar sección"></sf-button>
+  </div>
+  <div data-for="bar" hidden class="flex flex-col gap-1/2">
+    <sf-alert-bar id="msg-bar" size="1/2" label="Avisos importantes"></sf-alert-bar>
+    <p class="m-0 text-1/2 color-on-surface-variant">Barra: estado que afecta a todo el producto. Permanece sobre la cabecera mientras persiste la causa.</p>
+  </div>
+  <div data-for="alert" class="flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="La sección «Catálogo» está en modo de solo lectura" supporting-text="Se están trasladando los productos a otro almacén. Podrás volver a editar hacia las 15:00."></sf-alert>
+    <p class="m-0 text-1/2 color-on-surface-variant">Aviso: estado de esta página o sección. Aparece al principio de la página.</p>
+  </div>
+  <div data-for="toast" hidden class="flex flex-col gap-1/2">
+    <div class="flex flex-wrap gap-1/3">
+      <sf-button id="msg-save" text="Guardar registro"></sf-button>
+      <sf-button id="msg-offline" appearance="outline" scheme="on-surface" text="Guardar sin conexión"></sf-button>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">Notificación emergente: respuesta breve a una acción. La confirmación desaparece sola. El error permanece hasta que se cierre.</p>
+  </div>
+  <div data-for="form" hidden class="flex flex-col gap-1">
+    <sf-alert status="error" heading="Sin guardar: 2 errores" supporting-text="Corrige los campos siguientes." action-text="Ir al primer error" action="first"></sf-alert>
+    <sf-input id="msg-slug" label="Dirección de la página" default-value="rebajas de otoño" invalid error-message="Solo letras latinas, números y guiones."></sf-input>
+    <sf-input label="Descripción para buscadores" invalid error-message="Completa la descripción para los buscadores."></sf-input>
+    <p class="m-0 text-1/2 color-on-surface-variant">Errores de campo: resumen sobre el formulario y mensaje junto a cada campo. Notificación emergente solo cuando la solicitud de guardado no llegó al servidor.</p>
+  </div>
+  <div data-for="centre" hidden class="flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant bg-surface-card p-1/2">
+      <sf-list id="msg-centre" size="1/2" label="Notificaciones de hoy"></sf-list>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">Centro de notificaciones: historial de eventos. En el panel de administración Larena se abre desde el menú.</p>
+  </div>
+  <div data-for="confirm" hidden class="flex flex-col gap-1/2">
+    <sf-confirm id="msg-confirm" status="danger" destructive appearance="card" question="¿Eliminar la sección «Ofertas»?" consequence="También se eliminarán 24 registros. Esta acción no se puede deshacer." accept-text="Eliminar sección" decline-text="Cancelar"></sf-confirm>
+    <p class="m-0 text-1/2 color-on-surface-variant">Pregunta: decisión del usuario. La acción de riesgo lleva relleno; el foco queda en «Cancelar».</p>
+  </div>
+</div>

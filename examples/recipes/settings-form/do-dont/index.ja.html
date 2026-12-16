@@ -1,0 +1,57 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b> — 「キャンセル」は目立たせず、破壊的な操作と区別します。</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button lang="ja" text="保存する"></sf-button>
+        <sf-button lang="ja" appearance="ghost" scheme="on-surface" text="キャンセル"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b> — 赤は削除を示す色です。閉じるだけの操作には使いません。</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button lang="ja" text="保存する"></sf-button>
+        <sf-button lang="ja" status="danger" text="キャンセル"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b> — 修正方法を該当欄の下に表示します。</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input lang="ja" label="サイト名" required invalid error-message="名称を入力する:ブラウザのタブに表示されます。"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b> — 上部に一般的なエラーを表示するだけで、該当欄が分かりません。</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-alert lang="ja" status="error" title="入力内容に誤りがあります。"></sf-alert>
+        <sf-input lang="ja" label="サイト名" required></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b> — ラベルを入力欄の上に置き、入力例を欄内に表示します。</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input lang="ja" label="アドレス" placeholder="https://example.ru"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b> — 欄内に置いたラベルは入力すると消えてしまいます。</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input lang="ja" placeholder="サイトのアドレス" aria-label="サイトのアドレス"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b> — セクションをカードにまとめ、入力欄を枠で囲みます。</span></figcaption>
+      <div class="flex-1 p-2 bg-surface-area">
+        <section class="sf-card" aria-label="通知先メールアドレス">
+          <sf-input lang="ja" name="right-mail" label="通知先メールアドレス" input-type="email" default-value="admin@nord-wind.ru"></sf-input>
+        </section>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b> — グレーの背景に塗りつぶしの入力欄を直接置いています。</span></figcaption>
+      <div class="flex-1 p-2 bg-surface-area">
+        <sf-input lang="ja" appearance="filled" name="wrong-mail" label="通知先メールアドレス" input-type="email" default-value="admin@nord-wind.ru"></sf-input>
+      </div>
+    </figure>
+  </div>
+</div>

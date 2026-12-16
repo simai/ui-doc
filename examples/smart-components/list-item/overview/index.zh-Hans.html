@@ -1,0 +1,12 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-3">
+  <sf-dropdown name="place" label="地点" placeholder="选择地点" search-placeholder="搜索">
+    <sf-list-item value="office" kind="icon" icon="apartment" text="办公室"></sf-list-item>
+    <sf-list-item value="home" kind="icon" icon="home" text="居家"></sf-list-item>
+    <sf-list-item value="travel" kind="icon" icon="flight" text="出差" disabled></sf-list-item>
+  </sf-dropdown>
+  <sf-dropdown name="labels" label="标签" placeholder="选择标签" search-placeholder="搜索" multiple>
+    <sf-list-item value="bug" kind="color" color-class="bg-error" text="错误"></sf-list-item>
+    <sf-list-item value="feature" kind="color" color-class="bg-primary" text="改进" selected></sf-list-item>
+    <sf-list-item value="docs" kind="color" color-class="bg-tertiary" text="文档"></sf-list-item>
+  </sf-dropdown>
+</div>

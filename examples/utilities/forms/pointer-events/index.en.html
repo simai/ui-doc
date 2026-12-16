@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 sm:grid-col-2 gap-4">
+  <div class="flex flex-col gap-1">
+    <div class="relative">
+      <button type="button" class="w-full p-x-3 p-y-1 border border-outline radius-ui bg-surface color-on-surface cursor-pointer hover:bg-primary-container hover:color-on-primary-container">Hover over the example</button>
+      <div class="absolute inset-0 radius-ui bg-primary-container-strong pointer-events-none"></div>
+    </div>
+    <code class="text-1/2 color-on-surface-variant">overlay: pointer-events-none</code>
+    <span class="text-1/2 color-on-surface-variant">Pointer events pass through the overlay to the button.</span>
+  </div>
+  <div class="flex flex-col gap-1">
+    <div class="relative">
+      <button type="button" class="w-full p-x-3 p-y-1 border border-outline radius-ui bg-surface color-on-surface cursor-pointer hover:bg-primary-container hover:color-on-primary-container">Hover over the example</button>
+      <div class="absolute inset-0 radius-ui bg-primary-container-strong pointer-events-auto"></div>
+    </div>
+    <code class="text-1/2 color-on-surface-variant">overlay: pointer-events-auto</code>
+    <span class="text-1/2 color-on-surface-variant">The overlay intercepts pointer events, so the button does not respond.</span>
+  </div>
+</div>

@@ -1,0 +1,27 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card" aria-busy="true" aria-label="正在加载详情">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton>
+        <sf-skeleton kind="text" count="4"></sf-skeleton>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">加载中：在详情区域显示骨架屏</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description empty-text="未指定">
+        <script type="application/json" data-sf-settings>{"items": [{"label": "地址", "value": "northwind.example"}, {"label": "负责人", "value": ""}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">空值：显示“未指定”，而非短横线</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description>
+        <script type="application/json" data-sf-settings>{"items": [{"label": "证书", "value": "已于 11 月 2 日到期", "status": "error", "hint": "打开网站时会显示警告"}, {"label": "备份", "value": "今天尚未创建", "status": "warning"}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">异常：在对应行显示状态和说明</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="无权访问此网站" text="请联系网站所有者，将你添加到团队。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">无访问权限：说明如何申请访问</span>
+    </div>
+  </div>
+</div>

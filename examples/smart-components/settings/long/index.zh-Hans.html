@@ -1,0 +1,10 @@
+<div class="flex flex-col items-cross-center gap-2">
+  <sf-settings look="drill" label="通知">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"id": "digest", "type": "choice", "text": "项目任务摘要的发送频率", "icon": "mail", "value": "week", "options": [{"id": "day", "text": "每个工作日开始前的早晨"}, {"id": "week", "text": "每周一早晨，包含所有任务"}]},
+        {"id": "mentions", "type": "switch", "text": "有人在任务评论中提到我时通知我", "icon": "alternate_email", "value": true}
+      ]}
+    </script>
+  </sf-settings>
+</div>

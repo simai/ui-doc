@@ -1,0 +1,41 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-1/3" role="group" aria-label="Cos’e’ successo?" id="what">
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="bar" text="Disco del server pieno"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="alert" text="La sezione è di sola lettura" pressed></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="toast" text="Registra salvato"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="form" text="Errori di modulo"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="centre" text="L’attività di oggi"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="confirm" text="Elimina sezione"></sf-button>
+  </div>
+  <div data-for="bar" hidden class="flex flex-col gap-1/2">
+    <sf-alert-bar id="msg-bar" size="1/2" label="Avvisi importanti"></sf-alert-bar>
+    <p class="m-0 text-1/2 color-on-surface-variant">Una barra di sistema riporta una condizione a livello di prodotto. Rimane sopra l’intestazione fino a quando il problema non viene risolto.</p>
+  </div>
+  <div data-for="alert" class="flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="La sezione Catalogo è di sola lettura" supporting-text="I prodotti vengono spostati in un nuovo magazzino. L’editing dovrebbe essere nuovamente disponibile intorno alle 15:00."></sf-alert>
+    <p class="m-0 text-1/2 color-on-surface-variant">Un avviso descrive una condizione in questa pagina o in questa sezione. Posizionarla nella parte superiore della pagina.</p>
+  </div>
+  <div data-for="toast" hidden class="flex flex-col gap-1/2">
+    <div class="flex flex-wrap gap-1/3">
+      <sf-button id="msg-save" text="Salva record"></sf-button>
+      <sf-button id="msg-offline" appearance="outline" scheme="on-surface" text="Salvare offline"></sf-button>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">Un brindisi dà un breve feedback su un’azione. I messaggi di successo si chiudono automaticamente; gli errori rimangono fino a quando non vengono eliminati.</p>
+  </div>
+  <div data-for="form" hidden class="flex flex-col gap-1">
+    <sf-alert status="error" heading="Non salvato: 2 errori" supporting-text="Correggere i campi sottostanti." action-text="Vai al primo errore" action="first"></sf-alert>
+    <sf-input id="msg-slug" label="URL della pagina" default-value="caduta vendita" invalid error-message="Utilizzare le lettere A–Z, numeri e trattini."></sf-input>
+    <sf-input label="Descrizione della ricerca" invalid error-message="Inserisci una descrizione di ricerca."></sf-input>
+    <p class="m-0 text-1/2 color-on-surface-variant">Mostra un riepilogo sopra il modulo e gli errori accanto ai campi. Usa un brindisi solo quando la richiesta di salvataggio non ha raggiunto il server.</p>
+  </div>
+  <div data-for="centre" hidden class="flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant bg-surface-card p-1/2">
+      <sf-list id="msg-centre" size="1/2" label="Le notifiche di oggi"></sf-list>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">Il centro notifiche mantiene una cronologia. Aprila dal menu nell’interfaccia di amministrazione di Larena.</p>
+  </div>
+  <div data-for="confirm" hidden class="flex flex-col gap-1/2">
+    <sf-confirm id="msg-confirm" status="danger" destructive appearance="card" question="Eliminare la sezione Offerte speciali?" consequence="Questo cancellerà definitivamente i suoi 24 record." accept-text="Elimina sezione" decline-text="Annulla"></sf-confirm>
+    <p class="m-0 text-1/2 color-on-surface-variant">Una conferma chiede all’utente di decidere. L’azione distruttiva utilizza un pulsante riempito; Annulla riceve messa a fuoco.</p>
+  </div>
+</div>

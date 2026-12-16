@@ -1,0 +1,39 @@
+<div class="flex flex-col gap-3 max-w-h0" data-sf-density="compact">
+  <sf-header-page heading="Profil"></sf-header-page>
+  <section class="flex flex-col gap-2" aria-labelledby="profile-data">
+    <h2 id="profile-data" class="m-0 text-1 weight-medium">Données</h2>
+    <sf-form id="profile-form" label="Données" labels="start" guard>
+      <script type="application/json" data-sf-settings>
+        {"fields": [
+           {"key": "name", "label": "Nom", "propertyType": "string", "required": true, "width": "medium"},
+           {"key": "mail", "label": "E-mail", "propertyType": "email", "required": true, "width": "medium", "hint": "Les notifications urgentes et les courriels d’inscription vont à cette adresse."},
+           {"key": "phone", "label": "Téléphone", "propertyType": "phone", "width": "medium", "defaultCountry": "FR"}],
+         "value": {"name": "Anna Kotova", "mail": "anna@example.org", "phone": ""}}
+      </script>
+    </sf-form>
+  </section>
+  <section class="flex flex-col gap-2" aria-labelledby="profile-look">
+    <h2 id="profile-look" class="m-0 text-1 weight-medium">Style</h2>
+    <sf-form id="profile-look-form" label="Style" labels="start" apply="instant">
+      <script type="application/json" data-sf-settings>
+        {"fields": [
+           {"key": "theme", "label": "Thème", "propertyType": "choice", "template": "buttons",
+            "options": [{"value": "light", "label": "Clair"}, {"value": "dark", "label": "Sombre"}, {"value": "system", "label": "Comme sur l’appareil"}]},
+           {"key": "dense", "label": "Tableaux compacts", "propertyType": "boolean", "hint": "Lignes 32 à la place de 40."}],
+         "value": {"theme": "system", "dense": true}}
+      </script>
+    </sf-form>
+    <p class="m-0 text-1/2 color-on-surface-variant" id="profile-look-state" role="status">Les modifications s’appliquent immédiatement.</p>
+  </section>
+  <section class="flex flex-col gap-2" aria-labelledby="profile-sign-in">
+    <h2 id="profile-sign-in" class="m-0 text-1 weight-medium">Connexion et sécurité</h2>
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <p class="m-0"><b>Mot de passe</b><br><span class="text-1/2 color-on-surface-variant">Modifié 12 Septembre.</span></p>
+      <sf-button appearance="outline" text="Modifier le mot de passe" id="profile-password"></sf-button>
+    </div>
+    <div class="flex flex-wrap items-center justify-between gap-2" id="profile-sessions-row">
+      <p class="m-0"><b>Sessions actives</b><br><span class="text-1/2 color-on-surface-variant">3 appareils, dont celui-ci Chrome, Safari sur iPhone, Firefox sur Windows.</span></p>
+      <sf-button appearance="outline" status="danger" text="Déconnecter sur d’autres appareils" id="profile-sign-out"></sf-button>
+    </div>
+  </section>
+</div>

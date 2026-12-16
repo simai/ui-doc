@@ -1,0 +1,13 @@
+<style>
+  .position-scroller { block-size: var(--sf-f6); overflow: auto; }
+  .position-track { block-size: var(--sf-g4); }
+</style>
+<div class="flex flex-col gap-2">
+  <p class="m-0 text-1/2 color-on-surface-variant">上下滚动示例框：面板始终靠近按钮，接近底部时翻到上方，接近右边缘时向内移动。</p>
+  <div class="position-scroller radius-surface border border-outline-variant bg-surface-container">
+    <div class="position-track flex flex-col content-main-center items-cross-end p-3">
+      <sf-button id="position-anchor" text="锚点" appearance="outline"></sf-button>
+    </div>
+  </div>
+  <div id="position-panel" class="p-1 radius-1 bg-surface-popup shadow-overlay text-1/2">面板： <b data-side>下方</b></div>
+</div>

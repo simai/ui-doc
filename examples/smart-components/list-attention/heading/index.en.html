@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-list-attention>
+      <script type="application/json" data-sf-settings>{"items": [{"id": "cert", "status": "warning", "title": "Certificate posuda.ru expires in 6 days", "text": "Renew by November 14", "action": {"label": "Renew", "href": "#cert"}}]}</script>
+    </sf-list-attention>
+    <span class="text-1/2 color-on-surface-variant">without label</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-list-attention label="Catalog import" heading-level="2">
+      <script type="application/json" data-sf-settings>{"items": [{"id": "rows", "status": "error", "title": "14 rows failed to load", "text": "Required Price field is missing", "action": {"label": "Download report", "event": "report"}}, {"id": "dupes", "status": "warning", "title": "3 products already exist in the catalog", "action": {"label": "Show", "event": "show"}}]}</script>
+    </sf-list-attention>
+    <span class="text-1/2 color-on-surface-variant">label="Catalog import" heading-level="2"</span>
+  </div>
+</div>

@@ -1,0 +1,27 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card" aria-busy="true" aria-label="Details werden geladen">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton>
+        <sf-skeleton kind="text" count="4"></sf-skeleton>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Beim Laden reserviert ein Platzhalter den Platz für den Abschnitt.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description empty-text="Nicht angegeben">
+        <script type="application/json" data-sf-settings>{"items": [{"label": "Adresse", "value": "nord-wind.ru"}, {"label": "Verantwortlich", "value": ""}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">Für fehlende Angaben steht „Nicht angegeben“.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description>
+        <script type="application/json" data-sf-settings>{"items": [{"label": "Zertifikat", "value": "Am 2. November abgelaufen", "status": "error", "hint": "Die Website zeigt beim Öffnen eine Warnung."}, {"label": "Sicherung", "value": "Heute nicht erstellt", "status": "warning"}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">Die Detailzeile benennt das Problem und erklärt es.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="Kein Zugriff auf die Website" text="Bitten Sie den Website-Betreiber, Sie zum Team hinzuzufügen."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Bei fehlendem Zugriff nennt die Meldung den nächsten Schritt.</span>
+    </div>
+  </div>
+</div>

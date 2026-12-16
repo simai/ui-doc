@@ -1,0 +1,37 @@
+<div id="filters-root" data-sf-overlay-container data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page lang="ja" heading="注文" count="8"></sf-header-page>
+    <div class="flex flex-wrap gap-2 items-cross-center">
+      <sf-input lang="ja" root-class="flex-1 min-w-0" input-type="search" icon-start="search" placeholder="注文番号または購入者名" aria-label="注文を検索"></sf-input>
+      <sf-button lang="ja" appearance="outline" scheme="on-surface" icon-start="filter_list" text="フィルター" data-drawer="toggle" aria-controls="orders-filters"></sf-button>
+    </div>
+    <div id="filters-applied" class="flex flex-wrap gap-1 items-cross-center" aria-label="適用中のフィルター" role="group"></div>
+    <sf-list lang="ja" id="orders" label="注文">
+      <sf-empty-state lang="ja" slot="empty" id="orders-empty" kind="nothing-found" size="1/2" text="条件に一致する注文はありません。"></sf-empty-state>
+    </sf-list>
+  </div>
+  <sf-drawer lang="ja" id="orders-filters" modal="false" placement="inline-end" size="1/2" heading="フィルター">
+    <form id="filters-form" class="flex flex-col gap-3">
+      <fieldset class="border-0 p-0 m-0 flex flex-col gap-1">
+        <legend class="p-0 m-bottom-1 weight-medium">ステータス</legend>
+        <sf-checkbox lang="ja" name="status" value="new" label="新規"></sf-checkbox>
+        <sf-checkbox lang="ja" name="status" value="paid" label="支払済み"></sf-checkbox>
+        <sf-checkbox lang="ja" name="status" value="sent" label="発送済み"></sf-checkbox>
+        <sf-checkbox lang="ja" name="status" value="cancelled" label="キャンセル済み"></sf-checkbox>
+      </fieldset>
+      <fieldset class="border-0 p-0 m-0 flex flex-col gap-1">
+        <legend class="p-0 m-bottom-1 weight-medium">配送方法</legend>
+        <sf-radio lang="ja" name="delivery" value="any" label="指定なし" checked></sf-radio>
+        <sf-radio lang="ja" name="delivery" value="courier" label="宅配便"></sf-radio>
+        <sf-radio lang="ja" name="delivery" value="pickup" label="店頭受取"></sf-radio>
+      </fieldset>
+      <div class="measure-narrow">
+        <sf-slider-range lang="ja" id="filters-price" label="価格（円）" min="0" max="20000" step="500" value="0,20000" field lower-label="価格の下限" upper-label="価格の上限" name="price"></sf-slider-range>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <sf-button lang="ja" id="filters-apply" text="注文を表示"></sf-button>
+        <sf-button lang="ja" id="filters-clear" appearance="ghost" scheme="on-surface" text="リセット"></sf-button>
+      </div>
+    </form>
+  </sf-drawer>
+</div>

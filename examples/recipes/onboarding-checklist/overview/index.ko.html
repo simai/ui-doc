@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <div class="flex"><sf-segmented id="start-state" size="1/2" aria-label="무엇을 보여줄 것인가" value="some"
+    items='[{"value":"none","label":"시작하기"},{"value":"some","label":"3 / 5"},{"value":"all","label":"모든 준비"}]'></sf-segmented></div>
+  <section id="start-card" class="sf-card max-w-g8 flex flex-col gap-1" aria-labelledby="start-title">
+    <div class="flex content-main-between items-cross-baseline gap-1">
+      <h3 id="start-title" class="m-0 text-1 weight-medium" tabindex="-1">시작 체크리스트</h3>
+      <span id="start-count" class="text-1/2 color-on-surface-variant" aria-hidden="true">3 / 5</span>
+    </div>
+    <p id="start-lead" class="m-0 text-1/2 color-on-surface-variant">다섯 가지 작업을 완료하면 사이트를 운영할 수 있습니다. 순서는 자유입니다..</p>
+    <sf-progress-bar id="start-bar" value="60" label="시작 체크리스트" value-text="3 / 5 개 작업"></sf-progress-bar>
+    <sf-list id="start-list" label="시작할 작업"></sf-list>
+    <div class="flex content-main-end"><sf-button id="start-hide" appearance="ghost" scheme="on-surface" text="목록 숨기기"></sf-button></div>
+  </section>
+  <p id="start-hidden" class="m-0 text-1/2 color-on-surface-variant" tabindex="-1" hidden>목록을 숨겼습니다. ‘도움말 → 첫 단계’에서 다시 표시할 수 있습니다.</p>
+  <p id="start-live" class="sr-only" role="status"></p>
+</div>

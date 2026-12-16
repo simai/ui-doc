@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="横向步骤" layout="row" items='[{"label":"购物车"},{"label":"配送"},{"label":"付款"},{"label":"确认"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="row"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="纵向步骤" layout="column" items='[{"label":"购物车","text":"3 件商品"},{"label":"配送","text":"11 月 12 日快递配送"},{"label":"付款","text":"银行卡或账单付款"},{"label":"确认"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="column"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="步骤计数" layout="count" items='[{"label":"购物车"},{"label":"配送"},{"label":"付款"},{"label":"确认"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="count"</span>
+    </div>
+  </div>
+</div>

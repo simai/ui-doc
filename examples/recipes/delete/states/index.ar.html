@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="neutral" icon="delete" title="حُذف المرشّح «مسوداتي»" action-text="تراجع" action="undo" closable="false"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">عنصر شخصي قابل للاستعادة: احذفه فورًا واعرض «تراجع»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex gap-1/3"><sf-button status="danger" text="حذف" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="إلغاء" disabled></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">جارٍ الحذف: الزر مشغول</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="تعذّر الحذف" supporting-text="الملف مفتوح لدى مشارك آخر. أعد المحاولة لاحقًا." action-text="إعادة المحاولة" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">فشل الإجراء: وضّح السبب والخطوة التالية</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="سلة التسوق فارغة" text="تُحفظ الملفات المحذوفة هنا 30 أيام."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">بعد الحذف: وضّح سبب فراغ القائمة</span>
+    </div>
+  </div>
+</div>

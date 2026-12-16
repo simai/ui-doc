@@ -1,0 +1,5 @@
+/* 이 대화상자는 다음 속성으로 지정한 블록만 덮습니다: param.container.
+   블록의 높이는 예제 프레임에서 창이 열릴 공간을 확보합니다. */
+#modal-unsaved-box {
+  min-block-size: var(--sf-g2);
+}

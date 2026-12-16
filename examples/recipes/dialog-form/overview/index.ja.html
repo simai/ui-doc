@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-1">
+  <div class="flex flex-wrap items-cross-center gap-1">
+    <sf-button lang="ja" id="page-open" icon-start="add" text="新しいページ"></sf-button>
+    <sf-switch lang="ja" id="page-fail" label="サーバーエラーを再現"></sf-switch>
+  </div>
+  <p id="page-result" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+</div>
+<sf-modal lang="ja" id="page-dialog" heading="新しいページ" initial-focus="first" close-on-overlay="false">
+  <form slot="content" id="page-form" class="flex flex-col gap-1" novalidate>
+    <div id="page-summary" tabindex="-1" hidden>
+      <sf-alert lang="ja" id="page-summary-alert" status="error" heading="2項目を修正してください">
+        <div slot="supporting-text">
+          <ul class="m-0 p-inline-start-1">
+            <li><a href="#page-title">ページ名：名前を入力してください。</a></li>
+            <li><a href="#page-slug">URL：半角英字、数字、ハイフンだけを使用してください。</a></li>
+          </ul>
+        </div>
+      </sf-alert>
+    </div>
+    <sf-alert lang="ja" id="page-error" status="error" heading="ページを作成できなかった。" supporting-text="サーバーから応答がありません。入力内容はダイアログに残っています。もう一度「ページを作成」を押してください." hidden></sf-alert>
+    <sf-input lang="ja" id="page-title" name="title" label="名前" required placeholder="例：別荘用ポンプ"></sf-input>
+    <sf-input lang="ja" id="page-slug" name="slug" label="アドレス" hint="こんな感じになる。: shop.example.ru/catalog/住所" placeholder="nasosy-dlya-dachi"></sf-input>
+    <sf-dropdown lang="ja" name="parent" label="セクション" search="false" options='[{"label":"カタログ","value":"catalog","selected":true},{"label":"カタログ › ポンプ","value":"pumps"},{"label":"カタログ › フィルター","value":"filters"},{"label":"会社情報","value":"about"}]'></sf-dropdown>
+    <sf-checkbox lang="ja" name="menu" value="1" label="サイトメニューに表示"></sf-checkbox>
+  </form>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button lang="ja" id="page-save" text="ページを作成" native-type="submit" form="page-form"></sf-button>
+    <sf-button lang="ja" id="page-cancel" text="キャンセル" appearance="ghost" scheme="on-surface"></sf-button>
+  </div>
+</sf-modal>
+<sf-modal lang="ja" id="page-question" heading="保存なしで閉じる?" size="question" initial-focus="safe">
+  <p slot="content" class="m-0">新しいページの名前と URL が失われます。</p>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button lang="ja" id="page-drop" text="保存しない" status="danger"></sf-button>
+    <sf-button lang="ja" id="page-keep" text="編集を続ける" appearance="ghost" scheme="on-surface" data-sf-safe></sf-button>
+  </div>
+</sf-modal>

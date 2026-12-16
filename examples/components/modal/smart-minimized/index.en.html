@@ -1,0 +1,17 @@
+<div class="flex flex-wrap gap-2">
+  <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-open="smart-modal-minimized">
+    <span class="sf-button-text-container">Open task</span>
+  </button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-show="smart-modal-minimized">
+    <span class="sf-button-text-container">Restore task</span>
+  </button>
+</div>
+
+<sf-modal modal-id="smart-modal-minimized" heading="Message draft" minimizable show-footer="false">
+  <div slot="content" class="flex flex-col gap-2">
+    <p class="m-0">A minimized dialog still exists, but it is no longer the active layer.</p>
+    <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-close="smart-modal-minimized">
+      <span class="sf-button-text-container">Finish</span>
+    </button>
+  </div>
+</sf-modal>

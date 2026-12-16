@@ -1,0 +1,4 @@
+/* 展开的列表位于图标按钮下方，示例框架为列表预留了显示空间。 */
+.sf-dropdown-example-stage {
+  min-block-size: 26rem;
+}

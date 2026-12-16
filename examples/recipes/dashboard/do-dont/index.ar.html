@@ -1,0 +1,37 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — يظهر اللون فقط عند تجاوز الحد</span></figcaption>
+      <div class="flex-1 p-2">
+        <div class="sf-tile-metric-grid">
+          <sf-tile-metric size="1/2" label="الطلبات" value="214" previous="236" format="integer" period-text="مقارنة بالأسبوع الماضي"></sf-tile-metric>
+          <sf-tile-metric size="1/2" label="القرص" value="91" max="100" format="integer" unit="غيغابايت" warning-at="80" error-at="95" hint="المساحة المتبقية منخفضة"></sf-tile-metric>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — كل القيم خضراء والعدد بلا مقارنة</span></figcaption>
+      <div class="flex-1 p-2">
+        <div class="sf-tile-metric-grid">
+          <sf-tile-metric size="1/2" label="الطلبات" value="214" format="integer" status="success" hint="كل شيء على ما يرام"></sf-tile-metric>
+          <sf-tile-metric size="1/2" label="القرص" value="91" format="integer" unit="غيغابايت" status="success" hint="كل شيء على ما يرام"></sf-tile-metric>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — اجمع المشكلات في قائمة واحدة وابدأ بالأشد</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-attention label="يتطلب الانتباه">
+          <script type="application/json" data-sf-settings>{"items": [{"id": "a", "status": "error", "title": "تعذّر إنشاء النسخة الاحتياطية", "action": {"label": "فتح", "href": "#backups"}}, {"id": "b", "status": "warning", "title": "تنتهي صلاحية الشهادة بعد 5 أيام"}]}</script>
+        </sf-list-attention>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — تؤدي اللافتات الملوّنة المتراكمة إلى إزاحة محتوى الشاشة</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-alert status="error" title="تعذّر إنشاء النسخة الاحتياطية"></sf-alert>
+        <sf-alert status="warning" title="تنتهي صلاحية الشهادة بعد 5 أيام"></sf-alert>
+      </div>
+    </figure>
+  </div>
+</div>

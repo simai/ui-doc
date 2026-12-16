@@ -1,0 +1,21 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="order-state" size="1/2" aria-label="Réponse du serveur" value="shipping"
+    items='[{"value":"packed","label":"emballés"},{"value":"shipping","label":"En cours de livraison"},{"value":"late","label":"Retardé"},{"value":"cancelled","label":"Annulé"},{"value":"done","label":"Reçu."}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1/4">
+    <h3 class="m-0 text-2 weight-medium">Commande № 48 215</h3>
+    <p class="m-0 text-1/2 color-on-surface-variant">de 12 novembre · 5 070 € · par transporteur</p>
+  </div>
+  <div id="order-notice"></div>
+  <div class="query-container">
+    <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">Suivre ma commande</h4>
+        <sf-steps id="order-steps" layout="column" aria-label="Statut de commande"></sf-steps>
+      </div>
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">Historique</h4>
+        <sf-list-timeline id="order-history" now="2026-11-14T15:00:00+03:00" collapse="3" label="Historique de commande"></sf-list-timeline>
+      </div>
+    </div>
+  </div>
+</div>

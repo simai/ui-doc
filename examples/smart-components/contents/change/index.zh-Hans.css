@@ -1,0 +1,28 @@
+/* 各分区在独立容器中滚动。文档示例的窗口本身
+   不滚动，目录跟踪最近的可滚动祖先元素。
+   目录位于行首，宽度不足时会换行到
+   正文上方。 */
+.page-contents-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--sf-space-3);
+  block-size: var(--sf-g0);
+  overflow: auto;
+  padding-inline: var(--sf-space-2);
+  border: var(--sf-px) solid var(--sf-outline-variant);
+  border-radius: var(--sf-radius--ui);
+}
+.page-contents-article {
+  flex: 1 1 var(--sf-g0);
+  min-inline-size: 0;
+}
+.page-contents-box > aside {
+  flex: 0 0 auto;
+}
+.page-contents-article h2 {
+  margin-block: var(--sf-space-2) var(--sf-space-1);
+}
+.page-contents-article p {
+  margin-block: 0 var(--sf-space-1);
+}

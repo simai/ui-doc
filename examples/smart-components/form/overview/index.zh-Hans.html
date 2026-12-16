@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-2">
+  <sf-form id="form-button" label="邮件按钮">
+    <script type="application/json" data-sf-settings>
+      {"groups": [{"key": "content", "label": "内容"}, {"key": "look", "label": "外观"}],
+       "fields": [
+         {"key": "text", "label": "文本", "propertyType": "string", "required": true, "group": "content", "hint": "不超过 30 个字符"},
+         {"key": "url", "label": "链接", "propertyType": "string", "required": true, "group": "content"},
+         {"key": "tone", "label": "色调", "propertyType": "choice", "width": "medium", "group": "look",
+          "options": [{"value": "accent", "label": "强调色"}, {"value": "quiet", "label": "低调样式"}]},
+         {"key": "radius", "label": "圆角（px）", "propertyType": "number", "decimals": 0, "width": "short", "min": 0, "max": 24,
+          "help": "仅适用于实心按钮", "group": "look"}],
+       "value": {"text": "了解更多", "url": "https://simai.io", "tone": "accent", "radius": 8}}
+    </script>
+  </sf-form>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="form-button-saved" role="status"></p>
+</div>

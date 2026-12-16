@@ -1,0 +1,7 @@
+{
+    "schema": "docara.section.v1",
+    "title": "Strisce",
+    "navigation": {
+        "order": 200
+    }
+}

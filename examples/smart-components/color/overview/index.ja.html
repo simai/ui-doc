@@ -1,0 +1,20 @@
+<div class="flex flex-col gap-3">
+  <sf-input-color
+    id="brand-colour"
+    name="brand"
+    label="メインカラー"
+    value="#005bbe"
+    swatches="#005bbe|青い, #006e17|緑, #7345b7|パープル, #9f4200|オレンジ"
+    clearable>
+  </sf-input-color>
+
+  <sf-input-color
+    id="accent-colour"
+    name="accent"
+    label="強調"
+    inherited-value="#005bbe"
+    clearable>
+  </sf-input-color>
+
+  <p id="colour-status" class="m-0 color-on-surface-variant" aria-live="polite">色を変更してください — ここではイベントから値が表示されます。</p>
+</div>

@@ -1,0 +1,4 @@
+/* Platz für die geöffnete Liste, die unter dem Feld erscheint. */
+.country-code-open-room {
+  min-block-size: 18rem;
+}

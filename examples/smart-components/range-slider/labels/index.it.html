@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-3 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-slider-range label="Volume" min="0" max="100" value="40" suffix="%"></sf-slider-range>
+      <span class="text-1/2 color-on-surface-variant">senza value-display</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-slider-range label="Volume" min="0" max="100" value="40" value-display="text" suffix="%"></sf-slider-range>
+      <span class="text-1/2 color-on-surface-variant">value-display="text"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-slider-range label="Volume" min="0" max="100" value="40" value-display="tooltip" suffix="%"></sf-slider-range>
+      <span class="text-1/2 color-on-surface-variant">value-display="tooltip"</span>
+    </div>
+  </div>
+</div>

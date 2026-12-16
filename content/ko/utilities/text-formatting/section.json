@@ -1,0 +1,7 @@
+{
+    "schema": "docara.section.v1",
+    "title": "텍스트 장식",
+    "navigation": {
+        "order": 100
+    }
+}

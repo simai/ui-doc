@@ -1,0 +1,44 @@
+<div class="query-container" id="checkout">
+  <div class="flex flex-col gap-2">
+    <sf-steps id="checkout-steps" aria-label="주문 및 결제" navigation="visited" current="1"
+      items='[{"label":"장바구니"},{"label":"배송"},{"label":"결제"},{"label":"확인"}]'></sf-steps>
+    <div class="flex flex-col cq-md:flex-row gap-3">
+      <div class="grow min-w-0 flex flex-col gap-1 max-w-g8">
+        <section data-step="0" hidden class="flex flex-col gap-1">
+          <h3 class="m-0 text-2 weight-medium">장바구니</h3>
+          <div class="flex content-main-between gap-1 p-y-1/2 border-bottom-1 border-bottom-solid border-outline-variant"><span>고목 보이차, 100 g <span class="color-on-surface-variant">· 2개.</span></span><span class="text-nowrap">1,780 RUB</span></div>
+          <div class="flex content-main-between gap-1 p-y-1/2 border-bottom-1 border-bottom-solid border-outline-variant"><span>도자기 주전자, 250 mL <span class="color-on-surface-variant">· 1 개.</span></span><span class="text-nowrap">2,400 RUB</span></div>
+          <div class="flex content-main-between gap-1 p-y-1/2"><span>밀크 우롱차, 50 g <span class="color-on-surface-variant">· 1 개.</span></span><span class="text-nowrap">540 RUB</span></div>
+        </section>
+        <section data-step="1" class="flex flex-col gap-1">
+          <h3 class="m-0 text-2 weight-medium">배송</h3>
+          <sf-input-choice id="delivery" layout="list" label="배송 방법" name="delivery" required value="courier"></sf-input-choice>
+          <sf-input-date id="delivery-day" label="배송일" name="day" required min-date="2026-11-16" max-date="2026-11-30" hint="가장 빠른 날짜는 모레입니다."></sf-input-date>
+          <sf-input-country label="전화번호" name="phone" required iso2="kr" preferred="kr,jp,us"></sf-input-country>
+          <sf-input label="주소" name="address" required placeholder="주소 및 상세 주소" autocomplete="street-address"></sf-input>
+          <sf-input label="수령인" name="name" required placeholder="성명" autocomplete="name"></sf-input>
+        </section>
+        <section data-step="2" hidden class="flex flex-col gap-1">
+          <h3 class="m-0 text-2 weight-medium">결제</h3>
+          <sf-input-choice id="payment" layout="list" label="결제 방법" name="pay" required></sf-input-choice>
+        </section>
+        <section data-step="3" hidden class="flex flex-col gap-1">
+          <h3 class="m-0 text-2 weight-medium">확인</h3>
+          <sf-list-description id="confirm-list" size="1/2"></sf-list-description>
+          <sf-checkbox label="배송 및 반품 조건에 동의합니다" name="terms"></sf-checkbox>
+        </section>
+        <div class="flex items-cross-center gap-1/3 m-top-2">
+          <sf-button id="back" appearance="ghost" scheme="on-surface" icon-start="arrow_back" text="이전"></sf-button>
+          <span class="grow"></span>
+          <sf-button id="next" text="다음"></sf-button>
+        </div>
+      </div>
+      <aside id="summary" aria-label="주문 내역" class="flex flex-col gap-1/2 p-1 radius-surface border border-outline-variant bg-surface-card self-cross-start">
+        <h3 class="m-0 text-1 weight-medium">주문 내역</h3>
+        <div class="flex content-main-between gap-2"><span class="color-on-surface-variant">상품, 4 개.</span><span class="text-nowrap">4,720 RUB</span></div>
+        <div class="flex content-main-between gap-2"><span class="color-on-surface-variant">배송</span><span id="sum-delivery" class="text-nowrap">350 RUB</span></div>
+        <div class="flex content-main-between gap-2 weight-medium"><span>합계</span><span id="sum-total" class="text-nowrap">5,070 RUB</span></div>
+      </aside>
+    </div>
+  </div>
+</div>

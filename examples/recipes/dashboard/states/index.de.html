@@ -1,0 +1,22 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="sf-tile-metric-grid"><sf-tile-metric label="Bestellungen" loading></sf-tile-metric><sf-tile-metric label="Umsatz" loading></sf-tile-metric></div>
+      <span class="text-1/2 color-on-surface-variant">Beim Laden behalten die Kacheln ihren Platz.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="sf-tile-metric-grid"><sf-tile-metric label="Bestellungen" value="0" format="integer" period-text="in dieser Woche"></sf-tile-metric></div>
+      <span class="text-1/2 color-on-surface-variant">Keine Daten: Die Kachel zeigt Null.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-attention label="Handlungsbedarf">
+        <script type="application/json" data-sf-settings>{"items": []}</script>
+      </sf-list-attention>
+      <span class="text-1/2 color-on-surface-variant">Alles in Ordnung. Es besteht kein Handlungsbedarf.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Übersicht konnte nicht geladen werden" supporting-text="Die Kacheln zeigen die Daten an, sobald der Server antwortet." action-text="Erneut versuchen" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Eine gemeinsame Fehlermeldung für die Seite</span>
+    </div>
+  </div>
+</div>

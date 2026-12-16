@@ -1,0 +1,11 @@
+<div class="flex flex-col items-cross-center gap-2">
+  <sf-settings look="rows" label="Ajustes">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"id": "theme", "type": "choice", "text": "Tema", "icon": "contrast", "value": "light", "options": [{"id": "system", "text": "Según el sistema", "icon": "computer", "disabled": true}, {"id": "light", "text": "Claro", "icon": "light_mode"}, {"id": "dark", "text": "Oscuro", "icon": "dark_mode"}]},
+        {"id": "sync", "type": "switch", "text": "Sincronización", "icon": "sync", "caption": "Disponible después de iniciar sesión", "value": false, "disabled": true},
+        {"id": "sound", "type": "switch", "text": "Sonido", "icon": "volume_up", "value": true}
+      ]}
+    </script>
+  </sf-settings>
+</div>

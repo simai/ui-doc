@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-1">
+  <div class="flex flex-wrap items-cross-center gap-1">
+    <sf-button id="page-open" icon-start="add" text="Nueva página"></sf-button>
+    <sf-switch id="page-fail" label="Simular error del servidor"></sf-switch>
+  </div>
+  <p id="page-result" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+</div>
+<sf-modal id="page-dialog" heading="Nueva página" initial-focus="first" close-on-overlay="false">
+  <form slot="content" id="page-form" class="flex flex-col gap-1" novalidate>
+    <div id="page-summary" tabindex="-1" hidden>
+      <sf-alert id="page-summary-alert" status="error" heading="Corrige 2 campos">
+        <div slot="supporting-text">
+          <ul class="m-0 p-inline-start-1">
+            <li><a href="#page-title">Nombre: introduce el nombre de la página</a></li>
+            <li><a href="#page-slug">Dirección: solo letras latinas, números y guiones</a></li>
+          </ul>
+        </div>
+      </sf-alert>
+    </div>
+    <sf-alert id="page-error" status="error" heading="No se ha podido crear la página" supporting-text="El servidor no ha respondido. Los datos siguen en el diálogo. Vuelve a pulsar «Crear página»." hidden></sf-alert>
+    <sf-input id="page-title" name="title" label="Nombre" required placeholder="Por ejemplo, Bombas de agua para el jardín"></sf-input>
+    <sf-input id="page-slug" name="slug" label="Dirección" hint="Resultado: tienda.example/catalog/dirección" placeholder="bombas-para-el-jardin"></sf-input>
+    <sf-dropdown name="parent" label="Sección" search="false" options='[{"label":"Catálogo","value":"catalog","selected":true},{"label":"Catálogo › Bombas de agua","value":"pumps"},{"label":"Catálogo › Filtros","value":"filters"},{"label":"Sobre la empresa","value":"about"}]'></sf-dropdown>
+    <sf-checkbox name="menu" value="1" label="Mostrar en el menú del sitio"></sf-checkbox>
+  </form>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button id="page-save" text="Crear página" native-type="submit" form="page-form"></sf-button>
+    <sf-button id="page-cancel" text="Cancelar" appearance="ghost" scheme="on-surface"></sf-button>
+  </div>
+</sf-modal>
+<sf-modal id="page-question" heading="¿Cerrar sin guardar?" size="question" initial-focus="safe">
+  <p slot="content" class="m-0">Se perderán el nombre y la dirección de la página nueva.</p>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button id="page-drop" text="Descartar cambios" status="danger"></sf-button>
+    <sf-button id="page-keep" text="Seguir editando" appearance="ghost" scheme="on-surface" data-sf-safe></sf-button>
+  </div>
+</sf-modal>

@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="Período" presets="today,yesterday,last-7-days,last-30-days,this-month,last-month" locale="es"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">Sin período: el campo muestra el formato de fecha del idioma</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="Período" start-value="2024-09-01" end-value="2026-11-14" invalid error-message="El máximo es un año. Para consultar dos años, abre «Resumen»." locale="es"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">Error: período superior a un año</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="Período" start-value="2026-10-01" end-value="2026-10-31" readonly locale="es"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">Solo lectura: el informe fija el período y el calendario permanece cerrado</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="tiles" aria-busy="true">
+      <div class="flex flex-col gap-1/4 p-1 radius-surface border border-outline-variant"><sf-skeleton size="1/2" width="40%"></sf-skeleton><sf-skeleton size="2" width="60%"></sf-skeleton></div>
+      <div class="flex flex-col gap-1/4 p-1 radius-surface border border-outline-variant"><sf-skeleton size="1/2" width="40%"></sf-skeleton><sf-skeleton size="2" width="60%"></sf-skeleton></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Nuevo cálculo: marcadores del mismo tamaño que las cifras</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-empty-state kind="nothing-found" size="1/2" heading="No hay pedidos en este período" text="Amplía el período o elige «Mes pasado»."></sf-empty-state>
+    <figcaption class="text-1/2 color-on-surface-variant">Estado vacío: qué hacer si el período no contiene datos</figcaption>
+  </figure>
+</div>

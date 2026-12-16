@@ -1,0 +1,29 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Ihr Warenkorb ist noch leer" text="Entdecken Sie die neuen Oolong-Tees im Katalog."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Leerer Zustand: Es sind keine Artikel im Warenkorb.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Die Versandkosten werden berechnet. Platzhalter reservieren den Platz für die Versandarten.</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-alert status="warning" heading="Für diese Adresse ist keine Kurierlieferung möglich." supporting-text="Abholstation und Postversand stehen weiterhin zur Verfügung."></sf-alert>
+      <sf-input-choice id="state-blocked" layout="list" label="Versandart"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Die Versandart ist deaktiviert. Der Grund steht darüber.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-invalid" layout="list" label="Zahlungsart" invalid error-message="Wählen Sie eine Zahlungsart."></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Die Fehlermeldung erscheint am Feld für die Zahlungsart.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-many" layout="list" label="Versandart"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Auch sechs Versandarten passen in eine Liste mit jeweils einer Zeile.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="Bestellung Nr. 48.215 aufgegeben" supporting-text="Die Details wurden per E-Mail verschickt. Der Kurier ruft eine Stunde vorher an."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Bestellung abgeschlossen</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <sf-slider id="slider-from-code" aria-label="News" root-class="sf-slider--content">
+    <article slot="slide" class="radius-surface bg-primary-container p-2"><h3>Documentation release</h3><p>The component reference was built from the release manifests.</p></article>
+    <article slot="slide" class="radius-surface bg-secondary-container p-2"><h3>New theme</h3><p>The dark theme is available throughout the website.</p></article>
+    <article slot="slide" class="radius-surface bg-tertiary-container p-2"><h3>Team meeting</h3><p>We will discuss next quarter’s work plan.</p></article>
+  </sf-slider>
+  <div class="flex flex-wrap gap-2 items-cross-center">
+    <sf-button id="slider-from-code-prev" text="Previous" appearance="outline"></sf-button>
+    <sf-button id="slider-from-code-next" text="Next" appearance="outline"></sf-button>
+    <span id="slider-from-code-counter" role="status">1 of 3</span>
+  </div>
+</div>

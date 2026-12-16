@@ -1,0 +1,29 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Votre panier est vide" text="Découvrez notre catalogue : les nouveaux oolongs sont disponibles."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">État vide : panier sans articles</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Chargement : calcul des frais de livraison, des squelettes remplacent les options</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-alert status="warning" heading="La livraison par transporteur est indisponible à cette adresse" supporting-text="Le point relais et la poste restent disponibles."></sf-alert>
+      <sf-input-choice id="state-blocked" layout="list" label="Mode de livraison"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Adresse non desservie : option désactivée et explication en haut</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-invalid" layout="list" label="Mode de paiement" invalid error-message="Choisissez un mode de paiement."></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Erreur : aucun mode de livraison sélectionné</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-many" layout="list" label="Mode de livraison"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Nombreuses options : six modes affichés en liste</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="Commande № 48 215 confirmée" supporting-text="Les détails ont été envoyés par courriel. Le livreur appellera une heure avant son passage."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Commande confirmée</span>
+    </div>
+  </div>
+</div>

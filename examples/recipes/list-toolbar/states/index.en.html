@@ -1,0 +1,23 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="No products yet" text="Add your first product or import a catalog from a file."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">No records yet: leave filters and columns out of the toolbar because there’s nothing to search</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="No results found" text="No records match “pu-erh 2007” and the two filter conditions."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">No results: explain what didn’t match and what to change</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap items-cross-center gap-1/3">
+        <sf-button appearance="tonal" scheme="primary" icon-start="filter_list" text="Filter · 2"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="Reset"></sf-button>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Filter active: show the condition count in the button label</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex"><sf-button id="many-views" appearance="outline" scheme="on-surface" icon-end="arrow_drop_down" text="All products"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Many views: add search when there are more than seven, and keep All products first</span>
+    </div>
+  </div>
+</div>

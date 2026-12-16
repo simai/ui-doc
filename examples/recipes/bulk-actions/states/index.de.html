@@ -1,0 +1,38 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap items-cross-center gap-1">
+        <div class="flex items-cross-center gap-1/3"><span class="weight-medium">3 ausgewählt</span><sf-button appearance="ghost" scheme="on-surface" text="Auswahl aufheben"></sf-button></div>
+        <div class="flex flex-wrap gap-1/3">
+          <sf-button appearance="outline" scheme="on-surface" text="Veröffentlichen"></sf-button>
+          <sf-button appearance="outline" scheme="on-surface" status="danger" icon-start="delete" text="Löschen"></sf-button>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Auswahlleiste statt Werkzeugleiste. Die kritische Aktion steht zuletzt und hat eine Umrandung.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-confirm status="danger" destructive appearance="card" size="1/2" question="3 Meldungen löschen?" consequence="Sie verschwinden von der Website und aus der Suche. Eine Wiederherstellung aus dem Papierkorb ist 30 Tage lang möglich." accept-text="3 Meldungen löschen" decline-text="Abbrechen"></sf-confirm>
+      <span class="text-1/2 color-on-surface-variant">Die Rückfrage nennt Einträge und erklärt, ob sie wiederherstellbar sind.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="neutral" icon="delete" heading="3 Meldungen gelöscht" action-text="Rückgängig" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Nach dem Löschen steht „Rückgängig“ zur Verfügung.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="warning" heading="2 von 3 Einträgen gelöscht" supporting-text="„Öffnungszeiten an Feiertagen“ ist auf der Startseite angeheftet. Lösen Sie die Anheftung." action-text="Öffnen" action="open" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Die Meldung nennt die nicht gelöschten Einträge und den Grund.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2 p-1/2 radius-surface border border-outline-variant">
+        <sf-checkbox aria-label="E-Mail „Rechnung Nr. 118 für November“ auswählen"></sf-checkbox>
+        <span class="grow min-w-0">Anna Kotowa — Rechnung Nr. 118 für November</span>
+        <div class="flex gap-1/3">
+          <sf-button-icon icon="archive" appearance="ghost" scheme="on-surface" aria-label="Archivieren"></sf-button-icon>
+          <sf-button-icon icon="mark_email_unread" appearance="ghost" scheme="on-surface" aria-label="Als ungelesen markieren"></sf-button-icon>
+          <sf-button-icon icon="more_horiz" appearance="ghost" scheme="on-surface" aria-label="Weitere Aktionen"></sf-button-icon>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Je Mail höchstens drei Symbole und „⋯“. „Löschen“ steht unter „⋯“ und wird direkt ausgeführt.</span>
+    </div>
+  </div>
+</div>

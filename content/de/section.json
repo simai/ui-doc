@@ -1,0 +1,48 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Dokumentation",
+  "preset": "docs",
+  "layout": {
+    "container": {
+      "max": 7
+    }
+  },
+  "navigation": {
+    "scope": "section"
+  },
+  "header_navigation": {
+    "enabled": true,
+    "items": [
+      {
+        "id": "guide",
+        "label": "Leitfaden",
+        "href": "/de/guide/"
+      },
+      {
+        "id": "utilities",
+        "label": "Hilfsklassen",
+        "href": "/de/utilities/"
+      },
+      {
+        "id": "components",
+        "label": "Komponenten (Englisch)",
+        "href": "/en/components/"
+      },
+      {
+        "id": "smart-components",
+        "label": "Smart-Komponenten (Englisch)",
+        "href": "/en/smart/"
+      },
+      {
+        "id": "sets",
+        "label": "Komponentensets (Englisch)",
+        "href": "/en/sets/"
+      },
+      {
+        "id": "recipes",
+        "label": "Praxisbeispiele (Englisch)",
+        "href": "/en/recipes/"
+      }
+    ]
+  }
+}

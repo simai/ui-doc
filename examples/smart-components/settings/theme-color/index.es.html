@@ -1,0 +1,25 @@
+<div id="settings-theme-scheme">
+  <div id="settings-theme-page" class="flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface" data-sf-theme-palette>
+    <div class="flex items-cross-center gap-2">
+      <span class="text-1 flex-grow">Puerto norte</span>
+      <sf-settings id="settings-theme-menu" look="drill" label="Ajustes">
+        <sf-button-icon icon="tune" appearance="outline" scheme="on-surface" size="1/2" aria-label="Ajustes"></sf-button-icon>
+        <script type="application/json" data-sf-settings>
+          {"items": [
+            {"id": "theme", "type": "choice", "text": "Tema", "icon": "contrast", "value": "system", "options": [{"id": "system", "text": "Según el sistema", "icon": "computer"}, {"id": "light", "text": "Claro", "icon": "light_mode"}, {"id": "dark", "text": "Oscuro", "icon": "dark_mode"}]},
+            {"id": "color", "type": "color", "text": "Estilo de color", "value": "blue"}
+          ]}
+        </script>
+      </sf-settings>
+    </div>
+    <div class="flex flex-col gap-2">
+      <h3 class="text-2 m-0">Cómo solicitar un pasaporte para el puerto</h3>
+      <p class="m-0">La solicitud se presenta en un día. El pasaporte llega al área personal y es válido hasta el final de la turno.</p>
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button text="Presentar solicitud"></sf-button>
+        <sf-button appearance="tonal" text="Plantilla"></sf-button>
+      </div>
+      <p class="m-0 text-1/2 color-on-surface-variant" id="settings-theme-state" role="status"></p>
+    </div>
+  </div>
+</div>

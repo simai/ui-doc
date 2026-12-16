@@ -1,0 +1,11 @@
+<div class="flex flex-col items-cross-center gap-2">
+  <sf-settings look="rows" label="设置">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"id": "theme", "type": "choice", "text": "主题", "icon": "contrast", "value": "light", "options": [{"id": "system", "text": "跟随系统", "icon": "computer", "disabled": true}, {"id": "light", "text": "浅色", "icon": "light_mode"}, {"id": "dark", "text": "深色", "icon": "dark_mode"}]},
+        {"id": "sync", "type": "switch", "text": "同步", "icon": "sync", "caption": "登录后可用", "value": false, "disabled": true},
+        {"id": "sound", "type": "switch", "text": "声音", "icon": "volume_up", "value": true}
+      ]}
+    </script>
+  </sf-settings>
+</div>

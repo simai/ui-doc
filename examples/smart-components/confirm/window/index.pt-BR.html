@@ -1,0 +1,12 @@
+<div class="flex flex-wrap gap-2">
+  <sf-button text="Excluir menu" appearance="outline" status="danger" data-sf-modal-open="confirm-window-menu"></sf-button>
+</div>
+
+<sf-modal modal-id="confirm-window-menu" heading="Excluir o menu ”Principal”»?" size="question">
+  <sf-confirm slot="content" id="confirm-window" appearance="window" status="danger"
+      question="Excluir o menu ”Principal”»?" confirm-id="menu-1" accept-text="Excluir menu"
+      consequence="30 Dias do menu estão na lixeira — de lá é possível recuperá-lo.">
+    <p slot="description">O menu desaparecerá de três sites: shop, b2b e blog. Dois apresentações que o referenciam tornar-se-ão padrão.</p>
+    <sf-checkbox slot="options" name="menu-now" label="Excluir imediatamente, sem lixeira"></sf-checkbox>
+  </sf-confirm>
+</sf-modal>

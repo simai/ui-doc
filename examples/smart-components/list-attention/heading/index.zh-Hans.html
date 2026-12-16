@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-list-attention>
+      <script type="application/json" data-sf-settings>{"items": [{"id": "cert", "status": "warning", "title": "kitchen.example 的证书将在 6 天后到期", "text": "请在 11 月 14 日前续订", "action": {"label": "续订", "href": "#cert"}}]}</script>
+    </sf-list-attention>
+    <span class="text-1/2 color-on-surface-variant">不设置 label</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-list-attention label="导入目录" heading-level="2">
+      <script type="application/json" data-sf-settings>{"items": [{"id": "rows", "status": "error", "title": "有 14 行未能载入", "text": "缺少必填字段“价格”", "action": {"label": "下载报告", "event": "report"}}, {"id": "dupes", "status": "warning", "title": "目录中已有这 3 件商品", "action": {"label": "显示", "event": "show"}}]}</script>
+    </sf-list-attention>
+    <span class="text-1/2 color-on-surface-variant">label="导入目录" heading-level="2"</span>
+  </div>
+</div>

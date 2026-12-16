@@ -1,0 +1,43 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-cross-start">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="開かれたおよび折りたたまれたブランチ">
+          <sf-tree-item label="ドキュメント" open open-label="展開する" close-label="折りたたむ">
+            <sf-tree-item label="契約"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="画像" open-label="展開する" close-label="折りたたむ">
+            <sf-tree-item label="カバー"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">open</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="目的地フォルダ" selection="one">
+          <sf-tree-item label="受信トレイ" value="inbox"></sf-tree-item>
+          <sf-tree-item label="レポート" value="reports" selected></sf-tree-item>
+          <sf-tree-item label="アーカイブ" value="archive"></sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">selected (木の構造 selection="one")</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="現在のページに対応するセクション">
+          <sf-tree-item label="ガイド" icon="false" open open-label="展開する" close-label="折りたたむ">
+            <sf-tree-item label="インストール" icon="false" href="#tree-item-active-install"></sf-tree-item>
+            <sf-tree-item label="デザインテーマ" icon="false" href="#tree-item-active-themes" active></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">active</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="アクセスできないフォルダ">
+          <sf-tree-item label="プロジェクト" open-label="展開する" close-label="折りたたむ">
+            <sf-tree-item label="サイト"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="ドラフト" disabled open-label="展開する" close-label="折りたたむ">
+            <sf-tree-item label="新しいセクション"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">disabled</span>
+    </div>
+  </div>
+</div>

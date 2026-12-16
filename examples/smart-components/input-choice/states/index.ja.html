@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-input-choice layout="list" label="配送" name="delivery-invalid" required invalid error-message="配送方法を選択してください。">
+      <script type="application/json" data-sf-settings>{"items": [{"value": "courier", "label": "宅配便", "caption": "ご希望の時間帯にお届けします", "price": "350 円", "term": "2–3 日"}, {"value": "pickup", "label": "受け取り拠点", "caption": "全国 2,000 か所以上から選べます", "price": "150 円", "term": "1–2 日", "badge": "お得"}, {"value": "post", "label": "郵便", "caption": "全国の郵便局で受け取れます", "price": "250 円", "term": "5–7 日"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">invalid</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-input-choice label="料金プラン" name="plan-disabled" value="start" disabled>
+      <script type="application/json" data-sf-settings>{"items": [{"value": "start", "label": "スタート", "caption": "サイト・ビジュアルと1つのエディタ", "price": "0 円", "term": "月に"}, {"value": "business", "label": "ビジネス", "caption": "カタログ、注文、および5つのエディタ", "price": "1,900 円", "term": "月に", "badge": "よく使われます"}, {"value": "pro", "label": "プロ", "caption": "いくつかのサイトとアクセスの方法 API", "price": "4,900 円", "term": "月に"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">disabled</span>
+  </div>
+</div>

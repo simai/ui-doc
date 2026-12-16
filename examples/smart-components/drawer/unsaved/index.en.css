@@ -1,0 +1,5 @@
+/* The panel in this example opens inside this block
+   (data-sf-overlay-container) and use its full height. */
+[data-sf-overlay-container] {
+  min-block-size: 24rem;
+}

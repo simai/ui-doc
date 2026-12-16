@@ -1,0 +1,4 @@
+/* 搜索窗口在当前区块（data-sf-overlay-container）内打开。 */
+[data-solution-header] {
+  min-block-size: 24rem;
+}

@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="Aún no hay sitios" text="Crea tu primer sitio para verlo en esta lista."><sf-button slot="actions" icon-start="add" text="Crear sitio"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Sin registros: una acción para crear el primero</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="Sin resultados" text="La búsqueda de «blog 2023» no devuelve sitios."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="Mostrar todo"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Sin resultados: indica la consulta y cómo recuperar la lista completa</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="Cargando">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Cargando: filas-marcadores en lugar de las filas</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="No se ha podido cargar la lista" supporting-text="El servidor no ha respondido. Vuelve a intentarlo." action-text="Reintentar" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Error: qué ocurrió y «Reintentar»</span>
+    </div>
+  </div>
+</div>

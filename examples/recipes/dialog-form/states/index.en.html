@@ -1,0 +1,66 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="New page" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="Title" required placeholder="For example, Garden pumps"></sf-input>
+        <sf-input label="Address" hint="Preview: shop.example.ru/catalog/address"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Create page"></sf-button><sf-button text="Cancel" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Just opened: focus the first field and keep the primary button enabled</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Section properties" show-close="false">
+      <div slot="content" class="flex flex-col gap-1" aria-busy="true">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8" width="100%"></sf-skeleton>
+        <sf-skeleton kind="text" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8" width="100%"></sf-skeleton>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Save" disabled></sf-button><sf-button text="Cancel" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Loading content: reserve space for the fields and keep the button waiting</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="New page" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-alert status="error" heading="Fix 2 fields"><div slot="supporting-text"><ul class="m-0 p-inline-start-1"><li>Name — enter a page name</li><li>URL — use only Latin letters, numbers and hyphens</li></ul></div></sf-alert>
+        <sf-input label="Title" required invalid error-message="Enter a page name"></sf-input>
+        <sf-input label="Address" default-value="garden pumps" invalid error-message="Use only Latin letters, numbers and hyphens"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Create page"></sf-button><sf-button text="Cancel" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Field errors: for two or more, show a linked summary above the fields</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="New page" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="Title" default-value="Garden pumps" readonly></sf-input>
+        <sf-input label="Address" default-value="garden-pumps" readonly></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Create page" loading></sf-button><sf-button text="Cancel" appearance="ghost" scheme="on-surface" disabled></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Saving: show progress in the primary button and make fields read-only</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="New page" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-alert status="error" heading="Couldn’t create the page" supporting-text="The server didn’t respond. Your entries are still here. Select Create page to try again."></sf-alert>
+        <sf-input label="Title" default-value="Garden pumps"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Create page"></sf-button><sf-button text="Cancel" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Server error: keep the dialog open and preserve the entries</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Product properties" show-close="false" height="22rem">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="Title" default-value="Aquabur-40 submersible pump"></sf-input>
+        <sf-input label="SKU" default-value="AQ-40-2026"></sf-input>
+        <sf-input label="Price" default-value="12,490" text-end="₽" inputmode="decimal"></sf-input>
+        <sf-input label="Stock" default-value="18" text-end="units"></sf-input>
+        <sf-input label="Weight" default-value="7,4" text-end="kg"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Save"></sf-button><sf-button text="Cancel" appearance="ghost" scheme="on-surface"></sf-button><sf-button class="m-inline-start-auto" text="Delete product" appearance="outline" status="danger"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Many fields: scroll the body and keep the header and footer in place</figcaption>
+  </figure>
+</div>

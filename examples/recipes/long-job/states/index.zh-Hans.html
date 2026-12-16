@@ -1,0 +1,42 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="queued" label="备份 shop.test" caption="03:00 启动"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">排队中：各步骤等待执行，尚未开始计时</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="unknown" label="生成文档" unit="个文件" value="1240" run-state="running" cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">总量未知：进度条滚动，同时更新已处理数量</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="paused" label="发送“11 月简报”" unit="封邮件" total="8400" value="3150" run-state="paused" pausable cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">已暂停：显示警告和“继续”按钮</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="partial" label="导入商品" unit="件商品" total="12000" value="12000" run-state="partial" errors-total="18" retryable hideable
+        result-text="18 行导入失败，请更正后重试失败的行"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">部分失败：显示警告、前几条错误和报告入口</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="failed" label="创建“社区餐具店”网站" run-state="failed" retryable
+        result-text="磁盘空间不足，请释放 2 GB 后重试"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">失败：说明原因并提供“重试”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="done" label="备份 shop.test" run-state="done" hideable result-text="备份已保存，大小为 1.2 GB"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">已完成：显示结果、各步骤耗时和“隐藏”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="cancelled" label="发送“11 月简报”" unit="封邮件" total="8400" value="3150" run-state="cancelled" retryable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">已取消：用中性文字说明，并提供“重试”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading-level="4" heading="这是其他人发起的任务" text="只有发起人和管理员可以查看导入进度。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">无访问权限：用空状态代替进度</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading-level="4" text="已保留上次进度。请检查网络，恢复连接后进度会自动更新。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">网络未连接：说明应检查什么，并自动重试</span>
+    </div>
+  </div>
+</div>

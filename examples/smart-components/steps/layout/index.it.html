@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="Passaggi in riga" layout="row" items='[{"label":"Carrello"},{"label":"Consegna"},{"label":"Pagamento"},{"label":"Conferma"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="row"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="Passaggi in colonna" layout="column" items='[{"label":"Carrello","text":"3 prodotti"},{"label":"Consegna","text":"Tramite corriere, 12 novembre"},{"label":"Pagamento","text":"Con carta o su fattura"},{"label":"Conferma"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="column"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="Passaggi, contatore" layout="count" items='[{"label":"Carrello"},{"label":"Consegna"},{"label":"Pagamento"},{"label":"Conferma"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="count"</span>
+    </div>
+  </div>
+</div>

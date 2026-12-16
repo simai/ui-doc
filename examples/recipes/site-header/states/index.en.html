@@ -1,0 +1,36 @@
+<div class="flex flex-col gap-2">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant overflow-hidden">
+      <div class="first-frame" aria-hidden="true"><span class="brand"><span class="sf-icon">water_pump</span>AquaDrill</span><sf-skeleton width="22rem" size="1/2"></sf-skeleton></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">First paint: the row reserves the header height and the logo appears as text</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant overflow-hidden">
+      <sf-header-site collapse="none">
+        <a slot="brand" class="brand" href="#home"><span class="sf-icon" aria-hidden="true">water_pump</span>AquaDrill</a>
+        <span slot="tools" class="flex items-cross-center gap-1/3">
+          <sf-language languages="en ru" mode="menu" label="Site language" apply="none"></sf-language>
+          <sf-button-icon theme-cycle appearance="ghost" scheme="on-surface"></sf-button-icon>
+        </span>
+      </sf-header-site>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">No sections: a sign-in or landing page shows the logo and settings</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant overflow-hidden">
+      <sf-header-site>
+        <a slot="brand" class="brand" href="#home"><span class="sf-icon" aria-hidden="true">water_pump</span>AquaDrill</a>
+        <sf-menu id="many-menu" label="Store sections" orientation="horizontal" appearance="navigation" overflow="more" current="catalog"></sf-menu>
+        <span slot="tools" class="flex items-cross-center gap-1/3">
+          <sf-button-icon icon="search" appearance="ghost" scheme="on-surface" aria-label="Search"></sf-button-icon>
+          <span class="hidden sm:inline-flex"><sf-language languages="en ru" mode="menu" label="Site language" apply="none"></sf-language></span>
+          <sf-button-icon theme-cycle appearance="ghost" scheme="on-surface"></sf-button-icon>
+          <sf-button-icon icon="shopping_cart" appearance="ghost" scheme="on-surface" aria-label="Cart" badge-count="2" badge-label="items in cart"></sf-button-icon>
+        </span>
+        <div slot="actions" class="sm:hidden"><sf-language languages="en ru" mode="menu" label="Site language" apply="none"></sf-language></div>
+      </sf-header-site>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Many sections: items that don’t fit move into More at the end of the row</figcaption>
+  </figure>
+</div>

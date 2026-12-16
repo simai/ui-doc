@@ -1,0 +1,17 @@
+<div class="flex flex-wrap gap-1/3">
+  <sf-button id="rename-open" text="إعادة تسمية القسم" appearance="outline" scheme="on-surface"></sf-button>
+  <sf-button id="create-open" text="صفحة جديدة" icon-start="add"></sf-button>
+</div>
+<sf-modal id="rename" heading="إعادة تسمية القسم" initial-focus="first" close-on-overlay="false">
+  <div slot="content" class="flex flex-col gap-1"><sf-input label="الاسم" default-value="مضخات"></sf-input></div>
+  <div slot="footer" class="answers flex flex-wrap gap-1/3 w-full"><sf-button text="حفظ" data-sf-action="close"></sf-button><sf-button text="إلغاء" appearance="ghost" scheme="on-surface" data-sf-action="close"></sf-button></div>
+</sf-modal>
+<sf-modal id="create" heading="صفحة جديدة" initial-focus="first" close-on-overlay="false">
+  <div slot="content" class="flex flex-col gap-1">
+    <sf-input label="الاسم" required placeholder="مثال: مضخات للحدائق"></sf-input>
+    <sf-input label="العنوان" hint="shop.example.com/catalog/العنوان"></sf-input>
+    <sf-dropdown label="القسم" search="false" options='[{"label":"الكتالوج","value":"catalog","selected":true},{"label":"عن الشركة","value":"about"}]'></sf-dropdown>
+    <sf-checkbox label="إظهار في قائمة الموقع"></sf-checkbox>
+  </div>
+  <div slot="footer" class="answers flex flex-wrap gap-1/3 w-full"><sf-button text="إنشاء صفحة" data-sf-action="close"></sf-button><sf-button text="إلغاء" appearance="ghost" scheme="on-surface" data-sf-action="close"></sf-button></div>
+</sf-modal>

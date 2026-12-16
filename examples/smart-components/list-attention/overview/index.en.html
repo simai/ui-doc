@@ -1,0 +1,10 @@
+<sf-list-attention label="Server health">
+  <script type="application/json" data-sf-settings>
+    {"items": [
+      {"id": "backup", "status": "warning", "title": "The latest site backup failed", "text": "October 27, 3:30 AM · disk full", "action": {"label": "View backups", "href": "#backups"}},
+      {"id": "down", "status": "error", "title": "shop.ru is not responding", "text": "12 minutes, code 502", "action": {"label": "Restart", "event": "restart"}},
+      {"id": "cert", "status": "warning", "title": "Certificate posuda.ru expires in 6 days", "action": {"label": "Renew", "href": "#cert"}},
+      {"id": "update", "status": "info", "title": "Control panel update available", "text": "Changes: log and backups"}
+    ]}
+  </script>
+</sf-list-attention>

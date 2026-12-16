@@ -1,0 +1,26 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recommandé</b> — un bouton primaire rempli et une action secondaire définie</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button appearance="outline" scheme="on-surface" text="Export"></sf-button>
+        <sf-button icon-start="add" text="Créer"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>À éviter</b> — deux boutons remplis se disputent pour l’attention</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button text="Export"></sf-button>
+        <sf-button icon-start="add" text="Créer"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recommandé</b> — afficher un badge seulement sur les dossiers avec un problème</span></figcaption>
+      <div class="flex-1 p-2"><sf-list id="rows-do" label="Sites : exemple recommandé"></sf-list></div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>À éviter</b> — « En ligne » sur chaque ligne masque les problèmes</span></figcaption>
+      <div class="flex-1 p-2"><sf-list id="rows-dont" label="Sites : exemple à éviter"></sf-list></div>
+    </figure>
+  </div>
+</div>

@@ -1,0 +1,25 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="4" width="12rem"></sf-skeleton>
+      <sf-list-timeline loading label="Storia"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Carico: scheletri riservano spazio per le tappe e la storia</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading="Impossibile caricare l’ordine" text="Controlla la tua connessione e riprova."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Errore di caricamento</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-empty" label="Storia" empty-text="Non è ancora successo nulla"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Vuoto: ancora nessuna storia</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-many" now="2026-11-14T15:00:00+03:00" collapse="3" has-more label="Storia"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Molti eventi: collassi successive modifiche e carichi più su richiesta</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="Questo ordine è stato effettuato con un numero di telefono diverso" text="Accedi con il numero di telefono utilizzato per l’ordine."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Accesso negato</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-2">
+  <sf-tabs id="tabs-go-to" aria-label="Contenuto del progetto" items="Panoramica|Team|Cronologia">
+    <p slot="panel-0">Il progetto in breve.</p>
+    <p slot="panel-1">Partecipanti e ruoli del gruppo.</p>
+    <p slot="panel-2">Modifiche recenti al progetto.</p>
+  </sf-tabs>
+  <div class="flex flex-wrap gap-2 items-cross-center">
+    <sf-button id="tabs-go-to-history" text="Apri la cronologia" appearance="outline"></sf-button>
+    <span class="text-1/2 color-on-surface-variant" id="tabs-go-to-state" role="status">Seleziona una scheda o premi il pulsante</span>
+  </div>
+</div>

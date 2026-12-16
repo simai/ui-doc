@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-2" data-tree-selection-demo>
+  <sf-tree aria-label="Carpeta de guardado" selection="one">
+    <sf-tree-item label="Bandeja de entrada" value="inbox" selected></sf-tree-item>
+    <sf-tree-item label="Proyectos" value="projects" open open-label="Expandir" close-label="Contraer">
+      <sf-tree-item label="Página de la empresa" value="site"></sf-tree-item>
+      <sf-tree-item label="Aplicación móvil" value="app"></sf-tree-item>
+    </sf-tree-item>
+    <sf-tree-item label="Archivo" value="archive"></sf-tree-item>
+  </sf-tree>
+  <p class="m-0" role="status" data-tree-selection-result>Carpeta seleccionada: Entrantes</p>
+</div>

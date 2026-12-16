@@ -1,0 +1,118 @@
+<div class="flex flex-col gap-4 query-container">
+  <div class="p-1 bg-surface-container border-bottom-1 border-outline-variant">
+    <sf-display-settings label="إعدادات عرض الرؤية المنخفضة"></sf-display-settings>
+  </div>
+
+  <sf-header-site>
+    <a slot="brand" href="#library-top"><span class="weight-medium">مكتبة سادوفايا</span></a>
+    <nav aria-label="أقسام الموقع">
+      <a href="#library-news">الأخبار</a>
+      <a href="#library-events">الأحداث</a>
+      <a href="#library-hours">ساعات العمل</a>
+      <a href="#library-form">التسجيل</a>
+    </nav>
+  </sf-header-site>
+
+  <sf-breadcrumbs id="library-top" aria-label="فتات الخبز" items='[{"label":"الرئيسية","href":"#library-top"},{"label":"للقراء","href":"#library-news"},{"label":"برنامج الربيع"}]'></sf-breadcrumbs>
+
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-center">
+    <div class="flex flex-col gap-2 min-w-0">
+      <h2 class="text-5 m-0">برنامج المكتبة الربيع</h2>
+      <p class="text-2 m-0 color-on-surface-variant">محاضرات ونوادي وورش عمل للبالغين والأطفال. القبول مجاني. التسجيل مقدما لورش العمل.</p>
+      <div class="flex flex-wrap gap-1 items-center">
+        <sf-button appearance="default" scheme="primary" text="التسجيل" icon-start="edit_calendar"></sf-button>
+        <sf-button appearance="outline" text="جميع الأحداث"></sf-button>
+        <sf-button appearance="ghost" text="تحميل البرنامج" icon-start="download"></sf-button>
+        <sf-button-icon icon="share" aria-label="حصة"></sf-button-icon>
+        <sf-button appearance="default" scheme="primary" text="حجز كامل" disabled></sf-button>
+      </div>
+    </div>
+    <img class="w-full h-auto radius-surface" width="320" height="180" alt="غرفة قراءة مع أرفف الكتب ومصباح" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f3c86b'/%3E%3Crect y='120' width='320' height='60' fill='%238a5a2b'/%3E%3Crect x='20' y='20' width='60' height='100' fill='%232e6bd6'/%3E%3Crect x='90' y='20' width='60' height='100' fill='%23d63c5a'/%3E%3Crect x='160' y='20' width='60' height='100' fill='%232e9e6b'/%3E%3Crect x='230' y='20' width='70' height='100' fill='%237a4bd6'/%3E%3Ccircle cx='260' cy='150' r='14' fill='%23fff3c4'/%3E%3C/svg%3E">
+  </div>
+
+  <sf-alert status="info" heading="من 1 مارس، غرفة القراءة مفتوحة حتى 21:00" supporting-text="أيام الجمعة، حتى 19:00, مغلق للتنظيف في الخميس الأخير من كل شهر."></sf-alert>
+
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2 min-w-0" id="library-news">
+      <h3 class="text-3 m-0">نادي القراءة بصوت عالٍ يشكل مجموعة ثانية</h3>
+      <p class="m-0 text-1/2 color-on-surface-variant">12 آذار/مارس · 3 دقائق للقراءة</p>
+      <p class="m-0">وتعقد اجتماعات يوم السبت في 12:00 في القاعة الصغيرة. يختار الأعضاء الكتب للموسم معًا. ابحث عن الجدول الزمني تحت <a href="#library-events">«الأحداث»</a>.</p>
+      <ul class="m-0">
+        <li>حتى 12 عدد الأفراد لكل مجموعة;</li>
+        <li>الكتب على سبيل الإعارة طوال الموسم;</li>
+        <li>أعمار الأطفال 10 وفوق مع أحد الوالدين.</li>
+      </ul>
+      <blockquote class="m-0 p-1 bg-surface-container border-inline-start-4 border-primary">«في المكتبة، نحن جميعا نساعد على إبقاء الأمور هادئة.». <span class="color-on-surface-variant">— من كتاب الضيوف</span></blockquote>
+      <div class="flex flex-wrap gap-1">
+        <sf-badge appearance="tonal" scheme="primary" text="نادي"></sf-badge>
+        <sf-badge appearance="tonal" scheme="tertiary" text="وصول جديد"></sf-badge>
+        <sf-badge appearance="tonal" status="success" text="المقاعد المتاحة"></sf-badge>
+        <sf-badge appearance="tonal" status="warning" text="متبقّي 3"></sf-badge>
+        <sf-badge appearance="tonal" status="error" text="أُلغيت"></sf-badge>
+        <sf-tag kind="default" text="الكلاسيكية الكلاسيكية"></sf-tag>
+      </div>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-alert status="success" heading="التسجيل الوارد" supporting-text="سوف تتلقى رسالة تأكيد عبر البريد الإلكتروني في غضون ساعة.."></sf-alert>
+      <sf-alert status="warning" heading="يرجى إعادة الكتب الخاصة بك من قبل 30 آذار/مارس" supporting-text="الكتب المتأخرة تتكبد رسوما من 5 روبل في اليوم."></sf-alert>
+      <sf-alert status="error" heading="حلقة عمل 15 تم إلغاء مارس" supporting-text="سوف نرسل لك التاريخ الجديد."></sf-alert>
+      <div class="flex flex-wrap gap-2 items-center">
+        <sf-icon icon="menu_book" label="الكتب" size="2"></sf-icon>
+        <sf-icon icon="event" label="البرنامج" size="2"></sf-icon>
+        <sf-icon icon="accessible" label="إمكانية الوصول" size="2"></sf-icon>
+        <sf-icon icon="favorite" filled label="المفضلة" size="2"></sf-icon>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid grid-col-1 cq-sm:grid-col-2 gap-2" id="library-events">
+    <article class="sf-card">
+      <img class="w-full h-auto radius-surface" width="320" height="180" alt="أغلفة الكتب على الرف" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23cfe3ff'/%3E%3Crect x='30' y='30' width='40' height='130' fill='%23d63c5a'/%3E%3Crect x='75' y='45' width='40' height='115' fill='%23f3a33b'/%3E%3Crect x='120' y='25' width='40' height='135' fill='%232e9e6b'/%3E%3Crect x='165' y='55' width='40' height='105' fill='%237a4bd6'/%3E%3Crect x='210' y='35' width='40' height='125' fill='%232e6bd6'/%3E%3C/svg%3E">
+      <h4><a href="#library-event-maps">محاضرة «كيفية قراءة الخرائط القديمة»</a></h4>
+      <p class="color-on-surface-variant">14 آذار/مارس, 18:30, القاعة الرئيسية.</p>
+    </article>
+    <article class="sf-card">
+      <img class="w-full h-auto radius-surface" width="320" height="180" alt="الشطرنج على لوح الشطرنج" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23e8e2d4'/%3E%3Cg fill='%23333'%3E%3Crect x='80' y='20' width='35' height='35'/%3E%3Crect x='150' y='20' width='35' height='35'/%3E%3Crect x='115' y='55' width='35' height='35'/%3E%3Crect x='185' y='55' width='35' height='35'/%3E%3Crect x='80' y='90' width='35' height='35'/%3E%3Crect x='150' y='90' width='35' height='35'/%3E%3Crect x='115' y='125' width='35' height='35'/%3E%3Crect x='185' y='125' width='35' height='35'/%3E%3C/g%3E%3C/svg%3E">
+      <h4><a href="#library-event-chess">نادي الشطرنج</a></h4>
+      <p class="color-on-surface-variant">كل ثلاثاء, 17:00, قاعة صغيرة.</p>
+    </article>
+  </div>
+
+  <div class="overflow-x-auto" id="library-hours">
+    <table class="border-collapse w-full">
+      <thead>
+        <tr><th scope="col" class="p-1 text-start color-on-surface-variant">قسم الإدارة</th><th scope="col" class="p-1 text-start color-on-surface-variant">أيام الأسبوع</th><th scope="col" class="p-1 text-start color-on-surface-variant">السبت</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="p-1">مكتب الإقراض</td><td class="p-1">10:00–20:00</td><td class="p-1">11:00–17:00</td></tr>
+        <tr><td class="p-1">غرفة القراءة</td><td class="p-1">10:00–21:00</td><td class="p-1">11:00–18:00</td></tr>
+        <tr><td class="p-1">أرشيف</td><td class="p-1">عن طريق التعيين</td><td class="p-1">مغلق</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <form class="grid grid-col-1 cq-md:grid-col-2 gap-2" id="library-form" onsubmit="return false">
+    <sf-input label="الاسم الكامل" value="ماريا إيفانوفا"></sf-input>
+    <sf-input label="الهاتف" placeholder="+7 900 000-00-00"></sf-input>
+    <sf-input label="البريد الإلكتروني" input-type="email" value="maria@" invalid error-message="أدخل عنوان بريد إلكتروني كامل، مثل maria@example.com"></sf-input>
+    <sf-dropdown label="حلقة عمل" placeholder="اختر ورشة عمل">
+      <sf-list-item value="comics" text="كاريكاتير للأطفال"></sf-list-item>
+      <sf-list-item value="maps" text="الخرائط القديمة"></sf-list-item>
+    </sf-dropdown>
+    <div class="flex flex-col gap-1">
+      <sf-checkbox label="أوافق على قواعد المكتبة" checked></sf-checkbox>
+      <sf-switch label="ذكرني قبل يوم واحد" checked></sf-switch>
+    </div>
+    <div class="flex flex-col gap-1" role="radiogroup" aria-label="الوقت">
+      <sf-radio name="library-time" value="am" label="صباح الخير, 11:00" checked></sf-radio>
+      <sf-radio name="library-time" value="pm" label="مساء الخير, 18:00"></sf-radio>
+    </div>
+  </form>
+
+  <pre class="m-0 p-1 bg-surface-container radius-surface overflow-x-auto text-1/2"><code>&lt;script src="https://library.example/afisha.js"&gt;&lt;/script&gt;</code></pre>
+
+  <footer class="p-2 bg-surface-container color-on-surface-variant">
+    <p class="m-0">مكتبة سادوفايا · شارع سادوفايا, 12 · <a href="#library-phone">+7 (495) 000-00-00</a></p>
+    <p class="m-0 text-1/2" id="display-settings-said" role="status"></p>
+  </footer>
+</div>

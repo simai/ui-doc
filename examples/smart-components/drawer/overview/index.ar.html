@@ -1,0 +1,19 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container">
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-help">
+        <span class="sf-button-text-container">مساعدة</span>
+      </button>
+    </div>
+    <label class="sf-input sf-input--size-1 sf-input--bordered flex flex-col">
+      <span class="sf-input-label flex"><span class="sf-input-text">عنوان الصفحة</span></span>
+      <span class="sf-input-field items-cross-center transition flex">
+        <input type="text" name="title" value="بيع الربيع">
+      </span>
+    </label>
+    <p class="m-0">افتح لوحة المساعدة واستمر في الكتابة. تراكب اللوحة الصفحة دون خلفية ، لذلك يظل الحقل متاحًا.</p>
+  </div>
+  <sf-drawer id="drawer-example-help" modal="false" placement="inline-end" size="1/2" heading="مساعدة">
+    <p class="m-0">يظهر العنوان في علامة تبويب المتصفح وفي نتائج البحث.</p>
+  </sf-drawer>
+</div>

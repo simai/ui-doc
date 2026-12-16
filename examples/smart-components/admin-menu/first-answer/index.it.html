@@ -1,0 +1,38 @@
+<div class="page-menu">
+  <sf-admin-menu lang="it" aria-label="Menu">
+    <script type="application/json" data-sf-settings>
+      {"first-answer": {
+        "revision": "1",
+        "current": "sites",
+        "items": [
+          {"key": "sites", "kind": "page", "level": "site", "label": "Siti", "icon": "language", "href": "#/sites"},
+          {"key": "server", "kind": "root", "level": "site", "label": "Server", "icon": "dns", "children": [
+            {"key": "server.services", "kind": "page", "level": "site", "label": "Servizi", "icon": "settings_applications", "href": "#/server/services"}
+          ]}
+        ],
+        "context": {
+          "title": "example.ru",
+          "subtitle": "PHP 8.3",
+          "status": {"text": "Attivo", "status": "success"},
+          "back": {"label": "Tutti i siti", "href": "#/sites"},
+          "groups": [
+            {"label": null, "items": [
+              {"key": "site.overview", "label": "Panoramica", "href": "#/sites/example", "icon": "dashboard"},
+              {"key": "site.files", "label": "File", "href": "#/sites/example/files", "icon": "folder"},
+              {"key": "site.backups", "label": "Backup", "href": "#/sites/example/backups", "icon": "backup", "badge": {"text": "1", "status": "error"}}
+            ]},
+            {"label": "Altro", "items": [
+              {"key": "site.php", "label": "PHP e server web", "href": "#/sites/example/php", "icon": "code"}
+            ]}
+          ],
+          "current": "site.overview"
+        },
+        "person": {"name": "Anna Moretti", "language": "it", "languages": [{"code": "it", "native": "Italiano", "english": "Russian"}]}
+      }}
+    </script>
+  </sf-admin-menu>
+  <div class="page-content">
+    <p class="page-title">example.ru</p>
+    <p class="m-0 color-on-surface-variant">Il menu usa la risposta che il server ha incluso nella pagina. Si apre senza segnaposto e senza accedere alla porta.</p>
+  </div>
+</div>

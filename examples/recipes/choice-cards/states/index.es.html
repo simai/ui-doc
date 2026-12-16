@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/4" aria-busy="true"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton kind="rounded" height="b6" width="100%"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Carga: las opciones dependen de la dirección y los marcadores reservan el espacio de las filas</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="No hay entregas en Ceuta" supporting-text="Recoge el pedido en otra ciudad o escríbenos para buscar un transportista."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">Sin opciones: motivo y siguiente paso</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Pago" layout="list" required invalid error-message="Selecciona un método de pago." items='[{"value":"card","label":"Tarjeta en línea","caption":"Tarjeta de débito, Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"Transferencia inmediata","caption":"Escanea el código QR con la aplicación de tu banco","icon":"qr_code_2"}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Error: falta una opción obligatoria y el mensaje sustituye al texto de ayuda</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Entrega" layout="list" value="courier" items='[{"value":"courier","label":"Mensajería","caption":"Elige la franja de entrega. Te llamaremos una hora antes","price":"3,50 €","term":"2–3 días"},{"value":"post","label":"Correo postal","caption":"Temporalmente no disponible para bombas de más de 20 kg","disabled":true}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Opción no disponible: se atenúa y se indica el motivo</figcaption>
+  </figure>
+</div>

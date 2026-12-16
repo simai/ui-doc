@@ -1,0 +1,25 @@
+<div class="max-w-f8">
+  <sf-menu label="文档" appearance="documentation-tree" items='[
+  {"id":"home","label":"首页","href":"#home","icon":"home"},
+  {"id":"catalog","label":"商品目录","icon":"category","open":true,"children":[
+    {"id":"phones","label":"手机","href":"#phones","current":true},
+    {"id":"laptops","label":"笔记本电脑","href":"#laptops","badge":"12"}
+  ]},
+  {"id":"about","label":"关于我们","icon":"info","children":[
+    {"id":"team","label":"团队","href":"#team"},
+    {"id":"jobs","label":"招聘","href":"#jobs"}
+  ]},
+  {"id":"archive","label":"归档","href":"#archive","icon":"inventory_2","disabled":true}
+]'></sf-menu>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

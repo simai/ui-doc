@@ -1,0 +1,36 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Opening the record: placeholders occupy the fields</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="Save"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Cancel"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Saving: the busy button prevents a second submission</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="Page URL" invalid error-message="Use letters A–Z, numbers, and hyphens only." default-value="fall sale"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">One error: focus the field directly without showing a summary</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Not saved: 12 errors" supporting-text="Check the General, Search, and Access tabs for errors." action-text="Go to first error" action="first"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Multiple errors: show a summary and link to the first one</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Anna Kotova edited this record at 14:32" supporting-text="Your changes are still in the form and haven’t been saved." action-text="View her version" action="theirs" secondary-action-text="Save my version" secondary-action="mine"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Conflicting edit: offer two actions</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="Not saved: no connection" supporting-text="Your changes are still in the form." action-text="Retry" action="retry" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Offline: the toast stays until dismissed and the form keeps your edits</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Only a section editor can edit this record" supporting-text="You can read the fields but can’t change them."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Read-only access: show an alert and read-only fields</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="Saved" action-text="Undo" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Saved: the message closes after 5 seconds</span>
+    </div>
+  </div>
+</div>

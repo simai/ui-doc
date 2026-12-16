@@ -1,0 +1,8 @@
+<form id="choice-form" class="flex flex-col gap-4">
+  <sf-input-choice layout="list" label="Livraison" name="delivery" required items='[{"value": "courier", "label": "Par coursier", "caption": "Livraison sur le créneau de votre choix", "price": "350 RUB", "term": "2–3 jours"}, {"value": "pickup", "label": "Point relais", "caption": "Plus de 2 000 points relais dans le pays", "price": "150 RUB", "term": "1–2 jours"}]'></sf-input-choice>
+  <sf-input-choice label="Où conserver les sauvegardes ?" name="targets" multiple value="local" items='[{"value": "local", "label": "Sur ce serveur", "caption": "Accès rapide, mais les sauvegardes seront perdues si le serveur tombe en panne"}, {"value": "s3", "label": "Stockage externe S3", "caption": "Sur un espace distinct du serveur"}]'></sf-input-choice>
+  <div class="flex gap-2">
+    <sf-button native-type="submit" text="Envoyer"></sf-button>
+    <sf-button native-type="reset" appearance="outline" scheme="on-surface" text="Réinitialiser"></sf-button>
+  </div>
+</form>

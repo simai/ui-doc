@@ -1,0 +1,22 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container" data-sf-drawer-dock-host>
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-blocks">
+        <span class="sf-button-text-container">Blocchi</span>
+      </button>
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-properties">
+        <span class="sf-button-text-container">Proprietà</span>
+      </button>
+    </div>
+    <h3 class="m-0">Pagina nell’editor</h3>
+    <p class="m-0">Apri entrambi i pannelli. Su uno schermo largo la pagina si sposta e rimane interamente visibile. Su uno schermo stretto il pannello si sovrappone alla pagina.</p>
+    <p class="m-0">Puoi usare la pagina anche con i pannelli aperti: lo sfondo resta visibile e il focus può uscire dai pannelli.</p>
+    <p class="m-0">Per vedere come si sposta la pagina, apri l’esempio a schermo intero.</p>
+  </div>
+  <sf-drawer id="drawer-example-blocks" docked placement="inline-start" size="1/2" heading="Blocchi">
+    <p class="m-0">Libreria dei blocchi.</p>
+  </sf-drawer>
+  <sf-drawer id="drawer-example-properties" docked placement="inline-end" size="1/2" heading="Proprietà">
+    <p class="m-0">Proprietà del blocco selezionato.</p>
+  </sf-drawer>
+</div>

@@ -1,0 +1,21 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="order-state" size="1/2" aria-label="ردّ الخادم" value="shipping"
+    items='[{"value":"packed","label":"تم التجهيز"},{"value":"shipping","label":"قيد التوصيل"},{"value":"late","label":"متأخر"},{"value":"cancelled","label":"ملغى"},{"value":"done","label":"تم الاستلام"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1/4">
+    <h3 class="m-0 text-2 weight-medium">الطلب № 48 215</h3>
+    <p class="m-0 text-1/2 color-on-surface-variant">من 12 نوفمبر · 5٬070 ر.س. · مع مندوب</p>
+  </div>
+  <div id="order-notice"></div>
+  <div class="query-container">
+    <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">أين طلبي؟</h4>
+        <sf-steps id="order-steps" layout="column" aria-label="حالة الطلب"></sf-steps>
+      </div>
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">السجل</h4>
+        <sf-list-timeline id="order-history" now="2026-11-14T15:00:00+03:00" collapse="3" label="سجل الطلب"></sf-list-timeline>
+      </div>
+    </div>
+  </div>
+</div>

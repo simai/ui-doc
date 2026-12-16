@@ -1,0 +1,23 @@
+<div id="final-root" data-sf-overlay-container data-sf-density="compact">
+  <div class="flex flex-col gap-2 items-cross-start">
+    <section class="sf-card w-full max-w-h0" aria-labelledby="final-heading">
+      <h2 id="final-heading" class="m-0 text-1 weight-medium">サイトの削除</h2>
+      <p class="m-0 color-on-surface-variant">サイトを削除 shop-example すべてのファイル、データベース、バックアップ.</p>
+      <div><sf-button lang="ja" status="danger" appearance="outline" icon-start="delete" text="サイト削除" data-sf-modal-open="final-modal"></sf-button></div>
+    </section>
+    <p id="final-result" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+  </div>
+  <sf-modal lang="ja" modal-id="final-modal" heading="サイト削除 shop-example?" show-footer="false" width="var(--sf-g4)">
+    <form slot="content" data-final-form class="flex flex-col" novalidate>
+      <div class="bg-surface-container radius-surface p-1 flex flex-col gap-1/2">
+        <p class="m-0">サイトが離れる, 3 データベース, 1,2 GBファイルと 14 バックアップ:訪問者にエラーが表示されます。 404.</p>
+        <p class="m-0 weight-medium">返すことはできない。.</p>
+      </div>
+      <div class="m-top-2"><sf-input lang="ja" name="confirm" label="確認するには、入力してください。 shop-example" autocomplete="off" error-message="入力 shop-example — 削除を確認する"></sf-input></div>
+      <div class="m-top-3 flex flex-wrap gap-2">
+        <sf-button lang="ja" native-type="submit" status="danger" text="サイト削除"></sf-button>
+        <sf-button lang="ja" appearance="ghost" scheme="on-surface" text="キャンセル" data-sf-modal-close="final-modal"></sf-button>
+      </div>
+    </form>
+  </sf-modal>
+</div>

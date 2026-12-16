@@ -47,6 +47,7 @@
             "@docs:composition:check",
             "@php scripts/audit-examples.php",
             "@php scripts/audit-russian-content.php",
+            "node scripts/audit-localized-code.mjs",
             "@php scripts/audit-catalog-groups.php",
             "@docs:reachable:check",
             "@docs:tokens:check",
@@ -74,7 +75,10 @@
             "@php scripts/audit-guide-redirects.php",
             "@php scripts/audit-reference-separation.php"
         ],
-        "docs:build": "@php scripts/build-documentation.php",
+        "docs:build": [
+            "Composer\\Config::disableProcessTimeout",
+            "@php scripts/build-documentation.php"
+        ],
         "docs:ai:check": "@php scripts/export-ai-documentation.php --check",
         "docs:reachable:check": "@php scripts/audit-every-page-is-reachable.php",
         "docs:tokens:build": "node scripts/build-token-reference.mjs",

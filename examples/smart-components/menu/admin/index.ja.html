@@ -1,0 +1,39 @@
+<div data-sf-density="compact" style="max-inline-size: var(--sf-f6)">
+  <sf-menu label="アドミン画面のセクション" appearance="navigation" collapse="none" current="goods" items='[
+    {"id": "dash", "label": "ワークデスク", "icon": "space_dashboard", "href": "#dash"},
+    {"group": true, "id": "g-shop", "label": "ショップ", "items": [
+      {"id": "orders", "label": "注文", "icon": "receipt_long", "href": "#orders", "badge": "12"},
+      {"id": "goods-root", "label": "カタログ", "icon": "inventory_2", "children": [
+        {"id": "goods", "label": "商品", "href": "#goods"},
+        {"id": "cats", "label": "カテゴリ", "href": "#cats"},
+        {"id": "prices", "label": "価格と在庫", "href": "#prices"}
+      ]},
+      {"id": "clients", "label": "クライアント", "icon": "group", "href": "#clients"},
+      {"id": "promo", "label": "マーケティング", "icon": "sell", "children": [
+        {"id": "discounts", "label": "割引", "href": "#discounts"},
+        {"id": "coupons", "label": "プロモコード", "href": "#coupons"}
+      ]}
+    ]},
+    {"group": true, "id": "g-site", "label": "サイト", "items": [
+      {"id": "pages", "label": "ページ", "icon": "description", "href": "#pages"},
+      {"id": "news", "label": "ニュース", "icon": "newspaper", "href": "#news", "badge": "3"}
+    ]},
+    {"group": true, "id": "g-system", "label": "システム", "items": [
+      {"id": "settings", "label": "設定", "icon": "settings", "children": [
+        {"id": "general", "label": "総則", "href": "#general"},
+        {"id": "users", "label": "ユーザーと権限", "href": "#users"}
+      ]}
+    ]}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // 例はサイトの動作を彷彿させます。プレスが現在のページを移動させます。
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

@@ -1,144 +1,56 @@
 ---
-title: "2.3 AssetManager.php — Генерация и сборка асетов"
-description: "2.3 AssetManager.php — Генерация и сборка асетов"
----
-
-# 2.3 AssetManager.php — Генерация и сборка асетов
-
-## Назначение
-
-**`AssetManager`** — это **ядро логики генерации, подключения и кэширования JS и CSS файлов** в SFLoader.  
-Он собирает ассеты из фреймворков и компонентов, объединяет их в бандлы, создаёт `.gz` версии, и подключает их к
-страницам.
-
-## Основная структура
-
-| class AssetManager
-{
-    public array $components \= \[\];
-    public array $frameworksFiles \= \[\];
-    public array $frameworkHash \= \[\];
-    public array $frameworks \= \[\];
-    public array $gzipSupport \= \[\];
-    public array $contentPerPages \= \[\];
-    public bool $isTemp \= false;
-    ...
-} |
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-`$components` — обычные плагины;
-
-`$frameworksFiles` — ассеты фреймворков;
-
-`$contentPerPages` — кастомные бандлы на основе страницы;
-
-`$isTemp` — флаг временного режима (используется в **`vUseMergeConfigGenerate()`**).
-
-## Методы добавления ассетов
-
-### `addJs($path, $isFramework = false)`
-
-### `addCss($path, $isFramework = false)`
-
-### `addString($string, $isFramework = false)`
-
-* Добавляют JS, CSS или строку (`&lt;script&gt;...&lt;/script&gt;`, `&lt;style&gt;...&lt;/style&gt;`);
-* В зависимости от флага `$isFramework` — кладут в `$frameworksFiles` или `$components`.
-
-## Метод renderAll($name = '', $onlyPaths = false)
-
-* Главный метод генерации финального вывода;
-* При `$name` — рендерит только указанный фреймворк;
-* Иначе вызывает `renderAllBundles()` — сборку всех плагинов и компонент.
-
-## Метод renderAllBundles($onlyPaths = false)
-
-* Объединяет все JS и CSS из `$components`;
-* Вызывает **`bundle()`** для создания файлов;
-* Возвращает:
-    * массив путей (если `$onlyPaths = true`);
-    * или HTML-теги `&lt;script&gt;`, `&lt;link&gt;`.
-
-## Метод bundle($onlyPaths = false)
----
-extends: _core._layouts.documentation
-section: content
-title: 2.3 AssetManager.php — Asset generation and bundling
-description: 2.3 AssetManager.php — Asset generation and bundling
+title: "2.3 AssetManager.php — Asset generation and bundling"
+description: "How the legacy SFLoader builds JavaScript and CSS bundles, caches smart-component templates, and reuses assets on subsequent requests."
 ---
 
 # 2.3 AssetManager.php — Asset generation and bundling
 
-## Purpose
+This page documents the legacy SFLoader. Its PHP classes manage framework assets, page-specific bundles, and smart-component templates.
 
-**`AssetManager`** is the **core of JS/CSS generation, connection, and caching** in SFLoader. It collects assets from
-frameworks and components, bundles them, creates `.gz` versions, and connects them to pages.
+## AssetManager
 
-## Main structure
+`AssetManager` collects JavaScript and CSS from frameworks and components, writes bundles and optional gzip copies, and adds the assets to the page.
 
-| class AssetManager { public array $components = []; public array $frameworksFiles = []; public array $frameworkHash = []; public array $frameworks = []; public array $gzipSupport = []; public array $contentPerPages = []; public bool $isTemp = false; ... } |
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+### Properties
 
-`$components` — regular plugins.
+```php
+class AssetManager
+{
+    public array $components = [];
+    public array $frameworksFiles = [];
+    public array $frameworkHash = [];
+    public array $frameworks = [];
+    public array $gzipSupport = [];
+    public array $contentPerPages = [];
+    public bool $isTemp = false;
+    // …
+}
+```
 
-`$frameworksFiles` — framework assets.
+`$components` holds assets for regular plugins, `$frameworksFiles` holds framework assets, and `$contentPerPages` holds custom bundles for individual pages. `vUseMergeConfigGenerate()` uses `$isTemp` to select temporary mode. The loader uses `/cache` for normal output and `/temp` for temporary output.
 
-`$contentPerPages` — per-page custom bundles.
+### Register assets
 
-`$isTemp` — temp-mode flag (used in **`vUseMergeConfigGenerate()`**).
+| Method | Input |
+| --- | --- |
+| `addJs($path, $isFramework = false)` | Path to a JavaScript file |
+| `addCss($path, $isFramework = false)` | Path to a CSS file |
+| `addString($string, $isFramework = false)` | Inline markup, such as `<script>…</script>` or `<style>…</style>` |
 
-## Methods to add assets
+With `$isFramework` set to `true`, these methods add the asset to `$frameworksFiles`. Otherwise, they add it to `$components`.
 
-### `addJs($path, $isFramework = false)`
+### Render and bundle assets
 
-### `addCss($path, $isFramework = false)`
+- `renderAll($name = '', $onlyPaths = false)` generates the final output. If you supply a framework name, it renders that framework alone. Otherwise, it calls `renderAllBundles()`.
+- `renderAllBundles($onlyPaths = false)` groups the JavaScript and CSS in `$components` and calls `bundle()` to write the files. Set `$onlyPaths` to `true` to get an array of paths. By default the method returns HTML tags for scripts and stylesheets.
+- `bundle($onlyPaths = false)` hashes the content with `md5()` and looks for `bundle-<hash>.js` and `bundle-<hash>.css`. It writes missing files, generates gzip copies when required, and returns paths or HTML.
+- `getGzip($filePath, $content)` creates a `.gz` copy of a file. The manager records gzip support in `$gzipSupport[$path]` and uses compression when enabled and supported by the server.
+- `getIdenticalHashFiles($prefix, $extension)` finds existing files with the same hash so that the manager can reuse them.
+- `unlinkFiles($files, $keep)` removes obsolete files during updates or bundling, retaining the files specified by `$keep`.
 
-### `addString($string, $isFramework = false)`
+### Reuse bundles for the current page
 
-* Add JS, CSS, or string (`&lt;script&gt;...&lt;/script&gt;`, `&lt;style&gt;...&lt;/style&gt;`).
-* With `$isFramework`, place into `$frameworksFiles` or `$components`.
-
-## Method `renderAll($name = '', $onlyPaths = false)`
-
-* Main method for generating final output.
-* With `$name`, renders only the specified framework.
-* Otherwise calls `renderAllBundles()` to bundle all plugins/components.
-
-## Method `renderAllBundles($onlyPaths = false)`
-
-* Merges all JS/CSS from `$components`.
-* Calls **`bundle()`** to create files.
-* Returns either an array of paths (if `$onlyPaths = true`) or `&lt;script&gt;` / `&lt;link&gt;` tags.
-
-## Method `bundle($onlyPaths = false)`
-
-* Generates a content hash (`md5()`).
-* Checks if files already exist:
-    * `bundle-&lt;hash&gt;.js`
-    * `bundle-&lt;hash&gt;.css`
-* If not, creates files and writes content.
-* Creates GZIP versions (`.gz`) if needed.
-* Returns path or HTML.
-
-## Method `getGzip($filePath, $content)`
-
-* Creates a `.gz` version of given files.
-
-## Method `getIdenticalHashFiles($prefix, $extension)`
-
-* Checks whether files with the same hash already exist.
-* Helps avoid unnecessary recreation.
-
-## Method `unlinkFiles($files, $keep)`
-
-* Deletes files while keeping `$keep` files.
-* Used during updates or bundling.
-
-## Method `findPageBundles()`
-
-* Checks cache using the current `pageHash`.
-* If `.js`/`.css` bundles exist, attaches them.
-* Also injects:
+`findPageBundles()` uses the current `pageHash` to look up cached JavaScript and CSS bundles. When it finds them, it adds them to the page and emits the following script:
 
 ```html
 <script>
@@ -147,11 +59,7 @@ frameworks and components, bundles them, creates `.gz` versions, and connects th
 </script>
 ```
 
-## Purpose of `window.BUNDLE_LOADED` and `window.BUNDLE_ID`
-
-### `window.BUNDLE_LOADED`
-
-In the plugin `init()` method:
+The client checks `window.BUNDLE_LOADED` in its `init()` method:
 
 ```js
 this.firstLoad = !window.BUNDLE_LOADED;
@@ -160,70 +68,22 @@ if (this.firstLoad) {
 }
 ```
 
-If `BUNDLE_LOADED === true`:
+When the server has already included the bundle, the loader reads the plugin list from `localStorage` and renders without requesting all the assets again. The backend generates temporary content only if needed. On a first load, the client shows the preloader and requests the assets from `loader.php?a=...`.
 
-* The bundle is already connected by the server (`AssetManager::findPageBundles()`).
-* No need to fetch all assets via Ajax.
-* Loader pulls plugins from localStorage and renders.
-* Backend generates only the temp part if needed.
+`window.BUNDLE_ID` contains the page hash generated by the server. The client first looks up the plugin list using its URL hash. If the list is missing or the server sent a different hash, it tries the server's bundle ID:
 
-If `BUNDLE_LOADED !== true`:
+```js
+let plugins = localStorage.getItem(`SF_PLUGIN_LIST-${this.urlHash}`);
+if (!plugins || window.BUNDLE_ID !== this.urlHash) {
+    plugins = localStorage.getItem(`SF_PLUGIN_LIST-${window.BUNDLE_ID}`);
+}
+```
 
-* Preloader is shown.
-* A full request to the server (`loader.php?a=...`) runs to build assets.
-
-### `window.BUNDLE_ID`
-
-Holds the unique page hash (`pageHash`) generated on the server.
-
-Used in `SFLoaderPlugin` to:
-
-* match the current page with cache in **localStorage**;
-* load plugins if the hash differs;
-* compare whether cache aligns with the current page structure.
-
-#### Example
-
-| let plugins = localStorage.getItem(`SF_PLUGIN_LIST-${this.urlHash}`) if (!plugins || window.BUNDLE_ID !== this.urlHash) { plugins = localStorage.getItem(`SF_PLUGIN_LIST-${window.BUNDLE_ID}`) } |
-| :---- |
-
-#### Summary
-
-These variables allow you to:
-
-* avoid reloading JS/CSS;
-* skip the preloader when not needed;
-* improve performance and stability of loading;
-* know exactly which plugins were already connected.
-
-## GZIP support
-
-* Stores info in `$gzipSupport[$path]`.
-* Used during generation if compression is enabled and supported by the server.
-
-## Used in
-
-* **`LoaderAsset::renderAll()`** and **`render()`** — to output HTML.
-* **`Loader::vUseGenerate()`** and **`vUseMergeConfigGenerate()`** — as the basis for generation.
-* **`checkSmartCache()`** — connecting smart cache (`smart/&lt;pageHash&gt;/js.js`).
-
-## Summary
-
-**`AssetManager`** is:
-
-* the generator of final assets;
-* an optimizer and cacher (via hashes and gzip);
-* working in normal (`/cache`) and temp (`/temp`) modes;
-* supporting separation by components and frameworks.
+`LoaderAsset::renderAll()` and `render()` use the manager to emit HTML. `Loader::vUseGenerate()` and `vUseMergeConfigGenerate()` use it to generate assets, and `checkSmartCache()` uses it to include cached files such as `smart/<pageHash>/js.js`.
 
 ## 2.2 LoaderAsset.php — Asset manager
 
-## Purpose
-
-**`LoaderAsset`** is the **proxy between the loader system and the lower-level asset manager (`AssetManager`)**. It
-controls framework connections, JS/CSS loading, smart-component cache checks, and provides access to `AssetManager`.
-
-## Main structure
+`LoaderAsset` gives the rest of the loader access to `AssetManager`. It loads frameworks, registers JavaScript and CSS, and checks the smart-component cache.
 
 ```php
 class LoaderAsset
@@ -235,103 +95,36 @@ class LoaderAsset
 }
 ```
 
-* Implemented as `Singleton (getInstance())`.
-* Stores the AssetManager instance in `$this->assetManager`.
+`LoaderAsset::getInstance()` returns the same instance on each call. The instance keeps its asset manager in `$this->assetManager`.
 
-## Method `getInstance()`
+### Load a framework
 
-Returns the same **`LoaderAsset`** instance:
+`load($framework, $types = null, $version = 'default')` reads `/simai/config/.asset.config.php`, looks up the files for the requested framework and version, and returns the paths it registered. The loader can prefix paths with `/simai`.
 
-```php
-LoaderAsset::getInstance()
-```
+The protected `fetchComponents()` method walks the configuration, checks file extensions, and passes each entry to `addJs()`, `addCss()`, or `addString()` according to its type.
 
-Allows centralized asset manager usage across the system.
+### Reuse cached files
 
-## Method `load($framework, $types = null, $version = 'default')`
+`getCoreHash($name, $cache_path)` looks in `/cache/loader/` for framework files named `core-<hash>.js` or `core-<hash>.css` and returns their paths if present. For example, `Loader::init()` can include a cached core bundle without rebuilding it.
 
-Loads the specified framework by name:
-
-* Reads /simai/config/.asset.config.php.
-* Looks for structure at `$framework → version → file[]`.
-* Passes each file to AssetManager->addJs(), addCss(), or addString() depending on type (script, style, string).
-* Can apply the /simai prefix to paths.
-* Returns an array of connected paths.
-
-### **Method `fetchComponents()`**
-
-Protected, called from `load()`:
-
-* Iterates asset config structure.
-* Checks file extensions.
-* Adds files to AssetManager.
-* Supports styles, scripts, strings.
-
-## Method `getCoreHash($name, $cache_path)`
-
-* Gets the hash file for the specified framework:
-    * `core-&lt;hash&gt;.js`
-    * `core-&lt;hash&gt;.css`
-* Checks for these files in `/cache/loader/`.
-* If present, returns their paths.
-* Used, for example, in **`Loader::init()`** to insert the core bundle without rebuilding.
-
-## Method `checkSmartCache()`
-
-Checks if a smart-component cache exists:
-
-* Path: `/simai/cache/smart/&lt;pageHash&gt;/`.
-* If `js.js` and/or `css.css` are found, they are attached as assets:
+`checkSmartCache()` looks in `/simai/cache/smart/<pageHash>/` for `js.js` and `css.css`. It registers whichever files exist:
 
 ```php
 $this->assetManager->addJs(...);
 $this->assetManager->addCss(...);
 ```
 
-Avoids regenerating templates and speeds up loading.
+### Render assets
 
-## Method `render(string|array $path)`
+`render(string|array $path)` accepts a single path or an array of paths and writes the corresponding `<script>` or `<link>` tags directly to the HTML response. Templates, themes, and dynamic loading can all use this entry point. `Loader::init()` uses the manager when loading frameworks and cached files. `Loader::vUseGenerate()` and `vUseMergeConfigGenerate()` use it to produce their final output.
 
-Accepts a path string or array and:
+## 2.4 TemplateLoader.php — Smart-component templates
 
-* Generates HTML `&lt;script&gt;` or `&lt;link&gt;` tags.
-* Outputs them directly in the HTML response.
+`TemplateLoader` loads and saves smart-component templates, prepares the `fakeTemplates` inserted into the client DOM, and generates `js.js` and `css.css`. The server uses it when building the client response in `Loader::vUseMergeConfigGenerate()`.
 
-## Used in
+### Read and update templates
 
-* **`Loader::init()`** — to load the framework and connect ready caches.
-* **`Loader::vUseGenerate()`** and **`vUseMergeConfigGenerate()`** — to generate final output.
-* Templates, themes, dynamic loading.
-
-## Summary
-
-**`LoaderAsset`** is:
-
-* the layer between logic and **`AssetManager`**;
-* a tool for connecting frameworks, cache, and core bundles;
-* the store/delegator of all JS/CSS resources;
-* the main access point to **`AssetManager`** in the project.
-
-## 2.4 TemplateLoader.php — Working with smart-component templates
-
-## Purpose
-
-**`TemplateLoader`** is responsible for:
-
-* loading and saving smart-component templates;
-* generating `js.js` and `css.css` from templates;
-* forming fake templates for DOM insertion;
-* updating template cache when changes occur.
-
-It is used when forming the client response, particularly in **`vUseMergeConfigGenerate()`**.
-
-## Key methods
-
-### **`buildObject($hash): array`**
-
-* Accepts the page hash (`pageHash`).
-* Collects templates from cache and/or temp content.
-* Returns an array:
+`buildObject($hash): array` takes the page hash and collects templates from the cache, temporary content, or both. The response contains these fields:
 
 ```php
 [
@@ -342,103 +135,36 @@ It is used when forming the client response, particularly in **`vUseMergeConfigG
 ]
 ```
 
-### **`getTemplates($path)` and `getFakeTemplates($path)`**
+| Method | What it does |
+| --- | --- |
+| `getTemplates($path)`, `getFakeTemplates($path)` | Read `templates.txt` and `fake.txt` under `/simai/cache/`. |
+| `setTemplates($data, $path)`, `setFakeTemplates(...)` | Save serialized template arrays to the corresponding text files. |
+| `processTemplateData()`, `processCacheData()` | Use `searchDiff()` to detect changes. Merge old and new templates when needed. |
+| `getTemplateFiles($data, $hashDir)` | Collect the CSS and JavaScript paths from the templates for the combined files. |
+| `checkData($data)` | Check whether a file contains a valid serialized array. |
 
-* Load templates from templates.txt and fake.txt under /simai/cache/.
+### Store and clean up cached assets
 
-### **`setTemplates($data, $path)` and `setFakeTemplates(...)`**
+`setCachedFiles($hashDir, $data)` stores templates under `/simai/cache/smart/<hash>/` and combines and minifies their assets into `js.js` and `css.css`. The loader reuses these files on subsequent visits when the page hash matches.
 
-* Save serialized template arrays into .txt files.
-
-### **`processTemplateData()` / `processCacheData()`**
-
-* Update templates if differences are found.
-* Use `searchDiff()` to detect changes.
-* Merge old and new templates when needed.
-
-### **`getTemplateFiles($data, $hashDir)`**
-
-* **Builds an array of CSS and JS paths derived from smart-component templates.**
-* **Used when generating unified js.js and css.css.**
-
-## **`setCachedFiles($hashDir, $data)`**
-
-* Stores templates in /simai/cache/smart/&lt;hash&gt;/.
-* Minifies and merges files.
-* Creates:
-    * js.js
-    * css.css
-
-## Minification
-
-Uses **`MatthiasMullie\Minify`**:
+`setFileData($data, $path, $type)` uses the following minifiers:
 
 ```php
 use MatthiasMullie\Minify\CSS;
 use MatthiasMullie\Minify\JS;
 ```
 
-Minification is performed in **`setFileData($data, $path, $type)`**.
-
-## Caching by `pageHash`
-
-* Templates are cached under /cache/smart/&lt;hash&gt;/.
-* On subsequent loads, templates are taken from there.
-* If the hash matches, regeneration is skipped.
-
-## Cleanup
-
-#### **`clear()`**
-
-* Removes templates.txt.
-
-#### **`removeDirectory($dir)`**
-
-* Deletes the smart/&lt;hash&gt; directory (including stale ones).
-
-## **Safety**
-
-### **`checkData($data)`**
-
-* Checks whether the file is a valid serialized array.
-
-## **Used**
-
-* `Loader::vUseMergeConfigGenerate()` → template generation.
-* Smart-component server logic.
-* To store `fakeTemplates` → inserted into the client DOM.
+`clear()` removes `templates.txt`. `removeDirectory($dir)` removes an entire `smart/<hash>` directory and can be used to delete stale caches.
 
 ## 2.7 LoaderFile.php — File search and filtering
 
-## Purpose
+`LoaderFile` finds files in a directory when `Loader.php` and `AssetManager` build assets. Its main method is `getList($dir, $arSearchFileType = false, $arIgnoreFile = false, $sortFlag = true): array`.
 
-**`LoaderFile`** is a **helper class** providing a method to get a file list from a directory with filtering. It is used
-to find JS/CSS files when building assets in `Loader.php` and **`AssetManager`**.
+| Parameter | Meaning |
+| --- | --- |
+| `$dir` | Absolute or relative directory path |
+| `$arSearchFileType` | Extensions to include, for example `['js', 'css']` |
+| `$arIgnoreFile` | Substrings that exclude matching filenames, for example `['.map']` |
+| `$sortFlag` | Whether to sort the results. Defaults to `true`. |
 
-## Main method
-
-**`getList($dir, $arSearchFileType = false, $arIgnoreFile = false, $sortFlag = true): array`**
-
-### Arguments
-
-| Parameter             | Description                                                               |
-|:----------------------|:--------------------------------------------------------------------------|
-| **$dir**              | Absolute or relative directory path                                      |
-| **$arSearchFileType** | List of extensions needed, e.g., `['js', 'css']`                         |
-| **$arIgnoreFile**     | Substring filters to exclude files (e.g., `['.map']`)                    |
-| **$sortFlag**         | Whether to sort results (default `true`)                                 |
-
-## Behavior
-
-1. If the path is not absolute, it is prefixed with `$_SERVER["DOCUMENT_ROOT"]`.
-2. Runs **`opendir($dir)`** and iterates files.
-3. Skips `.` and `..`.
-4. Applies extension filters.
-5. Applies substring filters on filenames.
-6. Returns an array of files.
-
-## Used in
-
-* **`Loader::getMinFile()`** — to find `.js`.
-* **`Loader::getMinFileCss()`** — to find `.css`.
-* Other parts needing a filtered file list from a component folder.
+For a relative path, the method prefixes `$dir` with `$_SERVER["DOCUMENT_ROOT"]`. It opens the directory with `opendir($dir)`, skips `.` and `..`, applies the extension and filename filters, and returns the list. `Loader::getMinFile()` uses it to find JavaScript, and `Loader::getMinFileCss()` uses it to find CSS. Other callers can use the same filters to list files in a component directory.

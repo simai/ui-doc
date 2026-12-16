@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-3" data-sf-density="compact">
+  <sf-header-page lang="ja" heading="サイト" count="9">
+    <sf-breadcrumbs lang="ja" slot="path" aria-label="ページのパス" items='[{"label":"ホスティング","href":"#hosting"},{"label":"サイト"}]'></sf-breadcrumbs>
+    <sf-button lang="ja" slot="actions" appearance="outline" scheme="on-surface" icon-start="download" text="エクスポート"></sf-button>
+    <sf-button lang="ja" slot="actions" icon-start="add" text="サイトを作成"></sf-button>
+  </sf-header-page>
+  <div class="flex flex-col md:flex-row gap-2 md:items-cross-center">
+    <sf-input lang="ja" id="sites-search" root-class="flex-1 min-w-0" input-type="search" icon-start="search" placeholder="サイト名またはドメイン" aria-label="サイトを検索"></sf-input>
+    <sf-segmented lang="ja" id="sites-state" aria-label="表示するサイト" value="all" items='[{"value":"all","label":"すべて","count":9},{"value":"problems","label":"問題あり","count":4}]'></sf-segmented>
+  </div>
+  <sf-list lang="ja" id="sites" label="サイト">
+    <sf-empty-state lang="ja" slot="empty" id="sites-empty" kind="nothing-found" size="1/2" heading-level="3" text="検索語を変更するか、すべてのサイトを表示してください。"></sf-empty-state>
+  </sf-list>
+</div>

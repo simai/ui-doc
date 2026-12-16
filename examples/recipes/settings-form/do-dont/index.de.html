@@ -1,0 +1,57 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Richtig</b> – „Abbrechen“ ist eine zurückhaltende Aktion ohne Folgen für gespeicherte Daten</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button text="Speichern"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="Abbrechen"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Ungünstig</b> – Rot signalisiert Löschen oder andere kritische Folgen</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button text="Speichern"></sf-button>
+        <sf-button status="danger" text="Abbrechen"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Richtig</b> – die Meldung unter dem Feld erklärt die nötige Korrektur</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input label="Name der Website" required invalid error-message="Geben Sie einen Namen ein. Er erscheint in der Browser-Registerkarte."></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Ungünstig</b> – der allgemeine Fehlerhinweis zeigt das betroffene Feld nicht</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-alert status="error" title="Das Formular enthält Fehler"></sf-alert>
+        <sf-input label="Name der Website" required></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Richtig</b> – Beschriftung oberhalb des Felds, Eingabebeispiel im Feld</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input label="Adresse" placeholder="https://example.de"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Ungünstig</b> – die Beschriftung verschwindet bei der Eingabe</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input placeholder="Website-Adresse" aria-label="Website-Adresse"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Richtig</b> – der Abschnitt liegt in einer Karte, die Felder haben eine Umrandung</span></figcaption>
+      <div class="flex-1 p-2 bg-surface-area">
+        <section class="sf-card" aria-label="E-Mail-Adresse für Benachrichtigungen">
+          <sf-input name="right-mail" label="E-Mail-Adresse für Benachrichtigungen" input-type="email" default-value="admin@nord-wind.ru"></sf-input>
+        </section>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Ungünstig</b> – ein gefülltes Feld direkt auf grauem Hintergrund</span></figcaption>
+      <div class="flex-1 p-2 bg-surface-area">
+        <sf-input appearance="filled" name="wrong-mail" label="E-Mail-Adresse für Benachrichtigungen" input-type="email" default-value="admin@nord-wind.ru"></sf-input>
+      </div>
+    </figure>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="order-state" size="1/2" aria-label="Resposta do servidor" value="shipping"
+    items='[{"value":"packed","label":"Embalado"},{"value":"shipping","label":"Saiu para entrega"},{"value":"late","label":"Atrasado"},{"value":"cancelled","label":"Cancelado"},{"value":"done","label":"Recebido"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1/4">
+    <h3 class="m-0 text-2 weight-medium">N.o de ordem 48215</h3>
+    <p class="m-0 text-1/2 color-on-surface-variant">a partir de 12 de novembro · R$ 5.070,00 · por correio</p>
+  </div>
+  <div id="order-notice"></div>
+  <div class="query-container">
+    <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">Ordem da trilha</h4>
+        <sf-steps id="order-steps" layout="column" aria-label="Status do pedido"></sf-steps>
+      </div>
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">Histórico</h4>
+        <sf-list-timeline id="order-history" now="2026-11-14T15:00:00+03:00" collapse="3" label="Histórico de pedidos"></sf-list-timeline>
+      </div>
+    </div>
+  </div>
+</div>

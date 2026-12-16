@@ -1,0 +1,25 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="table-state" size="1/2" aria-label="列表状态" value="ready"
+    items='[{"value":"ready","label":"记录"},{"value":"filtered","label":"筛选: 2"},{"value":"nothing","label":"无结果"},{"value":"loading","label":"加载中"},{"value":"error","label":"错误"}]'></sf-segmented></div>
+  <div class="flex flex-wrap items-cross-center gap-1">
+    <div class="grow min-w-0 max-w-g6">
+      <sf-input id="search" appearance="filled" icon-start="search" input-type="search" clearable placeholder="按名称或货号搜索" aria-label="搜索商品"></sf-input>
+    </div>
+    <div class="flex flex-wrap items-cross-center gap-1/3">
+      <sf-settings id="filter" look="panel" apply="button" label="筛选">
+        <sf-button id="filter-button" appearance="outline" scheme="on-surface" icon-start="filter_list" text="筛选"></sf-button>
+      </sf-settings>
+      <sf-settings id="columns" look="panel" search label="列与列表视图">
+        <sf-button-icon icon="view_column" appearance="outline" scheme="on-surface" aria-label="列与列表视图"></sf-button-icon>
+      </sf-settings>
+      <sf-button id="views" appearance="outline" scheme="on-surface" icon-end="arrow_drop_down" text="全部商品"></sf-button>
+    </div>
+    <div class="flex flex-wrap items-cross-center gap-1/3 m-inline-start-auto">
+      <sf-segmented id="layout" aria-label="列表视图" value="table"
+        items='[{"value":"table","label":"表格","icon":"table_rows"},{"value":"list","label":"列表","icon":"view_agenda"}]'></sf-segmented>
+      <sf-button id="add" icon-start="add" text="添加商品" split
+        menu='[{"id":"section","text":"添加分类","icon":"create_new_folder"},{"id":"import","text":"从文件导入","icon":"upload_file"}]'></sf-button>
+    </div>
+  </div>
+  <sf-view-table id="goods" toolbar="false" layout="table" layout-switch="false" size="1" row-actions-visible="hover" quick-actions="edit,view,delete" aria-label="商品"></sf-view-table>
+</div>

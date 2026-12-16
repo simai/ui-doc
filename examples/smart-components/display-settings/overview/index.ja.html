@@ -1,0 +1,118 @@
+<div class="flex flex-col gap-4 query-container">
+  <div class="p-1 bg-surface-container border-bottom-1 border-outline-variant">
+    <sf-display-settings label="弱視の方向けの表示設定"></sf-display-settings>
+  </div>
+
+  <sf-header-site>
+    <a slot="brand" href="#library-top"><span class="weight-medium">サドービー ライブラリ</span></a>
+    <nav aria-label="サイトのセクション">
+      <a href="#library-news">ニュース</a>
+      <a href="#library-events">イベント</a>
+      <a href="#library-hours">業務時間</a>
+      <a href="#library-form">記録</a>
+    </nav>
+  </sf-header-site>
+
+  <sf-breadcrumbs id="library-top" aria-label="ページへのパス" items='[{"label":"ホーム","href":"#library-top"},{"label":"読者様","href":"#library-news"},{"label":"春のプログラム"}]'></sf-breadcrumbs>
+
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-center">
+    <div class="flex flex-col gap-2 min-w-0">
+      <h2 class="text-5 m-0">図書館の春のプログラム</h2>
+      <p class="text-2 m-0 color-on-surface-variant">成人および子ども向けの講義・クラブ・ワークショップ。入場は無料です。ワークショップは予約が必要です。</p>
+      <div class="flex flex-wrap gap-1 items-center">
+        <sf-button appearance="default" scheme="primary" text="予約する" icon-start="edit_calendar"></sf-button>
+        <sf-button appearance="outline" text="すべてのイベント"></sf-button>
+        <sf-button appearance="ghost" text="チケットのチラシをダウンロードする" icon-start="download"></sf-button>
+        <sf-button-icon icon="share" aria-label="共有する"></sf-button-icon>
+        <sf-button appearance="default" scheme="primary" text="スペースがありません" disabled></sf-button>
+      </div>
+    </div>
+    <img class="w-full h-auto radius-surface" width="320" height="180" alt="読書室：本を並べた棚とランプ" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f3c86b'/%3E%3Crect y='120' width='320' height='60' fill='%238a5a2b'/%3E%3Crect x='20' y='20' width='60' height='100' fill='%232e6bd6'/%3E%3Crect x='90' y='20' width='60' height='100' fill='%23d63c5a'/%3E%3Crect x='160' y='20' width='60' height='100' fill='%232e9e6b'/%3E%3Crect x='230' y='20' width='70' height='100' fill='%237a4bd6'/%3E%3Ccircle cx='260' cy='150' r='14' fill='%23fff3c4'/%3E%3C/svg%3E">
+  </div>
+
+  <sf-alert status="info" heading="3月1日から閲覧室は21:00まで開室します" supporting-text="金曜日は19:00までです。毎月最終木曜日は清掃のため休室します。"></sf-alert>
+
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2 min-w-0" id="library-news">
+      <h3 class="text-3 m-0">「読み上げるクラブ」が2グループを募集しています</h3>
+      <p class="m-0 text-1/2 color-on-surface-variant">3月12日・読了時間 3 分</p>
+      <p class="m-0">土曜日に開催されます。 12:00 小部屋で；季節の本は共同で選ぶ。スケジュールは「セクション」で。 <a href="#library-events">«イベント»</a>.</p>
+      <ul class="m-0">
+        <li>まで 12 グループ内の人物;</li>
+        <li>本は全シーズンで提供いたします。;</li>
+        <li>子供向けに 10 年 — 両親と。</li>
+      </ul>
+      <blockquote class="m-0 p-1 bg-surface-container border-inline-start-4 border-primary">«ライブラリ — その静けさを共に守る場所です». <span class="color-on-surface-variant">— レビューコンテンツの書籍から</span></blockquote>
+      <div class="flex flex-wrap gap-1">
+        <sf-badge appearance="tonal" scheme="primary" text="クラブ"></sf-badge>
+        <sf-badge appearance="tonal" scheme="tertiary" text="新作"></sf-badge>
+        <sf-badge appearance="tonal" status="success" text="席がありますです"></sf-badge>
+        <sf-badge appearance="tonal" status="warning" text="残り 3"></sf-badge>
+        <sf-badge appearance="tonal" status="error" text="却下されました"></sf-badge>
+        <sf-tag kind="default" text="クラシカル"></sf-tag>
+      </div>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-alert status="success" heading="申請が承認されました" supporting-text="確認メールは1時間以内に届きますです。"></sf-alert>
+      <sf-alert status="warning" heading="3月30日までに本を返却してください" supporting-text="期限を過ぎると、1 日につき 5 円の延滞料がかかります。"></sf-alert>
+      <sf-alert status="error" heading="工房 15 マートは中止です" supporting-text="新しい日付については、メールで連絡いたします。"></sf-alert>
+      <div class="flex flex-wrap gap-2 items-center">
+        <sf-icon icon="menu_book" label="書籍" size="2"></sf-icon>
+        <sf-icon icon="event" label="スケジュール" size="2"></sf-icon>
+        <sf-icon icon="accessible" label="アクセシブルな環境" size="2"></sf-icon>
+        <sf-icon icon="favorite" filled label="選択済み" size="2"></sf-icon>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid grid-col-1 cq-sm:grid-col-2 gap-2" id="library-events">
+    <article class="sf-card">
+      <img class="w-full h-auto radius-surface" width="320" height="180" alt="本のカバーが並ぶ棚" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23cfe3ff'/%3E%3Crect x='30' y='30' width='40' height='130' fill='%23d63c5a'/%3E%3Crect x='75' y='45' width='40' height='115' fill='%23f3a33b'/%3E%3Crect x='120' y='25' width='40' height='135' fill='%232e9e6b'/%3E%3Crect x='165' y='55' width='40' height='105' fill='%237a4bd6'/%3E%3Crect x='210' y='35' width='40' height='125' fill='%232e6bd6'/%3E%3C/svg%3E">
+      <h4><a href="#library-event-maps">講義「古い地図を読む方法」»</a></h4>
+      <p class="color-on-surface-variant">3月14日 18:30、大ホール。</p>
+    </article>
+    <article class="sf-card">
+      <img class="w-full h-auto radius-surface" width="320" height="180" alt="将棋の盤" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23e8e2d4'/%3E%3Cg fill='%23333'%3E%3Crect x='80' y='20' width='35' height='35'/%3E%3Crect x='150' y='20' width='35' height='35'/%3E%3Crect x='115' y='55' width='35' height='35'/%3E%3Crect x='185' y='55' width='35' height='35'/%3E%3Crect x='80' y='90' width='35' height='35'/%3E%3Crect x='150' y='90' width='35' height='35'/%3E%3Crect x='115' y='125' width='35' height='35'/%3E%3Crect x='185' y='125' width='35' height='35'/%3E%3C/g%3E%3C/svg%3E">
+      <h4><a href="#library-event-chess">将棋クラブ</a></h4>
+      <p class="color-on-surface-variant">毎週火曜日, 17:00, 小さな会議室。</p>
+    </article>
+  </div>
+
+  <div class="overflow-x-auto" id="library-hours">
+    <table class="border-collapse w-full">
+      <thead>
+        <tr><th scope="col" class="p-1 text-start color-on-surface-variant">部署</th><th scope="col" class="p-1 text-start color-on-surface-variant">平日</th><th scope="col" class="p-1 text-start color-on-surface-variant">土曜日</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="p-1">予約</td><td class="p-1">10:00–20:00</td><td class="p-1">11:00–17:00</td></tr>
+        <tr><td class="p-1">読書室</td><td class="p-1">10:00–21:00</td><td class="p-1">11:00–18:00</td></tr>
+        <tr><td class="p-1">アーカイブ</td><td class="p-1">記録に従って</td><td class="p-1">閉じた</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <form class="grid grid-col-1 cq-md:grid-col-2 gap-2" id="library-form" onsubmit="return false">
+    <sf-input label="名前と苗字" value="伊藤 真理"></sf-input>
+    <sf-input label="電話" placeholder="+81 90-0000-0000"></sf-input>
+    <sf-input label="メール" input-type="email" value="maria@" invalid error-message="完全に目的のアドレスを入力してください。たとえば maria@example.com"></sf-input>
+    <sf-dropdown label="工房" placeholder="マスタリーを選択してください">
+      <sf-list-item value="comics" text="子供向けコミック"></sf-list-item>
+      <sf-list-item value="maps" text="古い地図"></sf-list-item>
+    </sf-dropdown>
+    <div class="flex flex-col gap-1">
+      <sf-checkbox label="図書館の利用規則に同意します" checked></sf-checkbox>
+      <sf-switch label="1日後に通知する" checked></sf-switch>
+    </div>
+    <div class="flex flex-col gap-1" role="radiogroup" aria-label="時間">
+      <sf-radio name="library-time" value="am" label="朝, 11:00" checked></sf-radio>
+      <sf-radio name="library-time" value="pm" label="夜, 18:00"></sf-radio>
+    </div>
+  </form>
+
+  <pre class="m-0 p-1 bg-surface-container radius-surface overflow-x-auto text-1/2"><code>&lt;script src="https://library.example/afisha.js"&gt;&lt;/script&gt;</code></pre>
+
+  <footer class="p-2 bg-surface-container color-on-surface-variant">
+    <p class="m-0">サドービー ライブラリ · 中央通り, 12 · <a href="#library-phone">+81 3-0000-0000</a></p>
+    <p class="m-0 text-1/2" id="display-settings-said" role="status"></p>
+  </footer>
+</div>

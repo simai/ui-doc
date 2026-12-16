@@ -1,0 +1,15 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "rights", "level": "info", "text": "للقراءة فقط: يستطيع مسؤول الموقع تعديل هذه الإعدادات.", "source": "الصلاحيات", "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-form label="البريد" labels="start" readonly readonly-reason="يستطيع مسؤول الموقع تعديل إعداداته.">
+    <script type="application/json" data-sf-settings>
+      {"fields": [
+         {"key": "from", "label": "عنوان المرسِل", "propertyType": "email", "width": "medium"},
+         {"key": "signature", "label": "توقيع رسائل البريد", "propertyType": "text"}],
+       "value": {"from": "noreply@simai.ru", "signature": "فريق SIMAI"}}
+    </script>
+  </sf-form>
+</div>

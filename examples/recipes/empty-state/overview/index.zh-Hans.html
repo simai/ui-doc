@@ -1,0 +1,15 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page id="first-header" heading="商品">
+      <sf-breadcrumbs slot="path" aria-label="页面路径" items='[{"label":"商店","href":"#shop"},{"label":"商品"}]'></sf-breadcrumbs>
+      <div slot="actions" id="first-add" hidden><sf-button icon-start="add" text="添加商品"></sf-button></div>
+    </sf-header-page>
+    <div id="first-empty" class="flex flex-col items-cross-center p-y-4 radius-surface border border-outline-variant">
+      <sf-empty-state id="first-state" kind="no-data" size="2" heading-level="2" heading="暂无商品" text="添加第一件商品后，商店即可开始接受订单。">
+        <sf-button slot="actions" icon-start="add" text="添加商品"></sf-button>
+      </sf-empty-state>
+    </div>
+    <sf-list id="first-list" label="商品" hidden></sf-list>
+    <div><sf-button id="first-reset" appearance="outline" scheme="on-surface" icon-start="restart_alt" text="重新开始" hidden></sf-button></div>
+  </div>
+</div>

@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/4" aria-busy="true"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton kind="rounded" height="b6" width="100%"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Lädt: Die Auswahl hängt von der Adresse ab. Platzhalter haben dieselbe Höhe wie die Optionen.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="Für die angegebene Postleitzahl ist kein Versand verfügbar" supporting-text="Wählen Sie eine Abholstation in einer anderen Stadt oder kontaktieren Sie uns. Wir finden einen Versanddienstleister."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">Keine Optionen: Grund und nächsten Schritt nennen.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Zahlung" layout="list" required invalid error-message="Wählen Sie eine Zahlungsart." items='[{"value":"card","label":"Online mit Karte","caption":"Visa und Mastercard","icon":"credit_card"},{"value":"sbp","label":"QR-Zahlung","caption":"QR-Code mit der Banking-App scannen","icon":"qr_code_2"}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Fehler: In der Pflichtgruppe fehlt eine Auswahl. Die Fehlermeldung ersetzt den Hinweis.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Versand" layout="list" value="courier" items='[{"value":"courier","label":"Per Kurier","caption":"Lieferung im gewählten Zeitfenster. Wir rufen eine Stunde vorher an","price":"3,50 €","term":"2–3 Tage"},{"value":"post","label":"Postversand","caption":"Vorübergehend für Pumpen über 20 kg nicht verfügbar","disabled":true}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Nicht verfügbare Option: abgeblendet, mit Begründung im Hinweis.</figcaption>
+  </figure>
+</div>

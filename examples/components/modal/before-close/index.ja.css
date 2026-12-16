@@ -1,0 +1,5 @@
+/* param.container が指定する領域だけをダイアログで覆います。
+   サンプルの枠内にダイアログが収まるよう、高さを確保します。 */
+#modal-unsaved-box {
+  min-block-size: var(--sf-g2);
+}

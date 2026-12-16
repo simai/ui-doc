@@ -1,0 +1,4 @@
+/* Il pannello si apre all’interno del contenitore data-sf-overlay-container e ne occupa l’altezza. */
+[data-sf-overlay-container] {
+  min-block-size: 24rem;
+}

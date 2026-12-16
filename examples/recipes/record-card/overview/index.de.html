@@ -1,0 +1,38 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="Shop „Nordwind“">
+      <sf-breadcrumbs slot="path" aria-label="Seitenpfad" items='[{"label":"Hosting","href":"#hosting"},{"label":"Websites","href":"#sites"},{"label":"Shop „Nordwind“"}]'></sf-breadcrumbs>
+      <sf-button slot="actions" appearance="outline" scheme="on-surface" icon-start="open_in_new" text="Website öffnen" href="#site"></sf-button>
+      <sf-button-icon slot="actions" id="record-more" icon="more_horiz" appearance="outline" scheme="on-surface" aria-label="Weitere Website-Aktionen" aria-haspopup="menu"></sf-button-icon>
+    </sf-header-page>
+    <sf-menu-context id="record-menu" popup aria-label="Website-Aktionen"></sf-menu-context>
+    <div class="grid grid-col-1 md:grid-col-3 gap-3 items-cross-start">
+      <section class="sf-card md:col-span-2" aria-labelledby="record-facts">
+        <div class="flex items-cross-center gap-2">
+          <h2 id="record-facts" class="flex-1 m-0 text-1 weight-medium">Details</h2>
+          <sf-button appearance="ghost" scheme="on-surface" icon-start="edit" text="Bearbeiten"></sf-button>
+        </div>
+        <sf-list-description empty-text="Nicht angegeben">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"label": "Adresse", "value": "nord-wind.ru", "href": "#site"},
+            {"label": "Typ", "value": "Shop"},
+            {"label": "Zertifikat", "value": "Gültig bis 14. Dezember", "status": "success", "hint": "Wird automatisch verlängert"},
+            {"label": "Sicherung", "value": "Heute um 04:00 Uhr, 1,2 GB", "status": "success"},
+            {"label": "Website-Verzeichnis", "value": "/var/www/nord-wind/public", "mono": true, "copy": true},
+            {"label": "Verantwortlich", "value": ""}
+          ]}</script>
+        </sf-list-description>
+      </section>
+      <section class="sf-card" aria-labelledby="record-history">
+        <h2 id="record-history" class="m-0 text-1 weight-medium">Verlauf</h2>
+        <sf-list-timeline size="1/2" now="2026-11-10T12:00:00+03:00" label="Website-Verlauf">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"id": "h1", "time": "2026-11-10T04:00:00+03:00", "status": "success", "title": "Sicherung erstellt", "text": "1,2 GB"},
+            {"id": "h2", "time": "2026-11-09T18:12:00+03:00", "title": "Website-Typ geändert", "actor": "Anna Belowa"},
+            {"id": "h3", "time": "2026-11-07T10:30:00+03:00", "status": "warning", "title": "Website reagierte langsam", "text": "12 Minuten lang, bis zu 4 Sekunden Antwortzeit"}
+          ]}</script>
+        </sf-list-timeline>
+      </section>
+    </div>
+  </div>
+</div>

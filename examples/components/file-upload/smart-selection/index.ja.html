@@ -1,0 +1,12 @@
+<div class="grid grid-col-1 gap-2">
+  <sf-file-upload link-text="ドキュメントを選択してください" text="または、ここにドラッグしておきましょう" accept=".pdf,.doc,.docx" multiple aria-label="ドキュメントを選択する"></sf-file-upload>
+  <output class="color-on-surface-variant" aria-live="polite">ファイルが選ばれていません</output>
+</div>
+<script>
+  customElements.whenDefined('sf-file-upload').then(() => {
+    const upload = document.querySelector('sf-file-upload');
+    upload.addEventListener('sf-file-upload:select', (event) => {
+      document.querySelector('output').value = `選択されたファイル数: ${event.detail.files.length}`;
+    });
+  });
+</script>

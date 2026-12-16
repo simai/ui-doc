@@ -1,0 +1,4 @@
+/* La boîte de dialogue s’ouvre dans ce bloc (data-sf-overlay-container) et ne recouvre que celui-ci. */
+#final-root {
+  min-block-size: var(--sf-g8);
+}

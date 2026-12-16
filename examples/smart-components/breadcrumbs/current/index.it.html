@@ -1,0 +1,13 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-3">
+    <div class="flex flex-col gap-1">
+      <sf-breadcrumbs aria-label="Percorso dell'articolo" items='[{"label":"Blog","href":"#blog"},{"label":"Consigli","href":"#tips"},{"label":"Come scegliere una padella"}]'></sf-breadcrumbs>
+      <span class="text-1/2 color-on-surface-variant">current="last" — l’ultima voce rappresenta la pagina corrente</span>
+    </div>
+    <div class="flex flex-col gap-1">
+      <sf-breadcrumbs current="none" aria-label="Sezioni relative al titolo" items='[{"label":"Blog","href":"#blog"},{"label":"Consigli","href":"#tips"}]'></sf-breadcrumbs>
+      <h3 class="m-0 title-5">Come scegliere una padella</h3>
+      <span class="text-1/2 color-on-surface-variant">current="none" — solo le sezioni superiori sopra il titolo, ciascuna con un link</span>
+    </div>
+  </div>
+</div>

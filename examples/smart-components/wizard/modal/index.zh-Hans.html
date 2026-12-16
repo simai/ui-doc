@@ -1,0 +1,15 @@
+<sf-button id="wizard-csv-open" text="导入 CSV" appearance="outline" scheme="on-surface"></sf-button>
+<sf-wizard place="modal" for="wizard-csv-open" heading="导入联系人" later>
+  <sf-wizard-step name="source" label="来源" type="form"
+    description="选择联系人数据的来源。">
+    <form>
+      <sf-input name="url" label="文件地址" input-type="url" placeholder="https://example.com/contacts.csv" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="fields" label="字段" type="info">
+    <p class="m-0">文件列将对应以下字段：姓名、邮箱、电话。</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="完成" type="result">
+    <p class="m-0">导入任务已加入队列。</p>
+  </sf-wizard-step>
+</sf-wizard>

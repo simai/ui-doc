@@ -1,0 +1,33 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar id="admin-settings-bar" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "publish", "level": "info", "text": "Somente os administradores podem ver essas duas mudanças. Os visitantes as verão após a publicação.", "source": "Configurações do site", "action": {"label": "Pré-visualização", "href": "#publish"}, "acknowledge": {"label": "Publicar"}, "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-header-page heading="Geral">
+    <sf-breadcrumbs slot="path" current="none" items='[{"label":"simai.ru","href":"#site"},{"label":"Definições do site","href":"#settings"}]'></sf-breadcrumbs>
+  </sf-header-page>
+  <p class="m-0 text-1/2 color-on-surface-variant">Alterações aplicam-se às <b>simai.ru</b>. Valores não marcados vêm de “Todos os sites”.</p>
+  <sf-form id="admin-settings-form" label="Geral" labels="start" footer="sticky" guard>
+    <script type="application/json" data-sf-settings>
+      {"origin": {"own": "Sobreposição para simai.ru", "above": "para todos os sites"},
+       "fields": [
+         {"key": "name", "label": "Nome do site", "propertyType": "string", "required": true, "width": "medium", "hint": "Mostrado na guia do navegador e em mensagens de e-mail."},
+         {"key": "from", "label": "Endereço do remetente", "propertyType": "email", "required": true, "width": "medium"},
+         {"key": "tz", "label": "Fuso horário", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "msk", "label": "Brasília, UTC−3"}, {"value": "ekb", "label": "Manaus, UTC−4"}, {"value": "nsk", "label": "Rio Branco, UTC−5"}],
+          "origin": {"value": "msk"}},
+         {"key": "lang", "label": "Idioma do site", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "ru", "label": "Russo"}, {"value": "en", "label": "Inglês"}],
+          "origin": {"locked": true, "reason": "Bloqueado em “Todos os sites”. Somente o administrador da instalação pode alterar essa configuração."}},
+         {"key": "maint", "label": "Modo de manutenção", "propertyType": "boolean", "hint": "Os visitantes veem um aviso de manutenção. Os administradores ainda podem usar o site."}],
+       "value": {"name": "SIMAI", "from": "noreply@simai.ru", "tz": "ekb", "lang": "ru", "maint": false}}
+    </script>
+  </sf-form>
+  <sf-modal id="admin-settings-publish" heading="Publicar mudanças?">
+    <div slot="content">
+      <sf-confirm-change id="admin-settings-change" heading="O que os visitantes verão" change-id="publish" accept-text="Publicar" decline-text="Agora não"
+        changes='[{"label":"Nome do site","before":"SIMAI","after":"SIMAI Group"},{"label":"Fuso horário","before":"Brasília, UTC−3","after":"Manaus, UTC−4"}]'></sf-confirm-change>
+    </div>
+  </sf-modal>
+</div>

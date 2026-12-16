@@ -1,0 +1,22 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-wrap gap-2">
+    <sf-button data-redraw size="1/2" appearance="outline" scheme="on-surface" icon-start="refresh" text="Ridisegna"></sf-button>
+  </div>
+  <template id="settings-remember-template">
+    <sf-settings remember="docs-example" look="rows" label="Vista tabella">
+      <script type="application/json" data-sf-settings>
+        {"items": [
+          {"type": "group", "text": "Vista tabella", "items": [
+            {"id": "density", "type": "choice", "text": "Densità", "value": "normal", "options": [{"id": "compact", "text": "Compatta"}, {"id": "normal", "text": "Di solito"}]},
+            {"id": "align", "type": "choice", "text": "Allineamento", "value": "start", "options": [{"id": "start", "text": "A sinistra", "icon": "format_align_left"}, {"id": "center", "text": "Al centro", "icon": "format_align_center"}, {"id": "end", "text": "A destra", "icon": "format_align_right"}]},
+            {"id": "wrap", "type": "switch", "text": "Testo a capo", "value": false},
+            {"id": "stripes", "type": "switch", "text": "Righe alternate", "value": true}
+          ]},
+          {"type": "separator"},
+          {"id": "scale", "type": "range", "text": "Zoom", "value": 100, "min": 80, "max": 140, "step": 10, "unit": "%"}
+        ]}
+      </script>
+    </sf-settings>
+  </template>
+  <div id="settings-remember-place" class="flex flex-col items-cross-center gap-2"></div>
+</div>

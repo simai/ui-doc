@@ -1,0 +1,5 @@
+/* 例はそのパネルを保持しています：それはこのブロックの内部で開かれます。
+   (data-sf-overlay-container) その高さに. */
+[data-sf-overlay-container] {
+  min-block-size: 24rem;
+}

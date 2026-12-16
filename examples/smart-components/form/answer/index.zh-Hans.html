@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container max-w-measure-52">
+  <p class="m-0 text-1/2 color-on-surface-variant">客服机器人消息</p>
+  <p class="m-0">请评价客服的回复。</p>
+  <sf-form id="form-survey" label="回复评分" apply="answer" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"fields": [
+        {"key": "score", "label": "评分", "propertyType": "choice", "required": true,
+         "options": [{"value": "5", "label": "非常好"}, {"value": "4", "label": "良好"}, {"value": "2", "label": "差"}]},
+        {"key": "comment", "label": "评论", "propertyType": "string"}]}
+    </script>
+  </sf-form>
+</div>

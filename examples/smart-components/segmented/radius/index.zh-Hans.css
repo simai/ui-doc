@@ -1,0 +1,4 @@
+/* 通过变量设置滑块和选项的圆角，轨道圆角在此基础上加上内边距。 */
+.segmented-soft-corners {
+  --sf-button-group-radius: 0.75rem;
+}

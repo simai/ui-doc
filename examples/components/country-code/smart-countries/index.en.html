@@ -1,0 +1,13 @@
+<sf-input-country label="Phone" hint="Select a country to change the number format." iso2="DE" value="+49 1511234567"></sf-input-country>
+<script>
+(() => {
+  const field = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-input-country').then(() => {
+    field.countries = [
+      {iso2: 'DE', code: '+49', label: 'Germany (+49)', maskPattern: '+49 000 0000000'},
+      {iso2: 'RU', code: '+7', label: 'Russia (+7)', maskPattern: '+7 000 000-00-00'},
+    ];
+    field.setAttribute('use-mask', 'true');
+  });
+})();
+</script>

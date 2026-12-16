@@ -1,0 +1,13 @@
+<div class="flex radius-2 border border-outline-variant overflow-hidden" style="block-size: 14rem">
+  <nav class="flex flex-col gap-1 p-2 bg-surface-container flex-none" style="inline-size: var(--demo-fold-width, 14rem)" aria-label="섹션">
+    <span class="text-1/2 color-on-surface-variant">섹션</span>
+    <a class="sf-link" href="#resizer-fold-orders">주문</a>
+    <a class="sf-link" href="#resizer-fold-clients">고객</a>
+    <a class="sf-link" href="#resizer-fold-catalog">상품 및 서비스 카탈로그</a>
+    <sf-resizer id="resizer-fold" min="10rem" max="22rem" property="--demo-fold-width" collapsible label="메뉴 너비"></sf-resizer>
+  </nav>
+  <main class="flex-1 p-3 flex flex-col gap-1">
+    <span class="text-1">메뉴 가장자리를 최소 너비보다 왼쪽으로 더 끌거나 다음 키를 누르세요 Enter: 메뉴가 가장자리로 접힙니다. ‘표시’ 버튼 또는 Enter 키로 다시 펼칠 수 있습니다.</span>
+    <output class="text-1/2 color-on-surface-variant" id="resizer-fold-log" aria-live="polite"></output>
+  </main>
+</div>

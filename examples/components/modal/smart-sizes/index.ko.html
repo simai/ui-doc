@@ -1,0 +1,20 @@
+<div class="flex flex-wrap gap-2">
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-size-question"><span class="sf-button-text-container">question</span></button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-size-form"><span class="sf-button-text-container">form</span></button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-size-wide"><span class="sf-button-text-container">wide</span></button>
+</div>
+
+<sf-modal modal-id="modal-size-question" heading="주문 취소 № 1042?" size="question">
+  <p slot="content" class="m-0">구매자에게 취소 메일을 보냅니다.</p>
+  <sf-button slot="footer" text="주문 취소" status="danger"></sf-button>
+  <sf-button slot="footer" text="주문 유지" appearance="ghost" scheme="on-surface" data-sf-modal-close></sf-button>
+</sf-modal>
+<sf-modal modal-id="modal-size-form" heading="새 창고">
+  <p slot="content" class="m-0">기본 대화상자: 5~7개 이하 필드의 짧은 작업.</p>
+  <sf-button slot="footer" text="저장"></sf-button>
+  <sf-button slot="footer" text="취소" appearance="ghost" scheme="on-surface" data-sf-modal-close></sf-button>
+</sf-modal>
+<sf-modal modal-id="modal-size-wide" heading="배송 요금 비교" size="wide">
+  <p slot="content" class="m-0">넓은 창은 읽기, 표, 비교에 적합합니다.</p>
+  <sf-button slot="footer" text="닫기" appearance="ghost" scheme="on-surface" data-sf-modal-close></sf-button>
+</sf-modal>

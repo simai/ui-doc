@@ -1,0 +1,30 @@
+<div class="flex flex-col gap-3 items-cross-start">
+  <div class="table-frame w-full">
+    <table class="table w-full">
+      <thead>
+        <tr><th>File</th><th>Size</th><th><span class="sr-only">Actions</span></th></tr>
+      </thead>
+      <tbody id="confirm-files">
+        <tr data-file="f-17" data-name="Quarterly report.pdf">
+          <td>Quarterly report.pdf</td>
+          <td class="text-nowrap">2.4 MB</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="Delete “Quarterly report.pdf”"></sf-button-icon></td>
+        </tr>
+        <tr data-file="f-18" data-name="Estimate.xlsx">
+          <td>Estimate.xlsx</td>
+          <td class="text-nowrap">86 KB</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="Delete “Estimate.xlsx”"></sf-button-icon></td>
+        </tr>
+        <tr data-file="f-19" data-name="Logo.svg">
+          <td>Logo.svg</td>
+          <td class="text-nowrap">12 KB</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="Delete “Logo.svg”"></sf-button-icon></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <sf-button id="confirm-files-reset" text="Restore files" appearance="outline" scheme="on-surface" icon-start="restart_alt"></sf-button>
+</div>
+<template id="confirm-files-prompt">
+  <sf-confirm accept-text="Delete" status="danger"></sf-confirm>
+</template>

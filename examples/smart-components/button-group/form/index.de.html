@@ -1,0 +1,8 @@
+<form id="button-group-form" action="/report" class="flex flex-col gap-3 items-cross-start">
+  <sf-segmented appearance="buttons" name="period" value="week" aria-label="Zeitraum" items="day::Tag|week::Woche|month::Monat"></sf-segmented>
+  <sf-segmented appearance="buttons" name="format" value="pdf" disabled aria-label="Format, gesperrt" items="pdf::PDF|csv::CSV"></sf-segmented>
+  <div class="flex flex-wrap gap-2">
+    <sf-button native-type="submit" text="Absenden"></sf-button>
+    <sf-button native-type="reset" appearance="outline" scheme="on-surface" text="Zurücksetzen"></sf-button>
+  </div>
+</form>

@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-4">
+  <sf-header-site collapse="md">
+    <a slot="brand" href="#home"><span class="weight-medium">Technoprom</span></a>
+    <sf-menu label="Seções do site: marcação com linha" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" indicator="line" current="pumps" items='[
+      {"id": "catalog", "label": "Catálogo", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "Equipamentos de bombeamento", "href": "#pumps"},
+        {"id": "valves", "label": "Válvulas e acessórios para tubulação", "href": "#valves"}
+      ]},
+      {"id": "services", "label": "Serviços", "href": "#services"},
+      {"id": "projects", "label": "Projetos", "href": "#projects"},
+      {"id": "contacts", "label": "Contatos", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+  <sf-header-site collapse="md" style="--sf-site-header-border-color: var(--sf-transparent)">
+    <a slot="brand" href="#home"><span class="weight-medium">Technoprom</span></a>
+    <sf-menu label="Seções do site: marcação por preenchimento" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" indicator="fill" current="pumps" items='[
+      {"id": "catalog", "label": "Catálogo", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "Equipamentos de bombeamento", "href": "#pumps"},
+        {"id": "valves", "label": "Válvulas e acessórios para tubulação", "href": "#valves"}
+      ]},
+      {"id": "services", "label": "Serviços", "href": "#services"},
+      {"id": "projects", "label": "Projetos", "href": "#projects"},
+      {"id": "contacts", "label": "Contatos", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+</div>
+<script>
+(() => {
+  // O exemplo comporta-se como um site: um clique move a página atual.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

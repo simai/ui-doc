@@ -1,0 +1,13 @@
+<style>
+  .position-scroller { block-size: var(--sf-f6); overflow: auto; }
+  .position-track { block-size: var(--sf-g4); }
+</style>
+<div class="flex flex-col gap-2">
+  <p class="m-0 text-1/2 color-on-surface-variant">Faites défiler le cadre : le panneau reste attaché au bouton. Près du bord inférieur, il passe au-dessus ; près du bord droit, il se décale vers l’intérieur.</p>
+  <div class="position-scroller radius-surface border border-outline-variant bg-surface-container">
+    <div class="position-track flex flex-col content-main-center items-cross-end p-3">
+      <sf-button id="position-anchor" text="Ancre" appearance="outline"></sf-button>
+    </div>
+  </div>
+  <div id="position-panel" class="p-1 radius-1 bg-surface-popup shadow-overlay text-1/2">Panneau: <b data-side>en dessous</b></div>
+</div>

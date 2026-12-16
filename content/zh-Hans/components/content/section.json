@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "内容与展示",
+  "navigation": {
+    "order": 50
+  }
+}

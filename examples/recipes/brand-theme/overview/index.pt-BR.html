@@ -1,0 +1,24 @@
+<div class="look" data-sf-density="compact">
+  <div class="flex flex-col gap-1 min-w-0">
+    <sf-input-color id="brand" variant="brand" label="Cor da marca" name="brand" value="#0b57d0" swatches="#0b57d0|Azul SIMAI, #e8a33d|Logo, #1a7f37|Verde" target="#sample" clearable></sf-input-color>
+    <div class="flex flex-col gap-1/4">
+      <span id="theme-label" class="text-1/2 color-on-surface-variant">Tema do site</span>
+      <sf-segmented id="site-theme" aria-labelledby="theme-label" name="theme" value="system" items='[{"value":"light","label":"Claro"},{"value":"dark","label":"Escuro"},{"value":"system","label":"Usar tema do sistema"}]'></sf-segmented>
+    </div>
+    <sf-alert id="save-error" status="error" heading="As mudanças de aparência não foram salvas" supporting-text="O servidor não respondeu. Seu site ainda está usando suas cores anteriores. Selecione Salvar para tentar novamente." hidden></sf-alert>
+    <div class="flex flex-wrap items-cross-center gap-1/3">
+      <sf-button id="save" text="Salvar"></sf-button>
+      <sf-button id="reset" text="Restaurar cor SIMAI" appearance="ghost" scheme="on-surface"></sf-button>
+    </div>
+    <p id="look-status" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+    <sf-switch id="look-fail" label="Simular erro do servidor"></sf-switch>
+  </div>
+  <div class="sample" id="sample" aria-label="Pré-visualização do site">
+    <div class="sample-head"><span class="sf-icon" aria-hidden="true">water_pump</span><b>Aquabur</b><span class="m-inline-start-auto">Catálogo · Entrega · Contato</span></div>
+    <div class="sample-cover"><p class="m-0 text-2 weight-medium">Bombas para casa e jardim</p><p class="m-0">Entrega amanhã. Instalação em um dia</p></div>
+    <div class="sample-body">
+      <div class="sample-card"><b>Aquabur-40</b><span>R$ 12.490,00</span><sf-button size="1/2" text="Adicionar ao carrinho"></sf-button></div>
+      <div class="sample-card"><b>Aquabur-25</b><span>R$ 8.990,00</span><sf-button size="1/2" text="Adicionar ao carrinho"></sf-button></div>
+    </div>
+  </div>
+</div>

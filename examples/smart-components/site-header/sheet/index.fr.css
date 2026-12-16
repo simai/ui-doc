@@ -1,0 +1,4 @@
+/* Espace réservé au panneau ouvert dans le cadre de démonstration. */
+.page-site-header-room {
+  min-block-size: var(--sf-g2);
+}

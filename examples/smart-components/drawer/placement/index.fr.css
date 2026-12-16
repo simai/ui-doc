@@ -1,0 +1,4 @@
+/* Les panneaux restent dans cette zone (data-sf-overlay-container), sous les boutons. Un panneau ouvert ne peut donc pas masquer le bouton suivant. */
+.page-panel-area {
+  min-block-size: 24rem;
+}

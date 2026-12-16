@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-input-choice layout="list" label="Envío" name="delivery-invalid" required invalid error-message="Elige el método de entrega.">
+      <script type="application/json" data-sf-settings>{"items": [{"value": "courier", "label": "Por mensajería", "caption": "Llevaremos a un intervalo conveniente", "price": "350 RUB", "term": "2–3 días"}, {"value": "pickup", "label": "Punto de entrega", "caption": "Más 2 000 puntos por país", "price": "150 RUB", "term": "1–2 días", "badge": "Es ventajoso"}, {"value": "post", "label": "Por correo", "caption": "A cualquier sucursal", "price": "250 RUB", "term": "5–7 días"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">invalid</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-input-choice label="Plan" name="plan-disabled" value="start" disabled>
+      <script type="application/json" data-sf-settings>{"items": [{"value": "start", "label": "Inicio", "caption": "Página de presentación y un editor", "price": "0 RUB", "term": "al mes"}, {"value": "business", "label": "Negocio", "caption": "Catálogo, pedidos y cinco editores", "price": "1 900 RUB", "term": "al mes", "badge": "Más solicitado"}, {"value": "pro", "label": "Versión Pro", "caption": "Varios sitios y acceso por API", "price": "4 900 RUB", "term": "al mes"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">disabled</span>
+  </div>
+</div>

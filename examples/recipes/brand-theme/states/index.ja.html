@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color lang="ja" variant="brand" label="ブランドカラー" value="" swatches="#0b57d0|ブルー SIMAI, #e8a33d|ロゴ, #1a7f37|緑色" target="#sample-empty" clearable></sf-input-color>
+    <div class="sample" id="sample-empty"><div class="sample-head"><b>アクアボール</b></div><div class="sample-cover">住宅・別荘用ポンプ</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">未設定：SIMAI の標準色を使用</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color lang="ja" variant="brand" label="ブランドカラー" value="#f2c94c" swatches="#0b57d0|ブルー SIMAI, #e8a33d|ロゴ, #1a7f37|緑色" target="#sample-light" clearable></sf-input-color>
+    <div class="sample" id="sample-light"><div class="sample-head"><b>アクアボール</b></div><div class="sample-cover">住宅・別荘用ポンプ</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">明るい色：ヘッダーの文字は暗い色にし、注意点を入力欄の下に表示</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color lang="ja" variant="brand" label="ブランドカラー" value="#1a7f37" target="#sample-dark" clearable></sf-input-color>
+    <div class="sample theme-dark bg-surface-page color-on-surface" id="sample-dark"><div class="sample-head"><b>アクアボール</b></div><div class="sample-cover">住宅・別荘用ポンプ</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">ダークテーマ：同じ色を暗い背景でプレビュー</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/2" aria-busy="true"><sf-skeleton lang="ja" size="1/2" width="30%"></sf-skeleton><sf-skeleton lang="ja" kind="rounded" height="a8"></sf-skeleton><sf-skeleton lang="ja" kind="rounded" height="b4"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">読み込み中：入力欄とプレビューの位置を維持</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert lang="ja" status="error" heading="保存されていない" supporting-text="サーバーから応答がありません。サイトは以前の配色のままです。もう一度「保存」を押してください."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">保存エラー：選択した色は保持し、サイトには適用しない</figcaption>
+  </figure>
+</div>

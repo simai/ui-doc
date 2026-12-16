@@ -459,6 +459,7 @@ const widthPrefixes = (() => {
 })();
 const mediaLabel = (media) => {
   if (!media) return '';
+  if (/^@media\s+not\s+print$/iu.test(media.trim())) return 'на экране';
   if (/\bprint\b/u.test(media)) return 'при печати';
   const width = media.match(/min-width:\s*([0-9.]+(?:px|rem|em))/u)?.[1];
   if (width && widthPrefixes.has(width)) return `от ширины ${widthPrefixes.get(width)}`;

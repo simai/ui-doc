@@ -1,0 +1,23 @@
+<sf-wizard id="wizard-site" heading="Neue Website">
+  <sf-wizard-step name="name" label="Titel" type="form"
+    description="Dieser Name erscheint im Dashboard und in den Seitentiteln.">
+    <form>
+      <sf-input name="title" label="Name der Website" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="template" label="Vorlage" type="info">
+    <p class="m-0">Die Shop-Vorlage enthält einen eingerichteten Katalog, einen Warenkorb und eine Kasse.</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="check" label="Prüfen" type="review"
+    description="Prüfen Sie das Ergebnis und übernehmen Sie Ihre Änderungen.">
+    <ul class="sf-wizard-plan">
+      <li><span><b>Titel</b> – aus dem ersten Schritt</span>
+        <sf-button appearance="ghost" size="1/2" text="Bearbeiten" data-wizard-step="name"></sf-button></li>
+      <li><span><b>Vorlage</b> – „Shop“</span>
+        <sf-button appearance="ghost" size="1/2" text="Bearbeiten" data-wizard-step="template"></sf-button></li>
+    </ul>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="Fertig" type="result">
+    <p class="m-0">Website erstellt.</p>
+  </sf-wizard-step>
+</sf-wizard>

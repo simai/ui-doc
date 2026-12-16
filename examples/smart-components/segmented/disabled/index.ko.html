@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="flex flex-wrap content-main-center gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" aria-label="기간, 연도가 제공되지 않음" value="w" items='[{"value":"d","label":"일"},{"value":"w","label":"주"},{"value":"y","label":"년","disabled":true}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">한 가지 방법</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" disabled aria-label="기간 또는 그룹에 접근할 수 없습니다." value="w" items='[{"value":"d","label":"일"},{"value":"w","label":"주"},{"value":"m","label":"월"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">전 그룹</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" aria-label="로딩 중인 기간/주" value="d" items="d::일|w::주::loading|m::월"></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">다운로드</span>
+    </div>
+  </div>
+</div>

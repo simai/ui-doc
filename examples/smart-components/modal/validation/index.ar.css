@@ -1,0 +1,5 @@
+/* يفتح الحوار في هذا المثال
+   (data-sf-overlay-container) ويغطي فقط هذا كتلة. */
+[data-sf-overlay-container] {
+  min-block-size: 20rem;
+}

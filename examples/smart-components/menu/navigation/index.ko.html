@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-4">
+  <sf-header-site collapse="md">
+    <a slot="brand" href="#home"><span class="weight-medium">테크노프롬</span></a>
+    <sf-menu label="사이트의 섹션: 라인으로 표시" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" indicator="line" current="pumps" items='[
+      {"id": "catalog", "label": "카탈로그", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "펌프 장비", "href": "#pumps"},
+        {"id": "valves", "label": "파이프라인 부품", "href": "#valves"}
+      ]},
+      {"id": "services", "label": "서비스", "href": "#services"},
+      {"id": "projects", "label": "프로젝트", "href": "#projects"},
+      {"id": "contacts", "label": "연락처", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+  <sf-header-site collapse="md" style="--sf-site-header-border-color: var(--sf-transparent)">
+    <a slot="brand" href="#home"><span class="weight-medium">테크노프롬</span></a>
+    <sf-menu label="사이트의 섹션: 도킹으로 표시" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" indicator="fill" current="pumps" items='[
+      {"id": "catalog", "label": "카탈로그", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "펌프 장비", "href": "#pumps"},
+        {"id": "valves", "label": "파이프라인 부품", "href": "#valves"}
+      ]},
+      {"id": "services", "label": "서비스", "href": "#services"},
+      {"id": "projects", "label": "프로젝트", "href": "#projects"},
+      {"id": "contacts", "label": "연락처", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

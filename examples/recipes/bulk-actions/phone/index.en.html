@@ -1,0 +1,10 @@
+<div class="flex flex-col gap-1">
+  <div class="flex flex-col gap-1/2">
+    <div class="flex items-cross-center gap-1/3"><span class="weight-medium">3 selected</span><span class="grow"></span><sf-button appearance="ghost" scheme="on-surface" text="Clear selection"></sf-button></div>
+    <div class="flex flex-wrap gap-1/3">
+      <sf-button appearance="outline" scheme="on-surface" text="Publish"></sf-button>
+      <sf-button-icon icon="delete" appearance="outline" scheme="on-surface" status="danger" aria-label="Delete 3 articles"></sf-button-icon>
+    </div>
+  </div>
+  <sf-confirm status="danger" destructive appearance="card" size="1/2" question="Delete 3 articles?" accept-text="Delete" decline-text="Cancel"></sf-confirm>
+</div>

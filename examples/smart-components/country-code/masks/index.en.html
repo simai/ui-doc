@@ -1,0 +1,14 @@
+<div class="grid grid-col-1 gap-3">
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="No mask" iso2="RU" value="+7 9031234567"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">without use-mask</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="Country mask" iso2="RU" value="+7 9031234567" use-mask="true"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">use-mask="true"</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="Shared pattern" iso2="RU" value="+7 9031234567" use-mask="true" fixed-mask mask-pattern="+0 000 000 00 00"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">fixed-mask mask-pattern="+0 000 000 00 00"</code>
+  </div>
+</div>

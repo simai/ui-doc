@@ -1,0 +1,32 @@
+<style>
+  .cart-line { display: grid; grid-template-columns: minmax(0, 1fr) 9rem 7rem; align-items: center; gap: var(--sf-space-2); }
+  .cart-sum { text-align: end; font-variant-numeric: tabular-nums; }
+  .cart-total { border-block-start: var(--sf-px) solid var(--sf-outline-variant); padding-block-start: var(--sf-space-3); }
+  @media (max-width: 32rem) {
+    .cart-line { grid-template-columns: minmax(0, 1fr) 9rem; }
+    .cart-line .cart-sum { grid-column: 1 / -1; }
+  }
+</style>
+<form id="quantity-cart" class="sf-card flex flex-col gap-3">
+  <p class="m-0 weight-medium">سلّة التسوّق</p>
+  <div class="cart-line" data-price="1290">
+    <div class="flex flex-col min-w-0">
+      <span>دفتر ملاحظات ورق الرسم البياني ، A5</span>
+      <span class="text-1/2 color-on-surface-variant">1 290 روبل كل منها</span>
+    </div>
+    <sf-input-quantity name="notebook" aria-label="الكمية: دفتر ملاحظات ورق الرسم البياني" value="2" min="1" max="20"></sf-input-quantity>
+    <span class="cart-sum"></span>
+  </div>
+  <div class="cart-line" data-price="350">
+    <div class="flex flex-col min-w-0">
+      <span>القلم الأزرق هلام</span>
+      <span class="text-1/2 color-on-surface-variant">350 روبل كل منها · في المخزون 8</span>
+    </div>
+    <sf-input-quantity name="pen" aria-label="الكمية: هلام القلم" value="3" min="1" max="8"></sf-input-quantity>
+    <span class="cart-sum"></span>
+  </div>
+  <div class="cart-total flex content-main-between items-cross-center">
+    <span class="weight-medium">المجموع</span>
+    <span id="quantity-cart-total" class="weight-medium cart-sum"></span>
+  </div>
+</form>

@@ -1,0 +1,41 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-1/3" role="group" aria-label="ما الذي حدث؟" id="what">
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="bar" text="امتلأ قرص الخادم"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="alert" text="القسم للقراءة فقط" pressed></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="toast" text="تم حفظ السجل"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="form" text="أخطاء النموذج"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="centre" text="أحداث اليوم"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="confirm" text="حذف القسم"></sf-button>
+  </div>
+  <div data-for="bar" hidden class="flex flex-col gap-1/2">
+    <sf-alert-bar id="msg-bar" size="1/2" label="التنبيهات المهمة"></sf-alert-bar>
+    <p class="m-0 text-1/2 color-on-surface-variant">يعرض الشريط حالة تخص المنتج كله، ويبقى فوق الترويسة ما دام السبب قائمًا.</p>
+  </div>
+  <div data-for="alert" class="flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="قسم «الكتالوج» متاح للقراءة فقط" supporting-text="يجري نقل المنتجات إلى مستودع جديد. سيعود التعديل قرابة 15:00."></sf-alert>
+    <p class="m-0 text-1/2 color-on-surface-variant">يخص الإشعار صفحةً أو قسمًا ويظهر في بدايتهما.</p>
+  </div>
+  <div data-for="toast" hidden class="flex flex-col gap-1/2">
+    <div class="flex flex-wrap gap-1/3">
+      <sf-button id="msg-save" text="حفظ السجل"></sf-button>
+      <sf-button id="msg-offline" appearance="outline" scheme="on-surface" text="حفظ بلا اتصال"></sf-button>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">تعرض الرسالة العابرة نتيجة الإجراء. يختفي النجاح تلقائيًا ويبقى الخطأ حتى الإغلاق.</p>
+  </div>
+  <div data-for="form" hidden class="flex flex-col gap-1">
+    <sf-alert status="error" heading="لم يُحفظ: 2 أخطاء" supporting-text="صحّح الحقول أدناه." action-text="الانتقال إلى الخطأ الأول" action="first"></sf-alert>
+    <sf-input id="msg-slug" label="عنوان الصفحة" default-value="تخفيضات الخريف" invalid error-message="استخدم الأحرف اللاتينية والأرقام والشرطة فقط."></sf-input>
+    <sf-input label="وصف نتائج البحث" invalid error-message="أدخل وصفًا لنتائج البحث."></sf-input>
+    <p class="m-0 text-1/2 color-on-surface-variant">اعرض ملخص أخطاء الحقول أعلى النموذج ورسالة عند كل حقل. استخدم الإشعار العابر فقط إذا لم يصل طلب الحفظ إلى الخادم.</p>
+  </div>
+  <div data-for="centre" hidden class="flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant bg-surface-card p-1/2">
+      <sf-list id="msg-centre" size="1/2" label="إشعارات اليوم"></sf-list>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">مركز الإشعارات سجل للأحداث. في لوحة إدارة Larena يُفتح من القائمة.</p>
+  </div>
+  <div data-for="confirm" hidden class="flex flex-col gap-1/2">
+    <sf-confirm id="msg-confirm" status="danger" destructive appearance="card" question="حذف قسم «العروض»?" consequence="سيُحذف معه 24 سجلات. يتعذّر التراجع." accept-text="حذف القسم" decline-text="إلغاء"></sf-confirm>
+    <p class="m-0 text-1/2 color-on-surface-variant">يطلب السؤال قرارًا من المستخدم. ميّز الإجراء الحساس بزر ممتلئ وضع التركيز على «إلغاء».</p>
+  </div>
+</div>

@@ -1,0 +1,19 @@
+{
+  "schema": "docara.page.v1",
+  "title": "SIMAI Framework",
+  "description": "SIMAI Framework のユーティリティ、コンポーネント、スマートコンポーネントを CDN から利用できます。必要なのは CSS とスクリプトが 1 ファイルずつ。npm やバンドラーは不要です。",
+  "preset": "landing",
+  "layout": {
+    "container": {
+      "max": 7
+    }
+  },
+  "navigation": {
+    "hidden": true,
+    "order": 0
+  },
+  "search": {
+    "enabled": true,
+    "indexed": true
+  }
+}

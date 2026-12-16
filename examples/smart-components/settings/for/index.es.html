@@ -1,0 +1,19 @@
+<div class="flex flex-col gap-4">
+  <div class="flex items-cross-center gap-2">
+    <sf-button id="table-view-settings" icon-start="tune" text="Vista" appearance="outline" scheme="on-surface" size="1/2"></sf-button>
+  </div>
+  <sf-settings for="table-view-settings" look="rows" label="Vista de tabla">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"type": "group", "text": "Vista de tabla", "items": [
+          {"id": "density", "type": "choice", "text": "Densidad", "value": "normal", "options": [{"id": "compact", "text": "Compacta"}, {"id": "normal", "text": "Normal"}]},
+          {"id": "align", "type": "choice", "text": "Alineación", "value": "start", "options": [{"id": "start", "text": "A la izquierda", "icon": "format_align_left"}, {"id": "center", "text": "Centrado", "icon": "format_align_center"}, {"id": "end", "text": "A la derecha", "icon": "format_align_right"}]},
+          {"id": "wrap", "type": "switch", "text": "Ajustar líneas", "value": false},
+          {"id": "stripes", "type": "switch", "text": "Franjas en filas alternas", "value": true}
+        ]},
+        {"type": "separator"},
+        {"id": "scale", "type": "range", "text": "Escala", "value": 100, "min": 80, "max": 140, "step": 10, "unit": "%"}
+      ]}
+    </script>
+  </sf-settings>
+</div>

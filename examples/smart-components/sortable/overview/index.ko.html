@@ -1,0 +1,13 @@
+<div class="flex flex-col gap-2" data-sortable-demo>
+  <div class="flex flex-wrap gap-2">
+    <sf-sortable id="sortable-todo" group="tasks" label="할 일" class="flex flex-col gap-1 p-2 radius-2 border border-outline-variant">
+      <div data-sf-sortable-item="brief" class="flex gap-1 p-1 radius-ui bg-surface-container"><span data-sf-sortable-handle aria-hidden="true">⠿</span>요구 사항 정리</div>
+      <div data-sf-sortable-item="layout" class="flex gap-1 p-1 radius-ui bg-surface-container"><span data-sf-sortable-handle aria-hidden="true">⠿</span>시안 그리기</div>
+      <div data-sf-sortable-item="texts" class="flex gap-1 p-1 radius-ui bg-surface-container"><span data-sf-sortable-handle aria-hidden="true">⠿</span>본문 작성</div>
+    </sf-sortable>
+    <sf-sortable id="sortable-done" group="tasks" label="완료" class="flex flex-col gap-1 p-2 radius-2 border border-outline-variant">
+      <div data-sf-sortable-item="kickoff" class="flex gap-1 p-1 radius-ui bg-surface-container"><span data-sf-sortable-handle aria-hidden="true">⠿</span>회의 진행</div>
+    </sf-sortable>
+  </div>
+  <p role="status" data-sortable-status class="m-0">핸들로 작업을 끌거나 작업에 포커스를 두고 스페이스 키를 누르세요.</p>
+</div>

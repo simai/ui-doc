@@ -1,0 +1,7 @@
+<div class="flex flex-col gap-2">
+  <div class="p-2 radius-2 bg-surface-container color-on-surface-variant">This page shows 12 orders out of 240 matching “Awaiting payment”. All 12 are selected.</div>
+  <sf-bulk-actions id="bulk-all" place="inline" count="12" page-count="12" total="240">
+    <script type="application/json" data-sf-settings>{"actions": [{"id": "remind", "text": "Send payment reminder", "icon": "mail"}, {"id": "cancel", "text": "Cancel orders", "icon": "block"}]}</script>
+  </sf-bulk-actions>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="bulk-all-said" role="status"></p>
+</div>

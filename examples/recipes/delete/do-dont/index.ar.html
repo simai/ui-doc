@@ -1,0 +1,20 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — يسمّي السؤال العنصر المحذوف ويظهر زر «حذف» بالأحمر</span></figcaption>
+      <div class="flex-1 p-2"><sf-confirm question="حذف «تقدير ديسمبر.xlsx»?" accept-text="حذف" status="danger" size="1/2"></sf-confirm></div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — «هل أنت متأكد؟» وزر عام «تأكيد»</span></figcaption>
+      <div class="flex-1 p-2"><sf-confirm question="هل أنت متأكد?" size="1/2"></sf-confirm></div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — عنصر شخصي يمكن استعادته: احذفه فورًا مع خيار «تراجع»</span></figcaption>
+      <div class="flex-1 p-2"><sf-toast icon="delete" title="حُذف مرشّح «الطلبات الكبيرة»" action-text="تراجع" action="undo"></sf-toast></div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — طلب تأكيد رغم سهولة التراجع</span></figcaption>
+      <div class="flex-1 p-2"><sf-confirm question="حذف المرشّح «الطلبات الكبيرة»?" accept-text="حذف" status="danger" size="1/2"></sf-confirm></div>
+    </figure>
+  </div>
+</div>

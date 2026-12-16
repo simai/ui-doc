@@ -1,0 +1,21 @@
+<div class="max-w-g4 p-2 radius-surface bg-surface-popup shadow-overlay">
+  <form class="flex flex-col gap-3" onsubmit="return false">
+    <section class="flex flex-col gap-1" aria-labelledby="form-panel-who">
+      <h3 id="form-panel-who" class="m-0 text-1 weight-medium">초대할 사람</h3>
+      <sf-input name="email" label="이메일" input-type="email" default-value="seoyeon@example.com"></sf-input>
+    </section>
+    <hr class="sf-divider sf-divider-horizontal">
+    <section class="flex flex-col gap-1" aria-labelledby="form-panel-role">
+      <h3 id="form-panel-role" class="m-0 text-1 weight-medium">역할</h3>
+      <fieldset class="border-0 p-0 m-0 flex flex-col gap-1/2">
+        <legend class="p-0 m-bottom-1/2 text-1/2 color-on-surface-variant">허용할 작업</legend>
+        <sf-radio name="form-panel-role" value="edit" label="편집 가능" checked></sf-radio>
+        <sf-radio name="form-panel-role" value="read" label="보기만 가능"></sf-radio>
+      </fieldset>
+    </section>
+    <div class="flex flex-wrap gap-2">
+      <sf-button native-type="submit" text="초대"></sf-button>
+      <sf-button native-type="reset" appearance="ghost" scheme="on-surface" text="취소"></sf-button>
+    </div>
+  </form>
+</div>

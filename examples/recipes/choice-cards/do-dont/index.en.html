@@ -1,0 +1,10 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-3 query-container">
+  <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Do</b> — show the price and delivery time next to the name</span></figcaption>
+    <div class="flex-1 p-2"><sf-input-choice label="Shipping" layout="list" value="pickup" items='[{"value":"courier","label":"Courier","price":"350 RUB","term":"2–3 days"},{"value":"pickup","label":"Pickup point","price":"150 RUB","term":"1–2 days"}]'></sf-input-choice></div>
+  </figure>
+  <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Don’t</b> — a hidden price forces shoppers to choose without knowing the cost</span></figcaption>
+    <div class="flex-1 p-2"><sf-dropdown label="Shipping" search="false" options='[{"label":"Courier","value":"courier"},{"label":"Pickup point","value":"pickup","selected":true}]'></sf-dropdown></div>
+  </figure>
+</div>

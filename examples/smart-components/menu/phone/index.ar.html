@@ -1,0 +1,53 @@
+<div style="max-inline-size: var(--sf-g4); min-block-size: var(--sf-g6)">
+  <sf-header-site collapse="always">
+    <a slot="brand" href="#home"><span class="weight-medium">تكنوبروم</span></a>
+    <sf-menu label="أقسام الموقع" orientation="horizontal" appearance="navigation" collapse="none" current="console" items='[
+      {"id": "catalog", "label": "الكتالوج", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "معدات الضخ", "href": "#pumps", "children": [
+          {"id": "centrifugal", "label": "مضخات الطرد المركزي", "href": "#centrifugal", "children": [
+            {"id": "console", "label": "مضخات ناتئ", "href": "#console"},
+            {"id": "multistage", "label": "مضخات متعددة المراحل", "href": "#multistage"},
+            {"id": "monoblock", "label": "مضخّات أحادية الكتلة", "href": "#monoblock"}
+          ]},
+          {"id": "drainage", "label": "مضخّات التصريف ومياه الصرف", "href": "#drainage", "children": [
+            {"id": "drain", "label": "مضخّات التصريف", "href": "#drain"},
+            {"id": "sewage", "label": "مضخّات مياه الصرف", "href": "#sewage"}
+          ]},
+          {"id": "stations", "label": "محطات الضخ", "href": "#stations"}
+        ]},
+        {"id": "valves", "label": "وصلات الأنابيب وصماماتها", "href": "#valves", "children": [
+          {"id": "gate", "label": "صمامات البوابة", "href": "#gate"},
+          {"id": "ball", "label": "صمامات الكرة", "href": "#ball"},
+          {"id": "check", "label": "فحص الصمامات", "href": "#check"}
+        ]},
+        {"id": "heat", "label": "المبادلات الحرارية", "href": "#heat"},
+        {"id": "parts", "label": "قطع الغيار واللوازم", "href": "#parts"}
+      ]},
+      {"id": "services", "label": "الخدمات", "href": "#services", "children": [
+        {"id": "selection", "label": "اختيار المعدات", "href": "#selection"},
+        {"id": "mount", "label": "التركيب والتشغيل", "href": "#mount"},
+        {"id": "service", "label": "الصيانة", "href": "#service"}
+      ]},
+      {"id": "projects", "label": "مشاريعنا", "href": "#projects"},
+      {"id": "about", "label": "عن الشركة", "href": "#about", "children": [
+        {"id": "history", "label": "السجلّ", "href": "#history"},
+        {"id": "jobs", "label": "وظائفنا", "href": "#jobs"},
+        {"id": "details", "label": "تفاصيل الشركة", "href": "#details"}
+      ]},
+      {"id": "partners", "label": "للشركاء.", "href": "#partners"},
+      {"id": "news", "label": "الأخبار", "href": "#news"},
+      {"id": "contacts", "label": "جهات الاتصال", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

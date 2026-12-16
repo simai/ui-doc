@@ -1,0 +1,4 @@
+/* لون الدوار المخصص: تعيين المتغير العام على الدوار أو سلف. */
+.spinner-error-ink {
+  --sf-spinner-color: var(--sf-error);
+}

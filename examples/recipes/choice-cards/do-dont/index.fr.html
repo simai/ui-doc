@@ -1,0 +1,10 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-3 query-container">
+  <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recommandé</b> — Le prix et le délai sont visibles dès le nom de l’option</span></figcaption>
+    <div class="flex-1 p-2"><sf-input-choice label="Livraison" layout="list" value="pickup" items='[{"value":"courier","label":"Par transporteur","price":"3,50 €","term":"2–3 jours"},{"value":"pickup","label":"Point relais","price":"1,50 €","term":"1–2 jours"}]'></sf-input-choice></div>
+  </figure>
+  <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>À éviter</b> — Le prix est masqué, les options sont difficiles à comparer</span></figcaption>
+    <div class="flex-1 p-2"><sf-dropdown label="Livraison" search="false" options='[{"label":"Par transporteur","value":"courier"},{"label":"Point relais","value":"pickup","selected":true}]'></sf-dropdown></div>
+  </figure>
+</div>

@@ -1,0 +1,5 @@
+/* La finestra copre solo questo blocco, identificato da param.container.
+   L’altezza del blocco riserva spazio alla finestra aperta nell’esempio. */
+#modal-example-box {
+  min-block-size: 20rem;
+}

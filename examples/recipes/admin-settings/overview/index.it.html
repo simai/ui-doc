@@ -1,0 +1,33 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar id="admin-settings-bar" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "publish", "level": "info", "text": "Solo gli amministratori possono vedere queste due modifiche. I visitatori le vedranno dopo la pubblicazione.", "source": "Impostazioni del sito", "action": {"label": "Anteprima", "href": "#publish"}, "acknowledge": {"label": "Pubblica"}, "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-header-page heading="Generale">
+    <sf-breadcrumbs slot="path" current="none" items='[{"label":"negozio.example.it","href":"#site"},{"label":"Impostazioni del sito","href":"#settings"}]'></sf-breadcrumbs>
+  </sf-header-page>
+  <p class="m-0 text-1/2 color-on-surface-variant">Le modifiche si applicano a <b>negozio.example.it</b>. I valori non contrassegnati provengono da «Tutti i siti».</p>
+  <sf-form id="admin-settings-form" label="Generale" labels="start" footer="sticky" guard>
+    <script type="application/json" data-sf-settings>
+      {"origin": {"own": "Override per negozio.example.it", "above": "per tutti i siti"},
+       "fields": [
+         {"key": "name", "label": "Nome del sito", "propertyType": "string", "required": true, "width": "medium", "hint": "Mostrato nella scheda del browser e nei messaggi di posta elettronica."},
+         {"key": "from", "label": "Indirizzo mittente", "propertyType": "email", "required": true, "width": "medium"},
+         {"key": "tz", "label": "Fuso orario", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "rome", "label": "Roma, UTC+1"}, {"value": "london", "label": "Londra, UTC+0"}, {"value": "new-york", "label": "New York, UTC−5"}],
+          "origin": {"value": "rome"}},
+         {"key": "lang", "label": "Lingua del sito", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "it", "label": "Italiano"}, {"value": "en", "label": "Inglese"}],
+          "origin": {"locked": true, "reason": "Bloccato in «Tutti i siti». Solo l’amministratore dell’installazione può modificare questa impostazione."}},
+         {"key": "maint", "label": "Modalità di manutenzione", "propertyType": "boolean", "hint": "I visitatori vedono un avviso di manutenzione. Gli amministratori possono ancora utilizzare il sito."}],
+       "value": {"name": "SIMAI", "from": "noreply@example.it", "tz": "london", "lang": "it", "maint": false}}
+    </script>
+  </sf-form>
+  <sf-modal id="admin-settings-publish" heading="Pubblicare le modifiche?">
+    <div slot="content">
+      <sf-confirm-change id="admin-settings-change" heading="Cosa vedranno i visitatori" change-id="publish" accept-text="Pubblica" decline-text="Non ora"
+        changes='[{"label":"Nome del sito","before":"SIMAI","after":"Gruppo SIMAI"},{"label":"Fuso orario","before":"Roma, UTC+1","after":"Londra, UTC+0"}]'></sf-confirm-change>
+    </div>
+  </sf-modal>
+</div>

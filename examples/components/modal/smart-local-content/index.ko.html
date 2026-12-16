@@ -1,0 +1,15 @@
+<div data-sf-overlay-container>
+  <div id="modal-local-source" class="hidden">
+    <div class="flex flex-col gap-1">
+      <p class="m-0">페이지의 기존 노드에서 콘텐츠를 복사했습니다.</p>
+      <a class="sf-link" href="#modal-local-result">결과 확인</a>
+    </div>
+  </div>
+
+  <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-open="modal-local-content">
+    <span class="sf-button-text-container">로컬 콘텐츠 열기</span>
+  </button>
+
+  <sf-modal modal-id="modal-local-content" mode="ajax" src="#modal-local-source" heading="로컬 데이터" show-footer="false"></sf-modal>
+  <span id="modal-local-result" class="hidden">결과</span>
+</div>

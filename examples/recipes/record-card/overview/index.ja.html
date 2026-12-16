@@ -1,0 +1,38 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page lang="ja" heading="北風ストア">
+      <sf-breadcrumbs lang="ja" slot="path" aria-label="ページへのパス" items='[{"label":"ホスティング","href":"#hosting"},{"label":"サイト","href":"#sites"},{"label":"北風ストア"}]'></sf-breadcrumbs>
+      <sf-button lang="ja" slot="actions" appearance="outline" scheme="on-surface" icon-start="open_in_new" text="サイトを開く" href="#site"></sf-button>
+      <sf-button-icon lang="ja" slot="actions" id="record-more" icon="more_horiz" appearance="outline" scheme="on-surface" aria-label="サイトの他のアクション" aria-haspopup="menu"></sf-button-icon>
+    </sf-header-page>
+    <sf-menu-context lang="ja" id="record-menu" popup aria-label="サイトの操作"></sf-menu-context>
+    <div class="grid grid-col-1 md:grid-col-3 gap-3 items-cross-start">
+      <section class="sf-card md:col-span-2" aria-labelledby="record-facts">
+        <div class="flex items-cross-center gap-2">
+          <h2 id="record-facts" class="flex-1 m-0 text-1 weight-medium">お知らせ</h2>
+          <sf-button lang="ja" appearance="ghost" scheme="on-surface" icon-start="edit" text="変更する"></sf-button>
+        </div>
+        <sf-list-description lang="ja" empty-text="未設定">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"label": "アドレス", "value": "nord-wind.ru", "href": "#site"},
+            {"label": "型", "value": "ショップ"},
+            {"label": "証明書", "value": "12月14日まで有効", "status": "success", "hint": "自動更新"},
+            {"label": "バックアップ", "value": "本日 04:00、1.2 GB", "status": "success"},
+            {"label": "サイトのルート", "value": "/var/www/nord-wind/public", "mono": true, "copy": true},
+            {"label": "担当者", "value": ""}
+          ]}</script>
+        </sf-list-description>
+      </section>
+      <section class="sf-card" aria-labelledby="record-history">
+        <h2 id="record-history" class="m-0 text-1 weight-medium">履歴</h2>
+        <sf-list-timeline lang="ja" size="1/2" now="2026-11-10T12:00:00+03:00" label="サイトの変更履歴">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"id": "h1", "time": "2026-11-10T04:00:00+03:00", "status": "success", "title": "バックアップを作成", "text": "1,2 GB"},
+            {"id": "h2", "time": "2026-11-09T18:12:00+03:00", "title": "サイトの種類変更", "actor": "青木 花"},
+            {"id": "h3", "time": "2026-11-07T10:30:00+03:00", "status": "warning", "title": "サイトの応答に遅延", "text": "12分間、応答に最大4秒"}
+          ]}</script>
+        </sf-list-timeline>
+      </section>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented lang="ja" id="order-state" size="1/2" aria-label="サーバーから返された注文状態" value="shipping"
+    items='[{"value":"packed","label":"梱包中"},{"value":"shipping","label":"配達中"},{"value":"late","label":"遅延"},{"value":"cancelled","label":"キャンセル"},{"value":"done","label":"受取済み"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1/4">
+    <h3 class="m-0 text-2 weight-medium">注文番号 48215</h3>
+    <p class="m-0 text-1/2 color-on-surface-variant">11月12日注文 · 5,070円 · 宅配便</p>
+  </div>
+  <div id="order-notice"></div>
+  <div class="query-container">
+    <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">注文の進捗</h4>
+        <sf-steps lang="ja" id="order-steps" layout="column" aria-label="注文のステータス"></sf-steps>
+      </div>
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">変更履歴</h4>
+        <sf-list-timeline lang="ja" id="order-history" now="2026-11-14T15:00:00+03:00" collapse="3" label="注文履歴"></sf-list-timeline>
+      </div>
+    </div>
+  </div>
+</div>

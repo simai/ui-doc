@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="upload-state" size="1/2" aria-label="Qu’est-ce qui se passe ?" value="run"
+    items='[{"value":"empty","label":"Vide"},{"value":"run","label":"En cours"},{"value":"error","label":"Erreur"},{"value":"many","label":"48 photo"},{"value":"done","label":"Terminé"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g8">
+    <h3 class="m-0 text-1 weight-medium">Documents d’information sur la vente d’automne »</h3>
+    <sf-file-upload id="upload" multiple max-size="20971520" link-text="Choisissez des fichiers" text="ou déposez-les ici"
+      formats="PDF, DOCX, XLSX, JPG ou PNG, jusqu’à 20 Mo" accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png"></sf-file-upload>
+  </div>
+  <div id="corner" class="upload-corner" hidden>
+    <sf-progress-run id="batch" look="notice" label="Téléversement de photos dans « Galerie / Automne 2026 »" unit="Fichiers" cancelable minimizable></sf-progress-run>
+  </div>
+</div>

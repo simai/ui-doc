@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-2">
+  <sf-tabs id="tabs-go-to" aria-label="Ressources du projet" items="Vue d’ensemble|Équipe|Historique">
+    <p slot="panel-0">Présentation du projet.</p>
+    <p slot="panel-1">Membres de l’équipe et rôles.</p>
+    <p slot="panel-2">Dernières modifications du projet.</p>
+  </sf-tabs>
+  <div class="flex flex-wrap gap-2 items-cross-center">
+    <sf-button id="tabs-go-to-history" text="Ouvrir l’historique" appearance="outline"></sf-button>
+    <span class="text-1/2 color-on-surface-variant" id="tabs-go-to-state" role="status">Cliquez sur un onglet ou sur le bouton</span>
+  </div>
+</div>

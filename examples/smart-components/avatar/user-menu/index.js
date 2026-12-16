@@ -33,7 +33,7 @@ const initialize = async () => {
   menu.addEventListener('sf-menu-context-select', (event) => {
     const {id} = event.detail;
     if (id.startsWith('theme:')) SF.Loader?.setTheme(id.slice(6));
-    result.textContent = id === 'sign-out' ? 'Страница выводит человека и показывает кнопку «Войти».' : `Выбран пункт ${id}.`;
+    result.textContent = id === 'sign-out' ? 'Страница выводит человека и показывает кнопку «Войти».' : `Выбран пункт ${id.startsWith('theme:') ? themes[id.slice(6)] : menu.entries.find(entry => entry.id === id)?.text ?? id}.`;
   });
   window.addEventListener('sf-theme-change', render);
 };

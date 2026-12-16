@@ -1,0 +1,24 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-2 items-cross-start">
+    <div class="table-frame w-full">
+      <table class="table w-full text-1/2">
+        <thead>
+          <tr><th>ملف المشروع</th><th>الحجم</th><th><span class="sr-only">الإجراءات</span></th></tr>
+        </thead>
+        <tbody id="shared-files">
+          <tr data-file="f1" data-name="تقدير تكاليف ديسمبر.xlsx">
+            <td>تقدير تكاليف ديسمبر.xlsx</td>
+            <td class="text-nowrap">86 كيلوبايت</td>
+            <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="حذف «تقدير ديسمبر.xlsx»"></sf-button-icon></td>
+          </tr>
+          <tr data-file="f2" data-name="عقد المقاول.pdf">
+            <td>عقد المقاول.pdf</td>
+            <td class="text-nowrap">2,4 ميغابايت</td>
+            <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="حذف «عقد المقاول.pdf»"></sf-button-icon></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <sf-button id="shared-reset" hidden appearance="outline" scheme="on-surface" icon-start="restart_alt" text="استعادة الملفات"></sf-button>
+  </div>
+</div>
