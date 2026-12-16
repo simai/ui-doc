@@ -1,0 +1,25 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="4" width="12rem"></sf-skeleton>
+      <sf-list-timeline loading label="历史记录"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">加载中：在阶段和历史记录的位置显示骨架</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading="订单加载失败" text="请检查网络连接后重试。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">加载错误</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-empty" label="历史记录" empty-text="尚无事件"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">空状态：暂无历史记录</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-many" now="2026-11-14T15:00:00+08:00" collapse="3" has-more label="历史记录"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">记录较多：折叠连续修改，按需加载其余记录</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="订单关联的是其他手机号" text="请使用下单时的手机号登录。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">无访问权限</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "進捗と待機状態",
+  "navigation": {
+    "order": 10
+  }
+}

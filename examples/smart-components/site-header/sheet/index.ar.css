@@ -1,0 +1,4 @@
+/* مساحة لوحة مفتوحة داخل إطار المثال. */
+.page-site-header-room {
+  min-block-size: var(--sf-g2);
+}

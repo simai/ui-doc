@@ -1,0 +1,31 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="answer" size="1/2" aria-label="ردّ الخادم التالي" value="ok"
+    items='[{"value":"ok","label":"نجاح الحفظ"},{"value":"errors","label":"3 أخطاء"},{"value":"conflict","label":"تعديل متزامن"},{"value":"offline","label":"انقطاع الاتصال"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g6">
+    <div class="flex flex-wrap items-cross-baseline gap-1/2">
+      <h3 class="m-0 text-2 weight-medium">تخفيضات الخريف</h3>
+      <span class="text-1/2 color-on-surface-variant">الأخبار · مسودة · عُدّل اليوم في 14:05</span>
+    </div>
+    <div id="summary"></div>
+    <sf-tabs id="record-tabs" aria-label="أقسام السجل" items='[{"id":"main","label":"الإعدادات العامة"},{"id":"seo","label":"بحث"},{"id":"access","label":"الوصول"}]'>
+      <div slot="panel-0" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-title" name="title" label="العنوان" required default-value="تخفيضات الخريف"></sf-input>
+        <sf-input id="f-slug" name="slug" label="عنوان الصفحة" required default-value="osennyaya-rasprodazha" hint="أحرف لاتينية وأرقام وشرطة." text-end=".html"></sf-input>
+      </div>
+      <div slot="panel-1" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-seo-title" name="seo-title" label="عنوان نتائج البحث" default-value="تخفيضات الخريف" hint="حتى 70 حرفًا."></sf-input>
+        <sf-input id="f-seo-desc" name="seo-desc" label="وصف نتائج البحث" required hint="جملة أو جملتان، بحد أقصى 160 حرفًا."></sf-input>
+      </div>
+      <div slot="panel-2" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-group" name="group" label="من يمكنه الرؤية؟" default-value="جميع الزوار"></sf-input>
+      </div>
+    </sf-tabs>
+    <div class="flex flex-col gap-1/2 m-top-2">
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button id="save" text="حفظ"></sf-button>
+        <sf-button id="cancel" appearance="ghost" scheme="on-surface" text="إلغاء"></sf-button>
+      </div>
+      <p id="dirty" class="m-0 text-1/2 color-on-surface-variant" hidden>لديك تغييرات غير محفوظة</p>
+    </div>
+  </div>
+</div>

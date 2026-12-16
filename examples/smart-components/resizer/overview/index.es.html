@@ -1,0 +1,13 @@
+<div class="flex radius-2 border border-outline-variant overflow-hidden" style="block-size: 14rem">
+  <nav class="flex flex-col gap-1 p-2 bg-surface-container flex-none" style="inline-size: var(--demo-menu-width, 14rem)" aria-label="Secciones">
+    <span class="text-1/2 color-on-surface-variant">Secciones</span>
+    <a class="sf-link" href="#resizer-orders">Pedidos</a>
+    <a class="sf-link" href="#resizer-clients">Clientes</a>
+    <a class="sf-link" href="#resizer-catalog">Catálogo de productos y servicios</a>
+    <sf-resizer id="resizer-overview" min="10rem" max="22rem" property="--demo-menu-width" label="Ancho del menú"></sf-resizer>
+  </nav>
+  <main class="flex-1 p-3 flex flex-col gap-1">
+    <span class="text-1">Arrastra el borde del menú o enfócalo y pulsa las flechas. Haz doble clic para restablecer el ancho.</span>
+    <output class="text-1/2 color-on-surface-variant" id="resizer-log" aria-live="polite"></output>
+  </main>
+</div>

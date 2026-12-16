@@ -1,0 +1,30 @@
+<div class="flex flex-col gap-3 items-cross-start">
+  <div class="table-frame w-full">
+    <table class="table w-full">
+      <thead>
+        <tr><th>ملف</th><th>الحجم</th><th><span class="sr-only">الإجراءات</span></th></tr>
+      </thead>
+      <tbody id="confirm-files">
+        <tr data-file="f-17" data-name="التقرير الفصلي.pdf">
+          <td>التقرير الفصلي.pdf</td>
+          <td class="text-nowrap">٢٫٤ ميغابايت</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="حذف «التقرير الفصلي.pdf»"></sf-button-icon></td>
+        </tr>
+        <tr data-file="f-18" data-name="تقديرات.xlsx">
+          <td>تقديرات.xlsx</td>
+          <td class="text-nowrap">86 كيلوبايت</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="حذف «تقديرات.xlsx»"></sf-button-icon></td>
+        </tr>
+        <tr data-file="f-19" data-name="شعار.svg">
+          <td>شعار.svg</td>
+          <td class="text-nowrap">12 كيلوبايت</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="حذف «شعار.svg»"></sf-button-icon></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <sf-button id="confirm-files-reset" text="استعادة الملفات" appearance="outline" scheme="on-surface" icon-start="restart_alt"></sf-button>
+</div>
+<template id="confirm-files-prompt">
+  <sf-confirm accept-text="حذف" status="danger"></sf-confirm>
+</template>

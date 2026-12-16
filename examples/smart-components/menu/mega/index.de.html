@@ -1,0 +1,53 @@
+<div style="min-block-size: var(--sf-g6)">
+<sf-header-site collapse="md">
+  <a slot="brand" href="#home"><span class="weight-medium">Technoprom</span></a>
+  <sf-menu id="row-region" label="Websitebereiche" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" open-on="click" current="console" items='[
+    {"id": "catalog", "label": "Katalog", "href": "#catalog", "region": "catalog", "children": [
+      {"id": "pumps", "label": "Pumpentechnik", "href": "#pumps", "children": [
+        {"id": "centrifugal", "label": "Kreiselpumpen", "href": "#centrifugal", "children": [
+          {"id": "console", "label": "Kragarmpumpen", "href": "#console"},
+          {"id": "multistage", "label": "Mehrstufige Pumpen", "href": "#multistage"},
+          {"id": "monoblock", "label": "Blockpumpen", "href": "#monoblock"}
+        ]},
+        {"id": "drainage", "label": "Entwässerungs- und Abwasserpumpen", "href": "#drainage", "children": [
+          {"id": "drain", "label": "Entwässerungspumpen", "href": "#drain"},
+          {"id": "sewage", "label": "Abwasserpumpen", "href": "#sewage"}
+        ]},
+        {"id": "stations", "label": "Pumpstationen", "href": "#stations"}
+      ]},
+      {"id": "valves", "label": "Rohrleitungsarmaturen", "href": "#valves", "children": [
+        {"id": "gate", "label": "Absperrschieber", "href": "#gate"},
+        {"id": "ball", "label": "Kugelhähne", "href": "#ball"},
+        {"id": "check", "label": "Rückschlagventile", "href": "#check"}
+      ]},
+      {"id": "heat", "label": "Wärmetauscher", "href": "#heat"},
+      {"id": "parts", "label": "Ersatzteile und Zubehör", "href": "#parts"}
+    ]},
+    {"id": "services", "label": "Dienstleistungen", "href": "#services", "children": [
+      {"id": "selection", "label": "Auswahl der Ausrüstung", "href": "#selection"},
+      {"id": "mount", "label": "Installation und Inbetriebnahme", "href": "#mount"},
+      {"id": "service", "label": "Wartung", "href": "#service"}
+    ]},
+    {"id": "projects", "label": "Projekte", "href": "#projects"},
+    {"id": "about", "label": "Über uns", "href": "#about", "children": [
+      {"id": "history", "label": "Verlauf", "href": "#history"},
+      {"id": "jobs", "label": "Karriere", "href": "#jobs"},
+      {"id": "details", "label": "Unternehmensdaten", "href": "#details"}
+    ]},
+    {"id": "partners", "label": "Für Partner", "href": "#partners"},
+    {"id": "news", "label": "Aktuelles", "href": "#news"},
+    {"id": "contacts", "label": "Kontakt", "href": "#contacts"}
+  ]'></sf-menu>
+</sf-header-site>
+</div>
+<script>
+(() => {
+  // Das Beispiel setzt den aktuellen Eintrag beim Anklicken wie die Seite selbst.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

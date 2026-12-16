@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="알림 없음" text="주문, 답변, 알림이 여기에 표시됩니다."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">알림 없음</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="읽지 않은 알림이 없습니다" text="모든 통지 내용이 읽혀졌습니다.."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="모두 보기"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">읽지 않은 모든 것 : 모두를 반환</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex"><sf-button-icon icon="notifications" appearance="ghost" scheme="on-surface" badge-count="3" badge-label="3 개 읽지 않음" aria-label="알림"></sf-button-icon></div>
+      <span class="text-1/2 color-on-surface-variant">숫자 : 벨소리 숫자 : 숫자 : 숫자 : 숫자 : 숫자 : 숫자 : 숫자 : 숫자 : 숫자 : 숫자 : 숫자 : 숫자 : 숫자 : 숫자 : 숫자 :</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="로딩 중">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">상품명 : 준비 라인</span>
+    </div>
+  </div>
+</div>

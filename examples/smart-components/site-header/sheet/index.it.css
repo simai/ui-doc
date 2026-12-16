@@ -1,0 +1,4 @@
+/* Spazio riservato al pannello aperto nella cornice dell’esempio. */
+.page-site-header-room {
+  min-block-size: var(--sf-g2);
+}

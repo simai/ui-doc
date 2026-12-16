@@ -1,0 +1,22 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-input-color variant="brand" label="Brand color" value="#2e7d32" target="#theme-brand-preview"></sf-input-color>
+      <div id="theme-brand-preview" class="flex flex-col gap-1 p-2 radius-surface border border-outline-variant">
+        <span class="text-1">Preview</span>
+        <div class="flex gap-1/3"><sf-button text="Place order"></sf-button><sf-button appearance="outline" text="Add to cart"></sf-button></div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">variant="brand" — Checkout screen</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <div class="flex items-cross-center gap-1/3">
+        <span class="text-1/2 color-on-surface-variant">Theme color</span>
+        <sf-input-color variant="theme" size="1/2" label="Theme color" target="#theme-brand-header"></sf-input-color>
+      </div>
+      <div id="theme-brand-header" class="flex items-cross-center gap-1 p-2 radius-surface border border-outline-variant">
+        <sf-button text="Sign in"></sf-button>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">variant="theme" — circle in the header</span>
+    </div>
+  </div>
+</div>

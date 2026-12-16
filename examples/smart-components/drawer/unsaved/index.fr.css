@@ -1,0 +1,5 @@
+/* Le panneau de l’exemple s’ouvre dans ce bloc
+   (data-sf-overlay-container) sur toute sa hauteur. */
+[data-sf-overlay-container] {
+  min-block-size: 24rem;
+}

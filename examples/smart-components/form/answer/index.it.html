@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container max-w-measure-52">
+  <p class="m-0 text-1/2 color-on-surface-variant">Messaggio del bot di assistenza</p>
+  <p class="m-0">Valuta la risposta dell’operatore.</p>
+  <sf-form id="form-survey" label="Valutazione della risposta" apply="answer" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"fields": [
+        {"key": "score", "label": "Valutazione", "propertyType": "choice", "required": true,
+         "options": [{"value": "5", "label": "Bene."}, {"value": "4", "label": "Bene."}, {"value": "2", "label": "Non va bene."}]},
+        {"key": "comment", "label": "Commento", "propertyType": "string"}]}
+    </script>
+  </sf-form>
+</div>

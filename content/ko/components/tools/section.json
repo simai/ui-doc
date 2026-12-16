@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "시스템 및 고급 컴포넌트",
+  "navigation": {
+    "order": 70
+  }
+}

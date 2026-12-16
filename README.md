@@ -43,13 +43,31 @@ php scripts/audit-framework-documentation-versions.php --check-remote
 php scripts/audit-guide-information-architecture.php
 php scripts/audit-guide-redirects.php
 php scripts/audit-reference-separation.php
-php -d memory_limit=2G vendor/bin/docara build production
-php -d memory_limit=2G vendor/bin/docara verify-static build_production
+export DOCARA_SIMAI_UI_ROOT=/absolute/path/to/ui
+COMPOSER_PROCESS_TIMEOUT=0 composer docs:build
 node scripts/audit-utility-executable-examples.mjs /absolute/path/to/exact-core \
   --build-root="$(pwd)/build_production"
 ```
 
-`scripts/build-documentation.php` runs the build with every step in order.
+`composer docs:build` runs the Docara build, the recipe and example audits,
+and the demonstration and AI exports in order. The eleven-locale GB25 build on
+Docara 3.21.0 used a 36 GiB PHP limit and completed with 7,293 pages. A
+12 GiB limit was insufficient. Use a host with at least 48 GiB RAM to allow
+headroom for PHP and the OS. For a different PHP ceiling, set
+`UI_DOC_BUILD_MEMORY_LIMIT` (default `36G`). The audits and exports run in
+separate PHP processes with an 8 GiB limit. Leave several GiB free for the build
+and its receipts. The recipe audit streams the 4.2 GiB page-plan receipt.
+
+The current Quality workflow uses `ubuntu-latest`, whose standard runners
+offer 16 GB of RAM for public repositories and 8 GB for private ones. The full
+locale matrix in CI needs a runner with enough RAM and time for two
+deterministic builds and a third Pages build on `main`.
+[GitHub-hosted runner specifications](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)
+
+Docara 3.21.0's separate
+`verify-static-build.php` still loads the entire page-plan receipt into one
+PHP string. Full static verification requires an upstream reader that can
+process that receipt without loading it as a single string.
 Code blocks are coloured in the browser by the Framework's Highlight
 component, in the Framework's own code palette (`--sf-highlight-*`), as on any
 SIMAI Framework page; the site does not colour code itself.

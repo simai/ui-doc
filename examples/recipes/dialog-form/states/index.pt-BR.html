@@ -1,0 +1,66 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Nova página" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="Título" required placeholder="Por exemplo, bombas de jardim"></sf-input>
+        <sf-input label="Endereço" hint="Pré-visualização: shop.example.ru/catálogo/endereço"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Criar página"></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Apenas aberto: foque o primeiro campo e mantenha o botão principal ativado</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Propriedades da secção" show-close="false">
+      <div slot="content" class="flex flex-col gap-1" aria-busy="true">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8" width="100%"></sf-skeleton>
+        <sf-skeleton kind="text" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8" width="100%"></sf-skeleton>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Salvar" disabled></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Carregando conteúdo: reserve espaço para os campos e mantenha o botão esperando</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Nova página" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-alert status="error" heading="2 campos de correção"><div slot="supporting-text"><ul class="m-0 p-inline-start-1"><li>Nome — Digite um nome de página</li><li>URL — usar apenas letras, números e hífens latinos</li></ul></div></sf-alert>
+        <sf-input label="Título" required invalid error-message="Digite um nome de página"></sf-input>
+        <sf-input label="Endereço" default-value="bombas de jardim" invalid error-message="Use apenas letras, números e hífens latinos"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Criar página"></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Erros de campo: para dois ou mais, mostre um resumo vinculado acima dos campos</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Nova página" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="Título" default-value="Bombas de jardim" readonly></sf-input>
+        <sf-input label="Endereço" default-value="garden-pumps" readonly></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Criar página" loading></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface" disabled></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Poupança: mostrar progresso no botão principal e fazer campos somente leitura</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Nova página" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-alert status="error" heading="Não foi possível criar a página" supporting-text="O servidor não respondeu. Suas entradas ainda estão aqui. Selecione Criar página para tentar novamente."></sf-alert>
+        <sf-input label="Título" default-value="Bombas de jardim"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Criar página"></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Erro do servidor: mantenha a caixa de diálogo aberta e preserve as entradas</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="Propriedades do produto" show-close="false" height="22rem">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="Título" default-value="Bomba submersível Aquabur-40"></sf-input>
+        <sf-input label="SKU" default-value="AQ-40-2026"></sf-input>
+        <sf-input label="Preço" default-value="12.490,00" text-end="R$" inputmode="decimal"></sf-input>
+        <sf-input label="Unidade populacional" default-value="18" text-end="unidades"></sf-input>
+        <sf-input label="Peso" default-value="7,4" text-end="kg"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="Salvar"></sf-button><sf-button text="Cancelar" appearance="ghost" scheme="on-surface"></sf-button><sf-button class="m-inline-start-auto" text="Excluir produto" appearance="outline" status="danger"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">Muitos campos: role o corpo e mantenha o cabeçalho e o rodapé no lugar</figcaption>
+  </figure>
+</div>

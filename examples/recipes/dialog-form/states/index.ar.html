@@ -1,0 +1,66 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="صفحة جديدة" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="الاسم" required placeholder="مثال: مضخات للحدائق"></sf-input>
+        <sf-input label="العنوان" hint="المعاينة: shop.example.com/catalog/العنوان"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="إنشاء صفحة"></sf-button><sf-button text="إلغاء" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">فور الفتح: ينتقل التركيز إلى الحقل الأول ويبقى الزر الأساسي متاحًا</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="خصائص القسم" show-close="false">
+      <div slot="content" class="flex flex-col gap-1" aria-busy="true">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8" width="100%"></sf-skeleton>
+        <sf-skeleton kind="text" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8" width="100%"></sf-skeleton>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="حفظ" disabled></sf-button><sf-button text="إلغاء" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">تحميل المحتوى: تشغل الهياكل المؤقتة مساحة الحقول وينتظر الزر</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="صفحة جديدة" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-alert status="error" heading="صحّح 2 حقول"><div slot="supporting-text"><ul class="m-0 p-inline-start-1"><li>الاسم — أدخل اسم الصفحة</li><li>العنوان — استخدم الأحرف اللاتينية والأرقام والشرطة فقط</li></ul></div></sf-alert>
+        <sf-input label="الاسم" required invalid error-message="أدخل اسم الصفحة"></sf-input>
+        <sf-input label="العنوان" default-value="مضخات الحدائق" invalid error-message="استخدم الأحرف اللاتينية والأرقام والشرطة فقط"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="إنشاء صفحة"></sf-button><sf-button text="إلغاء" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">أخطاء الحقول: اعرض ملخصًا بروابط فوق الحقول عند وجود خطأين فأكثر</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="صفحة جديدة" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="الاسم" default-value="مضخات للحدائق" readonly></sf-input>
+        <sf-input label="العنوان" default-value="nasosy-dlya-dachi" readonly></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="إنشاء صفحة" loading></sf-button><sf-button text="إلغاء" appearance="ghost" scheme="on-surface" disabled></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">جارٍ الحفظ: يظهر مؤشر بلون الزر الأساسي وتصبح الحقول للقراءة فقط</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="صفحة جديدة" show-close="false">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-alert status="error" heading="تعذّر إنشاء الصفحة" supporting-text="لم يستجب الخادم. بقيت مدخلاتك في النافذة. اضغط «إنشاء صفحة» مجددًا."></sf-alert>
+        <sf-input label="الاسم" default-value="مضخات للحدائق"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="إنشاء صفحة"></sf-button><sf-button text="إلغاء" appearance="ghost" scheme="on-surface"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">خطأ في الخادم: تبقى النافذة مفتوحة وتُحفظ المدخلات</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-modal display="inline" heading="خصائص المنتج" show-close="false" height="22rem">
+      <div slot="content" class="flex flex-col gap-1">
+        <sf-input label="الاسم" default-value="مضخة أكوابور الغاطسة-40"></sf-input>
+        <sf-input label="رمز الصنف" default-value="AQ-40-2026"></sf-input>
+        <sf-input label="السعر" default-value="12 490" text-end="ر.س." inputmode="decimal"></sf-input>
+        <sf-input label="الكمية المتبقية" default-value="18" text-end="قطعة."></sf-input>
+        <sf-input label="الوزن" default-value="7,4" text-end="كغ"></sf-input>
+      </div>
+      <div slot="footer" class="flex flex-wrap gap-1/3 w-full"><sf-button text="حفظ"></sf-button><sf-button text="إلغاء" appearance="ghost" scheme="on-surface"></sf-button><sf-button class="m-inline-start-auto" text="حذف المنتج" appearance="outline" status="danger"></sf-button></div>
+    </sf-modal>
+    <figcaption class="text-1/2 color-on-surface-variant">عند كثرة الحقول يمكن تمرير المحتوى فيما يبقى العنوان والتذييل ثابتين</figcaption>
+  </figure>
+</div>

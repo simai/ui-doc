@@ -1,0 +1,12 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-3">
+  <sf-dropdown name="place" label="الموقع" placeholder="اختر موقع" search-placeholder="ابحث">
+    <sf-list-item value="office" kind="icon" icon="apartment" text="مكتب"></sf-list-item>
+    <sf-list-item value="home" kind="icon" icon="home" text="المنزل"></sf-list-item>
+    <sf-list-item value="travel" kind="icon" icon="flight" text="رحلة عمل" disabled></sf-list-item>
+  </sf-dropdown>
+  <sf-dropdown name="labels" label="تسميات" placeholder="اختر التسميات" search-placeholder="ابحث" multiple>
+    <sf-list-item value="bug" kind="color" color-class="bg-error" text="علة"></sf-list-item>
+    <sf-list-item value="feature" kind="color" color-class="bg-primary" text="تعزيز" selected></sf-list-item>
+    <sf-list-item value="docs" kind="color" color-class="bg-tertiary" text="الوثائق"></sf-list-item>
+  </sf-dropdown>
+</div>

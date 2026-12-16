@@ -1,0 +1,12 @@
+<div class="flex flex-wrap gap-2">
+  <sf-button text="Supprimer le menu" appearance="outline" status="danger" data-sf-modal-open="confirm-window-menu"></sf-button>
+</div>
+
+<sf-modal modal-id="confirm-window-menu" heading="Supprimer le menu « Principal » ?" size="question">
+  <sf-confirm slot="content" id="confirm-window" appearance="window" status="danger"
+      question="Supprimer le menu « Principal » ?" confirm-id="menu-1" accept-text="Supprimer le menu"
+      consequence="30 jours dans la corbeille. Vous pourrez le restaurer pendant ce délai.">
+    <p slot="description">Le menu disparaîtra de trois sites: shop, b2b et blog. Les deux vues qui le référencent reprendront leurs réglages par défaut.</p>
+    <sf-checkbox slot="options" name="menu-now" label="Supprimer définitivement sans passer par la corbeille"></sf-checkbox>
+  </sf-confirm>
+</sf-modal>

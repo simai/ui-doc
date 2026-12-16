@@ -1,0 +1,15 @@
+<sf-button id="wizard-csv-open" text="استيراد CSV" appearance="outline" scheme="on-surface"></sf-button>
+<sf-wizard place="modal" for="wizard-csv-open" heading="جهات الاتصال للاستيراد" later>
+  <sf-wizard-step name="source" label="المصدر" type="form"
+    description="أين يمكن الحصول على جهات الاتصال.">
+    <form>
+      <sf-input name="url" label="ملف URL" input-type="url" placeholder="https://example.ru/contacts.csv" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="fields" label="الحقول Fields" type="info">
+    <p class="m-0">خريطة أعمدة الملفات إلى هذه الحقول: الاسم والبريد الإلكتروني والهاتف.</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="تمّ" type="result">
+    <p class="m-0">قائمة الانتظار للاستيراد.</p>
+  </sf-wizard-step>
+</sf-wizard>

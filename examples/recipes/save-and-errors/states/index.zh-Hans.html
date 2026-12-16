@@ -1,0 +1,36 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">正在打开记录：在字段位置显示骨架屏</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="保存"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="取消"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">正在保存：按钮处于忙碌状态，无法再次点击</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="页面地址" invalid error-message="仅可使用拉丁字母、数字和连字符。" default-value="秋季 特卖"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">一处错误：不显示摘要，焦点直接移到相应字段</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="未保存：有 12 个错误" supporting-text="“基本设置”“搜索”和“访问权限”选项卡中都有错误。" action-text="前往第一处错误" action="first"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">多处错误：显示摘要，并可跳转到第一处错误</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="林悦于 14:32 修改了此记录" supporting-text="你的更改尚未保存，仍保留在表单中。" action-text="查看对方的版本" action="theirs" secondary-action-text="保存我的版本" secondary-action="mine"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">编辑冲突：提供两个操作按钮</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="未保存：网络断开" supporting-text="更改仍保留在表单中。" action-text="重试" action="retry" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">网络断开：通知保留到手动关闭，表单保留更改</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="只有栏目编辑可以修改这条记录" supporting-text="字段以只读方式显示。"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">权限不足：显示通知，字段只读</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="已保存" action-text="撤销" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">保存成功：5 秒后自动消失</span>
+    </div>
+  </div>
+</div>

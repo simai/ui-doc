@@ -1,0 +1,38 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">设置行</span>
+    <div class="flex flex-col gap-2 p-3 radius-surface border border-outline-variant">
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>网站</span><span class="text-1/2 color-on-surface-variant">已使用 3/5 个名额</span></div>
+        <sf-progress-bar inline meter value="60" warning-at="80" error-at="95" label="网站" value-text="60%，已使用 3/5 个网站名额"></sf-progress-bar>
+      </div>
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>存储空间</span><span class="text-1/2 color-on-surface-variant">10 GB 中已用 7.4 GB</span></div>
+        <sf-progress-bar inline meter value="74" warning-at="80" error-at="95" label="存储空间" value-text="74%，10 GB 中已用 7.4 GB"></sf-progress-bar>
+      </div>
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>用户</span><span class="text-1/2 color-on-surface-variant">已用 19/20 个名额 · 还剩 1 个</span></div>
+        <sf-progress-bar inline meter value="95" warning-at="80" error-at="95" label="用户" value-text="95%，已用 19/20 个用户名额"></sf-progress-bar>
+      </div>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">用户菜单</span>
+    <div role="list" class="max-w-g4 radius-surface border border-outline-variant">
+      <sf-list-item kind="icon" icon="cloud" text="商务版套餐" supporting="剩余 2.6 GB"><span slot="trailing"><sf-progress-bar inline meter value="74" warning-at="80" error-at="95" label="商务版套餐，使用情况" value-text="74%，剩余 2.6 GB"></sf-progress-bar></span></sf-list-item>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">网站表格</span>
+    <div class="overflow-x-auto">
+      <table class="table m-bottom-0">
+        <thead><tr><th>网站</th><th>存储空间</th><th>流量</th></tr></thead>
+        <tbody>
+          <tr><td>shop.example.cn</td><td><sf-progress-bar inline meter value="62" warning-at="80" error-at="95" label="shop.example.cn，存储空间" value-text="62%，5 GB 中已用 3.1 GB"></sf-progress-bar></td><td><sf-progress-bar inline meter value="40" warning-at="80" error-at="95" label="shop.example.cn，流量" value-text="40%，100 GB 中已用 40 GB"></sf-progress-bar></td></tr>
+          <tr><td>blog.example.cn</td><td><sf-progress-bar inline meter value="86" warning-at="80" error-at="95" label="blog.example.cn，存储空间" value-text="86%，5 GB 中已用 4.3 GB"></sf-progress-bar></td><td><sf-progress-bar inline meter value="7" warning-at="80" error-at="95" label="blog.example.cn，流量" value-text="7%，100 GB 中已用 7 GB"></sf-progress-bar></td></tr>
+          <tr><td>docs.example.cn</td><td><sf-progress-bar inline meter value="98" warning-at="80" error-at="95" label="docs.example.cn，存储空间" value-text="98%，5 GB 中已用 4.9 GB"></sf-progress-bar></td><td><sf-progress-bar inline meter value="55" warning-at="80" error-at="95" label="docs.example.cn，流量" value-text="55%，100 GB 中已用 55 GB"></sf-progress-bar></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

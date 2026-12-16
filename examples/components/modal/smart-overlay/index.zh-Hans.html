@@ -1,0 +1,9 @@
+<div class="flex flex-wrap gap-2">
+  <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-open="modal-overlay-default"><span class="sf-button-text-container">普通遮罩</span></button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-overlay-focus"><span class="sf-button-text-container">背景模糊</span></button>
+  <button type="button" class="sf-button sf-button--ghost sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-fullscreen"><span class="sf-button-text-container">全屏</span></button>
+</div>
+
+<sf-modal lang="zh-Hans" modal-id="modal-overlay-default" heading="普通遮罩" overlay-preset="default" show-footer="false"><p slot="content" class="m-0">遮罩使背景变暗，不应用模糊效果。</p></sf-modal>
+<sf-modal lang="zh-Hans" modal-id="modal-overlay-focus" heading="聚焦模式" overlay-preset="focus" show-footer="false"><p slot="content" class="m-0">遮罩使背景变暗，并额外添加模糊效果。</p></sf-modal>
+<sf-modal lang="zh-Hans" modal-id="modal-fullscreen" heading="全屏任务" fullscreen="true" show-footer="false"><p slot="content" class="m-0">用于确实需要整个可用区域才能完成的独立任务。</p></sf-modal>

@@ -1,0 +1,25 @@
+<div id="settings-theme-scheme">
+  <div id="settings-theme-page" class="flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface" data-sf-theme-palette>
+    <div class="flex items-cross-center gap-2">
+      <span class="text-1 flex-grow">북쪽 항구</span>
+      <sf-settings id="settings-theme-menu" look="drill" label="설정">
+        <sf-button-icon icon="tune" appearance="outline" scheme="on-surface" size="1/2" aria-label="설정"></sf-button-icon>
+        <script type="application/json" data-sf-settings>
+          {"items": [
+            {"id": "theme", "type": "choice", "text": "테마", "icon": "contrast", "value": "system", "options": [{"id": "system", "text": "시스템 설정 따르기", "icon": "computer"}, {"id": "light", "text": "밝게", "icon": "light_mode"}, {"id": "dark", "text": "어둡게", "icon": "dark_mode"}]},
+            {"id": "color", "type": "color", "text": "디자인 색상", "value": "blue"}
+          ]}
+        </script>
+      </sf-settings>
+    </div>
+    <div class="flex flex-col gap-2">
+      <h3 class="text-2 m-0">출입증 발급 절차 (회사 내에서)</h3>
+      <p class="m-0">신청은 24시간 이내에 접수됩니다. 승인은 개인 계정에서 확인되며, 근무 종료 시까지 유효합니다..</p>
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button text="신청하기"></sf-button>
+        <sf-button appearance="tonal" text="템플릿"></sf-button>
+      </div>
+      <p class="m-0 text-1/2 color-on-surface-variant" id="settings-theme-state" role="status"></p>
+    </div>
+  </div>
+</div>

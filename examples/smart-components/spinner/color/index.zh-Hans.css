@@ -1,0 +1,4 @@
+/* 在加载指示器或其祖先元素上设置公开的 CSS 变量，可自定义颜色。 */
+.spinner-error-ink {
+  --sf-spinner-color: var(--sf-error);
+}

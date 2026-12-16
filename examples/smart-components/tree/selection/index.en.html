@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-2" data-tree-selection-demo>
+  <sf-tree aria-label="Save to folder" selection="one">
+    <sf-tree-item label="Inbox" value="inbox" selected></sf-tree-item>
+    <sf-tree-item label="Projects" value="projects" open open-label="Expand" close-label="Collapse">
+      <sf-tree-item label="Company website" value="site"></sf-tree-item>
+      <sf-tree-item label="Mobile app" value="app"></sf-tree-item>
+    </sf-tree-item>
+    <sf-tree-item label="Archive" value="archive"></sf-tree-item>
+  </sf-tree>
+  <p class="m-0" role="status" data-tree-selection-result>Selected folder: Inbox</p>
+</div>

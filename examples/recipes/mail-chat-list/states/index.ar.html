@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list label="الوارد" loading></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">العرض الأول: استخدم هياكل مؤقتة بأبعاد الصفوف النهائية</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="empty-list" label="الوارد" empty-text="صندوق الوارد فارغ"></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">حالة فارغة: سطر واحد يوضح عدم وجود رسائل</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-empty-state kind="error" size="1/2" heading="تعذّر تحميل الرسائل" text="لم يستجب خادم البريد. رسائلك محفوظة."></sf-empty-state></div>
+    <figcaption class="text-1/2 color-on-surface-variant">خطأ: اشرح السبب وطمئن المستخدم بشأن رسائله</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="many-list" label="المحادثات" group-by="day" no-wrap has-more></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">عند كثرة المحادثات: المثبتة أولًا، مع «بانتظار الرد» و«عرض المزيد»</figcaption>
+  </figure>
+</div>

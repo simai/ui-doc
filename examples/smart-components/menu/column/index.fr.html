@@ -1,0 +1,50 @@
+<div style="max-inline-size: var(--sf-g0)">
+  <sf-menu label="Rubriques du site" appearance="navigation" bordered search current="console" items='[
+    {"id": "catalog", "label": "Catalogue", "href": "#catalog", "children": [
+      {"id": "pumps", "label": "Équipement de pompage", "href": "#pumps", "children": [
+        {"id": "centrifugal", "label": "Pompes centrifuges", "href": "#centrifugal", "children": [
+          {"id": "console", "label": "Pompes en porte-à-faux", "href": "#console"},
+          {"id": "multistage", "label": "Pompes multicellulaires", "href": "#multistage"},
+          {"id": "monoblock", "label": "Pompes monoblocs", "href": "#monoblock"}
+        ]},
+        {"id": "drainage", "label": "Pompes de drainage et pour eaux usées", "href": "#drainage", "children": [
+          {"id": "drain", "label": "Pompes de drainage", "href": "#drain"},
+          {"id": "sewage", "label": "Pompes pour eaux usées", "href": "#sewage"}
+        ]},
+        {"id": "stations", "label": "Stations de pompage", "href": "#stations"}
+      ]},
+      {"id": "valves", "label": "Robinetterie industrielle", "href": "#valves", "children": [
+        {"id": "gate", "label": "Vannes à opercule", "href": "#gate"},
+        {"id": "ball", "label": "Vannes à boisseau sphérique", "href": "#ball"},
+        {"id": "check", "label": "Clapets antiretour", "href": "#check"}
+      ]},
+      {"id": "heat", "label": "Échangeurs de chaleur", "href": "#heat"},
+      {"id": "parts", "label": "Pièces et consommables", "href": "#parts"}
+    ]},
+    {"id": "services", "label": "Services", "href": "#services", "children": [
+      {"id": "selection", "label": "Choix de l’équipement", "href": "#selection"},
+      {"id": "mount", "label": "Installation et mise en service", "href": "#mount"},
+      {"id": "service", "label": "Maintenance", "href": "#service"}
+    ]},
+    {"id": "projects", "label": "Projets", "href": "#projects"},
+    {"id": "about", "label": "À propos", "href": "#about", "children": [
+      {"id": "history", "label": "Historique", "href": "#history"},
+      {"id": "jobs", "label": "Offres d’emploi", "href": "#jobs"},
+      {"id": "details", "label": "Coordonnées de l’entreprise", "href": "#details"}
+    ]},
+    {"id": "partners", "label": "Espace partenaires", "href": "#partners"},
+    {"id": "news", "label": "Actualités", "href": "#news"},
+    {"id": "contacts", "label": "Contacts", "href": "#contacts"}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // Comme sur le site, un clic change la page active.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

@@ -1,0 +1,10 @@
+<sf-list-attention label="サーバーの稼働状況">
+  <script type="application/json" data-sf-settings>
+    {"items": [
+      {"id": "backup", "status": "warning", "title": "サイトのバックアップを作成できませんでした", "text": "10月27日 03:30 · ディスクの空き容量が不足しています", "action": {"label": "バックアップを開く", "href": "#backups"}},
+      {"id": "down", "status": "error", "title": "shop.ru が応答していません", "text": "12 分間、HTTP 502", "action": {"label": "再起動する", "event": "restart"}},
+      {"id": "cert", "status": "warning", "title": "posuda.ru の証明書はあと 6 日で期限切れになります", "action": {"label": "延長する", "href": "#cert"}},
+      {"id": "update", "status": "info", "title": "管理画面の更新版があります", "text": "変更: ログ、バックアップ"}
+    ]}
+  </script>
+</sf-list-attention>

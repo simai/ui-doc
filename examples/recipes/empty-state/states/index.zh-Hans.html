@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="暂无商品" text="添加第一件商品后，商店即可开始接受订单。"><sf-button slot="actions" icon-start="add" text="添加商品"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">首次使用：只提供一个操作</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="processing" size="1/2" heading="正在准备商品目录" text="正在从文件中导入 1,240 件商品，预计需要几分钟。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">处理中：数据即将就绪</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="未找到匹配项" text="请移除筛选条件或修改搜索词。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">未找到匹配项：说明如何调整条件</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading="网络未连接" text="请检查网络连接。恢复连接后，列表会自动加载。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">网络未连接：说明应检查什么</span>
+    </div>
+  </div>
+</div>

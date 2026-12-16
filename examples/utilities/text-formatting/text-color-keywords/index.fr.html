@@ -1,0 +1,21 @@
+<div class="grid grid-col-1 sm:grid-col-2 gap-3 p-3 bg-surface-area border border-outline-variant radius-surface">
+  <div class="flex flex-col gap-2 color-primary">
+    <code class="text-1/2 color-on-surface-variant">Parent : color-primary</code>
+    <div class="flex flex-col gap-1 items-start">
+      <button type="button" class="bg-transparent border-0 p-0 text-2 weight-medium">Bouton sans classe</button>
+      <code class="text-1/2 color-on-surface-variant">Sans classe : le bouton conserve sa propre couleur</code>
+    </div>
+    <div class="flex flex-col gap-1 items-start">
+      <button type="button" class="bg-transparent border-0 p-0 text-2 weight-medium color-inherit">Bouton avec une classe</button>
+      <code class="text-1/2 color-on-surface-variant">color-inherit</code>
+    </div>
+    <div class="flex flex-col gap-1 items-start">
+      <button type="button" class="bg-transparent border-0 p-0 text-2 weight-medium color-current">Bouton avec une classe</button>
+      <code class="text-1/2 color-on-surface-variant">color-current</code>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <p class="m-0 text-2 weight-medium color-on-surface">Avant <span data-contrast="colour" class="color-transparent">texte masqué</span> après</p>
+    <code class="text-1/2 color-on-surface-variant">color-transparent : le texte reste dans la mise en page, mais il est invisible</code>
+  </div>
+</div>

@@ -1,0 +1,53 @@
+<div style="min-block-size: var(--sf-g2)">
+<sf-header-site collapse="md">
+  <a slot="brand" href="#home"><span class="weight-medium">Technoprom</span></a>
+  <sf-menu label="Site sections" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" current="console" items='[
+    {"id": "catalog", "label": "Catalog", "href": "#catalog", "children": [
+      {"id": "pumps", "label": "Pumping equipment", "href": "#pumps", "children": [
+        {"id": "centrifugal", "label": "Centrifugal pumps", "href": "#centrifugal", "children": [
+          {"id": "console", "label": "Cantilever pumps", "href": "#console"},
+          {"id": "multistage", "label": "Multistage pumps", "href": "#multistage"},
+          {"id": "monoblock", "label": "Close-coupled pumps", "href": "#monoblock"}
+        ]},
+        {"id": "drainage", "label": "Drainage and sewage pumps", "href": "#drainage", "children": [
+          {"id": "drain", "label": "Drainage pumps", "href": "#drain"},
+          {"id": "sewage", "label": "Sewage pumps", "href": "#sewage"}
+        ]},
+        {"id": "stations", "label": "Pumping stations", "href": "#stations"}
+      ]},
+      {"id": "valves", "label": "Pipeline fittings", "href": "#valves", "children": [
+        {"id": "gate", "label": "Gate valves", "href": "#gate"},
+        {"id": "ball", "label": "Ball valves", "href": "#ball"},
+        {"id": "check", "label": "Check valves", "href": "#check"}
+      ]},
+      {"id": "heat", "label": "Heat exchangers", "href": "#heat"},
+      {"id": "parts", "label": "Spare parts and supplies", "href": "#parts"}
+    ]},
+    {"id": "services", "label": "Services", "href": "#services", "children": [
+      {"id": "selection", "label": "Equipment selection", "href": "#selection"},
+      {"id": "mount", "label": "Installation and commissioning", "href": "#mount"},
+      {"id": "service", "label": "Maintenance", "href": "#service"}
+    ]},
+    {"id": "projects", "label": "Projects", "href": "#projects"},
+    {"id": "about", "label": "About us", "href": "#about", "children": [
+      {"id": "history", "label": "History", "href": "#history"},
+      {"id": "jobs", "label": "Careers", "href": "#jobs"},
+      {"id": "details", "label": "Company details", "href": "#details"}
+    ]},
+    {"id": "partners", "label": "For partners", "href": "#partners"},
+    {"id": "news", "label": "News", "href": "#news"},
+    {"id": "contacts", "label": "Contacts", "href": "#contacts"}
+  ]'></sf-menu>
+</sf-header-site>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

@@ -1,0 +1,4 @@
+/* 아이콘 버튼 아래로 목록이 열릴 공간을 확보합니다. */
+.sf-dropdown-example-stage {
+  min-block-size: 26rem;
+}

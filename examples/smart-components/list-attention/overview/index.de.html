@@ -1,0 +1,10 @@
+<sf-list-attention label="Serverzustand">
+  <script type="application/json" data-sf-settings>
+    {"items": [
+      {"id": "backup", "status": "warning", "title": "Die letzte Sicherung der Website ist fehlgeschlagen", "text": "27. Oktober, 03:30 Uhr · kein Speicherplatz", "action": {"label": "Sicherungen öffnen", "href": "#backups"}},
+      {"id": "down", "status": "error", "title": "shop.example antwortet nicht", "text": "Seit 12 Minuten, Statuscode 502", "action": {"label": "Neu starten", "event": "restart"}},
+      {"id": "cert", "status": "warning", "title": "Das Zertifikat von shop.example läuft in 6 Tagen ab", "action": {"label": "Verlängern", "href": "#cert"}},
+      {"id": "update", "status": "info", "title": "Für die Verwaltungsoberfläche ist ein Update verfügbar", "text": "Änderungen am Protokoll und an den Sicherungen"}
+    ]}
+  </script>
+</sf-list-attention>

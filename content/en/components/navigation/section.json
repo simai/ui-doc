@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Navigation and workflow",
+  "navigation": {
+    "order": 30
+  }
+}

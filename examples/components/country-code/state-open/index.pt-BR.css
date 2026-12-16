@@ -1,0 +1,4 @@
+/* Reserve espaço abaixo do campo para a lista aberta. */
+.country-code-open-room {
+  min-block-size: 18rem;
+}

@@ -1,0 +1,43 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-cross-start">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="فروع موسعة ومنهار">
+          <sf-tree-item label="المستندات" open open-label="توسيع" close-label="طيّ">
+            <sf-tree-item label="العقود"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="الصور" open-label="توسيع" close-label="طيّ">
+            <sf-tree-item label="أغطية"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">open</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="مجلد الوجهة" selection="one">
+          <sf-tree-item label="علبة الوارد" value="inbox"></sf-tree-item>
+          <sf-tree-item label="التقارير" value="reports" selected></sf-tree-item>
+          <sf-tree-item label="أرشيف" value="archive"></sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">selected (على الشجرة selection="one")</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="الأقسام التي تحتوي على الصفحة الحالية">
+          <sf-tree-item label="الدليل" icon="false" open open-label="توسيع" close-label="طيّ">
+            <sf-tree-item label="التثبيت" icon="false" href="#tree-item-active-install"></sf-tree-item>
+            <sf-tree-item label="المواضيع السِمات" icon="false" href="#tree-item-active-themes" active></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">active</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="مجلدات مع عنصر معطل">
+          <sf-tree-item label="مشاريعنا" open-label="توسيع" close-label="طيّ">
+            <sf-tree-item label="الموقع الإلكتروني"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="مسودات" disabled open-label="توسيع" close-label="طيّ">
+            <sf-tree-item label="قسم جديد"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">disabled</span>
+    </div>
+  </div>
+</div>

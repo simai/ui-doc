@@ -1,0 +1,5 @@
+/* param.container 指定的容器限定了遮罩范围。
+   容器高度为预览框中的对话框预留空间。 */
+#modal-unsaved-box {
+  min-block-size: var(--sf-g2);
+}

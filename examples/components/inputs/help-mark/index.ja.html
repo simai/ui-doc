@@ -1,0 +1,19 @@
+<div class="sf-input sf-input--size-1 sf-input--bordered flex flex-col">
+  <span class="sf-input-label flex items-cross-center gap-1">
+    <label class="sf-input-text" for="inputs-help-mark-code">解決コード</label>
+    <sf-help-mark label="詳細: ソリューションのコード" heading="解決コード" size="1/3"
+                  text="ラテン文字で表されるモジュールのユニークな名前。たとえば simai.billing です。"></sf-help-mark>
+  </span>
+  <span class="sf-input-field items-cross-center transition flex">
+    <input id="inputs-help-mark-code" name="code" required pattern="[a-z0-9.]+" placeholder="simai.billing">
+  </span>
+  <span class="sf-input-hint-text-wrap">小文字のラテン文字、数字、およびピリオド</span>
+</div>
+<script>
+(() => {
+  const field = document.currentScript.previousElementSibling;
+  const bind = () => SF.Input.setState(field, {});
+  if (window.SF?.Input?.setState) bind();
+  else window.addEventListener('sf-loader-ready', bind, {once: true});
+})();
+</script>

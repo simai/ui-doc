@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-3">
+  <fieldset class="border-0 p-0 m-0" id="radio-schedule-group">
+    <legend class="m-bottom-2 weight-medium">Quand souhaitez-vous publier ?</legend>
+    <div class="flex flex-col gap-2">
+      <sf-radio name="publish" value="now" label="Maintenant" checked></sf-radio>
+      <sf-radio name="publish" value="later" label="Planifier"></sf-radio>
+      <sf-radio name="publish" value="draft" label="Enregistrer le brouillon"></sf-radio>
+    </div>
+  </fieldset>
+  <label class="sf-input sf-input--size-1 sf-input--bordered flex flex-col max-w-sm" id="radio-schedule-field" hidden><span class="sf-input-label flex"><span class="sf-input-text">Date et heure de publication</span></span><span class="sf-input-field items-cross-center transition flex"><input type="datetime-local" name="publish-at" value="2026-12-01T10:00"></span></label>
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="radio-schedule-draft" text="Conserver comme brouillon" appearance="ghost" scheme="on-surface"></sf-button>
+  </div>
+</div>

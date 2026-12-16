@@ -1,0 +1,43 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-cross-start">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="已展开和已折叠的分支">
+          <sf-tree-item label="文档" open open-label="展开" close-label="折叠">
+            <sf-tree-item label="合同"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="图片" open-label="展开" close-label="折叠">
+            <sf-tree-item label="封面"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">open</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="目标文件夹" selection="one">
+          <sf-tree-item label="收件箱" value="inbox"></sf-tree-item>
+          <sf-tree-item label="报告" value="reports" selected></sf-tree-item>
+          <sf-tree-item label="归档" value="archive"></sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">selected（树的 selection="one")</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="包含当前页面的分区">
+          <sf-tree-item label="使用指南" icon="false" open open-label="展开" close-label="折叠">
+            <sf-tree-item label="安装" icon="false" href="#tree-item-active-install"></sf-tree-item>
+            <sf-tree-item label="主题" icon="false" href="#tree-item-active-themes" active></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">active</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="包含不可用项的文件夹">
+          <sf-tree-item label="项目" open-label="展开" close-label="折叠">
+            <sf-tree-item label="网站"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="草稿" disabled open-label="展开" close-label="折叠">
+            <sf-tree-item label="新分区"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">disabled</span>
+    </div>
+  </div>
+</div>

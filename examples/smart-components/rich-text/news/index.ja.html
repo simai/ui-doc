@@ -1,0 +1,14 @@
+<form id="rich-text-news" class="flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface-area color-on-surface" novalidate>
+  <p class="m-0 weight-medium">新しいニュース</p>
+  <sf-input name="title" label="見出し" value="秋のセッションへの申し込みが開催されました" required></sf-input>
+  <sf-input-rich
+    name="body"
+    label="ニュースのテキスト"
+    rows="4"
+    required
+    value="&lt;p&gt;講座は&lt;strong&gt;12月1日&lt;/strong&gt;に始まります。主な内容は次のとおりです。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;レイアウトとアクセシビリティ;&lt;/li&gt;&lt;li&gt;フォームの操作.&lt;/li&gt;&lt;/ul&gt;">
+  </sf-input-rich>
+  <div class="flex gap-2">
+    <sf-button text="公開する" data-example-send></sf-button>
+  </div>
+</form>

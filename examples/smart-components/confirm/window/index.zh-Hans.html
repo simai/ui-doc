@@ -1,0 +1,12 @@
+<div class="flex flex-wrap gap-2">
+  <sf-button text="删除菜单" appearance="outline" status="danger" data-sf-modal-open="confirm-window-menu"></sf-button>
+</div>
+
+<sf-modal modal-id="confirm-window-menu" heading="删除“主菜单”吗？" size="question">
+  <sf-confirm slot="content" id="confirm-window" appearance="window" status="danger"
+      question="删除“主菜单”吗？" confirm-id="menu-1" accept-text="删除菜单"
+      consequence="菜单将在回收站保留 30 天，期间可以恢复。">
+    <p slot="description">shop、b2b 和 blog 三个网站将不再显示这个菜单。引用它的两个视图将恢复为默认视图。</p>
+    <sf-checkbox slot="options" name="menu-now" label="立即删除，不移入回收站"></sf-checkbox>
+  </sf-confirm>
+</sf-modal>

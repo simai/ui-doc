@@ -1,0 +1,18 @@
+<div class="max-w-f8">
+  <sf-menu label="섹션" appearance="navigation" current="laptops" items='[
+    {"id":"phones","label":"전화","href":"#phones"},
+    {"id":"laptops","label":"노트북","href":"#laptops"},
+    {"id":"tablets","label":"태블릿","href":"#tablets"}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

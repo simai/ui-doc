@@ -1,0 +1,14 @@
+<div class="grid gap-4">
+  <sf-tabs aria-label="プロジェクトの資料" items="概要|利用できません::disabled|歴史">
+    <p slot="panel-0">プロジェクトの基本情報。タブを矢印キーまたはマウスで切り替えます。</p>
+    <p slot="panel-2">プロジェクトの変更履歴。</p>
+  </sf-tabs>
+  <sf-tabs variant="icons" aria-label="資料の表示" items="概要::icon=home|歴史::icon=history">
+    <p slot="panel-0">資料の概要。</p>
+    <p slot="panel-1">素材の履歴。</p>
+  </sf-tabs>
+  <sf-tabs type="vertical" aria-label="プロジェクトのパラメータ" items="データ|アクセス">
+    <p slot="panel-0">プロジェクトの基本データ。</p>
+    <p slot="panel-1">プロジェクトへのアクセス設定。</p>
+  </sf-tabs>
+</div>

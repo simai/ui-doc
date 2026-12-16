@@ -1,0 +1,4 @@
+/* Définissez la variable publique sur l’indicateur ou sur un ancêtre pour personnaliser sa couleur. */
+.spinner-error-ink {
+  --sf-loader--color: var(--sf-error);
+}

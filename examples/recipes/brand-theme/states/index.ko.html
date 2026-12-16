@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="브랜드 색상" value="" swatches="#0b57d0|파란색 SIMAI, #e8a33d|로고, #1a7f37|초록색" target="#sample-empty" clearable></sf-input-color>
+    <div class="sample" id="sample-empty"><div class="sample-head"><b>아쿠아부르</b></div><div class="sample-cover">가정 및 전원주택용 펌프</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">선택한 색상이 없어 기본 색상을 사용합니다: SIMAI</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="브랜드 색상" value="#f2c94c" swatches="#0b57d0|파란색 SIMAI, #e8a33d|로고, #1a7f37|초록색" target="#sample-light" clearable></sf-input-color>
+    <div class="sample" id="sample-light"><div class="sample-head"><b>아쿠아부르</b></div><div class="sample-cover">가정 및 전원주택용 펌프</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">밝은 색: 헤더에는 어두운 글자를 쓰고 필드 아래에 색상 안내를 표시합니다</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="브랜드 색상" value="#1a7f37" target="#sample-dark" clearable></sf-input-color>
+    <div class="sample theme-dark bg-surface-page color-on-surface" id="sample-dark"><div class="sample-head"><b>아쿠아부르</b></div><div class="sample-cover">가정 및 전원주택용 펌프</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">다크 테마: 선택한 색상을 어두운 배경에서 미리 봅니다</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/2" aria-busy="true"><sf-skeleton size="1/2" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8"></sf-skeleton><sf-skeleton kind="rounded" height="b4"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">로딩 중: 필드와 미리보기 영역의 크기를 유지합니다</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="error" heading="디자인을 저장하지 못했습니다" supporting-text="서버가 응답하지 않습니다. 기존 색상이 계속 표시됩니다. ‘저장’을 다시 누르세요."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">저장 오류: 선택은 유지되며 사이트는 이전 디자인을 표시합니다</figcaption>
+  </figure>
+</div>

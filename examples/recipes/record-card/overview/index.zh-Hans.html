@@ -1,0 +1,38 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="北风商店">
+      <sf-breadcrumbs slot="path" aria-label="页面路径" items='[{"label":"主机托管","href":"#hosting"},{"label":"网站","href":"#sites"},{"label":"北风商店"}]'></sf-breadcrumbs>
+      <sf-button slot="actions" appearance="outline" scheme="on-surface" icon-start="open_in_new" text="打开网站" href="#site"></sf-button>
+      <sf-button-icon slot="actions" id="record-more" icon="more_horiz" appearance="outline" scheme="on-surface" aria-label="更多网站操作" aria-haspopup="menu"></sf-button-icon>
+    </sf-header-page>
+    <sf-menu-context id="record-menu" popup aria-label="网站操作"></sf-menu-context>
+    <div class="grid grid-col-1 md:grid-col-3 gap-3 items-cross-start">
+      <section class="sf-card md:col-span-2" aria-labelledby="record-facts">
+        <div class="flex items-cross-center gap-2">
+          <h2 id="record-facts" class="flex-1 m-0 text-1 weight-medium">详情</h2>
+          <sf-button appearance="ghost" scheme="on-surface" icon-start="edit" text="编辑"></sf-button>
+        </div>
+        <sf-list-description empty-text="未指定">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"label": "地址", "value": "northwind.example", "href": "#site"},
+            {"label": "类型", "value": "商店"},
+            {"label": "证书", "value": "有效期至 12 月 14 日", "status": "success", "hint": "自动续期"},
+            {"label": "备份", "value": "今天 04:00，1.2 GB", "status": "success"},
+            {"label": "网站根目录", "value": "/var/www/nord-wind/public", "mono": true, "copy": true},
+            {"label": "负责人", "value": ""}
+          ]}</script>
+        </sf-list-description>
+      </section>
+      <section class="sf-card" aria-labelledby="record-history">
+        <h2 id="record-history" class="m-0 text-1 weight-medium">历史记录</h2>
+        <sf-list-timeline size="1/2" now="2026-11-10T12:00:00+08:00" label="网站历史记录">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"id": "h1", "time": "2026-11-10T04:00:00+08:00", "status": "success", "title": "已创建备份", "text": "1.2 GB"},
+            {"id": "h2", "time": "2026-11-09T18:12:00+08:00", "title": "已更改网站类型", "actor": "林悦"},
+            {"id": "h3", "time": "2026-11-07T10:30:00+08:00", "status": "warning", "title": "网站响应缓慢", "text": "持续 12 分钟，响应时间最长 4 秒"}
+          ]}</script>
+        </sf-list-timeline>
+      </section>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "تفضيلات المستخدم",
+  "navigation": {
+    "order": 50
+  }
+}

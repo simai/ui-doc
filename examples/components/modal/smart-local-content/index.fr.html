@@ -1,0 +1,15 @@
+<div data-sf-overlay-container>
+  <div id="modal-local-source" class="hidden">
+    <div class="flex flex-col gap-1">
+      <p class="m-0">Le contenu est copié depuis un élément déjà présent dans la page.</p>
+      <a class="sf-link" href="#modal-local-result">Voir le résultat</a>
+    </div>
+  </div>
+
+  <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-open="modal-local-content">
+    <span class="sf-button-text-container">Ouvrir le contenu local</span>
+  </button>
+
+  <sf-modal modal-id="modal-local-content" mode="ajax" src="#modal-local-source" heading="Données locales" show-footer="false"></sf-modal>
+  <span id="modal-local-result" class="hidden">Résultat</span>
+</div>

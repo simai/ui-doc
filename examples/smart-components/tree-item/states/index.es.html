@@ -1,0 +1,43 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-cross-start">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Ramas expandidas y colapsadas">
+          <sf-tree-item label="Documentos" open open-label="Expandir" close-label="Contraer">
+            <sf-tree-item label="Contratos"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="Imágenes" open-label="Expandir" close-label="Contraer">
+            <sf-tree-item label="Portadas"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">open</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Carpeta de destino" selection="one">
+          <sf-tree-item label="Bandeja de entrada" value="inbox"></sf-tree-item>
+          <sf-tree-item label="Informes" value="reports" selected></sf-tree-item>
+          <sf-tree-item label="Archivo" value="archive"></sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">selected (del árbol selection="one")</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Secciones de la página actual">
+          <sf-tree-item label="Guía" icon="false" open open-label="Expandir" close-label="Contraer">
+            <sf-tree-item label="Instalación" icon="false" href="#tree-item-active-install"></sf-tree-item>
+            <sf-tree-item label="Temas de diseño" icon="false" href="#tree-item-active-themes" active></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">active</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Carpetas sin acceso">
+          <sf-tree-item label="Proyectos" open-label="Expandir" close-label="Contraer">
+            <sf-tree-item label="Sitio"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="Borradores" disabled open-label="Expandir" close-label="Contraer">
+            <sf-tree-item label="Nueva sección"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">disabled</span>
+    </div>
+  </div>
+</div>

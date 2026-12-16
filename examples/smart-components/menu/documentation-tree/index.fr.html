@@ -1,0 +1,25 @@
+<div class="max-w-f8">
+  <sf-menu label="Documentation" appearance="documentation-tree" items='[
+  {"id":"home","label":"Accueil","href":"#home","icon":"home"},
+  {"id":"catalog","label":"Catalogue","icon":"category","open":true,"children":[
+    {"id":"phones","label":"Numéros de téléphone","href":"#phones","current":true},
+    {"id":"laptops","label":"Ordinateurs portables","href":"#laptops","badge":"12"}
+  ]},
+  {"id":"about","label":"À propos","icon":"info","children":[
+    {"id":"team","label":"Équipe","href":"#team"},
+    {"id":"jobs","label":"Offres d’emploi","href":"#jobs"}
+  ]},
+  {"id":"archive","label":"Archives","href":"#archive","icon":"inventory_2","disabled":true}
+]'></sf-menu>
+</div>
+<script>
+(() => {
+  // Comme sur le site, un clic change la page active.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

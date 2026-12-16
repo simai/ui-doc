@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-4">
+  <div class="flex items-cross-center content-main-between gap-2 p-2 radius-2 bg-surface-container">
+    <span class="weight-bold">Documentation</span>
+    <sf-button-icon id="language-settings-gear" icon="settings" appearance="ghost" scheme="on-surface" aria-label="Préférences de lecture"></sf-button-icon>
+  </div>
+  <sf-settings for="language-settings-gear" look="drill" label="Préférences de lecture">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"id": "theme", "type": "choice", "text": "Thème", "icon": "contrast", "value": "system", "options": [{"id": "system", "text": "Comme sur l’appareil", "icon": "computer"}, {"id": "light", "text": "Clair", "icon": "light_mode"}, {"id": "dark", "text": "Sombre", "icon": "dark_mode"}]},
+        {"id": "language", "type": "choice", "text": "Langue", "icon": "translate", "value": "fr", "options": [{"id": "fr", "text": "Français"}, {"id": "en", "text": "English"}]},
+        {"id": "font", "type": "choice", "text": "Taille du texte", "icon": "format_size", "value": "m", "options": [{"id": "s", "text": "Petit"}, {"id": "m", "text": "Normal"}, {"id": "l", "text": "Grand"}]}
+      ]}
+    </script>
+  </sf-settings>
+  <span id="language-settings-result" class="text-1/2 color-on-surface-variant">Choisissez la langue dans les réglages.</span>
+</div>

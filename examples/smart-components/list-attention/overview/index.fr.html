@@ -1,0 +1,10 @@
+<sf-list-attention label="État du serveur">
+  <script type="application/json" data-sf-settings>
+    {"items": [
+      {"id": "backup", "status": "warning", "title": "La dernière sauvegarde du site a échoué", "text": "27 octobre, 03:30 · espace disque insuffisant", "action": {"label": "Voir les sauvegardes", "href": "#backups"}},
+      {"id": "down", "status": "error", "title": "shop.ru ne répond pas", "text": "12 minutes, code 502", "action": {"label": "Redémarrer", "event": "restart"}},
+      {"id": "cert", "status": "warning", "title": "Certificat posuda.ru expire dans 6 jours", "action": {"label": "Renouveler", "href": "#cert"}},
+      {"id": "update", "status": "info", "title": "Mise à jour du panneau disponible", "text": "Modifications du journal et des sauvegardes"}
+    ]}
+  </script>
+</sf-list-attention>

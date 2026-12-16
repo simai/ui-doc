@@ -1,0 +1,23 @@
+<div class="flex flex-col gap-2 items-cross-start">
+  <sf-popover label="状態で絞り込む" placement="bottom-start">
+    <sf-button slot="trigger" appearance="outline" scheme="on-surface" icon-start="filter_list" text="状態"></sf-button>
+    <div slot="content" class="flex flex-col gap-1 p-2">
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="open" checked><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">未着手</span></span>
+      </label>
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="progress" checked><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">進行中</span></span>
+      </label>
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="closed"><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">完了</span></span>
+      </label>
+    </div>
+  </sf-popover>
+  <p class="m-0">仕入先との契約書を作成する — 未着手</p>
+  <p class="m-0">トップページのレイアウトを承認する — 進行中</p>
+  <p class="m-0">注文アーカイブを移行する — 進行中</p>
+  <p class="m-0">価格表を更新する — 完了</p>
+</div>

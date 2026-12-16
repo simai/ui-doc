@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="neutral" icon="delete" title="Eliminato il filtro «Le mie bozze»" action-text="Ripristina" action="undo" closable="false"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Il tuo articolo recuperabile: elimina immediatamente e offri Annulla</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex gap-1/3"><sf-button status="danger" text="Elimina" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Annulla" disabled></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Eliminazione: il pulsante è occupato</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Impossibile eliminare" supporting-text="Un altro membro ha il file aperto. Riprova più tardi." action-text="Riprova" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Fallimento: spiegare perché e cosa fare dopo</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Il cestino è vuoto" text="I file eliminati vengono conservati qui per 30 giorni."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Dopo la cancellazione: spiegare lo spazio vuoto</span>
+    </div>
+  </div>
+</div>

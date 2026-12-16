@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list label="Posta in arrivo" loading></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Primo rendering: righe di scheletro corrispondono alle dimensioni dei dati</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="empty-list" label="Posta in arrivo" empty-text="La tua casella di posta è vuota"></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Vuoto: una riga che spiega che non ci sono messaggi</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-empty-state kind="error" size="1/2" heading="Impossibile caricare i messaggi" text="Il server di posta non ha risposto. I tuoi messaggi sono al sicuro."></sf-empty-state></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Errore: spiegare la causa e cosa è successo ai messaggi</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="many-list" label="Chat" group-by="day" no-wrap has-more></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Molti messaggi: appuntati per primi, con Aspettare e Mostrare di più</figcaption>
+  </figure>
+</div>

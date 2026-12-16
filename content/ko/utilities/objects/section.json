@@ -1,0 +1,7 @@
+{
+    "schema": "docara.section.v1",
+    "title": "대체 요소",
+    "navigation": {
+        "order": 30
+    }
+}

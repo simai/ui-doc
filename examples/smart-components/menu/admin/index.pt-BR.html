@@ -1,0 +1,39 @@
+<div data-sf-density="compact" style="max-inline-size: var(--sf-f6)">
+  <sf-menu label="Seções da administração" appearance="navigation" collapse="none" current="goods" items='[
+    {"id": "dash", "label": "Desktop", "icon": "space_dashboard", "href": "#dash"},
+    {"group": true, "id": "g-shop", "label": "Loja", "items": [
+      {"id": "orders", "label": "Pedidos", "icon": "receipt_long", "href": "#orders", "badge": "12"},
+      {"id": "goods-root", "label": "Catálogo", "icon": "inventory_2", "children": [
+        {"id": "goods", "label": "Produtos", "href": "#goods"},
+        {"id": "cats", "label": "Categorias", "href": "#cats"},
+        {"id": "prices", "label": "Preços e estoque", "href": "#prices"}
+      ]},
+      {"id": "clients", "label": "Clientes", "icon": "group", "href": "#clients"},
+      {"id": "promo", "label": "Marketing", "icon": "sell", "children": [
+        {"id": "discounts", "label": "Descontos", "href": "#discounts"},
+        {"id": "coupons", "label": "Códigos de promoção", "href": "#coupons"}
+      ]}
+    ]},
+    {"group": true, "id": "g-site", "label": "Site", "items": [
+      {"id": "pages", "label": "Páginas", "icon": "description", "href": "#pages"},
+      {"id": "news", "label": "Notícias", "icon": "newspaper", "href": "#news", "badge": "3"}
+    ]},
+    {"group": true, "id": "g-system", "label": "Sistema", "items": [
+      {"id": "settings", "label": "Configurações", "icon": "settings", "children": [
+        {"id": "general", "label": "Gerais", "href": "#general"},
+        {"id": "users", "label": "Usuários e permissões", "href": "#users"}
+      ]}
+    ]}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // O exemplo comporta-se como um site: um clique move a página atual.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

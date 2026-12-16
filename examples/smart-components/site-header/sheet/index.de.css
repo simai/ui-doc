@@ -1,0 +1,4 @@
+/* Platz für die geöffnete Seitenleiste in der Beispielansicht. */
+.page-site-header-room {
+  min-block-size: var(--sf-g2);
+}

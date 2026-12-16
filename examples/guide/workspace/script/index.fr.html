@@ -1,0 +1,23 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="workspace-list" text="Liste" appearance="outline"></sf-button>
+    <sf-button id="workspace-main" text="Conversation" appearance="outline"></sf-button>
+    <sf-button id="workspace-panel" text="Panneau" appearance="outline"></sf-button>
+  </div>
+  <div class="page-workspace-frame">
+    <div class="sf-workspace" id="workspace-script" data-sf-workspace-view="main">
+      <section class="sf-workspace-list p-2" aria-label="Conversations">
+        <p><a href="#" aria-current="true">Publication de la documentation</a></p>
+        <p><a href="#">Congés et changements de dates</a></p>
+      </section>
+      <section class="sf-workspace-main p-2" aria-label="Conversation">
+        <button class="sf-workspace-back" type="button">Revenir aux conversations</button>
+        <p>Cette conversation est ouverte. Les boutons situés au-dessus de l’espace de travail changent la vue ou ouvrent le panneau à l’aide du script. Sur un écran étroit, une seule vue est visible.</p>
+      </section>
+      <aside class="sf-workspace-panel p-2" aria-label="Sources">
+        <p>Panneau des sources ou des participants.</p>
+      </aside>
+    </div>
+  </div>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="workspace-state" role="status"></p>
+</div>

@@ -1,0 +1,43 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="第一歩、充電">
+        <h4 class="m-0 text-1 weight-medium">初回利用時のチェックリスト</h4>
+        <sf-progress-bar lang="ja" value="0" label="初回利用時のチェックリスト"></sf-progress-bar>
+        <sf-list lang="ja" data-state="loading" label="課題開始" loading></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">ダウンロード: ライン、 ラインは空っぽ</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="第一歩、始まり">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">初回利用時のチェックリスト</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">0 から 3</span></div>
+        <sf-progress-bar lang="ja" value="0" label="初回利用時のチェックリスト" value-text="0 から 3 課題"></sf-progress-bar>
+        <sf-list lang="ja" data-state="none" label="課題開始"></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">始まり: 0 から 3, 空っぽの線</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="第一歩、準備完了。">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">初回利用時のチェックリスト</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">3 から 3</span></div>
+        <p class="m-0 text-1/2 color-on-surface-variant">すべてが完了 - サイトが動作します。.</p>
+        <sf-progress-bar lang="ja" value="100" status="success" label="初回利用時のチェックリスト" value-text="3 から 3 課題"></sf-progress-bar>
+        <div class="flex content-main-end"><sf-button lang="ja" appearance="ghost" scheme="on-surface" text="リストを隠す"></sf-button></div>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">すべて準備完了:言葉の成功と「隠す」;次の入力ではリストはありません</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="first-use" size="1/2" heading-level="4" icon="language" heading="ドメインはまだ接続されていない。" text="ドメインを接続する - サイトが開きます.">
+        <sf-button lang="ja" slot="actions" icon-start="add" text="ドメインを接続"></sf-button>
+      </sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">タスクは空のセクションに導きます:最初の使用と一つの行動</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="error" size="1/2" heading-level="4" heading="課題リストがダウンロードされていない" text="ページを更新するか、「繰り返す」をクリックします。」."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">エラー:リストがダウンロードされていない「繰り返す」</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="offline" size="1/2" heading-level="4" text="メモは失われない:連絡が戻るとリストが更新されます."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">無関連: マークは失われず、繰り返し自体</span>
+    </div>
+  </div>
+</div>

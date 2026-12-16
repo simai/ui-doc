@@ -1,0 +1,12 @@
+<div class="grid grid-col-1 gap-2">
+  <sf-file-upload link-text="Selecciona los documentos" text="o arrástralos aquí" accept=".pdf,.doc,.docx" multiple aria-label="Seleccionar documentos"></sf-file-upload>
+  <output class="color-on-surface-variant" aria-live="polite">No se han seleccionado archivos</output>
+</div>
+<script>
+  customElements.whenDefined('sf-file-upload').then(() => {
+    const upload = document.querySelector('sf-file-upload');
+    upload.addEventListener('sf-file-upload:select', (event) => {
+      document.querySelector('output').value = `Archivos seleccionados: ${event.detail.files.length}`;
+    });
+  });
+</script>

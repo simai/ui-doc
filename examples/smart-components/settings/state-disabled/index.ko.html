@@ -1,0 +1,11 @@
+<div class="flex flex-col items-cross-center gap-2">
+  <sf-settings look="rows" label="설정">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"id": "theme", "type": "choice", "text": "테마", "icon": "contrast", "value": "light", "options": [{"id": "system", "text": "시스템 설정 따르기", "icon": "computer", "disabled": true}, {"id": "light", "text": "밝게", "icon": "light_mode"}, {"id": "dark", "text": "어둡게", "icon": "dark_mode"}]},
+        {"id": "sync", "type": "switch", "text": "동기화", "icon": "sync", "caption": "로그인 후 이용 가능합니다.", "value": false, "disabled": true},
+        {"id": "sound", "type": "switch", "text": "소리", "icon": "volume_up", "value": true}
+      ]}
+    </script>
+  </sf-settings>
+</div>

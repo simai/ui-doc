@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-3" data-sf-density="compact">
+  <sf-header-page heading="网站" count="9">
+    <sf-breadcrumbs slot="path" aria-label="页面路径" items='[{"label":"主机托管","href":"#hosting"},{"label":"网站"}]'></sf-breadcrumbs>
+    <sf-button slot="actions" appearance="outline" scheme="on-surface" icon-start="download" text="导出"></sf-button>
+    <sf-button slot="actions" icon-start="add" text="创建网站"></sf-button>
+  </sf-header-page>
+  <div class="flex flex-col md:flex-row gap-2 md:items-cross-center">
+    <sf-input id="sites-search" root-class="flex-1 min-w-0" input-type="search" icon-start="search" placeholder="名称或域名" aria-label="搜索网站"></sf-input>
+    <sf-segmented id="sites-state" aria-label="要显示的网站" value="all" items='[{"value":"all","label":"全部","count":9},{"value":"problems","label":"有问题","count":4}]'></sf-segmented>
+  </div>
+  <sf-list id="sites" label="网站">
+    <sf-empty-state slot="empty" id="sites-empty" kind="nothing-found" size="1/2" heading-level="3" text="请更改搜索内容或显示所有网站。"></sf-empty-state>
+  </sf-list>
+</div>

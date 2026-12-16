@@ -1,0 +1,39 @@
+/* El ejemplo se desplaza en su propia caja, por lo que el contenido sigue la caja, no la página de documentación. Se deja de lado para estirar hasta la altura del artículo: es decir, la habitación se pega una columna pegajosa. */
+.contents-demo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 13rem;
+  gap: 1.5rem;
+  block-size: 20rem;
+  overflow: auto;
+  padding: 0 1rem;
+  border: 1px solid var(--sf-outline-variant);
+  border-radius: var(--sf-radius--ui);
+}
+.contents-demo--stack {
+  display: block;
+}
+.contents-demo--rail {
+  grid-template-columns: minmax(0, 1fr) 2.5rem;
+}
+.contents-demo-article h2,
+.contents-demo-article h3 {
+  margin-block: 1rem 0.5rem;
+}
+.contents-demo-article p {
+  margin-block: 0 0.5rem;
+}
+
+/* En un teléfono el artículo necesita toda la anchura: la columna se mueve por encima de él. */
+@media (max-width: 40rem) {
+  .contents-demo:not(.contents-demo--stack):not(.contents-demo--rail) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contents-demo:not(.contents-demo--stack):not(.contents-demo--rail) > aside {
+    order: -1;
+  }
+}
+
+/* Una caja estrecha: los anclajes que no caben entran en “More (n)”. */
+.contents-demo--narrow {
+  max-inline-size: 22rem;
+}

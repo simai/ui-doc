@@ -1,0 +1,39 @@
+<div data-sf-density="compact" style="max-inline-size: var(--sf-f6)">
+  <sf-menu label="Admin sections" appearance="navigation" collapse="none" current="goods" items='[
+    {"id": "dash", "label": "Dashboard", "icon": "space_dashboard", "href": "#dash"},
+    {"group": true, "id": "g-shop", "label": "Store", "items": [
+      {"id": "orders", "label": "Orders", "icon": "receipt_long", "href": "#orders", "badge": "12"},
+      {"id": "goods-root", "label": "Catalog", "icon": "inventory_2", "children": [
+        {"id": "goods", "label": "Products", "href": "#goods"},
+        {"id": "cats", "label": "Categories", "href": "#cats"},
+        {"id": "prices", "label": "Prices and stock", "href": "#prices"}
+      ]},
+      {"id": "clients", "label": "Customers", "icon": "group", "href": "#clients"},
+      {"id": "promo", "label": "Marketing", "icon": "sell", "children": [
+        {"id": "discounts", "label": "Discounts", "href": "#discounts"},
+        {"id": "coupons", "label": "Promo codes", "href": "#coupons"}
+      ]}
+    ]},
+    {"group": true, "id": "g-site", "label": "Website", "items": [
+      {"id": "pages", "label": "Pages", "icon": "description", "href": "#pages"},
+      {"id": "news", "label": "News", "icon": "newspaper", "href": "#news", "badge": "3"}
+    ]},
+    {"group": true, "id": "g-system", "label": "System", "items": [
+      {"id": "settings", "label": "Settings", "icon": "settings", "children": [
+        {"id": "general", "label": "General", "href": "#general"},
+        {"id": "users", "label": "Users and permissions", "href": "#users"}
+      ]}
+    ]}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

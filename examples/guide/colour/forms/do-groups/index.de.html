@@ -1,0 +1,30 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-2">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Richtig</b> – Überschriften und Abstände trennen die Gruppen</span></figcaption>
+      <div class="flex-1 p-2 flex flex-col gap-3">
+        <section class="flex flex-col gap-1" aria-labelledby="groups-right-who">
+          <h4 id="groups-right-who" class="m-0 text-1 weight-medium">Empfänger</h4>
+          <sf-input name="groups-right-name" label="Name" default-value="Anna Weber"></sf-input>
+        </section>
+        <section class="flex flex-col gap-1" aria-labelledby="groups-right-where">
+          <h4 id="groups-right-where" class="m-0 text-1 weight-medium">Adresse</h4>
+          <sf-input name="groups-right-street" label="Straße und Hausnummer" default-value="Lindenstraße 12"></sf-input>
+        </section>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Falsch</b> – der Gruppenrahmen konkurriert mit den Feldrahmen</span></figcaption>
+      <div class="flex-1 p-2 flex flex-col gap-3">
+        <fieldset class="m-0 p-1 radius-1 border border-outline-variant flex flex-col gap-1">
+          <legend class="p-x-1/4 text-1 weight-medium">Empfänger</legend>
+          <sf-input name="groups-wrong-name" label="Name" default-value="Anna Weber"></sf-input>
+        </fieldset>
+        <fieldset class="m-0 p-1 radius-1 border border-outline-variant flex flex-col gap-1">
+          <legend class="p-x-1/4 text-1 weight-medium">Adresse</legend>
+          <sf-input name="groups-wrong-street" label="Straße und Hausnummer" default-value="Lindenstraße 12"></sf-input>
+        </fieldset>
+      </div>
+    </figure>
+  </div>
+</div>

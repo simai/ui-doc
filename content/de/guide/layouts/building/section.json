@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Ein Layout aufbauen",
+  "navigation": {
+    "order": 200
+  }
+}

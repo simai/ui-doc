@@ -23,11 +23,7 @@ document.addEventListener('focusout', (event) => {
   checkEmail(input);
 });
 
-document.addEventListener('submit', (event) => {
-  const form = event.target;
-  if (!form.matches('[data-modal-form="invite"]')) return;
-  event.preventDefault();
-
+const invite = (form) => {
   const input = form.elements.email;
   if (!checkEmail(input)) {
     input.focus();
@@ -40,4 +36,17 @@ document.addEventListener('submit', (event) => {
   SF.Input.setState(input, { invalid: false, errorMessage: HINT });
   // close() returns focus to the button that opened the window.
   document.querySelector('sf-modal[modal-id="smart-modal-validation"]').close();
+};
+
+document.addEventListener('click', (event) => {
+  const button = event.target.closest('button[type="submit"]');
+  if (!button?.form?.matches('[data-modal-form="invite"]')) return;
+  event.preventDefault();
+  invite(button.form);
+});
+
+document.addEventListener('submit', (event) => {
+  if (!event.target.matches('[data-modal-form="invite"]')) return;
+  event.preventDefault();
+  invite(event.target);
 });

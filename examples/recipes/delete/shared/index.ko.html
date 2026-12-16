@@ -1,0 +1,24 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-2 items-cross-start">
+    <div class="table-frame w-full">
+      <table class="table w-full text-1/2">
+        <thead>
+          <tr><th>프로젝트 파일</th><th>크기</th><th><span class="sr-only">작업</span></th></tr>
+        </thead>
+        <tbody id="shared-files">
+          <tr data-file="f1" data-name="12월 견적서.xlsx">
+            <td>12월 견적서.xlsx</td>
+            <td class="text-nowrap">86 KB</td>
+            <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="‘12월 견적서’ 삭제.xlsx»"></sf-button-icon></td>
+          </tr>
+          <tr data-file="f2" data-name="협력사 계약서.pdf">
+            <td>협력사 계약서.pdf</td>
+            <td class="text-nowrap">2,4 MB</td>
+            <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="‘협력사 계약서’ 삭제.pdf»"></sf-button-icon></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <sf-button id="shared-reset" hidden appearance="outline" scheme="on-surface" icon-start="restart_alt" text="파일 복구"></sf-button>
+  </div>
+</div>

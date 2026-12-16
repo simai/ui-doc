@@ -1,0 +1,16 @@
+<script src="../overview/assets/words.ar.js"></script>
+<div lang="ar" dir="rtl" class="flex flex-col gap-2" data-application-demo>
+  <div class="sf-button-group" role="group" aria-label="استجابة التطبيق" data-scenarios>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2 active" data-scenario="normal" aria-pressed="true"><span class="sf-button-text-container">البيانات</span></button>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="refused" aria-pressed="false"><span class="sf-button-text-container">رُفض الوصول</span></button>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="unavailable" aria-pressed="false"><span class="sf-button-text-container">خطأ في الخادم</span></button>
+  </div>
+  <sf-view lang="ar"
+    id="projects-application-view"
+    aria-label="المشاريع"
+    preferences-key="docs.application-projects">
+    <sf-view-table lang="ar" slot="content" aria-label="المشاريع" layout="auto" search-placeholder="ابحث عن مشروع"></sf-view-table>
+    <sf-pagination lang="ar" slot="pagination" page-sizes="5,10,25" top="false"></sf-pagination>
+  </sf-view>
+  <p class="m-0 color-on-surface-variant" role="status" data-application-log></p>
+</div>

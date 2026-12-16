@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="ステップ、行" layout="row" items='[{"label":"カート"},{"label":"配送"},{"label":"支払い"},{"label":"確認"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="row"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="縦並びのステップ" layout="column" items='[{"label":"カート","text":"商品 3 点"},{"label":"配送","text":"11月12日に宅配便でお届け"},{"label":"支払い","text":"カードまたは請求書払い"},{"label":"確認"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="column"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="フェーズ、スコア" layout="count" items='[{"label":"カート"},{"label":"配送"},{"label":"支払い"},{"label":"確認"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="count"</span>
+    </div>
+  </div>
+</div>

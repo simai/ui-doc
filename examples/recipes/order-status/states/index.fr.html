@@ -1,0 +1,25 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="4" width="12rem"></sf-skeleton>
+      <sf-list-timeline loading label="Historique"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Chargement: les squelettes réservent de l’espace pour les étapes et l’histoire</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading="Impossible de charger la commande" text="Vérifiez votre connexion et essayez à nouveau."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Erreur de chargement</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-empty" label="Historique" empty-text="Rien n’est encore arrivé"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Vide: pas encore d’histoire</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-many" now="2026-11-14T15:00:00+03:00" collapse="3" has-more label="Historique"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Nombreux événements : les modifications successives sont regroupées ; affichez la suite sur demande</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="Cette commande a été passée avec un numéro de téléphone différent" text="Connectez-vous avec le numéro de téléphone utilisé pour la commande."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Accès refusé</span>
+    </div>
+  </div>
+</div>

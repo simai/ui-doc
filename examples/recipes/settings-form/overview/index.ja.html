@@ -1,0 +1,43 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page lang="ja" heading="サイト設定">
+      <sf-breadcrumbs lang="ja" slot="path" aria-label="ページへのパス" items='[{"label":"サイト","href":"#sites"},{"label":"北風ストア","href":"#site"},{"label":"設定"}]'></sf-breadcrumbs>
+    </sf-header-page>
+    <form id="settings-form" class="flex flex-col gap-3 max-w-h0" novalidate>
+      <section class="sf-card" aria-labelledby="settings-main">
+        <h2 id="settings-main" class="m-0 text-1 weight-medium">基本</h2>
+        <sf-input lang="ja" id="settings-name" name="name" label="サイト名" required default-value="北風ストア" error-message="サイト名を入力してください。ブラウザーのタブと検索結果に表示されます。"></sf-input>
+        <sf-input lang="ja" name="domain" label="アドレス" input-type="url" default-value="https://nord-wind.ru" hint="訪問者はこの URL でサイトを開きます。"></sf-input>
+        <sf-input-textarea lang="ja" name="description" label="概要" rows="3" hint="検索結果に表示する説明を2～3文で入力してください。"></sf-input-textarea>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-access">
+        <h2 id="settings-access" class="m-0 text-1 weight-medium">アクセス</h2>
+        <fieldset class="border-0 p-0 m-0 flex flex-col gap-2">
+          <legend class="p-0 m-bottom-1 text-1/2 color-on-surface-variant">サイトの公開範囲</legend>
+          <sf-radio lang="ja" name="access" value="all" label="すべての訪問者" checked></sf-radio>
+          <sf-radio lang="ja" name="access" value="link" label="リンクを知っている人のみ" description="検索結果には表示されません。"></sf-radio>
+          <sf-radio lang="ja" name="access" value="none" label="誰も" description="訪問者にはメンテナンス中の案内が表示されます。"></sf-radio>
+        </fieldset>
+        <sf-checkbox lang="ja" name="index" label="検索エンジンに表示する" checked></sf-checkbox>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-address">
+        <h2 id="settings-address" class="m-0 text-1 weight-medium">郵送先住所</h2>
+        <sf-input lang="ja" name="street" label="町名・番地" default-value="下京区東塩小路町1"></sf-input>
+        <div class="flex flex-wrap gap-1">
+          <div class="flex-auto w-f6"><sf-input lang="ja" name="city" label="都市" default-value="京都"></sf-input></div>
+          <div class="w-e6"><sf-input lang="ja" name="postcode" label="郵便番号" inputmode="numeric" default-value="6008216"></sf-input></div>
+        </div>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-notify">
+        <h2 id="settings-notify" class="m-0 text-1 weight-medium">通知</h2>
+        <sf-checkbox lang="ja" name="notify-down" label="サイトが応答しないとき" description="メールとチャットで通知します。" checked></sf-checkbox>
+        <sf-checkbox lang="ja" name="notify-ssl" label="証明書の有効期限が近づいたとき" description="有効期限の14日前に通知します。"></sf-checkbox>
+      </section>
+      <div class="flex flex-wrap gap-2">
+        <sf-button lang="ja" native-type="submit" text="保存する"></sf-button>
+        <sf-button lang="ja" native-type="reset" appearance="ghost" scheme="on-surface" text="キャンセル"></sf-button>
+      </div>
+    </form>
+  </div>
+  <div id="settings-toasts" class="fixed block-end-b6 inline-end-b6 z-9 flex flex-col gap-2" role="status"></div>
+</div>

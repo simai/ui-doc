@@ -1,0 +1,5 @@
+/* 对话框在此示例的容器内打开，
+   遮罩仅覆盖带有 data-sf-overlay-container 的区块。 */
+[data-sf-overlay-container] {
+  min-block-size: 20rem;
+}

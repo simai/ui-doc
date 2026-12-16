@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-2">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>올바른 예</b> — 하나의 답을 같은 행에 배치하고 답의 길이에 맞춰 너비 지정</span></figcaption>
+      <div class="flex-1 p-2 flex flex-col gap-1">
+        <div class="flex flex-wrap gap-1">
+          <div class="flex-auto w-e8"><sf-input name="widths-right-city" label="도시" default-value="서울"></sf-input></div>
+          <div class="w-e6"><sf-input name="widths-right-index" label="우편번호" inputmode="numeric" default-value="04524"></sf-input></div>
+        </div>
+        <div class="w-f6 max-w-full"><sf-input name="widths-right-phone" label="전화번호" input-type="tel" default-value="010-1234-5678"></sf-input></div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>잘못된 예</b> — 서로 다른 질문을 한 행에 놓고 같은 너비 적용</span></figcaption>
+      <div class="flex-1 p-2 flex flex-col gap-1">
+        <div class="grid grid-col-1 cq-sm:grid-col-2 gap-1">
+          <sf-input name="widths-wrong-city" label="도시" default-value="서울"></sf-input>
+          <sf-input name="widths-wrong-phone" label="전화번호" input-type="tel" default-value="010-1234-5678"></sf-input>
+        </div>
+        <sf-input name="widths-wrong-index" label="우편번호" inputmode="numeric" default-value="04524"></sf-input>
+      </div>
+    </figure>
+  </div>
+</div>

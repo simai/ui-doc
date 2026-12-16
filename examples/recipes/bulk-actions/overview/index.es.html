@@ -1,0 +1,24 @@
+<div class="flex flex-col gap-1" data-sf-overlay-container>
+  <div id="list-bar" class="flex flex-wrap items-cross-center gap-1">
+    <div class="grow min-w-0 max-w-g6">
+      <sf-input appearance="filled" icon-start="search" input-type="search" placeholder="Buscar una noticia" aria-label="Buscar noticias"></sf-input>
+    </div>
+    <sf-button icon-start="add" text="Añadir noticia"></sf-button>
+  </div>
+  <div id="selection-bar" class="flex flex-wrap items-cross-center gap-1" hidden>
+    <div class="flex items-cross-center gap-1/3">
+      <span id="selected-count" class="weight-medium" aria-live="polite">Seleccionadas 0</span>
+      <sf-button id="clear" appearance="ghost" scheme="on-surface" text="Quitar selección"></sf-button>
+    </div>
+    <div class="flex flex-wrap gap-1/3">
+      <sf-button id="publish" appearance="outline" scheme="on-surface" text="Publicar"></sf-button>
+      <sf-button id="unpublish" appearance="outline" scheme="on-surface" text="Retirar de la publicación"></sf-button>
+      <sf-button id="remove" appearance="outline" scheme="on-surface" status="danger" icon-start="delete" text="Eliminar"></sf-button>
+    </div>
+  </div>
+  <sf-view-table id="news" toolbar="false" layout="table" layout-switch="false" size="1" quick-actions="edit,view" row-actions-visible="always" creatable="false" aria-label="Noticias"></sf-view-table>
+  <sf-modal modal-id="delete-news" size="question" heading="¿Eliminar noticias?" show-footer="false" initial-focus="safe">
+    <sf-confirm id="delete-question" slot="content" status="danger" destructive appearance="window" question="¿Eliminar noticias?"
+      consequence="Dejarán de aparecer en el sitio y en los resultados de búsqueda. Puedes recuperarlas durante 30 días desde la papelera." accept-text="Eliminar" decline-text="Cancelar"></sf-confirm>
+  </sf-modal>
+</div>

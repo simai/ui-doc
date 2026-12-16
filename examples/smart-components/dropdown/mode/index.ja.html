@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-3">
+  <div class="flex flex-col gap-1">
+    <sf-dropdown multiple name="reviewers-text" label="参加者" placeholder="参加者を選択してください" search-placeholder="探す" value="anna,ivan">
+      <sf-list-item value="anna" text="青木 花"></sf-list-item>
+      <sf-list-item value="ivan" text="田中 健"></sf-list-item>
+      <sf-list-item value="maria" text="木村 真理"></sf-list-item>
+    </sf-dropdown>
+    <code class="text-1/2 color-on-surface-variant">multiple</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <sf-dropdown mode="tag" multiple name="reviewers-tag" label="参加者" placeholder="参加者を選択してください" search-placeholder="探す" value="anna,ivan">
+      <sf-list-item value="anna" text="青木 花"></sf-list-item>
+      <sf-list-item value="ivan" text="田中 健"></sf-list-item>
+      <sf-list-item value="maria" text="木村 真理"></sf-list-item>
+    </sf-dropdown>
+    <code class="text-1/2 color-on-surface-variant">mode="tag" multiple</code>
+  </div>
+</div>

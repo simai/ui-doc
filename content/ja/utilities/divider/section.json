@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "区切り線",
+  "navigation": {
+    "order": 150
+  }
+}

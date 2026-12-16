@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3 items-cross-center"><sf-button appearance="tonal" scheme="primary" icon-start="filter_list" text="筛选条件 · 2"></sf-button><sf-tag text="已支付" closable></sf-tag><sf-tag text="快递" closable></sf-tag><sf-button appearance="ghost" scheme="on-surface" text="重置"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">筛选已启用：显示条件数和标签</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="暂无订单" text="没有符合这些条件的订单，请移除一个条件。"><sf-button slot="actions" appearance="outline" scheme="on-surface" text="重置筛选条件"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">无匹配结果：重置筛选条件</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="显示订单" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="重置"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">正在应用：按钮正在处理</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="显示 12 笔订单"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="重置"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">按钮上的匹配数量</span>
+    </div>
+  </div>
+</div>

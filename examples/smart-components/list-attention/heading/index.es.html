@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-list-attention>
+      <script type="application/json" data-sf-settings>{"items": [{"id": "cert", "status": "warning", "title": "Certificado posuda.ru caduca en 6 días", "text": "Extender hasta 14 noviembre", "action": {"label": "Renovar", "href": "#cert"}}]}</script>
+    </sf-list-attention>
+    <span class="text-1/2 color-on-surface-variant">sin label</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-list-attention label="Importación del catálogo" heading-level="2">
+      <script type="application/json" data-sf-settings>{"items": [{"id": "rows", "status": "error", "title": "14 las filas no se cargaron", "text": "Campo obligatorio «Precio»", "action": {"label": "Descargar informe", "event": "report"}}, {"id": "dupes", "status": "warning", "title": "3 El producto ya está en el catálogo", "action": {"label": "Mostrar", "event": "show"}}]}</script>
+    </sf-list-attention>
+    <span class="text-1/2 color-on-surface-variant">label="Importación del catálogo" heading-level="2"</span>
+  </div>
+</div>

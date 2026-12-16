@@ -1,0 +1,19 @@
+<sf-tabs id="project-tabs" aria-label="أقسام ديناميكية"></sf-tabs>
+<script>
+(() => {
+  const tabs = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-tabs').then(async () => {
+    await tabs.updateComplete;
+    tabs.setData({data: {
+      tabs: [
+        { label: 'نظرة عامة', component: { type: 'sf-button', props: { text: 'نظرة عامة' } } },
+        { label: 'السجلّ' },
+      ],
+      panels: [
+        { text: 'مُرّرت البيانات عبر setData().' },
+        { text: 'يمكن عرض علامة تبويب عادية إلى جانب عرض مخصّص.' },
+      ],
+    }});
+  });
+})();
+</script>

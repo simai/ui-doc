@@ -1,0 +1,21 @@
+<div class="flex flex-col gap-2 max-w-h0">
+  <div class="flex flex-col gap-1/4">
+    <a href="#projects" class="text-1/2 color-on-surface-variant">Progetti</a>
+    <h3 id="opening-title" class="m-0 text-3 weight-medium">Nuovo progetto</h3>
+  </div>
+  <form class="flex flex-col gap-3" aria-labelledby="opening-title" onsubmit="return false">
+    <div class="flex flex-col gap-1">
+      <sf-input name="title" label="Nome" required default-value="Catalogo Vento del Nord"></sf-input>
+      <div class="w-f6"><sf-input name="code" label="Codice" default-value="vento-del-nord" hint="Usa lettere latine e trattini. Il codice farà parte dell’indirizzo."></sf-input></div>
+      <fieldset class="border-0 p-0 m-0 flex flex-col gap-1/2">
+        <legend class="p-0 m-bottom-1/2 text-1/2 color-on-surface-variant">Chi può vedere il progetto?</legend>
+        <sf-radio name="opening-access" value="team" label="Solo i partecipanti" checked></sf-radio>
+        <sf-radio name="opening-access" value="all" label="Tutto il personale"></sf-radio>
+      </fieldset>
+    </div>
+    <div class="flex flex-wrap gap-1">
+      <sf-button native-type="submit" text="Crea"></sf-button>
+      <sf-button native-type="reset" appearance="ghost" scheme="on-surface" text="Annulla"></sf-button>
+    </div>
+  </form>
+</div>

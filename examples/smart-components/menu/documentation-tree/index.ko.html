@@ -1,0 +1,25 @@
+<div class="max-w-f8">
+  <sf-menu label="문서" appearance="documentation-tree" items='[
+  {"id":"home","label":"홈","href":"#home","icon":"home"},
+  {"id":"catalog","label":"카탈로그","icon":"category","open":true,"children":[
+    {"id":"phones","label":"전화","href":"#phones","current":true},
+    {"id":"laptops","label":"노트북","href":"#laptops","badge":"12"}
+  ]},
+  {"id":"about","label":"회사 소개","icon":"info","children":[
+    {"id":"team","label":"팀","href":"#team"},
+    {"id":"jobs","label":"채용 공고","href":"#jobs"}
+  ]},
+  {"id":"archive","label":"보관함","href":"#archive","icon":"inventory_2","disabled":true}
+]'></sf-menu>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

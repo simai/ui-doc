@@ -1,0 +1,29 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Seu carrinho está vazio" text="Explore o catálogo. Nossos novos oolongs estão em estoque."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Estado vazio: sem itens no carrinho</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Carregamento: um esqueleto mantém as opções de entrega no lugar enquanto as taxas são calculadas</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-alert status="warning" heading="A entrega do correio não está disponível neste endereço" supporting-text="Escolha um ponto de coleta ou entrega postal."></sf-alert>
+      <sf-input-choice id="state-blocked" layout="list" label="Método de entrega"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Endereço área de entrega externa: desabilite o método e explique por que acima dele</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-invalid" layout="list" label="Método de pagamento" invalid error-message="Escolha um método de pagamento."></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Erro de campo: nenhum método selecionado</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-many" layout="list" label="Método de entrega"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Muitas opções: seis métodos ainda se encaixam em uma lista</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="N.o de ordem 48215 colocado" supporting-text="Enviamos os detalhes do seu pedido por e-mail. A transportadora ligará uma hora antes da entrega."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Ordem colocada</span>
+    </div>
+  </div>
+</div>

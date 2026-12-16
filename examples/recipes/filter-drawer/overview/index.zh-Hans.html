@@ -1,0 +1,37 @@
+<div id="filters-root" data-sf-overlay-container data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="订单" count="8"></sf-header-page>
+    <div class="flex flex-wrap gap-2 items-cross-center">
+      <sf-input root-class="flex-1 min-w-0" input-type="search" icon-start="search" placeholder="订单号或买家" aria-label="搜索订单"></sf-input>
+      <sf-button appearance="outline" scheme="on-surface" icon-start="filter_list" text="筛选条件" data-drawer="toggle" aria-controls="orders-filters"></sf-button>
+    </div>
+    <div id="filters-applied" class="flex flex-wrap gap-1 items-cross-center" aria-label="已选条件" role="group"></div>
+    <sf-list id="orders" label="订单">
+      <sf-empty-state slot="empty" id="orders-empty" kind="nothing-found" size="1/2" text="没有符合搜索或筛选条件的订单。"></sf-empty-state>
+    </sf-list>
+  </div>
+  <sf-drawer id="orders-filters" modal="false" placement="inline-end" size="1/2" heading="筛选条件">
+    <form id="filters-form" class="flex flex-col gap-3">
+      <fieldset class="border-0 p-0 m-0 flex flex-col gap-1">
+        <legend class="p-0 m-bottom-1 weight-medium">状态</legend>
+        <sf-checkbox name="status" value="new" label="新订单"></sf-checkbox>
+        <sf-checkbox name="status" value="paid" label="已支付"></sf-checkbox>
+        <sf-checkbox name="status" value="sent" label="已发货"></sf-checkbox>
+        <sf-checkbox name="status" value="cancelled" label="已取消"></sf-checkbox>
+      </fieldset>
+      <fieldset class="border-0 p-0 m-0 flex flex-col gap-1">
+        <legend class="p-0 m-bottom-1 weight-medium">配送</legend>
+        <sf-radio name="delivery" value="any" label="不限" checked></sf-radio>
+        <sf-radio name="delivery" value="courier" label="快递"></sf-radio>
+        <sf-radio name="delivery" value="pickup" label="自提"></sf-radio>
+      </fieldset>
+      <div class="measure-narrow">
+        <sf-slider-range id="filters-price" label="价格（卢布）" min="0" max="20000" step="500" value="0,20000" field lower-label="最低价" upper-label="最高价" name="price"></sf-slider-range>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <sf-button id="filters-apply" text="显示订单"></sf-button>
+        <sf-button id="filters-clear" appearance="ghost" scheme="on-surface" text="重置"></sf-button>
+      </div>
+    </form>
+  </sf-drawer>
+</div>

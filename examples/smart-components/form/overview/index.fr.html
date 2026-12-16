@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-2">
+  <sf-form id="form-button" label="Bouton dans un e-mail">
+    <script type="application/json" data-sf-settings>
+      {"groups": [{"key": "content", "label": "Contenu"}, {"key": "look", "label": "Présentation"}],
+       "fields": [
+         {"key": "text", "label": "Texte", "propertyType": "string", "required": true, "group": "content", "hint": "Au maximum 30 caractères"},
+         {"key": "url", "label": "Lien", "propertyType": "string", "required": true, "group": "content"},
+         {"key": "tone", "label": "Tonalité", "propertyType": "choice", "width": "medium", "group": "look",
+          "options": [{"value": "accent", "label": "Accent"}, {"value": "quiet", "label": "Discrète"}]},
+         {"key": "radius", "label": "Arrondi, px", "propertyType": "number", "decimals": 0, "width": "short", "min": 0, "max": 24,
+          "help": "Uniquement pour les boutons avec fond", "group": "look"}],
+       "value": {"text": "En savoir plus", "url": "https://simai.io", "tone": "accent", "radius": 8}}
+    </script>
+  </sf-form>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="form-button-saved" role="status"></p>
+</div>

@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="flex flex-wrap content-main-center gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" aria-label="Period, year disabled" value="w" items='[{"value":"d","label":"Day"},{"value":"w","label":"Week"},{"value":"y","label":"Year","disabled":true}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">one option</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" disabled aria-label="Period, group disabled" value="w" items='[{"value":"d","label":"Day"},{"value":"w","label":"Week"},{"value":"m","label":"Month"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">entire group</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" aria-label="Period, week loading" value="d" items="d::Day|w::Week::loading|m::Month"></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">loading</span>
+    </div>
+  </div>
+</div>

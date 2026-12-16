@@ -1,0 +1,19 @@
+{
+  "schema": "docara.page.v1",
+  "title": "SIMAI Framework",
+  "description": "Hilfsklassen, Komponenten und Smart-Komponenten von SIMAI Framework direkt vom CDN laden. Ein Stylesheet und ein Skript genügen, ohne npm oder Bundler.",
+  "preset": "landing",
+  "layout": {
+    "container": {
+      "max": 7
+    }
+  },
+  "navigation": {
+    "hidden": true,
+    "order": 0
+  },
+  "search": {
+    "enabled": true,
+    "indexed": true
+  }
+}

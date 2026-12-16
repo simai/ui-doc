@@ -1,0 +1,42 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="queued" label="النسخة الاحتياطية shop.test" caption="وقت البدء 03:00"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">في قائمة الانتظار: لم تبدأ الخطوات بعد</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="unknown" label="بناء التوثيق" unit="ملف|ملفات|ملفات" value="1240" run-state="running" cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">الحجم غير معروف: يتحرك الشريط ويستمر العداد</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="paused" label="حملة «أخبار نوفمبر»" unit="رسالة|رسائل|الرسائل" total="8400" value="3150" run-state="paused" pausable cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">إيقاف مؤقت: تحذير وزر «متابعة»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="partial" label="استيراد المنتجات" unit="منتج|منتجات|منتجات" total="12000" value="12000" run-state="partial" errors-total="18" retryable hideable
+        result-text="18 صفوف لم تُستورد؛ صحّحها وأعد محاولة استيراد الصفوف المتعذرة"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">اكتملت بأخطاء: اعرض تحذيرًا وأوائل الأخطاء والتقرير</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="failed" label="إنشاء موقع «أواني المنزل»" run-state="failed" retryable
+        result-text="لا توجد مساحة كافية على القرص. حرّر 2 غيغابايت ثم أعد المحاولة"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">فشل: اشرح السبب وأتح «إعادة المحاولة»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="done" label="النسخة الاحتياطية shop.test" run-state="done" hideable result-text="حُفظت النسخة الاحتياطية: 1,2 غيغابايت"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">اكتمل: النتيجة ومدة الخطوات وزر «إخفاء»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="cancelled" label="حملة «أخبار نوفمبر»" unit="رسالة|رسائل|الرسائل" total="8400" value="3150" run-state="cancelled" retryable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">أُلغيت العملية: رسالة محايدة مع خيار «إعادة المحاولة»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading-level="4" heading="بدأ هذه العملية مستخدم آخر" text="يستطيع متابعة الاستيراد مَن بدأه ومسؤول النظام."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">غياب الصلاحية: اعرض حالة فارغة مكان تفاصيل التقدّم</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading-level="4" text="حُفظ آخر تقدّم معروف. تحقق من الاتصال، وستتحدّث الحالة تلقائيًا."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">انقطاع الاتصال: وضّح ما يجب فحصه وأعد المحاولة تلقائيًا</span>
+    </div>
+  </div>
+</div>

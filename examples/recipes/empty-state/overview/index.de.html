@@ -1,0 +1,15 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page id="first-header" heading="Produkte">
+      <sf-breadcrumbs slot="path" aria-label="Seitenpfad" items='[{"label":"Shop","href":"#shop"},{"label":"Produkte"}]'></sf-breadcrumbs>
+      <div slot="actions" id="first-add" hidden><sf-button icon-start="add" text="Produkt hinzufügen"></sf-button></div>
+    </sf-header-page>
+    <div id="first-empty" class="flex flex-col items-cross-center p-y-4 radius-surface border border-outline-variant">
+      <sf-empty-state id="first-state" kind="no-data" size="2" heading-level="2" heading="Noch keine Produkte" text="Fügen Sie das erste Produkt hinzu. Danach kann der Shop Bestellungen annehmen.">
+        <sf-button slot="actions" icon-start="add" text="Produkt hinzufügen"></sf-button>
+      </sf-empty-state>
+    </div>
+    <sf-list id="first-list" label="Produkte" hidden></sf-list>
+    <div><sf-button id="first-reset" appearance="outline" scheme="on-surface" icon-start="restart_alt" text="Neu starten" hidden></sf-button></div>
+  </div>
+</div>

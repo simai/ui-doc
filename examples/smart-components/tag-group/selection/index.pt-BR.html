@@ -1,0 +1,20 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <span class="text-1/2 color-on-surface-variant">selection="one"</span>
+    <sf-tag-group id="tag-group-show" selection="one" aria-label="Exibir">
+      <sf-tag kind="checkbox" key="all" text="Todos"></sf-tag>
+      <sf-tag kind="checkbox" key="new" text="Novos" active></sf-tag>
+      <sf-tag kind="checkbox" key="mine" text="Meus"></sf-tag>
+    </sf-tag-group>
+  </div>
+  <div class="flex flex-col gap-2">
+    <span class="text-1/2 color-on-surface-variant">selection="many"</span>
+    <sf-tag-group id="tag-group-status" selection="many" aria-label="Status do pedido">
+      <sf-tag kind="checkbox" key="paid" text="Pago" active></sf-tag>
+      <sf-tag kind="checkbox" key="sent" text="Enviado"></sf-tag>
+      <sf-tag kind="checkbox" key="done" text="Entregue"></sf-tag>
+      <sf-tag kind="checkbox" key="back" text="Devolução"></sf-tag>
+    </sf-tag-group>
+  </div>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="tag-group-chosen" role="status"></p>
+</div>

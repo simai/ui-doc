@@ -1,0 +1,12 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-3">
+  <sf-dropdown name="place" label="Lugar" placeholder="Elige un lugar" search-placeholder="Buscar">
+    <sf-list-item value="office" kind="icon" icon="apartment" text="Oficina"></sf-list-item>
+    <sf-list-item value="home" kind="icon" icon="home" text="Casa"></sf-list-item>
+    <sf-list-item value="travel" kind="icon" icon="flight" text="Viaje de trabajo" disabled></sf-list-item>
+  </sf-dropdown>
+  <sf-dropdown name="labels" label="Tags" placeholder="Elige etiquetas" search-placeholder="Buscar" multiple>
+    <sf-list-item value="bug" kind="color" color-class="bg-error" text="Error"></sf-list-item>
+    <sf-list-item value="feature" kind="color" color-class="bg-primary" text="Mejora" selected></sf-list-item>
+    <sf-list-item value="docs" kind="color" color-class="bg-tertiary" text="Documentación"></sf-list-item>
+  </sf-dropdown>
+</div>

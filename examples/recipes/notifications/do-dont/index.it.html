@@ -1,0 +1,27 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Consigliato</b> — contare solo oggetti non letti sulla campana</span></figcaption>
+      <div class="flex flex-1 items-cross-center content-main-center gap-3 p-2">
+        <sf-button-icon icon="notifications" appearance="ghost" scheme="on-surface" badge-count="3" badge-label="3 non letto" aria-label="Notifiche"></sf-button-icon>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Da evitare</b> — Un conteggio di ogni notifica di quest’anno smette di essere significativo</span></figcaption>
+      <div class="flex flex-1 items-cross-center content-main-center gap-3 p-2">
+        <sf-button-icon icon="notifications" appearance="ghost" scheme="on-surface" badge-count="128" aria-label="Notifiche"></sf-button-icon>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Consigliato</b> — dire cosa è successo e a quale oggetto, ed etichettare nuovi oggetti</span></figcaption>
+      <div class="flex-1 p-2"><sf-list id="notes-do" label="Notifiche, esempio consigliato" size="1/2"></sf-list></div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Da evitare</b> — pop-up angolo al posto di una lista scompaiono prima che le persone possono leggerli</span></figcaption>
+      <div class="flex-1 flex flex-col gap-1 p-2">
+        <sf-toast status="info" title="Nuovo ordine 1042" closable="false"></sf-toast>
+        <sf-toast status="error" title="Backup non riuscito" closable="false"></sf-toast>
+      </div>
+    </figure>
+  </div>
+</div>

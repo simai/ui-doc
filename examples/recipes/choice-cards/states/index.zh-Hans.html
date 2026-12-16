@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/4" aria-busy="true"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton kind="rounded" height="b6" width="100%"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">加载中：根据地址获取选项，骨架与选项行等高</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="暂不支持配送至该地区" supporting-text="可选择其他城市的自提点，或联系我们安排承运商。"></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">没有可用选项：说明原因并提供其他办法</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="支付" layout="list" required invalid error-message="请选择支付方式。" items='[{"value":"card","label":"在线银行卡支付","caption":"银联、Visa、Mastercard","icon":"credit_card"},{"value":"sbp","label":"扫码支付","caption":"使用手机银行扫描二维码","icon":"qr_code_2"}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">错误：必填项尚未选择，错误提示取代辅助说明</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="配送" layout="list" value="courier" items='[{"value":"courier","label":"快递","caption":"按所选时段配送，提前一小时电话联系","price":"350 卢布","term":"2–3 天"},{"value":"post","label":"邮政配送","caption":"暂不支持配送超过 20 千克的水泵","disabled":true}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">不可用选项：降低对比度，并在说明中解释原因</figcaption>
+  </figure>
+</div>

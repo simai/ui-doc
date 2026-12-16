@@ -1,0 +1,10 @@
+<sf-list-attention label="Stato del server">
+  <script type="application/json" data-sf-settings>
+    {"items": [
+      {"id": "backup", "status": "warning", "title": "L’ultimo backup del sito non è riuscito", "text": "27 ottobre, 03:30 · spazio su disco insufficiente", "action": {"label": "Apri i backup", "href": "#backups"}},
+      {"id": "down", "status": "error", "title": "shop.example non risponde", "text": "Da 12 minuti, codice 502", "action": {"label": "Riavvia", "event": "restart"}},
+      {"id": "cert", "status": "warning", "title": "Il certificato di stoviglie.example scade tra 6 giorni", "action": {"label": "Rinnova", "href": "#cert"}},
+      {"id": "update", "status": "info", "title": "Aggiornamento del pannello disponibile", "text": "Novità per registro e backup"}
+    ]}
+  </script>
+</sf-list-attention>

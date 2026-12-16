@@ -1,0 +1,7 @@
+/* ワークスペースのフレーム。リスト、会話、パネルに使える高さを定めます。 */
+.page-workspace-frame {
+  block-size: var(--sf-g0);
+  border: var(--sf-px) solid var(--sf-outline-variant);
+  border-radius: var(--sf-radius--ui);
+  overflow: hidden;
+}

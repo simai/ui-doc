@@ -1,0 +1,38 @@
+<div class="grid grid-col-1 cq-lg:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Secciones" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton size="3" width="40%"></sf-skeleton><sf-list label="Páginas" size="1/2" loading></sf-list></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Primera vista: el servidor entrega el menú de inmediato. Solo el contenido usa un esqueleto de carga</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Secciones" appearance="navigation" current="orders"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Pedidos"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Tienda","href":"#shop"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="no-data" size="1/2" icon="shopping_bag" heading="Aún no hay pedidos" text="Aparecerán aquí cuando se realice la primera compra."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Sección vacía: se conserva la estructura y el contenido indica cómo empezar</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Secciones" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Páginas"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Sitio","href":"#site"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="error" size="1/2" heading="No se han podido cargar las páginas" text="El servidor no ha respondido. Las demás secciones siguen funcionando."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Error de contenido: el menú sigue disponible</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="admin" label="Secciones" appearance="navigation" current="filters" search></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Filtros de agua" count="36"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Catálogo","href":"#c"},{"label":"Equipos para el hogar y el jardín","href":"#c1"},{"label":"Abastecimiento de agua","href":"#c2"},{"label":"Tratamiento del agua","href":"#c3"},{"label":"Filtros bajo fregadero y de entrada general","href":"#c4"}]'></sf-breadcrumbs></sf-header-page>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Muchas secciones: la búsqueda queda encima de la barra lateral y una ruta larga abrevia el centro con «…»</figcaption>
+  </figure>
+</div>

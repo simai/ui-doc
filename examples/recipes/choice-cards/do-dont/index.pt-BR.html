@@ -1,0 +1,10 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-3 query-container">
+  <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recomendado</b> — mostrar o preço e tempo de entrega ao lado do nome</span></figcaption>
+    <div class="flex-1 p-2"><sf-input-choice label="Entrega" layout="list" value="pickup" items='[{"value":"courier","label":"Entrega por transportadora","price":"R$ 350,00","term":"2–3 dias"},{"value":"pickup","label":"Ponto de retirada","price":"R$ 150,00","term":"1–2 dias"}]'></sf-input-choice></div>
+  </figure>
+  <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Evite</b> — um preço oculto força os compradores a escolher sem saber o custo</span></figcaption>
+    <div class="flex-1 p-2"><sf-dropdown label="Entrega" search="false" options='[{"label":"Entrega por transportadora","value":"courier"},{"label":"Ponto de retirada","value":"pickup","selected":true}]'></sf-dropdown></div>
+  </figure>
+</div>

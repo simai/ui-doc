@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "페이지 편집기",
+  "navigation": {
+    "order": 40
+  }
+}

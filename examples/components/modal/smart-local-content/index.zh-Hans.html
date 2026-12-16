@@ -1,0 +1,15 @@
+<div data-sf-overlay-container>
+  <div id="modal-local-source" class="hidden">
+    <div class="flex flex-col gap-1">
+      <p class="m-0">此内容复制自页面上已有的节点。</p>
+      <a class="sf-link" href="#modal-local-result">检查结果</a>
+    </div>
+  </div>
+
+  <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-open="modal-local-content">
+    <span class="sf-button-text-container">打开本地内容</span>
+  </button>
+
+  <sf-modal lang="zh-Hans" modal-id="modal-local-content" mode="ajax" src="#modal-local-source" heading="本地数据" show-footer="false"></sf-modal>
+  <span id="modal-local-result" class="hidden">效果</span>
+</div>

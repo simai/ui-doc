@@ -1,71 +1,46 @@
 ---
 title: "1.1 Automatic plugin discovery"
-description: "1.1 Automatic plugin discovery"
+description: "How the legacy SFLoaderPlugin discovers plugins from DOM attributes and loads plugins for dynamically added elements."
 ---
 
 # 1.1 Automatic plugin discovery
 
-SFLoaderPlugin automatically detects which plugins to load on a page. It scans the DOM and finds components in two ways:
+The legacy `SFLoaderPlugin` scans the DOM to find the plugins a page needs. It reads a designated attribute and can also match element attributes against regular expressions.
 
-1. By a special attribute (default `sf-asset`).
-2. By regular expressions on attributes if `findPlugins` is provided.
+## Discover a plugin by name
 
-## How it works
-
-### 1. DOM scan
-
-The loader scans all elements and looks for those with the specified attribute:
+By default, the loader looks for `sf-asset` and adds the named plugin to its load queue:
 
 ```html
 <div sf-asset="modal"></div>
 ```
 
+This element queues the `modal` plugin. Set the loader's `attr` option to use a different attribute name.
 
-The `modal` plugin will be found and added to the load queue automatically.
+## Discover a plugin by pattern
 
-### 2. RegExp search
-
-If `findPlugins` is passed in config, the loader checks attributes of all elements to match provided regex rules.
-
-Пример:
+Use `findPlugins` in the loader configuration to match attributes against a regular expression. For example, this configuration entry identifies the `slider` plugin:
 
 ```js
-findPlugins: {slider: {regex: /sf-slider/,type: 'component'}}
+findPlugins: {slider: {regex: /sf-slider/, type: 'component'}}
 ```
 
-If an element has, for example, **data-role="sf-slider"**, the **slider** plugin will be added.
-
-### 3. Automatic monitoring (MutationObserver)
-
-After initial load, SFLoaderPlugin starts a MutationObserver to track DOM changes:
-
-* Newly added elements (e.g., via AJAX).
-* DOM mutations.
-
-New elements are checked the same way, and any new plugins are loaded immediately.
-
-### 4. Internal methods
-
-**search()** — Starts DOM change observation.
-
-**searchRegexp()** — Checks DOM against regex rules (`findPlugins`).
-
-**getAttributes()** — Extracts element attributes for analysis.
-
-### 5. Пример работы
+An element with `data-role="sf-slider"` matches the rule and queues `slider`. You can use both discovery methods on the same page:
 
 ```html
-<!-- Простой компонент -->
+<!-- Load the tooltip plugin by name. -->
 <div sf-asset="tooltip"></div>
 
-<!-- Компонент, определяемый через регулярное выражение -->
+<!-- Load the slider plugin if its discovery rule matches this attribute. -->
 <div data-role="sf-slider"></div>
 ```
 
-If `findPlugins` includes a rule for slider, it loads too.
+## Discover dynamically added components
 
-### 6. Notes
+After the initial scan, the loader starts a `MutationObserver` to track DOM changes, including elements inserted after an Ajax request. It checks new elements with the same rules as the initial scan and loads any newly discovered plugins. Multiple instances of the same component require only one plugin load.
 
-* Supports multiple loads (several identical components — single call).
-* Works with static and dynamic elements.
-* You can use a custom attribute instead of `sf-asset` (via `attr`).
+| Internal method | Role |
+| --- | --- |
+| `search()` | Starts observing the DOM for changes. |
+| `searchRegexp()` | Checks element attributes against the rules in `findPlugins`. |
+| `getAttributes()` | Collects an element's attributes for inspection. |

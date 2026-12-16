@@ -1,0 +1,12 @@
+<form id="inputs-signup" class="query-container flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface-area color-on-surface" novalidate>
+  <p class="m-0 weight-medium">ウェビナー申し込み</p>
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3 items-cross-start">
+    <sf-input name="name" label="氏名" autocomplete="name" required></sf-input>
+    <sf-input name="email" label="勤務先メールアドレス" input-type="email" autocomplete="email" placeholder="name@example.jp" required></sf-input>
+    <sf-input name="phone" label="電話" input-type="tel" inputmode="tel" autocomplete="tel" placeholder="+81 00-0000-0000" hint="1時間前に通知を送ります" mask mask-pattern="+{81} 00-0000-0000"></sf-input>
+    <sf-input name="company" label="会社" autocomplete="organization" hint="必須ではありません"></sf-input>
+  </div>
+  <div class="flex gap-2">
+    <sf-button text="申し込む" data-example-send></sf-button>
+  </div>
+</form>

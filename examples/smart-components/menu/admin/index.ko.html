@@ -1,0 +1,39 @@
+<div data-sf-density="compact" style="max-inline-size: var(--sf-f6)">
+  <sf-menu label="관리 페이지의 섹션" appearance="navigation" collapse="none" current="goods" items='[
+    {"id": "dash", "label": "데스크탑", "icon": "space_dashboard", "href": "#dash"},
+    {"group": true, "id": "g-shop", "label": "상점", "items": [
+      {"id": "orders", "label": "주문", "icon": "receipt_long", "href": "#orders", "badge": "12"},
+      {"id": "goods-root", "label": "카탈로그", "icon": "inventory_2", "children": [
+        {"id": "goods", "label": "상품", "href": "#goods"},
+        {"id": "cats", "label": "카테고리", "href": "#cats"},
+        {"id": "prices", "label": "가격 및 재고", "href": "#prices"}
+      ]},
+      {"id": "clients", "label": "고객", "icon": "group", "href": "#clients"},
+      {"id": "promo", "label": "마케팅", "icon": "sell", "children": [
+        {"id": "discounts", "label": "할인", "href": "#discounts"},
+        {"id": "coupons", "label": "쿠폰 코드", "href": "#coupons"}
+      ]}
+    ]},
+    {"group": true, "id": "g-site", "label": "사이트", "items": [
+      {"id": "pages", "label": "페이지", "icon": "description", "href": "#pages"},
+      {"id": "news", "label": "뉴스", "icon": "newspaper", "href": "#news", "badge": "3"}
+    ]},
+    {"group": true, "id": "g-system", "label": "시스템", "items": [
+      {"id": "settings", "label": "설정", "icon": "settings", "children": [
+        {"id": "general", "label": "일반적인", "href": "#general"},
+        {"id": "users", "label": "사용자 및 권한", "href": "#users"}
+      ]}
+    ]}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

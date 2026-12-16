@@ -1,0 +1,14 @@
+<form id="rich-text-news" class="flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface-area color-on-surface" novalidate>
+  <p class="m-0 weight-medium">Nouvelle actualité</p>
+  <sf-input name="title" label="Titre" value="Les inscriptions sont ouvertes pour la session d’automne" required></sf-input>
+  <sf-input-rich
+    name="body"
+    label="Texte de l’actualité"
+    rows="4"
+    required
+    value="&lt;p&gt;Les cours commenceront le &lt;strong&gt;1 décembre&lt;/strong&gt;. Au programme:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;intégration web et accessibilité;&lt;/li&gt;&lt;li&gt;utilisation des formulaires.&lt;/li&gt;&lt;/ul&gt;">
+  </sf-input-rich>
+  <div class="flex gap-2">
+    <sf-button text="Publier" data-example-send></sf-button>
+  </div>
+</form>

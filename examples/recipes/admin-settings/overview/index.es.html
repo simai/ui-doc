@@ -1,0 +1,33 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar id="admin-settings-bar" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "publish", "level": "info", "text": "Hay dos cambios que solo ven los administradores. Los visitantes los verán cuando se publiquen.", "source": "Configuración del sitio", "action": {"label": "Vista previa", "href": "#publish"}, "acknowledge": {"label": "Publicar"}, "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-header-page heading="General">
+    <sf-breadcrumbs slot="path" current="none" items='[{"label":"tienda.example","href":"#site"},{"label":"Configuración del sitio","href":"#settings"}]'></sf-breadcrumbs>
+  </sf-header-page>
+  <p class="m-0 text-1/2 color-on-surface-variant">Cambios para el sitio <b>tienda.example</b>. Los valores sin marca se heredan de «Todos los sitios».</p>
+  <sf-form id="admin-settings-form" label="General" labels="start" footer="sticky" guard>
+    <script type="application/json" data-sf-settings>
+      {"origin": {"own": "Valor propio de tienda.example", "above": "en todos los sitios"},
+       "fields": [
+         {"key": "name", "label": "Nombre del sitio", "propertyType": "string", "required": true, "width": "medium", "hint": "Se muestra en la pestaña del navegador y en los correos."},
+         {"key": "from", "label": "Correo del remitente", "propertyType": "email", "required": true, "width": "medium"},
+         {"key": "tz", "label": "Zona horaria", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "Europe/Madrid", "label": "Madrid"}, {"value": "Atlantic/Canary", "label": "Las Palmas de Gran Canaria"}, {"value": "America/Mexico_City", "label": "Ciudad de México"}],
+          "origin": {"value": "Europe/Madrid"}},
+         {"key": "lang", "label": "Idioma del sitio", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "es", "label": "Español"}, {"value": "en", "label": "Inglés"}],
+          "origin": {"locked": true, "reason": "Bloqueado para «Todos los sitios»: solo el administrador de la instalación puede cambiarlo."}},
+         {"key": "maint", "label": "Modo de mantenimiento", "propertyType": "boolean", "hint": "Los visitantes ven «Mantenimiento en curso». Los administradores siguen viendo el sitio."}],
+       "value": {"name": "SIMAI", "from": "noreply@tienda.example", "tz": "Atlantic/Canary", "lang": "es", "maint": false}}
+    </script>
+  </sf-form>
+  <sf-modal id="admin-settings-publish" heading="¿Publicar los cambios?">
+    <div slot="content">
+      <sf-confirm-change id="admin-settings-change" heading="Qué verán los visitantes" change-id="publish" accept-text="Publicar" decline-text="Ahora no"
+        changes='[{"label":"Nombre del sitio","before":"SIMAI","after":"SIMAI Group"},{"label":"Zona horaria","before":"Madrid","after":"Las Palmas de Gran Canaria"}]'></sf-confirm-change>
+    </div>
+  </sf-modal>
+</div>

@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="accordion-open-price" text="「価格」を開く»" appearance="outline"></sf-button>
+    <sf-button id="accordion-toggle-stock" text="「在庫」を切り替えます»" appearance="outline"></sf-button>
+  </div>
+  <sf-accordion id="accordion-from-code" items='[
+    {"id":"main","title":"基本情報","content":"カテゴリーの名前、説明、カタログ内のセクション。","open":true},
+    {"id":"price","title":"価格","content":"基本価格、割引、通貨。"},
+    {"id":"stock","title":"在庫","content":"在庫数、入荷状況、保管場所。"}
+  ]'></sf-accordion>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="accordion-from-code-state" role="status">セクションのアドレス: #main</p>
+</div>

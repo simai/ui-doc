@@ -1,0 +1,53 @@
+<div style="max-inline-size: var(--sf-g4); min-block-size: var(--sf-g6)">
+  <sf-header-site collapse="always">
+    <a slot="brand" href="#home"><span class="weight-medium">华工设备</span></a>
+    <sf-menu label="网站栏目" orientation="horizontal" appearance="navigation" collapse="none" current="console" items='[
+      {"id": "catalog", "label": "商品目录", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "泵设备", "href": "#pumps", "children": [
+          {"id": "centrifugal", "label": "离心泵", "href": "#centrifugal", "children": [
+            {"id": "console", "label": "悬臂泵", "href": "#console"},
+            {"id": "multistage", "label": "多级泵", "href": "#multistage"},
+            {"id": "monoblock", "label": "直联泵", "href": "#monoblock"}
+          ]},
+          {"id": "drainage", "label": "排水泵与排污泵", "href": "#drainage", "children": [
+            {"id": "drain", "label": "排水泵", "href": "#drain"},
+            {"id": "sewage", "label": "排污泵", "href": "#sewage"}
+          ]},
+          {"id": "stations", "label": "泵站", "href": "#stations"}
+        ]},
+        {"id": "valves", "label": "管道阀门", "href": "#valves", "children": [
+          {"id": "gate", "label": "闸阀", "href": "#gate"},
+          {"id": "ball", "label": "球阀", "href": "#ball"},
+          {"id": "check", "label": "止回阀", "href": "#check"}
+        ]},
+        {"id": "heat", "label": "换热器", "href": "#heat"},
+        {"id": "parts", "label": "备件与耗材", "href": "#parts"}
+      ]},
+      {"id": "services", "label": "服务", "href": "#services", "children": [
+        {"id": "selection", "label": "设备选型", "href": "#selection"},
+        {"id": "mount", "label": "安装与调试", "href": "#mount"},
+        {"id": "service", "label": "维护保养", "href": "#service"}
+      ]},
+      {"id": "projects", "label": "项目", "href": "#projects"},
+      {"id": "about", "label": "关于我们", "href": "#about", "children": [
+        {"id": "history", "label": "历史记录", "href": "#history"},
+        {"id": "jobs", "label": "招聘", "href": "#jobs"},
+        {"id": "details", "label": "企业信息", "href": "#details"}
+      ]},
+      {"id": "partners", "label": "合作伙伴", "href": "#partners"},
+      {"id": "news", "label": "新闻", "href": "#news"},
+      {"id": "contacts", "label": "联系我们", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

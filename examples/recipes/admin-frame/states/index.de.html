@@ -1,0 +1,38 @@
+<div class="grid grid-col-1 cq-lg:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Bereiche" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton size="3" width="40%"></sf-skeleton><sf-list label="Seiten" size="1/2" loading></sf-list></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Beim ersten Rendern liefert der Server das Menü sofort. Nur der Inhalt erhält Platzhalter.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Bereiche" appearance="navigation" current="orders"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Bestellungen"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Shop","href":"#shop"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="no-data" size="1/2" icon="shopping_bag" heading="Noch keine Bestellungen" text="Sobald ein Kunde bestellt, erscheint die Bestellung hier."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Der Rahmen bleibt sichtbar. Im Inhaltsbereich erklärt der leere Zustand, wann Daten erscheinen.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Bereiche" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Seiten"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Website","href":"#site"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="error" size="1/2" heading="Die Seiten konnten nicht geladen werden" text="Der Server antwortet nicht. Die übrigen Bereiche sind weiterhin verfügbar."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Das Menü bleibt bei einem Fehler im Seiteninhalt benutzbar.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="admin" label="Bereiche" appearance="navigation" current="filters" search></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Wasserfilter" count="36"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Katalog","href":"#c"},{"label":"Ausrüstung für Haus und Garten","href":"#c1"},{"label":"Wasserversorgung","href":"#c2"},{"label":"Wasseraufbereitung","href":"#c3"},{"label":"Untertisch- und Leitungsfilter","href":"#c4"}]'></sf-breadcrumbs></sf-header-page>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Bei vielen Bereichen erscheint eine Suche über dem Menü. Ein langer Pfad kürzt seinen mittleren Teil mit „…“ ab.</figcaption>
+  </figure>
+</div>

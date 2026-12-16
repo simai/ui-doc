@@ -1,0 +1,19 @@
+<sf-header-site collapse="md">
+  <sf-menu label="사이트 섹션" orientation="horizontal" appearance="navigation" collapse="none" current="catalog" items='[
+    {"id": "catalog", "label": "카탈로그", "href": "#catalog"},
+    {"id": "services", "label": "서비스", "href": "#services"},
+    {"id": "projects", "label": "프로젝트", "href": "#projects"},
+    {"id": "contacts", "label": "연락처", "href": "#contacts"}
+  ]'></sf-menu>
+</sf-header-site>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

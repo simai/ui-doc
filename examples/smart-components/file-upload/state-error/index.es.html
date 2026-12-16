@@ -1,0 +1,18 @@
+<sf-file-upload link-text="Añadir archivos" text="" aria-label="Añadir archivos"></sf-file-upload>
+<script>
+(() => {
+  const upload = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-file-upload').then(() => {
+    SF.language.register('sf-file-preview', 'es', {
+      "aria-label": "Archivo",
+      "remove-label": "Quitar {name}",
+      "uploading-label": "Subiendo {name}",
+      "error-text": "No se subió",
+      "error-line": "No se subió: {message}",
+      "retry-text": "Reintentar",
+      "retry-label": "Reintentar {name}"
+    });
+    upload.setItems([{ name: 'archive.zip', fileSize: '8,1 MB', progress: 0, state: 'error', errorMessage: 'el servidor no respondió' }]);
+  });
+})();
+</script>

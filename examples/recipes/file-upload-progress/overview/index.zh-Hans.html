@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="upload-state" size="1/2" aria-label="模拟状态" value="run"
+    items='[{"value":"empty","label":"空"},{"value":"run","label":"进行中"},{"value":"error","label":"错误"},{"value":"many","label":"48 张照片"},{"value":"done","label":"完成"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g8">
+    <h3 class="m-0 text-1 weight-medium">新闻“秋季促销”的附件</h3>
+    <sf-file-upload id="upload" multiple max-size="20971520" link-text="选择文件" text="或将文件拖到此处"
+      formats="支持 PDF、DOCX、XLSX、JPG 或 PNG，单个文件最大 20 MB" accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png"></sf-file-upload>
+  </div>
+  <div id="corner" class="upload-corner" hidden>
+    <sf-progress-run id="batch" look="notice" label="正在将照片上传到“相册 / 2026 年秋季”" unit="个文件" cancelable minimizable></sf-progress-run>
+  </div>
+</div>

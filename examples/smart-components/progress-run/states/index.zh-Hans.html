@@ -1,0 +1,39 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="更新管理面板" hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "backup", "title": "备份", "state": "done", "duration": 42000},
+            {"id": "update", "title": "更新管理面板", "state": "done", "duration": 3723000},
+            {"id": "check", "title": "检查", "state": "skipped"}
+          ], "result-text": "管理面板已更新"}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">已完成</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="创建“邻里餐具店”网站" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "dns", "title": "网站地址", "state": "done", "duration": 1200},
+            {"id": "files", "title": "网站文件", "state": "failed", "duration": 64000, "text": "磁盘空间不足"},
+            {"id": "db", "title": "数据库", "state": "skipped"}
+          ], "result-text": "磁盘空间不足，请释放 2 GB 空间后重试。"}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">失败</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="导入目录" run-state="cancelled" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "read", "title": "读取文件", "state": "done", "duration": 3000},
+            {"id": "rows", "title": "正在导入商品", "state": "waiting"}
+          ]}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">run-state="cancelled"</span>
+    </div>
+  </div>
+</div>

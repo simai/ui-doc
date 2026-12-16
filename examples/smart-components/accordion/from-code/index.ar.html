@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="accordion-open-price" text="فتح «الأسعار»" appearance="outline"></sf-button>
+    <sf-button id="accordion-toggle-stock" text="تبديل «المستودع»" appearance="outline"></sf-button>
+  </div>
+  <sf-accordion id="accordion-from-code" items='[
+    {"id":"main","title":"أساسيات أساسية","content":"الاسم والوصف وقسم الكتالوج.","open":true},
+    {"id":"price","title":"التسعير","content":"السعر الأساسي والخصم والعملة."},
+    {"id":"stock","title":"مستودع","content":"المخزون والحجز وموقع التخزين."}
+  ]'></sf-accordion>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="accordion-from-code-state" role="status">قسم URL: #main</p>
+</div>

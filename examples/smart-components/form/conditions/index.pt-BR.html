@@ -1,0 +1,11 @@
+<sf-form id="form-delivery" label="Entrega">
+  <script type="application/json" data-sf-settings>
+    {"fields": [
+      {"key": "delivery", "label": "Entrega", "propertyType": "choice", "required": true,
+       "options": [{"value": "pickup", "label": "Retirada no local"}, {"value": "courier", "label": "Por entregador"}]},
+      {"key": "address", "label": "Endereço", "propertyType": "string",
+       "when": {"visible": {"field": "delivery", "op": "eq", "value": "courier"},
+                "required": {"field": "delivery", "op": "eq", "value": "courier"}}}],
+     "value": {"delivery": "pickup"}}
+  </script>
+</sf-form>

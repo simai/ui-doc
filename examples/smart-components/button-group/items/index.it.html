@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="flex flex-wrap content-main-center gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="Periodo del rapporto" value="week" items="day::Giorno|week::Settimana|month::Mese"></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">Forma abbreviata</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="Visualizzazione" value="list" items='[{"value":"list","label":"Elenco","icon":"list"},{"value":"grid","label":"Griglia","icon":"grid_view"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">Array JSON</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="buttons" aria-label="Lingua" value="it" items='[{"value":"it","label":"Italiano"},{"value":"de","label":"Deutsch","lang":"de"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">lang</span>
+    </div>
+  </div>
+</div>

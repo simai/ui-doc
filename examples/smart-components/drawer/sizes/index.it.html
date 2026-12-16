@@ -1,0 +1,33 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container">
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-size-panel="drawer-example-size-1-2">
+        <span class="sf-button-text-container">size="1/2"</span>
+      </button>
+      <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-size-panel="drawer-example-size-1">
+        <span class="sf-button-text-container">size="1"</span>
+      </button>
+      <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-size-panel="drawer-example-size-2">
+        <span class="sf-button-text-container">size="2"</span>
+      </button>
+      <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-size-panel="drawer-example-size-full">
+        <span class="sf-button-text-container">size="full"</span>
+      </button>
+    </div>
+    <p class="m-0">Apri i pannelli uno alla volta e confrontane la larghezza. <code>full</code> occupa tutta l’area sotto i pulsanti.</p>
+  </div>
+  <div class="page-panel-area radius-surface border border-outline-variant" data-sf-overlay-container>
+    <sf-drawer id="drawer-example-size-1-2" modal="false" placement="inline-start" size="1/2" heading="Dimensione 1/2">
+      <p class="m-0">Pannello di dimensione <code>1/2</code>.</p>
+    </sf-drawer>
+    <sf-drawer id="drawer-example-size-1" modal="false" placement="inline-start" size="1" heading="Dimensione 1">
+      <p class="m-0">Pannello di dimensione <code>1</code>.</p>
+    </sf-drawer>
+    <sf-drawer id="drawer-example-size-2" modal="false" placement="inline-start" size="2" heading="Dimensione 2">
+      <p class="m-0">Pannello di dimensione <code>2</code>.</p>
+    </sf-drawer>
+    <sf-drawer id="drawer-example-size-full" modal="false" placement="inline-start" size="full" heading="Dimensione full">
+      <p class="m-0">Pannello di dimensione <code>full</code>.</p>
+    </sf-drawer>
+  </div>
+</div>

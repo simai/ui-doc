@@ -1,0 +1,22 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-3 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="导入目录" cancelable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "读取文件", "state": "done", "duration": 3000}, {"id": "rows", "title": "正在导入商品", "state": "running"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">cancelable：运行时可取消</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="导入目录" retryable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "读取文件", "state": "failed", "duration": 3000, "text": "文件已损坏"}, {"id": "rows", "title": "正在导入商品", "state": "skipped"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">retryable：失败后可重试</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="导入目录" hideable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "读取文件", "state": "done", "duration": 3000}, {"id": "rows", "title": "正在导入商品", "state": "done", "duration": 41000}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">hideable：结束后可隐藏</span>
+    </div>
+  </div>
+</div>

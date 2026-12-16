@@ -1,0 +1,13 @@
+<style>
+  .position-scroller { block-size: var(--sf-f6); overflow: auto; }
+  .position-track { block-size: var(--sf-g4); }
+</style>
+<div class="flex flex-col gap-2">
+  <p class="m-0 text-1/2 color-on-surface-variant">مرّر الإطار نزولًا وصعودًا. تبقى اللوحة مرتبطة بالزر وتنتقل إلى أعلاه قرب الحافة السفلى، ثم تنزاح للداخل قرب الحافة اليمنى.</p>
+  <div class="position-scroller radius-surface border border-outline-variant bg-surface-container">
+    <div class="position-track flex flex-col content-main-center items-cross-end p-3">
+      <sf-button id="position-anchor" text="نقطة الارتكاز" appearance="outline"></sf-button>
+    </div>
+  </div>
+  <div id="position-panel" class="p-1 radius-1 bg-surface-popup shadow-overlay text-1/2">اللوحة: <b data-side>في الأسفل</b></div>
+</div>

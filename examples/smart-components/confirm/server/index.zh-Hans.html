@@ -1,0 +1,18 @@
+<div class="flex flex-col gap-4">
+  <div class="query-container">
+    <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+      <div class="flex flex-col items-cross-center gap-2">
+        <div class="flex flex-col flex-1 gap-2"><sf-confirm question="删除文件“预算.xlsx”吗？" confirm-id="f-18" accept-text="删除" status="danger" data-server="ok"></sf-confirm></div>
+        <span class="text-1/2 color-on-surface-variant text-nowrap">服务器已删除文件</span>
+      </div>
+      <div class="flex flex-col items-cross-center gap-2">
+        <div class="flex flex-col flex-1 gap-2">
+          <sf-confirm question="删除文件“合同.docx”吗？" confirm-id="f-21" accept-text="删除" status="danger" data-server="fail"></sf-confirm>
+          <p class="m-0 text-1/2 color-on-surface-variant" role="status" id="confirm-server-status"></p>
+        </div>
+        <span class="text-1/2 color-on-surface-variant text-nowrap">服务器返回错误</span>
+      </div>
+    </div>
+  </div>
+  <div><sf-button id="confirm-server-reset" text="重新开始" appearance="outline" scheme="on-surface" icon-start="restart_alt"></sf-button></div>
+</div>

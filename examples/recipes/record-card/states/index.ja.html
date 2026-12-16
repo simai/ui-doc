@@ -1,0 +1,27 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card" aria-busy="true" aria-label="詳細を読み込み中">
+        <sf-skeleton lang="ja" kind="text" width="30%"></sf-skeleton>
+        <sf-skeleton lang="ja" kind="text" count="4"></sf-skeleton>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">読み込み中：セクションの位置にスケルトンを表示</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description lang="ja" empty-text="未設定">
+        <script type="application/json" data-sf-settings>{"items": [{"label": "アドレス", "value": "nord-wind.ru"}, {"label": "担当者", "value": ""}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">未設定の値：「未設定」と明記</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description lang="ja">
+        <script type="application/json" data-sf-settings>{"items": [{"label": "証明書", "value": "11月2日に期限切れ", "status": "error", "hint": "サイトは警告で開きます。"}, {"label": "バックアップ", "value": "本日は未作成", "status": "warning"}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">問題がある場合：該当する行に状態と説明を表示</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="no-access" size="1/2" heading="サイトへのアクセスなし" text="サイトの所有者にチームへの追加を依頼してください。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">アクセス権がない場合：次の手順を案内</span>
+    </div>
+  </div>
+</div>

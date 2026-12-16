@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Feedback e status",
+  "navigation": {
+    "order": 40
+  }
+}

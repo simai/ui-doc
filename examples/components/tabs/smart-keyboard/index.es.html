@@ -1,0 +1,14 @@
+<div class="grid gap-4">
+  <sf-tabs aria-label="Materiales del proyecto" items="Resumen|No disponible::disabled|Historial">
+    <p slot="panel-0">Información general del proyecto. Cambia de pestaña con las flechas del teclado o con el ratón.</p>
+    <p slot="panel-2">Historial de cambios del proyecto.</p>
+  </sf-tabs>
+  <sf-tabs variant="icons" aria-label="Vistas de los materiales" items="Resumen::icon=home|Historial::icon=history">
+    <p slot="panel-0">Resumen de los materiales.</p>
+    <p slot="panel-1">Historial de los materiales.</p>
+  </sf-tabs>
+  <sf-tabs type="vertical" aria-label="Configuración del proyecto" items="Datos|Acceso">
+    <p slot="panel-0">Datos básicos del proyecto.</p>
+    <p slot="panel-1">Configuración de acceso al proyecto.</p>
+  </sf-tabs>
+</div>

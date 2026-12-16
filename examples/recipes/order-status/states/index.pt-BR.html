@@ -1,0 +1,25 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="4" width="12rem"></sf-skeleton>
+      <sf-list-timeline loading label="Histórico"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Carregamento: esqueletos reservam espaço para as etapas e história</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading="Não foi possível carregar a ordem" text="Verifique a sua conexão e tente novamente."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Erro de carregamento</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-empty" label="Histórico" empty-text="Nada aconteceu ainda"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Vazio: ainda não há história</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-many" now="2026-11-14T15:00:00+03:00" collapse="3" has-more label="Histórico"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Muitos eventos: colapso edições sucessivas e carregar mais a pedido</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="Esta encomenda foi feita com um número de telefone diferente" text="Inicie sessão com o número de telefone utilizado para a encomenda."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Acesso negado</span>
+    </div>
+  </div>
+</div>

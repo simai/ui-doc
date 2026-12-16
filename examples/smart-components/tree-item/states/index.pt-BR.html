@@ -1,0 +1,43 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-cross-start">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Ramificação aberta e dobrada">
+          <sf-tree-item label="Documentos" open open-label="Expandir" close-label="Recolher">
+            <sf-tree-item label="Contratos"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="Imagens" open-label="Expandir" close-label="Recolher">
+            <sf-tree-item label="Capas"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">open</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Pasta de destino" selection="one">
+          <sf-tree-item label="Caixa de entrada" value="inbox"></sf-tree-item>
+          <sf-tree-item label="Relatórios" value="reports" selected></sf-tree-item>
+          <sf-tree-item label="Arquivo" value="archive"></sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">selected (da árvore selection="one")</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Seções da página atual">
+          <sf-tree-item label="Guia" icon="false" open open-label="Expandir" close-label="Recolher">
+            <sf-tree-item label="Instalação" icon="false" href="#tree-item-active-install"></sf-tree-item>
+            <sf-tree-item label="Temas de apresentação" icon="false" href="#tree-item-active-themes" active></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">active</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Pasta sem acesso">
+          <sf-tree-item label="Projetos" open-label="Expandir" close-label="Recolher">
+            <sf-tree-item label="Site"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="Rascunhos" disabled open-label="Expandir" close-label="Recolher">
+            <sf-tree-item label="Nova seção"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">disabled</span>
+    </div>
+  </div>
+</div>

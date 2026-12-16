@@ -1,0 +1,22 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-3 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Catalog import" cancelable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "Reading file", "state": "done", "duration": 3000}, {"id": "rows", "title": "Loading products", "state": "running"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">cancelable — while running</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Catalog import" retryable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "Reading file", "state": "failed", "duration": 3000, "text": "File is corrupted"}, {"id": "rows", "title": "Loading products", "state": "skipped"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">retryable — after failure</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Catalog import" hideable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "Reading file", "state": "done", "duration": 3000}, {"id": "rows", "title": "Loading products", "state": "done", "duration": 41000}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">hideable — when finished</span>
+    </div>
+  </div>
+</div>

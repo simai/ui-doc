@@ -1,0 +1,13 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col items-cross-center gap-2">
+    <sf-settings id="settings-server" look="rows" label="Notificaciones">
+      <script type="application/json" data-sf-settings>
+        {"items": [
+          {"id": "email", "type": "switch", "text": "Correos", "icon": "mail", "value": true},
+          {"id": "push", "type": "switch", "text": "Push-Notificaciones", "icon": "notifications", "value": false},
+          {"id": "digest", "type": "choice", "text": "Resumen", "value": "week", "options": [{"id": "day", "text": "Día"}, {"id": "week", "text": "Semana"}]}
+        ]}
+      </script>
+    </sf-settings>
+  </div>
+</div>

@@ -1,0 +1,33 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar id="admin-settings-bar" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "publish", "level": "info", "text": "有两项更改目前仅管理员可见，发布后访客即可看到。", "source": "网站设置", "action": {"label": "预览", "href": "#publish"}, "acknowledge": {"label": "发布"}, "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-header-page heading="基本设置">
+    <sf-breadcrumbs slot="path" current="none" items='[{"label":"shop.example.com","href":"#site"},{"label":"网站设置","href":"#settings"}]'></sf-breadcrumbs>
+  </sf-header-page>
+  <p class="m-0 text-1/2 color-on-surface-variant">更改仅适用于网站 <b>shop.example.com</b>。没有标记的值继承自“所有网站”。</p>
+  <sf-form id="admin-settings-form" label="基本设置" labels="start" footer="sticky" guard>
+    <script type="application/json" data-sf-settings>
+      {"origin": {"own": "shop.example.com 的自定义值", "above": "所有网站"},
+       "fields": [
+         {"key": "name", "label": "网站名称", "propertyType": "string", "required": true, "width": "medium", "hint": "显示在浏览器标签页和邮件中。"},
+         {"key": "from", "label": "发件人地址", "propertyType": "email", "required": true, "width": "medium"},
+         {"key": "tz", "label": "时区", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "beijing", "label": "北京，UTC+8"}, {"value": "tokyo", "label": "东京，UTC+9"}, {"value": "bangkok", "label": "曼谷，UTC+7"}],
+          "origin": {"value": "beijing"}},
+         {"key": "lang", "label": "网站语言", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "zh-Hans", "label": "简体中文"}, {"value": "en", "label": "English"}],
+          "origin": {"locked": true, "reason": "“所有网站”层级已锁定此设置，只有系统管理员可以修改。"}},
+         {"key": "maint", "label": "维护模式", "propertyType": "boolean", "hint": "访客将看到“网站维护中”，管理员仍可正常访问。"}],
+       "value": {"name": "SIMAI", "from": "noreply@shop.example.com", "tz": "tokyo", "lang": "zh-Hans", "maint": false}}
+    </script>
+  </sf-form>
+  <sf-modal id="admin-settings-publish" heading="发布更改？">
+    <div slot="content">
+      <sf-confirm-change id="admin-settings-change" heading="访客将看到的内容" change-id="publish" accept-text="发布" decline-text="暂不发布"
+        changes='[{"label":"网站名称","before":"SIMAI","after":"SIMAI Group"},{"label":"时区","before":"北京，UTC+8","after":"东京，UTC+9"}]'></sf-confirm-change>
+    </div>
+  </sf-modal>
+</div>

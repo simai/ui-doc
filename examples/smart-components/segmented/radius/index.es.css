@@ -1,0 +1,4 @@
+/* El radio de la esquina para la píldora y el segmento. La pista añade su propio relleno a este radio. */
+.segmented-soft-corners {
+  --sf-button-group-radius: 0.75rem;
+}

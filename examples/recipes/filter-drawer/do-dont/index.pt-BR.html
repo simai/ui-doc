@@ -1,0 +1,41 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recomendado</b> — mostrar filtros ativos acima da lista e permitir que as pessoas os removam individualmente</span></figcaption>
+      <div class="flex flex-1 flex-col gap-2 p-2">
+        <div class="flex flex-wrap gap-2 items-cross-center">
+          <sf-input root-class="flex-1 min-w-0" input-type="search" icon-start="search" aria-label="Buscar pedidos"></sf-input>
+          <sf-button appearance="outline" scheme="on-surface" icon-start="filter_list" text="Filtros"></sf-button>
+        </div>
+        <div class="flex flex-wrap gap-1 items-cross-center">
+          <sf-tag kind="default" closable text="Pago"></sf-tag>
+          <sf-tag kind="default" closable text="Entrega por transportadora"></sf-tag>
+          <sf-button appearance="ghost" scheme="on-surface" size="1/2" text="Limpar tudo"></sf-button>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Evite</b> — Os filtros estão ativos, mas não há indicação visível</span></figcaption>
+      <div class="flex flex-1 flex-col gap-2 p-2">
+        <div class="flex flex-wrap gap-2 items-cross-center">
+          <sf-input root-class="flex-1 min-w-0" input-type="search" icon-start="search" aria-label="Buscar pedidos"></sf-input>
+          <sf-button appearance="outline" scheme="on-surface" icon-start="filter_list" text="Filtros"></sf-button>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recomendado</b> — mostrar a contagem de resultados no botão antes de aplicar</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button text="Mostrar 3 encomendas"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="Redefinir"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Evite</b> — Um botão de Aplicar vago e duas ações igualmente proeminentes</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button text="Aplicar"></sf-button>
+        <sf-button text="Redefinir"></sf-button>
+      </div>
+    </figure>
+  </div>
+</div>

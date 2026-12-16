@@ -1,0 +1,28 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Nenhuma nova notificação" text="A atividade do site e do servidor aparecerá aqui."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Vazio: omitir avisos quando não há nada a relatar; mostrar um estado vazio no centro de notificação</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="Salvar"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Pendente: mostrar o progresso no botão em vez de um brinde “Salvar...”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Não foi possível carregar ordens" supporting-text="O servidor não respondeu. Esta página mostra os dados a partir de 14:20." action-text="Tentar novamente" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Erro de página: mostrar um alerta com uma ação Retry</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="Email não enviado" supporting-text="ivanova@ não é um endereço de e-mail válido." action-text="Endereço de correção" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Falha na ação: a mensagem permanece até ser descartada</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="Gravar salvo" action-text="Desfazer" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Sucesso: a mensagem fecha após 5 segundos</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button id="many" appearance="outline" scheme="on-surface" text="Cinco respostas seguidas"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Múltiplas respostas: mostre quatro mensagens e conte repetições em vez de duplicá-las</span>
+    </div>
+  </div>
+</div>

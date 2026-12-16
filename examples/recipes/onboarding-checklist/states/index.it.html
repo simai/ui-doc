@@ -1,0 +1,43 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="Iniziare, caricare">
+        <h4 class="m-0 text-1 weight-medium">Iniziare</h4>
+        <sf-progress-bar value="0" label="Iniziare"></sf-progress-bar>
+        <sf-list data-state="loading" label="Attività di installazione" loading></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Caricamento: righe di scheletro e una barra di avanzamento vuota</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="Inizio, stato iniziale">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">Iniziare</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">0 di 3</span></div>
+        <sf-progress-bar value="0" label="Iniziare" value-text="0 di 3 compiti"></sf-progress-bar>
+        <sf-list data-state="none" label="Attività di installazione"></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Inizio: 0 di 3, la barra di avanzamento è vuota</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="Iniziare, completare">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">Iniziare</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">3 di 3</span></div>
+        <p class="m-0 text-1/2 color-on-surface-variant">Tutto insieme — Il tuo sito è live.</p>
+        <sf-progress-bar value="100" status="success" label="Iniziare" value-text="3 di 3 compiti"></sf-progress-bar>
+        <div class="flex content-main-end"><sf-button appearance="ghost" scheme="on-surface" text="Nascondi lista di controllo"></sf-button></div>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Tutto insieme: conferma il successo e offri Hide. La checklist non apparirà sul prossimo accesso</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading-level="4" icon="language" heading="Nessun dominio collegato" text="Collega il tuo dominio in modo che i visitatori possano aprire il tuo sito a quell’indirizzo.">
+        <sf-button slot="actions" icon-start="add" text="Connetti un dominio"></sf-button>
+      </sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Collegamenti ad una sezione vuota: spiega il primo utilizzo e offri un’azione</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading-level="4" heading="Impossibile caricare la checklist" text="Aggiornare la pagina o selezionare Riprova."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Errore: la checklist non è stata caricata. Offrire Riprova»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading-level="4" text="I tuoi segnali di spunta sono al sicuro. La lista di controllo si aggiornerà quando sarai tornato online."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Offline: conserva i segni di spunta e riprova automaticamente</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,38 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap items-cross-center gap-1">
+        <div class="flex items-cross-center gap-1/3"><span class="weight-medium">3 selected</span><sf-button appearance="ghost" scheme="on-surface" text="Clear selection"></sf-button></div>
+        <div class="flex flex-wrap gap-1/3">
+          <sf-button appearance="outline" scheme="on-surface" text="Publish"></sf-button>
+          <sf-button appearance="outline" scheme="on-surface" status="danger" icon-start="delete" text="Delete"></sf-button>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">N selected: replace the toolbar with a selection bar and put the outlined destructive action last</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-confirm status="danger" destructive appearance="card" size="1/2" question="Delete 3 articles?" consequence="They’ll disappear from the site and search results. You can restore them from the trash for 30 days." accept-text="Delete 3 articles" decline-text="Cancel"></sf-confirm>
+      <span class="text-1/2 color-on-surface-variant">Confirmation: what will be deleted and whether it can be restored</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="neutral" icon="delete" heading="Deleted 3 articles" action-text="Undo" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">After deletion: “Undo”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="warning" heading="Deleted 2 of 3" supporting-text="“Holiday opening hours” is pinned to the home page. Unpin it first." action-text="Open" action="open" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Partial failure: which items could not be deleted and why</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2 p-1/2 radius-surface border border-outline-variant">
+        <sf-checkbox aria-label="Select the message “Invoice No. 118 for November”"></sf-checkbox>
+        <span class="grow min-w-0">Anna Kotova — Invoice No. 118 for November</span>
+        <div class="flex gap-1/3">
+          <sf-button-icon icon="archive" appearance="ghost" scheme="on-surface" aria-label="Archive"></sf-button-icon>
+          <sf-button-icon icon="mark_email_unread" appearance="ghost" scheme="on-surface" aria-label="Mark as unread"></sf-button-icon>
+          <sf-button-icon icon="more_horiz" appearance="ghost" scheme="on-surface" aria-label="More actions"></sf-button-icon>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Message row actions: up to three icons and “⋯”; put Delete under “⋯”, without confirmation</span>
+    </div>
+  </div>
+</div>

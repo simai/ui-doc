@@ -1,0 +1,16 @@
+<script src="../overview/assets/words.de.js"></script>
+<div class="flex flex-col gap-2" data-application-demo>
+  <div class="sf-button-group" role="group" aria-label="Antwort der Anwendung" data-scenarios>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2 active" data-scenario="normal" aria-pressed="true"><span class="sf-button-text-container">Daten</span></button>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="refused" aria-pressed="false"><span class="sf-button-text-container">Kein Zugriff</span></button>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="unavailable" aria-pressed="false"><span class="sf-button-text-container">Serverfehler</span></button>
+  </div>
+  <sf-view
+    id="projects-application-view"
+    aria-label="Projekte"
+    preferences-key="docs.application-projects">
+    <sf-view-table slot="content" aria-label="Projekte" layout="auto" search-placeholder="Projekt suchen"></sf-view-table>
+    <sf-pagination slot="pagination" page-sizes="5,10,25" top="false"></sf-pagination>
+  </sf-view>
+  <p class="m-0 color-on-surface-variant" role="status" data-application-log></p>
+</div>

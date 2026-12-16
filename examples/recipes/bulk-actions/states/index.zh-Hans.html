@@ -1,0 +1,38 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap items-cross-center gap-1">
+        <div class="flex items-cross-center gap-1/3"><span class="weight-medium">已选择 3 项</span><sf-button appearance="ghost" scheme="on-surface" text="清除选择"></sf-button></div>
+        <div class="flex flex-wrap gap-1/3">
+          <sf-button appearance="outline" scheme="on-surface" text="发布"></sf-button>
+          <sf-button appearance="outline" scheme="on-surface" status="danger" icon-start="delete" text="删除"></sf-button>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">选中 N 项后，选择操作栏替换工具栏。危险操作使用描边按钮，排在最后。</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-confirm status="danger" destructive appearance="card" size="1/2" question="删除 3 条新闻吗？" consequence="这些新闻将从网站和搜索结果中移除。你可以在 30 天内从回收站恢复。" accept-text="删除 3 条新闻" decline-text="取消"></sf-confirm>
+      <span class="text-1/2 color-on-surface-variant">确认时说明要删除哪些内容，以及能否恢复</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="neutral" icon="delete" heading="已删除 3 条新闻" action-text="撤销" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">删除后提供“撤销”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="warning" heading="已删除 3 条中的 2 条" supporting-text="“假期营业时间”已置顶到首页，请先取消置顶。" action-text="打开" action="open" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">部分删除失败：说明哪些内容未删除以及原因</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2 p-1/2 radius-surface border border-outline-variant">
+        <sf-checkbox aria-label="选择邮件“11 月账单（编号 118）”"></sf-checkbox>
+        <span class="grow min-w-0">林安 — 11 月账单（编号 118）</span>
+        <div class="flex gap-1/3">
+          <sf-button-icon icon="archive" appearance="ghost" scheme="on-surface" aria-label="归档"></sf-button-icon>
+          <sf-button-icon icon="mark_email_unread" appearance="ghost" scheme="on-surface" aria-label="标为未读"></sf-button-icon>
+          <sf-button-icon icon="more_horiz" appearance="ghost" scheme="on-surface" aria-label="更多操作"></sf-button-icon>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">邮件行最多显示三个操作图标，其余放入“⋯”。删除邮件也在该菜单中，无需再次确认。</span>
+    </div>
+  </div>
+</div>

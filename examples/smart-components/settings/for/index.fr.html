@@ -1,0 +1,19 @@
+<div class="flex flex-col gap-4">
+  <div class="flex items-cross-center gap-2">
+    <sf-button id="table-view-settings" icon-start="tune" text="Style" appearance="outline" scheme="on-surface" size="1/2"></sf-button>
+  </div>
+  <sf-settings for="table-view-settings" look="rows" label="Affichage du tableau">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"type": "group", "text": "Affichage du tableau", "items": [
+          {"id": "density", "type": "choice", "text": "Densité", "value": "normal", "options": [{"id": "compact", "text": "Compact"}, {"id": "normal", "text": "Standard"}]},
+          {"id": "align", "type": "choice", "text": "Alignement", "value": "start", "options": [{"id": "start", "text": "À gauche", "icon": "format_align_left"}, {"id": "center", "text": "Au centre", "icon": "format_align_center"}, {"id": "end", "text": "À droite", "icon": "format_align_right"}]},
+          {"id": "wrap", "type": "switch", "text": "Renvoyer à la ligne", "value": false},
+          {"id": "stripes", "type": "switch", "text": "Alterner le fond des lignes", "value": true}
+        ]},
+        {"type": "separator"},
+        {"id": "scale", "type": "range", "text": "Zoom", "value": 100, "min": 80, "max": 140, "step": 10, "unit": "%"}
+      ]}
+    </script>
+  </sf-settings>
+</div>

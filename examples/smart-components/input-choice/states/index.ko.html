@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-input-choice layout="list" label="배송" name="delivery-invalid" required invalid error-message="배송 방법을 선택하세요..">
+      <script type="application/json" data-sf-settings>{"items": [{"value": "courier", "label": "택배 배송", "caption": "편하신 시간에 맞춰 가져다 드리겠습니다.", "price": "350 RUB", "term": "2–3 일"}, {"value": "pickup", "label": "인증/배포 부서", "caption": "더 많이 2 000 전국에 걸쳐", "price": "150 RUB", "term": "1–2 일", "badge": "이득이 있습니다."}, {"value": "post", "label": "우편으로", "caption": "어느 지점에나", "price": "250 RUB", "term": "5–7 일"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">invalid</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-input-choice label="요금" name="plan-disabled" value="start" disabled>
+      <script type="application/json" data-sf-settings>{"items": [{"value": "start", "label": "시작", "caption": "웹사이트 비주얼 및 한 명의 편집자", "price": "0 RUB", "term": "월간"}, {"value": "business", "label": "비즈니스", "caption": "카탈로그, 주문 및 5명의 편집자", "price": "1 900 RUB", "term": "월간", "badge": "더 자주 선택됩니다."}, {"value": "pro", "label": "번역할 내용이 없습니다.", "caption": "몇몇 웹사이트와 접속 정보 API", "price": "4 900 RUB", "term": "월간"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">disabled</span>
+  </div>
+</div>

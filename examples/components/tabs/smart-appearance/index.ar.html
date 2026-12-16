@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-tabs aria-label="المستندات" items="الكل|مسودات|أرشيف">
+        <p slot="panel-0">جميع الوثائق.</p>
+        <p slot="panel-1">المسودات فقط.</p>
+        <p slot="panel-2">مستندات الأرشيف.</p>
+      </sf-tabs>
+      <span class="text-1/2 color-on-surface-variant">خطّ، وهو المظهر الافتراضي</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-tabs type="pills" aria-label="الفترة المشمولة بالتقرير" items="الأسبوع|الشهر|السنة">
+        <p slot="panel-0">بيانات الأسبوع.</p>
+        <p slot="panel-1">بيانات الشهر.</p>
+        <p slot="panel-2">بيانات السنة.</p>
+      </sf-tabs>
+      <span class="text-1/2 color-on-surface-variant">type="pills"</span>
+    </div>
+  </div>
+</div>

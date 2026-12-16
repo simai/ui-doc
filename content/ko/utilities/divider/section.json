@@ -1,0 +1,7 @@
+{
+    "schema": "docara.section.v1",
+    "title": "구분선",
+    "navigation": {
+        "order": 150
+    }
+}

@@ -1,0 +1,23 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="Nessun prodotto ancora" text="Aggiungi il tuo primo prodotto o importa un catalogo da un file."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Non ci sono ancora record: lasciare filtri e colonne fuori dalla barra degli strumenti perché non c’è nulla da cercare</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="Nessun risultato trovato" text="Nessun record corrisponde a «pu-erh 2007» e alle due condizioni del filtro."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Nessun risultato: spiega cosa non corrisponde e cosa cambiare</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap items-cross-center gap-1/3">
+        <sf-button appearance="tonal" scheme="primary" icon-start="filter_list" text="Filtra · 2"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="Ripristina"></sf-button>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Filtro attivo: mostra il conteggio delle condizioni nell’etichetta del pulsante</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex"><sf-button id="many-views" appearance="outline" scheme="on-surface" icon-end="arrow_drop_down" text="Tutti i prodotti"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Molte visualizzazioni: aggiungi la ricerca quando ce ne sono più di sette e tieni per primo tutti i prodotti</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,19 @@
+<sf-tabs id="project-tabs" aria-label="動的セクション"></sf-tabs>
+<script>
+(() => {
+  const tabs = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-tabs').then(async () => {
+    await tabs.updateComplete;
+    tabs.setData({data: {
+      tabs: [
+        { label: '概要', component: { type: 'sf-button', props: { text: '概要' } } },
+        { label: '歴史' },
+      ],
+      panels: [
+        { text: 'データは次の通りで送信されます。 setData().' },
+        { text: '標準のタブは、カスタムビューと並列に存在できます。' },
+      ],
+    }});
+  });
+})();
+</script>

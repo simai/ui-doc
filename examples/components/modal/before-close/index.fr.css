@@ -1,0 +1,4 @@
+/* La boîte de dialogue couvre uniquement le bloc indiqué par param.container. Sa hauteur réserve la place nécessaire à la boîte ouverte dans le cadre de l’exemple. */
+#modal-unsaved-box {
+  min-block-size: var(--sf-g2);
+}

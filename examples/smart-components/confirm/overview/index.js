@@ -2,11 +2,11 @@
 // question; «Удалить» waits while the "server" removes the file, shows the
 // outcome and takes the row away; «Отмена» puts the row back. «Вернуть
 // файлы» starts the example again.
-const initialize = async () => {
-  await customElements.whenDefined('sf-confirm');
+const initialize = () => {
   const body = document.querySelector('#confirm-files');
   const reset = document.querySelector('#confirm-files-reset');
-  if (!body || body.dataset.exampleReady === 'true') return;
+  const prompt = document.querySelector('#confirm-files-prompt');
+  if (!body || !prompt || body.dataset.exampleReady === 'true') return;
   body.dataset.exampleReady = 'true';
   const rows = body.innerHTML;
 
@@ -14,11 +14,9 @@ const initialize = async () => {
     const saved = row.innerHTML;
     const cell = document.createElement('td');
     cell.colSpan = 3;
-    const confirm = document.createElement('sf-confirm');
+    const confirm = prompt.content.firstElementChild.cloneNode(true);
     confirm.setAttribute('question', `Удалить файл «${row.dataset.name}»? Его не будет у всех участников.`);
     confirm.setAttribute('confirm-id', row.dataset.file);
-    confirm.setAttribute('accept-text', 'Удалить');
-    confirm.setAttribute('status', 'danger');
     cell.append(confirm);
     row.replaceChildren(cell);
     confirm.addEventListener('sf-confirm-answer', (event) => {

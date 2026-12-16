@@ -1,0 +1,42 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="queued" label="Backup shop.test" caption="Started at 03:00"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Queued: the steps are waiting and progress hasn’t started</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="unknown" label="Build documentation" unit="file|files|files" value="1240" run-state="running" cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Unknown total: animate the bar and keep counting</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="paused" label="November news campaign" unit="message|messages|messages" total="8400" value="3150" run-state="paused" pausable cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Paused: show a warning and Resume</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="partial" label="Product import" unit="item|items|items" total="12000" value="12000" run-state="partial" errors-total="18" retryable hideable
+        result-text="18 rows weren’t imported. Fix them and retry the failed rows"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">With errors: show a warning, the first errors and the report instead of success</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="failed" label="Creating the “Neighborhood Teaware” site" run-state="failed" retryable
+        result-text="Not enough disk space. Free up 2 GB and try again"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Failed: explain why and offer Retry</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="done" label="Backup shop.test" run-state="done" hideable result-text="Backup saved: 1.2 GB"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Done: show the result, step times and Hide</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="cancelled" label="November news campaign" unit="message|messages|messages" total="8400" value="3150" run-state="cancelled" retryable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Canceled: use a neutral message and offer Retry</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading-level="4" heading="This job belongs to someone else" text="Only the person who started the import and an administrator can see its progress."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">No access: show an empty state instead of progress</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading-level="4" text="The latest progress was saved. Check your connection. Progress will update automatically."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Offline: explain what to check and retry automatically</span>
+    </div>
+  </div>
+</div>

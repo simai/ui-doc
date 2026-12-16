@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "알림과 상태",
+  "navigation": {
+    "order": 40
+  }
+}

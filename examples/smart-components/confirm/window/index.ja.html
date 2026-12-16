@@ -1,0 +1,12 @@
+<div class="flex flex-wrap gap-2">
+  <sf-button text="メニューを削除します" appearance="outline" status="danger" data-sf-modal-open="confirm-window-menu"></sf-button>
+</div>
+
+<sf-modal modal-id="confirm-window-menu" heading="メニュー「メイン」を削除します»?" size="question">
+  <sf-confirm slot="content" id="confirm-window" appearance="window" status="danger"
+      question="メニュー「メイン」を削除します»?" confirm-id="menu-1" accept-text="メニューを削除します"
+      consequence="30 メニューはカートにあります——そこから戻すことができます。">
+    <p slot="description">3つのサイトからメニューが消えます: shop, b2b そして blog. それへの参照をもつ2つのビューが標準になりますです。</p>
+    <sf-checkbox slot="options" name="menu-now" label="すぐに削除します。カートなしで"></sf-checkbox>
+  </sf-confirm>
+</sf-modal>

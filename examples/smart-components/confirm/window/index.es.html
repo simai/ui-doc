@@ -1,0 +1,12 @@
+<div class="flex flex-wrap gap-2">
+  <sf-button text="Eliminar menú" appearance="outline" status="danger" data-sf-modal-open="confirm-window-menu"></sf-button>
+</div>
+
+<sf-modal modal-id="confirm-window-menu" heading="Eliminar menú ”Principal”»?" size="question">
+  <sf-confirm slot="content" id="confirm-window" appearance="window" status="danger"
+      question="Eliminar menú ”Principal”»?" confirm-id="menu-1" accept-text="Eliminar menú"
+      consequence="30 días en los que podrás recuperar el menú de la papelera.">
+    <p slot="description">El menú desaparecerá de tres sitios: shop, b2b y blog. Las dos vistas que lo utilizan volverán a la configuración predeterminada.</p>
+    <sf-checkbox slot="options" name="menu-now" label="Eliminar definitivamente sin pasar por la papelera"></sf-checkbox>
+  </sf-confirm>
+</sf-modal>

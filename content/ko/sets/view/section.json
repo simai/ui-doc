@@ -1,0 +1,5 @@
+{
+  "schema": "docara.section.v1",
+  "title": "데이터 뷰",
+  "navigation": {"order": 20}
+}

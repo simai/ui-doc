@@ -1,0 +1,7 @@
+<div class="flex flex-col gap-2">
+  <div class="p-2 radius-2 bg-surface-container color-on-surface-variant">Diese Seite zeigt 12 von 240 Bestellungen mit ausstehender Zahlung. Alle 12 sind ausgewählt.</div>
+  <sf-bulk-actions id="bulk-all" place="inline" count="12" page-count="12" total="240">
+    <script type="application/json" data-sf-settings>{"actions": [{"id": "remind", "text": "Zahlungserinnerung senden", "icon": "mail"}, {"id": "cancel", "text": "Bestellungen stornieren", "icon": "block"}]}</script>
+  </sf-bulk-actions>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="bulk-all-said" role="status"></p>
+</div>

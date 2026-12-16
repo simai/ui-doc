@@ -1,0 +1,23 @@
+<sf-menu label="サイトのセクション" appearance="rail" items='[
+  {"id":"home","label":"ホーム","href":"#home","icon":"home"},
+  {"id":"catalog","label":"カタログ","icon":"category","open":true,"children":[
+    {"id":"phones","label":"電話","href":"#phones","current":true},
+    {"id":"laptops","label":"ノートパソコン","href":"#laptops","badge":"12"}
+  ]},
+  {"id":"about","label":"会社情報","icon":"info","children":[
+    {"id":"team","label":"チーム","href":"#team"},
+    {"id":"jobs","label":"求人情報","href":"#jobs"}
+  ]},
+  {"id":"archive","label":"アーカイブ","href":"#archive","icon":"inventory_2","disabled":true}
+]'></sf-menu>
+<script>
+(() => {
+  // 例はサイトの動作を彷彿させます。プレスが現在のページを移動させます。
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

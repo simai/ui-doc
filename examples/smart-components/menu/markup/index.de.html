@@ -1,0 +1,25 @@
+<div class="max-w-f8">
+  <sf-menu label="Konto" appearance="navigation">
+    <ul>
+      <li><a href="#orders">Bestellungen</a></li>
+      <li><a href="#profile">Profil</a>
+        <ul>
+          <li><a href="#contacts" aria-current="page">Kontakt</a></li>
+          <li><a href="#security">Sicherheit</a></li>
+        </ul>
+      </li>
+      <li><a href="#help">Hilfe</a></li>
+    </ul>
+  </sf-menu>
+</div>
+<script>
+(() => {
+  // Das Beispiel setzt den aktuellen Eintrag beim Anklicken wie die Seite selbst.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

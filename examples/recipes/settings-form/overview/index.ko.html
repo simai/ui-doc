@@ -1,0 +1,43 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="사이트 설정">
+      <sf-breadcrumbs slot="path" aria-label="페이지 경로" items='[{"label":"사이트","href":"#sites"},{"label":"노스윈드 상점","href":"#site"},{"label":"설정"}]'></sf-breadcrumbs>
+    </sf-header-page>
+    <form id="settings-form" class="flex flex-col gap-3 max-w-h0" novalidate>
+      <section class="sf-card" aria-labelledby="settings-main">
+        <h2 id="settings-main" class="m-0 text-1 weight-medium">기본 설정</h2>
+        <sf-input id="settings-name" name="name" label="사이트 이름" required default-value="노스윈드 상점" error-message="이름을 입력하세요. 브라우저 탭과 검색 결과에 표시됩니다"></sf-input>
+        <sf-input name="domain" label="주소" input-type="url" default-value="https://nord-wind.ru" hint="방문자가 사이트를 여는 주소입니다"></sf-input>
+        <sf-input-textarea name="description" label="설명" rows="3" hint="검색 엔진에 대한 2~3개의 문장"></sf-input-textarea>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-access">
+        <h2 id="settings-access" class="m-0 text-1 weight-medium">접근 권한</h2>
+        <fieldset class="border-0 p-0 m-0 flex flex-col gap-2">
+          <legend class="p-0 m-bottom-1 text-1/2 color-on-surface-variant">사이트를 볼 수 있는 사용자</legend>
+          <sf-radio name="access" value="all" label="모든 방문자" checked></sf-radio>
+          <sf-radio name="access" value="link" label="링크가 있는 사용자만" description="사이트가 검색 결과에 표시되지 않습니다"></sf-radio>
+          <sf-radio name="access" value="none" label="아무도" description="방문자에게는 ‘사이트 점검 중’ 페이지가 표시됩니다’"></sf-radio>
+        </fieldset>
+        <sf-checkbox name="index" label="검색 엔진에 표시" checked></sf-checkbox>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-address">
+        <h2 id="settings-address" class="m-0 text-1 weight-medium">우편 주소</h2>
+        <sf-input name="street" label="도로명 및 건물 번호" default-value="렌나의 거리, 12"></sf-input>
+        <div class="flex flex-wrap gap-1">
+          <div class="flex-auto w-f6"><sf-input name="city" label="도시" default-value="카자흐스탄"></sf-input></div>
+          <div class="w-e6"><sf-input name="postcode" label="우편번호" inputmode="numeric" default-value="420111"></sf-input></div>
+        </div>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-notify">
+        <h2 id="settings-notify" class="m-0 text-1 weight-medium">알림</h2>
+        <sf-checkbox name="notify-down" label="웹사이트가 응답하지 않습니다." description="메시지 및 메시지 메시지" checked></sf-checkbox>
+        <sf-checkbox name="notify-ssl" label="인증서가 곧 종료됩니다." description="를 위해 14 날짜까지의 시간"></sf-checkbox>
+      </section>
+      <div class="flex flex-wrap gap-2">
+        <sf-button native-type="submit" text="저장"></sf-button>
+        <sf-button native-type="reset" appearance="ghost" scheme="on-surface" text="취소"></sf-button>
+      </div>
+    </form>
+  </div>
+  <div id="settings-toasts" class="fixed block-end-b6 inline-end-b6 z-9 flex flex-col gap-2" role="status"></div>
+</div>
