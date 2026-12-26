@@ -74,6 +74,10 @@ foreach ($files as $relative => $bytes) {
 // loads inside Docara's sandboxed example frames (origin "null"): the shell
 // hands every script[data-docara-framework-asset][src] of the page to its
 // frames in page order, so the frames read the words from the same file.
+//
+// Up to Docara 3.25 the Framework scripts are deferred; since 3.26 they stand
+// without `defer` in the template that runs after the first paint. The
+// language script takes the form of the script it goes in front of.
 $pages = 0;
 $html = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($build, FilesystemIterator::SKIP_DOTS));
 $paths = [];
@@ -102,11 +106,11 @@ foreach ($paths as $path) {
     if (preg_match($planned, $document) === 1) {
         continue;
     }
-    $pattern = '~<script defer src="([^"]*/runtime/' . $commit . '/distr/)[^"?]*(\?sf_v=[^"]*)?" data-docara-framework-asset="[^"]*"></script>~';
+    $pattern = '~<script( defer)? src="([^"]*/runtime/' . $commit . '/distr/)[^"?]*(\?sf_v=[^"]*)?" data-docara-framework-asset="[^"]*"></script>~';
     if (preg_match($pattern, $document, $first, PREG_OFFSET_CAPTURE) !== 1) {
         continue;
     }
-    $tag = '<script defer src="' . $first[1][0] . 'core/lang/' . $code . '.js' . ($first[2][0] ?? '') . '" data-docara-framework-asset="simai.framework.language.' . $code . '"></script>';
+    $tag = '<script' . $first[1][0] . ' src="' . $first[2][0] . 'core/lang/' . $code . '.js' . ($first[3][0] ?? '') . '" data-docara-framework-asset="simai.framework.language.' . $code . '"></script>';
     $document = substr($document, 0, $first[0][1]) . $tag . substr($document, $first[0][1]);
     file_put_contents($path, $document);
     $pages++;

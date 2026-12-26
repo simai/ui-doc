@@ -1570,16 +1570,16 @@
         },
         {
             "name": "simai/docara",
-            "version": "v3.25.1",
+            "version": "v3.26.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/simai/docara.git",
-                "reference": "678998814568be44e5c9ef623d0228479062ea70"
+                "reference": "bc2ed728954f3db5443fe64e2a3c69be00495535"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/simai/docara/zipball/678998814568be44e5c9ef623d0228479062ea70",
-                "reference": "678998814568be44e5c9ef623d0228479062ea70",
+                "url": "https://api.github.com/repos/simai/docara/zipball/bc2ed728954f3db5443fe64e2a3c69be00495535",
+                "reference": "bc2ed728954f3db5443fe64e2a3c69be00495535",
                 "shasum": ""
             },
             "require": {
@@ -1637,7 +1637,7 @@
                 "security": "https://github.com/simai/docara/security/policy",
                 "source": "https://github.com/simai/docara"
             },
-            "time": "2026-12-12T11:05:48+00:00"
+            "time": "2026-12-26T16:08:18+00:00"
         },
         {
             "name": "symfony/clock",
