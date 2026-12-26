@@ -1,0 +1,38 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b> — 空白を解消する一つの行動</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state lang="ja" kind="no-data" size="1/2" heading-level="4" heading="商品はまだない。" text="最初の商品を追加.">
+          <sf-button lang="ja" slot="actions" icon-start="add" text="商品を追加する"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b> — 3つのボタンが同じで、何から始めるかわからない。</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state lang="ja" kind="no-data" size="1/2" heading-level="4" heading="商品はまだない。" text="最初の商品を追加.">
+          <sf-button lang="ja" slot="actions" icon-start="add" text="追加する"></sf-button>
+          <sf-button lang="ja" slot="actions" icon-start="upload" text="インポート"></sf-button>
+          <sf-button lang="ja" slot="actions" icon-start="help" text="ヘルプ"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b> — フィルターのせいで空っぽ:そう言うと、捨てて</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state lang="ja" kind="nothing-found" size="1/2" heading-level="4" text="フィルター「無」の商品はありません。.">
+          <sf-button lang="ja" slot="actions" appearance="outline" scheme="on-surface" text="フィルターを削除する"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b> — フィルターで「商品がない」と、人はそれらを削除したと判断します。</span></figcaption>
+      <div class="flex flex-1 flex-col items-cross-center p-2">
+        <sf-empty-state lang="ja" kind="no-data" size="1/2" heading-level="4" heading="商品はまだない。" text="最初の商品を追加.">
+          <sf-button lang="ja" slot="actions" icon-start="add" text="商品を追加する"></sf-button>
+        </sf-empty-state>
+      </div>
+    </figure>
+  </div>
+</div>

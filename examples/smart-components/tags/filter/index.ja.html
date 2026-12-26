@@ -1,0 +1,15 @@
+<div class="flex flex-col gap-2">
+  <div class="filters flex flex-wrap gap-1/2" role="group" aria-label="記事のテーマ">
+    <sf-tag kind="checkbox" text="デザイン"></sf-tag>
+    <sf-tag kind="checkbox" text="開発"></sf-tag>
+    <sf-tag kind="checkbox" text="アクセシビリティ"></sf-tag>
+  </div>
+  <ul class="flex flex-col gap-1/2 m-0 p-inline-start-3" id="tags-filter-list">
+    <li data-topic="デザイン">カード内のグリッドとマージン</li>
+    <li data-topic="開発">接続 Framework 通じて npm</li>
+    <li data-topic="アクセシビリティ">ウィンドウとパネル内のフォーカス</li>
+    <li data-topic="デザイン">ステータスの色（テーブル内）</li>
+    <li data-topic="開発">スマートコンポーネントのカスタムテンプレート</li>
+  </ul>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="tags-filter-state" role="status">すべての記事が表示されます: 5</p>
+</div>

@@ -1,0 +1,7 @@
+<div class="flex flex-wrap gap-2">
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-center"><span class="sf-button-text-container">Au centre</span></button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-top"><span class="sf-button-text-container">En haut</span></button>
+</div>
+
+<sf-modal modal-id="modal-center" heading="Dialogue centré" show-footer="false"><p slot="content" class="m-0">Position par défaut. Sur téléphone, ce dialogue apparaît depuis le bas.</p></sf-modal>
+<sf-modal modal-id="modal-top" heading="Dialogue en haut" position="top" show-footer="false"><p slot="content" class="m-0">Tâche courte près du bord supérieur.</p></sf-modal>

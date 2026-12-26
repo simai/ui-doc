@@ -5,7 +5,7 @@ description: "Делает элемент невидимым или видимы
 
 # Видимость элемента при печати
 
-Классы `print-hidden` и `print-visible` задают свойство `visibility` только
+Классы `print-invisible` и `print-visible` задают свойство `visibility` только
 при печати; на экране элемент не меняется. Берите их, чтобы убрать с бумаги
 меню, кнопки и пояснения, не сдвигая остальную раскладку.
 
@@ -15,10 +15,10 @@ description: "Делает элемент невидимым или видимы
 
 На экране видно всё. Откройте предпросмотр печати
 (`Ctrl`+`P` или `Cmd`+`P`): элемент 2 с
-`print-hidden` исчезает, но его место остаётся пустым. Во втором образце рамка
-с `print-hidden` исчезает целиком, кроме потомка с `print-visible`.
+`print-invisible` исчезает, но его место остаётся пустым. Во втором образце рамка
+с `print-invisible` исчезает целиком, кроме потомка с `print-visible`.
 
-:::example {id="utilities/print/display-visibility" label="print-hidden и print-visible"}
+:::example {id="utilities/print/display-visibility" label="print-invisible и print-visible"}
 :::
 
 ## Классы
@@ -28,7 +28,7 @@ description: "Делает элемент невидимым или видимы
 | `print-visible` | `при печати: visibility: visible` | — |
 | `print-hidden` | `при печати: display: none` | — |
 | `print-invisible` | `при печати: visibility: hidden` | — |
-| `print-only` | `при печати: display: none` | — |
+| `print-only` | `на экране: display: none` | — |
 
 Прежние имена классов этого модуля и что писать вместо них — в руководстве [Как обновить проект](/ru/guide/connection/updating/#прежние-имена-классов).
 
@@ -41,7 +41,7 @@ description: "Делает элемент невидимым или видимы
 ### Скрыть на печати
 
 `print-hidden` делает элемент и его потомков невидимыми на бумаге.
-`print-visible-none` — второе имя `print-hidden` с тем же значением.
+`print-visible-none` — второе имя `print-invisible` с тем же значением.
 
 ```html
 <header>
@@ -51,11 +51,11 @@ description: "Делает элемент невидимым или видимы
 
 ### Показать потомка скрытого блока
 
-`print-visible` возвращает видимость потомку блока с `print-hidden`: на бумаге
+`print-visible` возвращает видимость потомку блока с `print-invisible`: на бумаге
 остаётся только он.
 
 ```html
-<aside class="print-hidden">
+<aside class="print-invisible">
   <p>Пояснение для экрана</p>
   <p class="print-visible">Реквизиты для печати</p>
 </aside>

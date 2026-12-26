@@ -1,0 +1,53 @@
+<div class="grid grid-col-1 gap-3 max-w-xl" data-toast-lifetime-demo>
+  <div class="flex flex-col gap-1">
+    <div class="sf-toast sf-toast--neutral flex items-cross-start">
+      <i class="sf-icon" aria-hidden="true">info</i>
+      <div class="sf-toast-container flex flex-col flex-1">
+        <div class="sf-toast-wrap flex flex-col">
+          <div class="sf-toast-text">Eine ständige Nachricht</div>
+          <div class="sf-toast-supporting-text">Es bleibt, bis es geschlossen wird.</div>
+        </div>
+      </div>
+      <button type="button" class="sf-icon-button sf-icon-button--close sf-icon-button--variant-close sf-button-close sf-button-close--ghost sf-button-close--on-surface sf-icon-button--size-1 sf-icon-button--height-low flex items-cross-center" data-close aria-label="Meldung schließen">
+        <span class="sf-close sf-close--size-1 flex content-main-center items-center" aria-hidden="true"><span class="sf-close-icon"></span></span>
+      </button>
+    </div>
+    <code class="text-1/2 color-on-surface-variant">ohne data-duration</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <div data-toast-lifetime-slot>
+    <div class="sf-toast sf-toast--success flex items-cross-start" data-duration="8000">
+      <i class="sf-icon" aria-hidden="true">check_circle</i>
+      <div class="sf-toast-container flex flex-col flex-1">
+        <div class="sf-toast-wrap flex flex-col">
+          <div class="sf-toast-text">temporäre Nachricht</div>
+          <div class="sf-toast-supporting-text">Schließt sich nach 8 Sekunden; Aufmerksamkeit und Fokus halten.</div>
+        </div>
+      </div>
+      <button type="button" class="sf-icon-button sf-icon-button--close sf-icon-button--variant-close sf-button-close sf-button-close--ghost sf-button-close--on-surface sf-icon-button--size-1 sf-icon-button--height-low flex items-cross-center" data-close aria-label="Meldung schließen">
+        <span class="sf-close sf-close--size-1 flex content-main-center items-center" aria-hidden="true"><span class="sf-close-icon"></span></span>
+      </button>
+    </div>
+    </div>
+    <template data-toast-lifetime-template>
+    <div class="sf-toast sf-toast--success flex items-cross-start" data-duration="8000">
+      <i class="sf-icon" aria-hidden="true">check_circle</i>
+      <div class="sf-toast-container flex flex-col flex-1">
+        <div class="sf-toast-wrap flex flex-col">
+          <div class="sf-toast-text">temporäre Nachricht</div>
+          <div class="sf-toast-supporting-text">Schließt sich nach 8 Sekunden; Aufmerksamkeit und Fokus halten.</div>
+        </div>
+      </div>
+      <button type="button" class="sf-icon-button sf-icon-button--close sf-icon-button--variant-close sf-button-close sf-button-close--ghost sf-button-close--on-surface sf-icon-button--size-1 sf-icon-button--height-low flex items-cross-center" data-close aria-label="Meldung schließen">
+        <span class="sf-close sf-close--size-1 flex content-main-center items-center" aria-hidden="true"><span class="sf-close-icon"></span></span>
+      </button>
+    </div>
+    </template>
+    <code class="text-1/2 color-on-surface-variant">data-duration="8000"</code>
+    <div>
+      <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-toast-lifetime-restore hidden>
+        <span class="sf-button-text-container">Erneut anzeigen</span>
+      </button>
+    </div>
+  </div>
+</div>

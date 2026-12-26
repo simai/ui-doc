@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-3">
+  <div class="flex flex-col gap-1">
+    <sf-dropdown multiple name="reviewers-text" label="참여자" placeholder="참가자를 선택하세요." search-placeholder="찾기" value="anna,ivan">
+      <sf-list-item value="anna" text="안나 벨로바"></sf-list-item>
+      <sf-list-item value="ivan" text="박지훈"></sf-list-item>
+      <sf-list-item value="maria" text="이서연"></sf-list-item>
+    </sf-dropdown>
+    <code class="text-1/2 color-on-surface-variant">multiple</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <sf-dropdown mode="tag" multiple name="reviewers-tag" label="참여자" placeholder="참가자를 선택하세요." search-placeholder="찾기" value="anna,ivan">
+      <sf-list-item value="anna" text="안나 벨로바"></sf-list-item>
+      <sf-list-item value="ivan" text="박지훈"></sf-list-item>
+      <sf-list-item value="maria" text="이서연"></sf-list-item>
+    </sf-dropdown>
+    <code class="text-1/2 color-on-surface-variant">mode="tag" multiple</code>
+  </div>
+</div>

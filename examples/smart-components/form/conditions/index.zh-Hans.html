@@ -1,0 +1,11 @@
+<sf-form id="form-delivery" label="配送">
+  <script type="application/json" data-sf-settings>
+    {"fields": [
+      {"key": "delivery", "label": "配送", "propertyType": "choice", "required": true,
+       "options": [{"value": "pickup", "label": "自提"}, {"value": "courier", "label": "快递配送"}]},
+      {"key": "address", "label": "地址", "propertyType": "string",
+       "when": {"visible": {"field": "delivery", "op": "eq", "value": "courier"},
+                "required": {"field": "delivery", "op": "eq", "value": "courier"}}}],
+     "value": {"delivery": "pickup"}}
+  </script>
+</sf-form>

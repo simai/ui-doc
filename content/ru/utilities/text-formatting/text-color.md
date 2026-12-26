@@ -156,8 +156,7 @@ description: "Окрашивает текст цветовой ролью тем
 
 `color-primary`, `color-secondary`, `color-tertiary` окрашивают текст
 акцентными ролями, `color-success`, `color-warning`, `color-error` — статусными.
-`color-on-surface-disabled` — цвет текста недоступного элемента. Роли для
-информационного статуса (`info`) у текста нет.
+`color-on-surface-disabled` — цвет текста недоступного элемента. Для информационного сообщения используйте `color-info`.
 
 На цветном фоне роли берите в паре с фоном: на `bg-primary` —
 `color-on-primary`, на `bg-primary-container` — `color-on-primary-container`.
@@ -188,7 +187,7 @@ description: "Окрашивает текст цветовой ролью тем
 
 - `color-secondary` — акцентная роль, а не уровень важности текста. Для
   вспомогательного текста берите `color-on-surface-variant`.
-- `color-on-surface-disabled` — почти прозрачный цвет заливки недоступного элемента, текст
+- `--sf-surface-disabled` — почти прозрачный цвет заливки недоступного элемента, текст
   с ним не читается. Цвет текста недоступного элемента — `color-on-surface-disabled`.
 - Готового класса для токена `--sf-on-surface-muted` нет. Он слабее
   `--sf-on-surface-variant`; если проекту нужен такой уровень, объявите свой

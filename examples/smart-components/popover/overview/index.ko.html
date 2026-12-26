@@ -1,0 +1,23 @@
+<div class="flex flex-col gap-2 items-cross-start">
+  <sf-popover label="상태 필터" placement="bottom-start">
+    <sf-button slot="trigger" appearance="outline" scheme="on-surface" icon-start="filter_list" text="상태"></sf-button>
+    <div slot="content" class="flex flex-col gap-1 p-2">
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="open" checked><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">열린 항목</span></span>
+      </label>
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="progress" checked><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">진행 중</span></span>
+      </label>
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="closed"><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">닫힌 항목</span></span>
+      </label>
+    </div>
+  </sf-popover>
+  <p class="m-0">공급업체 계약서 준비 — 열림</p>
+  <p class="m-0">홈페이지 시안 승인 — 진행 중</p>
+  <p class="m-0">주문 기록 이전 — 진행 중</p>
+  <p class="m-0">가격표 업데이트 — 닫힘</p>
+</div>

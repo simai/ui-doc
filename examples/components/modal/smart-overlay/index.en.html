@@ -1,0 +1,9 @@
+<div class="flex flex-wrap gap-2">
+  <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-open="modal-overlay-default"><span class="sf-button-text-container">Default background</span></button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-overlay-focus"><span class="sf-button-text-container">Focus with blur</span></button>
+  <button type="button" class="sf-button sf-button--ghost sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-fullscreen"><span class="sf-button-text-container">Full screen</span></button>
+</div>
+
+<sf-modal modal-id="modal-overlay-default" heading="Default background" overlay-preset="default" show-footer="false"><p slot="content" class="m-0">Consistent dimming without blur.</p></sf-modal>
+<sf-modal modal-id="modal-overlay-focus" heading="Focus" overlay-preset="focus" show-footer="false"><p slot="content" class="m-0">The backdrop stays dimmed and the background is also blurred.</p></sf-modal>
+<sf-modal modal-id="modal-fullscreen" heading="Full-screen task" fullscreen="true" show-footer="false"><p slot="content" class="m-0">Use this for a focused task that needs the entire area.</p></sf-modal>

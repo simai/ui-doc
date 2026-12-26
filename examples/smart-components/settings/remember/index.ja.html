@@ -1,0 +1,22 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-wrap gap-2">
+    <sf-button data-redraw size="1/2" appearance="outline" scheme="on-surface" icon-start="refresh" text="新たに描く"></sf-button>
+  </div>
+  <template id="settings-remember-template">
+    <sf-settings remember="docs-example" look="rows" label="テーブルの種類">
+      <script type="application/json" data-sf-settings>
+        {"items": [
+          {"type": "group", "text": "テーブルの種類", "items": [
+            {"id": "density", "type": "choice", "text": "密度", "value": "normal", "options": [{"id": "compact", "text": "しっかり"}, {"id": "normal", "text": "通常です"}]},
+            {"id": "align", "type": "choice", "text": "揃え方", "value": "start", "options": [{"id": "start", "text": "左端", "icon": "format_align_left"}, {"id": "center", "text": "中央に", "icon": "format_align_center"}, {"id": "end", "text": "右端", "icon": "format_align_right"}]},
+            {"id": "wrap", "type": "switch", "text": "行の移動", "value": false},
+            {"id": "stripes", "type": "switch", "text": "行間でポリス", "value": true}
+          ]},
+          {"type": "separator"},
+          {"id": "scale", "type": "range", "text": "スケール", "value": 100, "min": 80, "max": 140, "step": 10, "unit": "%"}
+        ]}
+      </script>
+    </sf-settings>
+  </template>
+  <div id="settings-remember-place" class="flex flex-col items-cross-center gap-2"></div>
+</div>

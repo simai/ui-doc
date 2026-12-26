@@ -1,0 +1,27 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card" aria-busy="true" aria-label="정보가 충전되고 있다.">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton>
+        <sf-skeleton kind="text" count="4"></sf-skeleton>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">삽입: 위치에 있는 삽입을 준비</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description empty-text="미지정">
+        <script type="application/json" data-sf-settings>{"items": [{"label": "주소", "value": "nord-wind.ru"}, {"label": "담당자", "value": ""}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">빈 의미: “목표가 없음”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description>
+        <script type="application/json" data-sf-settings>{"items": [{"label": "인증서", "value": "11월 2일 만료", "status": "error", "hint": "사이트를 열면 보안 경고가 표시됩니다."}, {"label": "백업 복사본", "value": "오늘 생성되지 않음", "status": "warning"}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">문제 : 문자열의 상태 및 설명</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="웹사이트에 접근할 수 없음" text="사이트 소유자에게 팀에 추가해 달라고 요청하세요."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">접근이 없습니다 : 다음에 무엇을해야합니까?</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list label="받은 편지함" loading></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">첫 렌더링: 데이터가 들어갈 크기의 행 스켈레톤을 표시합니다</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="empty-list" label="받은 편지함" empty-text="빈 곳에 들어가는"></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">빈 : 편지가 없다는 것에 대한 한 줄</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-empty-state kind="error" size="1/2" heading="편지를 다운로드할 수 없었다." text="메일 서버가 응답하지 않았습니다. 편지 위치."></sf-empty-state></div>
+    <figcaption class="text-1/2 color-on-surface-variant">오류 : 원인과 편지와 무엇</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="many-list" label="대화" group-by="day" no-wrap has-more></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">항목이 많을 때: 고정 항목을 위에 두고 ‘대기 중’, ‘더 보기’를 표시합니다’</figcaption>
+  </figure>
+</div>

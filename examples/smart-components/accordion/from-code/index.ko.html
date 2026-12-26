@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="accordion-open-price" text="‘가격’ 열기" appearance="outline"></sf-button>
+    <sf-button id="accordion-toggle-stock" text="‘창고’ 열기/닫기" appearance="outline"></sf-button>
+  </div>
+  <sf-accordion id="accordion-from-code" items='[
+    {"id":"main","title":"기본 정보","content":"이름, 설명, 카탈로그 섹션.","open":true},
+    {"id":"price","title":"가격","content":"기본 가격, 할인, 통화."},
+    {"id":"stock","title":"창고","content":"재고, 예약량, 보관 위치."}
+  ]'></sf-accordion>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="accordion-from-code-state" role="status">섹션 주소: #main</p>
+</div>

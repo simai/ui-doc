@@ -1,0 +1,36 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">جارٍ فتح السجل: هياكل مؤقتة مكان الحقول</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="حفظ"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="إلغاء"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">جارٍ الحفظ: الزر مشغول ولا يقبل ضغطًا ثانيًا</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="عنوان الصفحة" invalid error-message="استخدم الأحرف اللاتينية والأرقام والشرطة فقط." default-value="تخفيضات الخريف"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">خطأ واحد: انقل التركيز إلى الحقل مباشرة دون ملخص</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="لم يُحفظ: 12 أخطاء" supporting-text="توجد حقول بها أخطاء في تبويبات «الإعدادات العامة» و«البحث» و«الوصول»." action-text="الانتقال إلى الخطأ الأول" action="first"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">أخطاء عديدة: اعرض ملخصًا ورابطًا إلى أول خطأ</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="عدّلت ليلى منصور السجل في 14:32" supporting-text="لم تُحفظ تعديلاتك وما زالت في النموذج." action-text="عرض نسختها" action="theirs" secondary-action-text="حفظ نسختي" secondary-action="mine"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">تعديل متزامن: أتح خيارين</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="تعذّر الحفظ بسبب انقطاع الاتصال" supporting-text="بقيت التغييرات في النموذج." action-text="إعادة المحاولة" action="retry" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">انقطاع الاتصال: يبقى الإشعار حتى الإغلاق وتظل التعديلات في النموذج</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="لا يستطيع تعديل هذا السجل إلا محرر القسم" supporting-text="الحقول متاحة للقراءة."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">غياب الصلاحية: إشعار وحقول للقراءة فقط</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="تم الحفظ" action-text="إلغاء" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">تم الحفظ: يختفي التأكيد تلقائيًا بعد 5 ثانية</span>
+    </div>
+  </div>
+</div>

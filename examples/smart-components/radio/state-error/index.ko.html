@@ -1,0 +1,8 @@
+<fieldset class="border-0 p-0 m-0" aria-describedby="payment-error">
+  <legend class="m-bottom-2 weight-medium">결제 방법</legend>
+  <div class="flex flex-col gap-2">
+    <sf-radio name="payment" value="card" label="카드" invalid></sf-radio>
+    <sf-radio name="payment" value="invoice" label="청구서 결제" invalid></sf-radio>
+    <span id="payment-error" class="text-1/2 color-error">결제 방법을 선택하세요</span>
+  </div>
+</fieldset>

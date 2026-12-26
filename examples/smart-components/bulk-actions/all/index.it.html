@@ -1,0 +1,7 @@
+<div class="flex flex-col gap-2">
+  <div class="p-2 radius-2 bg-surface-container color-on-surface-variant">Hai selezionato tutti i 12 ordini della pagina. Il filtro «In attesa di pagamento» comprende 240 ordini.</div>
+  <sf-bulk-actions id="bulk-all" place="inline" count="12" page-count="12" total="240">
+    <script type="application/json" data-sf-settings>{"actions": [{"id": "remind", "text": "Invia un sollecito di pagamento", "icon": "mail"}, {"id": "cancel", "text": "Annulla gli ordini", "icon": "block"}]}</script>
+  </sf-bulk-actions>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="bulk-all-said" role="status"></p>
+</div>

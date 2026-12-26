@@ -1,0 +1,36 @@
+<div class="flex flex-col gap-2">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant overflow-hidden">
+      <div class="first-frame" aria-hidden="true"><span class="brand"><span class="sf-icon">water_pump</span>AquaDrill</span><sf-skeleton width="22rem" size="1/2"></sf-skeleton></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Primo rendering: la riga riserva l’altezza dell’intestazione e il logo appare come testo</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant overflow-hidden">
+      <sf-header-site collapse="none">
+        <a slot="brand" class="brand" href="#home"><span class="sf-icon" aria-hidden="true">water_pump</span>AquaDrill</a>
+        <span slot="tools" class="flex items-cross-center gap-1/3">
+          <sf-language languages="en ru" mode="menu" label="Lingua del sito" apply="none"></sf-language>
+          <sf-button-icon theme-cycle appearance="ghost" scheme="on-surface"></sf-button-icon>
+        </span>
+      </sf-header-site>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Nessuna sezione: una pagina di accesso o di destinazione mostra il logo e le impostazioni</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant overflow-hidden">
+      <sf-header-site>
+        <a slot="brand" class="brand" href="#home"><span class="sf-icon" aria-hidden="true">water_pump</span>AquaDrill</a>
+        <sf-menu id="many-menu" label="Sezioni di archiviazione" orientation="horizontal" appearance="navigation" overflow="more" current="catalog"></sf-menu>
+        <span slot="tools" class="flex items-cross-center gap-1/3">
+          <sf-button-icon icon="search" appearance="ghost" scheme="on-surface" aria-label="Cerca"></sf-button-icon>
+          <span class="hidden sm:inline-flex"><sf-language languages="en ru" mode="menu" label="Lingua del sito" apply="none"></sf-language></span>
+          <sf-button-icon theme-cycle appearance="ghost" scheme="on-surface"></sf-button-icon>
+          <sf-button-icon icon="shopping_cart" appearance="ghost" scheme="on-surface" aria-label="Carrello" badge-count="2" badge-label="articoli nel carrello"></sf-button-icon>
+        </span>
+        <div slot="actions" class="sm:hidden"><sf-language languages="en ru" mode="menu" label="Lingua del sito" apply="none"></sf-language></div>
+      </sf-header-site>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Molte sezioni: gli elementi che non si adattano si spostano in Altro alla fine della riga</figcaption>
+  </figure>
+</div>

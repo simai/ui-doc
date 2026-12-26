@@ -1,0 +1,39 @@
+/* 示例在独立区域内滚动，目录跟随该区域。侧栏伸展至与文章等高，为吸顶定位提供滚动空间。 */
+.contents-demo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 13rem;
+  gap: 1.5rem;
+  block-size: 20rem;
+  overflow: auto;
+  padding: 0 1rem;
+  border: 1px solid var(--sf-outline-variant);
+  border-radius: var(--sf-radius--ui);
+}
+.contents-demo--stack {
+  display: block;
+}
+.contents-demo--rail {
+  grid-template-columns: minmax(0, 1fr) 2.5rem;
+}
+.contents-demo-article h2,
+.contents-demo-article h3 {
+  margin-block: 1rem 0.5rem;
+}
+.contents-demo-article p {
+  margin-block: 0 0.5rem;
+}
+
+/* 手机屏幕上，侧栏移至文章上方，让正文占满宽度。 */
+@media (max-width: 40rem) {
+  .contents-demo:not(.contents-demo--stack):not(.contents-demo--rail) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contents-demo:not(.contents-demo--stack):not(.contents-demo--rail) > aside {
+    order: -1;
+  }
+}
+
+/* 容器较窄时，容纳不下的锚点会移到“更多 (n)”中。 */
+.contents-demo--narrow {
+  max-inline-size: 22rem;
+}

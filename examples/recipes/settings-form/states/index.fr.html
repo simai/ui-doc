@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="Nom du site" required invalid default-value="" error-message="Saisissez un nom pour l’onglet navigateur et les résultats de recherche"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">Erreur de champ : affichez la correction ci-dessous le champ</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="Enregistrer" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Annuler" disabled></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Enregistrement : le bouton occupé empêche une autre soumission</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="Les paramètres ont été sauvegardés." supporting-text="Les changements sont visibles immédiatement pour les visiteurs."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Enregistrement réussi : confirmation brève</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Non enregistré." supporting-text="Le serveur n’a pas répondu. Vos modifications sont toujours dans le formulaire." action-text="Réessayer" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Enregistrer a échoué : conservez les modifications de l’utilisateur</span>
+    </div>
+  </div>
+</div>

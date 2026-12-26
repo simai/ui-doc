@@ -1,0 +1,33 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar id="admin-settings-bar" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "publish", "level": "info", "text": "Zwei Änderungen sind zurzeit nur für Administratoren sichtbar. Besucher sehen sie nach der Veröffentlichung.", "source": "Website-Einstellungen", "action": {"label": "Ansehen", "href": "#publish"}, "acknowledge": {"label": "Veröffentlichen"}, "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-header-page heading="Allgemein">
+    <sf-breadcrumbs slot="path" current="none" items='[{"label":"simai.ru","href":"#site"},{"label":"Website-Einstellungen","href":"#settings"}]'></sf-breadcrumbs>
+  </sf-header-page>
+  <p class="m-0 text-1/2 color-on-surface-variant">Änderungen gelten für <b>simai.ru</b>. Werte ohne Hinweis stammen aus „Alle Websites“.</p>
+  <sf-form id="admin-settings-form" label="Allgemein" labels="start" footer="sticky" guard>
+    <script type="application/json" data-sf-settings>
+      {"origin": {"own": "Einstellung für simai.ru", "above": "Für alle Websites"},
+       "fields": [
+         {"key": "name", "label": "Name der Website", "propertyType": "string", "required": true, "width": "medium", "hint": "Erscheint in der Browser-Registerkarte und in E-Mails."},
+         {"key": "from", "label": "Absenderadresse", "propertyType": "email", "required": true, "width": "medium"},
+         {"key": "tz", "label": "Zeitzone", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "msk", "label": "Moskau, UTC+3"}, {"value": "ekb", "label": "Jekaterinburg, UTC+5"}, {"value": "nsk", "label": "Nowosibirsk, UTC+7"}],
+          "origin": {"value": "msk"}},
+         {"key": "lang", "label": "Website-Sprache", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "ru", "label": "Russisch"}, {"value": "en", "label": "Englisch"}],
+          "origin": {"locked": true, "reason": "Auf der Ebene „Alle Websites“ gesperrt. Nur Administratoren der Installation können den Wert ändern."}},
+         {"key": "maint", "label": "Wartungsmodus", "propertyType": "boolean", "hint": "Besucher sehen einen Wartungshinweis. Administratoren sehen weiterhin die Website."}],
+       "value": {"name": "SIMAI", "from": "noreply@simai.ru", "tz": "ekb", "lang": "ru", "maint": false}}
+    </script>
+  </sf-form>
+  <sf-modal id="admin-settings-publish" heading="Änderungen veröffentlichen?">
+    <div slot="content">
+      <sf-confirm-change id="admin-settings-change" heading="Was Besucher sehen" change-id="publish" accept-text="Veröffentlichen" decline-text="Nicht jetzt"
+        changes='[{"label":"Name der Website","before":"SIMAI","after":"SIMAI Group"},{"label":"Zeitzone","before":"Moskau, UTC+3","after":"Jekaterinburg, UTC+5"}]'></sf-confirm-change>
+    </div>
+  </sf-modal>
+</div>

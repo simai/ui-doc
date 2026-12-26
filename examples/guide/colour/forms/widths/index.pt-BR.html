@@ -1,0 +1,20 @@
+<div class="query-container">
+  <form class="flex flex-col gap-3 max-w-h0" onsubmit="return false">
+    <section class="flex flex-col gap-1" aria-labelledby="form-widths-who">
+      <h3 id="form-widths-who" class="m-0 text-1 weight-medium">Destinatário</h3>
+      <div class="grid grid-col-1 cq-sm:grid-col-2 gap-1">
+        <sf-input name="surname" label="Sobrenome" default-value="Silva"></sf-input>
+        <sf-input name="name" label="Nome" default-value="Ana"></sf-input>
+      </div>
+      <div class="w-f6"><sf-input name="phone" label="Telefone" input-type="tel" default-value="(11) 99900-4567"></sf-input></div>
+    </section>
+    <section class="flex flex-col gap-1" aria-labelledby="form-widths-where">
+      <h3 id="form-widths-where" class="m-0 text-1 weight-medium">Endereço</h3>
+      <sf-input name="street" label="Rua, número e apartamento" default-value="Rua das Flores, 12, ap. 5"></sf-input>
+      <div class="flex flex-wrap gap-1">
+        <div class="flex-auto w-f6"><sf-input name="city" label="Cidade" default-value="São Paulo"></sf-input></div>
+        <div class="w-e6"><sf-input name="postcode" label="CEP" inputmode="numeric" default-value="01001-000"></sf-input></div>
+      </div>
+    </section>
+  </form>
+</div>

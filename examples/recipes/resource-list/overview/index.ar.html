@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-3" data-sf-density="compact">
+  <sf-header-page heading="المواقع" count="9">
+    <sf-breadcrumbs slot="path" aria-label="مسار الصفحة" items='[{"label":"الاستضافة","href":"#hosting"},{"label":"المواقع"}]'></sf-breadcrumbs>
+    <sf-button slot="actions" appearance="outline" scheme="on-surface" icon-start="download" text="تصدير"></sf-button>
+    <sf-button slot="actions" icon-start="add" text="إنشاء موقع"></sf-button>
+  </sf-header-page>
+  <div class="flex flex-col md:flex-row gap-2 md:items-cross-center">
+    <sf-input id="sites-search" root-class="flex-1 min-w-0" input-type="search" icon-start="search" placeholder="الاسم أو النطاق" aria-label="البحث في المواقع"></sf-input>
+    <sf-segmented id="sites-state" aria-label="المواقع المعروضة" value="all" items='[{"value":"all","label":"الكل","count":9},{"value":"problems","label":"تحتاج إلى انتباه","count":4}]'></sf-segmented>
+  </div>
+  <sf-list id="sites" label="المواقع">
+    <sf-empty-state slot="empty" id="sites-empty" kind="nothing-found" size="1/2" heading-level="3" text="عدّل عبارة البحث أو اعرض جميع المواقع."></sf-empty-state>
+  </sf-list>
+</div>

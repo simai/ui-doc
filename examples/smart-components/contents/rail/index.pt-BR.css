@@ -1,0 +1,34 @@
+/* O exemplo rola dentro de sua própria caixa, então o conteúdo segue a caixa, e não a página de documentação. O aside é deixado para se estender até a altura do artigo: é esse o espaço onde uma coluna fixa se fixa. */
+.contents-demo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 13rem;
+  gap: 1.5rem;
+  block-size: 20rem;
+  overflow: auto;
+  padding: 0 1rem;
+  border: 1px solid var(--sf-outline-variant);
+  border-radius: var(--sf-radius--ui);
+}
+.contents-demo--stack {
+  display: block;
+}
+.contents-demo--rail {
+  grid-template-columns: minmax(0, 1fr) 2.5rem;
+}
+.contents-demo-article h2,
+.contents-demo-article h3 {
+  margin-block: 1rem 0.5rem;
+}
+.contents-demo-article p {
+  margin-block: 0 0.5rem;
+}
+
+/* Em um telefone, o artigo precisa ter a largura total: a coluna move-se acima dele. */
+@media (max-width: 40rem) {
+  .contents-demo:not(.contents-demo--stack):not(.contents-demo--rail) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contents-demo:not(.contents-demo--stack):not(.contents-demo--rail) > aside {
+    order: -1;
+  }
+}

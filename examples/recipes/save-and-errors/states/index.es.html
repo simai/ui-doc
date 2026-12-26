@@ -1,0 +1,36 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Al abrir el registro: esqueletos en el lugar de los campos</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="Guardar"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Cancelar"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Guardado en curso: el botón impide envíos repetidos</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="Dirección de la página" invalid error-message="Solo letras latinas, números y guiones." default-value="rebajas de otoño"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">Un error: foco directo en el campo, sin resumen</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Sin guardar: 12 errores" supporting-text="Hay campos incorrectos en las pestañas «General», «Búsqueda» y «Acceso»." action-text="Ir al primer error" action="first"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Varios errores: resumen y enlace al primero</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Ana Costa modificó el registro a las 14:32" supporting-text="Tus cambios siguen en el formulario y aún no se han guardado." action-text="Ver su versión" action="theirs" secondary-action-text="Guardar la mía" secondary-action="mine"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Cambios simultáneos: dos acciones disponibles</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="Sin guardar: no hay conexión" supporting-text="Los cambios siguen en el formulario." action-text="Reintentar" action="retry" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Sin conexión: el aviso se conserva hasta cerrarlo y los datos permanecen en el formulario</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Solo quien edita esta sección puede modificar el registro" supporting-text="Campos de solo lectura."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Sin permisos: aviso y campos de solo lectura</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="Guardado" action-text="Cancelar" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Guardado: desaparece automáticamente después de 5 segundos</span>
+    </div>
+  </div>
+</div>

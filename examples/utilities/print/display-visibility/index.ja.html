@@ -1,0 +1,17 @@
+<div class="grid grid-col-1 sm:grid-col-2 gap-4 color-on-surface">
+  <div class="flex flex-col gap-1">
+    <code class="text-1/2 color-on-surface-variant">2 番目の要素に print-invisible</code>
+    <div class="flex gap-1 p-1 border border-dashed border-outline radius-ui">
+      <span class="flex-1 p-1 bg-primary-container color-on-primary-container radius-ui">1</span>
+      <span class="print-invisible flex-1 p-1 bg-error-container color-on-error-container radius-ui">2</span>
+      <span class="flex-1 p-1 bg-primary-container color-on-primary-container radius-ui">3</span>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <code class="text-1/2 color-on-surface-variant">親に print-invisible、子に print-visible</code>
+    <div class="print-invisible p-1 border border-dashed border-outline radius-ui">
+      <span class="block p-1 color-on-surface-variant">画面用の補足説明</span>
+      <span class="print-visible block p-1 bg-tertiary-container color-on-tertiary-container radius-ui">印刷時にも表示</span>
+    </div>
+  </div>
+</div>

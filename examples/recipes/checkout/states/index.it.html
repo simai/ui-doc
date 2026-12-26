@@ -1,0 +1,29 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Il tuo carrello è vuoto" text="Esplora il catalogo. I nostri nuovi oolong sono disponibili in magazzino."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Stato vuoto: nessun articolo nel carrello</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Caricamento: un segnaposto tiene in posizione le opzioni di consegna mentre vengono calcolate le tariffe</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-alert status="warning" heading="La consegna del corriere non è disponibile a questo indirizzo" supporting-text="Scegli un punto di ritiro o la consegna postale."></sf-alert>
+      <sf-input-choice id="state-blocked" layout="list" label="Metodo di consegna"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Indirizzo al di fuori dell’area di consegna: disabilita il metodo e spiega perché sopra</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-invalid" layout="list" label="Metodo di pagamento" invalid error-message="Scegli un metodo di pagamento."></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Errore di campo: nessun metodo selezionato</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-many" layout="list" label="Metodo di consegna"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Molte opzioni: sei metodi ancora in una lista</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="Ordine n. 48215 inserito" supporting-text="Abbiamo inviato via email i dettagli dell’ordine. Il corriere chiamerà un’ora prima della consegna."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Ordine effettuato</span>
+    </div>
+  </div>
+</div>

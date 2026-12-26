@@ -1,0 +1,14 @@
+<div class="grid grid-col-1 gap-3">
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="No mask" iso2="ES" value="+34 600000000"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">sin use-mask</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="Máscara del país" iso2="ES" value="+34 600000000" use-mask="true"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">use-mask="true"</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <sf-input-country label="Global template" iso2="ES" value="+34 600000000" use-mask="true" fixed-mask mask-pattern="+00 000 000 000"></sf-input-country>
+    <code class="text-1/2 color-on-surface-variant">fixed-mask mask-pattern="+00 000 000 000"</code>
+  </div>
+</div>

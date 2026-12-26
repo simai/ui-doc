@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="사이트 이름" required invalid default-value="" error-message="이름을 입력하세요. 브라우저 탭과 검색 결과에 표시됩니다"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">필드 오류 : 필드 아래에서 수정해야 할 사항</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="저장" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="취소" disabled></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">저장 중: 버튼을 비활성화해 중복 제출을 방지합니다</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="설정을 저장했습니다" supporting-text="방문객에게는 즉시 변화가 나타납니다.."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">보관: 짧은 확인</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="저장되지 않음" supporting-text="서버가 응답하지 않습니다. 변경 사항은 양식에 남아 있습니다." action-text="다시 시도" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">실수 보관: 방향이 잃지 않습니다</span>
+    </div>
+  </div>
+</div>

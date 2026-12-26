@@ -1,0 +1,29 @@
+<div lang="zh-Hans" class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="购物车还是空的" text="去看看商品吧，新到的乌龙茶已上架。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">空状态：购物车中没有商品</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">加载中：计算运费时，用骨架屏为配送选项占位</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-alert status="warning" heading="此地址不支持送货上门" supporting-text="请选择自提点取货或邮政配送。"></sf-alert>
+      <sf-input-choice id="state-blocked" layout="list" label="配送方式"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">地址超出配送范围：禁用该选项，并在上方说明原因</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-invalid" layout="list" label="付款方式" invalid error-message="请选择付款方式。"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">字段错误：尚未选择付款方式</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-many" layout="list" label="配送方式"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">选项较多：六种配送方式仍按行排列</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="订单 48215 已提交" supporting-text="订单详情已发送至您的邮箱。配送员会在送达前一小时致电。"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">订单已提交</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "إبلاغ المستخدم",
+  "navigation": {
+    "order": 50
+  }
+}

@@ -1,0 +1,28 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="email" autocomplete="email" label="Correo" placeholder="name@example.com" hint="Enviamos el comprobante a ella"></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">email</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="password" autocomplete="current-password" label="Contraseña" minlength="8" hint="No más corto 8 caracteres"></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">password</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="tel" inputmode="tel" autocomplete="tel" label="Teléfono" placeholder="+34 600 000 000" hint="Para conectarse con el mensajero"></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">tel</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="url" inputmode="url" label="Sitio" placeholder="https://example.com" hint="Dirección completa, con https://"></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">url</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="search" icon-start="search" label="Búsqueda" placeholder="Nombre del documento" hint="Por nombre y autor"></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">search</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="number" inputmode="decimal" label="Peso de la entrega" text-end="kg" min="0.1" max="30" step="0.1" value="2.5" hint="De 0,1 hasta 30 kg"></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">number</span>
+    </div>
+  </div>
+</div>

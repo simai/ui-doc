@@ -1,0 +1,10 @@
+---
+title: "Seppia dello sfondo"
+description: "Classi in dismissione, supportate fino al 1º gennaio 2027. Evitale nel nuovo markup."
+---
+
+# Seppia dello sfondo
+
+Le classi `backdrop-sepia-*` sono in dismissione in SIMAI Framework (C187 (5)). Mantengono il comportamento attuale fino al 1º gennaio 2027. Il Loader registra il primo utilizzo su ciascuna pagina in `SF.deprecations`. Evitale nel nuovo markup.
+
+Per sfocare lo sfondo dietro una finestra o un pannello usa le classi [`backdrop-blur-*`](/it/utilities/backdrop-filter/backdrop-blur/).

@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-4">
+  <sf-header-site collapse="md">
+    <a slot="brand" href="#home"><span class="weight-medium">Technoprom</span></a>
+    <sf-menu label="Rubriques du site avec un trait de sélection" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" indicator="line" current="pumps" items='[
+      {"id": "catalog", "label": "Catalogue", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "Équipement de pompage", "href": "#pumps"},
+        {"id": "valves", "label": "Robinetterie industrielle", "href": "#valves"}
+      ]},
+      {"id": "services", "label": "Services", "href": "#services"},
+      {"id": "projects", "label": "Projets", "href": "#projects"},
+      {"id": "contacts", "label": "Contacts", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+  <sf-header-site collapse="md" style="--sf-site-header-border-color: var(--sf-transparent)">
+    <a slot="brand" href="#home"><span class="weight-medium">Technoprom</span></a>
+    <sf-menu label="Rubriques du site avec un fond de sélection" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" indicator="fill" current="pumps" items='[
+      {"id": "catalog", "label": "Catalogue", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "Équipement de pompage", "href": "#pumps"},
+        {"id": "valves", "label": "Robinetterie industrielle", "href": "#valves"}
+      ]},
+      {"id": "services", "label": "Services", "href": "#services"},
+      {"id": "projects", "label": "Projets", "href": "#projects"},
+      {"id": "contacts", "label": "Contacts", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+</div>
+<script>
+(() => {
+  // Comme sur le site, un clic change la page active.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-toast status="info" icon="delete" heading="Fichier placé dans la corbeille" action-text="Rétablir" action="undo"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">une seule action à côté du texte</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-toast status="success" icon="check_circle" heading="Rapport disponible" supporting-text="Le rapport de novembre est disponible dans la rubrique « Rapports»." action-text="Ouvrir" action="open" actions-layout="under"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">actions-layout="under"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-toast status="warning" icon="warning" heading="Certains messages n’ont pas été envoyés" supporting-text="3 adresses n’ont pas répondu." action-text="Réessayer" action="retry" secondary-action-text="Voir les adresses" secondary-action="list"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">deux actions sous le texte</span>
+    </div>
+  </div>
+</div>

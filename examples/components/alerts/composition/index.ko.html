@@ -1,0 +1,68 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-3">
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--info sf-alert--default flex items-start">
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">설명 없는 제목</div>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-alert-text</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--info sf-alert--default flex items-start">
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">제목</div>
+          <div class="sf-alert-supporting-text">제목 아래 설명은 제목과 같은 크기를 사용합니다.</div>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-alert-text + sf-alert-supporting-text</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--info sf-alert--default flex items-start">
+      <i class="sf-icon" aria-hidden="true">info</i>
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">아이콘 포함</div>
+          <div class="sf-alert-supporting-text">아이콘은 상태 색상을 따릅니다.</div>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-icon 앞 sf-alert-wrap</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--warning sf-alert--default flex items-start">
+      <i class="sf-icon" aria-hidden="true">warning</i>
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">저장하지 않은 변경 사항이 있습니다</div>
+          <div class="sf-alert-supporting-text">나가기 전에 변경 사항을 저장하세요.</div>
+        </div>
+        <div class="sf-alert-buttons flex flex-wrap items-center">
+          <button type="button" class="sf-button sf-button--tonal sf-button--on-surface sf-button--size-1 sf-button--height-low" data-action="save"><span class="sf-button-text-container">저장</span></button>
+          <button type="button" class="sf-button sf-button--ghost sf-button--on-surface sf-button--size-1 sf-button--height-low" data-action="discard"><span class="sf-button-text-container">저장하지 않기</span></button>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-alert-buttons 내부 sf-alert-wrap</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--success sf-alert--default flex items-start">
+      <i class="sf-icon" aria-hidden="true">check_circle</i>
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">파일이 업로드되었습니다</div>
+          <div class="sf-alert-supporting-text">닫기 버튼을 누르면 알림이 제거됩니다.</div>
+        </div>
+      </div>
+      <button type="button" class="sf-icon-button sf-icon-button--close sf-icon-button--ghost sf-icon-button--on-surface sf-icon-button--size-1 sf-icon-button--height-low flex items-cross-center" data-close aria-label="알림 닫기">
+        <span class="sf-close sf-close--size-1 flex content-main-center items-center" aria-hidden="true"><span class="sf-close-icon"></span></span>
+      </button>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">닫기 버튼은 블록의 마지막 자식입니다</span>
+    </div>
+  </div>
+</div>

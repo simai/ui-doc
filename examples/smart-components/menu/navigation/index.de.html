@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-4">
+  <sf-header-site collapse="md">
+    <a slot="brand" href="#home"><span class="weight-medium">Technoprom</span></a>
+    <sf-menu label="Websitebereiche mit Linienmarkierung" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" indicator="line" current="pumps" items='[
+      {"id": "catalog", "label": "Katalog", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "Pumpentechnik", "href": "#pumps"},
+        {"id": "valves", "label": "Rohrleitungsarmaturen", "href": "#valves"}
+      ]},
+      {"id": "services", "label": "Dienstleistungen", "href": "#services"},
+      {"id": "projects", "label": "Projekte", "href": "#projects"},
+      {"id": "contacts", "label": "Kontakt", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+  <sf-header-site collapse="md" style="--sf-site-header-border-color: var(--sf-transparent)">
+    <a slot="brand" href="#home"><span class="weight-medium">Technoprom</span></a>
+    <sf-menu label="Websitebereiche mit flächiger Markierung" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" indicator="fill" current="pumps" items='[
+      {"id": "catalog", "label": "Katalog", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "Pumpentechnik", "href": "#pumps"},
+        {"id": "valves", "label": "Rohrleitungsarmaturen", "href": "#valves"}
+      ]},
+      {"id": "services", "label": "Dienstleistungen", "href": "#services"},
+      {"id": "projects", "label": "Projekte", "href": "#projects"},
+      {"id": "contacts", "label": "Kontakt", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+</div>
+<script>
+(() => {
+  // Das Beispiel setzt den aktuellen Eintrag beim Anklicken wie die Seite selbst.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

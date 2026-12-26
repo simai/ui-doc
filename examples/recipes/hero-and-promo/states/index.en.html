@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/3">
+    <div class="photo" role="img" aria-label="Spruce forest near the hills, loading"></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Image loading: preserve its aspect ratio 16:9, the caption is already in place</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/3">
+    <div class="photo flex items-cross-center content-main-center color-on-surface-variant" role="img" aria-label="Spruce forest near the hills, image unavailable"><span class="sf-icon" aria-hidden="true">broken_image</span></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Image failed to load: show a background and an icon, and keep the caption</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/3 cq-md:col-span-full">
+    <aside class="promo" aria-label="Offer">
+      <span class="sf-icon" aria-hidden="true">rocket_launch</span>
+      <div><p class="m-0 weight-medium">Connect your domain</p><p class="m-0 text-1/2">Your site will be available at shop.ru — free on the Business plan.</p></div>
+      <sf-button size="1/2" text="Connect" href="#domain"></sf-button>
+    </aside>
+    <figcaption class="text-1/2 color-on-surface-variant">Multiple offers: use one banner per page and show the rest as cards in the section</figcaption>
+  </figure>
+</div>

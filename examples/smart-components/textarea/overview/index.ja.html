@@ -1,0 +1,17 @@
+<form id="textarea-support" class="flex flex-col gap-3 max-w-h0" novalidate>
+  <p class="m-0 weight-medium">サポートへの問い合わせ</p>
+  <sf-input name="subject" label="テーマ" placeholder="たとえば、メールが届きません" required></sf-input>
+  <sf-input-textarea
+    name="details"
+    label="何が起こったのですか"
+    placeholder="何をしたか、期待していたこと、そして実際に起こったこと"
+    hint="開始 20 まで 1000 記号"
+    minlength="20"
+    maxlength="1000"
+    rows="4"
+    required>
+  </sf-input-textarea>
+  <div class="flex gap-2">
+    <sf-button text="送信する" data-example-send></sf-button>
+  </div>
+</form>

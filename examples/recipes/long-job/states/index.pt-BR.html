@@ -1,0 +1,42 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="queued" label="Backup shop.test" caption="Iniciado às 03:00"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Em fila: os passos estão esperando e o progresso não começou</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="unknown" label="Documentação de compilação" unit="arquivo|arquivos|arquivos" value="1240" run-state="running" cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Total desconhecido: animar o bar e continuar contando</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="paused" label="Campanha de Notícias novembro" unit="mensagem|mensagens|mensagens" total="8400" value="3150" run-state="paused" pausable cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Pausado: mostrar um aviso e retomar</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="partial" label="Importação de produtos" unit="item|itens|itens" total="12000" value="12000" run-state="partial" errors-total="18" retryable hideable
+        result-text="18 linhas não foram importadas. Corrigê-las e tentar novamente as linhas fracassadas"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Com: mostrar um aviso, os primeiros erros e o relatório em vez de sucesso</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="failed" label="Criando o site “Neighborhood Teaware”" run-state="failed" retryable
+        result-text="Espaço em disco insuficiente. Libere 2 GB e tente novamente"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Falha: explique por que e ofereça Retry</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="done" label="Backup shop.test" run-state="done" hideable result-text="Backup salvo: 1.2 GB"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Feito: mostrar o resultado, tempos de passo e Ocultar</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="cancelled" label="Campanha de Notícias novembro" unit="mensagem|mensagens|mensagens" total="8400" value="3150" run-state="cancelled" retryable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Cancelado: use uma mensagem neutra e ofereça Retry</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading-level="4" heading="Este trabalho pertence a outra pessoa" text="Somente a pessoa que iniciou a importação e um administrador podem ver seu progresso."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Sem acesso: mostrar um estado vazio em vez de progresso</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading-level="4" text="O progresso mais recente foi salvo. Verifique sua conexão. O progresso será atualizado automaticamente."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Offline: explique o que verificar e tente novamente automaticamente</span>
+    </div>
+  </div>
+</div>

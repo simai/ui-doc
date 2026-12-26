@@ -1,0 +1,36 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Beim Öffnen reservieren Platzhalter den Raum für die Felder.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="Speichern"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Abbrechen"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Beim Speichern verarbeitet die Schaltfläche eine Anfrage. Erneutes Drücken löst keine weitere aus.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="Seitenadresse" invalid error-message="Verwenden Sie nur lateinische Buchstaben, Ziffern und Bindestriche." default-value="herbst aktion"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">Bei einem Fehler geht der Fokus direkt zum Feld.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Nicht gespeichert: 12 Fehler" supporting-text="Fehlerhafte Felder stehen auf den Registerkarten „Allgemein“, „Suche“ und „Zugriff“." action-text="Zum ersten Fehler" action="first"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Bei mehreren Fehlern zeigt die Übersicht einen Link zum ersten Fehler.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Anna Kotowa hat den Datensatz um 14:32 Uhr geändert." supporting-text="Ihre ungespeicherten Änderungen bleiben im Formular." action-text="Andere Version ansehen" action="theirs" secondary-action-text="Meine Version speichern" secondary-action="mine"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Bei einer gleichzeitigen Änderung gibt es zwei Aktionen.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="Nicht gespeichert: keine Verbindung" supporting-text="Ihre Änderungen bleiben im Formular." action-text="Erneut versuchen" action="retry" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Ohne Verbindung bleibt die Benachrichtigung bis zum Schließen sichtbar. Eingaben bleiben erhalten.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Nur Redakteure dieses Bereichs können den Datensatz bearbeiten." supporting-text="Die Felder sind schreibgeschützt."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Ohne Schreibrecht erklärt eine Benachrichtigung die schreibgeschützte Ansicht.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="Gespeichert" action-text="Rückgängig" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Die Erfolgsmeldung blendet sich nach fünf Sekunden aus.</span>
+    </div>
+  </div>
+</div>

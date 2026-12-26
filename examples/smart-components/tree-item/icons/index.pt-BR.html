@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-cross-start">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Seções sem ícones">
+            <sf-tree-item label="Guia" icon="false" open open-label="Expandir" close-label="Recolher">
+              <sf-tree-item label="Instalação" icon="false"></sf-tree-item>
+            </sf-tree-item>
+          </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">icon="false"</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Seções com suas ícones">
+            <sf-tree-item label="Guia" open-icon="menu_book" closed-icon="book" open open-label="Expandir" close-label="Recolher">
+              <sf-tree-item label="Instalação" kind="file"></sf-tree-item>
+            </sf-tree-item>
+          </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">open-icon="menu_book" closed-icon="book"</span>
+    </div>
+  </div>
+</div>

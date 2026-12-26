@@ -1,0 +1,13 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="job-state" size="1/2" aria-label="Cosa sta succedendo" value="running"
+    items='[{"value":"running","label":"In corso"},{"value":"unknown","label":"Dimensione totale sconosciuta"},{"value":"partial","label":"Con errori"},{"value":"failed","label":"Fallito"},{"value":"done","label":"Fatto"}]'></sf-segmented></div>
+  <div id="job-place" class="max-w-g8">
+    <sf-progress-run id="job" label="Importare prodotti da «Prezzo list_November.xlsx»" caption="Catalogo elettronico · Iniziato alle 14:02"
+      unit="elemento|elementi|elementi" cancelable pausable minimizable retryable hideable></sf-progress-run>
+  </div>
+  <p id="job-hidden" class="m-0 text-1/2 color-on-surface-variant" hidden>Scheda nascosta. È ancora possibile trovare il lavoro nel registro di importazione.</p>
+  <p id="job-live" class="sr-only" role="status"></p>
+  <div id="job-corner" class="job-corner" hidden>
+    <sf-progress-run id="job-notice" look="notice" label="Importazione prodotto" unit="elemento|elementi|elementi" cancelable></sf-progress-run>
+  </div>
+</div>

@@ -1,0 +1,9 @@
+<form class="flex flex-col gap-2" data-sf-density="compact" novalidate>
+  <section class="sf-card" aria-labelledby="phone-main">
+    <h2 id="phone-main" class="m-0 text-1 weight-medium">General</h2>
+    <sf-input name="name" label="Nombre del sitio" default-value="Tienda «Viento del Norte»"></sf-input>
+    <sf-input name="domain" label="Dirección" input-type="url" default-value="https://viento-del-norte.example"></sf-input>
+    <sf-checkbox name="index" label="Mostrar en buscadores" checked></sf-checkbox>
+  </section>
+  <div class="flex gap-1/3"><sf-button text="Guardar"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Cancelar"></sf-button></div>
+</form>

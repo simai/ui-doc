@@ -1,0 +1,36 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Ouverture du dossier : les détenteurs occupent les champs</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="Enregistrer"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Annuler"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Enregistrement : le bouton occupé empêche une seconde soumission</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="Adresse de la page" invalid error-message="Utilisez uniquement les lettres A à Z, les chiffres et les tirets." default-value="vente d’automne"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">Une erreur : focalisez directement le champ sans afficher de résumé</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Non enregistré.: 12 Aucune erreur." supporting-text="Les champs en erreur se trouvent dans les onglets « Général », « Recherche » et « Accès »." action-text="À la première erreur." action="first"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Erreurs multiples : afficher un résumé et un lien vers le premier</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Anna Kotova a édité ce disque à 14:32" supporting-text="Vos changements sont toujours dans la forme et n’ont pas été enregistrés." action-text="Montrer sa version" action="theirs" secondary-action-text="Conserver mes…" secondary-action="mine"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Modification en conflit : offrir deux actions</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="Pas de sauvegarde : pas de connexion." supporting-text="Les modifications sont restées sous forme.." action-text="Réessayer" action="retry" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Hors ligne: le toast reste jusqu’à ce que le formulaire soit rejeté et garde vos modifications</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Seul un éditeur de section peut modifier cet enregistrement" supporting-text="Vous pouvez lire les champs mais ne pouvez pas les changer."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Accès en lecture seule : afficher une alerte et des champs en lecture seule</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="Enregistré" action-text="Annuler" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Sauvé : le message se ferme après 5 secondes</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-2" data-tree-selection-demo>
+  <sf-tree aria-label="保存用フォルダ" selection="one">
+    <sf-tree-item label="受信トレイ" value="inbox" selected></sf-tree-item>
+    <sf-tree-item label="プロジェクト" value="projects" open open-label="展開する" close-label="折りたたむ">
+      <sf-tree-item label="会社のサイト" value="site"></sf-tree-item>
+      <sf-tree-item label="モバイルアプリ" value="app"></sf-tree-item>
+    </sf-tree-item>
+    <sf-tree-item label="アーカイブ" value="archive"></sf-tree-item>
+  </sf-tree>
+  <p class="m-0" role="status" data-tree-selection-result>選択されたフォルダ：受信</p>
+</div>

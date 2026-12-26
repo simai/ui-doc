@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/4" aria-busy="true"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton kind="rounded" height="b6" width="100%"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Carregamento: as opções dependem do endereço. Reserve o mesmo espaço que as linhas</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="Entrega para Anadyr não está disponível" supporting-text="Recolha a sua encomenda noutra cidade ou contacte-nos para organizar uma transportadora."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">Não: explique por que e ofereça um próximo passo</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Pagamento" layout="list" required invalid error-message="Escolha um método de pagamento." items='[{"value":"card","label":"Pagar online com cartão","caption":"Elo, Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"Sistema de Pagamentos Mais Rápido","caption":"Digitalize um código QR com o seu aplicativo bancário","icon":"qr_code_2"}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Erro: um grupo requerido não tem seleção. O erro substitui a dica</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Entrega" layout="list" value="courier" items='[{"value":"courier","label":"Entrega por transportadora","caption":"Escolha uma janela de entrega. Ligaremos uma hora à frente","price":"R$ 350,00","term":"2–3 dias"},{"value":"post","label":"Post russo","caption":"Temporariamente indisponível para bombas com peso superior a 20 kg","disabled":true}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Opção indisponível: estilo silenciado com o motivo na descrição</figcaption>
+  </figure>
+</div>

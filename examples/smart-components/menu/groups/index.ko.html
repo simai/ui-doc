@@ -1,0 +1,40 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-4 items-cross-start">
+  <div class="flex flex-col gap-2">
+    <sf-menu id="groups-open" label="사이트 섹션" appearance="navigation" collapse="none" current="address" items='[
+      {"id": "site", "label": "사이트", "group": true, "items": [
+        {"id": "address", "label": "주소", "href": "#address", "icon": "language"},
+        {"id": "code", "label": "코드", "href": "#code", "icon": "code"},
+        {"id": "data", "label": "데이터", "href": "#data", "icon": "database"}
+      ]},
+      {"id": "watch", "label": "관찰", "group": true, "collapsible": true, "items": [
+        {"id": "health", "label": "상태", "href": "#health", "icon": "monitor_heart"},
+        {"id": "journal", "label": "잡지", "href": "#journal", "icon": "history"}
+      ]}
+    ]'></sf-menu>
+    <span class="text-1/2 color-on-surface-variant">사이트는 작동하지 않고, ’감시’ — collapsible</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-menu id="groups-closed" label="사이트의 섹션, 축소된 그룹" appearance="navigation" collapse="none" current="address" items='[
+      {"id": "site", "label": "사이트", "group": true, "items": [
+        {"id": "address", "label": "주소", "href": "#address", "icon": "language"},
+        {"id": "code", "label": "코드", "href": "#code", "icon": "code"}
+      ]},
+      {"id": "watch", "label": "관찰", "group": true, "collapsible": true, "open": false, "items": [
+        {"id": "health", "label": "상태", "href": "#health", "icon": "monitor_heart"},
+        {"id": "journal", "label": "잡지", "href": "#journal", "icon": "history"}
+      ]}
+    ]'></sf-menu>
+    <span class="text-1/2 color-on-surface-variant">open: false — (번역 없음 - 번역 불가)</span>
+  </div>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

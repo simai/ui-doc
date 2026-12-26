@@ -1,0 +1,4 @@
+/* アイコンボタンの下にリストが開きます。例のフレーム内にリストを表示できる余白を確保します。 */
+.sf-dropdown-example-stage {
+  min-block-size: 26rem;
+}

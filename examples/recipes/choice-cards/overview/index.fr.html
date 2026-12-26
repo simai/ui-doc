@@ -1,0 +1,8 @@
+<form id="order" class="flex flex-col gap-2" novalidate>
+  <sf-input-choice id="delivery" name="delivery" label="Livraison" layout="list" value="pickup" hint="La durée est calculée à partir de la date de paiement.." items='[{"value":"courier","label":"Par transporteur","caption":"Nous viendrons à un moment pratique, et nous appellerons une heure avant.","price":"3,50 €","term":"2–3 jours"},{"value":"pickup","label":"Point relais","caption":"Plus de 2 000 points, stockage 7 jours","price":"1,50 €","term":"1–2 jours","badge":"Économique"},{"value":"self","label":"Retrait à l’entrepôt","caption":"Paris, rue des Entrepôts, 1, c 9 jusqu’à 20","price":"Gratuit","term":"aujourd’hui"},{"value":"post","label":"La Poste","caption":"Actuellement indisponible pour les pompes de plus de poids. 20 kg","disabled":true}]'></sf-input-choice>
+  <sf-input-choice id="payment" name="payment" label="Paiement" layout="list" required items='[{"value":"card","label":"Carte en ligne","caption":"Carte Bancaire, Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"Virement instantané","caption":"Avec le QR-code de l’application bancaire","icon":"qr_code_2"},{"value":"cash","label":"À la livraison","caption":"En espèces ou par carte auprès du livreur","icon":"payments"}]'></sf-input-choice>
+  <div class="flex flex-wrap items-cross-center gap-1/3">
+    <sf-button text="Passer commande" native-type="submit" form="order"></sf-button>
+    <span id="order-total" class="m-inline-start-auto weight-medium">Total 126,40 €</span>
+  </div>
+</form>

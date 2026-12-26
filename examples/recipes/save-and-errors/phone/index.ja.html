@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-1">
+  <sf-alert lang="ja" status="error" heading="保存できませんでした：エラーが3件あります" action-text="最初のエラーへ" action="first"></sf-alert>
+  <sf-tabs lang="ja" aria-label="レコードのセクション" items='[{"id":"main","label":"基本","errors":1},{"id":"seo","label":"検索","errors":2},{"id":"access","label":"アクセス"}]'>
+    <div slot="panel-0" class="flex flex-col gap-1 p-top-1">
+      <sf-input lang="ja" label="ページの URL" invalid error-message="ラテン語の文字、数字、デフス." default-value="秋のセール"></sf-input>
+    </div>
+    <div slot="panel-1" class="flex flex-col gap-1 p-top-1"><sf-input lang="ja" label="検索結果に表示する説明"></sf-input></div>
+    <div slot="panel-2" class="flex flex-col gap-1 p-top-1"><sf-input lang="ja" label="公開範囲" default-value="すべての訪問者"></sf-input></div>
+  </sf-tabs>
+  <div class="flex flex-wrap gap-1/3 m-top-1"><sf-button lang="ja" text="保存する"></sf-button><sf-button lang="ja" appearance="ghost" scheme="on-surface" text="キャンセル"></sf-button></div>
+</div>

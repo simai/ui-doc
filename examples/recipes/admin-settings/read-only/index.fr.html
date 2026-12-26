@@ -1,0 +1,15 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "rights", "level": "info", "text": "Lecture seule : seul l’administrateur du site peut modifier ces paramètres.", "source": "Autorisations", "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-form label="E-mail" labels="start" readonly readonly-reason="Seul l’administrateur du site peut modifier ces paramètres.">
+    <script type="application/json" data-sf-settings>
+      {"fields": [
+         {"key": "from", "label": "Adresse de l’expéditeur", "propertyType": "email", "width": "medium"},
+         {"key": "signature", "label": "Signature des e-mails", "propertyType": "text"}],
+       "value": {"from": "noreply@simai.example", "signature": "Équipe SIMAI"}}
+    </script>
+  </sf-form>
+</div>

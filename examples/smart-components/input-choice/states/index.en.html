@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-input-choice layout="list" label="Delivery" name="delivery-invalid" required invalid error-message="Choose a delivery method.">
+      <script type="application/json" data-sf-settings>{"items": [{"value": "courier", "label": "Courier", "caption": "We will deliver within your preferred time slot", "price": "RUB 350", "term": "2–3 days"}, {"value": "pickup", "label": "Pickup location", "caption": "More than 2,000 locations nationwide", "price": "RUB 150", "term": "1–2 days", "badge": "Best value"}, {"value": "post", "label": "Mail", "caption": "To any post office", "price": "RUB 250", "term": "5–7 days"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">invalid</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-input-choice label="Plan" name="plan-disabled" value="start" disabled>
+      <script type="application/json" data-sf-settings>{"items": [{"value": "start", "label": "Starter", "caption": "Small business site and one editor", "price": "RUB 0", "term": "per month"}, {"value": "business", "label": "Business", "caption": "Catalog, orders, and five editors", "price": "RUB 1,900", "term": "per month", "badge": "Popular"}, {"value": "pro", "label": "Pro", "caption": "Multiple sites and sign-in via API", "price": "RUB 4,900", "term": "per month"}]}</script>
+    </sf-input-choice>
+    <span class="text-1/2 color-on-surface-variant">disabled</span>
+  </div>
+</div>

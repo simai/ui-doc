@@ -1,0 +1,37 @@
+{
+  "schema": "simai.composition.document",
+  "schema_version": 1,
+  "id": "catalog-page",
+  "profile": "ui-layout",
+  "locale": "fr",
+  "root": {
+    "id": "page",
+    "type": "layout.page",
+    "slots": {
+      "default": [
+        {
+          "id": "catalog",
+          "type": "layout.section",
+          "presentation": {"preset": "surface", "modifiers": ["contained"]},
+          "bindings": [{"owner": "project/catalog", "ref": "products", "target": "items", "revision": "42"}],
+          "slots": {
+            "default": [
+              {"id": "title", "type": "content.heading", "data": {"level": 1, "content": [{"type": "text", "value": "Catalogue de produits"}]}},
+              {"id": "lead", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "Le framework affiche la mise en page. Le projet récupère les produits et vérifie les droits."}]}},
+              {
+                "id": "columns",
+                "type": "layout.columns",
+                "props": {"columns": 2},
+                "presentation": {"modifiers": ["responsive"]},
+                "slots": {"columns": [
+                  {"id": "filters", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "Filtres"}]}},
+                  {"id": "products", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "Fiches produit"}]}}
+                ]}
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

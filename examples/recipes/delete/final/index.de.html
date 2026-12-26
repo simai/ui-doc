@@ -1,0 +1,23 @@
+<div id="final-root" data-sf-overlay-container data-sf-density="compact">
+  <div class="flex flex-col gap-2 items-cross-start">
+    <section class="sf-card w-full max-w-h0" aria-labelledby="final-heading">
+      <h2 id="final-heading" class="m-0 text-1 weight-medium">Website löschen</h2>
+      <p class="m-0 color-on-surface-variant">Löscht die Website shop-example mit allen Dateien, Datenbanken und Sicherungen.</p>
+      <div><sf-button status="danger" appearance="outline" icon-start="delete" text="Website löschen" data-sf-modal-open="final-modal"></sf-button></div>
+    </section>
+    <p id="final-result" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+  </div>
+  <sf-modal modal-id="final-modal" heading="Website shop-example löschen?" show-footer="false" width="var(--sf-g4)">
+    <form slot="content" data-final-form class="flex flex-col" novalidate>
+      <div class="bg-surface-container radius-surface p-1 flex flex-col gap-1/2">
+        <p class="m-0">Die Website, 3 Datenbanken, 1,2 GB Dateien und 14 Sicherungen werden gelöscht. Besucher erhalten anschließend einen 404-Fehler.</p>
+        <p class="m-0 weight-medium">Eine Wiederherstellung ist nicht möglich.</p>
+      </div>
+      <div class="m-top-2"><sf-input name="confirm" label="Geben Sie zur Bestätigung shop-example ein" autocomplete="off" error-message="Geben Sie shop-example ein, um das Löschen zu bestätigen"></sf-input></div>
+      <div class="m-top-3 flex flex-wrap gap-2">
+        <sf-button native-type="submit" status="danger" text="Website löschen"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="Abbrechen" data-sf-modal-close="final-modal"></sf-button>
+      </div>
+    </form>
+  </sf-modal>
+</div>

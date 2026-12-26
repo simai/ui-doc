@@ -1,0 +1,32 @@
+<div class="query-container">
+  <div class="flex flex-wrap content-main-center gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center">
+        <div role="group" aria-label="编辑" class="flex">
+          <sf-button appearance="outline" scheme="on-surface" segment="start" icon-start="undo" text="撤销"></sf-button>
+          <sf-button appearance="outline" scheme="on-surface" segment="end" icon-start="redo" text="重做"></sf-button>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">相关操作</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center">
+        <div role="group" aria-label="日历" class="flex">
+          <sf-button-icon appearance="outline" scheme="on-surface" segment="start" icon="chevron_left" aria-label="上个月"></sf-button-icon>
+          <sf-button appearance="outline" scheme="on-surface" segment="middle" text="今天"></sf-button>
+          <sf-button-icon appearance="outline" scheme="on-surface" segment="end" icon="chevron_right" aria-label="下个月"></sf-button-icon>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">导航</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center">
+        <div role="group" aria-label="保存选项" class="flex">
+          <sf-button segment="start" text="保存"></sf-button>
+          <sf-button-icon segment="end" icon="expand_more" aria-label="其他保存方式"></sf-button-icon>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">主要操作与备选操作</span>
+    </div>
+  </div>
+</div>

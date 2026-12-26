@@ -1,0 +1,38 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">Impostazioni riga</span>
+    <div class="flex flex-col gap-2 p-3 radius-surface border border-outline-variant">
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>Siti</span><span class="text-1/2 color-on-surface-variant">3 di 5</span></div>
+        <sf-progress-bar inline meter value="60" warning-at="80" error-at="95" label="Siti" value-text="60%, 3 di 5 siti"></sf-progress-bar>
+      </div>
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>Stoccaggio</span><span class="text-1/2 color-on-surface-variant">7.4 di 10 GB</span></div>
+        <sf-progress-bar inline meter value="74" warning-at="80" error-at="95" label="Stoccaggio" value-text="74%, 7,4 su 10 GB"></sf-progress-bar>
+      </div>
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>Utenti</span><span class="text-1/2 color-on-surface-variant">19 di 20 · 1 posto a sedere</span></div>
+        <sf-progress-bar inline meter value="95" warning-at="80" error-at="95" label="Utenti" value-text="95%, 19 di 20 utenti"></sf-progress-bar>
+      </div>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">Menu account</span>
+    <div role="list" class="max-w-g4 radius-surface border border-outline-variant">
+      <sf-list-item kind="icon" icon="cloud" text="Piano aziendale" supporting="2,6 GB rimanenti"><span slot="trailing"><sf-progress-bar inline meter value="74" warning-at="80" error-at="95" label="Piano aziendale, stoccaggio utilizzato" value-text="74%, 2,6 GB rimanenti"></sf-progress-bar></span></sf-list-item>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">Tabella siti</span>
+    <div class="overflow-x-auto">
+      <table class="table m-bottom-0">
+        <thead><tr><th>Sito</th><th>Stoccaggio</th><th>Traffico</th></tr></thead>
+        <tbody>
+          <tr><td>shop.example.com</td><td><sf-progress-bar inline meter value="62" warning-at="80" error-at="95" label="shop.example.com, stoccaggio" value-text="62%, 3,1 di 5 GB"></sf-progress-bar></td><td><sf-progress-bar inline meter value="40" warning-at="80" error-at="95" label="shop.example.com, traffico" value-text="40%, 40 di 100 GB"></sf-progress-bar></td></tr>
+          <tr><td>blog.example.com</td><td><sf-progress-bar inline meter value="86" warning-at="80" error-at="95" label="blog.example.com, stoccaggio" value-text="86%, 4,3 di 5 GB"></sf-progress-bar></td><td><sf-progress-bar inline meter value="7" warning-at="80" error-at="95" label="blog.example.com, traffico" value-text="7%, 7 di 100 GB"></sf-progress-bar></td></tr>
+          <tr><td>docs.example.com</td><td><sf-progress-bar inline meter value="98" warning-at="80" error-at="95" label="docs.example.com, stoccaggio" value-text="98%, 4,9 di 5 GB"></sf-progress-bar></td><td><sf-progress-bar inline meter value="55" warning-at="80" error-at="95" label="docs.example.com, traffico" value-text="55%, 55 di 100 GB"></sf-progress-bar></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

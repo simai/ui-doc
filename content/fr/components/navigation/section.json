@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Navigation et parcours",
+  "navigation": {
+    "order": 30
+  }
+}

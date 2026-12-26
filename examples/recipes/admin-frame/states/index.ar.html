@@ -1,0 +1,38 @@
+<div class="grid grid-col-1 cq-lg:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="الأقسام" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton size="3" width="40%"></sf-skeleton><sf-list label="الصفحات" size="1/2" loading></sf-list></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">العرض الأول: يرسل الخادم القائمة فورًا ويملأ الهيكل المؤقت مساحة المحتوى فقط</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="الأقسام" appearance="navigation" current="orders"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="الطلبات"><sf-breadcrumbs slot="path" current="none" items='[{"label":"المتجر","href":"#shop"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="no-data" size="1/2" icon="shopping_bag" heading="لا توجد طلبات بعد" text="ستظهر الطلبات هنا عندما يُتمّ أحد المشترين طلبه الأول."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">القسم الفارغ: يبقى هيكل الصفحة وتظهر إرشادات البدء داخل مساحة المحتوى</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="الأقسام" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="الصفحات"><sf-breadcrumbs slot="path" current="none" items='[{"label":"الموقع","href":"#site"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="error" size="1/2" heading="تعذّر تحميل الصفحات" text="لم يستجب الخادم. ما زالت الأقسام الأخرى تعمل."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">خطأ: تظل القائمة متاحة ويظهر الخطأ في المحتوى فقط</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="admin" label="الأقسام" appearance="navigation" current="filters" search></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="فلاتر المياه" count="36"><sf-breadcrumbs slot="path" current="none" items='[{"label":"الكتالوج","href":"#c"},{"label":"معدات المنزل والحديقة","href":"#c1"},{"label":"إمدادات المياه","href":"#c2"},{"label":"تنقية المياه","href":"#c3"},{"label":"فلاتر للمغسلة وخط المياه الرئيسي","href":"#c4"}]'></sf-breadcrumbs></sf-header-page>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">عند كثرة العناصر: ضع البحث فوق القائمة الجانبية واختصر وسط المسار الطويل بعلامة «…»</figcaption>
+  </figure>
+</div>

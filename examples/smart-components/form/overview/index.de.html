@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-2">
+  <sf-form id="form-button" label="Die Button im Brief">
+    <script type="application/json" data-sf-settings>
+      {"groups": [{"key": "content", "label": "Inhalt"}, {"key": "look", "label": "Formation"}],
+       "fields": [
+         {"key": "text", "label": "Text", "propertyType": "string", "required": true, "group": "content", "hint": "nicht länger 30 Zeichen"},
+         {"key": "url", "label": "Verweisung", "propertyType": "string", "required": true, "group": "content"},
+         {"key": "tone", "label": "Ton", "propertyType": "choice", "width": "medium", "group": "look",
+          "options": [{"value": "accent", "label": "Akzentfarbe"}, {"value": "quiet", "label": "Schweigen"}]},
+         {"key": "radius", "label": "Umdrehen, px", "propertyType": "number", "decimals": 0, "width": "short", "min": 0, "max": 24,
+          "help": "Nur für den Schaltflächen", "group": "look"}],
+       "value": {"text": "Mehr erfahren", "url": "https://simai.io", "tone": "accent", "radius": 8}}
+    </script>
+  </sf-form>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="form-button-saved" role="status"></p>
+</div>

@@ -1,0 +1,4 @@
+/* La ventana se abre dentro de este bloque (data-sf-overlay-container) y solo cubre su contenido. */
+[data-sf-overlay-container] {
+  min-block-size: 20rem;
+}

@@ -1,0 +1,22 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="sf-tile-metric-grid"><sf-tile-metric label="Commandes" loading></sf-tile-metric><sf-tile-metric label="Chiffre d’affaires" loading></sf-tile-metric></div>
+      <span class="text-1/2 color-on-surface-variant">Chargement : les tuiles conservent leur place</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="sf-tile-metric-grid"><sf-tile-metric label="Commandes" value="0" format="integer" period-text="En une semaine."></sf-tile-metric></div>
+      <span class="text-1/2 color-on-surface-variant">Aucune donnée : affichez zéro au lieu d’un emplacement vide</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-attention label="Éléments à traiter">
+        <script type="application/json" data-sf-settings>{"items": []}</script>
+      </sf-list-attention>
+      <span class="text-1/2 color-on-surface-variant">Tout va bien : pas besoin d’attention.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Impossible de charger le récapitulatif" supporting-text="Les tuiles afficheront les données lorsque le serveur répond.." action-text="Réessayer" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Erreur : une pour tout l’écran.</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,29 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Your cart is empty" text="Explore the catalog. Our new oolongs are in stock."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Empty state: no items in the cart</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Loading: a skeleton holds the delivery options in place while rates are calculated</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-alert status="warning" heading="Courier delivery is unavailable at this address" supporting-text="Choose a pickup point or postal delivery."></sf-alert>
+      <sf-input-choice id="state-blocked" layout="list" label="Delivery method"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Address outside delivery area: disable the method and explain why above it</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-invalid" layout="list" label="Payment method" invalid error-message="Choose a payment method."></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Field error: no method selected</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-many" layout="list" label="Delivery method"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Many options: six methods still fit in a list</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="Order No. 48215 placed" supporting-text="We emailed your order details. The courier will call an hour before delivery."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Order placed</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,19 @@
+<div data-sf-overlay-container data-solution-header>
+  <sf-header-site size="1/2" collapse="md">
+    <a slot="brand" href="#"><span class="weight-medium">公司</span></a>
+    <nav aria-label="网站导航">
+      <a href="#" aria-current="page">首页</a>
+      <a href="#">目录</a>
+      <a href="#">支持</a>
+    </nav>
+    <sf-search slot="tools" id="solution-header-search" shortcut="" recent-key="docs-solution-header" keys="false" popular="false">
+      <sf-button-icon icon="search" appearance="ghost" scheme="on-surface" size="1/2" aria-label="搜索"></sf-button-icon>
+    </sf-search>
+    <sf-button-icon slot="tools" icon="translate" appearance="ghost" scheme="on-surface" size="1/2" aria-label="语言：简体中文" aria-haspopup="menu" data-header-language></sf-button-icon>
+    <button slot="tools" class="sf-theme-button sf-icon-button sf-icon-button--icon sf-icon-button--ghost sf-icon-button--on-surface sf-icon-button--size-1/2" type="button" aria-label="深色主题" aria-pressed="false"><i class="sf-icon" aria-hidden="true"></i></button>
+    <sf-avatar slot="tools" text="林" hue="auto" size="1/2" aria-label="林悦，用户菜单" aria-haspopup="menu" data-header-user></sf-avatar>
+  </sf-header-site>
+  <sf-menu-context popup aria-label="界面语言" data-header-language-menu></sf-menu-context>
+  <sf-menu-context popup aria-label="用户菜单" data-header-user-menu></sf-menu-context>
+  <p class="m-0 p-3 text-1/2 color-on-surface-variant" role="status" data-header-result>此页头由 SIMAI Framework 组件组成。</p>
+</div>

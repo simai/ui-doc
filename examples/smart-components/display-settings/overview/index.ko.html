@@ -1,0 +1,118 @@
+<div class="flex flex-col gap-4 query-container">
+  <div class="p-1 bg-surface-container border-bottom-1 border-outline-variant">
+    <sf-display-settings label="저시력용 보기"></sf-display-settings>
+  </div>
+
+  <sf-header-site>
+    <a slot="brand" href="#library-top"><span class="weight-medium">사도바야 도서관</span></a>
+    <nav aria-label="사이트 섹션">
+      <a href="#library-news">뉴스</a>
+      <a href="#library-events">행사</a>
+      <a href="#library-hours">운영 시간</a>
+      <a href="#library-form">항목</a>
+    </nav>
+  </sf-header-site>
+
+  <sf-breadcrumbs id="library-top" aria-label="페이지 경로" items='[{"label":"홈","href":"#library-top"},{"label":"이용 안내","href":"#library-news"},{"label":"봄 프로그램"}]'></sf-breadcrumbs>
+
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-center">
+    <div class="flex flex-col gap-2 min-w-0">
+      <h2 class="text-5 m-0">도서관 봄 프로그램</h2>
+      <p class="text-2 m-0 color-on-surface-variant">어린이와 성인을 위한 강연, 동아리, 체험 교실입니다. 입장은 무료이며 체험 교실은 예약이 필요합니다.</p>
+      <div class="flex flex-wrap gap-1 items-center">
+        <sf-button appearance="default" scheme="primary" text="신청하기" icon-start="edit_calendar"></sf-button>
+        <sf-button appearance="outline" text="모든 행사"></sf-button>
+        <sf-button appearance="ghost" text="포스터 다운로드" icon-start="download"></sf-button>
+        <sf-button-icon icon="share" aria-label="공유"></sf-button-icon>
+        <sf-button appearance="default" scheme="primary" text="마감" disabled></sf-button>
+      </div>
+    </div>
+    <img class="w-full h-auto radius-surface" width="320" height="180" alt="열람실: 책이 꽂힌 서가와 조명" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f3c86b'/%3E%3Crect y='120' width='320' height='60' fill='%238a5a2b'/%3E%3Crect x='20' y='20' width='60' height='100' fill='%232e6bd6'/%3E%3Crect x='90' y='20' width='60' height='100' fill='%23d63c5a'/%3E%3Crect x='160' y='20' width='60' height='100' fill='%232e9e6b'/%3E%3Crect x='230' y='20' width='70' height='100' fill='%237a4bd6'/%3E%3Ccircle cx='260' cy='150' r='14' fill='%23fff3c4'/%3E%3C/svg%3E">
+  </div>
+
+  <sf-alert status="info" heading="3월 1일부터 열람실은 21:00까지 운영합니다" supporting-text="금요일 운영 종료: 19:00, 매월 마지막 목요일은 정기 청소일입니다."></sf-alert>
+
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2 min-w-0" id="library-news">
+      <h3 class="text-3 m-0">‘소리 내어 읽기’ 동아리 2기 모집</h3>
+      <p class="m-0 text-1/2 color-on-surface-variant">3월 12일 · 읽는 시간 3분</p>
+      <p class="m-0">모임은 매주 토요일 12:00 소강당에서 열립니다. 시즌에 읽을 책은 함께 정합니다. 일정은 다음을 확인하세요: <a href="#library-events">행사</a>.</p>
+      <ul class="m-0">
+        <li>그룹당 최대 12명</li>
+        <li>시즌 내내 도서 대출 가능</li>
+        <li>10세 이상 어린이는 보호자와 함께 참여하세요.</li>
+      </ul>
+      <blockquote class="m-0 p-1 bg-surface-container border-inline-start-4 border-primary">도서관의 고요함은 모두가 함께 지킵니다. <span class="color-on-surface-variant">— 이용 후기에서</span></blockquote>
+      <div class="flex flex-wrap gap-1">
+        <sf-badge appearance="tonal" scheme="primary" text="동아리"></sf-badge>
+        <sf-badge appearance="tonal" scheme="tertiary" text="신간"></sf-badge>
+        <sf-badge appearance="tonal" status="success" text="신청 가능"></sf-badge>
+        <sf-badge appearance="tonal" status="warning" text="남은 자리 3석"></sf-badge>
+        <sf-badge appearance="tonal" status="error" text="취소됨"></sf-badge>
+        <sf-tag kind="default" text="고전"></sf-tag>
+      </div>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-alert status="success" heading="신청 접수 완료" supporting-text="한 시간 안에 확인 이메일을 보내드립니다."></sf-alert>
+      <sf-alert status="warning" heading="도서 반납 기한은 3월 30일입니다" supporting-text="기한을 넘기면 하루 5 RUB의 연체료가 부과됩니다."></sf-alert>
+      <sf-alert status="error" heading="3월 15일 체험 교실이 취소되었습니다" supporting-text="새 날짜를 이메일로 알려 드립니다."></sf-alert>
+      <div class="flex flex-wrap gap-2 items-center">
+        <sf-icon icon="menu_book" label="도서" size="2"></sf-icon>
+        <sf-icon icon="event" label="행사 일정" size="2"></sf-icon>
+        <sf-icon icon="accessible" label="접근성" size="2"></sf-icon>
+        <sf-icon icon="favorite" filled label="즐겨찾기" size="2"></sf-icon>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid grid-col-1 cq-sm:grid-col-2 gap-2" id="library-events">
+    <article class="sf-card">
+      <img class="w-full h-auto radius-surface" width="320" height="180" alt="서가에 꽂힌 책 표지" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23cfe3ff'/%3E%3Crect x='30' y='30' width='40' height='130' fill='%23d63c5a'/%3E%3Crect x='75' y='45' width='40' height='115' fill='%23f3a33b'/%3E%3Crect x='120' y='25' width='40' height='135' fill='%232e9e6b'/%3E%3Crect x='165' y='55' width='40' height='105' fill='%237a4bd6'/%3E%3Crect x='210' y='35' width='40' height='125' fill='%232e6bd6'/%3E%3C/svg%3E">
+      <h4><a href="#library-event-maps">‘옛 지도 읽는 법’ 강연</a></h4>
+      <p class="color-on-surface-variant">3월 14일 18:30, 대강당.</p>
+    </article>
+    <article class="sf-card">
+      <img class="w-full h-auto radius-surface" width="320" height="180" alt="체스판" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23e8e2d4'/%3E%3Cg fill='%23333'%3E%3Crect x='80' y='20' width='35' height='35'/%3E%3Crect x='150' y='20' width='35' height='35'/%3E%3Crect x='115' y='55' width='35' height='35'/%3E%3Crect x='185' y='55' width='35' height='35'/%3E%3Crect x='80' y='90' width='35' height='35'/%3E%3Crect x='150' y='90' width='35' height='35'/%3E%3Crect x='115' y='125' width='35' height='35'/%3E%3Crect x='185' y='125' width='35' height='35'/%3E%3C/g%3E%3C/svg%3E">
+      <h4><a href="#library-event-chess">체스 동아리</a></h4>
+      <p class="color-on-surface-variant">매주 화요일, 17:00, 소강당.</p>
+    </article>
+  </div>
+
+  <div class="overflow-x-auto" id="library-hours">
+    <table class="border-collapse w-full">
+      <thead>
+        <tr><th scope="col" class="p-1 text-start color-on-surface-variant">부서</th><th scope="col" class="p-1 text-start color-on-surface-variant">평일</th><th scope="col" class="p-1 text-start color-on-surface-variant">토요일</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="p-1">대출</td><td class="p-1">10:00–20:00</td><td class="p-1">11:00–17:00</td></tr>
+        <tr><td class="p-1">열람실</td><td class="p-1">10:00–21:00</td><td class="p-1">11:00–18:00</td></tr>
+        <tr><td class="p-1">보관함</td><td class="p-1">예약제</td><td class="p-1">휴관</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <form class="grid grid-col-1 cq-md:grid-col-2 gap-2" id="library-form" onsubmit="return false">
+    <sf-input label="성명" value="마리야 이바노바"></sf-input>
+    <sf-input label="전화" placeholder="+7 900 000-00-00"></sf-input>
+    <sf-input label="이메일" input-type="email" value="maria@" invalid error-message="전체 주소를 입력하세요. 예: maria@example.com"></sf-input>
+    <sf-dropdown label="체험 교실" placeholder="체험 교실 선택">
+      <sf-list-item value="comics" text="어린이 만화"></sf-list-item>
+      <sf-list-item value="maps" text="옛 지도"></sf-list-item>
+    </sf-dropdown>
+    <div class="flex flex-col gap-1">
+      <sf-checkbox label="도서관 이용 규칙에 동의합니다" checked></sf-checkbox>
+      <sf-switch label="하루 전 알림" checked></sf-switch>
+    </div>
+    <div class="flex flex-col gap-1" role="radiogroup" aria-label="시간">
+      <sf-radio name="library-time" value="am" label="오전, 11:00" checked></sf-radio>
+      <sf-radio name="library-time" value="pm" label="저녁, 18:00"></sf-radio>
+    </div>
+  </form>
+
+  <pre class="m-0 p-1 bg-surface-container radius-surface overflow-x-auto text-1/2"><code>&lt;script src="https://library.example/afisha.js"&gt;&lt;/script&gt;</code></pre>
+
+  <footer class="p-2 bg-surface-container color-on-surface-variant">
+    <p class="m-0">사도바야 도서관 · 사도바야 거리 12번지 · <a href="#library-phone">+7 (495) 000-00-00</a></p>
+    <p class="m-0 text-1/2" id="display-settings-said" role="status"></p>
+  </footer>
+</div>

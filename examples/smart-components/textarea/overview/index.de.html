@@ -1,0 +1,17 @@
+<form id="textarea-support" class="flex flex-col gap-3 max-w-h0" novalidate>
+  <p class="m-0 weight-medium">Zur Unterstützung zu wenden</p>
+  <sf-input name="subject" label="Farbschema" placeholder="Es gibt keine Brief mit Eingang." required></sf-input>
+  <sf-input-textarea
+    name="details"
+    label="Was passiert ist"
+    placeholder="Was Sie getan haben, was Sie erwartet haben und was passiert ist"
+    hint="Von 20 bis 1000 Symbolen"
+    minlength="20"
+    maxlength="1000"
+    rows="4"
+    required>
+  </sf-input-textarea>
+  <div class="flex gap-2">
+    <sf-button text="Absenden" data-example-send></sf-button>
+  </div>
+</form>

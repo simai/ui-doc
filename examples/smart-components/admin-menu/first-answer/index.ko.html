@@ -1,0 +1,38 @@
+<div class="page-menu">
+  <sf-admin-menu lang="ko" aria-label="메뉴">
+    <script type="application/json" data-sf-settings>
+      {"first-answer": {
+        "revision": "1",
+        "current": "sites",
+        "items": [
+          {"key": "sites", "kind": "page", "level": "site", "label": "사이트", "icon": "language", "href": "#/sites"},
+          {"key": "server", "kind": "root", "level": "site", "label": "서버", "icon": "dns", "children": [
+            {"key": "server.services", "kind": "page", "level": "site", "label": "서비스", "icon": "settings_applications", "href": "#/server/services"}
+          ]}
+        ],
+        "context": {
+          "title": "example.ru",
+          "subtitle": "PHP 8.3",
+          "status": {"text": "작동 중", "status": "success"},
+          "back": {"label": "모든 웹사이트", "href": "#/sites"},
+          "groups": [
+            {"label": null, "items": [
+              {"key": "site.overview", "label": "개요", "href": "#/sites/example", "icon": "dashboard"},
+              {"key": "site.files", "label": "파일", "href": "#/sites/example/files", "icon": "folder"},
+              {"key": "site.backups", "label": "백업", "href": "#/sites/example/backups", "icon": "backup", "badge": {"text": "1", "status": "error"}}
+            ]},
+            {"label": "추가로", "items": [
+              {"key": "site.php", "label": "PHP 그리고 웹 서버", "href": "#/sites/example/php", "icon": "code"}
+            ]}
+          ],
+          "current": "site.overview"
+        },
+        "person": {"name": "안나 벨로바", "language": "ko", "languages": [{"code": "ko", "native": "한국어", "english": "Korean"}]}
+      }}
+    </script>
+  </sf-admin-menu>
+  <div class="page-content">
+    <p class="page-title">example.ru</p>
+    <p class="m-0 color-on-surface-variant">메뉴는 서버가 페이지에 인쇄 한 응답으로 그려져 있습니다 : 포트와 포트가 없습니다..</p>
+  </div>
+</div>

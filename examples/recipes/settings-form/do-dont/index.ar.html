@@ -1,0 +1,57 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — «إلغاء» زر هادئ لا يترتب عليه حذف</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button text="حفظ"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="إلغاء"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — يشير الأحمر إلى الحذف لا إلى إغلاق النافذة»</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button text="حفظ"></sf-button>
+        <sf-button status="danger" text="إلغاء"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — اشرح الخطأ وطريقة إصلاحه تحت الحقل</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input label="اسم الموقع" required invalid error-message="أدخل اسمًا؛ سيظهر في تبويب المتصفح"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — رسالة خطأ عامة في الأعلى دون تمييز الحقل المعني</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-alert status="error" title="يحتوي النموذج على أخطاء"></sf-alert>
+        <sf-input label="اسم الموقع" required></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — اعرض التسمية فوق الحقل والمثال داخله</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input label="العنوان" placeholder="https://example.com"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — تختفي التسمية عند الكتابة إذا كانت داخل الحقل</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input placeholder="عنوان الموقع" aria-label="عنوان الموقع"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — قسم في بطاقة وحقول ذات إطار</span></figcaption>
+      <div class="flex-1 p-2 bg-surface-area">
+        <section class="sf-card" aria-label="البريد الإلكتروني للإشعارات">
+          <sf-input name="right-mail" label="البريد الإلكتروني للإشعارات" input-type="email" default-value="admin@northwind.example"></sf-input>
+        </section>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — حقل ممتلئ مباشرة فوق خلفية رمادية</span></figcaption>
+      <div class="flex-1 p-2 bg-surface-area">
+        <sf-input appearance="filled" name="wrong-mail" label="البريد الإلكتروني للإشعارات" input-type="email" default-value="admin@northwind.example"></sf-input>
+      </div>
+    </figure>
+  </div>
+</div>

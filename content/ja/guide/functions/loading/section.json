@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "読み込みと準備完了の確認",
+  "navigation": {
+    "order": 10
+  }
+}

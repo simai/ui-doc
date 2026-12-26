@@ -1,0 +1,39 @@
+<div data-sf-density="compact" style="max-inline-size: var(--sf-f6)">
+  <sf-menu label="Rubriques d’administration" appearance="navigation" collapse="none" current="goods" items='[
+    {"id": "dash", "label": "Tableau de bord", "icon": "space_dashboard", "href": "#dash"},
+    {"group": true, "id": "g-shop", "label": "Boutique", "items": [
+      {"id": "orders", "label": "Commandes", "icon": "receipt_long", "href": "#orders", "badge": "12"},
+      {"id": "goods-root", "label": "Catalogue", "icon": "inventory_2", "children": [
+        {"id": "goods", "label": "Produits", "href": "#goods"},
+        {"id": "cats", "label": "Catégories", "href": "#cats"},
+        {"id": "prices", "label": "Prix et stocks", "href": "#prices"}
+      ]},
+      {"id": "clients", "label": "Clients", "icon": "group", "href": "#clients"},
+      {"id": "promo", "label": "Marketing", "icon": "sell", "children": [
+        {"id": "discounts", "label": "Remises", "href": "#discounts"},
+        {"id": "coupons", "label": "Codes promotionnels", "href": "#coupons"}
+      ]}
+    ]},
+    {"group": true, "id": "g-site", "label": "Site", "items": [
+      {"id": "pages", "label": "Pages", "icon": "description", "href": "#pages"},
+      {"id": "news", "label": "Actualités", "icon": "newspaper", "href": "#news", "badge": "3"}
+    ]},
+    {"group": true, "id": "g-system", "label": "Système", "items": [
+      {"id": "settings", "label": "Réglages", "icon": "settings", "children": [
+        {"id": "general", "label": "Général", "href": "#general"},
+        {"id": "users", "label": "Utilisateurs et droits", "href": "#users"}
+      ]}
+    ]}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // Comme sur le site, un clic change la page active.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

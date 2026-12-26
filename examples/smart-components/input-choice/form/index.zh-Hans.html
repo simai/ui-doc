@@ -1,0 +1,8 @@
+<form id="choice-form" class="flex flex-col gap-4">
+  <sf-input-choice layout="list" label="配送" name="delivery" required items='[{"value": "courier", "label": "快递配送", "caption": "可在所选时段送达", "price": "35 元", "term": "2–3 天"}, {"value": "pickup", "label": "自提点", "caption": "全国超过 2,000 个网点", "price": "15 元", "term": "1–2 天"}]'></sf-input-choice>
+  <sf-input-choice label="备份保存位置" name="targets" multiple value="local" items='[{"value": "local", "label": "本服务器", "caption": "速度快，但服务器删除后备份也会消失"}, {"value": "s3", "label": "S3 存储", "caption": "与服务器分开存储"}]'></sf-input-choice>
+  <div class="flex gap-2">
+    <sf-button native-type="submit" text="发送"></sf-button>
+    <sf-button native-type="reset" appearance="outline" scheme="on-surface" text="重置"></sf-button>
+  </div>
+</form>

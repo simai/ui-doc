@@ -1,0 +1,19 @@
+<sf-header-site collapse="md">
+  <sf-menu label="Seções do site" orientation="horizontal" appearance="navigation" collapse="none" current="catalog" items='[
+    {"id": "catalog", "label": "Catálogo", "href": "#catalog"},
+    {"id": "services", "label": "Serviços", "href": "#services"},
+    {"id": "projects", "label": "Projetos", "href": "#projects"},
+    {"id": "contacts", "label": "Contatos", "href": "#contacts"}
+  ]'></sf-menu>
+</sf-header-site>
+<script>
+(() => {
+  // O exemplo comporta-se como um site: um clique move a página atual.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

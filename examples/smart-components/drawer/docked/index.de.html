@@ -1,0 +1,22 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container" data-sf-drawer-dock-host>
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-blocks">
+        <span class="sf-button-text-container">Blöcke</span>
+      </button>
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-properties">
+        <span class="sf-button-text-container">Eigenschaften</span>
+      </button>
+    </div>
+    <h3 class="m-0">Seite im Bearbeitenor</h3>
+    <p class="m-0">Öffnen Sie beide Panels. Auf einem breiten Bildschirm bleibt die Seite vollständig sichtbar und rückt zur Seite. Auf einem schmalen Bildschirm liegt das Panel darüber.</p>
+    <p class="m-0">Die Panels haben keinen abgedunkelten Hintergrund und halten den Fokus nicht fest. Die Seite bleibt bedienbar.</p>
+    <p class="m-0">Öffnen Sie das Beispiel im Vollbild, um die verschobene Seite zu sehen.</p>
+  </div>
+  <sf-drawer id="drawer-example-blocks" docked placement="inline-start" size="1/2" heading="Blöcke">
+    <p class="m-0">Blockbibliothek.</p>
+  </sf-drawer>
+  <sf-drawer id="drawer-example-properties" docked placement="inline-end" size="1/2" heading="Eigenschaften">
+    <p class="m-0">Eigenschaften des ausgewählten Blöcke.</p>
+  </sf-drawer>
+</div>

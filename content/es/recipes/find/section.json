@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Buscar y seleccionar",
+  "navigation": {
+    "order": 20
+  }
+}

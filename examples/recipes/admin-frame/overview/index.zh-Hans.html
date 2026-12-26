@@ -1,0 +1,22 @@
+<div class="frame" data-sf-density="compact">
+  <aside class="frame-side" aria-label="后台栏目">
+    <div class="frame-brand"><span class="sf-icon" aria-hidden="true">deployed_code</span>shop.example.com</div>
+    <sf-menu data-menu="admin" label="后台栏目" appearance="navigation" current="pages"></sf-menu>
+  </aside>
+  <div class="frame-main">
+    <div class="frame-bar">
+      <sf-button-icon id="frame-toggle" icon="menu" appearance="ghost" scheme="on-surface" aria-label="栏目" aria-controls="frame-drawer"></sf-button-icon>
+      <span>shop.example.com</span>
+    </div>
+    <main class="frame-content">
+      <sf-header-page id="frame-head" heading="页面" count="148">
+        <sf-breadcrumbs slot="path" current="none" items='[{"label":"网站","href":"#site"}]'></sf-breadcrumbs>
+        <sf-button slot="actions" icon-start="add" text="创建页面"></sf-button>
+      </sf-header-page>
+      <sf-list id="frame-pages" label="页面" size="1/2"></sf-list>
+    </main>
+  </div>
+</div>
+<sf-drawer id="frame-drawer" placement="inline-start" heading="shop.example.com" controlled size="1/2" data-sf-density="compact">
+  <div slot="content"><sf-menu data-menu="admin" label="后台栏目" appearance="navigation" current="pages"></sf-menu></div>
+</sf-drawer>

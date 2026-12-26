@@ -193,7 +193,7 @@ form.prepend(alert);
 | Событие | `detail` | Когда приходит |
 |:---|:---|:---|
 | `sf-alert-action` | `{ action: string }` | Активирована кнопка действия ([data-action] или [data-alert-action]) внутри уведомления. Всплывает и с composed: true; не отменяемое. Уведомление остаётся. |
-| `sf-alert-close` | `{ reason: "close" \| "api" }` | Уведомление закрывается кнопкой закрытия или через dismiss()/close(). Всплывает и с composed: true; не отменяемое; после него элемент удаляется. |
+| `sf-alert-close` | `{ reason: "close" \| "api" }` | Кнопка закрытия и методы `dismiss()` и `close()` запрашивают закрытие. Событие всплывает и проходит через границу Shadow DOM (`composed: true`). Вызовите `event.preventDefault()`, чтобы оставить уведомление открытым. |
 
 ### О компоненте
 

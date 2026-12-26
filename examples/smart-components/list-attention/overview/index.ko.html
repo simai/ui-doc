@@ -1,0 +1,10 @@
+<sf-list-attention label="서버 상태">
+  <script type="application/json" data-sf-settings>
+    {"items": [
+      {"id": "backup", "status": "warning", "title": "최근 사이트 백업 실패", "text": "27 10월, 03:30 · 디스크 공간 부족", "action": {"label": "백업 열기", "href": "#backups"}},
+      {"id": "down", "status": "error", "title": "shop.ru 응답 없음", "text": "12 분, 코드 502", "action": {"label": "다시 시작", "event": "restart"}},
+      {"id": "cert", "status": "warning", "title": "인증서 posuda.ru 만료까지 남은 시간 6 일", "action": {"label": "연장", "href": "#cert"}},
+      {"id": "update", "status": "info", "title": "패널 업데이트 가능", "text": "변경 사항: 로그, 백업"}
+    ]}
+  </script>
+</sf-list-attention>

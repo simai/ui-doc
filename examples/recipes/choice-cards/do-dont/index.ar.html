@@ -1,0 +1,10 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-3 query-container">
+  <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — يظهر السعر والموعد بجانب اسم الخيار</span></figcaption>
+    <div class="flex-1 p-2"><sf-input-choice label="التوصيل" layout="list" value="pickup" items='[{"value":"courier","label":"التوصيل مع مندوب","price":"350 ر.س.","term":"2–3 أيام"},{"value":"pickup","label":"نقطة استلام","price":"150 ر.س.","term":"1–2 أيام"}]'></sf-input-choice></div>
+  </figure>
+  <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — السعر مخفي فيصعب اختيار الخيار المناسب</span></figcaption>
+    <div class="flex-1 p-2"><sf-dropdown label="التوصيل" search="false" options='[{"label":"التوصيل مع مندوب","value":"courier"},{"label":"نقطة استلام","value":"pickup","selected":true}]'></sf-dropdown></div>
+  </figure>
+</div>

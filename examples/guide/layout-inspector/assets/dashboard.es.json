@@ -1,0 +1,81 @@
+{
+  "schema": "simai.composition.document",
+  "schema_version": 1,
+  "id": "dashboard",
+  "profile": "ui-layout",
+  "locale": "es",
+  "root": {
+    "id": "page",
+    "type": "layout.page",
+    "slots": {
+      "default": [
+        {
+          "id": "summary",
+          "type": "layout.section",
+          "slots": {
+            "default": [
+              {
+                "id": "summary-title",
+                "type": "content.heading",
+                "data": {
+                  "level": 2,
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "Resumen"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "orders",
+                "type": "content.paragraph",
+                "data": {
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "Pedidos: 12. Este ejemplo utiliza datos estáticos."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "activity",
+          "type": "layout.section",
+          "slots": {
+            "default": [
+              {
+                "id": "activity-title",
+                "type": "content.heading",
+                "data": {
+                  "level": 2,
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "Actividad reciente"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "activity-text",
+                "type": "content.paragraph",
+                "data": {
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "Se ha recibido un nuevo pedido. El proyecto proporciona los datos."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

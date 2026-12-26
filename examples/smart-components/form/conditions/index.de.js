@@ -1,0 +1,23 @@
+const sfReady = () => (window.SF?.ready ? Promise.resolve(window.SF.ready) : new Promise((resolve) => window.addEventListener('sf-loader-init', () => resolve(window.SF), {once: true})));
+
+const start = async () => {
+  const SF = await sfReady();
+  await SF.whenDefined(['form']);
+  // Ein durch seine Bedingungen ausgeblendetes Feld wird nicht gesendet.
+  document.querySelector('#form-delivery').addEventListener('sf-form-submit', (event) => {
+    console.log('Absenden:', event.detail.value);
+  });
+};
+
+start();
+
+// Nur für das Beispiel: Der Dokumentations-Frame kann keine
+// Formulare absenden und der Browser meldet kein submit.
+// Der Klick auf die Schaltfläche übergibt submit an
+// das Formular. Auf der Website übernimmt das der Browser.
+document.addEventListener('click', (event) => {
+  const button = event.target.closest?.('sf-form [type="submit"]');
+  if (!button) return;
+  event.preventDefault();
+  button.form?.dispatchEvent(new Event('submit', {cancelable: true, bubbles: true}));
+}, true);

@@ -1,0 +1,12 @@
+<div class="flex flex-wrap gap-2">
+  <sf-button text="Menü löschen" appearance="outline" status="danger" data-sf-modal-open="confirm-window-menu"></sf-button>
+</div>
+
+<sf-modal modal-id="confirm-window-menu" heading="Menü „Hauptmenü“ löschen?" size="question">
+  <sf-confirm slot="content" id="confirm-window" appearance="window" status="danger"
+      question="Menü „Hauptmenü“ löschen?" confirm-id="menu-1" accept-text="Menü löschen"
+      consequence="Das Menü bleibt 30 Tage im Papierkorb und lässt sich in dieser Zeit wiederherstellen.">
+    <p slot="description">Das Menü verschwindet auf den Websites shop, b2b und blog. Die zwei Ansichten, die es verwenden, kehren zur Standardansicht zurück.</p>
+    <sf-checkbox slot="options" name="menu-now" label="Sofort löschen und Papierkorb überspringen"></sf-checkbox>
+  </sf-confirm>
+</sf-modal>

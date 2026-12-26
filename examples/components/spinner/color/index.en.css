@@ -1,0 +1,4 @@
+/* Set the public variable on the spinner or an ancestor to customize its color. */
+.spinner-error-ink {
+  --sf-loader--color: var(--sf-error);
+}

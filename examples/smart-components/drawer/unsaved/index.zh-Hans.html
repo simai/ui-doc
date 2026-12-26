@@ -1,0 +1,21 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container">
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="open" aria-controls="drawer-example-note">
+        <span class="sf-button-text-container">订单备注</span>
+      </button>
+    </div>
+    <p class="m-0" id="drawer-note-saved">备注：“请在送达前一小时致电”。</p>
+    <p class="m-0 color-on-surface-variant">打开面板，修改备注，再点击关闭按钮、按 Escape 或点击遮罩，观察未保存时的效果。</p>
+  </div>
+  <sf-drawer lang="zh-Hans" id="drawer-example-note" placement="inline-end" size="1/2" heading="订单备注">
+    <div class="flex flex-col gap-2">
+      <sf-input-textarea id="drawer-note-text" name="note" label="备注" value="请在送达前一小时致电"></sf-input-textarea>
+      <p class="m-0 color-error" id="drawer-note-warning" role="status"></p>
+    </div>
+    <div slot="footer">
+      <sf-button text="保存" id="drawer-note-save"></sf-button>
+      <sf-button text="放弃更改" appearance="ghost" scheme="on-surface" id="drawer-note-discard"></sf-button>
+    </div>
+  </sf-drawer>
+</div>

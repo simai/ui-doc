@@ -1,0 +1,4 @@
+/* A lista abre abaixo do botão de ícone. A área do exemplo reserva espaço para ela. */
+.sf-dropdown-example-stage {
+  min-block-size: 26rem;
+}

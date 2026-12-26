@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <sf-slider id="slider-from-code" aria-label="ニュース" root-class="sf-slider--content">
+    <article slot="slide" class="radius-surface bg-primary-container p-2"><h3>ドキュメントの公開</h3><p>コンポーネント一覧はリリースマニフェストから構成されます。</p></article>
+    <article slot="slide" class="radius-surface bg-secondary-container p-2"><h3>新しいテーマ</h3><p>ダークテーマはサイトのすべてのページで利用可能です。</p></article>
+    <article slot="slide" class="radius-surface bg-tertiary-container p-2"><h3>チームの会議</h3><p>来季の作業計画を議論します。</p></article>
+  </sf-slider>
+  <div class="flex flex-wrap gap-2 items-cross-center">
+    <sf-button id="slider-from-code-prev" text="戻る" appearance="outline"></sf-button>
+    <sf-button id="slider-from-code-next" text="次に" appearance="outline"></sf-button>
+    <span id="slider-from-code-counter" role="status">1 / 3</span>
+  </div>
+</div>

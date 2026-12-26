@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-4">
+  <div class="flex items-cross-center gap-2">
+    <sf-settings look="drill" label="読み方の設定">
+      <sf-button-icon icon="tune" appearance="outline" scheme="on-surface" size="1/2" aria-label="読み方の設定"></sf-button-icon>
+      <script type="application/json" data-sf-settings>
+        {"items": [
+          {"id": "theme", "type": "choice", "text": "テーマ", "icon": "contrast", "value": "system", "options": [{"id": "system", "text": "システム設定に合わせる", "icon": "computer"}, {"id": "light", "text": "ライト", "icon": "light_mode"}, {"id": "dark", "text": "ダーク", "icon": "dark_mode"}]},
+          {"id": "lang", "type": "choice", "text": "言語", "icon": "translate", "value": "ru", "options": [{"id": "ru", "text": "ロシア語"}, {"id": "en", "text": "English"}, {"id": "de", "text": "Deutsch"}]},
+          {"id": "font", "type": "choice", "text": "テキストのサイズ", "icon": "format_size", "value": "m", "options": [{"id": "s", "text": "小さな"}, {"id": "m", "text": "通常"}, {"id": "l", "text": "大きな"}]},
+          {"id": "sound", "type": "switch", "text": "音", "icon": "volume_up", "value": true}
+        ]}
+      </script>
+    </sf-settings>
+    <span class="text-1/2 color-on-surface-variant">読み方の設定</span>
+  </div>
+</div>

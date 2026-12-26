@@ -1,0 +1,4 @@
+/* 例のフレーム内の開いたパネルの場所. */
+.page-site-header-room {
+  min-block-size: var(--sf-g2);
+}

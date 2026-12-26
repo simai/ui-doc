@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="Intervalo de datas" presets="today,yesterday,last-7-days,last-30-days,this-month,last-month" locale="en"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">Não seleccionado: o campo mostra o formato da data para a língua actual</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="Intervalo de datas" start-value="2024-09-01" end-value="2026-11-14" invalid error-message="Para um relatório de dois anos, abra Sumário." locale="en"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">Erro: o intervalo excede um ano</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="Intervalo de datas" start-value="2026-10-01" end-value="2026-10-31" readonly locale="en"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">Somente leitura: o relatório define o intervalo e o calendário permanece fechado</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="tiles" aria-busy="true">
+      <div class="flex flex-col gap-1/4 p-1 radius-surface border border-outline-variant"><sf-skeleton size="1/2" width="40%"></sf-skeleton><sf-skeleton size="2" width="60%"></sf-skeleton></div>
+      <div class="flex flex-col gap-1/4 p-1 radius-surface border border-outline-variant"><sf-skeleton size="1/2" width="40%"></sf-skeleton><sf-skeleton size="2" width="60%"></sf-skeleton></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Recalculando: os marcadores correspondem ao tamanho dos números do relatório</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-empty-state kind="nothing-found" size="1/2" heading="Nenhuma ordem neste período" text="Escolha um intervalo mais longo ou selecione “No mês passado”."></sf-empty-state>
+    <figcaption class="text-1/2 color-on-surface-variant">Vazio: explicar por que não há resultados e o que tentar</figcaption>
+  </figure>
+</div>

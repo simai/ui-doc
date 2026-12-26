@@ -1,0 +1,15 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page lang="ja" id="first-header" heading="商品">
+      <sf-breadcrumbs lang="ja" slot="path" aria-label="ページへのパス" items='[{"label":"ショップ","href":"#shop"},{"label":"商品"}]'></sf-breadcrumbs>
+      <div slot="actions" id="first-add" hidden><sf-button lang="ja" icon-start="add" text="商品を追加する"></sf-button></div>
+    </sf-header-page>
+    <div id="first-empty" class="flex flex-col items-cross-center p-y-4 radius-surface border border-outline-variant">
+      <sf-empty-state lang="ja" id="first-state" kind="no-data" size="2" heading-level="2" heading="商品はまだない。" text="商品を最初に追加する - 店が注文を受け取る.">
+        <sf-button lang="ja" slot="actions" icon-start="add" text="商品を追加する"></sf-button>
+      </sf-empty-state>
+    </div>
+    <sf-list lang="ja" id="first-list" label="商品" hidden></sf-list>
+    <div><sf-button lang="ja" id="first-reset" appearance="outline" scheme="on-surface" icon-start="restart_alt" text="まずは始める" hidden></sf-button></div>
+  </div>
+</div>

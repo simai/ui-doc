@@ -1,0 +1,38 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">Réglages de la ligne</span>
+    <div class="flex flex-col gap-2 p-3 radius-surface border border-outline-variant">
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>Sites</span><span class="text-1/2 color-on-surface-variant">3 Sortie de 5</span></div>
+        <sf-progress-bar inline meter value="60" warning-at="80" error-at="95" label="Sites" value-text="60 %, 3 Sortie de 5 sites"></sf-progress-bar>
+      </div>
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>Position</span><span class="text-1/2 color-on-surface-variant">7,4 Sortie de 10 Go</span></div>
+        <sf-progress-bar inline meter value="74" warning-at="80" error-at="95" label="Position" value-text="74 %, 7,4 Sortie de 10 Go"></sf-progress-bar>
+      </div>
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>Utilisateurs</span><span class="text-1/2 color-on-surface-variant">19 Sortie de 20 · une place disponible</span></div>
+        <sf-progress-bar inline meter value="95" warning-at="80" error-at="95" label="Utilisateurs" value-text="95 %, 19 Sortie de 20 utilisateurs"></sf-progress-bar>
+      </div>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">Menu du compte</span>
+    <div role="list" class="max-w-g4 radius-surface border border-outline-variant">
+      <sf-list-item kind="icon" icon="cloud" text="Forfait « Business »" supporting="Places restantes 2,6 Go"><span slot="trailing"><sf-progress-bar inline meter value="74" warning-at="80" error-at="95" label="Forfait « Pro », utilisation" value-text="74 %, Il reste 2,6 Go"></sf-progress-bar></span></sf-list-item>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">Tableau des sites</span>
+    <div class="overflow-x-auto">
+      <table class="table m-bottom-0">
+        <thead><tr><th>Site</th><th>Position</th><th>Trafic</th></tr></thead>
+        <tbody>
+          <tr><td>boutique.example</td><td><sf-progress-bar inline meter value="62" warning-at="80" error-at="95" label="boutique.example, stockage" value-text="62 %, 3,1 Sortie de 5 Go"></sf-progress-bar></td><td><sf-progress-bar inline meter value="40" warning-at="80" error-at="95" label="boutique.example, trafic" value-text="40 %, 40 Sortie de 100 Go"></sf-progress-bar></td></tr>
+          <tr><td>blog.example.org</td><td><sf-progress-bar inline meter value="86" warning-at="80" error-at="95" label="blog.example.org, stockage" value-text="86 %, 4,3 Sortie de 5 Go"></sf-progress-bar></td><td><sf-progress-bar inline meter value="7" warning-at="80" error-at="95" label="blog.example.org, trafic" value-text="7 %, 7 Sortie de 100 Go"></sf-progress-bar></td></tr>
+          <tr><td>docs.example.org</td><td><sf-progress-bar inline meter value="98" warning-at="80" error-at="95" label="docs.example.org, stockage" value-text="98 %, 4,9 Sortie de 5 Go"></sf-progress-bar></td><td><sf-progress-bar inline meter value="55" warning-at="80" error-at="95" label="docs.example.org, trafic" value-text="55 %, 55 Sortie de 100 Go"></sf-progress-bar></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

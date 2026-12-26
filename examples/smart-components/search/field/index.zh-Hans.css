@@ -1,0 +1,4 @@
+/* 搜索窗口在当前示例的 data-sf-overlay-container 内打开，仅覆盖此区域。 */
+[data-sf-overlay-container] {
+  min-block-size: 28rem;
+}

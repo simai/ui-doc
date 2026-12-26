@@ -1,0 +1,39 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="تحديث لوحة القيادة" hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "backup", "title": "النسخ الاحتياطي", "state": "done", "duration": 42000},
+            {"id": "update", "title": "تحديث لوحة القيادة", "state": "done", "duration": 3723000},
+            {"id": "check", "title": "التحقّق", "state": "skipped"}
+          ], "result-text": "تم تحديث لوحة التحكم"}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">تم</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="إنشاء موقع «أدوات المائدة المنزلية»" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "dns", "title": "عنوان الموقع الإلكتروني", "state": "done", "duration": 1200},
+            {"id": "files", "title": "ملفات الموقع", "state": "failed", "duration": 64000, "text": "مساحة القرص غير كافية"},
+            {"id": "db", "title": "قاعدة بيانات", "state": "skipped"}
+          ], "result-text": "مساحة القرص غير كافية: حر 2 GB وحاول مرة أخرى."}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">فشل</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="استيراد كتالوج" run-state="cancelled" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "read", "title": "ملف القراءة", "state": "done", "duration": 3000},
+            {"id": "rows", "title": "تحميل المنتجات", "state": "waiting"}
+          ]}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">run-state="cancelled"</span>
+    </div>
+  </div>
+</div>

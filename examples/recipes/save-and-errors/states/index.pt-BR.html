@@ -1,0 +1,36 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Abertura do registro: os placeholders ocupam os campos</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="Salvar"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Cancelar"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">O botão ocupado impede uma segunda submissão</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="URL da página" invalid error-message="Use letras A–Z, números e hífens apenas." default-value="promoção de outono"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">Um erro: concentre o campo diretamente sem mostrar um resumo</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Não salvo: 12 erros" supporting-text="Verifique as guias Geral, Pesquisa e Acesso para encontrar erros." action-text="Ir para o primeiro erro" action="first"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Múltiplos erros: mostrar um resumo e link para o primeiro</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Ana Costa editou este recorde às 14:32" supporting-text="Suas mudanças ainda estão na forma e não foram salvas." action-text="Ver a versão dela" action="theirs" secondary-action-text="Salvar a minha versão" secondary-action="mine"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Edição em conflito: oferecer duas ações</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="Não salvo: sem conexão" supporting-text="Suas mudanças ainda estão na forma." action-text="Tentar novamente" action="retry" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Offline: o brinde fica até ser descartado e o formulário mantém suas edições</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="warning" heading="Apenas um editor de seção pode editar este registro" supporting-text="Você pode ler os campos, mas não pode mudá-los."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Acesso somente leitura: mostrar campos de alerta e somente leitura</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="Salvo" action-text="Desfazer" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Gravado: a mensagem fecha após 5 segundos</span>
+    </div>
+  </div>
+</div>

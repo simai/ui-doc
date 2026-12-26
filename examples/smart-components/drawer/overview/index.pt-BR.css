@@ -1,0 +1,5 @@
+/* Neste exemplo, os painéis são abertos dentro do próprio bloco
+   (data-sf-overlay-container) a altura dele. */
+[data-sf-overlay-container] {
+  min-block-size: 24rem;
+}

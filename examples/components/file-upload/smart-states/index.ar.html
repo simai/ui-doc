@@ -1,0 +1,10 @@
+<sf-file-upload link-text="إضافة ملفات" text="" aria-label="إضافة ملفات"></sf-file-upload>
+<script>
+  customElements.whenDefined('sf-file-upload').then(() => {
+    document.querySelector('sf-file-upload').setItems([
+      { name: 'presentation.pdf', fileSize: '٢٫٤ ميغابايت', progress: 65, state: 'process' },
+      { name: 'logo.svg', fileSize: '84 كيلوبايت', progress: 100, state: 'done' },
+      { name: 'archive.zip', fileSize: '8,1 ميغابايت', state: 'error', errorMessage: 'إعادة المحاولة' },
+    ]);
+  });
+</script>

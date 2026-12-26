@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Cor da marca" value="" swatches="#0b57d0|Azul SIMAI, #e8a33d|Logo, #1a7f37|Verde" target="#sample-empty" clearable></sf-input-color>
+    <div class="sample" id="sample-empty"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Bombas para casa e jardim</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Não seleccionado. Utilizar SIMAI</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Cor da marca" value="#f2c94c" swatches="#0b57d0|Azul SIMAI, #e8a33d|Logo, #1a7f37|Verde" target="#sample-light" clearable></sf-input-color>
+    <div class="sample" id="sample-light"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Bombas para casa e jardim</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Cor da luz: o cabeçalho usa texto escuro e a nota abaixo do campo explica a escolha da cor</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Cor da marca" value="#1a7f37" target="#sample-dark" clearable></sf-input-color>
+    <div class="sample theme-dark bg-surface-page color-on-surface" id="sample-dark"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Bombas para casa e jardim</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Tema do site escuro: a pré-visualização mostra a mesma cor no modo escuro</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/2" aria-busy="true"><sf-skeleton size="1/2" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8"></sf-skeleton><sf-skeleton kind="rounded" height="b4"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Loading: o campo e a pré-visualização mantêm seu espaço</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="error" heading="As mudanças de aparência não foram salvas" supporting-text="O servidor não respondeu. Seu site ainda está usando suas cores anteriores. Selecione Salvar para tentar novamente."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">Erro de salvamento: a seleção é preservada e o site ao vivo não muda</figcaption>
+  </figure>
+</div>

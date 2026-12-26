@@ -1,0 +1,38 @@
+<div class="grid grid-col-1 cq-lg:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Sections" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton size="3" width="40%"></sf-skeleton><sf-list label="Pages" size="1/2" loading></sf-list></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">First paint: the server sends the menu immediately. Only the content has a placeholder</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Sections" appearance="navigation" current="orders"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Orders"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Store","href":"#shop"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="no-data" size="1/2" icon="shopping_bag" heading="No orders yet" text="Orders will appear here when a customer places the first one."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Empty section: the frame stays in place and the content explains how to get started</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Sections" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Pages"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Website","href":"#site"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="error" size="1/2" heading="Couldn’t load the pages" text="The server didn’t respond. Other sections are still available."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Error: the menu still works. Only the content failed to load</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="admin" label="Sections" appearance="navigation" current="filters" search></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Water filters" count="36"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Catalog","href":"#c"},{"label":"Home and garden equipment","href":"#c1"},{"label":"Water supply","href":"#c2"},{"label":"Water treatment","href":"#c3"},{"label":"Under-sink and whole-house filters","href":"#c4"}]'></sf-breadcrumbs></sf-header-page>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Many items: search above the column and collapse the middle of long breadcrumb trails into “…”</figcaption>
+  </figure>
+</div>

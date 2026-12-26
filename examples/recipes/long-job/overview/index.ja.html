@@ -1,0 +1,13 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented lang="ja" id="job-state" size="1/2" aria-label="何が起こるか" value="running"
+    items='[{"value":"running","label":"来る"},{"value":"unknown","label":"量不明"},{"value":"partial","label":"間違いと"},{"value":"failed","label":"失敗した。"},{"value":"done","label":"完了"}]'></sf-segmented></div>
+  <div id="job-place" class="max-w-g8">
+    <sf-progress-run lang="ja" id="job" label="プラスからの輸入品_11月.xlsx」" caption="カタログ「電子」 · 発射された 14:02"
+      unit="商品|商品|商品" cancelable pausable minimizable retryable hideable></sf-progress-run>
+  </div>
+  <p id="job-hidden" class="m-0 text-1/2 color-on-surface-variant" hidden>カードが隠され、輸入雑誌に残った。.</p>
+  <p id="job-live" class="sr-only" role="status"></p>
+  <div id="job-corner" class="job-corner" hidden>
+    <sf-progress-run lang="ja" id="job-notice" look="notice" label="商品のインポート" unit="商品|商品|商品" cancelable></sf-progress-run>
+  </div>
+</div>

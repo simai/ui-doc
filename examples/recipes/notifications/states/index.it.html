@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Nessuna notifica" text="Ordini, risposte e promemoria appariranno qui."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Nessuna notifica</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="No notifiche non lette" text="Tutte le notifiche contrassegnate come lette."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="Mostra tutti"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Niente di non letto: ritorno a tutte le notifiche</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex"><sf-button-icon icon="notifications" appearance="ghost" scheme="on-surface" badge-count="3" badge-label="3 non letto" aria-label="Notifiche"></sf-button-icon></div>
+      <span class="text-1/2 color-on-surface-variant">Oggetti non letti: mostra un conteggio sulla campana</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="Caricamento">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Caricamento: righe di scheletro</span>
+    </div>
+  </div>
+</div>

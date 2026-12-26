@@ -1,0 +1,19 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container">
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-help">
+        <span class="sf-button-text-container">도구 설명</span>
+      </button>
+    </div>
+    <label class="sf-input sf-input--size-1 sf-input--bordered flex flex-col">
+      <span class="sf-input-label flex"><span class="sf-input-text">페이지 제목</span></span>
+      <span class="sf-input-field items-cross-center transition flex">
+        <input type="text" name="title" value="봄 할인 행사">
+      </span>
+    </label>
+    <p class="m-0">도움말을 열고 계속 입력하세요. 배경을 가리지 않는 패널이 위에 겹치며 입력란을 계속 사용할 수 있습니다.</p>
+  </div>
+  <sf-drawer id="drawer-example-help" modal="false" placement="inline-end" size="1/2" heading="도구 설명">
+    <p class="m-0">브라우저 탭과 검색 결과에 표시할 제목입니다.</p>
+  </sf-drawer>
+</div>

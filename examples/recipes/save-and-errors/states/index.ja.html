@@ -1,0 +1,36 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton lang="ja" kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">読み込み中：入力欄の位置にスケルトンを表示</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button lang="ja" loading text="保存する"></sf-button><sf-button lang="ja" appearance="ghost" scheme="on-surface" text="キャンセル"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">保存中：ボタンの二重押しを防ぐ</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input lang="ja" label="ページの URL" invalid error-message="ラテン語の文字、数字、デフス." default-value="秋のセール"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">エラーが1件：概要を省き、該当欄にフォーカス</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert lang="ja" status="error" heading="保存できませんでした：エラーが12件あります" supporting-text="エラーフィールド - 「基本」、「検索」、「アクセス」のタブに」." action-text="最初のエラーへ" action="first"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">エラーが複数：概要と先頭のエラーへのリンクを表示</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert lang="ja" status="warning" heading="キャラクターはアンナ・コトーヴァを変更した。 14:32" supporting-text="変更は保存されていません。入力内容はフォームに残っています。" action-text="バージョンを表示する" action="theirs" secondary-action-text="自分の変更を保存" secondary-action="mine"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">ほかの利用者も編集した場合：二つの操作を提示</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast lang="ja" status="error" heading="保存できませんでした：ネットワークに接続できません" supporting-text="編集内容はフォームに残っています。" action-text="再試行" action="retry" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">接続エラー：通知は閉じるまで表示し、編集内容を保持</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert lang="ja" status="warning" heading="この記事を編集できるのは編集者だけ。" supporting-text="読書に開かれたフィールド."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">権限がない場合：通知を表示し、入力欄を読み取り専用にする</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast lang="ja" status="success" heading="保存済み" action-text="キャンセルする" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">保存完了：通知は5秒後に自動で消える</span>
+    </div>
+  </div>
+</div>

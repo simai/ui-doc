@@ -1,0 +1,37 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Correcto</b> — el color solo aparece cuando se cruza un umbral</span></figcaption>
+      <div class="flex-1 p-2">
+        <div class="sf-tile-metric-grid">
+          <sf-tile-metric size="1/2" label="Pedidos" value="214" previous="236" format="integer" period-text="respecto a la semana pasada"></sf-tile-metric>
+          <sf-tile-metric size="1/2" label="Disco" value="91" max="100" format="integer" unit="GB" warning-at="80" error-at="95" hint="Espacio insuficiente"></sf-tile-metric>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Incorrecto</b> — verde en todas las tarjetas y cifras sin comparación</span></figcaption>
+      <div class="flex-1 p-2">
+        <div class="sf-tile-metric-grid">
+          <sf-tile-metric size="1/2" label="Pedidos" value="214" format="integer" status="success" hint="Todo en orden"></sf-tile-metric>
+          <sf-tile-metric size="1/2" label="Disco" value="91" format="integer" unit="GB" status="success" hint="Todo en orden"></sf-tile-metric>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Correcto</b> — incidencias en una lista, con las más graves primero</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-attention label="Requiere atención">
+          <script type="application/json" data-sf-settings>{"items": [{"id": "a", "status": "error", "title": "No se ha creado la copia de seguridad", "action": {"label": "Abrir", "href": "#backups"}}, {"id": "b", "status": "warning", "title": "El certificado caduca en 5 días"}]}</script>
+        </sf-list-attention>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Incorrecto</b> — una pila de avisos de colores desplaza toda la pantalla</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-alert status="error" title="No se ha creado la copia de seguridad"></sf-alert>
+        <sf-alert status="warning" title="El certificado caduca en 5 días"></sf-alert>
+      </div>
+    </figure>
+  </div>
+</div>

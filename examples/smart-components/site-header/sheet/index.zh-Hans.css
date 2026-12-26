@@ -1,0 +1,4 @@
+/* 在示例框中为展开的面板预留空间。 */
+.page-site-header-room {
+  min-block-size: var(--sf-g2);
+}

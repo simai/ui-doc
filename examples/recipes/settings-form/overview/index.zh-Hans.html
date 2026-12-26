@@ -1,0 +1,43 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="网站设置">
+      <sf-breadcrumbs slot="path" aria-label="当前页面路径" items='[{"label":"网站","href":"#sites"},{"label":"北风商店","href":"#site"},{"label":"设置"}]'></sf-breadcrumbs>
+    </sf-header-page>
+    <form id="settings-form" class="flex flex-col gap-3 max-w-h0" novalidate>
+      <section class="sf-card" aria-labelledby="settings-main">
+        <h2 id="settings-main" class="m-0 text-1 weight-medium">基本设置</h2>
+        <sf-input id="settings-name" name="name" label="网站名称" required default-value="北风商店" error-message="请输入网站名称，此名称会显示在浏览器标签页和搜索结果中"></sf-input>
+        <sf-input name="domain" label="地址" input-type="url" default-value="https://northwind.example.com" hint="访客通过此地址访问网站"></sf-input>
+        <sf-input-textarea name="description" label="描述" rows="3" hint="供搜索引擎使用的两三句话"></sf-input-textarea>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-access">
+        <h2 id="settings-access" class="m-0 text-1 weight-medium">访问权限</h2>
+        <fieldset class="border-0 p-0 m-0 flex flex-col gap-2">
+          <legend class="p-0 m-bottom-1 text-1/2 color-on-surface-variant">谁可以访问网站</legend>
+          <sf-radio name="access" value="all" label="所有访客" checked></sf-radio>
+          <sf-radio name="access" value="link" label="仅通过链接访问" description="网站不会出现在搜索结果中"></sf-radio>
+          <sf-radio name="access" value="none" label="不对外开放" description="访客将看到“网站维护中”页面"></sf-radio>
+        </fieldset>
+        <sf-checkbox name="index" label="允许搜索引擎收录" checked></sf-checkbox>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-address">
+        <h2 id="settings-address" class="m-0 text-1 weight-medium">邮寄地址</h2>
+        <sf-input name="street" label="街道、门牌号" default-value="中山路12"></sf-input>
+        <div class="flex flex-wrap gap-1">
+          <div class="flex-auto w-f6"><sf-input name="city" label="城市" default-value="杭州"></sf-input></div>
+          <div class="w-e6"><sf-input name="postcode" label="邮政编码" inputmode="numeric" default-value="420111"></sf-input></div>
+        </div>
+      </section>
+      <section class="sf-card" aria-labelledby="settings-notify">
+        <h2 id="settings-notify" class="m-0 text-1 weight-medium">通知</h2>
+        <sf-checkbox name="notify-down" label="网站无响应" description="发送邮件和即时消息" checked></sf-checkbox>
+        <sf-checkbox name="notify-ssl" label="证书即将到期" description="到期前 14 天"></sf-checkbox>
+      </section>
+      <div class="flex flex-wrap gap-2">
+        <sf-button native-type="submit" text="保存"></sf-button>
+        <sf-button native-type="reset" appearance="ghost" scheme="on-surface" text="取消"></sf-button>
+      </div>
+    </form>
+  </div>
+  <div id="settings-toasts" class="fixed block-end-b6 inline-end-b6 z-9 flex flex-col gap-2" role="status"></div>
+</div>

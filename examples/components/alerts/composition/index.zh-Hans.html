@@ -1,0 +1,68 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-3">
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--info sf-alert--default flex items-start">
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">仅标题</div>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-alert-text</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--info sf-alert--default flex items-start">
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">标题</div>
+          <div class="sf-alert-supporting-text">标题下方的说明与标题字号相同。</div>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-alert-text + sf-alert-supporting-text</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--info sf-alert--default flex items-start">
+      <i class="sf-icon" aria-hidden="true">info</i>
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">带图标</div>
+          <div class="sf-alert-supporting-text">图标使用对应状态的颜色。</div>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-icon 位于 sf-alert-wrap 前</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--warning sf-alert--default flex items-start">
+      <i class="sf-icon" aria-hidden="true">warning</i>
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">有未保存的更改</div>
+          <div class="sf-alert-supporting-text">退出前请保存更改。</div>
+        </div>
+        <div class="sf-alert-buttons flex flex-wrap items-center">
+          <button type="button" class="sf-button sf-button--tonal sf-button--on-surface sf-button--size-1 sf-button--height-low" data-action="save"><span class="sf-button-text-container">保存</span></button>
+          <button type="button" class="sf-button sf-button--ghost sf-button--on-surface sf-button--size-1 sf-button--height-low" data-action="discard"><span class="sf-button-text-container">放弃保存</span></button>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-alert-wrap 内的 sf-alert-buttons</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--success sf-alert--default flex items-start">
+      <i class="sf-icon" aria-hidden="true">check_circle</i>
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">文件已上传</div>
+          <div class="sf-alert-supporting-text">点击关闭按钮即可移除此通知。</div>
+        </div>
+      </div>
+      <button type="button" class="sf-icon-button sf-icon-button--close sf-icon-button--ghost sf-icon-button--on-surface sf-icon-button--size-1 sf-icon-button--height-low flex items-cross-center" data-close aria-label="关闭通知">
+        <span class="sf-close sf-close--size-1 flex content-main-center items-center" aria-hidden="true"><span class="sf-close-icon"></span></span>
+      </button>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">关闭按钮是块内最后一个子元素</span>
+    </div>
+  </div>
+</div>

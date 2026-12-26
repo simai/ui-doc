@@ -1,0 +1,17 @@
+<div class="flex flex-col gap-3">
+  <sf-alert-bar label="위험">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "disk", "level": "error", "text": "디스크 사용률 98%: 사이트가 파일과 데이터베이스를 저장할 수 없게 됩니다.", "source": "서버", "action": {"label": "공간 확보", "href": "#disk"}}]}
+    </script>
+  </sf-alert-bar>
+  <sf-alert-bar label="경고">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "backup", "level": "warning", "text": "최근 사이트 백업 실패.", "source": "온라인 상점", "action": {"label": "백업 열기", "href": "#backups"}, "acknowledge": {"label": "읽음"}}]}
+    </script>
+  </sf-alert-bar>
+  <sf-alert-bar label="정보">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "update", "level": "info", "text": "새 패널 버전을 사용할 수 있습니다 0.3.1.", "source": "업데이트", "action": {"label": "보기", "href": "#update"}}]}
+    </script>
+  </sf-alert-bar>
+</div>

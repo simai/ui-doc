@@ -1,0 +1,17 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>推荐</b> ：部分失败时显示警告、错误数量和下一步操作</span></figcaption>
+      <div class="flex flex-1 flex-col p-2">
+        <sf-progress-run label="导入商品" unit="件商品" total="12000" value="12000" run-state="partial" errors-total="18" retryable
+          result-text="18 行导入失败，请更正后重试失败的行"></sf-progress-run>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>不推荐</b> ：18 行未导入却显示“已完成”，顾客会先于操作人员发现问题</span></figcaption>
+      <div class="flex flex-1 flex-col p-2">
+        <sf-progress-run label="导入商品" unit="件商品" total="12000" value="12000" run-state="done" result-text="已成功完成"></sf-progress-run>
+      </div>
+    </figure>
+  </div>
+</div>

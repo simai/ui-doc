@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="日期范围" presets="today,yesterday,last-7-days,last-30-days,this-month,last-month" locale="zh-CN"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">尚未选择日期范围：字段显示当前语言的日期格式</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="日期范围" start-value="2024-09-01" end-value="2026-11-14" invalid error-message="最多可选一年，需要查看两年数据时请打开“汇总”。" locale="zh-CN"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">错误：日期范围超过一年</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="日期范围" start-value="2026-10-01" end-value="2026-10-31" readonly locale="zh-CN"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">只读：日期范围由报表决定，无法打开日历</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="tiles" aria-busy="true">
+      <div class="flex flex-col gap-1/4 p-1 radius-surface border border-outline-variant"><sf-skeleton size="1/2" width="40%"></sf-skeleton><sf-skeleton size="2" width="60%"></sf-skeleton></div>
+      <div class="flex flex-col gap-1/4 p-1 radius-surface border border-outline-variant"><sf-skeleton size="1/2" width="40%"></sf-skeleton><sf-skeleton size="2" width="60%"></sf-skeleton></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">重新计算：数字暂时替换为同尺寸骨架</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-empty-state kind="nothing-found" size="1/2" heading="此期间暂无订单" text="请延长日期范围或选择“上月”。"></sf-empty-state>
+    <figcaption class="text-1/2 color-on-surface-variant">空状态：说明此期间没有数据，并给出下一步操作</figcaption>
+  </figure>
+</div>

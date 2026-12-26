@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-4">
+  <sf-header-site collapse="md">
+    <a slot="brand" href="#home"><span class="weight-medium">Technoprom</span></a>
+    <sf-menu label="Site sections: line indicator" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" indicator="line" current="pumps" items='[
+      {"id": "catalog", "label": "Catalog", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "Pumping equipment", "href": "#pumps"},
+        {"id": "valves", "label": "Pipeline fittings", "href": "#valves"}
+      ]},
+      {"id": "services", "label": "Services", "href": "#services"},
+      {"id": "projects", "label": "Projects", "href": "#projects"},
+      {"id": "contacts", "label": "Contacts", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+  <sf-header-site collapse="md" style="--sf-site-header-border-color: var(--sf-transparent)">
+    <a slot="brand" href="#home"><span class="weight-medium">Technoprom</span></a>
+    <sf-menu label="Site sections: filled indicator" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" indicator="fill" current="pumps" items='[
+      {"id": "catalog", "label": "Catalog", "href": "#catalog", "children": [
+        {"id": "pumps", "label": "Pumping equipment", "href": "#pumps"},
+        {"id": "valves", "label": "Pipeline fittings", "href": "#valves"}
+      ]},
+      {"id": "services", "label": "Services", "href": "#services"},
+      {"id": "projects", "label": "Projects", "href": "#projects"},
+      {"id": "contacts", "label": "Contacts", "href": "#contacts"}
+    ]'></sf-menu>
+  </sf-header-site>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

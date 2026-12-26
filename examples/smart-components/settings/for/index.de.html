@@ -1,0 +1,19 @@
+<div class="flex flex-col gap-4">
+  <div class="flex items-cross-center gap-2">
+    <sf-button id="table-view-settings" icon-start="tune" text="Ansicht" appearance="outline" scheme="on-surface" size="1/2"></sf-button>
+  </div>
+  <sf-settings for="table-view-settings" look="rows" label="Tabellenansicht">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"type": "group", "text": "Tabellenansicht", "items": [
+          {"id": "density", "type": "choice", "text": "Dichte", "value": "normal", "options": [{"id": "compact", "text": "Kompakt"}, {"id": "normal", "text": "Standard"}]},
+          {"id": "align", "type": "choice", "text": "Ausrichtung", "value": "start", "options": [{"id": "start", "text": "Linksbündig", "icon": "format_align_left"}, {"id": "center", "text": "Zentriert", "icon": "format_align_center"}, {"id": "end", "text": "Rechtsbündig", "icon": "format_align_right"}]},
+          {"id": "wrap", "type": "switch", "text": "Zeilen umbrechen", "value": false},
+          {"id": "stripes", "type": "switch", "text": "Abwechselnde Zeilenfarben", "value": true}
+        ]},
+        {"type": "separator"},
+        {"id": "scale", "type": "range", "text": "Zoom", "value": 100, "min": 80, "max": 140, "step": 10, "unit": "%"}
+      ]}
+    </script>
+  </sf-settings>
+</div>

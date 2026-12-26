@@ -3407,7 +3407,7 @@
         "ui.avatar": {
             "provider": "larena/ui",
             "provider_revision": "4b055d09926fec4c32f2ae43b2e7e0a6f64d7663",
-            "sha256": "19c616a40b1bca3ee5bda8be30f4f5ba916b5d7f3960f67fbbbfdf82269d8ca4",
+            "sha256": "00a77914baa0765238b26e0f36c8ca73f34f8ead0f70599ba4d3c2ac6c15af8c",
             "consumer_policy": {
                 "managed": [],
                 "blocked": [],
@@ -3420,7 +3420,7 @@
         "ui.badge": {
             "provider": "larena/ui",
             "provider_revision": "4b055d09926fec4c32f2ae43b2e7e0a6f64d7663",
-            "sha256": "1382584e5c095a89086a6f332f6a364f7fc72a74511404a2a1d818ebe913d316",
+            "sha256": "61f138f56182862a473c68cf58463469ea206289f87ca7989e1963228ca5ace6",
             "consumer_policy": {
                 "managed": [],
                 "blocked": [],
@@ -3446,7 +3446,7 @@
         "ui.button-copy": {
             "provider": "larena/ui",
             "provider_revision": "4b055d09926fec4c32f2ae43b2e7e0a6f64d7663",
-            "sha256": "651f1db000bd646501020f1bcac2e21b3ae3cc39dae0c4dba1eb15d8ff8a424c",
+            "sha256": "4fb709341b10a2a6935180e9010f551e82e1f77a96cb2342a85d79ffc780d29b",
             "consumer_policy": {
                 "managed": [],
                 "blocked": [],
@@ -3459,7 +3459,7 @@
         "ui.progress-bar": {
             "provider": "larena/ui",
             "provider_revision": "4b055d09926fec4c32f2ae43b2e7e0a6f64d7663",
-            "sha256": "c0ac3abaeed61179e9a7357a980b54bb3f7679254e4dea2c00adda1cd0d6c880",
+            "sha256": "0597247f4b4747c7c4a67f55d204fabc6c9c146bfa87512900d096ee30ac2fda",
             "consumer_policy": {
                 "managed": [],
                 "blocked": [],
@@ -3472,7 +3472,7 @@
         "ui.reference-link": {
             "provider": "larena/ui",
             "provider_revision": "4b055d09926fec4c32f2ae43b2e7e0a6f64d7663",
-            "sha256": "af4c958887f89e8e762416f685ae10c48c95142e7d567eac5101d3307c1a56dc",
+            "sha256": "12f9e68b1027755995653eb31ba09a953bff79ecc326ace137a595204dd9b119",
             "consumer_policy": {
                 "managed": [],
                 "blocked": [],
@@ -3485,7 +3485,7 @@
         "ui.tag": {
             "provider": "larena/ui",
             "provider_revision": "4b055d09926fec4c32f2ae43b2e7e0a6f64d7663",
-            "sha256": "b59713b7b7e827b5bbc8942e21ae1a5376d602937be1fbc0ffbc847a8586d8a5",
+            "sha256": "9d8f3df0e3556d5da13a56243ebadec6c57f94954b536263347d75e6684a5cb9",
             "consumer_policy": {
                 "managed": [],
                 "blocked": [],
@@ -3498,7 +3498,7 @@
         "ui.tooltip": {
             "provider": "larena/ui",
             "provider_revision": "4b055d09926fec4c32f2ae43b2e7e0a6f64d7663",
-            "sha256": "f6cd42adcbf672c6249900736f0ffa62dd338195b177dc822d5484c6dc4c3421",
+            "sha256": "965d67c323d702644a2a397a208f787da36b96415f0a9f1e6c112f9d7403b2db",
             "consumer_policy": {
                 "managed": [],
                 "blocked": [],

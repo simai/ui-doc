@@ -1,0 +1,29 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Tu carrito está vacío" text="Explora el catálogo: ya tenemos nuevos tés oolong."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Sin artículos: carrito vacío</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">Carga: se calcula el envío y las opciones reservan su espacio</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-alert status="warning" heading="No ofrecemos mensajería para esta dirección" supporting-text="Puedes elegir un punto de recogida o el correo postal."></sf-alert>
+      <sf-input-choice id="state-blocked" layout="list" label="Método de entrega"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Sin entrega en la dirección: se desactiva el método y se explica el motivo</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-invalid" layout="list" label="Método de pago" invalid error-message="Selecciona un método de pago."></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Error de campo: falta elegir el método</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-many" layout="list" label="Método de entrega"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">Seis métodos de entrega, todos en filas</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="Pedido n.º 48 215 confirmado" supporting-text="Hemos enviado los detalles por correo. El transportista llamará una hora antes."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Pedido confirmado</span>
+    </div>
+  </div>
+</div>

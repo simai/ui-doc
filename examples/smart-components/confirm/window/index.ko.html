@@ -1,0 +1,12 @@
+<div class="flex flex-wrap gap-2">
+  <sf-button text="메뉴 삭제" appearance="outline" status="danger" data-sf-modal-open="confirm-window-menu"></sf-button>
+</div>
+
+<sf-modal modal-id="confirm-window-menu" heading="다음 메뉴를 삭제할까요? 기본 메뉴?" size="question">
+  <sf-confirm slot="content" id="confirm-window" appearance="window" status="danger"
+      question="다음 메뉴를 삭제할까요? 기본 메뉴?" confirm-id="menu-1" accept-text="메뉴 삭제"
+      consequence="30 일 동안 메뉴를 휴지통에서 복원할 수 있습니다.">
+    <p slot="description">세 사이트에서 메뉴가 사라집니다: shop, b2b 및 blog. 이 메뉴를 참조하는 보기 두 개가 기본 보기로 돌아갑니다.</p>
+    <sf-checkbox slot="options" name="menu-now" label="휴지통을 거치지 않고 바로 삭제"></sf-checkbox>
+  </sf-confirm>
+</sf-modal>

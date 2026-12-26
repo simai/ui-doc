@@ -1,0 +1,35 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload size="1/2" link-text="اختر الملفات" text="أو اسحبها إلى هنا" formats="PDF أو JPG, حتى 20 ميغابايت"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">حالة فارغة: منطقة الرفع والصيغ المقبولة</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload id="state-unknown" size="1/2" link-text="اختر الملفات"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">النسبة غير معروفة بعد: شريط متحرك دون رقم</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload id="state-error" size="1/2" link-text="اختر الملفات"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">خطأ: اعرض السبب في سطر وزر «إعادة المحاولة»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run id="state-many" look="notice" label="رفع الصور" unit="ملفات" cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">ملفات كثيرة: اجمعها في لوحة بالزاوية — «N من M», متبقي، مع إمكانية الإلغاء</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run id="state-partial" look="notice" label="رفع الصور" unit="ملفات" retryable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">اكتمل الرفع بأخطاء: تبقى اللوحة حتى الإغلاق مع زر «إعادة المحاولة»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2">
+        <sf-progress-ring size="1/3" value="64" label="رفع عقد-التوريد-2026.pdf" value-text="64 %"></sf-progress-ring>
+        <span class="min-w-0">عقد-التوريد-2026.pdf <span class="color-on-surface-variant">· 1,4 من 2,2 ميغابايت</span></span>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">مرفق في رسالة محادثة: حلقة تقدّم بجوار اسم الملف</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload size="1/2" disabled link-text="اختر الملفات" supporting-text="يستطيع محرر القسم إضافة الملفات."></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">غياب الصلاحية: تُعطّل منطقة الرفع وتوضح السبب</span>
+    </div>
+  </div>
+</div>

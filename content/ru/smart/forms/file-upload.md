@@ -62,12 +62,7 @@ description: "Даёт выбрать или перетащить файлы и 
 
 `accept`, `multiple` • [справочник](#атрибуты)
 
-`accept` передаётся системному окну выбора и сужает список файлов в нём. Из
-перетащенных файлов компонент оставляет те, что названы в `accept`, а
-остальные сообщает событием `sf-file-upload-rejected`. Размер файла и его
-содержимое проверяйте в приложении и на сервере. `multiple` разрешает выбрать
-несколько файлов; без него из перетащенных берётся первый. Новый выбор
-заменяет список файлов.
+Атрибут `accept` задаёт типы файлов в системном окне выбора и при перетаскивании. Об отклонённых файлах сообщает событие `sf-file-upload-rejected`. Проверяйте размер и содержимое также в приложении и на сервере. С `multiple` новые файлы добавляются к прежним, а дубликаты пропускаются. В режиме одного файла новый принятый файл заменяет предыдущий.
 
 :::example {id="components/file-upload/smart-selection" label="PDF и Word"}
 :::
@@ -216,24 +211,19 @@ upload.onFileAdd((event) => add(event.detail.item));
 
 ### Отправка файлов
 
-Выбранные файлы не попадают в `FormData` формы: внутреннее поле выбора не
-имеет имени и очищается после каждого выбора. Берите объекты `File` из
-списка и отправляйте их своим запросом.
+При отправке формы поле с атрибутом `name` добавляет в `FormData` по одной записи под этим именем для каждого файла: объект `File` для выбранного файла или идентификатор для уже сохранённого. Отключённое поле и поле без имени пропускаются. Для отправки сразу после выбора задайте функцию `uploader`. В примере сервер возвращает JSON с полем `id`.
 
 ```js
 const upload = document.querySelector('sf-file-upload');
-upload.addEventListener('sf-file-upload-attach', async (event) => {
-  let items = event.detail.files;
-  for (const [index, item] of items.entries()) {
-    const body = new FormData();
-    body.append('file', item.file);
-    const ok = await fetch('/api/files', {method: 'POST', body}).then((response) => response.ok, () => false);
-    items = items.map((entry, position) => (position === index
-      ? {...entry, progress: 100, state: ok ? 'done' : 'error', errorMessage: ok ? '' : 'сервер не принял файл'}
-      : entry));
-    upload.setItems(items);
-  }
-});
+await customElements.whenDefined('sf-file-upload');
+upload.uploader = async (file, {signal}) => {
+  const body = new FormData();
+  body.append('file', file);
+  const response = await fetch('/api/files', {method: 'POST', body, signal});
+  if (!response.ok) throw new Error('Сервер не принял файл');
+  const {id} = await response.json();
+  return {value: id};
+};
 ```
 
 ### Импорт в браузере без сервера

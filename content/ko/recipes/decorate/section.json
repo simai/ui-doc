@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "화면 디자인",
+  "navigation": {
+    "order": 70
+  }
+}

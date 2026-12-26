@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="no-data" size="1/2" heading="通知なし" text="注文、回答、お知らせが届きます。."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">通知なし</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="nothing-found" size="1/2" heading="未読者はいない。" text="すべての通知が読みました。."><sf-button lang="ja" slot="actions" appearance="outline" scheme="on-surface" text="すべてを示す"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">未読:すべてを返す</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex"><sf-button-icon lang="ja" icon="notifications" appearance="ghost" scheme="on-surface" badge-count="3" badge-label="3 未読者" aria-label="通知"></sf-button-icon></div>
+      <span class="text-1/2 color-on-surface-variant">読み取れない:鐘の数</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="読み込み中">
+        <sf-skeleton lang="ja" kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton lang="ja" kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton lang="ja" kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">タグ: 準備ライン</span>
+    </div>
+  </div>
+</div>

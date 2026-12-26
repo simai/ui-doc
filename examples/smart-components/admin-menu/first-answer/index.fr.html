@@ -1,0 +1,38 @@
+<div class="page-menu">
+  <sf-admin-menu lang="fr" aria-label="Menu">
+    <script type="application/json" data-sf-settings>
+      {"first-answer": {
+        "revision": "1",
+        "current": "sites",
+        "items": [
+          {"key": "sites", "kind": "page", "level": "site", "label": "Sites", "icon": "language", "href": "#/sites"},
+          {"key": "server", "kind": "root", "level": "site", "label": "Serveur", "icon": "dns", "children": [
+            {"key": "server.services", "kind": "page", "level": "site", "label": "Services", "icon": "settings_applications", "href": "#/server/services"}
+          ]}
+        ],
+        "context": {
+          "title": "example.ru",
+          "subtitle": "PHP 8.3",
+          "status": {"text": "En service", "status": "success"},
+          "back": {"label": "Tous les sites", "href": "#/sites"},
+          "groups": [
+            {"label": null, "items": [
+              {"key": "site.overview", "label": "Vue d’ensemble", "href": "#/sites/example", "icon": "dashboard"},
+              {"key": "site.files", "label": "Fichiers", "href": "#/sites/example/files", "icon": "folder"},
+              {"key": "site.backups", "label": "Sauvegardes", "href": "#/sites/example/backups", "icon": "backup", "badge": {"text": "1", "status": "error"}}
+            ]},
+            {"label": "Plus", "items": [
+              {"key": "site.php", "label": "PHP et serveur web", "href": "#/sites/example/php", "icon": "code"}
+            ]}
+          ],
+          "current": "site.overview"
+        },
+        "person": {"name": "Anne Moreau", "language": "fr", "languages": [{"code": "fr", "native": "Français", "english": "Russian"}]}
+      }}
+    </script>
+  </sf-admin-menu>
+  <div class="page-content">
+    <p class="page-title">example.ru</p>
+    <p class="m-0 color-on-surface-variant">Le menu utilise la réponse intégrée à la page par le serveur. Il s’affiche sans squelette et sans port.</p>
+  </div>
+</div>

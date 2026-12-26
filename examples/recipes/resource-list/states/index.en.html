@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="No sites yet" text="Create your first site to see it here."><sf-button slot="actions" icon-start="add" text="Create site"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">No records yet: offer one action to create the first</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="No results" text="No sites match “blog 2023”."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="Show all"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">No results: show the query and how to return to all sites</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="Loading">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Loading: placeholder rows fill the list</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Couldn’t load the site list" supporting-text="The server didn’t respond. Try again." action-text="Retry" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Error: explain what happened and offer Retry</span>
+    </div>
+  </div>
+</div>

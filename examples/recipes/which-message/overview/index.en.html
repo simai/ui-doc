@@ -1,0 +1,41 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-1/3" role="group" aria-label="What happened?" id="what">
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="bar" text="Server disk full"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="alert" text="Section is read-only" pressed></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="toast" text="Record saved"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="form" text="Form errors"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="centre" text="Today’s activity"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="confirm" text="Delete section"></sf-button>
+  </div>
+  <div data-for="bar" hidden class="flex flex-col gap-1/2">
+    <sf-alert-bar id="msg-bar" size="1/2" label="Important notices"></sf-alert-bar>
+    <p class="m-0 text-1/2 color-on-surface-variant">A system bar reports a product-wide condition. It stays above the header until the issue is resolved.</p>
+  </div>
+  <div data-for="alert" class="flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="The Catalog section is read-only" supporting-text="Products are being moved to a new warehouse. Editing should be available again around 15:00."></sf-alert>
+    <p class="m-0 text-1/2 color-on-surface-variant">An alert describes a condition on this page or in this section. Place it at the top of the page.</p>
+  </div>
+  <div data-for="toast" hidden class="flex flex-col gap-1/2">
+    <div class="flex flex-wrap gap-1/3">
+      <sf-button id="msg-save" text="Save record"></sf-button>
+      <sf-button id="msg-offline" appearance="outline" scheme="on-surface" text="Save while offline"></sf-button>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">A toast gives brief feedback on an action. Success messages close automatically; errors stay until dismissed.</p>
+  </div>
+  <div data-for="form" hidden class="flex flex-col gap-1">
+    <sf-alert status="error" heading="Not saved: 2 errors" supporting-text="Correct the fields below." action-text="Go to first error" action="first"></sf-alert>
+    <sf-input id="msg-slug" label="Page URL" default-value="fall sale" invalid error-message="Use letters A–Z, numbers, and hyphens only."></sf-input>
+    <sf-input label="Search description" invalid error-message="Enter a search description."></sf-input>
+    <p class="m-0 text-1/2 color-on-surface-variant">Show a summary above the form and errors alongside their fields. Use a toast only when the save request didn’t reach the server.</p>
+  </div>
+  <div data-for="centre" hidden class="flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant bg-surface-card p-1/2">
+      <sf-list id="msg-centre" size="1/2" label="Today’s notifications"></sf-list>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">The notification center keeps a history. Open it from the menu in Larena’s admin interface.</p>
+  </div>
+  <div data-for="confirm" hidden class="flex flex-col gap-1/2">
+    <sf-confirm id="msg-confirm" status="danger" destructive appearance="card" question="Delete the Special offers section?" consequence="This will permanently delete its 24 records." accept-text="Delete section" decline-text="Cancel"></sf-confirm>
+    <p class="m-0 text-1/2 color-on-surface-variant">A confirmation asks the user to decide. The destructive action uses a filled button; Cancel receives focus.</p>
+  </div>
+</div>

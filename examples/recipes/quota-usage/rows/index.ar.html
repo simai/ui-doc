@@ -1,0 +1,38 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">صف الإعدادات</span>
+    <div class="flex flex-col gap-2 p-3 radius-surface border border-outline-variant">
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>المواقع</span><span class="text-1/2 color-on-surface-variant">3 من 5</span></div>
+        <sf-progress-bar inline meter value="60" warning-at="80" error-at="95" label="المواقع" value-text="60 %, 3 من 5 مواقع"></sf-progress-bar>
+      </div>
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>الموضع</span><span class="text-1/2 color-on-surface-variant">7,4 من 10 غيغابايت</span></div>
+        <sf-progress-bar inline meter value="74" warning-at="80" error-at="95" label="الموضع" value-text="74 %, 7,4 من 10 غيغابايت"></sf-progress-bar>
+      </div>
+      <div class="flex items-cross-center gap-2">
+        <div class="flex flex-col flex-1 min-w-0"><span>المستخدمون</span><span class="text-1/2 color-on-surface-variant">19 من 20 · بقي مقعد واحد</span></div>
+        <sf-progress-bar inline meter value="95" warning-at="80" error-at="95" label="المستخدمون" value-text="95 %, 19 من 20 مستخدمين"></sf-progress-bar>
+      </div>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">قائمة الحساب</span>
+    <div role="list" class="max-w-g4 radius-surface border border-outline-variant">
+      <sf-list-item kind="icon" icon="cloud" text="باقة «الأعمال»" supporting="المتبقي 2,6 غيغابايت"><span slot="trailing"><sf-progress-bar inline meter value="74" warning-at="80" error-at="95" label="باقة «الأعمال»، المستخدم" value-text="74 %, متبقٍ 2,6 غيغابايت"></sf-progress-bar></span></sf-list-item>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <span class="text-1/2 color-on-surface-variant">جدول المواقع</span>
+    <div class="overflow-x-auto">
+      <table class="table m-bottom-0">
+        <thead><tr><th>الموقع</th><th>الموضع</th><th>نقل البيانات</th></tr></thead>
+        <tbody>
+          <tr><td>shop.example.com</td><td><sf-progress-bar inline meter value="62" warning-at="80" error-at="95" label="shop.example.com, التخزين" value-text="62 %, 3,1 من 5 غيغابايت"></sf-progress-bar></td><td><sf-progress-bar inline meter value="40" warning-at="80" error-at="95" label="shop.example.com, نقل البيانات" value-text="40 %, 40 من 100 غيغابايت"></sf-progress-bar></td></tr>
+          <tr><td>blog.example.com</td><td><sf-progress-bar inline meter value="86" warning-at="80" error-at="95" label="blog.example.com, التخزين" value-text="86 %, 4,3 من 5 غيغابايت"></sf-progress-bar></td><td><sf-progress-bar inline meter value="7" warning-at="80" error-at="95" label="blog.example.com, نقل البيانات" value-text="7 %, 7 من 100 غيغابايت"></sf-progress-bar></td></tr>
+          <tr><td>docs.example.com</td><td><sf-progress-bar inline meter value="98" warning-at="80" error-at="95" label="docs.example.com, التخزين" value-text="98 %, 4,9 من 5 غيغابايت"></sf-progress-bar></td><td><sf-progress-bar inline meter value="55" warning-at="80" error-at="95" label="docs.example.com, نقل البيانات" value-text="55 %, 55 من 100 غيغابايت"></sf-progress-bar></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

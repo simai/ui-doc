@@ -1,0 +1,13 @@
+<sf-input-country label="Telefono" hint="Seleziona il paese per aggiornare il formato del numero." iso2="DE" value="+49 1511234567"></sf-input-country>
+<script>
+(() => {
+  const field = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-input-country').then(() => {
+    field.countries = [
+      {iso2: 'DE', code: '+49', label: 'Germania (+49)', maskPattern: '+49 000 0000000'},
+      {iso2: 'IT', code: '+39', label: 'Italia (+39)', maskPattern: '+39 000 000 0000'},
+    ];
+    field.setAttribute('use-mask', 'true');
+  });
+})();
+</script>

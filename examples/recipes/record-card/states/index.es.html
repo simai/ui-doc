@@ -1,0 +1,27 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card" aria-busy="true" aria-label="Cargando los detalles">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton>
+        <sf-skeleton kind="text" count="4"></sf-skeleton>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Carga: el esqueleto reserva el espacio de la sección</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description empty-text="Sin especificar">
+        <script type="application/json" data-sf-settings>{"items": [{"label": "Dirección", "value": "viento-del-norte.example"}, {"label": "Responsable", "value": ""}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">Valor vacío: escribe «Sin especificar»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description>
+        <script type="application/json" data-sf-settings>{"items": [{"label": "Certificado", "value": "Caducado 2 de noviembre", "status": "error", "hint": "El sitio se abre con una advertencia"}, {"label": "Copia de seguridad", "value": "Hoy no se ha creado ninguna", "status": "warning"}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">Incidencia: estado y explicación junto a la fila</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="No tienes acceso al sitio" text="Pide al propietario que te añada al equipo."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Sin acceso: indica qué hacer</span>
+    </div>
+  </div>
+</div>

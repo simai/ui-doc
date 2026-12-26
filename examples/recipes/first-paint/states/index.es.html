@@ -1,0 +1,34 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list loading label="Noticias" size="1"></sf-list>
+      <span class="text-1/2 color-on-surface-variant">Carga inicial: la propia lista muestra el estado de carga</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="Aún no hay noticias" text="La primera noticia aparecerá en el sitio en cuanto se publique."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Vacío</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading="No se han podido cargar las noticias" text="El servidor no ha respondido en 30 segundos."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Error</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list id="state-more" has-more label="Noticias" size="1/2"></sf-list>
+      <span class="text-1/2 color-on-surface-variant">Lista larga: «Mostrar más» y marcadores para las siguientes filas</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button loading appearance="outline" scheme="on-surface" icon-start="refresh" text="Actualizar"></sf-button>
+        <sf-button loading text="Guardar"></sf-button>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Botón en curso: arco del color del botón</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2">
+        <sf-spinner size="1/2" label="Preparando archivo"></sf-spinner>
+        <span class="text-1/2 color-on-surface-variant">Preparando archivo…</span>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Espacio reducido: indicador giratorio con etiqueta</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,5 @@
+/* 이 예제의 패널은 이 블록 안에서 열리고
+   (data-sf-overlay-container) 블록의 높이를 사용합니다. */
+[data-sf-overlay-container] {
+  min-block-size: 24rem;
+}

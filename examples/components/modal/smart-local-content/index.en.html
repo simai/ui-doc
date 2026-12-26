@@ -1,0 +1,15 @@
+<div data-sf-overlay-container>
+  <div id="modal-local-source" class="hidden">
+    <div class="flex flex-col gap-1">
+      <p class="m-0">The content was cloned from an existing node on the page.</p>
+      <a class="sf-link" href="#modal-local-result">Check result</a>
+    </div>
+  </div>
+
+  <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-open="modal-local-content">
+    <span class="sf-button-text-container">Open local content</span>
+  </button>
+
+  <sf-modal modal-id="modal-local-content" mode="ajax" src="#modal-local-source" heading="Local data" show-footer="false"></sf-modal>
+  <span id="modal-local-result" class="hidden">Result</span>
+</div>

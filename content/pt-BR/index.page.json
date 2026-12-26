@@ -1,0 +1,19 @@
+{
+  "schema": "docara.page.v1",
+  "title": "SIMAI Framework",
+  "description": "Utilitários, componentes e componentes inteligentes do SIMAI Framework pela CDN. Basta um arquivo CSS e um script, sem npm nem empacotador.",
+  "preset": "landing",
+  "layout": {
+    "container": {
+      "max": 7
+    }
+  },
+  "navigation": {
+    "hidden": true,
+    "order": 0
+  },
+  "search": {
+    "enabled": true,
+    "indexed": true
+  }
+}

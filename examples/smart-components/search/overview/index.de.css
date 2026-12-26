@@ -1,0 +1,4 @@
+/* Das Suchfenster bleibt innerhalb des Beispielblocks. */
+[data-sf-overlay-container] {
+  min-block-size: 28rem;
+}

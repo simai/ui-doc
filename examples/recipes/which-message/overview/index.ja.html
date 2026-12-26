@@ -1,0 +1,41 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-1/3" role="group" aria-label="何が起こったのですか" id="what">
+    <sf-button lang="ja" size="1/2" appearance="outline" scheme="on-surface" data-place="bar" text="サーバーディスクが満載"></sf-button>
+    <sf-button lang="ja" size="1/2" appearance="outline" scheme="on-surface" data-place="alert" text="読書のためのセクション" pressed></sf-button>
+    <sf-button lang="ja" size="1/2" appearance="outline" scheme="on-surface" data-place="toast" text="記録保存"></sf-button>
+    <sf-button lang="ja" size="1/2" appearance="outline" scheme="on-surface" data-place="form" text="形状の誤り"></sf-button>
+    <sf-button lang="ja" size="1/2" appearance="outline" scheme="on-surface" data-place="centre" text="何が一日だったのか。"></sf-button>
+    <sf-button lang="ja" size="1/2" appearance="outline" scheme="on-surface" data-place="confirm" text="セクション削除"></sf-button>
+  </div>
+  <div data-for="bar" hidden class="flex flex-col gap-1/2">
+    <sf-alert-bar lang="ja" id="msg-bar" size="1/2" label="重要な通知"></sf-alert-bar>
+    <p class="m-0 text-1/2 color-on-surface-variant">原因が解消するまで、ヘッダーの上に表示します。</p>
+  </div>
+  <div data-for="alert" class="flex flex-col gap-1/2">
+    <sf-alert lang="ja" status="warning" heading="読書のための「カタログ」のみ" supporting-text="商品が新倉庫に移動し、配送は約1回。 15:00."></sf-alert>
+    <p class="m-0 text-1/2 color-on-surface-variant">ページ内通知は、そのページやセクションの状態を先頭で伝えます.</p>
+  </div>
+  <div data-for="toast" hidden class="flex flex-col gap-1/2">
+    <div class="flex flex-wrap gap-1/3">
+      <sf-button lang="ja" id="msg-save" text="記録を保存"></sf-button>
+      <sf-button lang="ja" id="msg-offline" appearance="outline" scheme="on-surface" text="無接続保存"></sf-button>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">トーストは操作への短い応答です。成功時は自動で消え、エラー時は閉じるボタンで消します.</p>
+  </div>
+  <div data-for="form" hidden class="flex flex-col gap-1">
+    <sf-alert lang="ja" status="error" heading="保存されていない: 2 ミス" supporting-text="下のフィールドを修正する." action-text="最初のミス" action="first"></sf-alert>
+    <sf-input lang="ja" id="msg-slug" label="ページの URL" default-value="秋の売り上げ" invalid error-message="ラテン語の文字、数字、デフス."></sf-input>
+    <sf-input lang="ja" label="検索の説明" invalid error-message="検索の説明を記入."></sf-input>
+    <p class="m-0 text-1/2 color-on-surface-variant">入力エラーはフォーム上部の一覧と各入力欄に表示します。保存要求がサーバーに届かなかったときだけトーストを使います.</p>
+  </div>
+  <div data-for="centre" hidden class="flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant bg-surface-card p-1/2">
+      <sf-list lang="ja" id="msg-centre" size="1/2" label="今日の通知"></sf-list>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">通知センターでは履歴を表示します。管理画面では Larena メニューから開きます。.</p>
+  </div>
+  <div data-for="confirm" hidden class="flex flex-col gap-1/2">
+    <sf-confirm lang="ja" id="msg-confirm" status="danger" destructive appearance="card" question="削除セクション「アクション」?" consequence="彼と一緒に去る。 24 レコードは返せない." accept-text="セクション削除" decline-text="キャンセル"></sf-confirm>
+    <p class="m-0 text-1/2 color-on-surface-variant">問題は人間の解決策です 危険な答えは流れ、焦点は「キャンセル」.</p>
+  </div>
+</div>

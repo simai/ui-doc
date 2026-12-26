@@ -1,0 +1,4 @@
+/* 検索ウィンドウはこのブロック（data-sf-overlay-container）内に開きます。 */
+[data-solution-header] {
+  min-block-size: 24rem;
+}

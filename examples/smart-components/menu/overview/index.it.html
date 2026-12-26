@@ -1,0 +1,53 @@
+<div style="min-block-size: var(--sf-g2)">
+<sf-header-site collapse="md">
+  <a slot="brand" href="#home"><span class="weight-medium">Tecnoprom</span></a>
+  <sf-menu label="Sezioni del sito" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" current="console" items='[
+    {"id": "catalog", "label": "Catalogo", "href": "#catalog", "children": [
+      {"id": "pumps", "label": "Sistemi di pompaggio", "href": "#pumps", "children": [
+        {"id": "centrifugal", "label": "Pompe centrifughe", "href": "#centrifugal", "children": [
+          {"id": "console", "label": "A sbalzo", "href": "#console"},
+          {"id": "multistage", "label": "Multistadio", "href": "#multistage"},
+          {"id": "monoblock", "label": "Monoblocco", "href": "#monoblock"}
+        ]},
+        {"id": "drainage", "label": "Drenaggio e acque reflue", "href": "#drainage", "children": [
+          {"id": "drain", "label": "Per drenaggio", "href": "#drain"},
+          {"id": "sewage", "label": "Per acque reflue", "href": "#sewage"}
+        ]},
+        {"id": "stations", "label": "Stazioni di pompaggio", "href": "#stations"}
+      ]},
+      {"id": "valves", "label": "Valvole per tubazioni", "href": "#valves", "children": [
+        {"id": "gate", "label": "Saracinesche", "href": "#gate"},
+        {"id": "ball", "label": "Valvole a sfera", "href": "#ball"},
+        {"id": "check", "label": "Valvole di ritegno", "href": "#check"}
+      ]},
+      {"id": "heat", "label": "Scambiatori di calore", "href": "#heat"},
+      {"id": "parts", "label": "Ricambi e materiali di consumo", "href": "#parts"}
+    ]},
+    {"id": "services", "label": "Servizi", "href": "#services", "children": [
+      {"id": "selection", "label": "Scelta delle attrezzature", "href": "#selection"},
+      {"id": "mount", "label": "Installazione e messa in servizio", "href": "#mount"},
+      {"id": "service", "label": "Manutenzione", "href": "#service"}
+    ]},
+    {"id": "projects", "label": "Progetti", "href": "#projects"},
+    {"id": "about", "label": "Chi siamo", "href": "#about", "children": [
+      {"id": "history", "label": "Cronologia", "href": "#history"},
+      {"id": "jobs", "label": "Posizioni aperte", "href": "#jobs"},
+      {"id": "details", "label": "Dati aziendali", "href": "#details"}
+    ]},
+    {"id": "partners", "label": "Per i partner", "href": "#partners"},
+    {"id": "news", "label": "Novità", "href": "#news"},
+    {"id": "contacts", "label": "Contatti", "href": "#contacts"}
+  ]'></sf-menu>
+</sf-header-site>
+</div>
+<script>
+(() => {
+  // Come su un sito, premere una voce sposta l’indicatore di pagina corrente.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

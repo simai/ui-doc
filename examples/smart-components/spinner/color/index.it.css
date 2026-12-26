@@ -1,0 +1,4 @@
+/* Colore personalizzato dell’indicatore di attesa tramite una variabile pubblica sull’elemento o su un antenato. */
+.spinner-error-ink {
+  --sf-spinner-color: var(--sf-error);
+}

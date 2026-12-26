@@ -1,0 +1,118 @@
+<div class="flex flex-col gap-4 query-container">
+  <div class="p-1 bg-surface-container border-bottom-1 border-outline-variant">
+    <sf-display-settings label="低视力模式"></sf-display-settings>
+  </div>
+
+  <sf-header-site>
+    <a slot="brand" href="#library-top"><span class="weight-medium">花园路图书馆</span></a>
+    <nav aria-label="网站栏目">
+      <a href="#library-news">新闻</a>
+      <a href="#library-events">活动</a>
+      <a href="#library-hours">开放时间</a>
+      <a href="#library-form">预约</a>
+    </nav>
+  </sf-header-site>
+
+  <sf-breadcrumbs id="library-top" aria-label="页面路径" items='[{"label":"首页","href":"#library-top"},{"label":"读者服务","href":"#library-news"},{"label":"春季活动"}]'></sf-breadcrumbs>
+
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-center">
+    <div class="flex flex-col gap-2 min-w-0">
+      <h2 class="text-5 m-0">图书馆春季活动</h2>
+      <p class="text-2 m-0 color-on-surface-variant">面向成人和儿童的讲座、社团和工作坊。免费入场，工作坊需预约。</p>
+      <div class="flex flex-wrap gap-1 items-center">
+        <sf-button appearance="default" scheme="primary" text="立即预约" icon-start="edit_calendar"></sf-button>
+        <sf-button appearance="outline" text="全部活动"></sf-button>
+        <sf-button appearance="ghost" text="下载海报" icon-start="download"></sf-button>
+        <sf-button-icon icon="share" aria-label="分享"></sf-button-icon>
+        <sf-button appearance="default" scheme="primary" text="名额已满" disabled></sf-button>
+      </div>
+    </div>
+    <img class="w-full h-auto radius-surface" width="320" height="180" alt="阅览室里的书架和台灯" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23f3c86b'/%3E%3Crect y='120' width='320' height='60' fill='%238a5a2b'/%3E%3Crect x='20' y='20' width='60' height='100' fill='%232e6bd6'/%3E%3Crect x='90' y='20' width='60' height='100' fill='%23d63c5a'/%3E%3Crect x='160' y='20' width='60' height='100' fill='%232e9e6b'/%3E%3Crect x='230' y='20' width='70' height='100' fill='%237a4bd6'/%3E%3Ccircle cx='260' cy='150' r='14' fill='%23fff3c4'/%3E%3C/svg%3E">
+  </div>
+
+  <sf-alert status="info" heading="3 月 1 日起，阅览室开放至 21:00" supporting-text="周五开放至 19:00，每月最后一个周四闭馆清洁。"></sf-alert>
+
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2 min-w-0" id="library-news">
+      <h3 class="text-3 m-0">“一起朗读”读书会第二组开始招募</h3>
+      <p class="m-0 text-1/2 color-on-surface-variant">3 月 12 日 · 阅读约 3 分钟</p>
+      <p class="m-0">每周六 12:00 在小厅见面，本季书目由大家共同选定。日程请参阅 <a href="#library-events">“活动”</a>.</p>
+      <ul class="m-0">
+        <li>每组最多 12 人；</li>
+        <li>本季书籍可在整个活动期间借阅；</li>
+        <li>10 岁及以上儿童需由家长陪同。</li>
+      </ul>
+      <blockquote class="m-0 p-1 bg-surface-container border-inline-start-4 border-primary">“图书馆的宁静，需要大家一起守护。” <span class="color-on-surface-variant">——摘自读者留言簿</span></blockquote>
+      <div class="flex flex-wrap gap-1">
+        <sf-badge appearance="tonal" scheme="primary" text="社团"></sf-badge>
+        <sf-badge appearance="tonal" scheme="tertiary" text="上新"></sf-badge>
+        <sf-badge appearance="tonal" status="success" text="可预约"></sf-badge>
+        <sf-badge appearance="tonal" status="warning" text="仅剩 3 个名额"></sf-badge>
+        <sf-badge appearance="tonal" status="error" text="已取消"></sf-badge>
+        <sf-tag kind="default" text="经典"></sf-tag>
+      </div>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-alert status="success" heading="申请已收到" supporting-text="确认邮件将在一小时内送达。"></sf-alert>
+      <sf-alert status="warning" heading="请在 3 月 30 日前归还图书" supporting-text="逾期每天收取 5 元滞纳金。"></sf-alert>
+      <sf-alert status="error" heading="3 月 15 日的工作坊已取消" supporting-text="新日期将通过电子邮件通知。"></sf-alert>
+      <div class="flex flex-wrap gap-2 items-center">
+        <sf-icon icon="menu_book" label="图书" size="2"></sf-icon>
+        <sf-icon icon="event" label="活动日历" size="2"></sf-icon>
+        <sf-icon icon="accessible" label="无障碍服务" size="2"></sf-icon>
+        <sf-icon icon="favorite" filled label="收藏夹" size="2"></sf-icon>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid grid-col-1 cq-sm:grid-col-2 gap-2" id="library-events">
+    <article class="sf-card">
+      <img class="w-full h-auto radius-surface" width="320" height="180" alt="书架上的图书封面" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23cfe3ff'/%3E%3Crect x='30' y='30' width='40' height='130' fill='%23d63c5a'/%3E%3Crect x='75' y='45' width='40' height='115' fill='%23f3a33b'/%3E%3Crect x='120' y='25' width='40' height='135' fill='%232e9e6b'/%3E%3Crect x='165' y='55' width='40' height='105' fill='%237a4bd6'/%3E%3Crect x='210' y='35' width='40' height='125' fill='%232e6bd6'/%3E%3C/svg%3E">
+      <h4><a href="#library-event-maps">“如何阅读古地图”讲座</a></h4>
+      <p class="color-on-surface-variant">3 月 14 日 18:30，大厅。</p>
+    </article>
+    <article class="sf-card">
+      <img class="w-full h-auto radius-surface" width="320" height="180" alt="国际象棋棋盘" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23e8e2d4'/%3E%3Cg fill='%23333'%3E%3Crect x='80' y='20' width='35' height='35'/%3E%3Crect x='150' y='20' width='35' height='35'/%3E%3Crect x='115' y='55' width='35' height='35'/%3E%3Crect x='185' y='55' width='35' height='35'/%3E%3Crect x='80' y='90' width='35' height='35'/%3E%3Crect x='150' y='90' width='35' height='35'/%3E%3Crect x='115' y='125' width='35' height='35'/%3E%3Crect x='185' y='125' width='35' height='35'/%3E%3C/g%3E%3C/svg%3E">
+      <h4><a href="#library-event-chess">国际象棋社</a></h4>
+      <p class="color-on-surface-variant">每周二 17:00，小厅。</p>
+    </article>
+  </div>
+
+  <div class="overflow-x-auto" id="library-hours">
+    <table class="border-collapse w-full">
+      <thead>
+        <tr><th scope="col" class="p-1 text-start color-on-surface-variant">部门</th><th scope="col" class="p-1 text-start color-on-surface-variant">工作日</th><th scope="col" class="p-1 text-start color-on-surface-variant">周六</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="p-1">借阅处</td><td class="p-1">10:00–20:00</td><td class="p-1">11:00–17:00</td></tr>
+        <tr><td class="p-1">阅览室</td><td class="p-1">10:00–21:00</td><td class="p-1">11:00–18:00</td></tr>
+        <tr><td class="p-1">归档</td><td class="p-1">需预约</td><td class="p-1">闭馆</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <form class="grid grid-col-1 cq-md:grid-col-2 gap-2" id="library-form" onsubmit="return false">
+    <sf-input label="姓名" value="王琳"></sf-input>
+    <sf-input label="电话" placeholder="138 0000 0000"></sf-input>
+    <sf-input label="电子邮箱" input-type="email" value="wang.lin@" invalid error-message="请输入完整地址，例如 wang.lin@example.com"></sf-input>
+    <sf-dropdown label="工作坊" placeholder="选择工作坊">
+      <sf-list-item value="comics" text="儿童漫画"></sf-list-item>
+      <sf-list-item value="maps" text="古地图"></sf-list-item>
+    </sf-dropdown>
+    <div class="flex flex-col gap-1">
+      <sf-checkbox label="我同意图书馆的规定" checked></sf-checkbox>
+      <sf-switch label="提前一天提醒我" checked></sf-switch>
+    </div>
+    <div class="flex flex-col gap-1" role="radiogroup" aria-label="时间">
+      <sf-radio name="library-time" value="am" label="上午 11:00" checked></sf-radio>
+      <sf-radio name="library-time" value="pm" label="晚上 18:00"></sf-radio>
+    </div>
+  </form>
+
+  <pre class="m-0 p-1 bg-surface-container radius-surface overflow-x-auto text-1/2"><code>&lt;script src="https://library.example/afisha.js"&gt;&lt;/script&gt;</code></pre>
+
+  <footer class="p-2 bg-surface-container color-on-surface-variant">
+    <p class="m-0">花园路图书馆 · 花园路 12 号 · <a href="#library-phone">010-5550-0000</a></p>
+    <p class="m-0 text-1/2" id="display-settings-said" role="status"></p>
+  </footer>
+</div>

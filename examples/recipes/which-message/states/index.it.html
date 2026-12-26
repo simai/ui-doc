@@ -1,0 +1,28 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Nessuna nuova notifica" text="L’attività del sito e del server apparirà qui."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Vuoto: omette gli avvisi quando non c’è nulla da segnalare; mostra uno stato vuoto nel centro di notifica</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="Salva"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">In attesa: mostra i progressi sul pulsante invece di un brindisi «Salva..»..</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Impossibile caricare gli ordini" supporting-text="Il server non ha risposto. Questa pagina mostra i dati a partire dalle 14:20." action-text="Riprova" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Errore di pagina: mostra un avviso con un’azione Retry</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="Email non inviata" supporting-text="anna@ non è un indirizzo email valido." action-text="Correggi indirizzo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Azione fallita: il messaggio rimane fino a quando non viene respinto</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="Registra salvato" action-text="Annulla" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Successo: il messaggio si chiude dopo 5 secondi</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button id="many" appearance="outline" scheme="on-surface" text="Cinque risposte in una riga"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Risposte multiple: mostra quattro messaggi e conta le ripetizioni invece di duplicarli</span>
+    </div>
+  </div>
+</div>

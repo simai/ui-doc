@@ -37,9 +37,12 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     env:
-      # One documentation build takes about five minutes, past Composer's
-      # default script timeout of 300 seconds.
+      # One documentation build takes longer than Composer's default script
+      # timeout of 300 seconds.
       COMPOSER_PROCESS_TIMEOUT: "0"
+      # The runner has 16 GB. Below that, a build that outgrows it stops with
+      # PHP's own "Allowed memory size" error instead of being killed unnamed.
+      UI_DOC_BUILD_MEMORY_LIMIT: "12G"
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
@@ -150,26 +153,40 @@ jobs:
           php scripts/migrate-legacy-content.php content redirects.json > "$RUNNER_TEMP/migration.json"
           test "$(php -r '$r=json_decode(file_get_contents($argv[1]),true,512,JSON_THROW_ON_ERROR); echo $r["changed_markdown_files"];' "$RUNNER_TEMP/migration.json")" = "0"
           git diff --exit-code
+      # Eleven languages are about 7,300 pages. Beside the site (2.7 GB) a
+      # build writes its page records (resolved-page-plans.json, 4.5 GB) twice:
+      # a spool in TMPDIR while it runs, then the receipt in
+      # build_production.docara. The first build is kept as checksums only and
+      # its files, receipts included, are removed before the second, so the
+      # step needs the room of one build. watch-resources.sh prints the free
+      # memory and disk before, every minute and after, and on a failure the
+      # kernel's word on it.
       - name: Build twice with identical output
         run: |
           set -euo pipefail
+          source scripts/ci/watch-resources.sh
           digest() {
             find build_production -type f -print0 | LC_ALL=C sort -z | while IFS= read -r -d '' file; do
               printf '%s  %s\n' "$(sha256sum "$file" | cut -d ' ' -f 1)" "${file#build_production/}"
             done
           }
+          resources "before the first build"
           composer docs:build
+          resources "after the first build"
           digest > "$RUNNER_TEMP/build-first.sha256"
-          rm -rf build_production
+          rm -rf build_production build_production.docara
+          resources "before the second build"
           composer docs:build
+          resources "after the second build"
           digest > "$RUNNER_TEMP/build-second.sha256"
+          test -s "$RUNNER_TEMP/build-first.sha256"
           diff -u "$RUNNER_TEMP/build-first.sha256" "$RUNNER_TEMP/build-second.sha256"
       - run: python -m pip install -r scripts/requirements-docs.txt
       - run: python scripts/check-ai-schema.py
       - name: Verify all generated local references
         env:
           DOCARA_COMPOSER_AUTOLOAD: ${{ github.workspace }}/vendor/autoload.php
-        run: php vendor/simai/docara/scripts/verify-static-build.php build_production
+        run: php -d memory_limit=8G vendor/simai/docara/scripts/verify-static-build.php build_production
       # Key pages of the built site in headless Chromium, served from
       # build_production: a page error, a missing site asset (HTTP >= 400), a
       # Smart tag still undefined after 10 s or an example frame that did not
@@ -203,15 +220,19 @@ jobs:
       - name: Build for GitHub Pages
         if: steps.pages.outcome == 'success'
         run: |
-          rm -rf build_production
+          set -euo pipefail
+          source scripts/ci/watch-resources.sh
+          rm -rf build_production build_production.docara
+          resources "before the build"
           composer docs:build
+          resources "after the build"
       - name: Verify the GitHub Pages build
         if: steps.pages.outcome == 'success'
         env:
           DOCARA_COMPOSER_AUTOLOAD: ${{ github.workspace }}/vendor/autoload.php
         run: |
           python scripts/check-ai-schema.py
-          php vendor/simai/docara/scripts/verify-static-build.php build_production
+          php -d memory_limit=8G vendor/simai/docara/scripts/verify-static-build.php build_production
       # Served under its path: a link or asset that leaves the base is a 404.
       - name: Browser smoke of the GitHub Pages build
         if: steps.pages.outcome == 'success'

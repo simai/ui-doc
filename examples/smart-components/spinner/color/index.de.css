@@ -1,0 +1,4 @@
+/* Setzen Sie die öffentliche Farbvariable am Ladeindikator oder an einem Vorfahren. */
+.spinner-error-ink {
+  --sf-spinner-color: var(--sf-error);
+}

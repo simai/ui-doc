@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Navigation",
+  "navigation": {
+    "order": 60
+  }
+}

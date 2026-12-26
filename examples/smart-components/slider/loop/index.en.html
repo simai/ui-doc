@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-4">
+  <div class="flex flex-col gap-1">
+    <sf-slider aria-label="Store policies" root-class="sf-slider--content">
+      <article slot="slide" class="radius-surface bg-primary-container p-2"><h3>Same-day delivery</h3><p>Orders placed by 2:00 PM arrive the same day in Moscow.</p></article>
+      <article slot="slide" class="radius-surface bg-secondary-container p-2"><h3>30-day returns</h3><p>Return unworn items at any pickup location.</p></article>
+      <article slot="slide" class="radius-surface bg-tertiary-container p-2"><h3>Pay in installments</h3><p>Four payments every two weeks with no extra charge.</p></article>
+    </sf-slider>
+    <code class="text-1/2 color-on-surface-variant">without loop</code>
+  </div>
+  <div class="flex flex-col gap-1">
+    <sf-slider aria-label="Store policies" root-class="sf-slider--content" loop="true">
+      <article slot="slide" class="radius-surface bg-primary-container p-2"><h3>Same-day delivery</h3><p>Orders placed by 2:00 PM arrive the same day in Moscow.</p></article>
+      <article slot="slide" class="radius-surface bg-secondary-container p-2"><h3>30-day returns</h3><p>Return unworn items at any pickup location.</p></article>
+      <article slot="slide" class="radius-surface bg-tertiary-container p-2"><h3>Pay in installments</h3><p>Four payments every two weeks with no extra charge.</p></article>
+    </sf-slider>
+    <code class="text-1/2 color-on-surface-variant">loop="true"</code>
+  </div>
+</div>

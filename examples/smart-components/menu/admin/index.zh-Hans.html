@@ -1,0 +1,39 @@
+<div data-sf-density="compact" style="max-inline-size: var(--sf-f6)">
+  <sf-menu label="后台分区" appearance="navigation" collapse="none" current="goods" items='[
+    {"id": "dash", "label": "工作台", "icon": "space_dashboard", "href": "#dash"},
+    {"group": true, "id": "g-shop", "label": "商店", "items": [
+      {"id": "orders", "label": "订单", "icon": "receipt_long", "href": "#orders", "badge": "12"},
+      {"id": "goods-root", "label": "商品目录", "icon": "inventory_2", "children": [
+        {"id": "goods", "label": "商品", "href": "#goods"},
+        {"id": "cats", "label": "分类", "href": "#cats"},
+        {"id": "prices", "label": "价格与库存", "href": "#prices"}
+      ]},
+      {"id": "clients", "label": "客户", "icon": "group", "href": "#clients"},
+      {"id": "promo", "label": "营销", "icon": "sell", "children": [
+        {"id": "discounts", "label": "折扣", "href": "#discounts"},
+        {"id": "coupons", "label": "优惠码", "href": "#coupons"}
+      ]}
+    ]},
+    {"group": true, "id": "g-site", "label": "网站", "items": [
+      {"id": "pages", "label": "页面", "icon": "description", "href": "#pages"},
+      {"id": "news", "label": "新闻", "icon": "newspaper", "href": "#news", "badge": "3"}
+    ]},
+    {"group": true, "id": "g-system", "label": "系统", "items": [
+      {"id": "settings", "label": "设置", "icon": "settings", "children": [
+        {"id": "general", "label": "常规", "href": "#general"},
+        {"id": "users", "label": "用户与权限", "href": "#users"}
+      ]}
+    ]}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

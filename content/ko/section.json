@@ -1,0 +1,48 @@
+{
+  "schema": "docara.section.v1",
+  "title": "문서",
+  "preset": "docs",
+  "layout": {
+    "container": {
+      "max": 7
+    }
+  },
+  "navigation": {
+    "scope": "section"
+  },
+  "header_navigation": {
+    "enabled": true,
+    "items": [
+      {
+        "id": "guide",
+        "label": "가이드",
+        "href": "/ko/guide/"
+      },
+      {
+        "id": "utilities",
+        "label": "유틸리티 (영어)",
+        "href": "/en/utilities/"
+      },
+      {
+        "id": "components",
+        "label": "컴포넌트 (영어)",
+        "href": "/en/components/"
+      },
+      {
+        "id": "smart-components",
+        "label": "스마트 컴포넌트 (영어)",
+        "href": "/en/smart/"
+      },
+      {
+        "id": "sets",
+        "label": "컴포넌트 세트 (영어)",
+        "href": "/en/sets/"
+      },
+      {
+        "id": "recipes",
+        "label": "레시피 (영어)",
+        "href": "/en/recipes/"
+      }
+    ]
+  }
+}

@@ -1,18 +1,17 @@
 {
   "schema": "docara.page.v1",
   "title": "SIMAI Framework",
-  "description": "SIMAI Framework: CSS utilities, components and Smart Components from a CDN, one CSS file and one script, with no npm and no bundler.",
+  "description": "Load SIMAI Framework utilities, components, and smart components from a CDN with one stylesheet and one script. No npm or bundler required.",
   "preset": "landing",
   "layout": {
-    "container": {
-      "max": 7
-    }
+    "container": {"max": 7}
   },
   "navigation": {
     "hidden": true,
     "order": 0
   },
   "search": {
-    "enabled": false
+    "enabled": true,
+    "indexed": true
   }
 }

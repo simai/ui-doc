@@ -1,0 +1,14 @@
+<form id="rich-text-news" class="flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface-area color-on-surface" novalidate>
+  <p class="m-0 weight-medium">새로운 소식</p>
+  <sf-input name="title" label="제목" value="오후 강좌 등록이 시작되었습니다." required></sf-input>
+  <sf-input-rich
+    name="body"
+    label="뉴스 텍스트"
+    rows="4"
+    required
+    value="&lt;p&gt;수업이 시작됩니다. &lt;strong&gt;1 12월&lt;/strong&gt;. 프로그램에서:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;레이아웃 및 접근성;&lt;/li&gt;&lt;li&gt;형상 작업.&lt;/li&gt;&lt;/ul&gt;">
+  </sf-input-rich>
+  <div class="flex gap-2">
+    <sf-button text="게시" data-example-send></sf-button>
+  </div>
+</form>

@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-2">
+  <sf-tabs id="tabs-go-to" aria-label="项目资料" items="概览|团队|历史记录">
+    <p slot="panel-0">项目简介。</p>
+    <p slot="panel-1">团队成员及其角色。</p>
+    <p slot="panel-2">项目最近的更改。</p>
+  </sf-tabs>
+  <div class="flex flex-wrap gap-2 items-cross-center">
+    <sf-button id="tabs-go-to-history" text="打开历史记录" appearance="outline"></sf-button>
+    <span class="text-1/2 color-on-surface-variant" id="tabs-go-to-state" role="status">点击标签页或按钮</span>
+  </div>
+</div>

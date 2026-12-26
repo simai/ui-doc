@@ -1,0 +1,81 @@
+{
+  "schema": "simai.composition.document",
+  "schema_version": 1,
+  "id": "dashboard",
+  "profile": "ui-layout",
+  "locale": "zh-Hans",
+  "root": {
+    "id": "page",
+    "type": "layout.page",
+    "slots": {
+      "default": [
+        {
+          "id": "summary",
+          "type": "layout.section",
+          "slots": {
+            "default": [
+              {
+                "id": "summary-title",
+                "type": "content.heading",
+                "data": {
+                  "level": 2,
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "概览"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "orders",
+                "type": "content.paragraph",
+                "data": {
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "订单：12 笔。此处使用静态示例数据。"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "activity",
+          "type": "layout.section",
+          "slots": {
+            "default": [
+              {
+                "id": "activity-title",
+                "type": "content.heading",
+                "data": {
+                  "level": 2,
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "最近操作"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "activity-text",
+                "type": "content.paragraph",
+                "data": {
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "收到新订单。数据由项目提供。"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="job-state" size="1/2" aria-label="模拟状态" value="running"
+    items='[{"value":"running","label":"进行中"},{"value":"unknown","label":"总量未知"},{"value":"partial","label":"部分失败"},{"value":"failed","label":"失败"},{"value":"done","label":"完成"}]'></sf-segmented></div>
+  <div id="job-place" class="max-w-g8">
+    <sf-progress-run id="job" label="从“11月价目表.xlsx”导入商品" caption="“电子产品”目录 · 14:02 开始"
+      unit="件商品" cancelable pausable minimizable retryable hideable></sf-progress-run>
+  </div>
+  <p id="job-hidden" class="m-0 text-1/2 color-on-surface-variant" hidden>卡片已隐藏。任务仍可在导入日志中查看。</p>
+  <p id="job-live" class="sr-only" role="status"></p>
+  <div id="job-corner" class="job-corner" hidden>
+    <sf-progress-run id="job-notice" look="notice" label="导入商品" unit="件商品" cancelable></sf-progress-run>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container">
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="open" aria-controls="drawer-example-note">
+        <span class="sf-button-text-container">주문 메모</span>
+      </button>
+    </div>
+    <p class="m-0" id="drawer-note-saved">메모: 배송 한 시간 전에 전화.</p>
+    <p class="m-0 color-on-surface-variant">패널에서 텍스트를 변경하고 닫기 버튼이나 다음 키로 닫아 보세요 Escape 배경을 클릭해 보세요.</p>
+  </div>
+  <sf-drawer id="drawer-example-note" placement="inline-end" size="1/2" heading="주문 메모">
+    <div class="flex flex-col gap-2">
+      <sf-input-textarea id="drawer-note-text" name="note" label="메모" value="배송 한 시간 전에 전화"></sf-input-textarea>
+      <p class="m-0 color-error" id="drawer-note-warning" role="status"></p>
+    </div>
+    <div slot="footer">
+      <sf-button text="저장" id="drawer-note-save"></sf-button>
+      <sf-button text="저장하지 않기" appearance="ghost" scheme="on-surface" id="drawer-note-discard"></sf-button>
+    </div>
+  </sf-drawer>
+</div>

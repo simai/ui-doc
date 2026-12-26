@@ -1,0 +1,41 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Richtig</b> – aktive Filter über der Liste zeigen und einzeln entfernen</span></figcaption>
+      <div class="flex flex-1 flex-col gap-2 p-2">
+        <div class="flex flex-wrap gap-2 items-cross-center">
+          <sf-input root-class="flex-1 min-w-0" input-type="search" icon-start="search" aria-label="Bestellungen durchsuchen"></sf-input>
+          <sf-button appearance="outline" scheme="on-surface" icon-start="filter_list" text="Filter"></sf-button>
+        </div>
+        <div class="flex flex-wrap gap-1 items-cross-center">
+          <sf-tag kind="default" closable text="Bezahlt"></sf-tag>
+          <sf-tag kind="default" closable text="Kurier"></sf-tag>
+          <sf-button appearance="ghost" scheme="on-surface" size="1/2" text="Alle zurücksetzen"></sf-button>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Ungünstig</b> – aktive Filter sind nicht erkennbar</span></figcaption>
+      <div class="flex flex-1 flex-col gap-2 p-2">
+        <div class="flex flex-wrap gap-2 items-cross-center">
+          <sf-input root-class="flex-1 min-w-0" input-type="search" icon-start="search" aria-label="Bestellungen durchsuchen"></sf-input>
+          <sf-button appearance="outline" scheme="on-surface" icon-start="filter_list" text="Filter"></sf-button>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Richtig</b> – die Schaltfläche nennt vorab die Trefferzahl</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button text="3 Bestellungen anzeigen"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="Zurücksetzen"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Ungünstig</b> – „Anwenden“ ohne Trefferzahl und zwei gleich gewichtete Schaltflächen</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button text="Anwenden"></sf-button>
+        <sf-button text="Zurücksetzen"></sf-button>
+      </div>
+    </figure>
+  </div>
+</div>

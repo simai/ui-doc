@@ -1,0 +1,34 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list loading label="الأخبار" size="1"></sf-list>
+      <span class="text-1/2 color-on-surface-variant">العرض الأول: القائمة نفسها في حالة تحميل</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="لا توجد أخبار بعد" text="سيظهر أول خبر في الموقع فور نشره."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">فارغ</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading="تعذّر تحميل الأخبار" text="لم يستجب الخادم خلال 30 ثانية."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">خطأ</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list id="state-more" has-more label="الأخبار" size="1/2"></sf-list>
+      <span class="text-1/2 color-on-surface-variant">عند كثرة العناصر: زر «عرض المزيد» وهياكل مؤقتة لمجموعة الصفوف التالية</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button loading appearance="outline" scheme="on-surface" icon-start="refresh" text="تحديث"></sf-button>
+        <sf-button loading text="حفظ"></sf-button>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">زر مشغول: قوس تحميل بلون الزر</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2">
+        <sf-spinner size="1/2" label="جارٍ إعداد الملف"></sf-spinner>
+        <span class="text-1/2 color-on-surface-variant">جارٍ إعداد الملف…</span>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">في مساحة صغيرة مجهولة الشكل: مؤشر تحميل مع تسمية</span>
+    </div>
+  </div>
+</div>

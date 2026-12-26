@@ -1,0 +1,9 @@
+<sf-file-upload link-text="إضافة ملفات" text="" aria-label="إضافة ملفات"></sf-file-upload>
+<script>
+(() => {
+  const upload = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-file-upload').then(() => {
+    upload.setItems([{ name: 'presentation.pdf', fileSize: '٢٫٤ ميغابايت', progress: 65, state: 'process' }]);
+  });
+})();
+</script>

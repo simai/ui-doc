@@ -1,0 +1,17 @@
+<div class="flex flex-wrap gap-2">
+  <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-open="smart-modal-minimized">
+    <span class="sf-button-text-container">タスクを開く</span>
+  </button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-show="smart-modal-minimized">
+    <span class="sf-button-text-container">タスクを復元する</span>
+  </button>
+</div>
+
+<sf-modal modal-id="smart-modal-minimized" heading="メッセージのドラフト" minimizable show-footer="false">
+  <div slot="content" class="flex flex-col gap-2">
+    <p class="m-0">折りたたまれたウィンドウはインスタンスとして保持されますが、アクティブなレイヤーとはなりません。</p>
+    <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-close="smart-modal-minimized">
+      <span class="sf-button-text-container">終了する</span>
+    </button>
+  </div>
+</sf-modal>

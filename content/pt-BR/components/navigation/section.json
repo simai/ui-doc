@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Navegação e fluxo de trabalho",
+  "navigation": {
+    "order": 30
+  }
+}

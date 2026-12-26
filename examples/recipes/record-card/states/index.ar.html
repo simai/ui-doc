@@ -1,0 +1,27 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card" aria-busy="true" aria-label="جارٍ تحميل التفاصيل">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton>
+        <sf-skeleton kind="text" count="4"></sf-skeleton>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">التحميل: هيكل مؤقت في موضع القسم</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description empty-text="غير محدد">
+        <script type="application/json" data-sf-settings>{"items": [{"label": "العنوان", "value": "northwind.example"}, {"label": "المسؤول", "value": ""}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">عند غياب القيمة اعرض «غير محدد» بدل شرطة</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description>
+        <script type="application/json" data-sf-settings>{"items": [{"label": "الشهادة", "value": "منتهي الصلاحية 2 نوفمبر", "status": "error", "hint": "يفتح الموقع مع تحذير"}, {"label": "النسخة الاحتياطية", "value": "لم تُنشأ اليوم", "status": "warning"}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">عند وجود مشكلة اعرض الحالة وشرحها بجوار الصف</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="لا تملك إذن الوصول إلى الموقع" text="اطلب من مالك الموقع إضافتك إلى الفريق."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">غياب الصلاحية: وضّح الخطوة التالية</span>
+    </div>
+  </div>
+</div>

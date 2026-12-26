@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="No notifications" text="Orders, replies and reminders will appear here."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">No notifications</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="No unread notifications" text="All notifications marked as read."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="Show all"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Nothing unread: return to all notifications</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex"><sf-button-icon icon="notifications" appearance="ghost" scheme="on-surface" badge-count="3" badge-label="3 unread" aria-label="Notifications"></sf-button-icon></div>
+      <span class="text-1/2 color-on-surface-variant">Unread items: show a count on the bell</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="Loading">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Loading: skeleton rows</span>
+    </div>
+  </div>
+</div>

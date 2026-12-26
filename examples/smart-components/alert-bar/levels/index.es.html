@@ -1,0 +1,17 @@
+<div class="flex flex-col gap-3">
+  <sf-alert-bar label="Riesgo">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "disk", "level": "error", "text": "Disco ocupado al 98%: los sitios dejarán de guardar archivos y bases de datos.", "source": "Servidor", "action": {"label": "Liberar espacio", "href": "#disk"}}]}
+    </script>
+  </sf-alert-bar>
+  <sf-alert-bar label="Advertencia">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "backup", "level": "warning", "text": "Ha fallado la última copia de seguridad del sitio.", "source": "Tienda en línea", "action": {"label": "Ver copias de seguridad", "href": "#backups"}, "acknowledge": {"label": "Leído"}}]}
+    </script>
+  </sf-alert-bar>
+  <sf-alert-bar label="Información">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "update", "level": "info", "text": "Disponible una nueva versión de la panel 0.3.1.", "source": "Actualización", "action": {"label": "Ver", "href": "#update"}}]}
+    </script>
+  </sf-alert-bar>
+</div>

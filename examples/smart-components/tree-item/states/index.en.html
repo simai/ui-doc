@@ -1,0 +1,43 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-cross-start">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Expanded and collapsed branches">
+          <sf-tree-item label="Documents" open open-label="Expand" close-label="Collapse">
+            <sf-tree-item label="Contracts"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="Images" open-label="Expand" close-label="Collapse">
+            <sf-tree-item label="Covers"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">open</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Destination folder" selection="one">
+          <sf-tree-item label="Inbox" value="inbox"></sf-tree-item>
+          <sf-tree-item label="Reports" value="reports" selected></sf-tree-item>
+          <sf-tree-item label="Archive" value="archive"></sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">selected (on the tree selection="one")</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Sections with the current page">
+          <sf-tree-item label="Guide" icon="false" open open-label="Expand" close-label="Collapse">
+            <sf-tree-item label="Installation" icon="false" href="#tree-item-active-install"></sf-tree-item>
+            <sf-tree-item label="Themes" icon="false" href="#tree-item-active-themes" active></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">active</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Folders with a disabled item">
+          <sf-tree-item label="Projects" open-label="Expand" close-label="Collapse">
+            <sf-tree-item label="Website"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="Drafts" disabled open-label="Expand" close-label="Collapse">
+            <sf-tree-item label="New section"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">disabled</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,39 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Actualización de la panel" hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "backup", "title": "Copia de seguridad", "state": "done", "duration": 42000},
+            {"id": "update", "title": "Actualización de la panel", "state": "done", "duration": 3723000},
+            {"id": "check", "title": "Verificación", "state": "skipped"}
+          ], "result-text": "La panel se actualizó"}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Listo</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Creación del sitio «Menaje de casa»" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "dns", "title": "Dirección del sitio", "state": "done", "duration": 1200},
+            {"id": "files", "title": "Archivos del sitio", "state": "failed", "duration": 64000, "text": "No hay espacio en el disco"},
+            {"id": "db", "title": "Base de datos", "state": "skipped"}
+          ], "result-text": "No hay espacio en el disco: libera 2 GB y repite."}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Falló</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Importación del catálogo" run-state="cancelled" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "read", "title": "Leyendo archivo", "state": "done", "duration": 3000},
+            {"id": "rows", "title": "Carga de productos", "state": "waiting"}
+          ]}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">run-state="cancelled"</span>
+    </div>
+  </div>
+</div>

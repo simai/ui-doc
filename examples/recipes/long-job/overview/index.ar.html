@@ -1,0 +1,13 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="job-state" size="1/2" aria-label="حالة العملية" value="running"
+    items='[{"value":"running","label":"جارٍ"},{"value":"unknown","label":"الحجم غير معروف"},{"value":"partial","label":"اكتملت بأخطاء"},{"value":"failed","label":"تعذّر إكمال العملية"},{"value":"done","label":"تم"}]'></sf-segmented></div>
+  <div id="job-place" class="max-w-g8">
+    <sf-progress-run id="job" label="استيراد المنتجات من «قائمة الأسعار_نوفمبر.xlsx»" caption="كتالوج «الإلكترونيات» · بدأ في 14:02"
+      unit="منتج|منتجات|منتجات" cancelable pausable minimizable retryable hideable></sf-progress-run>
+  </div>
+  <p id="job-hidden" class="m-0 text-1/2 color-on-surface-variant" hidden>أُخفيت البطاقة. ما زالت العملية متاحة في سجل الاستيراد.</p>
+  <p id="job-live" class="sr-only" role="status"></p>
+  <div id="job-corner" class="job-corner" hidden>
+    <sf-progress-run id="job-notice" look="notice" label="استيراد المنتجات" unit="منتج|منتجات|منتجات" cancelable></sf-progress-run>
+  </div>
+</div>

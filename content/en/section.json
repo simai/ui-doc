@@ -14,11 +14,12 @@
   "header_navigation": {
     "enabled": true,
     "items": [
-      {"id": "guide", "label": "Guide (RU)", "href": "/ru/guide/"},
-      {"id": "utilities", "label": "Utilities", "href": "/ru/utilities/"},
-      {"id": "components", "label": "Components (RU)", "href": "/ru/components/"},
-      {"id": "smart-components", "label": "Smart Components (RU)", "href": "/ru/smart/"},
-      {"id": "sets", "label": "Sets (RU)", "href": "/ru/sets/"}
+      {"id": "guide", "label": "Guide", "href": "/en/guide/"},
+      {"id": "utilities", "label": "Utilities", "href": "/en/utilities/"},
+      {"id": "components", "label": "Components", "href": "/en/components/"},
+      {"id": "smart-components", "label": "Smart components", "href": "/en/smart/"},
+      {"id": "sets", "label": "Sets", "href": "/en/sets/"},
+      {"id": "recipes", "label": "Recipes", "href": "/en/recipes/"}
     ]
   }
 }

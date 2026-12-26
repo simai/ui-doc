@@ -1,0 +1,15 @@
+<div class="flex flex-col gap-2">
+  <sf-slider-range
+    id="price-range"
+    min="0"
+    max="50000"
+    step="500"
+    value="5000,20000"
+    margin="1000"
+    value-display="tooltip"
+    suffix=" RUB"
+    lower-label="최저 가격"
+    upper-label="최고 가격">
+  </sf-slider-range>
+  <output id="price-range-output" class="color-on-surface-variant" aria-live="polite">가격: 5000–20000 RUB</output>
+</div>

@@ -1,0 +1,17 @@
+<template id="projects-application-template">
+  <div class="flex flex-col gap-2" data-application-demo lang="zh-Hans">
+    <div class="sf-button-group" role="group" aria-label="应用响应" data-scenarios>
+      <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2 active" data-scenario="normal" aria-pressed="true"><span class="sf-button-text-container">项目数据</span></button>
+      <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="refused" aria-pressed="false"><span class="sf-button-text-container">无访问权限</span></button>
+      <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="unavailable" aria-pressed="false"><span class="sf-button-text-container">服务器错误</span></button>
+    </div>
+    <sf-view
+      id="projects-application-view"
+      aria-label="项目"
+      preferences-key="docs.application-projects">
+      <sf-view-table slot="content" aria-label="项目" layout="auto" search-placeholder="搜索项目"></sf-view-table>
+      <sf-pagination slot="pagination" page-sizes="5,10,25" top="false"></sf-pagination>
+    </sf-view>
+    <p class="m-0 color-on-surface-variant" role="status" data-application-log></p>
+  </div>
+</template>

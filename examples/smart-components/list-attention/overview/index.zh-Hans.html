@@ -1,0 +1,10 @@
+<sf-list-attention label="服务器运行状况">
+  <script type="application/json" data-sf-settings>
+    {"items": [
+      {"id": "backup", "status": "warning", "title": "网站最近一次备份失败", "text": "10 月 27 日 03:30 · 磁盘空间不足", "action": {"label": "查看备份", "href": "#backups"}},
+      {"id": "down", "status": "error", "title": "shop.example 无响应", "text": "已持续 12 分钟，错误码 502", "action": {"label": "重新启动", "event": "restart"}},
+      {"id": "cert", "status": "warning", "title": "kitchen.example 的证书将在 6 天后到期", "action": {"label": "续订", "href": "#cert"}},
+      {"id": "update", "status": "info", "title": "管理面板有可用更新", "text": "更新内容：日志和备份"}
+    ]}
+  </script>
+</sf-list-attention>

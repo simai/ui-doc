@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="아직 사이트가 없습니다." text="첫 사이트를 만들면 이 목록에 표시됩니다."><sf-button slot="actions" icon-start="add" text="사이트 만들기"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">레코드가 없을 때: 첫 레코드 만들기 동작 하나만 제시합니다</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="검색 결과가 없습니다" text="블로그 요청에 따라 2023» 사이트 없음."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="모두 보기"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">검색 결과 없음: 검색 대상과 전체 목록으로 돌아가는 방법을 안내합니다</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="로딩 중">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">로딩 중: 목록 자리에 행 스켈레톤을 표시합니다</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="목록이 충전되지 않았습니다." supporting-text="서버가 응답하지 않았습니다.다시 시도해 보세요." action-text="다시 시도" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">실수 : 무슨 일이 일어났는지 및 "다시 반복"»</span>
+    </div>
+  </div>
+</div>

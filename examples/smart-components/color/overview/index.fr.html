@@ -1,0 +1,20 @@
+<div class="flex flex-col gap-3">
+  <sf-input-color
+    id="brand-colour"
+    name="brand"
+    label="Couleur principale"
+    value="#005bbe"
+    swatches="#005bbe|Bleu, #006e17|Vert, #7345b7|Violet, #9f4200|Orange"
+    clearable>
+  </sf-input-color>
+
+  <sf-input-color
+    id="accent-colour"
+    name="accent"
+    label="Accent"
+    inherited-value="#005bbe"
+    clearable>
+  </sf-input-color>
+
+  <p id="colour-status" class="m-0 color-on-surface-variant" aria-live="polite">Modifiez la couleur pour afficher la valeur transmise par l’événement.</p>
+</div>

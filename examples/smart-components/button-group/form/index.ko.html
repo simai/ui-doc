@@ -1,0 +1,8 @@
+<form id="button-group-form" action="/report" class="flex flex-col gap-3 items-cross-start">
+  <sf-segmented appearance="buttons" name="period" value="week" aria-label="기간" items="day::일|week::주|month::월"></sf-segmented>
+  <sf-segmented appearance="buttons" name="format" value="pdf" disabled aria-label="형식 없음" items="pdf::PDF|csv::CSV"></sf-segmented>
+  <div class="flex flex-wrap gap-2">
+    <sf-button native-type="submit" text="보내기"></sf-button>
+    <sf-button native-type="reset" appearance="outline" scheme="on-surface" text="초기화"></sf-button>
+  </div>
+</form>

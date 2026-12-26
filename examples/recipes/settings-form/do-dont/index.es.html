@@ -1,0 +1,57 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Correcto</b> — «Cancelar» tiene un estilo discreto porque no elimina nada</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button text="Guardar"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="Cancelar"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Incorrecto</b> — el rojo significa que se eliminará algo y no simplemente que se cerrará»</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button text="Guardar"></sf-button>
+        <sf-button status="danger" text="Cancelar"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Correcto</b> — error debajo del campo con la acción que hay que realizar</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input label="Nombre del sitio" required invalid error-message="Introduce un nombre para mostrarlo en la pestaña del navegador"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Incorrecto</b> — un error genérico sin señalar el campo</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-alert status="error" title="El formulario contiene errores"></sf-alert>
+        <sf-input label="Nombre del sitio" required></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Correcto</b> — etiqueta sobre el campo y ejemplo dentro</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input label="Dirección" placeholder="https://example.com"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Incorrecto</b> — la etiqueta dentro del campo desaparece al escribir</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input placeholder="Dirección del sitio" aria-label="Dirección del sitio"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Correcto</b> — sección en una tarjeta con campos de borde</span></figcaption>
+      <div class="flex-1 p-2 bg-surface-area">
+        <section class="sf-card" aria-label="Correo para notificaciones">
+          <sf-input name="right-mail" label="Correo para notificaciones" input-type="email" default-value="admin@viento-del-norte.example"></sf-input>
+        </section>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Incorrecto</b> — campo relleno directamente sobre la zona gris</span></figcaption>
+      <div class="flex-1 p-2 bg-surface-area">
+        <sf-input appearance="filled" name="wrong-mail" label="Correo para notificaciones" input-type="email" default-value="admin@viento-del-norte.example"></sf-input>
+      </div>
+    </figure>
+  </div>
+</div>

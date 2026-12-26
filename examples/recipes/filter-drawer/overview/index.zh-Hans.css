@@ -1,0 +1,4 @@
+/* 面板在 data-sf-overlay-container 内展开。为所有控件预留足够高度，使价格输入框位于固定操作区上方。 */
+#filters-root {
+  min-block-size: var(--sf-h2);
+}

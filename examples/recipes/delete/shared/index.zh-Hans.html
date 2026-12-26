@@ -1,0 +1,24 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-2 items-cross-start">
+    <div class="table-frame w-full">
+      <table class="table w-full text-1/2">
+        <thead>
+          <tr><th>项目文件</th><th>大小</th><th><span class="sr-only">操作</span></th></tr>
+        </thead>
+        <tbody id="shared-files">
+          <tr data-file="f1" data-name="12月预算.xlsx">
+            <td>12月预算.xlsx</td>
+            <td class="text-nowrap">86 KB</td>
+            <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="删除“12月预算.xlsx”"></sf-button-icon></td>
+          </tr>
+          <tr data-file="f2" data-name="承包合同.pdf">
+            <td>承包合同.pdf</td>
+            <td class="text-nowrap">2.4 MB</td>
+            <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="删除“承包合同.pdf”"></sf-button-icon></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <sf-button id="shared-reset" hidden appearance="outline" scheme="on-surface" icon-start="restart_alt" text="恢复文件"></sf-button>
+  </div>
+</div>

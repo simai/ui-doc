@@ -1,0 +1,7 @@
+<div class="flex flex-wrap gap-2">
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-center"><span class="sf-button-text-container">Centered</span></button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-top"><span class="sf-button-text-container">Top</span></button>
+</div>
+
+<sf-modal modal-id="modal-center" heading="Centered dialog" show-footer="false"><p slot="content" class="m-0">Default position. On phones, this dialog opens as a bottom sheet.</p></sf-modal>
+<sf-modal modal-id="modal-top" heading="Top-aligned dialog" position="top" show-footer="false"><p slot="content" class="m-0">A quick task at the top of the screen.</p></sf-modal>

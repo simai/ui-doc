@@ -1,0 +1,30 @@
+<div class="flex flex-col gap-3 items-cross-start">
+  <div class="table-frame w-full">
+    <table class="table w-full">
+      <thead>
+        <tr><th>ファイル</th><th>サイズ</th><th><span class="sr-only">行動</span></th></tr>
+      </thead>
+      <tbody id="confirm-files">
+        <tr data-file="f-17" data-name="四半期報告.pdf">
+          <td>四半期報告.pdf</td>
+          <td class="text-nowrap">2.4 MB</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="「四半期報告」を削除します.pdf»"></sf-button-icon></td>
+        </tr>
+        <tr data-file="f-18" data-name="見積もり.xlsx">
+          <td>見積もり.xlsx</td>
+          <td class="text-nowrap">86 KB</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="「見積もり」を削除します.xlsx»"></sf-button-icon></td>
+        </tr>
+        <tr data-file="f-19" data-name="ロゴ.svg">
+          <td>ロゴ.svg</td>
+          <td class="text-nowrap">12 KB</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="「ロゴ」を削除します.svg»"></sf-button-icon></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <sf-button id="confirm-files-reset" text="ファイルを戻す" appearance="outline" scheme="on-surface" icon-start="restart_alt"></sf-button>
+</div>
+<template id="confirm-files-prompt">
+  <sf-confirm accept-text="削除" status="danger"></sf-confirm>
+</template>

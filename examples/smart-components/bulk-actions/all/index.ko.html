@@ -1,0 +1,7 @@
+<div class="flex flex-col gap-2">
+  <div class="p-2 radius-2 bg-surface-container color-on-surface-variant">이 페이지 12 개 주문, 전체 240 개가 ‘결제 대기’ 필터에 해당합니다. 선택한 항목 12.</div>
+  <sf-bulk-actions id="bulk-all" place="inline" count="12" page-count="12" total="240">
+    <script type="application/json" data-sf-settings>{"actions": [{"id": "remind", "text": "결제 알림 보내기", "icon": "mail"}, {"id": "cancel", "text": "주문 취소", "icon": "block"}]}</script>
+  </sf-bulk-actions>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="bulk-all-said" role="status"></p>
+</div>

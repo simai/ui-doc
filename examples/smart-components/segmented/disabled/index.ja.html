@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="flex flex-wrap content-main-center gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" aria-label="期間として年は使用できません" value="w" items='[{"value":"d","label":"日"},{"value":"w","label":"週"},{"value":"y","label":"年","disabled":true}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">一つのオプション</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" disabled aria-label="期間、グループは利用できません" value="w" items='[{"value":"d","label":"日"},{"value":"w","label":"週"},{"value":"m","label":"月"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">全体のグループ</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" aria-label="期間、週はロードされます" value="d" items="d::日|w::週::loading|m::月"></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">ロード中</span>
+    </div>
+  </div>
+</div>

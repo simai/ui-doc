@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "对话框与面板",
+  "navigation": {
+    "order": 60
+  }
+}

@@ -1,0 +1,43 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-cross-start">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Geöffnete und geschlossene Zweige">
+          <sf-tree-item label="Dokumente" open open-label="Ausklappen" close-label="Einklappen">
+            <sf-tree-item label="Verträge"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="Bilder" open-label="Ausklappen" close-label="Einklappen">
+            <sf-tree-item label="Titelbilder"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">open</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Zielordner" selection="one">
+          <sf-tree-item label="Posteingang" value="inbox"></sf-tree-item>
+          <sf-tree-item label="Berichte" value="reports" selected></sf-tree-item>
+          <sf-tree-item label="Archiv" value="archive"></sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">selected (am Baum steht selection="one")</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Bereiche mit der aktuellen Seite">
+          <sf-tree-item label="Leitfaden" icon="false" open open-label="Ausklappen" close-label="Einklappen">
+            <sf-tree-item label="Installation" icon="false" href="#tree-item-active-install"></sf-tree-item>
+            <sf-tree-item label="Designs" icon="false" href="#tree-item-active-themes" active></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">active</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="Ordner mit deaktiviertem Eintrag">
+          <sf-tree-item label="Projekte" open-label="Ausklappen" close-label="Einklappen">
+            <sf-tree-item label="Website"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="Entwürfe" disabled open-label="Ausklappen" close-label="Einklappen">
+            <sf-tree-item label="Neuer Bereich"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">disabled</span>
+    </div>
+  </div>
+</div>

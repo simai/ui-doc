@@ -1,0 +1,10 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="booking"><sf-input-date label="Arrivée" value="2026-12-27" locale="ru"></sf-input-date><sf-input-date label="Départ" value="2026-12-30" locale="ru"></sf-input-date></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Densité normale : site de réservation</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2" data-sf-density="compact">
+    <div class="period-bar"><sf-input-date range label="Période" presets="last-7-days,this-month,last-month" preset="this-month" locale="ru"></sf-input-date><sf-segmented aria-label="Intervalle de déclaration" value="day" items="day::Selon les jours|month::Par mois."></sf-segmented></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Compact: rapport d’administration</figcaption>
+  </figure>
+</div>

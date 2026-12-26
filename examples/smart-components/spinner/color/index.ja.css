@@ -1,0 +1,4 @@
+/* スピンナーの色：その上または親要素上での公開変数. */
+.spinner-error-ink {
+  --sf-spinner-color: var(--sf-error);
+}

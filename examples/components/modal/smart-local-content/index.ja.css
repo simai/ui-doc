@@ -1,0 +1,5 @@
+/* 例は自身のウィンドウを保持しています：それはこのブロックの内部で開かれます。
+   (data-sf-overlay-container) そしてそれをのみ閉じます. */
+[data-sf-overlay-container] {
+  min-block-size: 20rem;
+}

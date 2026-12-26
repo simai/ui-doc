@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="upload-state" size="1/2" aria-label="Escenario" value="run"
+    items='[{"value":"empty","label":"Vacío"},{"value":"run","label":"En curso"},{"value":"error","label":"Error"},{"value":"many","label":"48 fotografía"},{"value":"done","label":"Listo"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g8">
+    <h3 class="m-0 text-1 weight-medium">Documentos de la noticia «Rebajas de otoño»</h3>
+    <sf-file-upload id="upload" multiple max-size="20971520" link-text="Selecciona los archivos" text="o arrástralos aquí"
+      formats="PDF, DOCX, XLSX, JPG o PNG, hasta 20 MB" accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png"></sf-file-upload>
+  </div>
+  <div id="corner" class="upload-corner" hidden>
+    <sf-progress-run id="batch" look="notice" label="Carga de fotos en «Galería / Otoño 2026»" unit="archivos" cancelable minimizable></sf-progress-run>
+  </div>
+</div>

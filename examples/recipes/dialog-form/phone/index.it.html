@@ -1,0 +1,17 @@
+<div class="flex flex-wrap gap-1/3">
+  <sf-button id="rename-open" text="Rinomina sezione" appearance="outline" scheme="on-surface"></sf-button>
+  <sf-button id="create-open" text="Nuova pagina" icon-start="add"></sf-button>
+</div>
+<sf-modal id="rename" heading="Rinomina sezione" initial-focus="first" close-on-overlay="false">
+  <div slot="content" class="flex flex-col gap-1"><sf-input label="Titolo" default-value="Pompe"></sf-input></div>
+  <div slot="footer" class="answers flex flex-wrap gap-1/3 w-full"><sf-button text="Salva" data-sf-action="close"></sf-button><sf-button text="Annulla" appearance="ghost" scheme="on-surface" data-sf-action="close"></sf-button></div>
+</sf-modal>
+<sf-modal id="create" heading="Nuova pagina" initial-focus="first" close-on-overlay="false">
+  <div slot="content" class="flex flex-col gap-1">
+    <sf-input label="Titolo" required placeholder="Ad esempio, pompe da giardino"></sf-input>
+    <sf-input label="Indirizzo" hint="negozio.example.it/catalogo/indirizzo"></sf-input>
+    <sf-dropdown label="Sezione" search="false" options='[{"label":"Catalogo","value":"catalog","selected":true},{"label":"Chi siamo","value":"about"}]'></sf-dropdown>
+    <sf-checkbox label="Mostra nel menu del sito"></sf-checkbox>
+  </div>
+  <div slot="footer" class="answers flex flex-wrap gap-1/3 w-full"><sf-button text="Crea pagina" data-sf-action="close"></sf-button><sf-button text="Annulla" appearance="ghost" scheme="on-surface" data-sf-action="close"></sf-button></div>
+</sf-modal>

@@ -1,0 +1,26 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b>：主要な操作を塗りつぶし、補助的な操作を枠線で示します。</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button lang="ja" appearance="outline" scheme="on-surface" text="エクスポート"></sf-button>
+        <sf-button lang="ja" icon-start="add" text="作成"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b>：塗りつぶしのボタンが二つ並び、主要な操作が分かりません。</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button lang="ja" text="エクスポート"></sf-button>
+        <sf-button lang="ja" icon-start="add" text="作成"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b>：問題のある行だけにバッジを付けます。</span></figcaption>
+      <div class="flex-1 p-2"><sf-list lang="ja" id="rows-do" label="サイト一覧の良い例"></sf-list></div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b>：全行に「稼働中」バッジを付けると、問題のある行が埋もれます。</span></figcaption>
+      <div class="flex-1 p-2"><sf-list lang="ja" id="rows-dont" label="サイト一覧の悪い例"></sf-list></div>
+    </figure>
+  </div>
+</div>

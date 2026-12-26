@@ -1,0 +1,34 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list loading label="News" size="1"></sf-list>
+      <span class="text-1/2 color-on-surface-variant">First paint: the list shows its loading state</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="No news yet" text="Your first article will appear on the site as soon as you publish it."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Empty</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading="Couldn’t load the news" text="The server didn’t respond within 30 seconds."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Error</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list id="state-more" has-more label="News" size="1/2"></sf-list>
+      <span class="text-1/2 color-on-surface-variant">Many items: Show more with skeleton rows for the next batch</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button loading appearance="outline" scheme="on-surface" icon-start="refresh" text="Refresh"></sf-button>
+        <sf-button loading text="Save"></sf-button>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Busy button: the progress indicator uses the button color</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2">
+        <sf-spinner size="1/2" label="Preparing the file"></sf-spinner>
+        <span class="text-1/2 color-on-surface-variant">Preparing the file…</span>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Small area without a clear layout: use a labeled spinner</span>
+    </div>
+  </div>
+</div>

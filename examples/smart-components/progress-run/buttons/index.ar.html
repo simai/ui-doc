@@ -1,0 +1,22 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-3 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="استيراد كتالوج" cancelable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "ملف القراءة", "state": "done", "duration": 3000}, {"id": "rows", "title": "تحميل المنتجات", "state": "running"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">cancelable — أثناء التشغيل</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="استيراد كتالوج" retryable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "ملف القراءة", "state": "failed", "duration": 3000, "text": "الملف تالف"}, {"id": "rows", "title": "تحميل المنتجات", "state": "skipped"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">retryable — بعد الفشل</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="استيراد كتالوج" hideable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "ملف القراءة", "state": "done", "duration": 3000}, {"id": "rows", "title": "تحميل المنتجات", "state": "done", "duration": 41000}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">hideable — عند الانتهاء</span>
+    </div>
+  </div>
+</div>

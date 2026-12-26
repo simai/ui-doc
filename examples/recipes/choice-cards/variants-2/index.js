@@ -20,7 +20,7 @@ Promise.all(['sf-input-choice', 'sf-button'].map((t) => customElements.whenDefin
     more.hidden = all || shown.length === ALL.length;
     more.setAttribute('text', `Показать все ${ALL.length}`);
   };
-  choice.addEventListener('sf-input-choice-change', (event) => { picked = [].concat(event.detail.value ?? []); });
+  choice.addEventListener('change', (event) => { picked = [].concat(event.detail.value ?? []); });
   more.addEventListener('click', () => {
     draw(true);
     requestAnimationFrame(() => choice.querySelectorAll('input')[FIRST]?.focus());

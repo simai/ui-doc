@@ -1,0 +1,18 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-2">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>推荐</b>：表单中的所有字段均采用描边样式</span></figcaption>
+      <div class="flex-1 p-2 flex flex-col gap-1">
+        <sf-input name="field-right-name" label="名字" default-value="小雨"></sf-input>
+        <sf-input name="field-right-mail" label="电子邮箱" input-type="email" default-value="xiaoyu@beifeng.example"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>不推荐</b>：同一表单中混用描边和填充字段</span></figcaption>
+      <div class="flex-1 p-2 flex flex-col gap-1">
+        <sf-input name="field-wrong-name" label="名字" default-value="小雨"></sf-input>
+        <sf-input appearance="filled" name="field-wrong-mail" label="电子邮箱" input-type="email" default-value="xiaoyu@beifeng.example"></sf-input>
+      </div>
+    </figure>
+  </div>
+</div>

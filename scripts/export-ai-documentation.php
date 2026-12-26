@@ -21,19 +21,44 @@ $write = static function (string $relative, string $bytes) use ($build, $check, 
     }
 };
 $json = static fn (array $value): string => json_encode($value, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_THROW_ON_ERROR) . "\n";
-$manifest = static fn (array $records, string $revision): array => [
+$manifest = static fn (array $records, string $revision, string $language): array => [
     'format' => 'ai-first', 'formatVersion' => '1.0', 'document' => 'manifest', 'revision' => $revision,
-    'resource' => ['id' => 'urn:simai:framework:documentation', 'name' => 'SIMAI Framework documentation', 'description' => 'Version-bound documentation and executable example sources.', 'language' => 'ru', 'scope' => './', 'publisher' => ['name' => 'Rim Zabarov']],
+    'resource' => ['id' => 'urn:simai:framework:documentation', 'name' => 'SIMAI Framework documentation', 'description' => $records[0]['description'] ?? 'Version-bound documentation and executable example sources.', 'language' => $language, 'scope' => './', 'publisher' => ['name' => 'Rim Zabarov']],
     'items' => $records,
 ];
+$config = json_decode(file_get_contents($root . '/docara.json'), true, flags: JSON_THROW_ON_ERROR);
+$locales = array_filter($config['locales'], 'is_array');
+$localeSuffixes = array_map(static fn (string $tag): string => preg_quote($tag, '~'), array_keys($locales));
+$suffixPattern = '~\.(' . implode('|', $localeSuffixes) . ')(?=\.[^./]+$)~D';
+$exampleFiles = static function (string $directory, string $locale) use ($suffixPattern): array {
+    $selected = [];
+    foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator($directory, FilesystemIterator::SKIP_DOTS)) as $entry) {
+        if (!$entry->isFile() || !in_array($entry->getExtension(), ['html', 'js', 'css', 'json'], true)) continue;
+        $path = $entry->getPathname();
+        if (preg_match($suffixPattern, $path, $match)) {
+            if ($match[1] === $locale) $selected[preg_replace($suffixPattern, '', $path)] = $path;
+        } else {
+            $selected[$path] ??= $path;
+        }
+    }
+    ksort($selected, SORT_STRING);
+    return array_values($selected);
+};
 $files = [];
-foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator($root . '/content/ru')) as $file) {
-    if ($file->isFile() && $file->getExtension() === 'md') $files[] = $file->getPathname();
+foreach ($locales as $locale => $settings) {
+    $contentRoot = $root . '/' . trim($settings['content_root'], '/');
+    $prefix = trim($settings['public_prefix'], '/');
+    foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator($contentRoot, FilesystemIterator::SKIP_DOTS)) as $entry) {
+        if (!$entry->isFile() || $entry->getExtension() !== 'md') continue;
+        $file = $entry->getPathname();
+        $slug = substr($file, strlen($contentRoot) + 1, -3);
+        $slug = preg_replace('#(^|/)index$#', '', $slug);
+        $route = trim($prefix . '/' . $slug, '/');
+        $files[$file] = [$locale, $route === '' ? '' : $route . '/'];
+    }
 }
-sort($files, SORT_STRING);
-foreach ($files as $file) {
-    $relative = substr($file, strlen($root . '/content/'));
-    $route = preg_replace('#(?:/index)?\.md$#', '', $relative) . '/';
+ksort($files, SORT_STRING);
+foreach ($files as $file => [$locale, $route]) {
     if (!is_file($build . '/' . $route . 'index.html')) continue;
     $text = file_get_contents($file);
     if (preg_match('/^(?:draft:\s*true|status:\s*["\x27]?draft)/mi', $text)) continue;
@@ -42,36 +67,33 @@ foreach ($files as $file) {
     if (($meta['draft'] ?? false) || ($meta['status'] ?? '') === 'draft') continue;
     preg_match('/^#\s+(.+)$/m', $text, $title);
     $body = preg_replace('/^---\R.*?\R---\R/s', '', $text);
-    $body = preg_replace_callback('/^:::example\s+\{[^}]*\bid="([a-zA-Z0-9\/_-]+)"[^}]*}\s*\R.*?^:::\s*$/ms', static function (array $match) use ($root): string {
+    $body = preg_replace_callback('/^:::example\s+\{[^}]*\bid="([a-zA-Z0-9\/_-]+)"[^}]*}\s*\R.*?^:::\s*$/ms', static function (array $match) use ($root, $locale, $exampleFiles): string {
         $dir = $root . '/examples/' . $match[1];
-        $paths = [];
-        foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator($dir)) as $f) {
-            if ($f->isFile() && in_array($f->getExtension(), ['html','js','css','json'], true)) $paths[] = $f->getPathname();
-        }
-        sort($paths, SORT_STRING); $out = '';
+        $paths = $exampleFiles($dir, $locale);
+        $out = '';
         foreach ($paths as $path) {
-            $out .= "\nExample source: " . $match[1] . '/' . substr($path, strlen($dir) + 1) . "\n\n````" . pathinfo($path, PATHINFO_EXTENSION) . "\n" . file_get_contents($path) . "\n````\n";
+            $out .= "\n`examples/" . $match[1] . '/' . substr($path, strlen($dir) + 1) . "`\n\n````" . pathinfo($path, PATHINFO_EXTENSION) . "\n" . file_get_contents($path) . "\n````\n";
         }
         return $out;
     }, $body);
-    $body = preg_replace_callback('/^:::code\s+\{[^}]*src="([^"\n]+)"[^}]*}\s*\R^:::\s*$/m', static function (array $match) use ($root, $file): string {
+    $body = preg_replace_callback('/^:::code\s+\{[^}]*src="([^"\n]+)"[^}]*}\s*\R^:::\s*$/m', static function (array $match) use ($root, $file, $locale, $exampleFiles): string {
         $path = realpath(dirname($file) . '/' . $match[1]);
         if ($path === false || !str_starts_with($path, $root . '/examples/')) throw new RuntimeException('Unsafe example source');
         $sources = [$path];
-        if (basename($path) === "index.js" && is_dir(dirname($path) . "/assets")) foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator(dirname($path) . "/assets")) as $asset) {
-            if ($asset->isFile() && in_array($asset->getExtension(), ["js", "css", "json", "html"], true)) $sources[] = $asset->getPathname();
+        if (in_array(basename($path), ['index.js', 'index.' . $locale . '.js'], true) && is_dir(dirname($path) . '/assets')) {
+            $sources = array_merge($sources, $exampleFiles(dirname($path) . '/assets', $locale));
         }
         sort($sources, SORT_STRING); $result = "";
-        foreach ($sources as $path) $result .= "\nSource: " . substr($path, strlen($root) + 1) . "\n\n````" . pathinfo($path, PATHINFO_EXTENSION) . "\n" . file_get_contents($path) . "\n````\n";
+        foreach ($sources as $path) $result .= "\n`" . substr($path, strlen($root) + 1) . "`\n\n````" . pathinfo($path, PATHINFO_EXTENSION) . "\n" . file_get_contents($path) . "\n````\n";
         return $result;
     }, $body);
     $bytes = '<!-- Canonical page: ' . $siteBase . $route . '; Framework lock SHA-256: ' . hash('sha256', $lockBytes) . " -->\n" . trim($body) . "\n";
     $hash = hash('sha256', $bytes);
     $write($route . 'ai.md', $bytes);
-    $item = ['id' => 'urn:simai:docs:' . str_replace('/', ':', trim($route, '/')), 'kind' => 'knowledge', 'title' => $title[1] ?? $route, 'description' => 'Documentation: ' . ($title[1] ?? $route), 'language' => explode('/', $route)[0], 'revision' => $hash, 'status' => 'published', 'source' => './' . $route . 'ai.md', 'htmlPage' => $siteBase . $route, 'appliesTo' => ['product' => 'urn:simai:framework', 'versions' => [(string)$version]], 'representations' => [['href' => './' . $route . 'ai.md', 'mediaType' => 'text/markdown', 'sha256' => $hash, 'role' => 'full']]];
+    $item = ['id' => 'urn:simai:docs:' . str_replace('/', ':', trim($route, '/')), 'kind' => 'knowledge', 'title' => $title[1] ?? $route, 'description' => $meta['description'] ?? $title[1] ?? $route, 'language' => $locale, 'revision' => $hash, 'status' => 'published', 'source' => './' . $route . 'ai.md', 'htmlPage' => $siteBase . $route, 'appliesTo' => ['product' => 'urn:simai:framework', 'versions' => [(string)$version]], 'representations' => [['href' => './' . $route . 'ai.md', 'mediaType' => 'text/markdown', 'sha256' => $hash, 'role' => 'full']]];
     $items[] = $item;
     $local = $item; $local['source'] = './ai.md'; $local['representations'][0]['href'] = './ai.md';
-    $write($route . 'ai.json', $json($manifest([$local], $hash)));
+    $write($route . 'ai.json', $json($manifest([$local], $hash, $locale)));
 }
 if (count($items) < 100) throw new RuntimeException('AI export requires a complete documentation build');
 $specRoot = $root . '/contracts/composition-recipe-v1';
@@ -181,7 +203,7 @@ foreach (glob($portsRoot . '/*/*/port.json') as $file) {
     ];
 }
 $write('ai/framework-lock.json', $lockBytes);
-$main = $manifest([], hash('sha256', $json($items)));
+$main = $manifest([], hash('sha256', $json($items)), $config['default_locale']);
 unset($main['items']); $main['catalogs'] = [];
 foreach (array_chunk($items, 100) as $index => $chunk) {
     foreach ($chunk as &$item) {

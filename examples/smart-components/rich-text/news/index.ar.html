@@ -1,0 +1,14 @@
+<form id="rich-text-news" class="flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface-area color-on-surface" novalidate>
+  <p class="m-0 weight-medium">مقالة أخبار</p>
+  <sf-input name="title" label="العنوان:" value="التسجيل مفتوح لجلسة الخريف" required></sf-input>
+  <sf-input-rich
+    name="body"
+    label="هيئة المادة"
+    rows="4"
+    required
+    value="&lt;p&gt;بدء الدروس &lt;strong&gt;1 كانون الأول/ديسمبر&lt;/strong&gt;. المواضيع تشمل:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;تخطيط وسهولة الوصول;&lt;/li&gt;&lt;li&gt;العمل مع النماذج.&lt;/li&gt;&lt;/ul&gt;">
+  </sf-input-rich>
+  <div class="flex gap-2">
+    <sf-button text="نشر" data-example-send></sf-button>
+  </div>
+</form>

@@ -1,0 +1,27 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recommandé</b> — compter seulement les éléments non lus sur la cloche</span></figcaption>
+      <div class="flex flex-1 items-cross-center content-main-center gap-3 p-2">
+        <sf-button-icon icon="notifications" appearance="ghost" scheme="on-surface" badge-count="3" badge-label="3 Non lus" aria-label="Notifications"></sf-button-icon>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>À éviter</b> — un nombre de chaque notification cette année cesse d’être significatif</span></figcaption>
+      <div class="flex flex-1 items-cross-center content-main-center gap-3 p-2">
+        <sf-button-icon icon="notifications" appearance="ghost" scheme="on-surface" badge-count="128" aria-label="Notifications"></sf-button-icon>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recommandé</b> — indiquer ce qui s’est passé et à quel article, et inscrire les nouveaux articles</span></figcaption>
+      <div class="flex-1 p-2"><sf-list id="notes-do" label="Notifications, exemple recommandé" size="1/2"></sf-list></div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>À éviter</b> — les pop-ups de coin à la place d’une liste disparaissent avant que les gens puissent les lire</span></figcaption>
+      <div class="flex-1 flex flex-col gap-1 p-2">
+        <sf-toast status="info" title="Nouvelle commande 1042" closable="false"></sf-toast>
+        <sf-toast status="error" title="La sauvegarde n’a pas été créée." closable="false"></sf-toast>
+      </div>
+    </figure>
+  </div>
+</div>

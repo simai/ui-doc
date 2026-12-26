@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "삭제 및 실행 취소",
+  "navigation": {
+    "order": 40
+  }
+}

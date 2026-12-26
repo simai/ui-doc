@@ -1,0 +1,18 @@
+<div lang="ar" dir="rtl" class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-2">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>صحيح</b> — جميع الحقول في النموذج لها حدود</span></figcaption>
+      <div class="flex-1 p-2 flex flex-col gap-1">
+        <sf-input name="field-right-name" label="الاسم" default-value="ريم"></sf-input>
+        <sf-input name="field-right-mail" label="البريد الإلكتروني" input-type="email" default-value="reem@northwind.example" dir="ltr"></sf-input>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير صحيح</b> — يجمع النموذج بين حقل بحدود وآخر ذي خلفية ملوّنة</span></figcaption>
+      <div class="flex-1 p-2 flex flex-col gap-1">
+        <sf-input name="field-wrong-name" label="الاسم" default-value="ريم"></sf-input>
+        <sf-input appearance="filled" name="field-wrong-mail" label="البريد الإلكتروني" input-type="email" default-value="reem@northwind.example" dir="ltr"></sf-input>
+      </div>
+    </figure>
+  </div>
+</div>

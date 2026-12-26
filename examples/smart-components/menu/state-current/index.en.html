@@ -1,0 +1,18 @@
+<div class="max-w-f8">
+  <sf-menu label="Section" appearance="navigation" current="laptops" items='[
+    {"id":"phones","label":"Phones","href":"#phones"},
+    {"id":"laptops","label":"Laptops","href":"#laptops"},
+    {"id":"tablets","label":"Tablets","href":"#tablets"}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

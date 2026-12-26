@@ -1,0 +1,17 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>推荐</b> ：任务可按任意顺序完成，显示完成标记和已完成数/总数</span></figcaption>
+      <div class="flex flex-1 flex-col gap-1 p-2">
+        <sf-progress-bar value="33" label="入门任务" value-text="已完成 1/3 项任务"></sf-progress-bar>
+        <sf-list data-demo="do" label="入门任务列表"></sf-list>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>不推荐</b> ：把独立任务排成固定步骤，容易让人误以为必须先添加徽标才能绑定域名</span></figcaption>
+      <div class="flex flex-1 flex-col p-2">
+        <sf-steps current="2" aria-label="入门任务" items='[{"label":"外观"},{"label":"徽标"},{"label":"域名"}]'></sf-steps>
+      </div>
+    </figure>
+  </div>
+</div>

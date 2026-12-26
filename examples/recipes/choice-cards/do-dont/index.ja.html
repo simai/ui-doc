@@ -1,0 +1,10 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-3 query-container">
+  <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b>：名前の横に料金と所要日数があり、ひと目で比較できます。</span></figcaption>
+    <div class="flex-1 p-2"><sf-input-choice lang="ja" label="配送方法" layout="list" value="pickup" items='[{"value":"courier","label":"宅配便","price":"350円","term":"2～3日"},{"value":"pickup","label":"受取窓口","price":"150円","term":"1～2日"}]'></sf-input-choice></div>
+  </figure>
+  <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+    <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b>：選択するまで料金が分かりません。</span></figcaption>
+    <div class="flex-1 p-2"><sf-dropdown lang="ja" label="配送方法" search="false" options='[{"label":"宅配便","value":"courier"},{"label":"受取窓口","value":"pickup","selected":true}]'></sf-dropdown></div>
+  </figure>
+</div>

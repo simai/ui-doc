@@ -1,0 +1,20 @@
+<div class="flex flex-wrap gap-2">
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-size-question"><span class="sf-button-text-container">question</span></button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-size-form"><span class="sf-button-text-container">form</span></button>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-sf-modal-open="modal-size-wide"><span class="sf-button-text-container">wide</span></button>
+</div>
+
+<sf-modal lang="zh-Hans" modal-id="modal-size-question" heading="取消订单 1042 吗？" size="question">
+  <p slot="content" class="m-0">买家会收到订单取消邮件。</p>
+  <sf-button slot="footer" text="取消订单" status="danger"></sf-button>
+  <sf-button slot="footer" text="保留订单" appearance="ghost" scheme="on-surface" data-sf-modal-close></sf-button>
+</sf-modal>
+<sf-modal lang="zh-Hans" modal-id="modal-size-form" heading="新建仓库">
+  <p slot="content" class="m-0">默认对话框适合包含五到七个以内字段的简短任务。</p>
+  <sf-button slot="footer" text="保存"></sf-button>
+  <sf-button slot="footer" text="取消" appearance="ghost" scheme="on-surface" data-sf-modal-close></sf-button>
+</sf-modal>
+<sf-modal lang="zh-Hans" modal-id="modal-size-wide" heading="比较配送费率" size="wide">
+  <p slot="content" class="m-0">宽对话框适合阅读、查看表格或比较信息。</p>
+  <sf-button slot="footer" text="关闭" appearance="ghost" scheme="on-surface" data-sf-modal-close></sf-button>
+</sf-modal>

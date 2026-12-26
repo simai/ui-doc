@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-wrap items-cross-center gap-2">
+    <span class="flex-1">10월 보고서</span>
+    <sf-button-icon icon="edit" appearance="ghost" scheme="on-surface" aria-label="보고서 수정" data-action="edit"></sf-button-icon>
+    <sf-button-icon icon="delete" appearance="ghost" status="danger" aria-label="보고서를 삭제하세요." data-action="delete"></sf-button-icon>
+  </div>
+  <form id="icon-buttons-search" action="/search" class="flex flex-wrap items-cross-center gap-2">
+    <sf-input class="flex-1" name="q" value="보고서" aria-label="무엇을 찾고 있습니까?"></sf-input>
+    <sf-button-icon native-type="submit" icon="search" aria-label="찾기"></sf-button-icon>
+  </form>
+</div>

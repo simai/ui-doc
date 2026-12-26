@@ -1,0 +1,7 @@
+{
+    "schema": "docara.section.v1",
+    "title": "文本格式",
+    "navigation": {
+        "order": 100
+    }
+}

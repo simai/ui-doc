@@ -1,0 +1,4 @@
+/* Il raggio si applica alla superficie e al segmento. La traccia aggiunge al raggio la propria spaziatura interna. */
+.segmented-soft-corners {
+  --sf-button-group-radius: 0.75rem;
+}

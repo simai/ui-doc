@@ -1,0 +1,37 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recomendado</b> — usar a cor somente quando um limite é cruzado</span></figcaption>
+      <div class="flex-1 p-2">
+        <div class="sf-tile-metric-grid">
+          <sf-tile-metric size="1/2" label="Pedidos" value="214" previous="236" format="integer" period-text="em relação à semana passada"></sf-tile-metric>
+          <sf-tile-metric size="1/2" label="Disco" value="91" max="100" format="integer" unit="GB" warning-at="80" error-at="95" hint="Espaço em disco baixo"></sf-tile-metric>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Evite</b> — Tudo é verde e o número não tem comparação</span></figcaption>
+      <div class="flex-1 p-2">
+        <div class="sf-tile-metric-grid">
+          <sf-tile-metric size="1/2" label="Pedidos" value="214" format="integer" status="success" hint="Tudo bom"></sf-tile-metric>
+          <sf-tile-metric size="1/2" label="Disco" value="91" format="integer" unit="GB" status="success" hint="Tudo bom"></sf-tile-metric>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recomendado</b> — lista de questões em conjunto, mais grave primeiro</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-attention label="Precisa de atenção">
+          <script type="application/json" data-sf-settings>{"items": [{"id": "a", "status": "error", "title": "Falha no backup", "action": {"label": "Abrir", "href": "#backups"}}, {"id": "b", "status": "warning", "title": "Certificado expira em 5 dias"}]}</script>
+        </sf-list-attention>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Evite</b> — uma pilha de banners coloridos empurra toda a tela para baixo</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-alert status="error" title="Falha no backup"></sf-alert>
+        <sf-alert status="warning" title="Certificado expira em 5 dias"></sf-alert>
+      </div>
+    </figure>
+  </div>
+</div>

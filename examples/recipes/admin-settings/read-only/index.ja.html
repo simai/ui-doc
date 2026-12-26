@@ -1,0 +1,15 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar lang="ja" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "rights", "level": "info", "text": "読み取り専用です。設定を変更できるのはサイト管理者だけです。", "source": "権利", "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-form lang="ja" label="メール" labels="start" readonly readonly-reason="サイトの設定を変更するには、サイト管理者が.">
+    <script type="application/json" data-sf-settings>
+      {"fields": [
+         {"key": "from", "label": "送信元メールアドレス", "propertyType": "email", "width": "medium"},
+         {"key": "signature", "label": "メールの署名", "propertyType": "text"}],
+       "value": {"from": "noreply@simai.example.jp", "signature": "チーム SIMAI"}}
+    </script>
+  </sf-form>
+</div>

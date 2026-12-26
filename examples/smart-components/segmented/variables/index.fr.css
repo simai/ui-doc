@@ -1,0 +1,10 @@
+/* Définissez les variables publiques sur le groupe ou sur un ancêtre : elles sont héritées. */
+.segmented-brand {
+  --sf-button-group-background-color: var(--sf-secondary-container);
+  --sf-button-group-padding: var(--sf-a2);
+  --sf-button-group-radius: 999rem;
+  --sf-button-group-color: var(--sf-on-secondary-container);
+  --sf-button-group-plate-background-color: var(--sf-secondary);
+  --sf-button-group-plate-color: var(--sf-on-secondary);
+  --sf-button-group-count-color: var(--sf-on-secondary-container);
+}

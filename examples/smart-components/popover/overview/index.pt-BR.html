@@ -1,0 +1,23 @@
+<div class="flex flex-col gap-2 items-cross-start">
+  <sf-popover label="Filtro por status" placement="bottom-start">
+    <sf-button slot="trigger" appearance="outline" scheme="on-surface" icon-start="filter_list" text="Status"></sf-button>
+    <div slot="content" class="flex flex-col gap-1 p-2">
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="open" checked><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">Abertas</span></span>
+      </label>
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="progress" checked><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">Em andamento</span></span>
+      </label>
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="closed"><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">Fechadas</span></span>
+      </label>
+    </div>
+  </sf-popover>
+  <p class="m-0">Preparar o contrato com o fornecedor: aberto</p>
+  <p class="m-0">Aprovar o mockup da página inicial: em andamento</p>
+  <p class="m-0">Transferir arquivamento de pedidos: em andamento</p>
+  <p class="m-0">Atualizar a lista de preços: fechada</p>
+</div>

@@ -127,7 +127,7 @@ description: "Показывает этапы последовательного
 Нажатие делает этап текущим и отправляет всплывающее событие
 `sf-steps-change` с `detail.previous`, `detail.current` (номера с нуля),
 `detail.item` — данными этапа и `detail.items` — всеми этапами.
-`goToStep(index)` переходит из кода и отправляет то же событие.
+При вызове `goToStep(index)` из кода событие не отправляется. Если метод вернул `outcome: "applied"`, покажите панель текущего шага.
 
 :::example {id="smart-components/steps/navigation" label="Возврат к пройденному" log="sf-steps-change" log_open=false}
 :::
@@ -137,7 +137,9 @@ const steps = document.querySelector('sf-steps');
 steps.addEventListener('sf-steps-change', (event) => showPanel(event.detail.current));
 
 document.querySelector('#next').addEventListener('click', () => {
-  if (validateCurrentPanel()) steps.goToStep(Number(steps.getAttribute('current')) + 1);
+  if (!validateCurrentPanel()) return;
+  const result = steps.goToStep(Number(steps.getAttribute('current')) + 1);
+  if (result.outcome === 'applied') showPanel(steps.current);
 });
 ```
 

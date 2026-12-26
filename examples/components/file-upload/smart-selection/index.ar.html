@@ -1,0 +1,12 @@
+<div class="grid grid-col-1 gap-2">
+  <sf-file-upload link-text="اختر المستندات" text="أو اسحبهم هنا" accept=".pdf,.doc,.docx" multiple aria-label="اختيار المستندات"></sf-file-upload>
+  <output class="color-on-surface-variant" aria-live="polite">لم تُختَر ملفات</output>
+</div>
+<script>
+  customElements.whenDefined('sf-file-upload').then(() => {
+    const upload = document.querySelector('sf-file-upload');
+    upload.addEventListener('sf-file-upload:select', (event) => {
+      document.querySelector('output').value = `عدد الملفات المختارة: ${event.detail.files.length}`;
+    });
+  });
+</script>

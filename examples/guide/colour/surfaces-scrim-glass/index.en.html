@@ -1,0 +1,41 @@
+<div class="grid grid-col-1 sm:grid-col-2 gap-3">
+  <section class="theme-light relative bg-surface-page color-on-surface radius-surface border border-outline-variant overflow-hidden p-2 flex flex-col gap-1" aria-label="Light theme" style="min-block-size: 15rem">
+    <p class="m-0 text-1/3 color-on-surface-variant">Light theme: page beneath the dialog</p>
+    <div class="bg-surface-card border border-outline-variant radius-surface p-2 flex flex-col gap-1/2">
+      <span class="weight-medium">Invoice #214</span>
+      <span class="text-1/3 color-on-surface-variant">Pay by November 15</span>
+    </div>
+    <div class="absolute inset-0 bg-scrim flex items-cross-center content-main-center p-2">
+      <div class="bg-surface-popup color-on-surface shadow-modal radius-surface p-2 flex flex-col gap-1" role="dialog" aria-label="Delete invoice" style="max-inline-size: 15rem">
+        <span class="weight-medium">Delete invoice?</span>
+        <span class="text-1/3" style="color: var(--sf-on-surface-popup-variant)">Dialog: background popup, shadow modal. Underneath scrim — black 64.</span>
+      </div>
+    </div>
+  </section>
+  <section class="theme-dark relative bg-surface-page color-on-surface radius-surface border border-outline-variant overflow-hidden p-2 flex flex-col gap-1" aria-label="Dark theme" style="min-block-size: 15rem">
+    <p class="m-0 text-1/3 color-on-surface-variant">Dark theme: page beneath the dialog</p>
+    <div class="bg-surface-card border border-outline-variant radius-surface p-2 flex flex-col gap-1/2">
+      <span class="weight-medium">Invoice #214</span>
+      <span class="text-1/3 color-on-surface-variant">Pay by November 15</span>
+    </div>
+    <div class="absolute inset-0 bg-scrim flex items-cross-center content-main-center p-2">
+      <div class="bg-surface-popup color-on-surface shadow-modal radius-surface p-2 flex flex-col gap-1" role="dialog" aria-label="Delete invoice" style="max-inline-size: 15rem">
+        <span class="weight-medium">Delete invoice?</span>
+        <span class="text-1/3" style="color: var(--sf-on-surface-popup-variant)">Dialog: background popup, shadow modal. Underneath scrim — black 64.</span>
+      </div>
+    </div>
+  </section>
+  <figure class="m-0 relative radius-surface overflow-hidden aspect-3x4 sm:aspect-16x9 sm:col-span-2" aria-label="Glass overlay on a photo">
+    <img class="w-full h-full object-cover" src="assets/place-02-16x9.svg" alt="City at the foot of the hills">
+    <div class="absolute inset-0 p-2 flex flex-col content-main-between">
+      <div class="flex content-main-between items-cross-start gap-1">
+        <span class="sf-surface-media radius-ui p-x-1 p-y-1/2 text-1/3">3 of 12</span>
+        <button type="button" class="sf-surface-media radius-ui p-x-1 p-y-1/2 text-1/3 border-0 cursor-pointer" aria-label="Close preview">Close</button>
+      </div>
+      <figcaption class="sf-surface-media radius-ui p-x-1 p-y-1/2 flex flex-col gap-1/2">
+        <span>City at the foot of the hills</span>
+        <span class="text-1/3 color-on-surface-variant">surface-media — black 48 and blur</span>
+      </figcaption>
+    </div>
+  </figure>
+</div>

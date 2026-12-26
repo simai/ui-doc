@@ -1,0 +1,4 @@
+/* Os painéis se abrem dentro dessa área (data-sf-overlay-container), abaixo de seus botões, então um painel aberto nunca cobre o próximo botão. */
+.page-panel-area {
+  min-block-size: 24rem;
+}

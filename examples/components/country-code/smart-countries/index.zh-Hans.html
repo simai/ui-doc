@@ -1,0 +1,13 @@
+<sf-input-country label="电话" hint="选择国家或地区后，号码格式将随之改变。" iso2="DE" value="+49 1511234567"></sf-input-country>
+<script>
+(() => {
+  const field = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-input-country').then(() => {
+    field.countries = [
+      {iso2: 'DE', code: '+49', label: '德国 (+49)', maskPattern: '+49 000 0000000'},
+      {iso2: 'CN', code: '+86', label: '中国 (+86)', maskPattern: '+86 000 0000 0000'},
+    ];
+    field.setAttribute('use-mask', 'true');
+  });
+})();
+</script>

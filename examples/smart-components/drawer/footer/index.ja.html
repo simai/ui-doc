@@ -1,0 +1,21 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container">
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="open" aria-controls="drawer-example-filters">
+        <span class="sf-button-text-container">フィルター</span>
+      </button>
+    </div>
+    <p class="m-0">モーダルパネル — 通常の設定：暗転効果、パネル内でのフォーカス、最初のフィールドにフォーカス。ボタン — フootingに配置され、下端に固定。</p>
+  </div>
+  <sf-drawer id="drawer-example-filters" placement="inline-end" size="1/2" heading="フィルター">
+    <div class="flex flex-col gap-2">
+      <sf-input name="client" label="クライアント" placeholder="名前または会社"></sf-input>
+      <sf-input name="city" label="都市" default-value="大阪"></sf-input>
+      <sf-checkbox name="paid" label="お支払いが確認されたものだけ" checked></sf-checkbox>
+    </div>
+    <div slot="footer">
+      <sf-button text="適用する (2)" data-drawer="close" aria-controls="drawer-example-filters"></sf-button>
+      <sf-button text="リセットする" appearance="ghost" scheme="on-surface"></sf-button>
+    </div>
+  </sf-drawer>
+</div>

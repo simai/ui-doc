@@ -1,0 +1,37 @@
+{
+  "schema": "simai.composition.document",
+  "schema_version": 1,
+  "id": "catalog-page",
+  "profile": "ui-layout",
+  "locale": "ja",
+  "root": {
+    "id": "page",
+    "type": "layout.page",
+    "slots": {
+      "default": [
+        {
+          "id": "catalog",
+          "type": "layout.section",
+          "presentation": {"preset": "surface", "modifiers": ["contained"]},
+          "bindings": [{"owner": "project/catalog", "ref": "products", "target": "items", "revision": "42"}],
+          "slots": {
+            "default": [
+              {"id": "title", "type": "content.heading", "data": {"level": 1, "content": [{"type": "text", "value": "商品カタログ"}]}},
+              {"id": "lead", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "Framework がレイアウトを描画し、プロジェクトが商品データの取得と権限の確認を行います。"}]}},
+              {
+                "id": "columns",
+                "type": "layout.columns",
+                "props": {"columns": 2},
+                "presentation": {"modifiers": ["responsive"]},
+                "slots": {"columns": [
+                  {"id": "filters", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "絞り込み"}]}},
+                  {"id": "products", "type": "content.paragraph", "data": {"content": [{"type": "text", "value": "商品カード"}]}}
+                ]}
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

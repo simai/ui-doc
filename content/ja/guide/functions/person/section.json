@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "ユーザーの選択",
+  "navigation": {
+    "order": 50
+  }
+}

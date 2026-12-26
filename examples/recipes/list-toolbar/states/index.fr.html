@@ -1,0 +1,23 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="Il n’y a pas encore de produits." text="Ajouter votre premier produit ou importer un catalogue à partir d’un fichier."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Pas encore d’enregistrements : laissez les filtres et les colonnes hors de la barre d’outils car il n’y a rien à rechercher</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="Aucun résultat trouvé" text="Sur demande 2007 » et deux conditions du filtre d’enregistrement non."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Aucun résultat: expliquer ce qui ne correspond pas et ce qui doit changer</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap items-cross-center gap-1/3">
+        <sf-button appearance="tonal" scheme="primary" icon-start="filter_list" text="Filtre · 2"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="Réinitialiser"></sf-button>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Filtre actif : affichez le nombre de conditions dans l’étiquette du bouton</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex"><sf-button id="many-views" appearance="outline" scheme="on-surface" icon-end="arrow_drop_down" text="Tous les produits"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Nombreuses vues : ajoutez la recherche quand il y a plus de sept, et gardez tous les produits en premier</span>
+    </div>
+  </div>
+</div>

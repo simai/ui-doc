@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="accordion-open-price" text="打开“价格”" appearance="outline"></sf-button>
+    <sf-button id="accordion-toggle-stock" text="切换“库存”" appearance="outline"></sf-button>
+  </div>
+  <sf-accordion id="accordion-from-code" items='[
+    {"id":"main","title":"基本信息","content":"名称、说明及商品分类。","open":true},
+    {"id":"price","title":"价格","content":"基础价格、折扣和币种。"},
+    {"id":"stock","title":"库存","content":"库存量、预留量和存放位置。"}
+  ]'></sf-accordion>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="accordion-from-code-state" role="status">分节地址：#main</p>
+</div>

@@ -1,0 +1,7 @@
+/* Arbeitsbereich: Seine Höhe bestimmt den Platz für Liste, Gespräch und Bedienfeld. */
+.page-workspace-frame {
+  block-size: var(--sf-g0);
+  border: var(--sf-px) solid var(--sf-outline-variant);
+  border-radius: var(--sf-radius--ui);
+  overflow: hidden;
+}

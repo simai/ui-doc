@@ -1,0 +1,90 @@
+{
+  "ru": {
+    "smart-composition": "Выбор количества товара",
+    "layout-inspector": "Инспектор макета",
+    "smart-button": "Кнопка сохранения",
+    "product-block": "Карточка товара",
+    "composition-recipe": "Сборка шапки из Recipe",
+    "page-editor": "Редактор страницы"
+  },
+  "en": {
+    "smart-composition": "Product quantity selector",
+    "layout-inspector": "Layout inspector",
+    "smart-button": "Save button",
+    "product-block": "Product card",
+    "composition-recipe": "Build a header from a Recipe",
+    "page-editor": "Page editor"
+  },
+  "zh-Hans": {
+    "smart-composition": "商品数量选择器",
+    "layout-inspector": "布局检查器",
+    "smart-button": "保存按钮",
+    "product-block": "商品卡片",
+    "composition-recipe": "使用 Recipe 构建页头",
+    "page-editor": "页面编辑器"
+  },
+  "es": {
+    "smart-composition": "Selector de cantidad del producto",
+    "layout-inspector": "Inspector de diseño",
+    "smart-button": "Botón de guardar",
+    "product-block": "Tarjeta de producto",
+    "composition-recipe": "Crear una cabecera a partir de un Recipe",
+    "page-editor": "Editor de páginas"
+  },
+  "pt-BR": {
+    "smart-composition": "Seletor de quantidade do produto",
+    "layout-inspector": "Inspetor de layout",
+    "smart-button": "Botão de salvar",
+    "product-block": "Cartão de produto",
+    "composition-recipe": "Montar um cabeçalho com um Recipe",
+    "page-editor": "Editor de páginas"
+  },
+  "ja": {
+    "smart-composition": "商品の数量選択",
+    "layout-inspector": "レイアウトインスペクター",
+    "smart-button": "保存ボタン",
+    "product-block": "商品カード",
+    "composition-recipe": "Recipe からヘッダーを生成",
+    "page-editor": "ページエディター"
+  },
+  "de": {
+    "smart-composition": "Produktauswahl mit Mengenangabe",
+    "layout-inspector": "Layout-Inspektor",
+    "smart-button": "Speichern-Schaltfläche",
+    "product-block": "Produktkarte",
+    "composition-recipe": "Kopfbereich aus einem Recipe erstellen",
+    "page-editor": "Seiteneditor"
+  },
+  "fr": {
+    "smart-composition": "Sélecteur de quantité du produit",
+    "layout-inspector": "Inspecteur de mise en page",
+    "smart-button": "Bouton Enregistrer",
+    "product-block": "Fiche produit",
+    "composition-recipe": "Créer un en-tête à partir d’un Recipe",
+    "page-editor": "Éditeur de page"
+  },
+  "ar": {
+    "smart-composition": "اختيار كمية المنتج",
+    "layout-inspector": "فاحص التخطيط",
+    "smart-button": "زر الحفظ",
+    "product-block": "بطاقة المنتج",
+    "composition-recipe": "إنشاء ترويسة باستخدام Recipe",
+    "page-editor": "محرّر الصفحات"
+  },
+  "ko": {
+    "smart-composition": "상품 수량 선택",
+    "layout-inspector": "레이아웃 검사기",
+    "smart-button": "저장 버튼",
+    "product-block": "상품 카드",
+    "composition-recipe": "Recipe로 헤더 만들기",
+    "page-editor": "페이지 편집기"
+  },
+  "it": {
+    "smart-composition": "Selettore della quantità del prodotto",
+    "layout-inspector": "Ispettore del layout",
+    "smart-button": "Pulsante Salva",
+    "product-block": "Scheda prodotto",
+    "composition-recipe": "Creare un’intestazione da un Recipe",
+    "page-editor": "Editor di pagina"
+  }
+}

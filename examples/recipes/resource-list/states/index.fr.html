@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="Pas encore de sites" text="Créez votre premier site pour le voir ici."><sf-button slot="actions" icon-start="add" text="Créer un site web."></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Pas encore de notices : offrez une action pour créer la première</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="Aucun résultat trouvé" text="Pour la recherche « blog 2023 » Pas de site."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="Afficher tout"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Aucun résultat: afficher la requête et comment retourner à tous les sites</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="Chargement">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Chargement : les lignes du porte-place remplissent la liste</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Impossible de charger la liste des sites" supporting-text="Le serveur n’a pas répondu. Essayez encore." action-text="Réessayer" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Erreur : expliquez ce qui s’est passé et proposez « Réessayer »</span>
+    </div>
+  </div>
+</div>

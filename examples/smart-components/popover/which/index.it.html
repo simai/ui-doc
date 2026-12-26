@@ -1,0 +1,19 @@
+<div class="flex flex-wrap items-cross-center gap-3">
+  <span class="sf-tooltip-anchor">
+    <button type="button" class="sf-icon-button sf-icon-button--icon sf-icon-button--ghost sf-icon-button--on-surface sf-icon-button--size-1" data-tooltip="which-copy-tip" aria-describedby="which-copy-tip" aria-label="Copia il link"><i class="sf-icon" aria-hidden="true">content_copy</i></button>
+    <span id="which-copy-tip" class="sf-tooltip sf-tooltip--dark sf-tooltip--arrow-top-center" hidden>
+      <span class="sf-tooltip-content flex flex-col"><span class="sf-tooltip-wrap flex flex-col"><span class="sf-tooltip-text">Copia il link</span></span><span class="sf-tooltip-tail" aria-hidden="true"></span></span>
+    </span>
+  </span>
+  <div class="flex items-cross-center gap-1/3">
+    <span class="text-1">VM interrompibile</span>
+    <sf-help-mark label="Informazioni sulla VM interrompibile" heading="VM interrompibile" text="La macchina costa meno di una VM standard, ma può essere arrestata in qualsiasi momento."></sf-help-mark>
+  </div>
+  <sf-popover label="Filtra per stato" placement="bottom-start">
+    <sf-button slot="trigger" appearance="outline" scheme="on-surface" icon-start="filter_list" text="Stato"></sf-button>
+    <div slot="content" class="flex flex-col gap-1 p-2">
+      <label class="sf-checkbox sf-checkbox--size-1 flex"><span class="sf-checkbox-box transition flex"><input type="checkbox" checked><span class="sf-icon" aria-hidden="true"></span></span><span class="sf-checkbox-container"><span class="sf-checkbox-label">Aperte</span></span></label>
+      <label class="sf-checkbox sf-checkbox--size-1 flex"><span class="sf-checkbox-box transition flex"><input type="checkbox"><span class="sf-icon" aria-hidden="true"></span></span><span class="sf-checkbox-container"><span class="sf-checkbox-label">Chiuse</span></span></label>
+    </div>
+  </sf-popover>
+</div>

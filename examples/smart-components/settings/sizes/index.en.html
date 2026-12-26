@@ -1,0 +1,38 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <sf-settings look="rows" size="1/2" label="Table view">
+        <script type="application/json" data-sf-settings>
+          {"items": [
+            {"type": "group", "text": "Table view", "items": [
+              {"id": "density", "type": "choice", "text": "Density", "value": "normal", "options": [{"id": "compact", "text": "Compact"}, {"id": "normal", "text": "Regular"}]},
+              {"id": "align", "type": "choice", "text": "Alignment", "value": "start", "options": [{"id": "start", "text": "Align left", "icon": "format_align_left"}, {"id": "center", "text": "Center", "icon": "format_align_center"}, {"id": "end", "text": "Align right", "icon": "format_align_right"}]},
+              {"id": "wrap", "type": "switch", "text": "Wrap lines", "value": false},
+              {"id": "stripes", "type": "switch", "text": "Alternating row stripes", "value": true}
+            ]},
+            {"type": "separator"},
+            {"id": "scale", "type": "range", "text": "Zoom", "value": 100, "min": 80, "max": 140, "step": 10, "unit": "%"}
+          ]}
+        </script>
+      </sf-settings>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">1/2</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <sf-settings look="rows" size="1" label="Table view">
+        <script type="application/json" data-sf-settings>
+          {"items": [
+            {"type": "group", "text": "Table view", "items": [
+              {"id": "density", "type": "choice", "text": "Density", "value": "normal", "options": [{"id": "compact", "text": "Compact"}, {"id": "normal", "text": "Regular"}]},
+              {"id": "align", "type": "choice", "text": "Alignment", "value": "start", "options": [{"id": "start", "text": "Align left", "icon": "format_align_left"}, {"id": "center", "text": "Center", "icon": "format_align_center"}, {"id": "end", "text": "Align right", "icon": "format_align_right"}]},
+              {"id": "wrap", "type": "switch", "text": "Wrap lines", "value": false},
+              {"id": "stripes", "type": "switch", "text": "Alternating row stripes", "value": true}
+            ]},
+            {"type": "separator"},
+            {"id": "scale", "type": "range", "text": "Zoom", "value": 100, "min": 80, "max": 140, "step": 10, "unit": "%"}
+          ]}
+        </script>
+      </sf-settings>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">1</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,41 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-1/3" role="group" aria-label="Que s’est-il passé ?" id="what">
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="bar" text="Disque serveur plein"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="alert" text="La section est en lecture seule" pressed></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="toast" text="La sauvegarde a été effectuée."></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="form" text="Erreurs de formulaire"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="centre" text="L’activité d’aujourd’hui"></sf-button>
+    <sf-button size="1/2" appearance="outline" scheme="on-surface" data-place="confirm" text="Supprimer la section."></sf-button>
+  </div>
+  <div data-for="bar" hidden class="flex flex-col gap-1/2">
+    <sf-alert-bar id="msg-bar" size="1/2" label="Important avis."></sf-alert-bar>
+    <p class="m-0 text-1/2 color-on-surface-variant">Une barre système signale une condition à l’échelle du produit. Elle reste au-dessus de l’en-tête jusqu’à ce que le problème soit résolu.</p>
+  </div>
+  <div data-for="alert" class="flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="La section « Catalogue » est accessible uniquement en lecture." supporting-text="La relocalisation des marchandises vers un nouveau dépôt est en cours ; la maintenance reprendra approximativement à… 15:00."></sf-alert>
+    <p class="m-0 text-1/2 color-on-surface-variant">Une alerte décrit une condition sur cette page ou dans cette section. Placez-la en haut de la page.</p>
+  </div>
+  <div data-for="toast" hidden class="flex flex-col gap-1/2">
+    <div class="flex flex-wrap gap-1/3">
+      <sf-button id="msg-save" text="Enregistrer la fiche"></sf-button>
+      <sf-button id="msg-offline" appearance="outline" scheme="on-surface" text="Enregistrer hors connexion"></sf-button>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">Un toast donne une brève rétroaction sur une action. Les messages de réussite se ferment automatiquement; les erreurs restent jusqu’à ce que la décision soit rejetée.</p>
+  </div>
+  <div data-for="form" hidden class="flex flex-col gap-1">
+    <sf-alert status="error" heading="Non enregistré.: 2 Erreurs" supporting-text="Corriger les champs ci-dessous." action-text="À la première erreur." action="first"></sf-alert>
+    <sf-input id="msg-slug" label="Adresse de la page" default-value="vente d’automne" invalid error-message="Utilisez uniquement les lettres A à Z, les chiffres et les tirets."></sf-input>
+    <sf-input label="Description pour la recherche" invalid error-message="Saisissez une description de recherche."></sf-input>
+    <p class="m-0 text-1/2 color-on-surface-variant">Affichez un résumé au-dessus du formulaire et des erreurs à côté de leurs champs. Utilisez un toast seulement lorsque la requête de sauvegarde n’a pas atteint le serveur.</p>
+  </div>
+  <div data-for="centre" hidden class="flex flex-col gap-1/2">
+    <div class="radius-surface border border-outline-variant bg-surface-card p-1/2">
+      <sf-list id="msg-centre" size="1/2" label="Notifications d’aujourd’hui"></sf-list>
+    </div>
+    <p class="m-0 text-1/2 color-on-surface-variant">Le centre de notifications conserve l’historique. Dans l’administration Larena Il s’ouvre à partir du menu.</p>
+  </div>
+  <div data-for="confirm" hidden class="flex flex-col gap-1/2">
+    <sf-confirm id="msg-confirm" status="danger" destructive appearance="card" question="Supprimer la section « Offres »»?" consequence="Avec lui, ils partiront. 24 Enregistrements. Il est impossible de les renvoyer.." accept-text="Supprimer la section." decline-text="Annuler"></sf-confirm>
+    <p class="m-0 text-1/2 color-on-surface-variant">Une question demande une décision. Le bouton destructif est plein et le focus initial est sur « Annuler ».</p>
+  </div>
+</div>

@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-list-attention>
+      <script type="application/json" data-sf-settings>{"items": [{"id": "cert", "status": "warning", "title": "posuda.ru の証明書はあと 6 日で期限切れになります", "text": "11月14日までに更新してください", "action": {"label": "延長する", "href": "#cert"}}]}</script>
+    </sf-list-attention>
+    <span class="text-1/2 color-on-surface-variant">なし label</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-list-attention label="カタログのインポート" heading-level="2">
+      <script type="application/json" data-sf-settings>{"items": [{"id": "rows", "status": "error", "title": "14 行がロードされませんでした", "text": "必須項目「価格」はございません»", "action": {"label": "レポートをダウンロードします", "event": "report"}}, {"id": "dupes", "status": "warning", "title": "3 カタログにその商品はすでに存在します", "action": {"label": "表示する", "event": "show"}}]}</script>
+    </sf-list-attention>
+    <span class="text-1/2 color-on-surface-variant">label="カタログのインポート" heading-level="2"</span>
+  </div>
+</div>

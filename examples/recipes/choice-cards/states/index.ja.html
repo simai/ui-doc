@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/4" aria-busy="true"><sf-skeleton lang="ja" size="1/2" width="20%"></sf-skeleton><sf-skeleton lang="ja" kind="rounded" height="b6" width="100%"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">読み込み中：住所に応じた選択肢が届くまで、各行と同じ大きさのスケルトンを表示します。</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert lang="ja" status="warning" heading="この住所への配送には対応していません" supporting-text="別の地域の受取窓口を選ぶか、お問い合わせください。ご利用いただける配送業者をご案内します。"></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">選択肢なし：理由と次に取れる行動を示します。</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice lang="ja" label="支払い方法" layout="list" required invalid error-message="支払い方法を選択してください。" items='[{"value":"card","label":"オンラインカード決済","caption":"JCB、Visa、Mastercard","icon":"credit_card"},{"value":"sbp","label":"QR コード決済","caption":"銀行アプリでQRコードを読み取って支払い","icon":"qr_code_2"}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">入力エラー：必須のグループで未選択の場合、補足説明をエラーメッセージに置き換えます。</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice lang="ja" label="配送方法" layout="list" value="courier" items='[{"value":"courier","label":"宅配便","caption":"ご希望の時間帯にお届けし、到着の1時間前にお電話します","price":"350円","term":"2～3日"},{"value":"post","label":"日本郵便","caption":"20 kgを超えるポンプは現在取り扱っていません","disabled":true}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">選択不可：淡い色で表示し、補足説明に理由を示します。</figcaption>
+  </figure>
+</div>

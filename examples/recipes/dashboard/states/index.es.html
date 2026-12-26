@@ -1,0 +1,22 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="sf-tile-metric-grid"><sf-tile-metric label="Pedidos" loading></sf-tile-metric><sf-tile-metric label="Ingresos" loading></sf-tile-metric></div>
+      <span class="text-1/2 color-on-surface-variant">Carga: las tarjetas conservan su espacio</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="sf-tile-metric-grid"><sf-tile-metric label="Pedidos" value="0" format="integer" period-text="esta semana"></sf-tile-metric></div>
+      <span class="text-1/2 color-on-surface-variant">Sin datos: se muestra el cero</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-attention label="Requiere atención">
+        <script type="application/json" data-sf-settings>{"items": []}</script>
+      </sf-list-attention>
+      <span class="text-1/2 color-on-surface-variant">Todo está en orden: no hay incidencias</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="No se ha podido cargar el resumen" supporting-text="Las tarjetas mostrarán datos cuando responda el servidor." action-text="Reintentar" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Error: un aviso para toda la vista</span>
+    </div>
+  </div>
+</div>

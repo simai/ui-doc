@@ -1,0 +1,38 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="متجر «نسيم الشمال»">
+      <sf-breadcrumbs slot="path" aria-label="مسار الصفحة" items='[{"label":"الاستضافة","href":"#hosting"},{"label":"المواقع","href":"#sites"},{"label":"متجر «نسيم الشمال»"}]'></sf-breadcrumbs>
+      <sf-button slot="actions" appearance="outline" scheme="on-surface" icon-start="open_in_new" text="فتح الموقع" href="#site"></sf-button>
+      <sf-button-icon slot="actions" id="record-more" icon="more_horiz" appearance="outline" scheme="on-surface" aria-label="مزيد من إجراءات الموقع" aria-haspopup="menu"></sf-button-icon>
+    </sf-header-page>
+    <sf-menu-context id="record-menu" popup aria-label="إجراءات الموقع"></sf-menu-context>
+    <div class="grid grid-col-1 md:grid-col-3 gap-3 items-cross-start">
+      <section class="sf-card md:col-span-2" aria-labelledby="record-facts">
+        <div class="flex items-cross-center gap-2">
+          <h2 id="record-facts" class="flex-1 m-0 text-1 weight-medium">التفاصيل</h2>
+          <sf-button appearance="ghost" scheme="on-surface" icon-start="edit" text="تعديل"></sf-button>
+        </div>
+        <sf-list-description empty-text="غير محدد">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"label": "العنوان", "value": "northwind.example", "href": "#site"},
+            {"label": "النوع", "value": "المتجر"},
+            {"label": "الشهادة", "value": "صالح حتى 14 ديسمبر", "status": "success", "hint": "يتجدد تلقائيًا"},
+            {"label": "النسخة الاحتياطية", "value": "اليوم في 04:00, 1,2 غيغابايت", "status": "success"},
+            {"label": "جذر الموقع", "value": "/var/www/nord-wind/public", "mono": true, "copy": true},
+            {"label": "المسؤول", "value": ""}
+          ]}</script>
+        </sf-list-description>
+      </section>
+      <section class="sf-card" aria-labelledby="record-history">
+        <h2 id="record-history" class="m-0 text-1 weight-medium">السجل</h2>
+        <sf-list-timeline size="1/2" now="2026-11-10T12:00:00+03:00" label="سجل الموقع">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"id": "h1", "time": "2026-11-10T04:00:00+03:00", "status": "success", "title": "أُنشئت نسخة احتياطية", "text": "1,2 غيغابايت"},
+            {"id": "h2", "time": "2026-11-09T18:12:00+03:00", "title": "تغيّر نوع الموقع", "actor": "ليلى بلال"},
+            {"id": "h3", "time": "2026-11-07T10:30:00+03:00", "status": "warning", "title": "استجاب الموقع ببطء لمدة", "text": "12 دقائق، حتى 4 ثانية"}
+          ]}</script>
+        </sf-list-timeline>
+      </section>
+    </div>
+  </div>
+</div>

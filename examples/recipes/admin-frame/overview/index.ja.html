@@ -1,0 +1,22 @@
+<div class="frame" data-sf-density="compact">
+  <aside class="frame-side" aria-label="アドミン画面のセクション">
+    <div class="frame-brand"><span class="sf-icon" aria-hidden="true">deployed_code</span>shop.example.ru</div>
+    <sf-menu lang="ja" data-menu="admin" label="アドミン画面のセクション" appearance="navigation" current="pages"></sf-menu>
+  </aside>
+  <div class="frame-main">
+    <div class="frame-bar">
+      <sf-button-icon lang="ja" id="frame-toggle" icon="menu" appearance="ghost" scheme="on-surface" aria-label="セクション" aria-controls="frame-drawer"></sf-button-icon>
+      <span>shop.example.ru</span>
+    </div>
+    <main class="frame-content">
+      <sf-header-page lang="ja" id="frame-head" heading="ページ" count="148">
+        <sf-breadcrumbs lang="ja" slot="path" current="none" items='[{"label":"サイト","href":"#site"}]'></sf-breadcrumbs>
+        <sf-button lang="ja" slot="actions" icon-start="add" text="ページを作成"></sf-button>
+      </sf-header-page>
+      <sf-list lang="ja" id="frame-pages" label="ページ" size="1/2"></sf-list>
+    </main>
+  </div>
+</div>
+<sf-drawer lang="ja" id="frame-drawer" placement="inline-start" heading="shop.example.ru" controlled size="1/2" data-sf-density="compact">
+  <div slot="content"><sf-menu lang="ja" data-menu="admin" label="アドミン画面のセクション" appearance="navigation" current="pages"></sf-menu></div>
+</sf-drawer>

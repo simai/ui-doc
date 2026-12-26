@@ -1,0 +1,43 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="入门任务，加载中">
+        <h4 class="m-0 text-1 weight-medium">入门任务</h4>
+        <sf-progress-bar value="0" label="入门任务"></sf-progress-bar>
+        <sf-list data-state="loading" label="入门任务列表" loading></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">加载中：显示占位行，进度条为空</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="入门任务，开始">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">入门任务</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">已完成 0/3</span></div>
+        <sf-progress-bar value="0" label="入门任务" value-text="已完成 0/3 项任务"></sf-progress-bar>
+        <sf-list data-state="none" label="入门任务列表"></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">开始：已完成 0/3，进度条为空</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="入门任务，全部完成">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">入门任务</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">已完成 3/3</span></div>
+        <p class="m-0 text-1/2 color-on-surface-variant">全部完成，网站已上线。</p>
+        <sf-progress-bar value="100" status="success" label="入门任务" value-text="已完成 3/3 项任务"></sf-progress-bar>
+        <div class="flex content-main-end"><sf-button appearance="ghost" scheme="on-surface" text="隐藏列表"></sf-button></div>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">全部完成：用文字说明结果并提供“隐藏”，下次登录时不再显示</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading-level="4" icon="language" heading="尚未绑定域名" text="绑定自己的域名后，即可通过该域名访问网站。">
+        <sf-button slot="actions" icon-start="add" text="绑定域名"></sf-button>
+      </sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">任务指向空栏目：说明首次使用的方法并提供一个操作</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading-level="4" heading="任务列表加载失败" text="请刷新页面或点击“重试”。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">错误：列表加载失败，提供“重试”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading-level="4" text="已完成的标记会保留，恢复网络后列表将自动更新。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">网络未连接：保留标记并自动重试</span>
+    </div>
+  </div>
+</div>

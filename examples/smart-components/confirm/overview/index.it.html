@@ -1,0 +1,30 @@
+<div class="flex flex-col gap-3 items-cross-start">
+  <div class="table-frame w-full">
+    <table class="table w-full">
+      <thead>
+        <tr><th>File</th><th>Dimensioni</th><th><span class="sr-only">Azioni</span></th></tr>
+      </thead>
+      <tbody id="confirm-files">
+        <tr data-file="f-17" data-name="Rapporto trimestrale.pdf">
+          <td>Rapporto trimestrale.pdf</td>
+          <td class="text-nowrap">2,4 MB</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="Elimina «Rapporto trimestrale.pdf»"></sf-button-icon></td>
+        </tr>
+        <tr data-file="f-18" data-name="Preventivo.xlsx">
+          <td>Preventivo.xlsx</td>
+          <td class="text-nowrap">86 kB</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="Elimina «Preventivo.xlsx»"></sf-button-icon></td>
+        </tr>
+        <tr data-file="f-19" data-name="Logo.svg">
+          <td>Logo.svg</td>
+          <td class="text-nowrap">12 kB</td>
+          <td class="text-end"><sf-button-icon icon="delete" appearance="ghost" scheme="on-surface-variant" size="1/2" aria-label="Elimina «Logo.svg»"></sf-button-icon></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <sf-button id="confirm-files-reset" text="Ripristina i file" appearance="outline" scheme="on-surface" icon-start="restart_alt"></sf-button>
+</div>
+<template id="confirm-files-prompt">
+  <sf-confirm accept-text="Elimina" status="danger"></sf-confirm>
+</template>

@@ -1,0 +1,25 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented lang="ja" id="table-state" size="1/2" aria-label="一覧の状態" value="ready"
+    items='[{"value":"ready","label":"記録"},{"value":"filtered","label":"フィルター: 2"},{"value":"nothing","label":"何もない"},{"value":"loading","label":"読み込み中"},{"value":"error","label":"エラー"}]'></sf-segmented></div>
+  <div class="flex flex-wrap items-cross-center gap-1">
+    <div class="grow min-w-0 max-w-g6">
+      <sf-input lang="ja" id="search" appearance="filled" icon-start="search" input-type="search" clearable placeholder="商品名または品番で検索" aria-label="商品を検索"></sf-input>
+    </div>
+    <div class="flex flex-wrap items-cross-center gap-1/3">
+      <sf-settings lang="ja" id="filter" look="panel" apply="button" label="フィルター">
+        <sf-button lang="ja" id="filter-button" appearance="outline" scheme="on-surface" icon-start="filter_list" text="フィルター"></sf-button>
+      </sf-settings>
+      <sf-settings lang="ja" id="columns" look="panel" search label="列と表示形式">
+        <sf-button-icon lang="ja" icon="view_column" appearance="outline" scheme="on-surface" aria-label="列と表示形式"></sf-button-icon>
+      </sf-settings>
+      <sf-button lang="ja" id="views" appearance="outline" scheme="on-surface" icon-end="arrow_drop_down" text="すべての商品"></sf-button>
+    </div>
+    <div class="flex flex-wrap items-cross-center gap-1/3 m-inline-start-auto">
+      <sf-segmented lang="ja" id="layout" aria-label="一覧の表示形式" value="table"
+        items='[{"value":"table","label":"テーブル","icon":"table_rows"},{"value":"list","label":"リスト","icon":"view_agenda"}]'></sf-segmented>
+      <sf-button lang="ja" id="add" icon-start="add" text="商品を追加" split
+        menu='[{"id":"section","text":"セクションを追加","icon":"create_new_folder"},{"id":"import","text":"ファイルから読み込む","icon":"upload_file"}]'></sf-button>
+    </div>
+  </div>
+  <sf-view-table lang="ja" id="goods" toolbar="false" layout="table" layout-switch="false" size="1" row-actions-visible="hover" quick-actions="edit,view,delete" aria-label="商品"></sf-view-table>
+</div>

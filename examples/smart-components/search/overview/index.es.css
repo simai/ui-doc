@@ -1,0 +1,4 @@
+/* El ejemplo tiene su propia ventana: se abre dentro de este bloque (data-sf-overlay-container) y sólo lo cubre. */
+[data-sf-overlay-container] {
+  min-block-size: 28rem;
+}

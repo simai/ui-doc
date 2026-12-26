@@ -1,0 +1,12 @@
+<form id="inputs-signup" class="query-container flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface-area color-on-surface" novalidate>
+  <p class="m-0 weight-medium">웨비나 신청</p>
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3 items-cross-start">
+    <sf-input name="name" label="성명" autocomplete="name" required></sf-input>
+    <sf-input name="email" label="업무용 이메일" input-type="email" autocomplete="email" placeholder="name@company.ru" required></sf-input>
+    <sf-input name="phone" label="전화" input-type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (000) 000-00-00" hint="한 시간 뒤에 알림을 보내겠습니다." mask mask-pattern="+{7} (000) 000-00-00"></sf-input>
+    <sf-input name="company" label="회사" autocomplete="organization" hint="선택 사항"></sf-input>
+  </div>
+  <div class="flex gap-2">
+    <sf-button text="신청하기" data-example-send></sf-button>
+  </div>
+</form>

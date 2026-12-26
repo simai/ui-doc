@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="flex flex-wrap content-main-center gap-4">
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" aria-label="Période, année indisponible" value="w" items='[{"value":"d","label":"Jour"},{"value":"w","label":"Semaine"},{"value":"y","label":"Année","disabled":true}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">une option</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" disabled aria-label="Période, groupe désactivé" value="w" items='[{"value":"d","label":"Jour"},{"value":"w","label":"Semaine"},{"value":"m","label":"Mois"}]'></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">groupe entier</span>
+    </div>
+    <div class="flex flex-col items-cross-center gap-2">
+      <div class="flex flex-1 items-cross-center"><sf-segmented appearance="track" aria-label="Période, semaine en cours de chargement" value="d" items="d::Jour|w::Semaine::loading|m::Mois"></sf-segmented></div>
+      <span class="text-1/2 color-on-surface-variant text-nowrap">chargement</span>
+    </div>
+  </div>
+</div>

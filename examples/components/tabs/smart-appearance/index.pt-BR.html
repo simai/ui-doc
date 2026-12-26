@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-tabs aria-label="Documentos" items="Todos|Rascunhos|Arquivo">
+        <p slot="panel-0">Todos os documentos.</p>
+        <p slot="panel-1">Apenas rascunhos.</p>
+        <p slot="panel-2">Documentos no arquivo.</p>
+      </sf-tabs>
+      <span class="text-1/2 color-on-surface-variant">linha, por padrão</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-tabs type="pills" aria-label="Período do relatório" items="Semana|Mês|Ano">
+        <p slot="panel-0">Dados da semana.</p>
+        <p slot="panel-1">Dados do mês.</p>
+        <p slot="panel-2">Dados do ano.</p>
+      </sf-tabs>
+      <span class="text-1/2 color-on-surface-variant">type="pills"</span>
+    </div>
+  </div>
+</div>

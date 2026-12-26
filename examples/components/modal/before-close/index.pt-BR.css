@@ -1,0 +1,5 @@
+/* A janela cobre apenas o bloco indicado por param.container.
+   A altura do bloco reserva espaço para a janela aberta no quadro do exemplo. */
+#modal-unsaved-box {
+  min-block-size: var(--sf-g2);
+}

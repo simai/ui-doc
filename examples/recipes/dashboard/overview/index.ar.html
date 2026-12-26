@@ -1,0 +1,29 @@
+<div id="overview-root" data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="نظرة عامة">
+      <sf-breadcrumbs slot="path" aria-label="مسار الصفحة" items='[{"label":"متجر «نسيم الشمال»"}]'></sf-breadcrumbs>
+    </sf-header-page>
+    <sf-list-attention id="overview-attention" label="يتطلب الانتباه">
+      <script type="application/json" data-sf-settings>{"items": [
+        {"id": "backup", "status": "error", "title": "تعذّر إنشاء النسخة الاحتياطية", "text": "اليوم, 04:00 · لا توجد مساحة متاحة على القرص", "action": {"label": "فتح النسخ الاحتياطية", "href": "#backups"}},
+        {"id": "cert", "status": "warning", "title": "تنتهي صلاحية الشهادة بعد 5 أيام", "action": {"label": "تجديد", "event": "renew"}}
+      ]}</script>
+    </sf-list-attention>
+    <div class="sf-tile-metric-grid">
+      <sf-tile-metric label="الزوار" value="12480" previous="11020" format="integer" period-text="مقارنة بالأسبوع الماضي" href="#visitors"></sf-tile-metric>
+      <sf-tile-metric label="الطلبات" value="214" previous="236" format="integer" period-text="مقارنة بالأسبوع الماضي" href="#orders"></sf-tile-metric>
+      <sf-tile-metric label="الإيرادات" value="1284000" previous="1190000" format="currency-SAR" period-text="مقارنة بالأسبوع الماضي" href="#revenue"></sf-tile-metric>
+      <sf-tile-metric label="القرص" value="91" max="100" format="integer" unit="غيغابايت" limit-text="91 غيغابايت من 100 غيغابايت" warning-at="80" error-at="95" hint="المساحة غير كافية للنسخ الاحتياطية" href="#disk"></sf-tile-metric>
+    </div>
+    <section class="sf-card" aria-labelledby="overview-events">
+      <h2 id="overview-events" class="m-0 text-1 weight-medium">أحدث الأحداث</h2>
+      <sf-list-timeline size="1/2" density="compact" now="2026-11-10T12:00:00+03:00" group="none" label="أحدث الأحداث">
+        <script type="application/json" data-sf-settings>{"items": [
+          {"id": "e1", "time": "2026-11-10T11:42:00+03:00", "title": "طلب جديد 1042", "text": "3٬490 ر.س."},
+          {"id": "e2", "time": "2026-11-10T10:05:00+03:00", "status": "success", "title": "نُشر المنتج «الكوب الحراري»"},
+          {"id": "e3", "time": "2026-11-10T04:00:00+03:00", "status": "error", "title": "تعذّر إنشاء النسخة الاحتياطية"}
+        ]}</script>
+      </sf-list-timeline>
+    </section>
+  </div>
+</div>

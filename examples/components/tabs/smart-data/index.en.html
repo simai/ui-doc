@@ -1,0 +1,19 @@
+<sf-tabs id="project-tabs" aria-label="Dynamic sections"></sf-tabs>
+<script>
+(() => {
+  const tabs = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-tabs').then(async () => {
+    await tabs.updateComplete;
+    tabs.setData({data: {
+      tabs: [
+        { label: 'Overview', component: { type: 'sf-button', props: { text: 'Overview' } } },
+        { label: 'History' },
+      ],
+      panels: [
+        { text: 'Data was passed through setData().' },
+        { text: 'A standard tab can appear alongside a custom view.' },
+      ],
+    }});
+  });
+})();
+</script>

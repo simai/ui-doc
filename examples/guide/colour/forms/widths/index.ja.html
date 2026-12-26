@@ -1,0 +1,20 @@
+<div class="query-container">
+  <form class="flex flex-col gap-3 max-w-h0" onsubmit="return false">
+    <section class="flex flex-col gap-1" aria-labelledby="form-widths-who">
+      <h3 id="form-widths-who" class="m-0 text-1 weight-medium">受取人</h3>
+      <div class="grid grid-col-1 cq-sm:grid-col-2 gap-1">
+        <sf-input name="surname" label="姓" default-value="山田"></sf-input>
+        <sf-input name="name" label="名前" default-value="花子"></sf-input>
+      </div>
+      <div class="w-f6"><sf-input name="phone" label="電話番号" input-type="tel" default-value="03-1234-5678"></sf-input></div>
+    </section>
+    <section class="flex flex-col gap-1" aria-labelledby="form-widths-where">
+      <h3 id="form-widths-where" class="m-0 text-1 weight-medium">アドレス</h3>
+      <sf-input name="street" label="町名・番地・建物名" default-value="丸の内1丁目2番地 5号室"></sf-input>
+      <div class="flex flex-wrap gap-1">
+        <div class="flex-auto w-f6"><sf-input name="city" label="市区町村" default-value="千代田区"></sf-input></div>
+        <div class="w-e6"><sf-input name="postcode" label="郵便番号" inputmode="numeric" default-value="100-0005"></sf-input></div>
+      </div>
+    </section>
+  </form>
+</div>

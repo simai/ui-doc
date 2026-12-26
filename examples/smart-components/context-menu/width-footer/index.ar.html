@@ -1,0 +1,15 @@
+<div class="flex flex-wrap items-cross-start gap-4" data-context-menu-demo="width-footer">
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-menu-anchor="site" style="inline-size: 16rem"><i class="sf-icon" aria-hidden="true">language</i><span class="sf-button-text-container">متجر على الانترنت</span></button>
+  <sf-menu-context popup width="trigger" aria-label="الموقع الإلكتروني" data-menu="site"></sf-menu-context>
+  <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-menu-anchor="filter"><i class="sf-icon" aria-hidden="true">filter_list</i><span class="sf-button-text-container">فلتر</span></button>
+  <sf-menu-context popup size="1/2" width="16rem" aria-label="مرشح ترتيب" data-menu="filter">
+    <div slot="content" class="sf-context-menu-body">
+      <label class="flex items-cross-center gap-2 p-2"><input type="checkbox" checked> جديد</label>
+      <label class="flex items-cross-center gap-2 p-2"><input type="checkbox" checked> قيد التنفيذ</label>
+      <label class="flex items-cross-center gap-2 p-2"><input type="checkbox"> تم التسليم</label>
+      <label class="flex items-cross-center gap-2 p-2"><input type="checkbox"> أُلغيت</label>
+    </div>
+    <sf-button slot="footer" size="1/2" appearance="outline" scheme="on-surface" text="إعادة تعيين" data-menu-close></sf-button>
+    <sf-button slot="footer" size="1/2" text="تطبيق" data-menu-close></sf-button>
+  </sf-menu-context>
+</div>

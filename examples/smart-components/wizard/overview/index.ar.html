@@ -1,0 +1,23 @@
+<sf-wizard id="wizard-site" heading="الموقع الجديد">
+  <sf-wizard-step name="name" label="الاسم" type="form"
+    description="سيظهر هذا الاسم في لوحة المعلومات وعناوين الصفحات.">
+    <form>
+      <sf-input name="title" label="اسم الموقع" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="template" label="قالب" type="info">
+    <p class="m-0">يتضمن قالب المتجر كتالوجًا مُعدًا وعربة وخروجًا.</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="check" label="التحقّق" type="review"
+    description="راجع النتيجة وقم بتطبيق التغييرات الخاصة بك.">
+    <ul class="sf-wizard-plan">
+      <li><span><b>الاسم</b> — من الخطوة الأولى</span>
+        <sf-button appearance="ghost" size="1/2" text="تعديل" data-wizard-step="name"></sf-button></li>
+      <li><span><b>قالب</b> — «المتجر»</span>
+        <sf-button appearance="ghost" size="1/2" text="تعديل" data-wizard-step="template"></sf-button></li>
+    </ul>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="تمّ" type="result">
+    <p class="m-0">الموقع الذي تم إنشاؤه.</p>
+  </sf-wizard-step>
+</sf-wizard>

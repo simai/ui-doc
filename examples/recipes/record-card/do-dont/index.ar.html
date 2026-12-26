@@ -1,0 +1,35 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — صف القيمة الفارغة بعبارة مثل «غير محدد»</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-description label="الموصى به: قيمة فارغة" empty-text="غير محدد">
+          <script type="application/json" data-sf-settings>{"items": [{"label": "النوع", "value": "المتجر"}, {"label": "المسؤول", "value": ""}]}</script>
+        </sf-list-description>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — لا توضح الشرطة ما إذا كانت القيمة فارغة أم تعذّر تحميلها</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-description label="غير موصى به: قيمة فارغة">
+          <script type="application/json" data-sf-settings>{"items": [{"label": "النوع", "value": "المتجر"}, {"label": "المسؤول", "value": ""}]}</script>
+        </sf-list-description>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>الموصى به</b> — اعرض التفاصيل كنص وأتح تحريرها عبر «تعديل»</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-description label="الموصى به: عرض التفاصيل">
+          <script type="application/json" data-sf-settings>{"items": [{"label": "العنوان", "value": "northwind.example", "href": "#site"}, {"label": "الشهادة", "value": "صالح حتى 14 ديسمبر", "status": "success"}]}</script>
+        </sf-list-description>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>غير موصى به</b> — حقول للقراءة فقط بدل عرض التفاصيل كنص</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input label="العنوان" value="northwind.example" readonly></sf-input>
+        <sf-input label="الشهادة" value="صالح حتى 14 ديسمبر" readonly></sf-input>
+      </div>
+    </figure>
+  </div>
+</div>

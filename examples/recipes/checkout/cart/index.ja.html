@@ -1,0 +1,11 @@
+<div id="cart" class="flex flex-col gap-1 max-w-g8">
+  <h3 id="cart-heading" class="m-0 text-2 weight-medium" tabindex="-1">カート</h3>
+  <div class="flex flex-wrap items-cross-center gap-1 p-y-1/2 border-bottom-1 border-bottom-solid border-outline-variant">
+    <sf-checkbox lang="ja" id="cart-all" label="すべて選択"></sf-checkbox>
+    <span class="grow"></span>
+    <sf-button lang="ja" id="cart-delete" size="1/2" appearance="ghost" scheme="on-surface" icon-start="delete" text="選択した商品を削除" disabled></sf-button>
+  </div>
+  <div id="cart-groups" class="flex flex-col gap-1"></div>
+  <sf-empty-state lang="ja" id="cart-empty" kind="no-data" size="1/2" heading="カートは空です" text="カタログから商品を追加すると、ここに表示されます" hidden></sf-empty-state>
+  <div id="cart-summary" class="flex content-main-between gap-1 weight-medium" role="status"></div>
+</div>

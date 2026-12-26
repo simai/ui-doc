@@ -1,0 +1,41 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b>：適用中の条件が一覧の上に並び、一つずつ解除できます。</span></figcaption>
+      <div class="flex flex-1 flex-col gap-2 p-2">
+        <div class="flex flex-wrap gap-2 items-cross-center">
+          <sf-input lang="ja" root-class="flex-1 min-w-0" input-type="search" icon-start="search" aria-label="注文を検索"></sf-input>
+          <sf-button lang="ja" appearance="outline" scheme="on-surface" icon-start="filter_list" text="フィルター"></sf-button>
+        </div>
+        <div class="flex flex-wrap gap-1 items-cross-center">
+          <sf-tag lang="ja" kind="default" closable text="支払済み"></sf-tag>
+          <sf-tag lang="ja" kind="default" closable text="宅配便"></sf-tag>
+          <sf-button lang="ja" appearance="ghost" scheme="on-surface" size="1/2" text="すべてリセット"></sf-button>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b>：フィルターが有効でも、どの条件が適用されているか分かりません。</span></figcaption>
+      <div class="flex flex-1 flex-col gap-2 p-2">
+        <div class="flex flex-wrap gap-2 items-cross-center">
+          <sf-input lang="ja" root-class="flex-1 min-w-0" input-type="search" icon-start="search" aria-label="注文を検索"></sf-input>
+          <sf-button lang="ja" appearance="outline" scheme="on-surface" icon-start="filter_list" text="フィルター"></sf-button>
+        </div>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b>：適用後の件数がボタンに表示されています。</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button lang="ja" text="注文を3件表示"></sf-button>
+        <sf-button lang="ja" appearance="ghost" scheme="on-surface" text="リセット"></sf-button>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b>：件数が分からず、二つのボタンが同じ強さで表示されています。</span></figcaption>
+      <div class="flex flex-1 flex-wrap gap-2 items-cross-center p-2">
+        <sf-button lang="ja" text="適用"></sf-button>
+        <sf-button lang="ja" text="リセット"></sf-button>
+      </div>
+    </figure>
+  </div>
+</div>

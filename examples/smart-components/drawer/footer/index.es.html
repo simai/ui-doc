@@ -1,0 +1,21 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container">
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="open" aria-controls="drawer-example-filters">
+        <span class="sf-button-text-container">Filtros</span>
+      </button>
+    </div>
+    <p class="m-0">El panel es modal de forma predeterminada: atenúa el fondo, mantiene el foco dentro y enfoca el primer campo al abrirse. Los botones se sitúan en el pie, pegados al borde inferior.</p>
+  </div>
+  <sf-drawer id="drawer-example-filters" placement="inline-end" size="1/2" heading="Filtros">
+    <div class="flex flex-col gap-2">
+      <sf-input name="client" label="Cliente" placeholder="Nombre o empresa"></sf-input>
+      <sf-input name="city" label="Ciudad" default-value="Sevilla"></sf-input>
+      <sf-checkbox name="paid" label="Solo pagados" checked></sf-checkbox>
+    </div>
+    <div slot="footer">
+      <sf-button text="Aplicar (2)" data-drawer="close" aria-controls="drawer-example-filters"></sf-button>
+      <sf-button text="Restablecer" appearance="ghost" scheme="on-surface"></sf-button>
+    </div>
+  </sf-drawer>
+</div>

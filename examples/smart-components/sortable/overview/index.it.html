@@ -1,0 +1,13 @@
+<div class="flex flex-col gap-2" data-sortable-demo>
+  <div class="flex flex-wrap gap-2">
+    <sf-sortable id="sortable-todo" group="tasks" label="Da fare" class="flex flex-col gap-1 p-2 radius-2 border border-outline-variant">
+      <div data-sf-sortable-item="brief" class="flex gap-1 p-1 radius-ui bg-surface-container"><span data-sf-sortable-handle aria-hidden="true">⠿</span>Raccogliere i requisiti</div>
+      <div data-sf-sortable-item="layout" class="flex gap-1 p-1 radius-ui bg-surface-container"><span data-sf-sortable-handle aria-hidden="true">⠿</span>Disegnare il layout</div>
+      <div data-sf-sortable-item="texts" class="flex gap-1 p-1 radius-ui bg-surface-container"><span data-sf-sortable-handle aria-hidden="true">⠿</span>Preparare i testi</div>
+    </sf-sortable>
+    <sf-sortable id="sortable-done" group="tasks" label="Completate" class="flex flex-col gap-1 p-2 radius-2 border border-outline-variant">
+      <div data-sf-sortable-item="kickoff" class="flex gap-1 p-1 radius-ui bg-surface-container"><span data-sf-sortable-handle aria-hidden="true">⠿</span>Tenere la riunione</div>
+    </sf-sortable>
+  </div>
+  <p role="status" data-sortable-status class="m-0">Trascina l’attività usando la maniglia oppure selezionala e premi la barra spaziatrice.</p>
+</div>

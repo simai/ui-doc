@@ -1,0 +1,4 @@
+/* Der Radius gilt für Markierung und Segment. Für die Schiene kommt der Innenabstand hinzu. */
+.segmented-soft-corners {
+  --sf-button-group-radius: 0.75rem;
+}

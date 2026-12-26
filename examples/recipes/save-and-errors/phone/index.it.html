@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-1">
+  <sf-alert status="error" heading="Non salvato: 3 errori" action-text="Vai al primo errore" action="first"></sf-alert>
+  <sf-tabs aria-label="Registra sezioni" items='[{"id":"main","label":"Generale","errors":1},{"id":"seo","label":"Cerca","errors":2},{"id":"access","label":"Accesso"}]'>
+    <div slot="panel-0" class="flex flex-col gap-1 p-top-1">
+      <sf-input label="URL della pagina" invalid error-message="Utilizzare le lettere A–Z, numeri e trattini." default-value="caduta vendita"></sf-input>
+    </div>
+    <div slot="panel-1" class="flex flex-col gap-1 p-top-1"><sf-input label="Descrizione della ricerca"></sf-input></div>
+    <div slot="panel-2" class="flex flex-col gap-1 p-top-1"><sf-input label="Visibile a" default-value="Tutti i visitatori"></sf-input></div>
+  </sf-tabs>
+  <div class="flex flex-wrap gap-1/3 m-top-1"><sf-button text="Salva"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Annulla"></sf-button></div>
+</div>

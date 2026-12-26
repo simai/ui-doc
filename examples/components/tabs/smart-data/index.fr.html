@@ -1,0 +1,19 @@
+<sf-tabs id="project-tabs" aria-label="Rubriques dynamiques"></sf-tabs>
+<script>
+(() => {
+  const tabs = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-tabs').then(async () => {
+    await tabs.updateComplete;
+    tabs.setData({data: {
+      tabs: [
+        { label: 'Vue d’ensemble', component: { type: 'sf-button', props: { text: 'Vue d’ensemble' } } },
+        { label: 'Historique' },
+      ],
+      panels: [
+        { text: 'Données fournies via setData().' },
+        { text: 'Un onglet ordinaire peut côtoyer une présentation personnalisée.' },
+      ],
+    }});
+  });
+})();
+</script>

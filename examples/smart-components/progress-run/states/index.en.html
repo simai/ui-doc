@@ -1,0 +1,39 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Updating dashboard" hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "backup", "title": "Backup", "state": "done", "duration": 42000},
+            {"id": "update", "title": "Updating dashboard", "state": "done", "duration": 3723000},
+            {"id": "check", "title": "Review", "state": "skipped"}
+          ], "result-text": "Control panel updated"}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">done</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Creating the “Everyday Tableware” site" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "dns", "title": "Website address", "state": "done", "duration": 1200},
+            {"id": "files", "title": "Site files", "state": "failed", "duration": 64000, "text": "Insufficient disk space"},
+            {"id": "db", "title": "Database", "state": "skipped"}
+          ], "result-text": "Insufficient disk space: free up 2 GB and try again."}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">failed</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Catalog import" run-state="cancelled" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "read", "title": "Reading file", "state": "done", "duration": 3000},
+            {"id": "rows", "title": "Loading products", "state": "waiting"}
+          ]}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">run-state="cancelled"</span>
+    </div>
+  </div>
+</div>

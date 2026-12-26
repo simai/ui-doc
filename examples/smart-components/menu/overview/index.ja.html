@@ -1,0 +1,53 @@
+<div style="min-block-size: var(--sf-g2)">
+<sf-header-site collapse="md">
+  <a slot="brand" href="#home"><span class="weight-medium">テクノプロム</span></a>
+  <sf-menu label="サイトのセクション" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" current="console" items='[
+    {"id": "catalog", "label": "カタログ", "href": "#catalog", "children": [
+      {"id": "pumps", "label": "ポンプ設備", "href": "#pumps", "children": [
+        {"id": "centrifugal", "label": "回転ポンプ", "href": "#centrifugal", "children": [
+          {"id": "console", "label": "コマンドライン", "href": "#console"},
+          {"id": "multistage", "label": "段階的な", "href": "#multistage"},
+          {"id": "monoblock", "label": "単一ブロック", "href": "#monoblock"}
+        ]},
+        {"id": "drainage", "label": "ドレインおよびフェカル", "href": "#drainage", "children": [
+          {"id": "drain", "label": "ドレインージュ", "href": "#drain"},
+          {"id": "sewage", "label": "排便", "href": "#sewage"}
+        ]},
+        {"id": "stations", "label": "ポンプステーション", "href": "#stations"}
+      ]},
+      {"id": "valves", "label": "チューブパイプバルブ", "href": "#valves", "children": [
+        {"id": "gate", "label": "スイッチ", "href": "#gate"},
+        {"id": "ball", "label": "シャール式クランプ", "href": "#ball"},
+        {"id": "check", "label": "逆止巻", "href": "#check"}
+      ]},
+      {"id": "heat", "label": "熱交換器", "href": "#heat"},
+      {"id": "parts", "label": "部品および消耗品", "href": "#parts"}
+    ]},
+    {"id": "services", "label": "サービス", "href": "#services", "children": [
+      {"id": "selection", "label": "設備選定", "href": "#selection"},
+      {"id": "mount", "label": "インストールおよび起動調整", "href": "#mount"},
+      {"id": "service", "label": "サービス対応", "href": "#service"}
+    ]},
+    {"id": "projects", "label": "プロジェクト", "href": "#projects"},
+    {"id": "about", "label": "会社情報", "href": "#about", "children": [
+      {"id": "history", "label": "歴史", "href": "#history"},
+      {"id": "jobs", "label": "求人情報", "href": "#jobs"},
+      {"id": "details", "label": "必須項目", "href": "#details"}
+    ]},
+    {"id": "partners", "label": "パートナーに", "href": "#partners"},
+    {"id": "news", "label": "ニュース", "href": "#news"},
+    {"id": "contacts", "label": "連絡先", "href": "#contacts"}
+  ]'></sf-menu>
+</sf-header-site>
+</div>
+<script>
+(() => {
+  // 例はサイトの動作を彷彿させます。プレスが現在のページを移動させます。
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

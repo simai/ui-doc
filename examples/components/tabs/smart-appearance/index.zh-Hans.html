@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-tabs aria-label="文档" items="全部|草稿|归档">
+        <p slot="panel-0">所有文档。</p>
+        <p slot="panel-1">仅显示草稿。</p>
+        <p slot="panel-2">已归档的文档。</p>
+      </sf-tabs>
+      <span class="text-1/2 color-on-surface-variant">下划线（默认）</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-tabs type="pills" aria-label="报告周期" items="周|月|年">
+        <p slot="panel-0">本周数据。</p>
+        <p slot="panel-1">本月数据。</p>
+        <p slot="panel-2">本年数据。</p>
+      </sf-tabs>
+      <span class="text-1/2 color-on-surface-variant">type="pills"</span>
+    </div>
+  </div>
+</div>

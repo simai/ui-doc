@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-cross-start">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="아이콘이 없는 섹션">
+            <sf-tree-item label="가이드" icon="false" open open-label="펼치기" close-label="접기">
+              <sf-tree-item label="설치" icon="false"></sf-tree-item>
+            </sf-tree-item>
+          </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">icon="false"</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="각각의 아이콘과 함께 구성된 섹션">
+            <sf-tree-item label="가이드" open-icon="menu_book" closed-icon="book" open open-label="펼치기" close-label="접기">
+              <sf-tree-item label="설치" kind="file"></sf-tree-item>
+            </sf-tree-item>
+          </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">open-icon="menu_book" closed-icon="book"</span>
+    </div>
+  </div>
+</div>

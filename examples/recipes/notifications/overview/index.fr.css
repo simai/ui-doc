@@ -1,0 +1,4 @@
+/* Le panneau s’ouvre sous la cloche dans ce cadre. Réservez-lui assez d’espace sous la barre. */
+#notify-root {
+  min-block-size: var(--sf-h2);
+}

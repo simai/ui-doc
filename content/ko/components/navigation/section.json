@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "탐색 및 진행 단계",
+  "navigation": {
+    "order": 30
+  }
+}

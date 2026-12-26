@@ -1,0 +1,23 @@
+<sf-wizard id="wizard-site" heading="Nouveau site">
+  <sf-wizard-step name="name" label="Titre" type="form"
+    description="Ce nom apparaîtra dans le tableau de bord et le titre des pages.">
+    <form>
+      <sf-input name="title" label="Nom du site" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="template" label="Modèle" type="info">
+    <p class="m-0">Le modèle Boutique comprend un catalogue, un panier et un parcours de commande préconfigurés.</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="check" label="Vérification" type="review"
+    description="Vérifiez le récapitulatif avant d’appliquer les modifications.">
+    <ul class="sf-wizard-plan">
+      <li><span><b>Titre</b> — valeur de la première étape</span>
+        <sf-button appearance="ghost" size="1/2" text="Modifier" data-wizard-step="name"></sf-button></li>
+      <li><span><b>Modèle</b> — « Boutique »</span>
+        <sf-button appearance="ghost" size="1/2" text="Modifier" data-wizard-step="template"></sf-button></li>
+    </ul>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="Terminé" type="result">
+    <p class="m-0">Le site a été créé.</p>
+  </sf-wizard-step>
+</sf-wizard>

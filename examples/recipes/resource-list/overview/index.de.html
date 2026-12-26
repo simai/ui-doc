@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-3" data-sf-density="compact">
+  <sf-header-page heading="Websites" count="9">
+    <sf-breadcrumbs slot="path" aria-label="Seitenpfad" items='[{"label":"Hosting","href":"#hosting"},{"label":"Websites"}]'></sf-breadcrumbs>
+    <sf-button slot="actions" appearance="outline" scheme="on-surface" icon-start="download" text="Exportieren"></sf-button>
+    <sf-button slot="actions" icon-start="add" text="Website erstellen"></sf-button>
+  </sf-header-page>
+  <div class="flex flex-col md:flex-row gap-2 md:items-cross-center">
+    <sf-input id="sites-search" root-class="flex-1 min-w-0" input-type="search" icon-start="search" placeholder="Name oder Domain" aria-label="Websites durchsuchen"></sf-input>
+    <sf-segmented id="sites-state" aria-label="Websites filtern" value="all" items='[{"value":"all","label":"Alle","count":9},{"value":"problems","label":"Mit Problemen","count":4}]'></sf-segmented>
+  </div>
+  <sf-list id="sites" label="Websites">
+    <sf-empty-state slot="empty" id="sites-empty" kind="nothing-found" size="1/2" heading-level="3" text="Ändern Sie die Suchanfrage oder zeigen Sie alle Websites an."></sf-empty-state>
+  </sf-list>
+</div>

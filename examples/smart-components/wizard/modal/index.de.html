@@ -1,0 +1,15 @@
+<sf-button id="wizard-csv-open" text="CSV importieren" appearance="outline" scheme="on-surface"></sf-button>
+<sf-wizard place="modal" for="wizard-csv-open" heading="Kontakte importieren" later>
+  <sf-wizard-step name="source" label="Quelle" type="form"
+    description="Wählen Sie die Quelle der Kontakte.">
+    <form>
+      <sf-input name="url" label="Datei-URL" input-type="url" placeholder="https://example.org/kontakte.csv" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="fields" label="Felder" type="info">
+    <p class="m-0">Die Dateispalten entsprechen den Feldern Name, E-Mail und Telefon.</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="Fertig" type="result">
+    <p class="m-0">Import zur Warteschlange hinzugefügt.</p>
+  </sf-wizard-step>
+</sf-wizard>

@@ -1,0 +1,12 @@
+<form id="inputs-signup" class="query-container flex flex-col gap-3 p-3 radius-surface border border-outline-variant bg-surface-area color-on-surface" novalidate>
+  <p class="m-0 weight-medium">线上讲座报名申请</p>
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3 items-cross-start">
+    <sf-input name="name" label="姓名" autocomplete="name" required></sf-input>
+    <sf-input name="email" label="工作邮箱" input-type="email" autocomplete="email" placeholder="name@company.example" required></sf-input>
+    <sf-input name="phone" label="电话" input-type="tel" inputmode="tel" autocomplete="tel" placeholder="+86 000 0000 0000" hint="提前一小时发送提醒" mask mask-pattern="+{86} 000 0000 0000"></sf-input>
+    <sf-input name="company" label="公司" autocomplete="organization" hint="选填"></sf-input>
+  </div>
+  <div class="flex gap-2">
+    <sf-button text="报名" data-example-send></sf-button>
+  </div>
+</form>

@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/4" aria-busy="true"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton kind="rounded" height="b6" width="100%"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">التحميل: تتغير الخيارات بحسب العنوان، ويطابق الهيكل المؤقت ارتفاع الصفوف</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="لا يتوفر توصيل إلى هذه المدينة" supporting-text="استلم الطلب من نقطة في مدينة أخرى أو راسلنا لنساعدك في اختيار شركة شحن."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">لا توجد خيارات: وضّح السبب والخطوة التالية</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="الدفع" layout="list" required invalid error-message="اختر طريقة الدفع." items='[{"value":"card","label":"بطاقة مصرفية عبر الإنترنت","caption":"مدى, Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"الدفع الفوري","caption":"إلى QR-من تطبيق البنك","icon":"qr_code_2"}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">خطأ: لم يُحدَّد خيار مطلوب، فتحل رسالة الخطأ مكان النص التوضيحي</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="التوصيل" layout="list" value="courier" items='[{"value":"courier","label":"التوصيل مع مندوب","caption":"نوصّل خلال الفترة التي تناسبك ونتصل قبل الوصول بساعة","price":"350 ر.س.","term":"2–3 أيام"},{"value":"post","label":"البريد السعودي","caption":"غير متاح مؤقتًا للمضخات التي يزيد وزنها على 20 كغ","disabled":true}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">خيار غير متاح: يظهر بلون خافت مع توضيح السبب</figcaption>
+  </figure>
+</div>

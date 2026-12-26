@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3 items-cross-center"><sf-button appearance="tonal" scheme="primary" icon-start="filter_list" text="عوامل التصفية · 2"></sf-button><sf-tag text="مدفوع" closable></sf-tag><sf-tag text="التوصيل مع مندوب" closable></sf-tag><sf-button appearance="ghost" scheme="on-surface" text="إعادة ضبط"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">التصفية نشطة: عدد الشروط ووسومها</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="لا توجد طلبات" text="لا توجد طلبات تطابق عوامل التصفية. أزِل أحد الشروط."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="إعادة ضبط عوامل التصفية"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">لا توجد نتائج: أتح إعادة ضبط عوامل التصفية</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="عرض الطلبات" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="إعادة ضبط"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">جارٍ التطبيق: الزر مشغول</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="عرض 12 طلبات"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="إعادة ضبط"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">عدد النتائج على الزر</span>
+    </div>
+  </div>
+</div>

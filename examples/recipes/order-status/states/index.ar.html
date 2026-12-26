@@ -1,0 +1,25 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="4" width="12rem"></sf-skeleton>
+      <sf-list-timeline loading label="السجل"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">التحميل: هياكل مؤقتة للمراحل وسجل التغييرات</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading="تعذّر تحميل الطلب" text="تحقق من الاتصال وأعد المحاولة."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">خطأ في التحميل</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-empty" label="السجل" empty-text="لم تُسجَّل أحداث بعد"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">حالة فارغة: لا يوجد سجل تغييرات بعد</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-many" now="2026-11-14T15:00:00+03:00" collapse="3" has-more label="السجل"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">أحداث كثيرة: اطوِ التعديلات المتتابعة وأتح تحميل المزيد عند الطلب</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="سُجّل الطلب برقم هاتف آخر" text="سجّل الدخول برقم الهاتف الذي استُخدم للطلب."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">الوصول غير متاح</span>
+    </div>
+  </div>
+</div>

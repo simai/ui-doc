@@ -1,0 +1,27 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card" aria-busy="true" aria-label="Loading details">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton>
+        <sf-skeleton kind="text" count="4"></sf-skeleton>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Loading: a placeholder fills the section</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description empty-text="Not specified">
+        <script type="application/json" data-sf-settings>{"items": [{"label": "Address", "value": "north-wind.example"}, {"label": "Owner", "value": ""}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">Missing value: “Not specified” instead of a dash</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description>
+        <script type="application/json" data-sf-settings>{"items": [{"label": "Certificate", "value": "Expired November 2", "status": "error", "hint": "Visitors see a warning when opening the site"}, {"label": "Backup", "value": "No backup today", "status": "warning"}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">Issue: show the status and an explanation in the row</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="You don’t have access to this site" text="Ask the site owner to add you to the team."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Access denied: explain the next step</span>
+    </div>
+  </div>
+</div>

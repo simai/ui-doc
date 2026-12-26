@@ -1,0 +1,13 @@
+<div class="flex radius-2 border border-outline-variant overflow-hidden" style="block-size: 14rem">
+  <nav class="flex flex-col gap-1 p-2 bg-surface-container flex-none" style="inline-size: var(--demo-menu-width, 14rem)" aria-label="섹션">
+    <span class="text-1/2 color-on-surface-variant">섹션</span>
+    <a class="sf-link" href="#resizer-orders">주문</a>
+    <a class="sf-link" href="#resizer-clients">고객</a>
+    <a class="sf-link" href="#resizer-catalog">상품 및 서비스 카탈로그</a>
+    <sf-resizer id="resizer-overview" min="10rem" max="22rem" property="--demo-menu-width" label="메뉴 너비"></sf-resizer>
+  </nav>
+  <main class="flex-1 p-3 flex flex-col gap-1">
+    <span class="text-1">메뉴 가장자리를 끌거나 방향키를 누르세요. 두 번 클릭하면 기본 너비로 돌아갑니다.</span>
+    <output class="text-1/2 color-on-surface-variant" id="resizer-log" aria-live="polite"></output>
+  </main>
+</div>

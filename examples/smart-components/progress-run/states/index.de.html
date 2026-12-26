@@ -1,0 +1,39 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Verwaltungsoberfläche aktualisieren" hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "backup", "title": "Sicherung", "state": "done", "duration": 42000},
+            {"id": "update", "title": "Verwaltungsoberfläche aktualisieren", "state": "done", "duration": 3723000},
+            {"id": "check", "title": "Prüfung", "state": "skipped"}
+          ], "result-text": "Verwaltungsoberfläche aktualisiert"}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">fertig</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Website „Geschirr für Zuhause“ erstellen" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "dns", "title": "Website-Adresse", "state": "done", "duration": 1200},
+            {"id": "files", "title": "Website-Dateien", "state": "failed", "duration": 64000, "text": "Zu wenig Speicherplatz"},
+            {"id": "db", "title": "Datenbank", "state": "skipped"}
+          ], "result-text": "Zu wenig Speicherplatz: Geben Sie 2 GB frei und versuchen Sie es erneut."}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">fehlgeschlagen</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="Katalogimport" run-state="cancelled" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "read", "title": "Datei lesen", "state": "done", "duration": 3000},
+            {"id": "rows", "title": "Produkte laden", "state": "waiting"}
+          ]}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">run-state="cancelled"</span>
+    </div>
+  </div>
+</div>

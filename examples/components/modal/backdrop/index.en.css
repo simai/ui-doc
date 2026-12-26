@@ -1,0 +1,5 @@
+/* The dialog covers only this block, identified by param.container.
+   The block height leaves room for the open dialog inside the example frame. */
+#modal-example-box {
+  min-block-size: 20rem;
+}

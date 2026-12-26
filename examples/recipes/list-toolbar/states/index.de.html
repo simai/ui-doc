@@ -1,0 +1,23 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="Noch keine Produkte" text="Fügen Sie das erste Produkt hinzu oder laden Sie den Katalog aus einer Datei."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Noch keine Datensätze: Die Werkzeugleiste braucht weder Filter noch Spaltenauswahl.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="Keine Treffer" text="Für „Pu-Erh 2007“ und zwei Filterkriterien wurden keine Produkte gefunden."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Keine Treffer: Suchbegriff und nächsten Schritt nennen.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap items-cross-center gap-1/3">
+        <sf-button appearance="tonal" scheme="primary" icon-start="filter_list" text="Filter · 2"></sf-button>
+        <sf-button appearance="ghost" scheme="on-surface" text="Zurücksetzen"></sf-button>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Aktiver Filter: Die Schaltfläche zeigt die Anzahl der Kriterien.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex"><sf-button id="many-views" appearance="outline" scheme="on-surface" icon-end="arrow_drop_down" text="Alle Produkte"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Ab acht Ansichten zeigt das Menü ein Suchfeld. „Alle Produkte“ bleibt an erster Stelle.</span>
+    </div>
+  </div>
+</div>

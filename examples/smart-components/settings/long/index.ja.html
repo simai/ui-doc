@@ -1,0 +1,10 @@
+<div class="flex flex-col items-cross-center gap-2">
+  <sf-settings look="drill" label="通知">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"id": "digest", "type": "choice", "text": "プロジェクトのタスク要約をいつ送りますか", "icon": "mail", "value": "week", "options": [{"id": "day", "text": "毎日午前、勤務開始まで"}, {"id": "week", "text": "1週間に1回、月曜日午前中にすべてのタスクを実施します。"}]},
+        {"id": "mentions", "type": "switch", "text": "タスクのコメントに自分の名前が含まれた場合に通知を送信します", "icon": "alternate_email", "value": true}
+      ]}
+    </script>
+  </sf-settings>
+</div>

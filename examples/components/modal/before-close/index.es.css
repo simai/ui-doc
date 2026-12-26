@@ -1,0 +1,4 @@
+/* La ventana cubre solo el bloque indicado en param.container. La altura del bloque deja espacio para la ventana abierta dentro del ejemplo. */
+#modal-unsaved-box {
+  min-block-size: var(--sf-g2);
+}

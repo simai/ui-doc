@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="first-use" size="1/2" heading="サイトはまだありません" text="最初のサイトを作成すると、ここに表示されます。"><sf-button lang="ja" slot="actions" icon-start="add" text="サイトを作成"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">初回表示：最初のサイトを作成するボタンを一つ表示します。</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="nothing-found" size="1/2" heading="該当するサイトはありません" text="「ブログ 2023」に一致するサイトはありません。"><sf-button lang="ja" slot="actions" appearance="outline" scheme="on-surface" text="すべて表示"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">検索結果が0件のときは、検索語と全件表示に戻る方法を示します。</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="読み込み中">
+        <sf-skeleton lang="ja" kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton lang="ja" kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton lang="ja" kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">読み込み中：一覧が入る位置にスケルトンを表示します。</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert lang="ja" status="error" heading="一覧を読み込めませんでした" supporting-text="サーバーから応答がありません。もう一度お試しください。" action-text="再試行" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">エラー：原因を伝え、「再試行」を表示します。</span>
+    </div>
+  </div>
+</div>

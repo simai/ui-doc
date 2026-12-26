@@ -1,0 +1,18 @@
+<div class="max-w-f8">
+  <sf-menu label="セクション" appearance="navigation" current="laptops" items='[
+    {"id":"phones","label":"電話","href":"#phones"},
+    {"id":"laptops","label":"ノートパソコン","href":"#laptops"},
+    {"id":"tablets","label":"タブレット","href":"#tablets"}
+  ]'></sf-menu>
+</div>
+<script>
+(() => {
+  // 例はサイトの動作を彷彿させます。プレスが現在のページを移動させます。
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

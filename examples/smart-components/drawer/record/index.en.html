@@ -1,0 +1,25 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container">
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-drawer="open" aria-controls="drawer-example-order">
+        <span class="sf-button-text-container">Order 1042</span>
+      </button>
+    </div>
+    <p class="m-0">The header includes an Edit action of size 1/3 next to the close icon. Edge controls stay outside while space permits. Customer opens a nested panel on the same edge and adds a Back action to the header.</p>
+  </div>
+  <sf-drawer id="drawer-example-order" placement="inline-end" size="1" heading="Order 1042" close-placement="outside">
+    <sf-button-icon slot="header-action" icon="edit" size="1/3" appearance="ghost" scheme="on-surface" aria-label="Edit"></sf-button-icon>
+    <sf-button-icon slot="edge" icon="open_in_full" size="1/3" appearance="tonal" scheme="on-surface" aria-label="Open full view"></sf-button-icon>
+    <sf-button-icon slot="edge" icon="link" size="1/3" appearance="tonal" scheme="on-surface" aria-label="Copy link"></sf-button-icon>
+    <h2>Contents</h2>
+    <p>Three items totaling RUB 18,400, courier delivery.</p>
+    <h2>Customer</h2>
+    <p class="m-0">
+      <sf-button text="North LLC" appearance="outline" scheme="on-surface" data-drawer="open" aria-controls="drawer-example-client"></sf-button>
+    </p>
+  </sf-drawer>
+  <sf-drawer id="drawer-example-client" placement="inline-end" size="1" heading="North LLC">
+    <h2>Contacts</h2>
+    <p class="m-0">Anna Kovaleva, +1 202-555-0103.</p>
+  </sf-drawer>
+</div>

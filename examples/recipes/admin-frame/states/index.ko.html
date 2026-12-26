@@ -1,0 +1,38 @@
+<div class="grid grid-col-1 cq-lg:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="섹션" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton size="3" width="40%"></sf-skeleton><sf-list label="페이지" size="1/2" loading></sf-list></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">첫 렌더링: 서버가 메뉴를 즉시 제공하며, 스켈레톤은 콘텐츠 영역에만 표시합니다</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="섹션" appearance="navigation" current="orders"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="주문"><sf-breadcrumbs slot="path" current="none" items='[{"label":"상점","href":"#shop"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="no-data" size="1/2" icon="shopping_bag" heading="아직 주문이 없습니다" text="첫 구매자가 주문하면 여기에 표시됩니다."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">빈 섹션: 화면의 구조를 유지하고 본문에는 첫 작업을 안내합니다</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="섹션" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="페이지"><sf-breadcrumbs slot="path" current="none" items='[{"label":"사이트","href":"#site"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="error" size="1/2" heading="페이지를 불러올 수 없습니다" text="서버가 응답하지 않습니다. 다른 섹션은 정상적으로 작동합니다."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">오류 상태: 메뉴는 정상이며, 오류는 콘텐츠 영역에만 표시합니다</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="admin" label="섹션" appearance="navigation" current="filters" search></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="정수 필터" count="36"><sf-breadcrumbs slot="path" current="none" items='[{"label":"카탈로그","href":"#c"},{"label":"가정 및 전원주택용 장비","href":"#c1"},{"label":"급수 설비","href":"#c2"},{"label":"수처리","href":"#c3"},{"label":"싱크대 하부형 및 주배관용 필터","href":"#c4"}]'></sf-breadcrumbs></sf-header-page>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">항목이 많을 때는 목록 위에 검색을 배치하고 긴 경로의 중간은 다음 메뉴에 접어 넣습니다: «…»</figcaption>
+  </figure>
+</div>

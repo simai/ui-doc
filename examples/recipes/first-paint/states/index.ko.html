@@ -1,0 +1,34 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list loading label="뉴스" size="1"></sf-list>
+      <span class="text-1/2 color-on-surface-variant">첫 번째 사진: 스스로 다운로드 목록</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="아직 뉴스가 없습니다." text="첫 뉴스를 게시하면 바로 사이트에 표시됩니다."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">비어 있음</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading="뉴스를 다운로드할 수 없었다." text="서버가 응답하지 않았다. 30 초."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">오류</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list id="state-more" has-more label="뉴스" size="1/2"></sf-list>
+      <span class="text-1/2 color-on-surface-variant">항목이 많을 때: ‘더 보기’를 누르면 다음 행이 들어갈 자리에 스켈레톤을 표시합니다</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button loading appearance="outline" scheme="on-surface" icon-start="refresh" text="업데이트"></sf-button>
+        <sf-button loading text="저장"></sf-button>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">작업 버튼 : 색상 버튼에 멍</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2">
+        <sf-spinner size="1/2" label="파일 준비"></sf-spinner>
+        <span class="text-1/2 color-on-surface-variant">파일 준비…</span>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">작은 장소는 양식이없는 : 서명 스핀더</span>
+    </div>
+  </div>
+</div>

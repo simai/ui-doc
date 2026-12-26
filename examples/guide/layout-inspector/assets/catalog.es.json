@@ -1,0 +1,102 @@
+{
+  "schema": "simai.composition.document",
+  "schema_version": 1,
+  "id": "catalog-page",
+  "profile": "ui-layout",
+  "locale": "es",
+  "root": {
+    "id": "page",
+    "type": "layout.page",
+    "slots": {
+      "default": [
+        {
+          "id": "catalog",
+          "type": "layout.section",
+          "presentation": {
+            "preset": "surface",
+            "modifiers": [
+              "contained"
+            ]
+          },
+          "bindings": [
+            {
+              "owner": "project/catalog",
+              "ref": "products",
+              "target": "items",
+              "revision": "42"
+            }
+          ],
+          "slots": {
+            "default": [
+              {
+                "id": "title",
+                "type": "content.heading",
+                "data": {
+                  "level": 1,
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "Catálogo de productos"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "lead",
+                "type": "content.paragraph",
+                "data": {
+                  "content": [
+                    {
+                      "type": "text",
+                      "value": "El Framework renderiza el diseño. El proyecto obtiene los productos y comprueba los permisos."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "columns",
+                "type": "layout.columns",
+                "props": {
+                  "columns": 2
+                },
+                "presentation": {
+                  "modifiers": [
+                    "responsive"
+                  ]
+                },
+                "slots": {
+                  "columns": [
+                    {
+                      "id": "filters",
+                      "type": "content.paragraph",
+                      "data": {
+                        "content": [
+                          {
+                            "type": "text",
+                            "value": "Filtros"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "products",
+                      "type": "content.paragraph",
+                      "data": {
+                        "content": [
+                          {
+                            "type": "text",
+                            "value": "Tarjetas de producto"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

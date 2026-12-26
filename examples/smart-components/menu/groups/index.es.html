@@ -1,0 +1,40 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-4 items-cross-start">
+  <div class="flex flex-col gap-2">
+    <sf-menu id="groups-open" label="Secciones del sitio" appearance="navigation" collapse="none" current="address" items='[
+      {"id": "site", "label": "Sitio", "group": true, "items": [
+        {"id": "address", "label": "Dirección", "href": "#address", "icon": "language"},
+        {"id": "code", "label": "Código", "href": "#code", "icon": "code"},
+        {"id": "data", "label": "Datos", "href": "#data", "icon": "database"}
+      ]},
+      {"id": "watch", "label": "Supervisión", "group": true, "collapsible": true, "items": [
+        {"id": "health", "label": "Estado", "href": "#health", "icon": "monitor_heart"},
+        {"id": "journal", "label": "Journal", "href": "#journal", "icon": "history"}
+      ]}
+    ]'></sf-menu>
+    <span class="text-1/2 color-on-surface-variant">«Sitio no se colapsa, ”Observación”» — collapsible</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-menu id="groups-closed" label="Secciones del sitio, grupo colapsado" appearance="navigation" collapse="none" current="address" items='[
+      {"id": "site", "label": "Sitio", "group": true, "items": [
+        {"id": "address", "label": "Dirección", "href": "#address", "icon": "language"},
+        {"id": "code", "label": "Código", "href": "#code", "icon": "code"}
+      ]},
+      {"id": "watch", "label": "Supervisión", "group": true, "collapsible": true, "open": false, "items": [
+        {"id": "health", "label": "Estado", "href": "#health", "icon": "monitor_heart"},
+        {"id": "journal", "label": "Journal", "href": "#journal", "icon": "history"}
+      ]}
+    ]'></sf-menu>
+    <span class="text-1/2 color-on-surface-variant">open: false — plegada al principio</span>
+  </div>
+</div>
+<script>
+(() => {
+  // El ejemplo se comporta como un sitio: una prensa mueve la página actual.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

@@ -1,0 +1,39 @@
+<div class="flex flex-col gap-3 max-w-h0" data-sf-density="compact">
+  <sf-header-page heading="الملف الشخصي"></sf-header-page>
+  <section class="flex flex-col gap-2" aria-labelledby="profile-data">
+    <h2 id="profile-data" class="m-0 text-1 weight-medium">البيانات</h2>
+    <sf-form id="profile-form" label="البيانات" labels="start" guard>
+      <script type="application/json" data-sf-settings>
+        {"fields": [
+           {"key": "name", "label": "الاسم", "propertyType": "string", "required": true, "width": "medium"},
+           {"key": "mail", "label": "البريد", "propertyType": "email", "required": true, "width": "medium", "hint": "تُرسل إلى هذا العنوان الإشعارات العاجلة ورسائل تسجيل الدخول."},
+           {"key": "phone", "label": "الهاتف", "propertyType": "phone", "width": "medium", "defaultCountry": "SA"}],
+         "value": {"name": "ليلى منصور", "mail": "layla@example.com", "phone": ""}}
+      </script>
+    </sf-form>
+  </section>
+  <section class="flex flex-col gap-2" aria-labelledby="profile-look">
+    <h2 id="profile-look" class="m-0 text-1 weight-medium">المظهر</h2>
+    <sf-form id="profile-look-form" label="المظهر" labels="start" apply="instant">
+      <script type="application/json" data-sf-settings>
+        {"fields": [
+           {"key": "theme", "label": "السمة", "propertyType": "choice", "template": "buttons",
+            "options": [{"value": "light", "label": "فاتحة"}, {"value": "dark", "label": "داكنة"}, {"value": "system", "label": "حسب إعدادات النظام"}]},
+           {"key": "dense", "label": "جداول مضغوطة", "propertyType": "boolean", "hint": "الصفوف 32 بدلًا من 40."}],
+         "value": {"theme": "system", "dense": true}}
+      </script>
+    </sf-form>
+    <p class="m-0 text-1/2 color-on-surface-variant" id="profile-look-state" role="status">يُطبّق فورًا.</p>
+  </section>
+  <section class="flex flex-col gap-2" aria-labelledby="profile-sign-in">
+    <h2 id="profile-sign-in" class="m-0 text-1 weight-medium">تسجيل الدخول والأمان</h2>
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <p class="m-0"><b>كلمة المرور</b><br><span class="text-1/2 color-on-surface-variant">آخر تغيير 12 سبتمبر.</span></p>
+      <sf-button appearance="outline" text="تغيير كلمة المرور" id="profile-password"></sf-button>
+    </div>
+    <div class="flex flex-wrap items-center justify-between gap-2" id="profile-sessions-row">
+      <p class="m-0"><b>الجلسات النشطة</b><br><span class="text-1/2 color-on-surface-variant">3 أجهزة، منها هذا الجهاز Chrome, Safari على iPhone, Firefox على Windows.</span></p>
+      <sf-button appearance="outline" status="danger" text="تسجيل الخروج من الأجهزة الأخرى" id="profile-sign-out"></sf-button>
+    </div>
+  </section>
+</div>

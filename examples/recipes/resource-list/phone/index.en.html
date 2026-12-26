@@ -1,0 +1,8 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-header-page heading="Sites" count="9">
+    <sf-button-icon slot="actions" icon="add" aria-label="Create site"></sf-button-icon>
+  </sf-header-page>
+  <sf-input input-type="search" icon-start="search" placeholder="Name or domain" aria-label="Search sites"></sf-input>
+  <sf-segmented full-width aria-label="Filter sites" value="all" items='[{"value":"all","label":"All","count":9},{"value":"problems","label":"With issues","count":4}]'></sf-segmented>
+  <sf-list id="phone-sites" label="Sites"></sf-list>
+</div>

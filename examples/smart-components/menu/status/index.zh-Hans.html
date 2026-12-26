@@ -1,0 +1,31 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-4 items-cross-start">
+  <div class="flex flex-col gap-2">
+    <sf-menu label="服务器分区" appearance="navigation" collapse="none" items='[
+      {"id": "health", "label": "状态", "href": "#health", "icon": "monitor_heart", "status": "success"},
+      {"id": "address", "label": "地址", "href": "#address", "icon": "language", "status": "warning"},
+      {"id": "backup", "label": "备份", "href": "#backup", "icon": "backup", "status": "error"},
+      {"id": "updates", "label": "更新", "href": "#updates", "icon": "update", "status": "info"},
+      {"id": "archive", "label": "归档", "href": "#archive", "icon": "inventory_2", "status": "neutral"}
+    ]'></sf-menu>
+    <span class="text-1/2 color-on-surface-variant">status: success, warning, error, info, neutral</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-menu label="带计数器的网站栏目" appearance="navigation" collapse="none" items='[
+      {"id": "journal", "label": "日志", "href": "#journal", "icon": "history", "status": "warning", "count": 3},
+      {"id": "data", "label": "数据", "href": "#data", "icon": "database", "count": 12},
+      {"id": "mail", "label": "电子邮箱", "href": "#mail", "icon": "mail", "count": 120}
+    ]'></sf-menu>
+    <span class="text-1/2 color-on-surface-variant">count：带圆点与不带圆点</span>
+  </div>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

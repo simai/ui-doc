@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Markenfarbe" value="" swatches="#0b57d0|SIMAI-Blau, #e8a33d|Logo, #1a7f37|Grün" target="#sample-empty" clearable></sf-input-color>
+    <div class="sample" id="sample-empty"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Pumpen für Haus und Garten</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Ohne eigene Auswahl gilt die SIMAI-Farbe.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Markenfarbe" value="#f2c94c" swatches="#0b57d0|SIMAI-Blau, #e8a33d|Logo, #1a7f37|Grün" target="#sample-light" clearable></sf-input-color>
+    <div class="sample" id="sample-light"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Pumpen für Haus und Garten</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Bei einer hellen Farbe verwendet die Kopfzeile dunkle Schrift. Unter dem Farbfeld steht ein Hinweis zur gewählten Farbe.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Markenfarbe" value="#1a7f37" target="#sample-dark" clearable></sf-input-color>
+    <div class="sample theme-dark bg-surface-page color-on-surface" id="sample-dark"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Pumpen für Haus und Garten</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Im dunklen Theme bleibt die Markenfarbe gleich, die Vorschau wechselt zur dunklen Darstellung.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/2" aria-busy="true"><sf-skeleton size="1/2" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8"></sf-skeleton><sf-skeleton kind="rounded" height="b4"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Beim Laden behalten Farbfeld und Vorschau ihren Platz.</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="error" heading="Gestaltung nicht gespeichert" supporting-text="Der Server hat nicht geantwortet. Die Website zeigt weiterhin die bisherigen Farben. Klicken Sie erneut auf „Speichern“."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">Bei einem Speicherfehler bleibt die Auswahl erhalten. Die veröffentlichte Website ändert sich nicht.</figcaption>
+  </figure>
+</div>

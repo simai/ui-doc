@@ -1,0 +1,4 @@
+/* 入力欄の下に表示されるリストのためにスペースを確保します。 */
+.country-code-open-room {
+  min-block-size: 18rem;
+}

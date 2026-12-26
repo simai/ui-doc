@@ -1,0 +1,368 @@
+---
+title: "根据容器宽度调整布局"
+description: "根据最近查询容器的宽度调整显示方式、方向、列数、对齐和间距。"
+---
+
+# 根据容器宽度调整布局
+
+当最近的 [`query-container`](/zh-hans/utilities/layout/query-container/) 达到指定宽度时，`cq-sm:`、`cq-md:`、`cq-lg:` 和 `cq-xl:` 前缀会启用布局类。适用于可能嵌入不同宽度栏位的内容块，使其根据所在位置调整布局。
+
+## 示例
+
+### 方向与列数
+
+拖动虚线容器的右下角将其缩窄。容器宽度达到 `sm` 时，第一行中的元素横向排列，网格变为两列；达到 `md` 时变为四列。
+
+:::example {id="utilities/layout/query-layout" label="cq-sm:flex-row、cq-sm:grid-col-2 和 cq-md:grid-col-4"}
+:::
+
+### 对齐、间距和隐藏
+
+缩窄容器时，标题和操作按钮纵向排列。从 `sm` 起，两者分别贴近两端，垂直居中，间距也会增大。第二行的一个示例从 `sm` 起隐藏，另一个出现。标记中使用 `cq-sm:content-main-between`；加载器将标记中的写法转换为样式表名称，下表中此类同样写作 `cq-sm:content-main-between`。
+
+:::example {id="utilities/layout/query-layout-align" label="cq-sm:content-main-between、cq-sm:gap-3 和 cq-sm:hidden"}
+:::
+
+## 工具类
+
+| 类 | CSS | 值 |
+|:---|:---|:---|
+| `cq-sm:block` (`.cq-sm:block.cq-sm:block`) | `display: block` | — |
+| `cq-sm:inline-block` (`.cq-sm:inline-block.cq-sm:inline-block`) | `display: inline-block` | — |
+| `cq-sm:flex` (`.cq-sm:flex.cq-sm:flex`) | `display: flex` | — |
+| `cq-sm:inline-flex` (`.cq-sm:inline-flex.cq-sm:inline-flex`) | `display: inline-flex` | — |
+| `cq-sm:grid` (`.cq-sm:grid.cq-sm:grid`) | `display: grid` | — |
+| `cq-sm:hidden` (`.cq-sm:hidden.cq-sm:hidden`) | `display: none` | — |
+| `cq-sm:flex-row` (`.cq-sm:flex-row.cq-sm:flex-row`) | `flex-direction: row` | — |
+| `cq-sm:flex-col` (`.cq-sm:flex-col.cq-sm:flex-col`) | `flex-direction: column` | — |
+| `cq-sm:flex-row-reverse` (`.cq-sm:flex-row-reverse.cq-sm:flex-row-reverse`) | `flex-direction: row-reverse` | — |
+| `cq-sm:flex-col-reverse` (`.cq-sm:flex-col-reverse.cq-sm:flex-col-reverse`) | `flex-direction: column-reverse` | — |
+| `cq-sm:flex-wrap` (`.cq-sm:flex-wrap.cq-sm:flex-wrap`) | `flex-wrap: wrap` | — |
+| `cq-sm:flex-wrap-reverse` (`.cq-sm:flex-wrap-reverse.cq-sm:flex-wrap-reverse`) | `flex-wrap: wrap-reverse` | — |
+| `cq-sm:flex-nowrap` (`.cq-sm:flex-nowrap.cq-sm:flex-nowrap`) | `flex-wrap: nowrap` | — |
+| `cq-sm:grid-col-1` (`.cq-sm:grid-col-1.cq-sm:grid-col-1`) | `grid-template-columns: repeat(1, minmax(0, 1fr))` | — |
+| `cq-sm:grid-col-{value}` (`.cq-sm:grid-col-{value}.cq-sm:grid-col-{value}`) | `grid-template-columns: repeat({value}, minmax(0, 1fr))` | `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-sm:grid-col-none` (`.cq-sm:grid-col-none.cq-sm:grid-col-none`) | `grid-template-columns: none` | — |
+| `cq-sm:grid-col-subgrid` (`.cq-sm:grid-col-subgrid.cq-sm:grid-col-subgrid`) | `grid-template-columns: subgrid` | — |
+| `cq-sm:col-span-{value}` (`.cq-sm:col-span-{value}.cq-sm:col-span-{value}`) | `grid-column: span {value} / span {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-sm:col-span-full` (`.cq-sm:col-span-full.cq-sm:col-span-full`) | `grid-column: 1 / -1` | — |
+| `cq-sm:col-auto` (`.cq-sm:col-auto.cq-sm:col-auto`) | `grid-column: auto` | — |
+| `cq-sm:col-start-{value}` (`.cq-sm:col-start-{value}.cq-sm:col-start-{value}`) | `grid-column-start: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `auto` |
+| `cq-sm:order-{value}` (`.cq-sm:order-{value}.cq-sm:order-{value}`) | `order: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-sm:order-first` (`.cq-sm:order-first.cq-sm:order-first`) | `order: -9999` | — |
+| `cq-sm:order-last` (`.cq-sm:order-last.cq-sm:order-last`) | `order: 9999` | — |
+| `cq-sm:order-none` (`.cq-sm:order-none.cq-sm:order-none`) | `order: 0` | — |
+| `cq-sm:content-main-start` (`.cq-sm:content-main-start.cq-sm:content-main-start`) | `justify-content: flex-start` | — |
+| `cq-sm:content-main-end` (`.cq-sm:content-main-end.cq-sm:content-main-end`) | `justify-content: flex-end` | — |
+| `cq-sm:content-main-center` (`.cq-sm:content-main-center.cq-sm:content-main-center`) | `justify-content: center` | — |
+| `cq-sm:content-main-{value}` (`.cq-sm:content-main-{value}.cq-sm:content-main-{value}`) | `justify-content: space-{value}` | `between`, `around`, `evenly` |
+| `cq-sm:items-cross-{value}` (`.cq-sm:items-cross-{value}.cq-sm:items-cross-{value}`) | `align-items: {value}` | `start`, `end`, `center`, `baseline`, `stretch` |
+| `cq-sm:gap-{value}` (`.cq-sm:gap-{value}.cq-sm:gap-{value}`) | `gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-sm:row-gap-{value}` (`.cq-sm:row-gap-{value}.cq-sm:row-gap-{value}`) | `row-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-sm:col-gap-{value}` (`.cq-sm:col-gap-{value}.cq-sm:col-gap-{value}`) | `column-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-sm/sidebar:block` (`.cq-sm/sidebar:block.cq-sm/sidebar:block`) | `display: block` | — |
+| `cq-sm/sidebar:inline-block` (`.cq-sm/sidebar:inline-block.cq-sm/sidebar:inline-block`) | `display: inline-block` | — |
+| `cq-sm/sidebar:flex` (`.cq-sm/sidebar:flex.cq-sm/sidebar:flex`) | `display: flex` | — |
+| `cq-sm/sidebar:inline-flex` (`.cq-sm/sidebar:inline-flex.cq-sm/sidebar:inline-flex`) | `display: inline-flex` | — |
+| `cq-sm/sidebar:grid` (`.cq-sm/sidebar:grid.cq-sm/sidebar:grid`) | `display: grid` | — |
+| `cq-sm/sidebar:hidden` (`.cq-sm/sidebar:hidden.cq-sm/sidebar:hidden`) | `display: none` | — |
+| `cq-sm/sidebar:flex-row` (`.cq-sm/sidebar:flex-row.cq-sm/sidebar:flex-row`) | `flex-direction: row` | — |
+| `cq-sm/sidebar:flex-col` (`.cq-sm/sidebar:flex-col.cq-sm/sidebar:flex-col`) | `flex-direction: column` | — |
+| `cq-sm/sidebar:flex-row-reverse` (`.cq-sm/sidebar:flex-row-reverse.cq-sm/sidebar:flex-row-reverse`) | `flex-direction: row-reverse` | — |
+| `cq-sm/sidebar:flex-col-reverse` (`.cq-sm/sidebar:flex-col-reverse.cq-sm/sidebar:flex-col-reverse`) | `flex-direction: column-reverse` | — |
+| `cq-sm/sidebar:flex-wrap` (`.cq-sm/sidebar:flex-wrap.cq-sm/sidebar:flex-wrap`) | `flex-wrap: wrap` | — |
+| `cq-sm/sidebar:flex-wrap-reverse` (`.cq-sm/sidebar:flex-wrap-reverse.cq-sm/sidebar:flex-wrap-reverse`) | `flex-wrap: wrap-reverse` | — |
+| `cq-sm/sidebar:flex-nowrap` (`.cq-sm/sidebar:flex-nowrap.cq-sm/sidebar:flex-nowrap`) | `flex-wrap: nowrap` | — |
+| `cq-sm/sidebar:grid-col-1` (`.cq-sm/sidebar:grid-col-1.cq-sm/sidebar:grid-col-1`) | `grid-template-columns: repeat(1, minmax(0, 1fr))` | — |
+| `cq-sm/sidebar:grid-col-{value}` (`.cq-sm/sidebar:grid-col-{value}.cq-sm/sidebar:grid-col-{value}`) | `grid-template-columns: repeat({value}, minmax(0, 1fr))` | `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-sm/sidebar:grid-col-none` (`.cq-sm/sidebar:grid-col-none.cq-sm/sidebar:grid-col-none`) | `grid-template-columns: none` | — |
+| `cq-sm/sidebar:grid-col-subgrid` (`.cq-sm/sidebar:grid-col-subgrid.cq-sm/sidebar:grid-col-subgrid`) | `grid-template-columns: subgrid` | — |
+| `cq-sm/sidebar:col-span-{value}` (`.cq-sm/sidebar:col-span-{value}.cq-sm/sidebar:col-span-{value}`) | `grid-column: span {value} / span {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-sm/sidebar:col-span-full` (`.cq-sm/sidebar:col-span-full.cq-sm/sidebar:col-span-full`) | `grid-column: 1 / -1` | — |
+| `cq-sm/sidebar:col-auto` (`.cq-sm/sidebar:col-auto.cq-sm/sidebar:col-auto`) | `grid-column: auto` | — |
+| `cq-sm/sidebar:col-start-{value}` (`.cq-sm/sidebar:col-start-{value}.cq-sm/sidebar:col-start-{value}`) | `grid-column-start: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `auto` |
+| `cq-sm/sidebar:order-{value}` (`.cq-sm/sidebar:order-{value}.cq-sm/sidebar:order-{value}`) | `order: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-sm/sidebar:order-first` (`.cq-sm/sidebar:order-first.cq-sm/sidebar:order-first`) | `order: -9999` | — |
+| `cq-sm/sidebar:order-last` (`.cq-sm/sidebar:order-last.cq-sm/sidebar:order-last`) | `order: 9999` | — |
+| `cq-sm/sidebar:order-none` (`.cq-sm/sidebar:order-none.cq-sm/sidebar:order-none`) | `order: 0` | — |
+| `cq-sm/sidebar:content-main-start` (`.cq-sm/sidebar:content-main-start.cq-sm/sidebar:content-main-start`) | `justify-content: flex-start` | — |
+| `cq-sm/sidebar:content-main-end` (`.cq-sm/sidebar:content-main-end.cq-sm/sidebar:content-main-end`) | `justify-content: flex-end` | — |
+| `cq-sm/sidebar:content-main-center` (`.cq-sm/sidebar:content-main-center.cq-sm/sidebar:content-main-center`) | `justify-content: center` | — |
+| `cq-sm/sidebar:content-main-{value}` (`.cq-sm/sidebar:content-main-{value}.cq-sm/sidebar:content-main-{value}`) | `justify-content: space-{value}` | `between`, `around`, `evenly` |
+| `cq-sm/sidebar:items-cross-{value}` (`.cq-sm/sidebar:items-cross-{value}.cq-sm/sidebar:items-cross-{value}`) | `align-items: {value}` | `start`, `end`, `center`, `baseline`, `stretch` |
+| `cq-sm/sidebar:gap-{value}` (`.cq-sm/sidebar:gap-{value}.cq-sm/sidebar:gap-{value}`) | `gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-sm/sidebar:row-gap-{value}` (`.cq-sm/sidebar:row-gap-{value}.cq-sm/sidebar:row-gap-{value}`) | `row-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-sm/sidebar:col-gap-{value}` (`.cq-sm/sidebar:col-gap-{value}.cq-sm/sidebar:col-gap-{value}`) | `column-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-md:block` (`.cq-md:block.cq-md:block`) | `display: block` | — |
+| `cq-md:inline-block` (`.cq-md:inline-block.cq-md:inline-block`) | `display: inline-block` | — |
+| `cq-md:flex` (`.cq-md:flex.cq-md:flex`) | `display: flex` | — |
+| `cq-md:inline-flex` (`.cq-md:inline-flex.cq-md:inline-flex`) | `display: inline-flex` | — |
+| `cq-md:grid` (`.cq-md:grid.cq-md:grid`) | `display: grid` | — |
+| `cq-md:hidden` (`.cq-md:hidden.cq-md:hidden`) | `display: none` | — |
+| `cq-md:flex-row` (`.cq-md:flex-row.cq-md:flex-row`) | `flex-direction: row` | — |
+| `cq-md:flex-col` (`.cq-md:flex-col.cq-md:flex-col`) | `flex-direction: column` | — |
+| `cq-md:flex-row-reverse` (`.cq-md:flex-row-reverse.cq-md:flex-row-reverse`) | `flex-direction: row-reverse` | — |
+| `cq-md:flex-col-reverse` (`.cq-md:flex-col-reverse.cq-md:flex-col-reverse`) | `flex-direction: column-reverse` | — |
+| `cq-md:flex-wrap` (`.cq-md:flex-wrap.cq-md:flex-wrap`) | `flex-wrap: wrap` | — |
+| `cq-md:flex-wrap-reverse` (`.cq-md:flex-wrap-reverse.cq-md:flex-wrap-reverse`) | `flex-wrap: wrap-reverse` | — |
+| `cq-md:flex-nowrap` (`.cq-md:flex-nowrap.cq-md:flex-nowrap`) | `flex-wrap: nowrap` | — |
+| `cq-md:grid-col-1` (`.cq-md:grid-col-1.cq-md:grid-col-1`) | `grid-template-columns: repeat(1, minmax(0, 1fr))` | — |
+| `cq-md:grid-col-{value}` (`.cq-md:grid-col-{value}.cq-md:grid-col-{value}`) | `grid-template-columns: repeat({value}, minmax(0, 1fr))` | `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-md:grid-col-none` (`.cq-md:grid-col-none.cq-md:grid-col-none`) | `grid-template-columns: none` | — |
+| `cq-md:grid-col-subgrid` (`.cq-md:grid-col-subgrid.cq-md:grid-col-subgrid`) | `grid-template-columns: subgrid` | — |
+| `cq-md:col-span-{value}` (`.cq-md:col-span-{value}.cq-md:col-span-{value}`) | `grid-column: span {value} / span {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-md:col-span-full` (`.cq-md:col-span-full.cq-md:col-span-full`) | `grid-column: 1 / -1` | — |
+| `cq-md:col-auto` (`.cq-md:col-auto.cq-md:col-auto`) | `grid-column: auto` | — |
+| `cq-md:col-start-{value}` (`.cq-md:col-start-{value}.cq-md:col-start-{value}`) | `grid-column-start: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `auto` |
+| `cq-md:order-{value}` (`.cq-md:order-{value}.cq-md:order-{value}`) | `order: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-md:order-first` (`.cq-md:order-first.cq-md:order-first`) | `order: -9999` | — |
+| `cq-md:order-last` (`.cq-md:order-last.cq-md:order-last`) | `order: 9999` | — |
+| `cq-md:order-none` (`.cq-md:order-none.cq-md:order-none`) | `order: 0` | — |
+| `cq-md:content-main-start` (`.cq-md:content-main-start.cq-md:content-main-start`) | `justify-content: flex-start` | — |
+| `cq-md:content-main-end` (`.cq-md:content-main-end.cq-md:content-main-end`) | `justify-content: flex-end` | — |
+| `cq-md:content-main-center` (`.cq-md:content-main-center.cq-md:content-main-center`) | `justify-content: center` | — |
+| `cq-md:content-main-{value}` (`.cq-md:content-main-{value}.cq-md:content-main-{value}`) | `justify-content: space-{value}` | `between`, `around`, `evenly` |
+| `cq-md:items-cross-{value}` (`.cq-md:items-cross-{value}.cq-md:items-cross-{value}`) | `align-items: {value}` | `start`, `end`, `center`, `baseline`, `stretch` |
+| `cq-md:gap-{value}` (`.cq-md:gap-{value}.cq-md:gap-{value}`) | `gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-md:row-gap-{value}` (`.cq-md:row-gap-{value}.cq-md:row-gap-{value}`) | `row-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-md:col-gap-{value}` (`.cq-md:col-gap-{value}.cq-md:col-gap-{value}`) | `column-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-md/sidebar:block` (`.cq-md/sidebar:block.cq-md/sidebar:block`) | `display: block` | — |
+| `cq-md/sidebar:inline-block` (`.cq-md/sidebar:inline-block.cq-md/sidebar:inline-block`) | `display: inline-block` | — |
+| `cq-md/sidebar:flex` (`.cq-md/sidebar:flex.cq-md/sidebar:flex`) | `display: flex` | — |
+| `cq-md/sidebar:inline-flex` (`.cq-md/sidebar:inline-flex.cq-md/sidebar:inline-flex`) | `display: inline-flex` | — |
+| `cq-md/sidebar:grid` (`.cq-md/sidebar:grid.cq-md/sidebar:grid`) | `display: grid` | — |
+| `cq-md/sidebar:hidden` (`.cq-md/sidebar:hidden.cq-md/sidebar:hidden`) | `display: none` | — |
+| `cq-md/sidebar:flex-row` (`.cq-md/sidebar:flex-row.cq-md/sidebar:flex-row`) | `flex-direction: row` | — |
+| `cq-md/sidebar:flex-col` (`.cq-md/sidebar:flex-col.cq-md/sidebar:flex-col`) | `flex-direction: column` | — |
+| `cq-md/sidebar:flex-row-reverse` (`.cq-md/sidebar:flex-row-reverse.cq-md/sidebar:flex-row-reverse`) | `flex-direction: row-reverse` | — |
+| `cq-md/sidebar:flex-col-reverse` (`.cq-md/sidebar:flex-col-reverse.cq-md/sidebar:flex-col-reverse`) | `flex-direction: column-reverse` | — |
+| `cq-md/sidebar:flex-wrap` (`.cq-md/sidebar:flex-wrap.cq-md/sidebar:flex-wrap`) | `flex-wrap: wrap` | — |
+| `cq-md/sidebar:flex-wrap-reverse` (`.cq-md/sidebar:flex-wrap-reverse.cq-md/sidebar:flex-wrap-reverse`) | `flex-wrap: wrap-reverse` | — |
+| `cq-md/sidebar:flex-nowrap` (`.cq-md/sidebar:flex-nowrap.cq-md/sidebar:flex-nowrap`) | `flex-wrap: nowrap` | — |
+| `cq-md/sidebar:grid-col-1` (`.cq-md/sidebar:grid-col-1.cq-md/sidebar:grid-col-1`) | `grid-template-columns: repeat(1, minmax(0, 1fr))` | — |
+| `cq-md/sidebar:grid-col-{value}` (`.cq-md/sidebar:grid-col-{value}.cq-md/sidebar:grid-col-{value}`) | `grid-template-columns: repeat({value}, minmax(0, 1fr))` | `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-md/sidebar:grid-col-none` (`.cq-md/sidebar:grid-col-none.cq-md/sidebar:grid-col-none`) | `grid-template-columns: none` | — |
+| `cq-md/sidebar:grid-col-subgrid` (`.cq-md/sidebar:grid-col-subgrid.cq-md/sidebar:grid-col-subgrid`) | `grid-template-columns: subgrid` | — |
+| `cq-md/sidebar:col-span-{value}` (`.cq-md/sidebar:col-span-{value}.cq-md/sidebar:col-span-{value}`) | `grid-column: span {value} / span {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-md/sidebar:col-span-full` (`.cq-md/sidebar:col-span-full.cq-md/sidebar:col-span-full`) | `grid-column: 1 / -1` | — |
+| `cq-md/sidebar:col-auto` (`.cq-md/sidebar:col-auto.cq-md/sidebar:col-auto`) | `grid-column: auto` | — |
+| `cq-md/sidebar:col-start-{value}` (`.cq-md/sidebar:col-start-{value}.cq-md/sidebar:col-start-{value}`) | `grid-column-start: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `auto` |
+| `cq-md/sidebar:order-{value}` (`.cq-md/sidebar:order-{value}.cq-md/sidebar:order-{value}`) | `order: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-md/sidebar:order-first` (`.cq-md/sidebar:order-first.cq-md/sidebar:order-first`) | `order: -9999` | — |
+| `cq-md/sidebar:order-last` (`.cq-md/sidebar:order-last.cq-md/sidebar:order-last`) | `order: 9999` | — |
+| `cq-md/sidebar:order-none` (`.cq-md/sidebar:order-none.cq-md/sidebar:order-none`) | `order: 0` | — |
+| `cq-md/sidebar:content-main-start` (`.cq-md/sidebar:content-main-start.cq-md/sidebar:content-main-start`) | `justify-content: flex-start` | — |
+| `cq-md/sidebar:content-main-end` (`.cq-md/sidebar:content-main-end.cq-md/sidebar:content-main-end`) | `justify-content: flex-end` | — |
+| `cq-md/sidebar:content-main-center` (`.cq-md/sidebar:content-main-center.cq-md/sidebar:content-main-center`) | `justify-content: center` | — |
+| `cq-md/sidebar:content-main-{value}` (`.cq-md/sidebar:content-main-{value}.cq-md/sidebar:content-main-{value}`) | `justify-content: space-{value}` | `between`, `around`, `evenly` |
+| `cq-md/sidebar:items-cross-{value}` (`.cq-md/sidebar:items-cross-{value}.cq-md/sidebar:items-cross-{value}`) | `align-items: {value}` | `start`, `end`, `center`, `baseline`, `stretch` |
+| `cq-md/sidebar:gap-{value}` (`.cq-md/sidebar:gap-{value}.cq-md/sidebar:gap-{value}`) | `gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-md/sidebar:row-gap-{value}` (`.cq-md/sidebar:row-gap-{value}.cq-md/sidebar:row-gap-{value}`) | `row-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-md/sidebar:col-gap-{value}` (`.cq-md/sidebar:col-gap-{value}.cq-md/sidebar:col-gap-{value}`) | `column-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-lg:block` (`.cq-lg:block.cq-lg:block`) | `display: block` | — |
+| `cq-lg:inline-block` (`.cq-lg:inline-block.cq-lg:inline-block`) | `display: inline-block` | — |
+| `cq-lg:flex` (`.cq-lg:flex.cq-lg:flex`) | `display: flex` | — |
+| `cq-lg:inline-flex` (`.cq-lg:inline-flex.cq-lg:inline-flex`) | `display: inline-flex` | — |
+| `cq-lg:grid` (`.cq-lg:grid.cq-lg:grid`) | `display: grid` | — |
+| `cq-lg:hidden` (`.cq-lg:hidden.cq-lg:hidden`) | `display: none` | — |
+| `cq-lg:flex-row` (`.cq-lg:flex-row.cq-lg:flex-row`) | `flex-direction: row` | — |
+| `cq-lg:flex-col` (`.cq-lg:flex-col.cq-lg:flex-col`) | `flex-direction: column` | — |
+| `cq-lg:flex-row-reverse` (`.cq-lg:flex-row-reverse.cq-lg:flex-row-reverse`) | `flex-direction: row-reverse` | — |
+| `cq-lg:flex-col-reverse` (`.cq-lg:flex-col-reverse.cq-lg:flex-col-reverse`) | `flex-direction: column-reverse` | — |
+| `cq-lg:flex-wrap` (`.cq-lg:flex-wrap.cq-lg:flex-wrap`) | `flex-wrap: wrap` | — |
+| `cq-lg:flex-wrap-reverse` (`.cq-lg:flex-wrap-reverse.cq-lg:flex-wrap-reverse`) | `flex-wrap: wrap-reverse` | — |
+| `cq-lg:flex-nowrap` (`.cq-lg:flex-nowrap.cq-lg:flex-nowrap`) | `flex-wrap: nowrap` | — |
+| `cq-lg:grid-col-1` (`.cq-lg:grid-col-1.cq-lg:grid-col-1`) | `grid-template-columns: repeat(1, minmax(0, 1fr))` | — |
+| `cq-lg:grid-col-{value}` (`.cq-lg:grid-col-{value}.cq-lg:grid-col-{value}`) | `grid-template-columns: repeat({value}, minmax(0, 1fr))` | `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-lg:grid-col-none` (`.cq-lg:grid-col-none.cq-lg:grid-col-none`) | `grid-template-columns: none` | — |
+| `cq-lg:grid-col-subgrid` (`.cq-lg:grid-col-subgrid.cq-lg:grid-col-subgrid`) | `grid-template-columns: subgrid` | — |
+| `cq-lg:col-span-{value}` (`.cq-lg:col-span-{value}.cq-lg:col-span-{value}`) | `grid-column: span {value} / span {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-lg:col-span-full` (`.cq-lg:col-span-full.cq-lg:col-span-full`) | `grid-column: 1 / -1` | — |
+| `cq-lg:col-auto` (`.cq-lg:col-auto.cq-lg:col-auto`) | `grid-column: auto` | — |
+| `cq-lg:col-start-{value}` (`.cq-lg:col-start-{value}.cq-lg:col-start-{value}`) | `grid-column-start: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `auto` |
+| `cq-lg:order-{value}` (`.cq-lg:order-{value}.cq-lg:order-{value}`) | `order: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-lg:order-first` (`.cq-lg:order-first.cq-lg:order-first`) | `order: -9999` | — |
+| `cq-lg:order-last` (`.cq-lg:order-last.cq-lg:order-last`) | `order: 9999` | — |
+| `cq-lg:order-none` (`.cq-lg:order-none.cq-lg:order-none`) | `order: 0` | — |
+| `cq-lg:content-main-start` (`.cq-lg:content-main-start.cq-lg:content-main-start`) | `justify-content: flex-start` | — |
+| `cq-lg:content-main-end` (`.cq-lg:content-main-end.cq-lg:content-main-end`) | `justify-content: flex-end` | — |
+| `cq-lg:content-main-center` (`.cq-lg:content-main-center.cq-lg:content-main-center`) | `justify-content: center` | — |
+| `cq-lg:content-main-{value}` (`.cq-lg:content-main-{value}.cq-lg:content-main-{value}`) | `justify-content: space-{value}` | `between`, `around`, `evenly` |
+| `cq-lg:items-cross-{value}` (`.cq-lg:items-cross-{value}.cq-lg:items-cross-{value}`) | `align-items: {value}` | `start`, `end`, `center`, `baseline`, `stretch` |
+| `cq-lg:gap-{value}` (`.cq-lg:gap-{value}.cq-lg:gap-{value}`) | `gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-lg:row-gap-{value}` (`.cq-lg:row-gap-{value}.cq-lg:row-gap-{value}`) | `row-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-lg:col-gap-{value}` (`.cq-lg:col-gap-{value}.cq-lg:col-gap-{value}`) | `column-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-lg/sidebar:block` (`.cq-lg/sidebar:block.cq-lg/sidebar:block`) | `display: block` | — |
+| `cq-lg/sidebar:inline-block` (`.cq-lg/sidebar:inline-block.cq-lg/sidebar:inline-block`) | `display: inline-block` | — |
+| `cq-lg/sidebar:flex` (`.cq-lg/sidebar:flex.cq-lg/sidebar:flex`) | `display: flex` | — |
+| `cq-lg/sidebar:inline-flex` (`.cq-lg/sidebar:inline-flex.cq-lg/sidebar:inline-flex`) | `display: inline-flex` | — |
+| `cq-lg/sidebar:grid` (`.cq-lg/sidebar:grid.cq-lg/sidebar:grid`) | `display: grid` | — |
+| `cq-lg/sidebar:hidden` (`.cq-lg/sidebar:hidden.cq-lg/sidebar:hidden`) | `display: none` | — |
+| `cq-lg/sidebar:flex-row` (`.cq-lg/sidebar:flex-row.cq-lg/sidebar:flex-row`) | `flex-direction: row` | — |
+| `cq-lg/sidebar:flex-col` (`.cq-lg/sidebar:flex-col.cq-lg/sidebar:flex-col`) | `flex-direction: column` | — |
+| `cq-lg/sidebar:flex-row-reverse` (`.cq-lg/sidebar:flex-row-reverse.cq-lg/sidebar:flex-row-reverse`) | `flex-direction: row-reverse` | — |
+| `cq-lg/sidebar:flex-col-reverse` (`.cq-lg/sidebar:flex-col-reverse.cq-lg/sidebar:flex-col-reverse`) | `flex-direction: column-reverse` | — |
+| `cq-lg/sidebar:flex-wrap` (`.cq-lg/sidebar:flex-wrap.cq-lg/sidebar:flex-wrap`) | `flex-wrap: wrap` | — |
+| `cq-lg/sidebar:flex-wrap-reverse` (`.cq-lg/sidebar:flex-wrap-reverse.cq-lg/sidebar:flex-wrap-reverse`) | `flex-wrap: wrap-reverse` | — |
+| `cq-lg/sidebar:flex-nowrap` (`.cq-lg/sidebar:flex-nowrap.cq-lg/sidebar:flex-nowrap`) | `flex-wrap: nowrap` | — |
+| `cq-lg/sidebar:grid-col-1` (`.cq-lg/sidebar:grid-col-1.cq-lg/sidebar:grid-col-1`) | `grid-template-columns: repeat(1, minmax(0, 1fr))` | — |
+| `cq-lg/sidebar:grid-col-{value}` (`.cq-lg/sidebar:grid-col-{value}.cq-lg/sidebar:grid-col-{value}`) | `grid-template-columns: repeat({value}, minmax(0, 1fr))` | `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-lg/sidebar:grid-col-none` (`.cq-lg/sidebar:grid-col-none.cq-lg/sidebar:grid-col-none`) | `grid-template-columns: none` | — |
+| `cq-lg/sidebar:grid-col-subgrid` (`.cq-lg/sidebar:grid-col-subgrid.cq-lg/sidebar:grid-col-subgrid`) | `grid-template-columns: subgrid` | — |
+| `cq-lg/sidebar:col-span-{value}` (`.cq-lg/sidebar:col-span-{value}.cq-lg/sidebar:col-span-{value}`) | `grid-column: span {value} / span {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-lg/sidebar:col-span-full` (`.cq-lg/sidebar:col-span-full.cq-lg/sidebar:col-span-full`) | `grid-column: 1 / -1` | — |
+| `cq-lg/sidebar:col-auto` (`.cq-lg/sidebar:col-auto.cq-lg/sidebar:col-auto`) | `grid-column: auto` | — |
+| `cq-lg/sidebar:col-start-{value}` (`.cq-lg/sidebar:col-start-{value}.cq-lg/sidebar:col-start-{value}`) | `grid-column-start: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `auto` |
+| `cq-lg/sidebar:order-{value}` (`.cq-lg/sidebar:order-{value}.cq-lg/sidebar:order-{value}`) | `order: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-lg/sidebar:order-first` (`.cq-lg/sidebar:order-first.cq-lg/sidebar:order-first`) | `order: -9999` | — |
+| `cq-lg/sidebar:order-last` (`.cq-lg/sidebar:order-last.cq-lg/sidebar:order-last`) | `order: 9999` | — |
+| `cq-lg/sidebar:order-none` (`.cq-lg/sidebar:order-none.cq-lg/sidebar:order-none`) | `order: 0` | — |
+| `cq-lg/sidebar:content-main-start` (`.cq-lg/sidebar:content-main-start.cq-lg/sidebar:content-main-start`) | `justify-content: flex-start` | — |
+| `cq-lg/sidebar:content-main-end` (`.cq-lg/sidebar:content-main-end.cq-lg/sidebar:content-main-end`) | `justify-content: flex-end` | — |
+| `cq-lg/sidebar:content-main-center` (`.cq-lg/sidebar:content-main-center.cq-lg/sidebar:content-main-center`) | `justify-content: center` | — |
+| `cq-lg/sidebar:content-main-{value}` (`.cq-lg/sidebar:content-main-{value}.cq-lg/sidebar:content-main-{value}`) | `justify-content: space-{value}` | `between`, `around`, `evenly` |
+| `cq-lg/sidebar:items-cross-{value}` (`.cq-lg/sidebar:items-cross-{value}.cq-lg/sidebar:items-cross-{value}`) | `align-items: {value}` | `start`, `end`, `center`, `baseline`, `stretch` |
+| `cq-lg/sidebar:gap-{value}` (`.cq-lg/sidebar:gap-{value}.cq-lg/sidebar:gap-{value}`) | `gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-lg/sidebar:row-gap-{value}` (`.cq-lg/sidebar:row-gap-{value}.cq-lg/sidebar:row-gap-{value}`) | `row-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-lg/sidebar:col-gap-{value}` (`.cq-lg/sidebar:col-gap-{value}.cq-lg/sidebar:col-gap-{value}`) | `column-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-xl:block` (`.cq-xl:block.cq-xl:block`) | `display: block` | — |
+| `cq-xl:inline-block` (`.cq-xl:inline-block.cq-xl:inline-block`) | `display: inline-block` | — |
+| `cq-xl:flex` (`.cq-xl:flex.cq-xl:flex`) | `display: flex` | — |
+| `cq-xl:inline-flex` (`.cq-xl:inline-flex.cq-xl:inline-flex`) | `display: inline-flex` | — |
+| `cq-xl:grid` (`.cq-xl:grid.cq-xl:grid`) | `display: grid` | — |
+| `cq-xl:hidden` (`.cq-xl:hidden.cq-xl:hidden`) | `display: none` | — |
+| `cq-xl:flex-row` (`.cq-xl:flex-row.cq-xl:flex-row`) | `flex-direction: row` | — |
+| `cq-xl:flex-col` (`.cq-xl:flex-col.cq-xl:flex-col`) | `flex-direction: column` | — |
+| `cq-xl:flex-row-reverse` (`.cq-xl:flex-row-reverse.cq-xl:flex-row-reverse`) | `flex-direction: row-reverse` | — |
+| `cq-xl:flex-col-reverse` (`.cq-xl:flex-col-reverse.cq-xl:flex-col-reverse`) | `flex-direction: column-reverse` | — |
+| `cq-xl:flex-wrap` (`.cq-xl:flex-wrap.cq-xl:flex-wrap`) | `flex-wrap: wrap` | — |
+| `cq-xl:flex-wrap-reverse` (`.cq-xl:flex-wrap-reverse.cq-xl:flex-wrap-reverse`) | `flex-wrap: wrap-reverse` | — |
+| `cq-xl:flex-nowrap` (`.cq-xl:flex-nowrap.cq-xl:flex-nowrap`) | `flex-wrap: nowrap` | — |
+| `cq-xl:grid-col-1` (`.cq-xl:grid-col-1.cq-xl:grid-col-1`) | `grid-template-columns: repeat(1, minmax(0, 1fr))` | — |
+| `cq-xl:grid-col-{value}` (`.cq-xl:grid-col-{value}.cq-xl:grid-col-{value}`) | `grid-template-columns: repeat({value}, minmax(0, 1fr))` | `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-xl:grid-col-none` (`.cq-xl:grid-col-none.cq-xl:grid-col-none`) | `grid-template-columns: none` | — |
+| `cq-xl:grid-col-subgrid` (`.cq-xl:grid-col-subgrid.cq-xl:grid-col-subgrid`) | `grid-template-columns: subgrid` | — |
+| `cq-xl:col-span-{value}` (`.cq-xl:col-span-{value}.cq-xl:col-span-{value}`) | `grid-column: span {value} / span {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-xl:col-span-full` (`.cq-xl:col-span-full.cq-xl:col-span-full`) | `grid-column: 1 / -1` | — |
+| `cq-xl:col-auto` (`.cq-xl:col-auto.cq-xl:col-auto`) | `grid-column: auto` | — |
+| `cq-xl:col-start-{value}` (`.cq-xl:col-start-{value}.cq-xl:col-start-{value}`) | `grid-column-start: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `auto` |
+| `cq-xl:order-{value}` (`.cq-xl:order-{value}.cq-xl:order-{value}`) | `order: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-xl:order-first` (`.cq-xl:order-first.cq-xl:order-first`) | `order: -9999` | — |
+| `cq-xl:order-last` (`.cq-xl:order-last.cq-xl:order-last`) | `order: 9999` | — |
+| `cq-xl:order-none` (`.cq-xl:order-none.cq-xl:order-none`) | `order: 0` | — |
+| `cq-xl:content-main-start` (`.cq-xl:content-main-start.cq-xl:content-main-start`) | `justify-content: flex-start` | — |
+| `cq-xl:content-main-end` (`.cq-xl:content-main-end.cq-xl:content-main-end`) | `justify-content: flex-end` | — |
+| `cq-xl:content-main-center` (`.cq-xl:content-main-center.cq-xl:content-main-center`) | `justify-content: center` | — |
+| `cq-xl:content-main-{value}` (`.cq-xl:content-main-{value}.cq-xl:content-main-{value}`) | `justify-content: space-{value}` | `between`, `around`, `evenly` |
+| `cq-xl:items-cross-{value}` (`.cq-xl:items-cross-{value}.cq-xl:items-cross-{value}`) | `align-items: {value}` | `start`, `end`, `center`, `baseline`, `stretch` |
+| `cq-xl:gap-{value}` (`.cq-xl:gap-{value}.cq-xl:gap-{value}`) | `gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-xl:row-gap-{value}` (`.cq-xl:row-gap-{value}.cq-xl:row-gap-{value}`) | `row-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-xl:col-gap-{value}` (`.cq-xl:col-gap-{value}.cq-xl:col-gap-{value}`) | `column-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-xl/sidebar:block` (`.cq-xl/sidebar:block.cq-xl/sidebar:block`) | `display: block` | — |
+| `cq-xl/sidebar:inline-block` (`.cq-xl/sidebar:inline-block.cq-xl/sidebar:inline-block`) | `display: inline-block` | — |
+| `cq-xl/sidebar:flex` (`.cq-xl/sidebar:flex.cq-xl/sidebar:flex`) | `display: flex` | — |
+| `cq-xl/sidebar:inline-flex` (`.cq-xl/sidebar:inline-flex.cq-xl/sidebar:inline-flex`) | `display: inline-flex` | — |
+| `cq-xl/sidebar:grid` (`.cq-xl/sidebar:grid.cq-xl/sidebar:grid`) | `display: grid` | — |
+| `cq-xl/sidebar:hidden` (`.cq-xl/sidebar:hidden.cq-xl/sidebar:hidden`) | `display: none` | — |
+| `cq-xl/sidebar:flex-row` (`.cq-xl/sidebar:flex-row.cq-xl/sidebar:flex-row`) | `flex-direction: row` | — |
+| `cq-xl/sidebar:flex-col` (`.cq-xl/sidebar:flex-col.cq-xl/sidebar:flex-col`) | `flex-direction: column` | — |
+| `cq-xl/sidebar:flex-row-reverse` (`.cq-xl/sidebar:flex-row-reverse.cq-xl/sidebar:flex-row-reverse`) | `flex-direction: row-reverse` | — |
+| `cq-xl/sidebar:flex-col-reverse` (`.cq-xl/sidebar:flex-col-reverse.cq-xl/sidebar:flex-col-reverse`) | `flex-direction: column-reverse` | — |
+| `cq-xl/sidebar:flex-wrap` (`.cq-xl/sidebar:flex-wrap.cq-xl/sidebar:flex-wrap`) | `flex-wrap: wrap` | — |
+| `cq-xl/sidebar:flex-wrap-reverse` (`.cq-xl/sidebar:flex-wrap-reverse.cq-xl/sidebar:flex-wrap-reverse`) | `flex-wrap: wrap-reverse` | — |
+| `cq-xl/sidebar:flex-nowrap` (`.cq-xl/sidebar:flex-nowrap.cq-xl/sidebar:flex-nowrap`) | `flex-wrap: nowrap` | — |
+| `cq-xl/sidebar:grid-col-1` (`.cq-xl/sidebar:grid-col-1.cq-xl/sidebar:grid-col-1`) | `grid-template-columns: repeat(1, minmax(0, 1fr))` | — |
+| `cq-xl/sidebar:grid-col-{value}` (`.cq-xl/sidebar:grid-col-{value}.cq-xl/sidebar:grid-col-{value}`) | `grid-template-columns: repeat({value}, minmax(0, 1fr))` | `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-xl/sidebar:grid-col-none` (`.cq-xl/sidebar:grid-col-none.cq-xl/sidebar:grid-col-none`) | `grid-template-columns: none` | — |
+| `cq-xl/sidebar:grid-col-subgrid` (`.cq-xl/sidebar:grid-col-subgrid.cq-xl/sidebar:grid-col-subgrid`) | `grid-template-columns: subgrid` | — |
+| `cq-xl/sidebar:col-span-{value}` (`.cq-xl/sidebar:col-span-{value}.cq-xl/sidebar:col-span-{value}`) | `grid-column: span {value} / span {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-xl/sidebar:col-span-full` (`.cq-xl/sidebar:col-span-full.cq-xl/sidebar:col-span-full`) | `grid-column: 1 / -1` | — |
+| `cq-xl/sidebar:col-auto` (`.cq-xl/sidebar:col-auto.cq-xl/sidebar:col-auto`) | `grid-column: auto` | — |
+| `cq-xl/sidebar:col-start-{value}` (`.cq-xl/sidebar:col-start-{value}.cq-xl/sidebar:col-start-{value}`) | `grid-column-start: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12`, `13`, `auto` |
+| `cq-xl/sidebar:order-{value}` (`.cq-xl/sidebar:order-{value}.cq-xl/sidebar:order-{value}`) | `order: {value}` | `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12` |
+| `cq-xl/sidebar:order-first` (`.cq-xl/sidebar:order-first.cq-xl/sidebar:order-first`) | `order: -9999` | — |
+| `cq-xl/sidebar:order-last` (`.cq-xl/sidebar:order-last.cq-xl/sidebar:order-last`) | `order: 9999` | — |
+| `cq-xl/sidebar:order-none` (`.cq-xl/sidebar:order-none.cq-xl/sidebar:order-none`) | `order: 0` | — |
+| `cq-xl/sidebar:content-main-start` (`.cq-xl/sidebar:content-main-start.cq-xl/sidebar:content-main-start`) | `justify-content: flex-start` | — |
+| `cq-xl/sidebar:content-main-end` (`.cq-xl/sidebar:content-main-end.cq-xl/sidebar:content-main-end`) | `justify-content: flex-end` | — |
+| `cq-xl/sidebar:content-main-center` (`.cq-xl/sidebar:content-main-center.cq-xl/sidebar:content-main-center`) | `justify-content: center` | — |
+| `cq-xl/sidebar:content-main-{value}` (`.cq-xl/sidebar:content-main-{value}.cq-xl/sidebar:content-main-{value}`) | `justify-content: space-{value}` | `between`, `around`, `evenly` |
+| `cq-xl/sidebar:items-cross-{value}` (`.cq-xl/sidebar:items-cross-{value}.cq-xl/sidebar:items-cross-{value}`) | `align-items: {value}` | `start`, `end`, `center`, `baseline`, `stretch` |
+| `cq-xl/sidebar:gap-{value}` (`.cq-xl/sidebar:gap-{value}.cq-xl/sidebar:gap-{value}`) | `gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-xl/sidebar:row-gap-{value}` (`.cq-xl/sidebar:row-gap-{value}.cq-xl/sidebar:row-gap-{value}`) | `row-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+| `cq-xl/sidebar:col-gap-{value}` (`.cq-xl/sidebar:col-gap-{value}.cq-xl/sidebar:col-gap-{value}`) | `column-gap: var(--sf-space-{value})` | `0`, `1/4`, `1/3`, `1/2`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8` |
+
+支持的[条件](/zh-hans/guide/utilities/conditions/)：容器宽度前缀 `cq-sm:`、`cq-sm/sidebar:`、`cq-md:`、`cq-md/sidebar:`、`cq-lg:`、`cq-lg/sidebar:`、`cq-xl:` 和 `cq-xl/sidebar:`。没有视口或状态前缀。例如 `cq-sm:block`。
+
+工具类和变量取自当前发行版的 CSS，并随发行版更新。
+
+## 变量
+
+工具类读取以下主题令牌。修改令牌会影响引用它的类、组件及主题，请在项目主题中设置。完整清单见[所有令牌](/zh-hans/guide/colour/all-tokens/)。
+
+| 变量 | 默认值 |
+|:---|:---|
+| `--sf-space-0` | `0` |
+| `--sf-space-1/4` | `0.25rem; 从视口宽度 lg: var(--sf-a4)` |
+| `--sf-space-1/3` | `0.5rem; 从视口宽度 lg: var(--sf-a8)` |
+| `--sf-space-1/2` | `0.5rem; 从视口宽度 lg: 0.75rem` |
+| `--sf-space-1` | `var(--sf-b2); 从视口宽度 lg: var(--sf-b6)` |
+| `--sf-space-2` | `var(--sf-b6); 从视口宽度 lg: var(--sf-c0)` |
+| `--sf-space-3` | `var(--sf-b6); 从视口宽度 lg: var(--sf-c2)` |
+| `--sf-space-4` | `var(--sf-c2); 从视口宽度 lg: var(--sf-c6)` |
+| `--sf-space-5` | `var(--sf-c6); 从视口宽度 lg: var(--sf-d0)` |
+| `--sf-space-6` | `var(--sf-c6); 从视口宽度 lg: var(--sf-d2)` |
+| `--sf-space-7` | `var(--sf-d0); 从视口宽度 lg: var(--sf-d6)` |
+| `--sf-space-8` | `var(--sf-d2); 从视口宽度 lg: var(--sf-e0)` |
+
+CSS 变量名中的斜杠需转义，例如 `var(--sf-space-1\/4)`。
+
+## 用法
+
+### 断点
+
+`cq-sm:` … `cq-xl:` 的阈值与视口前缀 `sm:` … `xl:` 同名，但测量的是容器宽度。没有 `cq-xxl:`。`cq-*` 同样从指定宽度起生效，因此应从窄到宽组合类：
+
+```html
+<section class="query-container">
+  <div class="grid grid-col-1 cq-sm:grid-col-2 cq-lg:grid-col-3 gap-1 cq-sm:gap-2">
+    …
+  </div>
+</section>
+```
+
+### 支持前缀的类
+
+只有布局类支持这些前缀：
+
+- 显示方式：`block`、`inline-block`、`flex`、`inline-flex`、`grid`、`hidden`；
+- flex 方向和换行：`flex-row`、`flex-col`、它们的 `-reverse` 变体，以及 `flex-wrap`、`flex-wrap-reverse`、`flex-nowrap`；
+- 网格列：`grid-col-1` … `grid-col-12`、`grid-col-none`、`grid-col-subgrid`；
+- 对齐：`justify-*`、`items-cross-*`；
+- 间距：`gap-*`、`row-gap-*`、`col-gap-*`，值为 `0` 到 `8`，以及 `1/4`、`1/3`、`1/2`。
+
+完整清单见上表。
+
+### 命名容器
+
+带名称的前缀（如 `cq-sm/sidebar:`）测量最近的 `query-container/sidebar`，即使中间还有匿名容器。
+
+```html
+<aside class="query-container/sidebar">
+  <nav class="flex flex-col cq-sm/sidebar:flex-row gap-2">…</nav>
+</aside>
+```
+
+## 限制
+
+- 如果没有 `query-container` 祖先，`cq-*` 类不会生效。
+- `cq-*` 不能在同一类中与视口宽度或状态前缀组合，不提供 `md:cq-sm:flex`。
+- 尺寸、内边距、外边距、定位和颜色类不支持 `cq-*`。
+
+## 相关内容
+
+- [容器查询](/zh-hans/utilities/layout/query-container/)
+- [显示方式](/zh-hans/utilities/layout/display/)
+- [Flex 排列方向](/zh-hans/utilities/flex/flex-direction/)
+- [网格列模板](/zh-hans/utilities/grid/grid-template-columns/)
+- [条件](/zh-hans/guide/utilities/conditions/)

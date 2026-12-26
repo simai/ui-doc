@@ -1,0 +1,9 @@
+<form class="flex flex-col gap-2" data-sf-density="compact" novalidate>
+  <section class="sf-card" aria-labelledby="phone-main">
+    <h2 id="phone-main" class="m-0 text-1 weight-medium">基本设置</h2>
+    <sf-input name="name" label="网站名称" default-value="北风商店"></sf-input>
+    <sf-input name="domain" label="地址" input-type="url" default-value="https://northwind.example.com"></sf-input>
+    <sf-checkbox name="index" label="允许搜索引擎收录" checked></sf-checkbox>
+  </section>
+  <div class="flex gap-1/3"><sf-button text="保存"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="取消"></sf-button></div>
+</form>

@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/4" aria-busy="true"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton kind="rounded" height="b6" width="100%"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Caricamento: le opzioni dipendono dall’indirizzo. Riserva lo stesso spazio delle righe</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="warning" heading="La consegna ad Anadyr non è disponibile" supporting-text="Raccogli il tuo ordine in un’altra città o contattaci per organizzare un vettore."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">Nessuna opzione: spiega perché e offri un passo successivo</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Pagamento" layout="list" required invalid error-message="Scegli un metodo di pagamento." items='[{"value":"card","label":"Paga con carta online","caption":"Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"Bonifico istantaneo","caption":"Scansiona un codice QR con la tua app bancaria","icon":"qr_code_2"}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Errore: un gruppo richiesto non ha selezione. L’errore sostituisce il suggerimento</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-choice label="Spedizione" layout="list" value="courier" items='[{"value":"courier","label":"Corriere","caption":"Scegli una finestra di consegna. Ti chiameremo un’ora prima","price":"3,50 €","term":"2–3 giorni"},{"value":"post","label":"Poste Italiane","caption":"Temporaneamente non disponibile per pompe di peso superiore a 20 kg","disabled":true}]'></sf-input-choice>
+    <figcaption class="text-1/2 color-on-surface-variant">Opzione non disponibile: stile muto con il motivo nella descrizione</figcaption>
+  </figure>
+</div>

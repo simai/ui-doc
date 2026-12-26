@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list label="Boîte de réception" loading></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Premier affichage : des squelettes occupent la place des lignes</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="empty-list" label="Boîte de réception" empty-text="Votre boîte de réception est vide"></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Vide : une ligne expliquant qu’il n’y a pas de messages</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-empty-state kind="error" size="1/2" heading="Impossible de charger les messages" text="Le serveur de messagerie n’a pas répondu. Vos messages sont sûrs."></sf-empty-state></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Erreur : expliquer la cause et ce qui est arrivé aux messages</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="many-list" label="Chats" group-by="day" no-wrap has-more></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Liste longue : entrées épinglées en tête, « En attente » et « Afficher plus »</figcaption>
+  </figure>
+</div>

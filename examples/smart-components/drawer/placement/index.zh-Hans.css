@@ -1,0 +1,4 @@
+/* 面板在此容器内打开，位于按钮下方，不会遮住其他按钮。 */
+.page-panel-area {
+  min-block-size: 24rem;
+}

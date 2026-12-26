@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-1">
+  <sf-alert status="error" heading="Not saved: 3 errors" action-text="Go to first error" action="first"></sf-alert>
+  <sf-tabs aria-label="Record sections" items='[{"id":"main","label":"General","errors":1},{"id":"seo","label":"Search","errors":2},{"id":"access","label":"Access"}]'>
+    <div slot="panel-0" class="flex flex-col gap-1 p-top-1">
+      <sf-input label="Page URL" invalid error-message="Use letters A–Z, numbers, and hyphens only." default-value="fall sale"></sf-input>
+    </div>
+    <div slot="panel-1" class="flex flex-col gap-1 p-top-1"><sf-input label="Search description"></sf-input></div>
+    <div slot="panel-2" class="flex flex-col gap-1 p-top-1"><sf-input label="Visible to" default-value="All visitors"></sf-input></div>
+  </sf-tabs>
+  <div class="flex flex-wrap gap-1/3 m-top-1"><sf-button text="Save"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Cancel"></sf-button></div>
+</div>

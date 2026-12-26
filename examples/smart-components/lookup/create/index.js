@@ -5,7 +5,7 @@ const initializeCreateExample = async () => {
   const field = document.getElementById('lookup-create');
   if (!field || field.dataset.exampleReady === 'true') return;
   field.dataset.exampleReady = 'true';
-  field.addEventListener('create', (event) => {
+  field.addEventListener('sf-input-lookup-create', (event) => {
     const {text, respond} = event.detail;
     respond(new Promise((resolve) => {
       setTimeout(() => resolve(text.length < 2

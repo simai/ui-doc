@@ -1,0 +1,35 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recomendado</b> — Um valor em falta: “Não especificado”</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-description label="Do: valor em falta" empty-text="Não especificado">
+          <script type="application/json" data-sf-settings>{"items": [{"label": "Tipo", "value": "Loja"}, {"label": "Responsável", "value": ""}]}</script>
+        </sf-list-description>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Evite</b> — um traço deixa claro se o valor está faltando ou ainda carregando</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-description label="Don’t: valor em falta">
+          <script type="application/json" data-sf-settings>{"items": [{"label": "Tipo", "value": "Loja"}, {"label": "Responsável", "value": ""}]}</script>
+        </sf-list-description>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Recomendado</b> — Exibir detalhes como texto e oferecer uma ação Editar</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-description label="Fazer: detalhes do registro">
+          <script type="application/json" data-sf-settings>{"items": [{"label": "Endereço", "value": "north-wind.example", "href": "#site"}, {"label": "Certificado", "value": "Válido até 14 de dezembro", "status": "success"}]}</script>
+        </sf-list-description>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Evite</b> — não use entradas somente leitura para exibir detalhes</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input label="Endereço" value="north-wind.example" readonly></sf-input>
+        <sf-input label="Certificado" value="Válido até 14 de dezembro" readonly></sf-input>
+      </div>
+    </figure>
+  </div>
+</div>

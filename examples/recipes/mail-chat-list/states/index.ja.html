@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list lang="ja" label="受信トレイ" loading></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">初期表示：データと同じ大きさのスケルトンを配置します。</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list lang="ja" id="empty-list" label="受信トレイ" empty-text="受信メールはありません"></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">受信メールなし：メールがないことを一行で伝えます。</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-empty-state lang="ja" kind="error" size="1/2" heading="メールを読み込めませんでした" text="メールサーバーから応答がありません。メールは保存されています。"></sf-empty-state></div>
+    <figcaption class="text-1/2 color-on-surface-variant">エラー：原因と、メールが保持されていることを伝えます。</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list lang="ja" id="many-list" label="会話" group-by="day" no-wrap has-more></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">件数が多い場合：固定した会話を上に置き、「返信待ち」と「さらに表示」を示します。</figcaption>
+  </figure>
+</div>

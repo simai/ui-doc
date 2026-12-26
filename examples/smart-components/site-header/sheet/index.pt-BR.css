@@ -1,0 +1,4 @@
+/* Lugar para a panela aberta no quadro de exemplo. */
+.page-site-header-room {
+  min-block-size: var(--sf-g2);
+}

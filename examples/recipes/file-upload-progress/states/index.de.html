@@ -1,0 +1,35 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload size="1/2" link-text="Dateien auswählen" text="oder hierher ziehen" formats="PDF oder JPG, bis 20 MB"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Leer: Dateiauswahl und erlaubte Formate.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload id="state-unknown" size="1/2" link-text="Dateien auswählen"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Unbekannter Fortschritt: Der Balken bewegt sich ohne Prozentwert.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload id="state-error" size="1/2" link-text="Dateien auswählen"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Fehler: Ursache in der Dateizeile und „Erneut versuchen“.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run id="state-many" look="notice" label="Fotos werden hochgeladen" unit="Dateien" cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Viele Dateien: Das Eckpanel zeigt „N von M“, Restzeit und „Abbrechen“.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run id="state-partial" look="notice" label="Fotos werden hochgeladen" unit="Dateien" retryable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Ergebnis mit Fehlern: Es bleibt bis zum Schließen sichtbar und bietet „Erneut versuchen“ an.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2">
+        <sf-progress-ring size="1/3" value="64" label="Liefervertrag-2026.pdf wird hochgeladen" value-text="64 %"></sf-progress-ring>
+        <span class="min-w-0">liefervertrag-2026.pdf <span class="color-on-surface-variant">· 1,4 von 2,2 MB</span></span>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Chat-Anhang: Fortschrittsring neben dem Dateinamen.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload size="1/2" disabled link-text="Dateien auswählen" supporting-text="Dateien können nur von Personen mit Bearbeitungsrechten hinzugefügt werden."></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">Fehlende Rechte: Die Dateiauswahl ist deaktiviert und nennt den Grund.</span>
+    </div>
+  </div>
+</div>

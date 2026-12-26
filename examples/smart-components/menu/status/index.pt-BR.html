@@ -1,0 +1,31 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-4 items-cross-start">
+  <div class="flex flex-col gap-2">
+    <sf-menu label="Seções do servidor" appearance="navigation" collapse="none" items='[
+      {"id": "health", "label": "Estado", "href": "#health", "icon": "monitor_heart", "status": "success"},
+      {"id": "address", "label": "Endereço", "href": "#address", "icon": "language", "status": "warning"},
+      {"id": "backup", "label": "Cópias de segurança", "href": "#backup", "icon": "backup", "status": "error"},
+      {"id": "updates", "label": "Atualizações", "href": "#updates", "icon": "update", "status": "info"},
+      {"id": "archive", "label": "Arquivo", "href": "#archive", "icon": "inventory_2", "status": "neutral"}
+    ]'></sf-menu>
+    <span class="text-1/2 color-on-surface-variant">status: success, warning, error, info, neutral</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-menu label="Seções do site com contadores" appearance="navigation" collapse="none" items='[
+      {"id": "journal", "label": "Diário", "href": "#journal", "icon": "history", "status": "warning", "count": 3},
+      {"id": "data", "label": "Dados", "href": "#data", "icon": "database", "count": 12},
+      {"id": "mail", "label": "E-mail", "href": "#mail", "icon": "mail", "count": 120}
+    ]'></sf-menu>
+    <span class="text-1/2 color-on-surface-variant">count, com ponto e sem</span>
+  </div>
+</div>
+<script>
+(() => {
+  // O exemplo comporta-se como um site: um clique move a página atual.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

@@ -1,0 +1,43 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="الخطوات الأولى أثناء التحميل">
+        <h4 class="m-0 text-1 weight-medium">الخطوات الأولى</h4>
+        <sf-progress-bar value="0" label="الخطوات الأولى"></sf-progress-bar>
+        <sf-list data-state="loading" label="مهام البدء" loading></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">التحميل: هياكل مؤقتة للصفوف وشريط فارغ</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="الخطوات الأولى عند البدء">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">الخطوات الأولى</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">0 من 3</span></div>
+        <sf-progress-bar value="0" label="الخطوات الأولى" value-text="0 من 3 مهام"></sf-progress-bar>
+        <sf-list data-state="none" label="مهام البدء"></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">البداية: 0 من 3, شريط فارغ</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="الخطوات الأولى بعد اكتمال الجميع">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">الخطوات الأولى</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">3 من 3</span></div>
+        <p class="m-0 text-1/2 color-on-surface-variant">اكتمل الإعداد والموقع يعمل.</p>
+        <sf-progress-bar value="100" status="success" label="الخطوات الأولى" value-text="3 من 3 مهام"></sf-progress-bar>
+        <div class="flex content-main-end"><sf-button appearance="ghost" scheme="on-surface" text="إخفاء القائمة"></sf-button></div>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">اكتمل الإعداد: أكّد النجاح نصيًا وأتح «إخفاء». لن تظهر القائمة عند الدخول التالي</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading-level="4" icon="language" heading="لم يُربط النطاق بعد" text="اربط نطاقك الخاص لفتح الموقع من خلاله.">
+        <sf-button slot="actions" icon-start="add" text="ربط نطاق"></sf-button>
+      </sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">تفتح المهمة قسمًا فارغًا: إرشادات البدء وإجراء واحد</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading-level="4" heading="تعذّر تحميل قائمة المهام" text="حدّث الصفحة أو اضغط «إعادة المحاولة»."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">خطأ في تحميل القائمة: أتح «إعادة المحاولة»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading-level="4" text="ستبقى علامات الإنجاز محفوظة، وستتحدّث القائمة عند عودة الاتصال."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">انقطاع الاتصال: احتفظ بعلامات الإنجاز وأعد المحاولة تلقائيًا</span>
+    </div>
+  </div>
+</div>

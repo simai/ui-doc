@@ -1,0 +1,8 @@
+<form id="order" class="flex flex-col gap-2" novalidate>
+  <sf-input-choice id="delivery" name="delivery" label="Shipping" layout="list" value="pickup" hint="Delivery times start when payment clears." items='[{"value":"courier","label":"Courier","caption":"Choose a delivery window. We’ll call an hour ahead","price":"350 RUB","term":"2–3 days"},{"value":"pickup","label":"Pickup point","caption":"Over 2,000 locations, held for 7 days","price":"150 RUB","term":"1–2 days","badge":"Best value"},{"value":"self","label":"Warehouse pickup","caption":"Skladochnaya Street, Moscow, 1, from 9 to 20","price":"Free","term":"today"},{"value":"post","label":"Russian Post","caption":"Temporarily unavailable for pumps weighing more than 20 kg","disabled":true}]'></sf-input-choice>
+  <sf-input-choice id="payment" name="payment" label="Payment" layout="list" required items='[{"value":"card","label":"Pay by card online","caption":"Mir, Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"Faster Payments System","caption":"Scan a QR code with your banking app","icon":"qr_code_2"},{"value":"cash","label":"Pay on delivery","caption":"Pay the courier by card or cash","icon":"payments"}]'></sf-input-choice>
+  <div class="flex flex-wrap items-cross-center gap-1/3">
+    <sf-button text="Place order" native-type="submit" form="order"></sf-button>
+    <span id="order-total" class="m-inline-start-auto weight-medium">Total 12,640 RUB</span>
+  </div>
+</form>

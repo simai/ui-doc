@@ -1,0 +1,13 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-3">
+    <div class="flex flex-col gap-1">
+      <sf-breadcrumbs aria-label="Article path" items='[{"label":"Blog","href":"#blog"},{"label":"Tips","href":"#tips"},{"label":"How to choose a frying pan"}]'></sf-breadcrumbs>
+      <span class="text-1/2 color-on-surface-variant">current="last" — the last breadcrumb represents this page</span>
+    </div>
+    <div class="flex flex-col gap-1">
+      <sf-breadcrumbs current="none" aria-label="Sections above the heading" items='[{"label":"Blog","href":"#blog"},{"label":"Tips","href":"#tips"}]'></sf-breadcrumbs>
+      <h3 class="m-0 title-5">How to choose a frying pan</h3>
+      <span class="text-1/2 color-on-surface-variant">current="none" — only ancestor pages appear above the heading, each as a link</span>
+    </div>
+  </div>
+</div>

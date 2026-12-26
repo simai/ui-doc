@@ -1,0 +1,13 @@
+<div class="flex radius-2 border border-outline-variant overflow-hidden" style="block-size: 14rem">
+  <nav class="flex flex-col gap-1 p-2 bg-surface-container flex-none" style="inline-size: var(--demo-fold-width, 14rem)" aria-label="Secciones">
+    <span class="text-1/2 color-on-surface-variant">Secciones</span>
+    <a class="sf-link" href="#resizer-fold-orders">Pedidos</a>
+    <a class="sf-link" href="#resizer-fold-clients">Clientes</a>
+    <a class="sf-link" href="#resizer-fold-catalog">Catálogo de productos y servicios</a>
+    <sf-resizer id="resizer-fold" min="10rem" max="22rem" property="--demo-fold-width" collapsible label="Ancho del menú"></sf-resizer>
+  </nav>
+  <main class="flex-1 p-3 flex flex-col gap-1">
+    <span class="text-1">Arrastra el borde del menú hacia la izquierda más allá del mínimo o, con el foco en el borde, pulsa Enter: el menú se contrae hasta el borde. Para volver a mostrarlo, usa «Mostrar» o Enter lo restaura.</span>
+    <output class="text-1/2 color-on-surface-variant" id="resizer-fold-log" aria-live="polite"></output>
+  </main>
+</div>

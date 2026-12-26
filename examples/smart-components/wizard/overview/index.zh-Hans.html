@@ -1,0 +1,23 @@
+<sf-wizard id="wizard-site" heading="新建网站">
+  <sf-wizard-step name="name" label="名称" type="form"
+    description="此名称将显示在管理面板和网页标题中。">
+    <form>
+      <sf-input name="title" label="网站名称" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="template" label="模板" type="info">
+    <p class="m-0">“商店”模板已配置好商品目录、购物车和支付功能。</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="check" label="确认" type="review"
+    description="请确认以下设置，然后应用更改。">
+    <ul class="sf-wizard-plan">
+      <li><span><b>名称</b>：来自第一步</span>
+        <sf-button appearance="ghost" size="1/2" text="编辑" data-wizard-step="name"></sf-button></li>
+      <li><span><b>模板</b>：商店</span>
+        <sf-button appearance="ghost" size="1/2" text="编辑" data-wizard-step="template"></sf-button></li>
+    </ul>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="完成" type="result">
+    <p class="m-0">网站已创建。</p>
+  </sf-wizard-step>
+</sf-wizard>

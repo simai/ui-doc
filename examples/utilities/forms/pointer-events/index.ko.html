@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 sm:grid-col-2 gap-4">
+  <div class="flex flex-col gap-1">
+    <div class="relative">
+      <button type="button" class="w-full p-x-3 p-y-1 border border-outline radius-ui bg-surface color-on-surface cursor-pointer hover:bg-primary-container hover:color-on-primary-container">포인터를 올려 보세요</button>
+      <div class="absolute inset-0 radius-ui bg-primary-container-strong pointer-events-none"></div>
+    </div>
+    <code class="text-1/2 color-on-surface-variant">위에 놓인 레이어: pointer-events-none</code>
+    <span class="text-1/2 color-on-surface-variant">포인터가 레이어를 통과해 버튼이 반응합니다.</span>
+  </div>
+  <div class="flex flex-col gap-1">
+    <div class="relative">
+      <button type="button" class="w-full p-x-3 p-y-1 border border-outline radius-ui bg-surface color-on-surface cursor-pointer hover:bg-primary-container hover:color-on-primary-container">포인터를 올려 보세요</button>
+      <div class="absolute inset-0 radius-ui bg-primary-container-strong pointer-events-auto"></div>
+    </div>
+    <code class="text-1/2 color-on-surface-variant">위에 놓인 레이어: pointer-events-auto</code>
+    <span class="text-1/2 color-on-surface-variant">레이어가 입력을 가로채 버튼이 반응하지 않습니다.</span>
+  </div>
+</div>

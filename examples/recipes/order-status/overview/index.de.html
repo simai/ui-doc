@@ -1,0 +1,21 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="order-state" size="1/2" aria-label="Status laut Server" value="shipping"
+    items='[{"value":"packed","label":"Zusammengestellt"},{"value":"shipping","label":"Im Versand"},{"value":"late","label":"Verspätet"},{"value":"cancelled","label":"Storniert"},{"value":"done","label":"Zugestellt"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1/4">
+    <h3 class="m-0 text-2 weight-medium">Bestellung Nr. 48.215</h3>
+    <p class="m-0 text-1/2 color-on-surface-variant">vom 12. November · 50,70 € · per Kurier</p>
+  </div>
+  <div id="order-notice"></div>
+  <div class="query-container">
+    <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">Bestellverlauf</h4>
+        <sf-steps id="order-steps" layout="column" aria-label="Bestellstatus"></sf-steps>
+      </div>
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">Historie</h4>
+        <sf-list-timeline id="order-history" now="2026-11-14T15:00:00+03:00" collapse="3" label="Bestellhistorie"></sf-list-timeline>
+      </div>
+    </div>
+  </div>
+</div>

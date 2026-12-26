@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="暂无通知" text="订单、回复和提醒将显示在这里。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">暂无通知</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="没有未读通知" text="所有通知均已读。"><sf-button slot="actions" appearance="outline" scheme="on-surface" text="显示全部"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">没有未读通知：可切回全部</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex"><sf-button-icon icon="notifications" appearance="ghost" scheme="on-surface" badge-count="3" badge-label="3 条未读通知" aria-label="通知"></sf-button-icon></div>
+      <span class="text-1/2 color-on-surface-variant">有未读通知：铃铛显示数量</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="加载中">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">加载中：显示占位行</span>
+    </div>
+  </div>
+</div>

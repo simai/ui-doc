@@ -1,0 +1,13 @@
+<div class="flex radius-2 border border-outline-variant overflow-hidden" style="block-size: 14rem">
+  <nav class="flex flex-col gap-1 p-2 bg-surface-container flex-none" style="inline-size: var(--demo-fold-width, 14rem)" aria-label="Seções">
+    <span class="text-1/2 color-on-surface-variant">Seções</span>
+    <a class="sf-link" href="#resizer-fold-orders">Pedidos</a>
+    <a class="sf-link" href="#resizer-fold-clients">Clientes</a>
+    <a class="sf-link" href="#resizer-fold-catalog">Catálogo de produtos e serviços</a>
+    <sf-resizer id="resizer-fold" min="10rem" max="22rem" property="--demo-fold-width" collapsible label="Largura do menu"></sf-resizer>
+  </nav>
+  <main class="flex-1 p-3 flex flex-col gap-1">
+    <span class="text-1">Arraste o limite do menu para a esquerda além do mínimo ou clique nele Enter: o menu se encerrará até o limite. Clique em ”Mostrar” ou Enter retorna-o.</span>
+    <output class="text-1/2 color-on-surface-variant" id="resizer-fold-log" aria-live="polite"></output>
+  </main>
+</div>

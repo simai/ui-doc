@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-2">
+  <sf-tabs id="tabs-go-to" aria-label="프로젝트 자료" items="개요|팀|이력">
+    <p slot="panel-0">프로젝트에 대한 간략한 정보.</p>
+    <p slot="panel-1">팀 구성원 및 역할.</p>
+    <p slot="panel-2">최근 프로젝트 변경 사항.</p>
+  </sf-tabs>
+  <div class="flex flex-wrap gap-2 items-cross-center">
+    <sf-button id="tabs-go-to-history" text="역사 내 보기" appearance="outline"></sf-button>
+    <span class="text-1/2 color-on-surface-variant" id="tabs-go-to-state" role="status">클릭하세요 또는 버튼을 누르세요.</span>
+  </div>
+</div>

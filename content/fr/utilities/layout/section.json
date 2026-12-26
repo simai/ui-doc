@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Mise en page",
+  "navigation": {
+    "order": 10
+  }
+}

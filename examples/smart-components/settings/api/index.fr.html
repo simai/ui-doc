@@ -1,0 +1,23 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-wrap gap-2">
+    <sf-button data-call="setValue" size="1/2" appearance="outline" scheme="on-surface" text="setValue(&quot;theme&quot;, &quot;dark&quot;)"></sf-button>
+    <sf-button data-call="setAll" size="1/2" appearance="outline" scheme="on-surface" text="setAll({font: &quot;l&quot;, sound: false})"></sf-button>
+    <sf-button data-call="show" size="1/2" appearance="outline" scheme="on-surface" text="show(&quot;lang&quot;)"></sf-button>
+    <sf-button data-call="reset" size="1/2" appearance="outline" scheme="on-surface" text="reset()"></sf-button>
+    <sf-button data-call="missing" size="1/2" appearance="outline" scheme="on-surface" text="setValue(&quot;zoom&quot;, 2)"></sf-button>
+  </div>
+  <div class="flex flex-wrap items-cross-center gap-2">
+    <sf-settings id="settings-api" look="drill" label="Préférences de lecture">
+      <sf-button-icon icon="tune" appearance="outline" scheme="on-surface" size="1/2" aria-label="Préférences de lecture"></sf-button-icon>
+      <script type="application/json" data-sf-settings>
+        {"items": [
+          {"id": "theme", "type": "choice", "text": "Thème", "icon": "contrast", "value": "system", "options": [{"id": "system", "text": "Comme sur l’appareil", "icon": "computer"}, {"id": "light", "text": "Clair", "icon": "light_mode"}, {"id": "dark", "text": "Sombre", "icon": "dark_mode"}]},
+          {"id": "lang", "type": "choice", "text": "Langue", "icon": "translate", "value": "ru", "options": [{"id": "ru", "text": "Russe"}, {"id": "en", "text": "English"}, {"id": "de", "text": "Deutsch"}]},
+          {"id": "font", "type": "choice", "text": "Taille du texte", "icon": "format_size", "value": "m", "options": [{"id": "s", "text": "Petit"}, {"id": "m", "text": "Normal"}, {"id": "l", "text": "Grand"}]},
+          {"id": "sound", "type": "switch", "text": "Son", "icon": "volume_up", "value": true}
+        ]}
+      </script>
+    </sf-settings>
+    <span class="text-1/2 color-on-surface-variant min-w-0">Valeurs: <span id="settings-api-values" class="mono"></span></span>
+  </div>
+</div>

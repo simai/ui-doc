@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "テキスト、言語、値",
+  "navigation": {
+    "order": 20
+  }
+}

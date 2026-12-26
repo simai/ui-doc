@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="work-clock" size="1/2" aria-label="어느 시간" value="0"
+    items='[{"value":"0","label":"11월 14일, 10:00"},{"value":"24","label":"11월 15일, 10:00"},{"value":"39","label":"11월 16일, 01:00"}]'></sf-segmented></div>
+  <div class="radius-surface border border-outline-variant overflow-hidden bg-surface-page" data-sf-density="compact">
+    <sf-alert-bar id="work-bar" size="1/2" label="중요 알림"></sf-alert-bar>
+    <div class="p-1 flex flex-col gap-1/4">
+      <h3 class="m-0 text-2 weight-medium">사이트</h3>
+      <p id="work-note" class="m-0 text-1/2 color-on-surface-variant" aria-live="polite"></p>
+    </div>
+  </div>
+</div>

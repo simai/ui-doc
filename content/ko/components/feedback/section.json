@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "피드백 및 상태",
+  "navigation": {
+    "order": 40
+  }
+}

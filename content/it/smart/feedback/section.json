@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Notifiche e stati",
+  "navigation": {
+    "order": 40
+  }
+}

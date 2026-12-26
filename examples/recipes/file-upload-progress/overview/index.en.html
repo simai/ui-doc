@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="upload-state" size="1/2" aria-label="What’s happening" value="run"
+    items='[{"value":"empty","label":"Empty"},{"value":"run","label":"In progress"},{"value":"error","label":"Error"},{"value":"many","label":"48 photo"},{"value":"done","label":"Done"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g8">
+    <h3 class="m-0 text-1 weight-medium">Documents for “Fall sale”</h3>
+    <sf-file-upload id="upload" multiple max-size="20971520" link-text="Choose files" text="or drop them here"
+      formats="PDF, DOCX, XLSX, JPG or PNG, to 20 MB" accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png"></sf-file-upload>
+  </div>
+  <div id="corner" class="upload-corner" hidden>
+    <sf-progress-run id="batch" look="notice" label="Uploading photos to “Gallery / Fall 2026”" unit="files" cancelable minimizable></sf-progress-run>
+  </div>
+</div>

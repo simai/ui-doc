@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-1">
+  <div class="flex flex-wrap items-cross-center gap-1">
+    <sf-button id="page-open" icon-start="add" text="صفحة جديدة"></sf-button>
+    <sf-switch id="page-fail" label="محاكاة خطأ في الخادم"></sf-switch>
+  </div>
+  <p id="page-result" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+</div>
+<sf-modal id="page-dialog" heading="صفحة جديدة" initial-focus="first" close-on-overlay="false">
+  <form slot="content" id="page-form" class="flex flex-col gap-1" novalidate>
+    <div id="page-summary" tabindex="-1" hidden>
+      <sf-alert id="page-summary-alert" status="error" heading="صحّح 2 حقول">
+        <div slot="supporting-text">
+          <ul class="m-0 p-inline-start-1">
+            <li><a href="#page-title">الاسم — أدخل اسم الصفحة</a></li>
+            <li><a href="#page-slug">العنوان — استخدم الأحرف اللاتينية والأرقام والشرطة فقط</a></li>
+          </ul>
+        </div>
+      </sf-alert>
+    </div>
+    <sf-alert id="page-error" status="error" heading="تعذّر إنشاء الصفحة" supporting-text="لم يستجب الخادم. بقيت مدخلاتك في النافذة. اضغط «إنشاء صفحة» مجددًا." hidden></sf-alert>
+    <sf-input id="page-title" name="title" label="الاسم" required placeholder="مثال: مضخات للحدائق"></sf-input>
+    <sf-input id="page-slug" name="slug" label="العنوان" hint="المعاينة: shop.example.com/catalog/العنوان" placeholder="nasosy-dlya-dachi"></sf-input>
+    <sf-dropdown name="parent" label="القسم" search="false" options='[{"label":"الكتالوج","value":"catalog","selected":true},{"label":"الكتالوج › مضخات","value":"pumps"},{"label":"الكتالوج › عوامل التصفية","value":"filters"},{"label":"عن الشركة","value":"about"}]'></sf-dropdown>
+    <sf-checkbox name="menu" value="1" label="إظهار في قائمة الموقع"></sf-checkbox>
+  </form>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button id="page-save" text="إنشاء صفحة" native-type="submit" form="page-form"></sf-button>
+    <sf-button id="page-cancel" text="إلغاء" appearance="ghost" scheme="on-surface"></sf-button>
+  </div>
+</sf-modal>
+<sf-modal id="page-question" heading="إغلاق دون حفظ?" size="question" initial-focus="safe">
+  <p slot="content" class="m-0">سيُفقد اسم الصفحة الجديدة وعنوانها.</p>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button id="page-drop" text="تجاهل التغييرات" status="danger"></sf-button>
+    <sf-button id="page-keep" text="متابعة التعديل" appearance="ghost" scheme="on-surface" data-sf-safe></sf-button>
+  </div>
+</sf-modal>

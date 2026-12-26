@@ -1,0 +1,25 @@
+<div class="max-w-f8">
+  <sf-menu label="사무실" appearance="navigation">
+    <ul>
+      <li><a href="#orders">주문</a></li>
+      <li><a href="#profile">프로필</a>
+        <ul>
+          <li><a href="#contacts" aria-current="page">연락처</a></li>
+          <li><a href="#security">보안</a></li>
+        </ul>
+      </li>
+      <li><a href="#help">도움</a></li>
+    </ul>
+  </sf-menu>
+</div>
+<script>
+(() => {
+  // The example behaves like a site: a press moves the current page.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

@@ -1,0 +1,14 @@
+<div class="grid gap-4">
+  <sf-tabs aria-label="Projektinhalt" items="Übersicht|Nicht verfügbar::disabled|Verlauf">
+    <p slot="panel-0">Projektdetails. Wechseln Sie mit den Pfeiltasten oder per Klick zwischen den Registerkarten.</p>
+    <p slot="panel-2">Änderungsverlauf des Projekts.</p>
+  </sf-tabs>
+  <sf-tabs variant="icons" aria-label="Inhaltsansicht" items="Übersicht::icon=home|Verlauf::icon=history">
+    <p slot="panel-0">Inhaltsübersicht.</p>
+    <p slot="panel-1">Änderungsverlauf des Inhalts.</p>
+  </sf-tabs>
+  <sf-tabs type="vertical" aria-label="Projekteinstellungen" items="Daten|Zugriff">
+    <p slot="panel-0">Projektdetails.</p>
+    <p slot="panel-1">Zugriffsrechte für das Projekt.</p>
+  </sf-tabs>
+</div>

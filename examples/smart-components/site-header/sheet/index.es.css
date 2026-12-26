@@ -1,0 +1,4 @@
+/* Espacio para el panel abierto dentro del marco de ejemplo. */
+.page-site-header-room {
+  min-block-size: var(--sf-g2);
+}

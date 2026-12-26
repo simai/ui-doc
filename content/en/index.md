@@ -1,36 +1,28 @@
 :::hero {layout=stage effect=registry-graph effect_theme=dark effect_settings='{"source": "registry-graph", "hrefPattern": "{path}"}' effect_data="data/registry-graph.json"}
-# Your universe of possibilities
+# What can you build with SIMAI Framework?
 
-Ready parts of SIMAI Framework — from tokens to Smart Components. Straight from a CDN, no npm, no build step.
+Load design tokens, utilities, components, and smart components from a CDN. You can get started without npm or a build step.
 
-[Start in 5 minutes](/ru/guide/introduction/quick-start/)
+[Get started in 5 minutes](/en/guide/introduction/quick-start/)
 
-[Components](/ru/components/)
+[Browse components](/en/components/)
 :::
 
-The full documentation is written in Russian; the guide and catalogue links
-on this page open the Russian pages. Components follow the page language:
-their own words (calendar months, button labels, hints) appear in English on
-an English page.
+## Explore the demos
 
-## What you can build
+Try the admin interface, chat, and editor. You can click controls and enter text in each demo. Each tab loads when you open it.
 
-The admin, the chat and the editor are live: click and type in them. A tab
-loads when you open it.
-
-:::internal_preview {size=tall title="Admin, chat and editor"}
+:::internal_preview {size=tall title="Admin interface, chat, and editor"}
 [Open the demo](/demos/home/showcase/)
 :::
 
-[The admin on its own page](/demos/home/admin/). The admin, the chat and
-the editor are component sets under the Pro licence, listed below; SIMAI
-Framework is open under Apache-2.0.
+[Open the admin demo in its own page](/demos/home/admin/). The admin, chat, and editor component sets use the Pro license. SIMAI Framework uses the Apache-2.0 license.
 
-## Three steps
+## Get started in three steps
 
-1. Connect the stylesheet and the script from the CDN.
-2. Write the classes or the component's tag.
-3. Open the page — the loader fetches what the page uses.
+1. Load the stylesheet and script from the CDN.
+2. Add component classes or a custom element to your HTML.
+3. Open the page. The loader fetches the components it finds.
 
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simai-studio/ui@5.20261213.2224/distr/core/css/core.min.css">
@@ -40,50 +32,47 @@ Framework is open under Apache-2.0.
 <sf-button text="Save"></sf-button>
 ```
 
-[Quick start: a full page and checking the connection](/ru/guide/introduction/quick-start/) (in Russian)
+[Quick start: try a complete page and check your setup](/en/guide/introduction/quick-start/)
 
-## Find your task
+## Find a guide
 
 :::features
-- **[Connecting](/ru/guide/connection/project-setup/)** From the CDN or from your own files.
-- **[Components](/ru/components/)** Buttons, fields, cards made of classes.
-- **[Smart Components](/ru/smart/)** Tags with behaviour: a table, a menu, forms.
-- **[Layouts](/ru/guide/layouts/)** A page made of sections and blocks.
+- **[Project setup](/en/guide/connection/project-setup/)** Load the framework from a CDN or host the files yourself.
+- **[Components](/en/components/)** Build buttons, form fields, and cards with CSS classes.
+- **[Smart components](/en/smart/)** Add interactive tables, menus, and forms with custom elements.
+- **[Layouts](/en/guide/layouts/)** Arrange sections and blocks on a page.
 :::
 
 :::features
-- **[Themes](/ru/guide/colour/themes/)** Light, dark and your own theme from one colour.
-- **[Updating](/ru/guide/connection/updating/)** A pinned release and the change journal.
-- **[Component sets](/ru/sets/)** What a set is, connecting, versions and the licence.
-- **[Working with AI](/ru/guide/standards/ai/)** The `ai.json` index and a text version of every page.
+- **[Themes](/en/guide/colour/themes/)** Use a light or dark theme, or create one from a single color.
+- **[Updates](/en/guide/connection/updating/)** Pin a release and review the changelog.
+- **[Component sets](/en/sets/)** Explore the sets, installation instructions, versions, and licenses.
+- **[Using AI tools](/en/guide/standards/ai/)** Use the `ai.json` index and the plain-text version of each page.
 :::
 
 ## Component sets
 
-A set is ready Smart Components for one task on top of SIMAI Framework. All
-sets, their releases and contents are in the [Sets](/ru/sets/) section (in
-Russian).
+Each set brings together smart components for a specific task. Browse [Component sets](/en/sets/) for the full list, release information, and the components in each set.
 
 :::features
-- **[Admin — admin](/ru/sets/admin/)** Admin menu, page frame, notifications. Pro · site [admin.simai.io](https://admin.simai.io/).
-- **[Data — view](/ru/sets/view/)** Table, record card, board, cards, calendar. Pro.
-- **[Chat — chat](/ru/sets/chat/)** Chat window, message, composer, thread list. Pro.
+- **[Admin interface — admin](/en/sets/admin/)** Admin menu, page shell, and notifications. Pro. [admin.simai.io](https://admin.simai.io/)
+- **[Data views — view](/en/sets/view/)** Table, record detail, board, card, and calendar views. Pro.
+- **[Chat — chat](/en/sets/chat/)** Chat window, message, input field, and conversation list. Pro.
 :::
 
 :::features
-- **[Editor — editor](/ru/sets/editor/)** The one page block editor. Pro.
-- **[Mail — mail](/ru/sets/mail/)** Letter list, blocks, structure, canvas and properties panel. Pro.
-- **[Charts — chart](/ru/sets/chart/)** Charts and diagrams. Pro.
-- **[Effects — effects](/ru/sets/effects/)** Animated backgrounds. Free · site [effects.simai.io](https://effects.simai.io/).
+- **[Page editor — editor](/en/sets/editor/)** Edit page blocks in a single editor. Pro.
+- **[Email — mail](/en/sets/mail/)** Message list, blocks, document structure, canvas, and properties panel. Pro.
+- **[Charts — chart](/en/sets/chart/)** Charts and diagrams. Pro.
+- **[Effects — effects](/en/sets/effects/)** Animated backgrounds. Free. [effects.simai.io](https://effects.simai.io/)
 :::
 
-The earlier package `pro` stays for projects pinned to its release until
-2027-03-01, see the [Pro](/ru/pro/) section.
+The legacy `pro` package remains available until March 1, 2027, for projects pinned to that release. See [Pro](/en/pro/).
 
 ---
 
 **SIMAI Framework** · release `ui-87018fb0417e` ·
 [GitHub](https://github.com/simai/ui-source) ·
-[Report a problem](https://github.com/simai/ui-source/issues) ·
-[Versions](/ru/guide/connection/versions/) ·
+[Report an issue](https://github.com/simai/ui-source/issues) ·
+[Versions](/en/guide/connection/versions/) ·
 [Apache-2.0](https://github.com/simai/ui-source/blob/main/LICENSE)

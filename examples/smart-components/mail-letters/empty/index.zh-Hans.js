@@ -1,0 +1,27 @@
+const initialize = async () => {
+  await customElements.whenDefined('sf-mail-letters');
+  const list = document.getElementById('mail-letters-empty');
+  list.lang = 'zh-Hans';
+  SF.language.register('sf-mail-letters', list.lang, {
+    "actions-label": "邮件操作：{title}",
+    "blocks-text": {
+      "other": "{n} 个块"
+    },
+    "copy-text": "创建副本",
+    "create-text": "新建邮件",
+    "current-text": "当前打开",
+    "delete-text": "删除",
+    "empty-heading": "暂无邮件",
+    "empty-text": "请新建邮件，或从文件打开项目。",
+    "nothing-found-heading": "未找到邮件",
+    "nothing-found-text": "没有与此标题匹配的邮件。",
+    "open-text": "打开",
+    "order-changed-text": "最近修改优先",
+    "order-label": "排序",
+    "order-title-text": "按标题排序",
+    "rename-text": "重命名",
+    "search-label": "按标题搜索"
+  });
+};
+
+initialize();

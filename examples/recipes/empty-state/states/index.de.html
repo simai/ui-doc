@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="Noch keine Produkte" text="Fügen Sie das erste Produkt hinzu. Danach kann der Shop Bestellungen annehmen."><sf-button slot="actions" icon-start="add" text="Produkt hinzufügen"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Erster Aufruf: Eine Aktion genügt.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="processing" size="1/2" heading="Katalog wird vorbereitet" text="1.240 Produkte werden aus einer Datei geladen. Das dauert einige Minuten."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">In Vorbereitung: Die Daten erscheinen in Kürze.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="Keine Treffer" text="Entfernen Sie ein Filterkriterium oder ändern Sie den Suchbegriff."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Keine Treffer: Was kann geändert werden?</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading="Keine Verbindung" text="Prüfen Sie die Internetverbindung. Die Liste lädt danach automatisch."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Keine Verbindung: Was kann geprüft werden?</span>
+    </div>
+  </div>
+</div>

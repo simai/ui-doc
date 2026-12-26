@@ -1,0 +1,19 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container">
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-help">
+        <span class="sf-button-text-container">Ayuda contextual</span>
+      </button>
+    </div>
+    <label class="sf-input sf-input--size-1 sf-input--bordered flex flex-col">
+      <span class="sf-input-label flex"><span class="sf-input-text">Título de la página</span></span>
+      <span class="sf-input-field items-cross-center transition flex">
+        <input type="text" name="title" value="Rebajas de primavera">
+      </span>
+    </label>
+    <p class="m-0">Abre la ayuda y sigue escribiendo. El panel se superpone sin atenuar el fondo y el campo sigue disponible.</p>
+  </div>
+  <sf-drawer id="drawer-example-help" modal="false" placement="inline-end" size="1/2" heading="Ayuda contextual">
+    <p class="m-0">El título aparece en la pestaña del navegador y en los resultados de búsqueda.</p>
+  </sf-drawer>
+</div>

@@ -1,0 +1,17 @@
+<form id="textarea-support" class="flex flex-col gap-3 max-w-h0" novalidate>
+  <p class="m-0 weight-medium">지원 문의</p>
+  <sf-input name="subject" label="테마" placeholder="예를 들어, 로그인 이메일이 도착하지 않는 경우" required></sf-input>
+  <sf-input-textarea
+    name="details"
+    label="무슨 일이 일어났나요?"
+    placeholder="무엇을 했고, 무엇을 기대했고, 어떤 일이 일어났나요?"
+    hint="(번역 없음) 20 까지 1000 자"
+    minlength="20"
+    maxlength="1000"
+    rows="4"
+    required>
+  </sf-input-textarea>
+  <div class="flex gap-2">
+    <sf-button text="보내기" data-example-send></sf-button>
+  </div>
+</form>

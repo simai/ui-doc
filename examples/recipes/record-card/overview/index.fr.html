@@ -1,0 +1,38 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="Le magasin « Nord Vents »">
+      <sf-breadcrumbs slot="path" aria-label="Chemin de la page" items='[{"label":"Hébergement.","href":"#hosting"},{"label":"Sites","href":"#sites"},{"label":"Le magasin « Nord Vents »"}]'></sf-breadcrumbs>
+      <sf-button slot="actions" appearance="outline" scheme="on-surface" icon-start="open_in_new" text="Ouvrir le site." href="#site"></sf-button>
+      <sf-button-icon slot="actions" id="record-more" icon="more_horiz" appearance="outline" scheme="on-surface" aria-label="Plus d’actions sur le site." aria-haspopup="menu"></sf-button-icon>
+    </sf-header-page>
+    <sf-menu-context id="record-menu" popup aria-label="Actions sur le site."></sf-menu-context>
+    <div class="grid grid-col-1 md:grid-col-3 gap-3 items-cross-start">
+      <section class="sf-card md:col-span-2" aria-labelledby="record-facts">
+        <div class="flex items-cross-center gap-2">
+          <h2 id="record-facts" class="flex-1 m-0 text-1 weight-medium">Information</h2>
+          <sf-button appearance="ghost" scheme="on-surface" icon-start="edit" text="Modifier"></sf-button>
+        </div>
+        <sf-list-description empty-text="Non spécifié.">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"label": "Adresse", "value": "vent-du-nord.example", "href": "#site"},
+            {"label": "Type", "value": "Boutique"},
+            {"label": "Certificat", "value": "Valable jusqu’au 14 décembre", "status": "success", "hint": "Renouvellement automatique"},
+            {"label": "Sauvegarde", "value": "Aujourd’hui, 04:00, 1,2 Go", "status": "success"},
+            {"label": "Racine du site.", "value": "/var/www/nord-wind/public", "mono": true, "copy": true},
+            {"label": "Responsable", "value": ""}
+          ]}</script>
+        </sf-list-description>
+      </section>
+      <section class="sf-card" aria-labelledby="record-history">
+        <h2 id="record-history" class="m-0 text-1 weight-medium">Historique</h2>
+        <sf-list-timeline size="1/2" now="2026-11-10T12:00:00+03:00" label="Histoire du site.">
+          <script type="application/json" data-sf-settings>{"items": [
+            {"id": "h1", "time": "2026-11-10T04:00:00+03:00", "status": "success", "title": "Une sauvegarde a été créée.", "text": "1,2 Go"},
+            {"id": "h2", "time": "2026-11-09T18:12:00+03:00", "title": "Type de site modifié", "actor": "Anna Belova"},
+            {"id": "h3", "time": "2026-11-07T10:30:00+03:00", "status": "warning", "title": "Le site a répondu lentement", "text": "12 minutes, jusqu’à 4 secondes"}
+          ]}</script>
+        </sf-list-timeline>
+      </section>
+    </div>
+  </div>
+</div>

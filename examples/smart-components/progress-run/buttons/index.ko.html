@@ -1,0 +1,22 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-3 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="카탈로그 가져오기" cancelable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "파일 읽기", "state": "done", "duration": 3000}, {"id": "rows", "title": "상품 업로드", "state": "running"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">cancelable — 실행 중</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="카탈로그 가져오기" retryable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "파일 읽기", "state": "failed", "duration": 3000, "text": "파일이 손상되었습니다"}, {"id": "rows", "title": "상품 업로드", "state": "skipped"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">retryable — 실패 후</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="카탈로그 가져오기" hideable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "파일 읽기", "state": "done", "duration": 3000}, {"id": "rows", "title": "상품 업로드", "state": "done", "duration": 41000}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">hideable — 종료 후</span>
+    </div>
+  </div>
+</div>

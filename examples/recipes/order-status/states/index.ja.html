@@ -1,0 +1,25 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton lang="ja" kind="text" count="4" width="12rem"></sf-skeleton>
+      <sf-list-timeline lang="ja" loading label="歴史"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">読み込み中：進捗と履歴の位置にスケルトンを表示</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="error" size="1/2" heading="注文情報を読み込めませんでした" text="接続を確認して再試行してください。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">読み込みエラー</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline lang="ja" id="history-empty" label="歴史" empty-text="履歴はまだありません"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">空の状態：履歴がありません</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline lang="ja" id="history-many" now="2026-11-14T15:00:00+03:00" collapse="3" has-more label="歴史"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">履歴が多い場合：連続した変更を折りたたみ、必要に応じて続きを表示</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="no-access" size="1/2" heading="この注文には別の電話番号が使われています" text="注文時に使用した電話番号でログインしてください。"></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">アクセスなし</span>
+    </div>
+  </div>
+</div>

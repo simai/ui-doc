@@ -1,0 +1,23 @@
+<div class="flex flex-col gap-2 items-cross-start">
+  <sf-popover label="按状态筛选" placement="bottom-start">
+    <sf-button slot="trigger" appearance="outline" scheme="on-surface" icon-start="filter_list" text="状态"></sf-button>
+    <div slot="content" class="flex flex-col gap-1 p-2">
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="open" checked><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">待处理</span></span>
+      </label>
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="progress" checked><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">进行中</span></span>
+      </label>
+      <label class="sf-checkbox sf-checkbox--size-1 flex">
+        <span class="sf-checkbox-box transition flex"><input type="checkbox" name="status" value="closed"><span class="sf-icon" aria-hidden="true"></span></span>
+        <span class="sf-checkbox-container"><span class="sf-checkbox-label">已关闭</span></span>
+      </label>
+    </div>
+  </sf-popover>
+  <p class="m-0">准备供应商合同 — 待处理</p>
+  <p class="m-0">审批首页设计稿 — 进行中</p>
+  <p class="m-0">迁移订单归档 — 进行中</p>
+  <p class="m-0">更新价目表 — 已关闭</p>
+</div>

@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-2">
+  <sf-form id="form-button" label="メール内のボタン">
+    <script type="application/json" data-sf-settings>
+      {"groups": [{"key": "content", "label": "コンテンツ"}, {"key": "look", "label": "外観"}],
+       "fields": [
+         {"key": "text", "label": "テキスト", "propertyType": "string", "required": true, "group": "content", "hint": "30 文字以内で入力してください。"},
+         {"key": "url", "label": "リンク", "propertyType": "string", "required": true, "group": "content"},
+         {"key": "tone", "label": "配色", "propertyType": "choice", "width": "medium", "group": "look",
+          "options": [{"value": "accent", "label": "強調"}, {"value": "quiet", "label": "控えめ"}]},
+         {"key": "radius", "label": "角丸の半径（px）", "propertyType": "number", "decimals": 0, "width": "short", "min": 0, "max": 24,
+          "help": "塗りつぶしボタンに適用されます。", "group": "look"}],
+       "value": {"text": "詳細", "url": "https://simai.io", "tone": "accent", "radius": 8}}
+    </script>
+  </sf-form>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="form-button-saved" role="status"></p>
+</div>

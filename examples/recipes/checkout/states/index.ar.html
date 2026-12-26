@@ -1,0 +1,29 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="سلتك فارغة حاليًا" text="تصفّح الكتالوج، فقد وصل شاي أولونغ الجديد."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">حالة فارغة: السلة خالية</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="3" size="1"></sf-skeleton>
+      <span class="text-1/2 color-on-surface-variant">أثناء التحميل نحسب تكلفة التوصيل ونحجز مساحة خياراته</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-alert status="warning" heading="لا يتوفر التوصيل بمندوب إلى هذا العنوان" supporting-text="يمكنك الاستلام من نقطة استلام أو فرع بريد."></sf-alert>
+      <sf-input-choice id="state-blocked" layout="list" label="طريقة التوصيل"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">التوصيل غير متاح لهذا العنوان: عطّل الخيار واشرح السبب في الأعلى</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-invalid" layout="list" label="طريقة الدفع" invalid error-message="اختر طريقة الدفع."></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">خطأ في الحقل: لم تُحدَّد طريقة</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input-choice id="state-many" layout="list" label="طريقة التوصيل"></sf-input-choice>
+      <span class="text-1/2 color-on-surface-variant">خيارات كثيرة: تُعرض الطرق الست في صفوف</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="الطلب № 48 215 تم تسجيله" supporting-text="أرسلنا التفاصيل بالبريد الإلكتروني. سيتصل المندوب قبل الوصول بساعة."></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">تم تأكيد الطلب</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,8 @@
+<form id="order" class="flex flex-col gap-2" novalidate>
+  <sf-input-choice lang="ja" id="delivery" name="delivery" label="配送方法" layout="list" value="pickup" hint="お支払い日を基準にお届け日を計算します。" items='[{"value":"courier","label":"宅配便","caption":"ご希望の時間帯にお届けし、到着の1時間前にお電話します","price":"350円","term":"2～3日"},{"value":"pickup","label":"受取窓口","caption":"全国2,000か所以上、保管期間は7日間","price":"150円","term":"1～2日","badge":"お得"},{"value":"self","label":"倉庫で受け取り","caption":"東京都江東区新木場1丁目、受付時間 9:00～20:00","price":"無料","term":"今日"},{"value":"post","label":"日本郵便","caption":"20 kgを超えるポンプは現在取り扱っていません","disabled":true}]'></sf-input-choice>
+  <sf-input-choice lang="ja" id="payment" name="payment" label="支払い方法" layout="list" required items='[{"value":"card","label":"オンラインカード決済","caption":"JCB、Visa、Mastercard","icon":"credit_card"},{"value":"sbp","label":"QR コード決済","caption":"銀行アプリでQRコードを読み取って支払い","icon":"qr_code_2"},{"value":"cash","label":"商品受け取り時","caption":"配達時にカードまたは現金で支払い","icon":"payments"}]'></sf-input-choice>
+  <div class="flex flex-wrap items-cross-center gap-1/3">
+    <sf-button lang="ja" text="注文を確定" native-type="submit" form="order"></sf-button>
+    <span id="order-total" class="m-inline-start-auto weight-medium">合計 12,640円</span>
+  </div>
+</form>

@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="upload-state" size="1/2" aria-label="حالة العملية" value="run"
+    items='[{"value":"empty","label":"فارغ"},{"value":"run","label":"جارٍ"},{"value":"error","label":"خطأ"},{"value":"many","label":"48 صورة"},{"value":"done","label":"تم"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g8">
+    <h3 class="m-0 text-1 weight-medium">مستندات الخبر «تخفيضات الخريف»</h3>
+    <sf-file-upload id="upload" multiple max-size="20971520" link-text="اختر الملفات" text="أو اسحبها إلى هنا"
+      formats="PDF, DOCX, XLSX, JPG أو PNG, حتى 20 ميغابايت" accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png"></sf-file-upload>
+  </div>
+  <div id="corner" class="upload-corner" hidden>
+    <sf-progress-run id="batch" look="notice" label="رفع الصور إلى «المعرض / الخريف 2026»" unit="ملفات" cancelable minimizable></sf-progress-run>
+  </div>
+</div>

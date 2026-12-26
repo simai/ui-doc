@@ -1,0 +1,4 @@
+/* Der Dialog überdeckt nur seinen Beispielcontainer. */
+[data-sf-overlay-container] {
+  min-block-size: 20rem;
+}

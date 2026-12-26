@@ -1,0 +1,4 @@
+/* 사용자 지정 스피너 색상: 요소 또는 상위 요소에 공개 변수 지정. */
+.spinner-error-ink {
+  --sf-spinner-color: var(--sf-error);
+}

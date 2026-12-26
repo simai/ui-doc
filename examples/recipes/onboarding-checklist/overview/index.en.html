@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <div class="flex"><sf-segmented id="start-state" size="1/2" aria-label="What to show" value="some"
+    items='[{"value":"none","label":"Start"},{"value":"some","label":"3 of 5"},{"value":"all","label":"All set"}]'></sf-segmented></div>
+  <section id="start-card" class="sf-card max-w-g8 flex flex-col gap-1" aria-labelledby="start-title">
+    <div class="flex content-main-between items-cross-baseline gap-1">
+      <h3 id="start-title" class="m-0 text-1 weight-medium" tabindex="-1">Getting started</h3>
+      <span id="start-count" class="text-1/2 color-on-surface-variant" aria-hidden="true">3 of 5</span>
+    </div>
+    <p id="start-lead" class="m-0 text-1/2 color-on-surface-variant">Complete these five tasks to get your site running. Choose any order.</p>
+    <sf-progress-bar id="start-bar" value="60" label="Getting started" value-text="3 of 5 tasks"></sf-progress-bar>
+    <sf-list id="start-list" label="Setup tasks"></sf-list>
+    <div class="flex content-main-end"><sf-button id="start-hide" appearance="ghost" scheme="on-surface" text="Hide checklist"></sf-button></div>
+  </section>
+  <p id="start-hidden" class="m-0 text-1/2 color-on-surface-variant" tabindex="-1" hidden>Checklist hidden. To restore it, open Help → Getting started.</p>
+  <p id="start-live" class="sr-only" role="status"></p>
+</div>

@@ -1,0 +1,4 @@
+/* Dans une colonne étroite, répartissez les quatre tuiles sur deux lignes de deux. */
+#overview-root .sf-tile-metric-grid {
+  --sf-tile-metric-min-width: var(--sf-f6);
+}

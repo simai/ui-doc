@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="لون العلامة التجارية" value="" swatches="#0b57d0|أزرق SIMAI, #e8a33d|الشعار, #1a7f37|أخضر" target="#sample-empty" clearable></sf-input-color>
+    <div class="sample" id="sample-empty"><div class="sample-head"><b>أكوابور</b></div><div class="sample-cover">مضخات للمنازل والحدائق</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">لم يُحدّد لون: يُستخدم لون SIMAI</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="لون العلامة التجارية" value="#f2c94c" swatches="#0b57d0|أزرق SIMAI, #e8a33d|الشعار, #1a7f37|أخضر" target="#sample-light" clearable></sf-input-color>
+    <div class="sample" id="sample-light"><div class="sample-head"><b>أكوابور</b></div><div class="sample-cover">مضخات للمنازل والحدائق</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">لون فاتح: نص الترويسة داكن وتظهر ملاحظة توضيحية أسفل الحقل</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="لون العلامة التجارية" value="#1a7f37" target="#sample-dark" clearable></sf-input-color>
+    <div class="sample theme-dark bg-surface-page color-on-surface" id="sample-dark"><div class="sample-head"><b>أكوابور</b></div><div class="sample-cover">مضخات للمنازل والحدائق</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">السمة الداكنة: اللون نفسه في معاينة داكنة</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/2" aria-busy="true"><sf-skeleton size="1/2" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8"></sf-skeleton><sf-skeleton kind="rounded" height="b4"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">التحميل: يحتفظ الحقل والمعاينة بمساحتهما</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="error" heading="تعذّر حفظ المظهر" supporting-text="لم يستجب الخادم. ما زال الموقع يعرض الألوان السابقة. اضغط «حفظ» مجددًا."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">فشل الحفظ: يظل الخيار في المعاينة والموقع بألوانه السابقة</figcaption>
+  </figure>
+</div>

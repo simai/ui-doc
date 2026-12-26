@@ -1,0 +1,21 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container">
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="open" aria-controls="drawer-example-note">
+        <span class="sf-button-text-container">Nota del pedido</span>
+      </button>
+    </div>
+    <p class="m-0" id="drawer-note-saved">Nota: «Llamar una hora antes de la entrega».</p>
+    <p class="m-0 color-on-surface-variant">Abre el panel, cambia el texto e intenta cerrarlo con el aspa, con la tecla Escape o haciendo clic en el fondo atenuado.</p>
+  </div>
+  <sf-drawer id="drawer-example-note" placement="inline-end" size="1/2" heading="Nota del pedido">
+    <div class="flex flex-col gap-2">
+      <sf-input-textarea id="drawer-note-text" name="note" label="Nota" value="Llamar una hora antes de la entrega"></sf-input-textarea>
+      <p class="m-0 color-error" id="drawer-note-warning" role="status"></p>
+    </div>
+    <div slot="footer">
+      <sf-button text="Guardar" id="drawer-note-save"></sf-button>
+      <sf-button text="Descartar cambios" appearance="ghost" scheme="on-surface" id="drawer-note-discard"></sf-button>
+    </div>
+  </sf-drawer>
+</div>

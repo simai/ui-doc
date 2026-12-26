@@ -1,0 +1,15 @@
+<div data-sf-overlay-container>
+  <div id="modal-local-source" class="hidden">
+    <div class="flex flex-col gap-1">
+      <p class="m-0">ページの既に存在するノードからクローンされたコンテンツ。</p>
+      <a class="sf-link" href="#modal-local-result">結果を確認する</a>
+    </div>
+  </div>
+
+  <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-sf-modal-open="modal-local-content">
+    <span class="sf-button-text-container">ローカルコンテンツを開く</span>
+  </button>
+
+  <sf-modal modal-id="modal-local-content" mode="ajax" src="#modal-local-source" heading="ローカルデータ" show-footer="false"></sf-modal>
+  <span id="modal-local-result" class="hidden">結果</span>
+</div>

@@ -1,0 +1,5 @@
+/* Cet exemple ouvre son dialogue dans ce bloc
+   (data-sf-overlay-container) et recouvre uniquement ce bloc. */
+[data-sf-overlay-container] {
+  min-block-size: 20rem;
+}

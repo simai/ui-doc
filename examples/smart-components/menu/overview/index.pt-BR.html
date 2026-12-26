@@ -1,0 +1,53 @@
+<div style="min-block-size: var(--sf-g2)">
+<sf-header-site collapse="md">
+  <a slot="brand" href="#home"><span class="weight-medium">Technoprom</span></a>
+  <sf-menu label="Seções do site" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" current="console" items='[
+    {"id": "catalog", "label": "Catálogo", "href": "#catalog", "children": [
+      {"id": "pumps", "label": "Equipamentos de bombeamento", "href": "#pumps", "children": [
+        {"id": "centrifugal", "label": "Bombas centrífugas", "href": "#centrifugal", "children": [
+          {"id": "console", "label": "Em balanço", "href": "#console"},
+          {"id": "multistage", "label": "Multiestágio", "href": "#multistage"},
+          {"id": "monoblock", "label": "Monobloco", "href": "#monoblock"}
+        ]},
+        {"id": "drainage", "label": "Drenagem e esgoto", "href": "#drainage", "children": [
+          {"id": "drain", "label": "Drenagem", "href": "#drain"},
+          {"id": "sewage", "label": "Esgoto", "href": "#sewage"}
+        ]},
+        {"id": "stations", "label": "Estações de bombeamento", "href": "#stations"}
+      ]},
+      {"id": "valves", "label": "Válvulas e acessórios para tubulação", "href": "#valves", "children": [
+        {"id": "gate", "label": "Válvulas de gaveta", "href": "#gate"},
+        {"id": "ball", "label": "Válvulas de esfera", "href": "#ball"},
+        {"id": "check", "label": "Válvulas de retenção", "href": "#check"}
+      ]},
+      {"id": "heat", "label": "Trocadores de calor", "href": "#heat"},
+      {"id": "parts", "label": "Peças de reposição e consumíveis", "href": "#parts"}
+    ]},
+    {"id": "services", "label": "Serviços", "href": "#services", "children": [
+      {"id": "selection", "label": "Seleção de equipamentos", "href": "#selection"},
+      {"id": "mount", "label": "Instalação e comissionamento", "href": "#mount"},
+      {"id": "service", "label": "Assistência técnica", "href": "#service"}
+    ]},
+    {"id": "projects", "label": "Projetos", "href": "#projects"},
+    {"id": "about", "label": "Sobre a empresa", "href": "#about", "children": [
+      {"id": "history", "label": "Histórico", "href": "#history"},
+      {"id": "jobs", "label": "Vagas", "href": "#jobs"},
+      {"id": "details", "label": "Dados da empresa", "href": "#details"}
+    ]},
+    {"id": "partners", "label": "Para parceiros", "href": "#partners"},
+    {"id": "news", "label": "Notícias", "href": "#news"},
+    {"id": "contacts", "label": "Contatos", "href": "#contacts"}
+  ]'></sf-menu>
+</sf-header-site>
+</div>
+<script>
+(() => {
+  // O exemplo comporta-se como um site: um clique move a página atual.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

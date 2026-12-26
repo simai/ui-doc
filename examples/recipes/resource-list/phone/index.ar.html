@@ -1,0 +1,8 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-header-page heading="المواقع" count="9">
+    <sf-button-icon slot="actions" icon="add" aria-label="إنشاء موقع"></sf-button-icon>
+  </sf-header-page>
+  <sf-input input-type="search" icon-start="search" placeholder="الاسم أو النطاق" aria-label="البحث في المواقع"></sf-input>
+  <sf-segmented full-width aria-label="المواقع المعروضة" value="all" items='[{"value":"all","label":"الكل","count":9},{"value":"problems","label":"تحتاج إلى انتباه","count":4}]'></sf-segmented>
+  <sf-list id="phone-sites" label="المواقع"></sf-list>
+</div>

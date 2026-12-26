@@ -1,0 +1,29 @@
+<div id="overview-root" data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page heading="Resumen">
+      <sf-breadcrumbs slot="path" aria-label="Ruta de la página" items='[{"label":"Tienda «Viento del Norte»"}]'></sf-breadcrumbs>
+    </sf-header-page>
+    <sf-list-attention id="overview-attention" label="Requiere atención">
+      <script type="application/json" data-sf-settings>{"items": [
+        {"id": "backup", "status": "error", "title": "No se ha creado la copia de seguridad", "text": "Hoy, 04:00 · espacio insuficiente en disco", "action": {"label": "Abrir copias de seguridad", "href": "#backups"}},
+        {"id": "cert", "status": "warning", "title": "El certificado caduca en 5 días", "action": {"label": "Renovar", "event": "renew"}}
+      ]}</script>
+    </sf-list-attention>
+    <div class="sf-tile-metric-grid">
+      <sf-tile-metric label="Visitantes" value="12480" previous="11020" format="integer" period-text="respecto a la semana pasada" href="#visitors"></sf-tile-metric>
+      <sf-tile-metric label="Pedidos" value="214" previous="236" format="integer" period-text="respecto a la semana pasada" href="#orders"></sf-tile-metric>
+      <sf-tile-metric label="Ingresos" value="12840" previous="11900" format="currency-EUR" period-text="respecto a la semana pasada" href="#revenue"></sf-tile-metric>
+      <sf-tile-metric label="Disco" value="91" max="100" format="integer" unit="GB" limit-text="91 GB de 100 GB" warning-at="80" error-at="95" hint="Espacio insuficiente para las copias de seguridad" href="#disk"></sf-tile-metric>
+    </div>
+    <section class="sf-card" aria-labelledby="overview-events">
+      <h2 id="overview-events" class="m-0 text-1 weight-medium">Actividad reciente</h2>
+      <sf-list-timeline size="1/2" density="compact" now="2026-11-10T12:00:00+03:00" group="none" label="Actividad reciente">
+        <script type="application/json" data-sf-settings>{"items": [
+          {"id": "e1", "time": "2026-11-10T11:42:00+03:00", "title": "Nuevo pedido 1042", "text": "34,90 €"},
+          {"id": "e2", "time": "2026-11-10T10:05:00+03:00", "status": "success", "title": "Se ha publicado el producto «Taza térmica»"},
+          {"id": "e3", "time": "2026-11-10T04:00:00+03:00", "status": "error", "title": "No se ha creado la copia de seguridad"}
+        ]}</script>
+      </sf-list-timeline>
+    </section>
+  </div>
+</div>

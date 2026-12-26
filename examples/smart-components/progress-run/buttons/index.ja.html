@@ -1,0 +1,22 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-3 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="カタログのインポート" cancelable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "ファイルの読み込み", "state": "done", "duration": 3000}, {"id": "rows", "title": "商品のロード", "state": "running"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">cancelable — 進行中です</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="カタログのインポート" retryable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "ファイルの読み込み", "state": "failed", "duration": 3000, "text": "ファイルが破損しています"}, {"id": "rows", "title": "商品のロード", "state": "skipped"}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">retryable — 失敗後</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="カタログのインポート" hideable>
+        <script type="application/json" data-sf-settings>{"steps": [{"id": "read", "title": "ファイルの読み込み", "state": "done", "duration": 3000}, {"id": "rows", "title": "商品のロード", "state": "done", "duration": 41000}]}</script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">hideable — 何時に終了しましたか</span>
+    </div>
+  </div>
+</div>

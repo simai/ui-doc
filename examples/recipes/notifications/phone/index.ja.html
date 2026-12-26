@@ -1,0 +1,8 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <div class="flex items-cross-center gap-1/3">
+    <h2 class="flex-1 m-0 text-1 weight-medium">通知</h2>
+    <sf-button lang="ja" appearance="ghost" scheme="on-surface" size="1/2" text="すべてを読む"></sf-button>
+  </div>
+  <sf-segmented lang="ja" full-width size="1/2" aria-label="どんな通知を示すか" value="all" items='[{"value":"all","label":"すべて"},{"value":"unread","label":"未読","count":3}]'></sf-segmented>
+  <sf-list lang="ja" id="phone-notify" label="通知" size="1/2"></sf-list>
+</div>

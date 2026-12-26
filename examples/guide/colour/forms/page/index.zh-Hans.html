@@ -1,0 +1,21 @@
+<div class="flex flex-col gap-2 max-w-h0">
+  <div class="flex flex-col gap-1/4">
+    <a href="#projects" class="text-1/2 color-on-surface-variant">项目</a>
+    <h3 id="opening-title" class="m-0 text-3 weight-medium">新建项目</h3>
+  </div>
+  <form class="flex flex-col gap-3" aria-labelledby="opening-title" onsubmit="return false">
+    <div class="flex flex-col gap-1">
+      <sf-input name="title" label="名称" required default-value="北风商品目录"></sf-input>
+      <div class="w-f6"><sf-input name="code" label="代码" default-value="bei-feng" hint="使用拉丁字母和连字符，这段代码将出现在网址中"></sf-input></div>
+      <fieldset class="border-0 p-0 m-0 flex flex-col gap-1/2">
+        <legend class="p-0 m-bottom-1/2 text-1/2 color-on-surface-variant">谁可以查看项目</legend>
+        <sf-radio name="opening-access" value="team" label="仅项目成员" checked></sf-radio>
+        <sf-radio name="opening-access" value="all" label="公司所有人"></sf-radio>
+      </fieldset>
+    </div>
+    <div class="flex flex-wrap gap-1">
+      <sf-button native-type="submit" text="创建"></sf-button>
+      <sf-button native-type="reset" appearance="ghost" scheme="on-surface" text="取消"></sf-button>
+    </div>
+  </form>
+</div>

@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list label="Caixa de entrada" loading></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Primeiro: linhas de esqueleto correspondem ao tamanho dos dados</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="empty-list" label="Caixa de entrada" empty-text="Sua caixa de entrada está vazia"></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Vazio: uma linha explicando que não há mensagens</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-empty-state kind="error" size="1/2" heading="Não foi possível carregar mensagens" text="O servidor de correio não respondeu. Suas mensagens estão seguras."></sf-empty-state></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Erro: explicar a causa e o que aconteceu com as mensagens</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="many-list" label="Chats" group-by="day" no-wrap has-more></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Muitas mensagens: fixado primeiro, com Espera e Mostrar mais</figcaption>
+  </figure>
+</div>

@@ -1,0 +1,16 @@
+<div class="flex flex-col gap-4">
+  <div class="flex items-cross-center content-main-between gap-2 p-2 radius-2 bg-surface-container">
+    <span class="weight-bold">Documentation</span>
+    <sf-button-icon id="language-settings-gear" icon="settings" appearance="ghost" scheme="on-surface" aria-label="Reading settings"></sf-button-icon>
+  </div>
+  <sf-settings for="language-settings-gear" look="drill" label="Reading settings">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"id": "theme", "type": "choice", "text": "Theme", "icon": "contrast", "value": "system", "options": [{"id": "system", "text": "Use system setting", "icon": "computer"}, {"id": "light", "text": "Light", "icon": "light_mode"}, {"id": "dark", "text": "Dark", "icon": "dark_mode"}]},
+        {"id": "language", "type": "choice", "text": "Language", "icon": "translate", "value": "en", "options": [{"id": "ru", "text": "Russian"}, {"id": "en", "text": "English"}]},
+        {"id": "font", "type": "choice", "text": "Text size", "icon": "format_size", "value": "m", "options": [{"id": "s", "text": "Small"}, {"id": "m", "text": "Normal"}, {"id": "l", "text": "Large"}]}
+      ]}
+    </script>
+  </sf-settings>
+  <span id="language-settings-result" class="text-1/2 color-on-surface-variant">Choose a language in the settings.</span>
+</div>

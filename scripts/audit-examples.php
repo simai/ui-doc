@@ -46,7 +46,7 @@ foreach ($markdownPaths as $path) {
         $consumers[$id][] = $relative;
         $before = substr($markdown, 0, (int) $example[0][1]);
         preg_match_all(
-            '/^(#{2,6})\s+([^\n]*(?:Пример|пример|Example|example|Usage Example)[^\n]*)\s*$/mu',
+            '/^(#{2,6})\s+([^\n]*(?:Пример|Example|مثال|أمثلة|\bBeispiel(?:e|en|s)?\b|Ejemplo|Exemple|Esempi|サンプル|使用例|実例|예제|예시|Exemplo|示例)[^\n]*)\s*$/miu',
             $before,
             $headings,
             PREG_SET_ORDER | PREG_OFFSET_CAPTURE,

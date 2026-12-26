@@ -1,0 +1,23 @@
+<sf-wizard id="wizard-site" heading="Site novo">
+  <sf-wizard-step name="name" label="Nome" type="form"
+    description="O site será chamado na panel e no cabeçalho da página.">
+    <form>
+      <sf-input name="title" label="Nome do site" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="template" label="Modelo" type="info">
+    <p class="m-0">Modelo ”Loja”: catálogo, carrinho e pagamento já estão configurados.</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="check" label="Revisão" type="review"
+    description="Verifique o que será obtido e aplique.">
+    <ul class="sf-wizard-plan">
+      <li><span><b>Nome</b> — do primeiro passo</span>
+        <sf-button appearance="ghost" size="1/2" text="Editar" data-wizard-step="name"></sf-button></li>
+      <li><span><b>Modelo</b> — «Loja»</span>
+        <sf-button appearance="ghost" size="1/2" text="Editar" data-wizard-step="template"></sf-button></li>
+    </ul>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="Concluído" type="result">
+    <p class="m-0">Site criado.</p>
+  </sf-wizard-step>
+</sf-wizard>

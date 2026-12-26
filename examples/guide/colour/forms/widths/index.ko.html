@@ -1,0 +1,20 @@
+<div class="query-container">
+  <form class="flex flex-col gap-3 max-w-h0" onsubmit="return false">
+    <section class="flex flex-col gap-1" aria-labelledby="form-widths-who">
+      <h3 id="form-widths-who" class="m-0 text-1 weight-medium">받는 사람</h3>
+      <div class="grid grid-col-1 cq-sm:grid-col-2 gap-1">
+        <sf-input name="surname" label="성" default-value="김"></sf-input>
+        <sf-input name="name" label="이름" default-value="서연"></sf-input>
+      </div>
+      <div class="w-f6"><sf-input name="phone" label="전화번호" input-type="tel" default-value="010-1234-5678"></sf-input></div>
+    </section>
+    <section class="flex flex-col gap-1" aria-labelledby="form-widths-where">
+      <h3 id="form-widths-where" class="m-0 text-1 weight-medium">주소</h3>
+      <sf-input name="street" label="도로명·건물 번호·상세 주소" default-value="세종대로 110, 501호"></sf-input>
+      <div class="flex flex-wrap gap-1">
+        <div class="flex-auto w-f6"><sf-input name="city" label="도시" default-value="서울"></sf-input></div>
+        <div class="w-e6"><sf-input name="postcode" label="우편번호" inputmode="numeric" default-value="04524"></sf-input></div>
+      </div>
+    </section>
+  </form>
+</div>

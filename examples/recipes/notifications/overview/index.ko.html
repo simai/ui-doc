@@ -1,0 +1,21 @@
+<div id="notify-root" data-sf-density="compact">
+  <div class="flex items-cross-center gap-2 p-x-2 p-y-1 radius-surface border border-outline-variant">
+    <span class="flex-1 weight-medium">노스윈드 상점</span>
+    <sf-avatar text="안" size="1/2" aria-label="안나 벨로바"></sf-avatar>
+    <sf-popover id="notify-popover" label="알림" placement="bottom-end" width="min(var(--sf-g4), calc(100vw - var(--sf-space-4)))" open>
+      <sf-button-icon slot="trigger" id="notify-bell" icon="notifications" appearance="ghost" scheme="on-surface" badge-count="3" badge-label="3 개 읽지 않음" aria-label="알림"></sf-button-icon>
+      <div slot="content" class="flex flex-col">
+        <div class="flex items-cross-center gap-2 p-x-2 p-top-2 p-bottom-1">
+          <h2 class="flex-1 m-0 text-1 weight-medium">알림</h2>
+          <sf-button id="notify-read-all" appearance="ghost" scheme="on-surface" size="1/2" text="모두 읽음으로 표시"></sf-button>
+        </div>
+        <div class="p-x-2 p-bottom-1">
+          <sf-segmented id="notify-filter" size="1/2" full-width aria-label="표시할 알림" value="all" items='[{"value":"all","label":"전체"},{"value":"unread","label":"읽지 않음","count":3}]'></sf-segmented>
+        </div>
+        <div class="max-h-g4 overflow-auto p-x-1 p-bottom-1">
+          <sf-list id="notify-list" label="알림" group-by="day" heading-level="3" size="1/2" empty-text="읽지 않은 알림이 없습니다"></sf-list>
+        </div>
+      </div>
+    </sf-popover>
+  </div>
+</div>

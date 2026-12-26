@@ -1,0 +1,37 @@
+<div class="flex flex-col gap-1">
+  <div class="flex flex-wrap items-cross-center gap-1">
+    <sf-button id="page-open" icon-start="add" text="新建页面"></sf-button>
+    <sf-switch id="page-fail" label="模拟服务器错误"></sf-switch>
+  </div>
+  <p id="page-result" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+</div>
+<sf-modal id="page-dialog" heading="新建页面" initial-focus="first" close-on-overlay="false">
+  <form slot="content" id="page-form" class="flex flex-col gap-1" novalidate>
+    <div id="page-summary" tabindex="-1" hidden>
+      <sf-alert id="page-summary-alert" status="error" heading="请修正两个字段">
+        <div slot="supporting-text">
+          <ul class="m-0 p-inline-start-1">
+            <li><a href="#page-title">名称：请输入页面名称</a></li>
+            <li><a href="#page-slug">地址：仅可使用拉丁字母、数字和连字符</a></li>
+          </ul>
+        </div>
+      </sf-alert>
+    </div>
+    <sf-alert id="page-error" status="error" heading="无法创建页面" supporting-text="服务器未响应。输入的内容仍在对话框中，请再次点击“创建页面”。" hidden></sf-alert>
+    <sf-input id="page-title" name="title" label="名称" required placeholder="例如：庭院水泵"></sf-input>
+    <sf-input id="page-slug" name="slug" label="地址" hint="生成的地址：shop.example.com/catalog/page-name" placeholder="nasosy-dlya-dachi"></sf-input>
+    <sf-dropdown name="parent" label="栏目" search="false" options='[{"label":"目录","value":"catalog","selected":true},{"label":"目录 › 水泵","value":"pumps"},{"label":"目录 › 过滤器","value":"filters"},{"label":"关于我们","value":"about"}]'></sf-dropdown>
+    <sf-checkbox name="menu" value="1" label="在网站菜单中显示"></sf-checkbox>
+  </form>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button id="page-save" text="创建页面" native-type="submit" form="page-form"></sf-button>
+    <sf-button id="page-cancel" text="取消" appearance="ghost" scheme="on-surface"></sf-button>
+  </div>
+</sf-modal>
+<sf-modal id="page-question" heading="放弃更改并关闭？" size="question" initial-focus="safe">
+  <p slot="content" class="m-0">新页面的名称和地址将丢失。</p>
+  <div slot="footer" class="flex flex-wrap items-cross-center gap-1/3 w-full">
+    <sf-button id="page-drop" text="不保存" status="danger"></sf-button>
+    <sf-button id="page-keep" text="继续编辑" appearance="ghost" scheme="on-surface" data-sf-safe></sf-button>
+  </div>
+</sf-modal>

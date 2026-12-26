@@ -1,0 +1,9 @@
+<sf-file-upload link-text="Ajouter des fichiers" text="" aria-label="Ajouter des fichiers"></sf-file-upload>
+<script>
+(() => {
+  const upload = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-file-upload').then(() => {
+    upload.setItems([{ name: 'logo.svg', fileSize: '84 Ko', progress: 100, state: 'done' }]);
+  });
+})();
+</script>

@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Mise en forme du texte",
+  "navigation": {
+    "order": 100
+  }
+}

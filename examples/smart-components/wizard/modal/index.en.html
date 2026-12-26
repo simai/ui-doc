@@ -1,0 +1,15 @@
+<sf-button id="wizard-csv-open" text="Import CSV" appearance="outline" scheme="on-surface"></sf-button>
+<sf-wizard place="modal" for="wizard-csv-open" heading="Import contacts" later>
+  <sf-wizard-step name="source" label="Source" type="form"
+    description="Where to get contacts.">
+    <form>
+      <sf-input name="url" label="File URL" input-type="url" placeholder="https://example.ru/contacts.csv" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="fields" label="Fields" type="info">
+    <p class="m-0">File columns map to these fields: name, email, and phone.</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="Done" type="result">
+    <p class="m-0">Import queued.</p>
+  </sf-wizard-step>
+</sf-wizard>

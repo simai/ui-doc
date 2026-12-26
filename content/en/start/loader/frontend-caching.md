@@ -1,100 +1,48 @@
 ---
-title: "1.4 Caching and load acceleration"
-description: "1.4 Caching and load acceleration"
+title: "1.4 Client-side caching"
+description: "How the legacy SFLoaderPlugin caches plugin lists and smart-component templates in localStorage and how to clear the cache."
 ---
 
-# 1.4 Caching and load acceleration
+# 1.4 Client-side caching
 
-**SFLoaderPlugin** implements caching to speed up repeat component loads. This lets you:
+The legacy `SFLoaderPlugin` caches the list of loaded plugins and the templates for smart components in the browser's `localStorage`. On a return visit, it can reuse cached templates and skip requests for assets it already knows about.
 
-* **Avoid loading the same plugins twice**.
-* Reduce network requests.
-* Reuse generated templates and assets.
+## Cache keys
 
-Cache is stored in browser **localStorage**.
+| Key | Contents |
+| --- | --- |
+| `SF_PLUGIN_LIST-<pageHash>` | Names of the JavaScript and CSS components successfully loaded for this page. |
+| `SF_SMART_LIST-<pageHash>` | Serialized HTML templates for the page, when smart components use them. |
+| `SF_MISSING_PLUGINS` | A temporary list of missing plugins and files. The loader uses it to avoid retrying unsuccessful requests. |
 
-Keys use a page identifier (`pageHash`) calculated from the URL (usually `md5(window.location.pathname).slice(0, 16)`).
-This separates cache across pages and avoids extra downloads.
-
-## What is cached
-
-Stored in **localStorage** using the page hash:
-
-### List of loaded plugins
-
-* Key: `SF_PLUGIN_LIST-&lt;pageHash&gt;`
-* Contains names of successfully loaded JS/CSS components.
-
-### Smart-component templates
-
-* Key: `SF_SMART_LIST-&lt;pageHash&gt;`
-* Contains serialized HTML templates (if used).
-
-### Missing plugins and files
-
-* Key: `SF_MISSING_PLUGINS`
-* Temporary list preventing repeated load attempts.
-
-
-## How the hash is created
-
-Page identification uses a hash based on the URL:
+The loader normally derives the page identifier from the URL path:
 
 ```js
 const pageHash = md5(window.location.pathname).slice(0, 16);
 ```
 
-Used as part of `localStorage` keys and filenames (e.g., `bundle-&lt;pageHash&gt;-&lt;hash&gt;.js`).
+The hash distinguishes one page's cache from another's. It also appears in filenames such as `bundle-<pageHash>-<hash>.js`.
 
-## How caching works
+## What happens on a return visit
 
-* First page load — cache is created and stored.
-* On revisit:
-  * loader checks for `SF_PLUGIN_LIST-&lt;hash&gt;`.
-  * if present — assets are not re-requested.
-  * if absent — loads again and updates cache.
+On the first visit, the loader requests the assets and stores the plugin list and any smart-component templates. On a return visit, it checks the entries for the current page hash. If they exist, it reuses the templates and skips requests for known plugin files. If the cache is missing, it fetches the data and stores it again.
 
-## Data compression (compressToUTF16)
+## Compress and read a cached entry
 
-* All data is **compressed before saving** via **`LZString.compressToUTF16()`**.
-* Reduces stored volume.
-* Improves read/write performance.
-* Fits browser storage limits (5–10 MB).
-
-
-### Example
+Before storing plugin lists or smart-component templates, the loader serializes the data and compresses it with `LZString.compressToUTF16()`. The resulting string can be stored directly in `localStorage`. Compression reduces the space each entry uses within the browser's storage quota.
 
 ```js
 const raw = JSON.stringify({ modal: true, core: true });
 const compressed = LZString.compressToUTF16(raw);
-localStorage.setItem('SF\_PLUGIN\_LIST-abc123', compressed);
+localStorage.setItem('SF_PLUGIN_LIST-abc123', compressed);
 
-// Для чтения
+// Read and decompress the same entry.
 const data = JSON.parse(LZString.decompressFromUTF16(localStorage.getItem('SF_PLUGIN_LIST-abc123')));
 ```
 
-This method is **safe for localStorage** because it encodes only valid UTF-16 characters (unlike standard Base64).
+## Clear the cache
 
-Used for both loaded plugin lists and Smart-component templates.
-
-* **SFLoaderPlugin** not only stores cache in **localStorage** but **optimizes its size** via `compressToUTF16`.
-* Loads stay fast and memory-efficient.
-* Users see an instant interface even without hitting the server if templates/plugins were loaded before.
-
-## When cache is used
-
-* On page load the loader checks cache by `pageHash`.
-* If found:
-  * Missing plugin files are not reloaded.
-  * Smart-component templates are not requested from the server.
-* If not found — data is fetched and cached again.
-
-## Clearing cache
-
-Force cache clearing by:
-
-* Adding `?loader_clear=Y` to the page URL.
-* Calling the method manually:
+Add `?loader_clear=Y` to the page URL or call the loader directly:
 
 ```js
 SF.Loader.clearCache();

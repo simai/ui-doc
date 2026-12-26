@@ -1,0 +1,20 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <span class="text-1/2 color-on-surface-variant">selection="one"</span>
+    <sf-tag-group id="tag-group-show" selection="one" aria-label="表示する">
+      <sf-tag kind="checkbox" key="all" text="すべて"></sf-tag>
+      <sf-tag kind="checkbox" key="new" text="新規" active></sf-tag>
+      <sf-tag kind="checkbox" key="mine" text="私の"></sf-tag>
+    </sf-tag-group>
+  </div>
+  <div class="flex flex-col gap-2">
+    <span class="text-1/2 color-on-surface-variant">selection="many"</span>
+    <sf-tag-group id="tag-group-status" selection="many" aria-label="注文のステータス">
+      <sf-tag kind="checkbox" key="paid" text="支払済み" active></sf-tag>
+      <sf-tag kind="checkbox" key="sent" text="送信されました"></sf-tag>
+      <sf-tag kind="checkbox" key="done" text="配達済み"></sf-tag>
+      <sf-tag kind="checkbox" key="back" text="返却"></sf-tag>
+    </sf-tag-group>
+  </div>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="tag-group-chosen" role="status"></p>
+</div>

@@ -1,0 +1,48 @@
+{
+  "schema": "docara.section.v1",
+  "title": "ドキュメント",
+  "preset": "docs",
+  "layout": {
+    "container": {
+      "max": 7
+    }
+  },
+  "navigation": {
+    "scope": "section"
+  },
+  "header_navigation": {
+    "enabled": true,
+    "items": [
+      {
+        "id": "guide",
+        "label": "ガイド",
+        "href": "/ja/guide/"
+      },
+      {
+        "id": "utilities",
+        "label": "ユーティリティ（英語）",
+        "href": "/en/utilities/"
+      },
+      {
+        "id": "components",
+        "label": "コンポーネント（英語）",
+        "href": "/en/components/"
+      },
+      {
+        "id": "smart-components",
+        "label": "スマートコンポーネント（英語）",
+        "href": "/en/smart/"
+      },
+      {
+        "id": "sets",
+        "label": "セット（英語）",
+        "href": "/en/sets/"
+      },
+      {
+        "id": "recipes",
+        "label": "レシピ（英語）",
+        "href": "/en/recipes/"
+      }
+    ]
+  }
+}

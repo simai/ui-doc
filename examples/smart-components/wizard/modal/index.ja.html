@@ -1,0 +1,15 @@
+<sf-button id="wizard-csv-open" text="インポート CSV" appearance="outline" scheme="on-surface"></sf-button>
+<sf-wizard place="modal" for="wizard-csv-open" heading="コンタクトのインポート" later>
+  <sf-wizard-step name="source" label="ソース" type="form"
+    description="コンタクトはどこから取得しますか。">
+    <form>
+      <sf-input name="url" label="ファイルのアドレス" input-type="url" placeholder="https://example.jp/contacts.csv" required></sf-input>
+    </form>
+  </sf-wizard-step>
+  <sf-wizard-step name="fields" label="フィールド" type="info">
+    <p class="m-0">ファイルのカラムは、フィールド：名前、メール、電話 と一致します。</p>
+  </sf-wizard-step>
+  <sf-wizard-step name="done" label="完了" type="result">
+    <p class="m-0">インポートが並びます。</p>
+  </sf-wizard-step>
+</sf-wizard>

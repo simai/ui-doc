@@ -1,0 +1,42 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="queued" label="Sicherung von shop.test" caption="Start um 03:00 Uhr"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">In der Warteschlange: Die Schritte haben noch nicht begonnen.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="unknown" label="Dokumentation bauen" unit="Dateien" value="1240" run-state="running" cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Umfang unbekannt: Der Balken bewegt sich und die Anzahl steigt.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="paused" label="Versand des November-Newsletters" unit="E-Mails" total="8400" value="3150" run-state="paused" pausable cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Pausiert: Warnung und „Fortsetzen“.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="partial" label="Artikelimport" unit="Artikel" total="12000" value="12000" run-state="partial" errors-total="18" retryable hideable
+        result-text="18 Zeilen konnten nicht importiert werden. Korrigieren Sie die Zeilen und wiederholen Sie den Import dafür."></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Mit Fehlern: Warnung mit ersten Fehlern und einem Bericht.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="failed" label="Website „Geschirr am Markt“ erstellen" run-state="failed" retryable
+        result-text="Nicht genug Speicherplatz. Geben Sie 2 GB frei und versuchen Sie es erneut."></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Fehlgeschlagen: Begründung und „Erneut versuchen“.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="done" label="Sicherung von shop.test" run-state="done" hideable result-text="Sicherung gespeichert: 1,2 GB"></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Fertig: Ergebnis, Dauer je Schritt und „Ausblenden“.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run data-state="cancelled" label="Versand des November-Newsletters" unit="E-Mails" total="8400" value="3150" run-state="cancelled" retryable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">Abgebrochen: kurzer Hinweis und „Erneut versuchen“.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading-level="4" heading="Kein Zugriff auf diesen Vorgang" text="Nur die Person, die den Import gestartet hat, und Administratoren sehen den Fortschritt."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Kein Zugriff: Der Leerzustand ersetzt den Fortschritt.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading-level="4" text="Der letzte Fortschritt bleibt sichtbar. Prüfen Sie die Internetverbindung. Die Anzeige aktualisiert sich danach automatisch."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Keine Verbindung: Prüfhinweis und automatische Wiederholung.</span>
+    </div>
+  </div>
+</div>

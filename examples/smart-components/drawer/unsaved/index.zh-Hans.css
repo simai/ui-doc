@@ -1,0 +1,5 @@
+/* 侧栏在此示例的容器内打开，
+   高度与带有 data-sf-overlay-container 的容器相同。 */
+[data-sf-overlay-container] {
+  min-block-size: 24rem;
+}

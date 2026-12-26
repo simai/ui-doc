@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "تنسيق النصّ",
+  "navigation": {
+    "order": 100
+  }
+}

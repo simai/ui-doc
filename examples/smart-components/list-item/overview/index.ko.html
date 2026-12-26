@@ -1,0 +1,12 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-3">
+  <sf-dropdown name="place" label="위치" placeholder="장소를 선택하세요" search-placeholder="찾기">
+    <sf-list-item value="office" kind="icon" icon="apartment" text="사무실"></sf-list-item>
+    <sf-list-item value="home" kind="icon" icon="home" text="집"></sf-list-item>
+    <sf-list-item value="travel" kind="icon" icon="flight" text="출장" disabled></sf-list-item>
+  </sf-dropdown>
+  <sf-dropdown name="labels" label="태그" placeholder="태그를 선택하세요" search-placeholder="찾기" multiple>
+    <sf-list-item value="bug" kind="color" color-class="bg-error" text="오류"></sf-list-item>
+    <sf-list-item value="feature" kind="color" color-class="bg-primary" text="수정 필요" selected></sf-list-item>
+    <sf-list-item value="docs" kind="color" color-class="bg-tertiary" text="문서"></sf-list-item>
+  </sf-dropdown>
+</div>

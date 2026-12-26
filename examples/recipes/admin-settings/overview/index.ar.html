@@ -1,0 +1,33 @@
+<div class="flex flex-col gap-2" data-sf-density="compact">
+  <sf-alert-bar id="admin-settings-bar" size="1/2">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "publish", "level": "info", "text": "لا يظهر التغييران حاليًا إلا للمسؤولين. سيراهما الزوار بعد النشر.", "source": "إعدادات الموقع", "action": {"label": "معاينة", "href": "#publish"}, "acknowledge": {"label": "نشر"}, "dismissible": false}]}
+    </script>
+  </sf-alert-bar>
+  <sf-header-page heading="الإعدادات العامة">
+    <sf-breadcrumbs slot="path" current="none" items='[{"label":"simai.ru","href":"#site"},{"label":"إعدادات الموقع","href":"#settings"}]'></sf-breadcrumbs>
+  </sf-header-page>
+  <p class="m-0 text-1/2 color-on-surface-variant">تخص هذه التغييرات الموقع <b>simai.ru</b>. ترث الحقول غير المعلّمة قيمها من «جميع المواقع».</p>
+  <sf-form id="admin-settings-form" label="الإعدادات العامة" labels="start" footer="sticky" guard>
+    <script type="application/json" data-sf-settings>
+      {"origin": {"own": "قيمة خاصة بالموقع simai.ru", "above": "القيمة لجميع المواقع"},
+       "fields": [
+         {"key": "name", "label": "اسم الموقع", "propertyType": "string", "required": true, "width": "medium", "hint": "يظهر في تبويب المتصفح ورسائل البريد."},
+         {"key": "from", "label": "عنوان المرسِل", "propertyType": "email", "required": true, "width": "medium"},
+         {"key": "tz", "label": "المنطقة الزمنية", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "riyadh", "label": "الرياض، UTC+3"}, {"value": "dubai", "label": "دبي، UTC+4"}, {"value": "cairo", "label": "القاهرة، UTC+2"}],
+          "origin": {"value": "riyadh"}},
+         {"key": "lang", "label": "لغة الموقع", "propertyType": "choice", "template": "dropdown", "width": "medium",
+          "options": [{"value": "ar", "label": "العربية"}, {"value": "en", "label": "English"}],
+          "origin": {"locked": true, "reason": "هذا الإعداد مقفل على مستوى «جميع المواقع». يستطيع مسؤول النظام تعديله."}},
+         {"key": "maint", "label": "وضع الصيانة", "propertyType": "boolean", "hint": "يرى الزوار رسالة «الموقع قيد الصيانة»، بينما يرى المسؤولون الموقع المعتاد."}],
+       "value": {"name": "SIMAI", "from": "noreply@simai.ru", "tz": "dubai", "lang": "ar", "maint": false}}
+    </script>
+  </sf-form>
+  <sf-modal id="admin-settings-publish" heading="نشر التغييرات?">
+    <div slot="content">
+      <sf-confirm-change id="admin-settings-change" heading="ما سيراه الزوار" change-id="publish" accept-text="نشر" decline-text="ليس الآن"
+        changes='[{"label":"اسم الموقع","before":"SIMAI","after":"SIMAI Group"},{"label":"المنطقة الزمنية","before":"الرياض، UTC+3","after":"دبي، UTC+4"}]'></sf-confirm-change>
+    </div>
+  </sf-modal>
+</div>

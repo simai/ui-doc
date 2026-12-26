@@ -1,0 +1,22 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container" data-sf-drawer-dock-host>
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-blocks">
+        <span class="sf-button-text-container">Blocs</span>
+      </button>
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-properties">
+        <span class="sf-button-text-container">Propriétés</span>
+      </button>
+    </div>
+    <h3 class="m-0">Page dans l’éditeur</h3>
+    <p class="m-0">Ouvrez les deux panneaux. Sur grand écran, la page se décale et reste entièrement visible. Sur un écran étroit, le panneau se superpose.</p>
+    <p class="m-0">Sans fond assombri ni confinement du focus, la page reste utilisable pendant l’ouverture.</p>
+    <p class="m-0">Ouvrez l’exemple en plein écran pour voir la page se décaler.</p>
+  </div>
+  <sf-drawer id="drawer-example-blocks" docked placement="inline-start" size="1/2" heading="Blocs">
+    <p class="m-0">Bibliothèque de blocs.</p>
+  </sf-drawer>
+  <sf-drawer id="drawer-example-properties" docked placement="inline-end" size="1/2" heading="Propriétés">
+    <p class="m-0">Propriétés du bloc sélectionné.</p>
+  </sf-drawer>
+</div>

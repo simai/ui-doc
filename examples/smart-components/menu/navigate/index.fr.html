@@ -1,0 +1,19 @@
+<sf-header-site collapse="md">
+  <sf-menu label="Rubriques du site" orientation="horizontal" appearance="navigation" collapse="none" current="catalog" items='[
+    {"id": "catalog", "label": "Catalogue", "href": "#catalog"},
+    {"id": "services", "label": "Services", "href": "#services"},
+    {"id": "projects", "label": "Projets", "href": "#projects"},
+    {"id": "contacts", "label": "Contacts", "href": "#contacts"}
+  ]'></sf-menu>
+</sf-header-site>
+<script>
+(() => {
+  // Comme sur le site, un clic change la page active.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

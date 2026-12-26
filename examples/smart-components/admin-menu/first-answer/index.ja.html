@@ -1,0 +1,38 @@
+<div class="page-menu">
+  <sf-admin-menu lang="ja" aria-label="メニュー">
+    <script type="application/json" data-sf-settings>
+      {"first-answer": {
+        "revision": "1",
+        "current": "sites",
+        "items": [
+          {"key": "sites", "kind": "page", "level": "site", "label": "サイト", "icon": "language", "href": "#/sites"},
+          {"key": "server", "kind": "root", "level": "site", "label": "サーバー", "icon": "dns", "children": [
+            {"key": "server.services", "kind": "page", "level": "site", "label": "サービス", "icon": "settings_applications", "href": "#/server/services"}
+          ]}
+        ],
+        "context": {
+          "title": "example.ru",
+          "subtitle": "PHP 8.3",
+          "status": {"text": "働く", "status": "success"},
+          "back": {"label": "すべてのサイト", "href": "#/sites"},
+          "groups": [
+            {"label": null, "items": [
+              {"key": "site.overview", "label": "概要", "href": "#/sites/example", "icon": "dashboard"},
+              {"key": "site.files", "label": "ファイル", "href": "#/sites/example/files", "icon": "folder"},
+              {"key": "site.backups", "label": "備品コピー", "href": "#/sites/example/backups", "icon": "backup", "badge": {"text": "1", "status": "error"}}
+            ]},
+            {"label": "追加で", "items": [
+              {"key": "site.php", "label": "PHP ウェブサーバー", "href": "#/sites/example/php", "icon": "code"}
+            ]}
+          ],
+          "current": "site.overview"
+        },
+        "person": {"name": "青木 花", "language": "ja", "languages": [{"code": "ja", "native": "日本語", "english": "Russian"}]}
+      }}
+    </script>
+  </sf-admin-menu>
+  <div class="page-content">
+    <p class="page-title">example.ru</p>
+    <p class="m-0 color-on-surface-variant">サーバーがページ内に出力した応答からメニューを描画します。スケルトンもポート呼び出しも不要です.</p>
+  </div>
+</div>

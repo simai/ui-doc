@@ -1,0 +1,39 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="パネルの更新" hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "backup", "title": "バックアップ", "state": "done", "duration": 42000},
+            {"id": "update", "title": "パネルの更新", "state": "done", "duration": 3723000},
+            {"id": "check", "title": "確認", "state": "skipped"}
+          ], "result-text": "パネルが更新されました"}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">準備完了</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="自宅の餐具サイトの作成»" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "dns", "title": "サイトのアドレス", "state": "done", "duration": 1200},
+            {"id": "files", "title": "サイトファイル", "state": "failed", "duration": 64000, "text": "ディスクの空き容量が不足しています"},
+            {"id": "db", "title": "データベース", "state": "skipped"}
+          ], "result-text": "ディスクの空き容量が不足しています: 释放してください 2 GB そして繰り返してください。"}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">失敗しました</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-progress-run label="カタログのインポート" run-state="cancelled" retryable hideable>
+        <script type="application/json" data-sf-settings>
+          {"steps": [
+            {"id": "read", "title": "ファイルの読み込み", "state": "done", "duration": 3000},
+            {"id": "rows", "title": "商品のロード", "state": "waiting"}
+          ]}
+        </script>
+      </sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">run-state="cancelled"</span>
+    </div>
+  </div>
+</div>

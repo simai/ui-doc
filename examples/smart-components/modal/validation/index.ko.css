@@ -1,0 +1,5 @@
+/* 예제의 창은 이 블록 안에서 열리고
+   (data-sf-overlay-container) 이 블록만 덮습니다. */
+[data-sf-overlay-container] {
+  min-block-size: 20rem;
+}

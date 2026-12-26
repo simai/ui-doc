@@ -12,12 +12,13 @@ const start = async () => {
     document.getElementById('device-layout').textContent = `${device.layoutOf(item)} (${Math.round(place.getBoundingClientRect().width)} px)`;
     document.getElementById('device-pointer').textContent = device.pointer();
   };
-  for (const button of document.querySelectorAll('[data-device-width]')) {
-    button.addEventListener('click', () => {
-      place.style.inlineSize = `${button.dataset.deviceWidth}px`;
-      draw();
-    });
-  }
+  const controls = document.querySelector('[data-device-width]').closest('[role="group"]');
+  controls.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-device-width]');
+    if (!button) return;
+    place.style.inlineSize = `${button.dataset.deviceWidth}px`;
+    draw();
+  });
   place.style.inlineSize = '720px';
   draw();
   log('SF.device', {layout: device.layoutOf(item), pointer: device.pointer(), phoneBelow: device.PHONE_BELOW});

@@ -1,0 +1,24 @@
+<div class="look" data-sf-density="compact">
+  <div class="flex flex-col gap-1 min-w-0">
+    <sf-input-color id="brand" variant="brand" label="Colore del marchio" name="brand" value="#0b57d0" swatches="#0b57d0|Blu SIMAI, #e8a33d|Logo, #1a7f37|Verde" target="#sample" clearable></sf-input-color>
+    <div class="flex flex-col gap-1/4">
+      <span id="theme-label" class="text-1/2 color-on-surface-variant">Tema del sito</span>
+      <sf-segmented id="site-theme" aria-labelledby="theme-label" name="theme" value="system" items='[{"value":"light","label":"Chiaro"},{"value":"dark","label":"Scuro"},{"value":"system","label":"Utilizzare l’impostazione del sistema"}]'></sf-segmented>
+    </div>
+    <sf-alert id="save-error" status="error" heading="I cambiamenti di aspetto non sono stati salvati" supporting-text="Il server non ha risposto. Il tuo sito utilizza ancora i colori precedenti. Selezionare Salva per riprovare." hidden></sf-alert>
+    <div class="flex flex-wrap items-cross-center gap-1/3">
+      <sf-button id="save" text="Salva"></sf-button>
+      <sf-button id="reset" text="Ripristina il colore SIMAI" appearance="ghost" scheme="on-surface"></sf-button>
+    </div>
+    <p id="look-status" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+    <sf-switch id="look-fail" label="Simulazione errore server"></sf-switch>
+  </div>
+  <div class="sample" id="sample" aria-label="Anteprima del sito">
+    <div class="sample-head"><span class="sf-icon" aria-hidden="true">water_pump</span><b>Aquabur</b><span class="m-inline-start-auto">Catalogo · Spedizione · Contatto</span></div>
+    <div class="sample-cover"><p class="m-0 text-2 weight-medium">Pompe per la casa e il giardino</p><p class="m-0">Consegnato domani. Installato in un giorno</p></div>
+    <div class="sample-body">
+      <div class="sample-card"><b>Aquabur-40</b><span>12.490,00 €</span><sf-button size="1/2" text="Aggiungi al carrello"></sf-button></div>
+      <div class="sample-card"><b>Aquabur-25</b><span>8.990,00 €</span><sf-button size="1/2" text="Aggiungi al carrello"></sf-button></div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,35 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload size="1/2" link-text="파일을 선택하거나" text="여기에 끌어다 놓으세요" formats="PDF 또는 JPG, 까지 20 MB"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">빈 상태: 드롭 영역과 허용 형식을 표시합니다</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload id="state-unknown" size="1/2" link-text="파일을 선택하거나"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">진행률 미확정: 숫자 없이 막대만 움직입니다</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload id="state-error" size="1/2" link-text="파일을 선택하거나"></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">오류: 각 행에 원인과 ‘다시 시도’를 표시합니다’</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run id="state-many" look="notice" label="사진 업로드" unit="개 파일" cancelable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">파일이 많을 때: 모서리에 묶어 표시합니다 — «N / M», 남은 수와 취소 동작</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-progress-run id="state-partial" look="notice" label="사진 업로드" unit="개 파일" retryable></sf-progress-run>
+      <span class="text-1/2 color-on-surface-variant">일부 실패: 닫을 때까지 결과와 ‘다시 시도’를 표시합니다’</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2">
+        <sf-progress-ring size="1/3" value="64" label="공급계약서 업로드-2026.pdf" value-text="64 %"></sf-progress-ring>
+        <span class="min-w-0">공급계약서-2026.pdf <span class="color-on-surface-variant">· 1,4 / 2,2 MB</span></span>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">채팅 메시지 첨부 파일: 이름 옆의 원형 표시기로 진행률을 보여 줍니다</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-file-upload size="1/2" disabled link-text="파일을 선택하거나" supporting-text="섹션 편집자만 파일을 추가할 수 있습니다."></sf-file-upload>
+      <span class="text-1/2 color-on-surface-variant">권한 없음: 드롭 영역을 비활성화하고 이유를 설명합니다</span>
+    </div>
+  </div>
+</div>

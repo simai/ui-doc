@@ -1,0 +1,32 @@
+<div class="grid grid-col-1 sm:grid-col-2 gap-4 items-cross-start color-on-surface">
+  <div class="flex flex-col gap-1">
+    <code class="text-1/2 color-on-surface-variant">overflow-x-auto</code>
+    <div class="overflow-x-auto p-1 border border-primary bg-primary-container color-on-primary-container radius-ui">
+      <div class="text-nowrap">这一行不换行，比区域更宽。可以水平滚动到行末。</div>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <code class="text-1/2 color-on-surface-variant">overflow-x-hidden</code>
+    <div class="overflow-x-hidden p-1 border border-primary bg-primary-container color-on-primary-container radius-ui">
+      <div class="text-nowrap">这一行不换行，比区域更宽。行末被裁切，无法滚动。</div>
+    </div>
+  </div>
+  <div class="flex flex-col gap-1">
+    <code class="text-1/2 color-on-surface-variant">overflow-y-auto</code>
+    <ul class="overflow-y-auto h-d6 m-0 p-1 border border-tertiary bg-tertiary-container color-on-tertiary-container radius-ui">
+      <li>第 1 项</li>
+      <li>第 2 项</li>
+      <li>第 3 项</li>
+      <li>第 4 项</li>
+      <li>第 5 项</li>
+      <li>第 6 项</li>
+    </ul>
+  </div>
+  <div class="flex flex-col gap-1">
+    <code class="text-1/2 color-on-surface-variant">overflow-y-scroll</code>
+    <ul class="overflow-y-scroll h-d6 m-0 p-1 border border-tertiary bg-tertiary-container color-on-tertiary-container radius-ui">
+      <li>第 1 项</li>
+      <li>第 2 项</li>
+    </ul>
+  </div>
+</div>

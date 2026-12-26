@@ -1,0 +1,24 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading="暂无网站" text="创建第一个网站后，它将显示在此列表中。"><sf-button slot="actions" icon-start="add" text="创建网站"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">暂无记录：提供一个创建操作</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="未找到结果" text="没有与“博客 2023”匹配的网站。"><sf-button slot="actions" appearance="outline" scheme="on-surface" text="显示全部"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">无匹配结果：说明搜索内容并提供返回完整列表的方法</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-col gap-1" aria-busy="true" aria-label="加载中">
+        <sf-skeleton kind="text" width="60%"></sf-skeleton>
+        <sf-skeleton kind="text" width="90%"></sf-skeleton>
+        <sf-skeleton kind="text" width="75%"></sf-skeleton>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">加载中：在列表位置显示骨架行</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="列表加载失败" supporting-text="服务器未响应，请重试。" action-text="重试" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">错误：说明原因并提供“重试”</span>
+    </div>
+  </div>
+</div>

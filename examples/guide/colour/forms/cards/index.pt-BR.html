@@ -1,0 +1,19 @@
+<form class="flex flex-col gap-3 max-w-h0" onsubmit="return false">
+  <section class="sf-card" aria-labelledby="form-cards-main">
+    <h3 id="form-cards-main" class="m-0 text-1 weight-medium">Geral</h3>
+    <sf-input name="name" label="Nome do site" default-value="Loja Vento Norte"></sf-input>
+    <sf-input name="domain" label="Endereço" input-type="url" default-value="https://vento-norte.example"></sf-input>
+  </section>
+  <section class="sf-card" aria-labelledby="form-cards-access">
+    <h3 id="form-cards-access" class="m-0 text-1 weight-medium">Acesso</h3>
+    <fieldset class="border-0 p-0 m-0 flex flex-col gap-1/2">
+      <legend class="p-0 m-bottom-1/2 text-1/2 color-on-surface-variant">Quem pode ver o site?</legend>
+      <sf-radio name="form-cards-access" value="all" label="Todos os visitantes" checked></sf-radio>
+      <sf-radio name="form-cards-access" value="link" label="Somente quem tem o link"></sf-radio>
+    </fieldset>
+  </section>
+  <div class="flex flex-wrap gap-2">
+    <sf-button native-type="submit" text="Salvar"></sf-button>
+    <sf-button native-type="reset" appearance="ghost" scheme="on-surface" text="Cancelar"></sf-button>
+  </div>
+</form>

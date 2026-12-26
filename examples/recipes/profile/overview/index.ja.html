@@ -1,0 +1,39 @@
+<div class="flex flex-col gap-3 max-w-h0" data-sf-density="compact">
+  <sf-header-page lang="ja" heading="プロフィール"></sf-header-page>
+  <section class="flex flex-col gap-2" aria-labelledby="profile-data">
+    <h2 id="profile-data" class="m-0 text-1 weight-medium">データ</h2>
+    <sf-form lang="ja" id="profile-form" label="データ" labels="start" guard>
+      <script type="application/json" data-sf-settings>
+        {"fields": [
+           {"key": "name", "label": "名前", "propertyType": "string", "required": true, "width": "medium"},
+           {"key": "mail", "label": "メール", "propertyType": "email", "required": true, "width": "medium", "hint": "緊急のお知らせやログイン用のメールが届きます。"},
+           {"key": "phone", "label": "電話", "propertyType": "phone", "width": "medium", "defaultCountry": "RU"}],
+         "value": {"name": "アンナ・コトー", "mail": "anna@example.ru", "phone": ""}}
+      </script>
+    </sf-form>
+  </section>
+  <section class="flex flex-col gap-2" aria-labelledby="profile-look">
+    <h2 id="profile-look" class="m-0 text-1 weight-medium">ビュー</h2>
+    <sf-form lang="ja" id="profile-look-form" label="ビュー" labels="start" apply="instant">
+      <script type="application/json" data-sf-settings>
+        {"fields": [
+           {"key": "theme", "label": "テーマ", "propertyType": "choice", "template": "buttons",
+            "options": [{"value": "light", "label": "ライト"}, {"value": "dark", "label": "ダーク"}, {"value": "system", "label": "システム設定に合わせる"}]},
+           {"key": "dense", "label": "表をコンパクトに表示", "propertyType": "boolean", "hint": "行の高さを40から32に変更します。"}],
+         "value": {"theme": "system", "dense": true}}
+      </script>
+    </sf-form>
+    <p class="m-0 text-1/2 color-on-surface-variant" id="profile-look-state" role="status">すぐに反映されます。</p>
+  </section>
+  <section class="flex flex-col gap-2" aria-labelledby="profile-sign-in">
+    <h2 id="profile-sign-in" class="m-0 text-1 weight-medium">ログインとセキュリティ</h2>
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <p class="m-0"><b>パスワード</b><br><span class="text-1/2 color-on-surface-variant">9月12日に変更しました。</span></p>
+      <sf-button lang="ja" appearance="outline" text="パスワード変更" id="profile-password"></sf-button>
+    </div>
+    <div class="flex flex-wrap items-center justify-between gap-2" id="profile-sessions-row">
+      <p class="m-0"><b>アクティブセッション</b><br><span class="text-1/2 color-on-surface-variant">3台の端末でログイン中です。この端末の Chrome、iPhone の Safari、Windows の Firefox。</span></p>
+      <sf-button lang="ja" appearance="outline" status="danger" text="ほかの端末からログアウト" id="profile-sign-out"></sf-button>
+    </div>
+  </section>
+</div>

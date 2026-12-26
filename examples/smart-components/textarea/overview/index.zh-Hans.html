@@ -1,0 +1,17 @@
+<form id="textarea-support" class="flex flex-col gap-3 max-w-h0" novalidate>
+  <p class="m-0 weight-medium">支持请求</p>
+  <sf-input name="subject" label="主题" placeholder="例如：未收到登录邮件" required></sf-input>
+  <sf-input-textarea
+    name="details"
+    label="问题描述"
+    placeholder="请描述操作步骤、预期结果和实际结果"
+    hint="20 至 1000 个字符"
+    minlength="20"
+    maxlength="1000"
+    rows="4"
+    required>
+  </sf-input-textarea>
+  <div class="flex gap-2">
+    <sf-button text="发送" data-example-send></sf-button>
+  </div>
+</form>

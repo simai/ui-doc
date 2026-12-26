@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-3">
+  <sf-header-site id="shop-header" size="1/2" collapse="always">
+    <a slot="brand" href="#home"><span class="weight-medium">집 안의 식기</span></a>
+    <sf-menu orientation="horizontal" appearance="navigation" label="섹션" items='[{"id":"catalog","label":"카탈로그","href":"#catalog","current":true},{"id":"delivery","label":"배송","href":"#delivery"},{"id":"contacts","label":"연락처","href":"#contacts"}]'></sf-menu>
+    <sf-button-icon slot="tools" appearance="ghost" scheme="on-surface" icon="shopping_cart" aria-label="장바구니"></sf-button-icon>
+  </sf-header-site>
+  <div class="flex items-cross-center gap-2">
+    <sf-button appearance="outline" size="1/2" icon-start="menu" text="카탈로그 및 배송" data-header-site="toggle" aria-controls="shop-header"></sf-button>
+    <span class="text-1/2 color-on-surface-variant">페이지에 자신의 버튼이 있는 경우, 상단 패널이 나타납니다.</span>
+  </div>
+</div>

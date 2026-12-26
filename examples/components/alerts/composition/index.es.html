@@ -1,0 +1,68 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-3">
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--info sf-alert--default flex items-start">
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">Título sin descripción</div>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-alert-text</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--info sf-alert--default flex items-start">
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">Título</div>
+          <div class="sf-alert-supporting-text">La descripción que aparece debajo del título usa el mismo tamaño de letra.</div>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-alert-text + sf-alert-supporting-text</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--info sf-alert--default flex items-start">
+      <i class="sf-icon" aria-hidden="true">info</i>
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">Con icono</div>
+          <div class="sf-alert-supporting-text">El icono adopta el color del estado.</div>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-icon antes de sf-alert-wrap</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--warning sf-alert--default flex items-start">
+      <i class="sf-icon" aria-hidden="true">warning</i>
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">Hay cambios sin guardar</div>
+          <div class="sf-alert-supporting-text">Guarda los cambios antes de salir.</div>
+        </div>
+        <div class="sf-alert-buttons flex flex-wrap items-center">
+          <button type="button" class="sf-button sf-button--tonal sf-button--on-surface sf-button--size-1 sf-button--height-low" data-action="save"><span class="sf-button-text-container">Guardar</span></button>
+          <button type="button" class="sf-button sf-button--ghost sf-button--on-surface sf-button--size-1 sf-button--height-low" data-action="discard"><span class="sf-button-text-container">Descartar cambios</span></button>
+        </div>
+      </div>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">sf-alert-buttons dentro de sf-alert-wrap</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <div class="sf-alert sf-alert--success sf-alert--default flex items-start">
+      <i class="sf-icon" aria-hidden="true">check_circle</i>
+      <div class="sf-alert-wrap flex flex-col flex-1">
+        <div class="sf-alert-content flex flex-col flex-1">
+          <div class="sf-alert-text">Archivo cargado</div>
+          <div class="sf-alert-supporting-text">El botón de cierre elimina la notificación.</div>
+        </div>
+      </div>
+      <button type="button" class="sf-icon-button sf-icon-button--close sf-icon-button--ghost sf-icon-button--on-surface sf-icon-button--size-1 sf-icon-button--height-low flex items-cross-center" data-close aria-label="Cerrar aviso">
+        <span class="sf-close sf-close--size-1 flex content-main-center items-center" aria-hidden="true"><span class="sf-close-icon"></span></span>
+      </button>
+    </div>
+      <span class="text-1/2 color-on-surface-variant">El botón de cierre es el último elemento del bloque</span>
+    </div>
+  </div>
+</div>

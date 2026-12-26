@@ -1,0 +1,16 @@
+<script src="../overview/assets/words.ko.js"></script>
+<div class="flex flex-col gap-2" data-application-demo>
+  <div class="sf-button-group" role="group" aria-label="응답 응용 프로그램" data-scenarios>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2 active" data-scenario="normal" aria-pressed="true"><span class="sf-button-text-container">데이터</span></button>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="refused" aria-pressed="false"><span class="sf-button-text-container">접근 권한 없음</span></button>
+    <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1/2" data-scenario="unavailable" aria-pressed="false"><span class="sf-button-text-container">서버 실패</span></button>
+  </div>
+  <sf-view lang="ko"
+    id="projects-application-view"
+    aria-label="프로젝트"
+    preferences-key="docs.application-projects">
+    <sf-view-table lang="ko" slot="content" aria-label="프로젝트" layout="auto" search-placeholder="프로젝트 찾기"></sf-view-table>
+    <sf-pagination lang="ko" slot="pagination" page-sizes="5,10,25" top="false"></sf-pagination>
+  </sf-view>
+  <p class="m-0 color-on-surface-variant" role="status" data-application-log></p>
+</div>

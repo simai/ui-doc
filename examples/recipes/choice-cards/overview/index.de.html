@@ -1,0 +1,8 @@
+<form id="order" class="flex flex-col gap-2" novalidate>
+  <sf-input-choice id="delivery" name="delivery" label="Versand" layout="list" value="pickup" hint="Die Lieferzeit beginnt mit dem Zahlungseingang." items='[{"value":"courier","label":"Per Kurier","caption":"Lieferung im gewählten Zeitfenster. Wir rufen eine Stunde vorher an","price":"3,50 €","term":"2–3 Tage"},{"value":"pickup","label":"Abholstation","caption":"Über 2.000 Abholstationen, Aufbewahrung für 7 Tage","price":"1,50 €","term":"1–2 Tage","badge":"Günstig"},{"value":"self","label":"Selbstabholung im Lager","caption":"Berlin, Lagerstraße 1, 9–20 Uhr","price":"Kostenlos","term":"heute"},{"value":"post","label":"Postversand","caption":"Vorübergehend für Pumpen über 20 kg nicht verfügbar","disabled":true}]'></sf-input-choice>
+  <sf-input-choice id="payment" name="payment" label="Zahlung" layout="list" required items='[{"value":"card","label":"Online mit Karte","caption":"Visa und Mastercard","icon":"credit_card"},{"value":"sbp","label":"QR-Zahlung","caption":"QR-Code mit der Banking-App scannen","icon":"qr_code_2"},{"value":"cash","label":"Bei Lieferung","caption":"Beim Kurier mit Karte oder bar zahlen","icon":"payments"}]'></sf-input-choice>
+  <div class="flex flex-wrap items-cross-center gap-1/3">
+    <sf-button text="Bestellung aufgeben" native-type="submit" form="order"></sf-button>
+    <span id="order-total" class="m-inline-start-auto weight-medium">Gesamt 126,40 €</span>
+  </div>
+</form>

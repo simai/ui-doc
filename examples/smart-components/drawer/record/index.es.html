@@ -1,0 +1,25 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container">
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--outline sf-button--on-surface sf-button--size-1" data-drawer="open" aria-controls="drawer-example-order">
+        <span class="sf-button-text-container">Pedido 1042</span>
+      </button>
+    </div>
+    <p class="m-0">La cabecera incluye la acción «Editar» de tamaño 1/3 junto al aspa. Los botones del borde se sitúan fuera mientras haya espacio. «Cliente» abre otro panel desde el mismo borde, dentro de este, y añade el botón «Volver».</p>
+  </div>
+  <sf-drawer id="drawer-example-order" placement="inline-end" size="1" heading="Pedido 1042" close-placement="outside">
+    <sf-button-icon slot="header-action" icon="edit" size="1/3" appearance="ghost" scheme="on-surface" aria-label="Editar"></sf-button-icon>
+    <sf-button-icon slot="edge" icon="open_in_full" size="1/3" appearance="tonal" scheme="on-surface" aria-label="Abrir por completo"></sf-button-icon>
+    <sf-button-icon slot="edge" icon="link" size="1/3" appearance="tonal" scheme="on-surface" aria-label="Copiar enlace"></sf-button-icon>
+    <h2>Contenido</h2>
+    <p>Tres artículos por 18 400 RUB, entrega por mensajería.</p>
+    <h2>Cliente</h2>
+    <p class="m-0">
+      <sf-button text="Norte S. L.»" appearance="outline" scheme="on-surface" data-drawer="open" aria-controls="drawer-example-client"></sf-button>
+    </p>
+  </sf-drawer>
+  <sf-drawer id="drawer-example-client" placement="inline-end" size="1" heading="Norte S. L.»">
+    <h2>Contacto</h2>
+    <p class="m-0">Ana Cabrera, +34 950 000 042.</p>
+  </sf-drawer>
+</div>

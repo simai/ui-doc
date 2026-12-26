@@ -9,7 +9,7 @@ const registerArabic = () => {
       'next-label': 'الصفحة التالية',
       'last-label': 'الأخيرة',
     },
-    'sf-tag': {remove: 'إزالة'},
+    'sf-tag': {remove: 'إزالة', 'remove-named': 'إزالة {label}'},
   });
 };
 
@@ -55,7 +55,10 @@ const initializeLanguageSwitch = async () => {
     if (button) switchLanguage(button.dataset.language, button.dataset.direction);
   });
   // A removed tag is the page's to remove: the component only asks.
-  tag.addEventListener('close', () => tag.remove());
+  tag.addEventListener('sf-tag-close', () => {
+    tag.remove();
+    report();
+  });
   switchLanguage('ru', 'ltr');
 };
 

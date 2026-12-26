@@ -1,0 +1,38 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap items-cross-center gap-1">
+        <div class="flex items-cross-center gap-1/3"><span class="weight-medium">3 selecionado</span><sf-button appearance="ghost" scheme="on-surface" text="Limpar seleção"></sf-button></div>
+        <div class="flex flex-wrap gap-1/3">
+          <sf-button appearance="outline" scheme="on-surface" text="Publicar"></sf-button>
+          <sf-button appearance="outline" scheme="on-surface" status="danger" icon-start="delete" text="Excluir"></sf-button>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">N selecionado: substituir a barra de ferramentas por uma barra de seleção e colocar a ação destrutiva delineada por último</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-confirm status="danger" destructive appearance="card" size="1/2" question="Apagar 3 artigos?" consequence="Eles desaparecerão do site e dos resultados da pesquisa. Você pode restaurá-los do lixo por 30 dias." accept-text="Apagar 3 artigos" decline-text="Cancelar"></sf-confirm>
+      <span class="text-1/2 color-on-surface-variant">Confirmação: o que será excluído e se pode ser restaurado</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="neutral" icon="delete" heading="Excluí 3 artigos" action-text="Desfazer" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Após a eliminação: “Desfazer”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="warning" heading="Excluída 2 de 3" supporting-text="“Horário de funcionamento” é fixado à home page. Desencadeie-o primeiro." action-text="Abrir" action="open" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Falha parcial: quais itens não poderiam ser excluídos e por que</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2 p-1/2 radius-surface border border-outline-variant">
+        <sf-checkbox aria-label="Selecione a mensagem “Fatura No 118 para novembro”"></sf-checkbox>
+        <span class="grow min-w-0">Ana Costa — Fatura No 118 para novembro</span>
+        <div class="flex gap-1/3">
+          <sf-button-icon icon="archive" appearance="ghost" scheme="on-surface" aria-label="Arquivo"></sf-button-icon>
+          <sf-button-icon icon="mark_email_unread" appearance="ghost" scheme="on-surface" aria-label="Marcar como não lida"></sf-button-icon>
+          <sf-button-icon icon="more_horiz" appearance="ghost" scheme="on-surface" aria-label="Mais ações"></sf-button-icon>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Ações de linha de mensagem: até três ícones e “⋯; colocar Delete em “⋯“, sem confirmação</span>
+    </div>
+  </div>
+</div>

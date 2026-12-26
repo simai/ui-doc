@@ -1,0 +1,7 @@
+{
+  "schema": "docara.section.v1",
+  "title": "Bildschirm und Scrollposition",
+  "navigation": {
+    "order": 40
+  }
+}

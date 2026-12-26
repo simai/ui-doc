@@ -1,0 +1,38 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap items-cross-center gap-1">
+        <div class="flex items-cross-center gap-1/3"><span class="weight-medium">3 selezionati</span><sf-button appearance="ghost" scheme="on-surface" text="Cancella selezione"></sf-button></div>
+        <div class="flex flex-wrap gap-1/3">
+          <sf-button appearance="outline" scheme="on-surface" text="Pubblica"></sf-button>
+          <sf-button appearance="outline" scheme="on-surface" status="danger" icon-start="delete" text="Elimina"></sf-button>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">N selezionato: sostituire la barra degli strumenti con una barra di selezione e mettere l’azione distruttiva delineata per ultimo</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-confirm status="danger" destructive appearance="card" size="1/2" question="Eliminare 3 articoli?" consequence="Scompariranno dal sito e dai risultati della ricerca. Puoi ripristinarli dal cestino per 30 giorni." accept-text="Elimina 3 articoli" decline-text="Annulla"></sf-confirm>
+      <span class="text-1/2 color-on-surface-variant">Conferma: cosa verrà eliminato e se può essere ripristinato</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="neutral" icon="delete" heading="Eliminato 3 articoli" action-text="Annulla" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Dopo la cancellazione: «Annulla»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="warning" heading="Eliminato 2 di 3" supporting-text="«Orari di apertura delle vacanze» è appuntato alla home page. Srotolalo prima." action-text="Apri" action="open" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Fallimento parziale: quali elementi non possono essere eliminati e perché</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2 p-1/2 radius-surface border border-outline-variant">
+        <sf-checkbox aria-label="Seleziona il messaggio «Fattura n. 118 per novembre»"></sf-checkbox>
+        <span class="grow min-w-0">Anna Conti — Fattura n. 118 per novembre</span>
+        <div class="flex gap-1/3">
+          <sf-button-icon icon="archive" appearance="ghost" scheme="on-surface" aria-label="Archivio"></sf-button-icon>
+          <sf-button-icon icon="mark_email_unread" appearance="ghost" scheme="on-surface" aria-label="Contrassegna come non letto"></sf-button-icon>
+          <sf-button-icon icon="more_horiz" appearance="ghost" scheme="on-surface" aria-label="Altre azioni"></sf-button-icon>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">Azioni della riga dei messaggi: fino a tre icone e «⋯»; mettere Cancellare sotto «⋯«, senza conferma</span>
+    </div>
+  </div>
+</div>

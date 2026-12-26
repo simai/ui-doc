@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Color de marca" value="" swatches="#0b57d0|Azul SIMAI, #e8a33d|Logotipo, #1a7f37|Verde" target="#sample-empty" clearable></sf-input-color>
+    <div class="sample" id="sample-empty"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Bombas de agua para el hogar y el jardín</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Sin color seleccionado: se usa el color SIMAI</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Color de marca" value="#f2c94c" swatches="#0b57d0|Azul SIMAI, #e8a33d|Logotipo, #1a7f37|Verde" target="#sample-light" clearable></sf-input-color>
+    <div class="sample" id="sample-light"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Bombas de agua para el hogar y el jardín</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Color claro: texto oscuro en la cabecera y una explicación bajo el campo</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-color variant="brand" label="Color de marca" value="#1a7f37" target="#sample-dark" clearable></sf-input-color>
+    <div class="sample theme-dark bg-surface-page color-on-surface" id="sample-dark"><div class="sample-head"><b>Aquabur</b></div><div class="sample-cover">Bombas de agua para el hogar y el jardín</div></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Tema oscuro: el mismo color en la vista previa oscura</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="flex flex-col gap-1/2" aria-busy="true"><sf-skeleton size="1/2" width="30%"></sf-skeleton><sf-skeleton kind="rounded" height="a8"></sf-skeleton><sf-skeleton kind="rounded" height="b4"></sf-skeleton></div>
+    <figcaption class="text-1/2 color-on-surface-variant">Carga: el campo y la vista previa conservan su espacio</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-alert status="error" heading="No se ha guardado el diseño" supporting-text="El servidor no ha respondido. El sitio conserva los colores anteriores. Vuelve a pulsar «Guardar»."></sf-alert>
+    <figcaption class="text-1/2 color-on-surface-variant">Error al guardar: se conserva la selección y el sitio mantiene sus colores</figcaption>
+  </figure>
+</div>

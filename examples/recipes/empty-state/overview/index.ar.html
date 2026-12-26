@@ -1,0 +1,15 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page id="first-header" heading="المنتجات">
+      <sf-breadcrumbs slot="path" aria-label="مسار الصفحة" items='[{"label":"المتجر","href":"#shop"},{"label":"المنتجات"}]'></sf-breadcrumbs>
+      <div slot="actions" id="first-add" hidden><sf-button icon-start="add" text="إضافة منتج"></sf-button></div>
+    </sf-header-page>
+    <div id="first-empty" class="flex flex-col items-cross-center p-y-4 radius-surface border border-outline-variant">
+      <sf-empty-state id="first-state" kind="no-data" size="2" heading-level="2" heading="لا توجد منتجات بعد" text="أضف المنتج الأول ليبدأ المتجر باستقبال الطلبات.">
+        <sf-button slot="actions" icon-start="add" text="إضافة منتج"></sf-button>
+      </sf-empty-state>
+    </div>
+    <sf-list id="first-list" label="المنتجات" hidden></sf-list>
+    <div><sf-button id="first-reset" appearance="outline" scheme="on-surface" icon-start="restart_alt" text="البدء من جديد" hidden></sf-button></div>
+  </div>
+</div>

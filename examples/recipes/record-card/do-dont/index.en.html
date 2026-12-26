@@ -1,0 +1,35 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Do</b> — spell out a missing value: “Not specified”</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-description label="Do: missing value" empty-text="Not specified">
+          <script type="application/json" data-sf-settings>{"items": [{"label": "Type", "value": "Store"}, {"label": "Owner", "value": ""}]}</script>
+        </sf-list-description>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Don’t</b> — a dash leaves it unclear whether the value is missing or still loading</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-description label="Don’t: missing value">
+          <script type="application/json" data-sf-settings>{"items": [{"label": "Type", "value": "Store"}, {"label": "Owner", "value": ""}]}</script>
+        </sf-list-description>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>Do</b> — display details as text and offer an Edit action</span></figcaption>
+      <div class="flex-1 p-2">
+        <sf-list-description label="Do: record details">
+          <script type="application/json" data-sf-settings>{"items": [{"label": "Address", "value": "north-wind.example", "href": "#site"}, {"label": "Certificate", "value": "Valid through December 14", "status": "success"}]}</script>
+        </sf-list-description>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>Don’t</b> — don’t use read-only inputs to display details</span></figcaption>
+      <div class="flex-1 flex flex-col gap-2 p-2">
+        <sf-input label="Address" value="north-wind.example" readonly></sf-input>
+        <sf-input label="Certificate" value="Valid through December 14" readonly></sf-input>
+      </div>
+    </figure>
+  </div>
+</div>

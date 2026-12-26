@@ -1,0 +1,18 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list label="收件箱" loading></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">首次加载：骨架行与实际数据等高</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="empty-list" label="收件箱" empty-text="收件箱为空"></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">空状态：用一行文字说明暂无邮件</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-empty-state kind="error" size="1/2" heading="邮件加载失败" text="邮件服务器未响应，邮件仍然保留。"></sf-empty-state></div>
+    <figcaption class="text-1/2 color-on-surface-variant">出错：说明原因和邮件状态</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="box"><sf-list id="many-list" label="会话" group-by="day" no-wrap has-more></sf-list></div>
+    <figcaption class="text-1/2 color-on-surface-variant">内容较多：置顶会话在上方，并显示“待处理”和“加载更多”</figcaption>
+  </figure>
+</div>

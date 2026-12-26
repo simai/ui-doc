@@ -1,0 +1,17 @@
+<div class="flex flex-col gap-3">
+  <sf-alert-bar label="危险">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "disk", "level": "error", "text": "磁盘使用率已达 98%，网站即将无法写入文件或数据库。", "source": "服务器", "action": {"label": "释放空间", "href": "#disk"}}]}
+    </script>
+  </sf-alert-bar>
+  <sf-alert-bar label="警告">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "backup", "level": "warning", "text": "网站最近一次备份失败。", "source": "网上商店", "action": {"label": "查看备份", "href": "#backups"}, "acknowledge": {"label": "已读"}}]}
+    </script>
+  </sf-alert-bar>
+  <sf-alert-bar label="详情">
+    <script type="application/json" data-sf-settings>
+      {"items": [{"id": "update", "level": "info", "text": "管理面板 0.3.1 版本已发布。", "source": "更新", "action": {"label": "查看", "href": "#update"}}]}
+    </script>
+  </sf-alert-bar>
+</div>

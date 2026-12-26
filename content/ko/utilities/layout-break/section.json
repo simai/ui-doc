@@ -1,0 +1,7 @@
+{
+    "schema": "docara.section.v1",
+    "title": "레이아웃 나누기",
+    "navigation": {
+        "order": 20
+    }
+}

@@ -1,0 +1,12 @@
+<div class="flex flex-wrap gap-2">
+  <sf-button text="احذف القائمة" appearance="outline" status="danger" data-sf-modal-open="confirm-window-menu"></sf-button>
+</div>
+
+<sf-modal modal-id="confirm-window-menu" heading="حذف قائمة «الرئيسية»?" size="question">
+  <sf-confirm slot="content" id="confirm-window" appearance="window" status="danger"
+      question="حذف قائمة «الرئيسية»?" confirm-id="menu-1" accept-text="احذف القائمة"
+      consequence="30 أيام في سلة المهملات. يمكنك استعادة القائمة خلال ذلك الوقت.">
+    <p slot="description">سيتم إزالة القائمة من ثلاثة مواقع: shop, b2b و blog. رأيان يشيران إلى أنه سيعود إلى الافتراضي.</p>
+    <sf-checkbox slot="options" name="menu-now" label="احذف بشكل دائم دون الانتقال إلى سلة المهملات"></sf-checkbox>
+  </sf-confirm>
+</sf-modal>

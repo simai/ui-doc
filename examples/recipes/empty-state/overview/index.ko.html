@@ -1,0 +1,15 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page id="first-header" heading="상품">
+      <sf-breadcrumbs slot="path" aria-label="페이지 경로" items='[{"label":"상점","href":"#shop"},{"label":"상품"}]'></sf-breadcrumbs>
+      <div slot="actions" id="first-add" hidden><sf-button icon-start="add" text="상품 추가"></sf-button></div>
+    </sf-header-page>
+    <div id="first-empty" class="flex flex-col items-cross-center p-y-4 radius-surface border border-outline-variant">
+      <sf-empty-state id="first-state" kind="no-data" size="2" heading-level="2" heading="아직 상품이 없습니다" text="첫 상품을 추가하면 주문을 받을 수 있습니다.">
+        <sf-button slot="actions" icon-start="add" text="상품 추가"></sf-button>
+      </sf-empty-state>
+    </div>
+    <sf-list id="first-list" label="상품" hidden></sf-list>
+    <div><sf-button id="first-reset" appearance="outline" scheme="on-surface" icon-start="restart_alt" text="처음부터 시작" hidden></sf-button></div>
+  </div>
+</div>

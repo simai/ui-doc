@@ -1,0 +1,8 @@
+<form id="order" class="flex flex-col gap-2" novalidate>
+  <sf-input-choice id="delivery" name="delivery" label="Entrega" layout="list" value="pickup" hint="El plazo comienza al recibir el pago." items='[{"value":"courier","label":"Mensajería","caption":"Elige la franja de entrega. Te llamaremos una hora antes","price":"3,50 €","term":"2–3 días"},{"value":"pickup","label":"Punto de recogida","caption":"Más de 2000 puntos. Tienes siete días para recoger el pedido.","price":"1,50 €","term":"1–2 días","badge":"Mejor precio"},{"value":"self","label":"Recogida en el almacén","caption":"Calle del Almacén, 1, Madrid. De 9:00 a 20:00.","price":"Gratis","term":"hoy"},{"value":"post","label":"Correo postal","caption":"Temporalmente no disponible para bombas de más de 20 kg","disabled":true}]'></sf-input-choice>
+  <sf-input-choice id="payment" name="payment" label="Pago" layout="list" required items='[{"value":"card","label":"Tarjeta en línea","caption":"Tarjeta de débito, Visa, Mastercard","icon":"credit_card"},{"value":"sbp","label":"Transferencia inmediata","caption":"Escanea el código QR con la aplicación de tu banco","icon":"qr_code_2"},{"value":"cash","label":"Contra reembolso","caption":"Con tarjeta o en efectivo al recibir el pedido","icon":"payments"}]'></sf-input-choice>
+  <div class="flex flex-wrap items-cross-center gap-1/3">
+    <sf-button text="Realizar pedido" native-type="submit" form="order"></sf-button>
+    <span id="order-total" class="m-inline-start-auto weight-medium">Total 126,40 €</span>
+  </div>
+</form>

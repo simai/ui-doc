@@ -1,0 +1,38 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap items-cross-center gap-1">
+        <div class="flex items-cross-center gap-1/3"><span class="weight-medium">العناصر المحددة 3</span><sf-button appearance="ghost" scheme="on-surface" text="إلغاء التحديد"></sf-button></div>
+        <div class="flex flex-wrap gap-1/3">
+          <sf-button appearance="outline" scheme="on-surface" text="نشر"></sf-button>
+          <sf-button appearance="outline" scheme="on-surface" status="danger" icon-start="delete" text="حذف"></sf-button>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">العناصر المحددة N: يحل الصف مكان شريط الأدوات ويأتي الإجراء الحساس أخيرًا بزر ذي إطار</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-confirm status="danger" destructive appearance="card" size="1/2" question="حذف 3 أخبار?" consequence="ستُزال من الموقع ومن نتائج البحث. يمكنك استعادتها من سلة المحذوفات خلال 30 أيام." accept-text="حذف 3 أخبار" decline-text="إلغاء"></sf-confirm>
+      <span class="text-1/2 color-on-surface-variant">التأكيد: حدّد ما سيُحذف وإمكانية استعادته</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="neutral" icon="delete" heading="حُذف 3 أخبار" action-text="إلغاء" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">بعد الحذف: «تراجع»</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="warning" heading="حُذف 2 من 3" supporting-text="«ساعات العمل خلال العطلات» مثبت على الصفحة الرئيسية. ألغِ تثبيته أولًا." action-text="فتح" action="open" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">تعذّر حذف بعض العناصر: وضّح أيّها ولماذا</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex items-cross-center gap-1/2 p-1/2 radius-surface border border-outline-variant">
+        <sf-checkbox aria-label="تحديد رسالة «فاتورة № 118 لشهر نوفمبر»"></sf-checkbox>
+        <span class="grow min-w-0">ليلى منصور — فاتورة № 118 لشهر نوفمبر</span>
+        <div class="flex gap-1/3">
+          <sf-button-icon icon="archive" appearance="ghost" scheme="on-surface" aria-label="أرشفة"></sf-button-icon>
+          <sf-button-icon icon="mark_email_unread" appearance="ghost" scheme="on-surface" aria-label="تعليم كغير مقروء"></sf-button-icon>
+          <sf-button-icon icon="more_horiz" appearance="ghost" scheme="on-surface" aria-label="مزيد من الإجراءات"></sf-button-icon>
+        </div>
+      </div>
+      <span class="text-1/2 color-on-surface-variant">إجراءات صف الرسالة: حتى ثلاث أيقونات و «⋯»; حذف الرسالة داخل «⋯», دون تأكيد</span>
+    </div>
+  </div>
+</div>

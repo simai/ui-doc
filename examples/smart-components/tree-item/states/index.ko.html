@@ -1,0 +1,43 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4 items-cross-start">
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="펼쳐지고 말린 가지">
+          <sf-tree-item label="문서" open open-label="펼치기" close-label="접기">
+            <sf-tree-item label="계약서"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="이미지" open-label="펼치기" close-label="접기">
+            <sf-tree-item label="표지"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">open</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="대상 폴더" selection="one">
+          <sf-tree-item label="받은 편지함" value="inbox"></sf-tree-item>
+          <sf-tree-item label="보고서" value="reports" selected></sf-tree-item>
+          <sf-tree-item label="보관함" value="archive"></sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">selected (나무에 selection="one")</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="현재 페이지의 섹션">
+          <sf-tree-item label="가이드" icon="false" open open-label="펼치기" close-label="접기">
+            <sf-tree-item label="설치" icon="false" href="#tree-item-active-install"></sf-tree-item>
+            <sf-tree-item label="테마 디자인" icon="false" href="#tree-item-active-themes" active></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">active</span>
+    </div>
+    <div class="flex flex-col gap-2 min-w-0">
+      <sf-tree aria-label="접근 불가능한 폴더">
+          <sf-tree-item label="프로젝트" open-label="펼치기" close-label="접기">
+            <sf-tree-item label="사이트"></sf-tree-item>
+          </sf-tree-item>
+          <sf-tree-item label="임시 보관함" disabled open-label="펼치기" close-label="접기">
+            <sf-tree-item label="새 섹션"></sf-tree-item>
+          </sf-tree-item>
+        </sf-tree>
+      <span class="text-1/2 color-on-surface-variant">disabled</span>
+    </div>
+  </div>
+</div>

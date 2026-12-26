@@ -1,0 +1,7 @@
+{
+    "schema": "docara.section.v1",
+    "title": "인쇄",
+    "navigation": {
+        "order": 280
+    }
+}

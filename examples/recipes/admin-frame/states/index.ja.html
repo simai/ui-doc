@@ -1,0 +1,38 @@
+<div class="grid grid-col-1 cq-lg:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu lang="ja" data-menu="short" label="セクション" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content"><sf-skeleton lang="ja" size="1/2" width="20%"></sf-skeleton><sf-skeleton lang="ja" size="3" width="40%"></sf-skeleton><sf-list lang="ja" label="ページ" size="1/2" loading></sf-list></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">初回描画：メニューはサーバーが出力し、本文だけにスケルトンを表示</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu lang="ja" data-menu="short" label="セクション" appearance="navigation" current="orders"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page lang="ja" heading="注文"><sf-breadcrumbs lang="ja" slot="path" current="none" items='[{"label":"ショップ","href":"#shop"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state lang="ja" kind="no-data" size="1/2" icon="shopping_bag" heading="注文はまだありません。" text="購入者が最初に作成したときに、ここに表示されます。."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">空のセクション: フレームは場所に、コンテンツは最初の使用</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu lang="ja" data-menu="short" label="セクション" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page lang="ja" heading="ページ"><sf-breadcrumbs lang="ja" slot="path" current="none" items='[{"label":"サイト","href":"#site"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state lang="ja" kind="error" size="1/2" heading="ページをダウンロードできなかった。" text="サーバーは返信しません 他のセクションは動作します."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">エラー:メニューが動作し、エラーはコンテンツのみ</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu lang="ja" data-menu="admin" label="セクション" appearance="navigation" current="filters" search></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page lang="ja" heading="水のフィルター" count="36"><sf-breadcrumbs lang="ja" slot="path" current="none" items='[{"label":"カタログ","href":"#c"},{"label":"家とダッチのための設備","href":"#c1"},{"label":"水供給","href":"#c2"},{"label":"水の浄化","href":"#c3"},{"label":"フィルターとマスター","href":"#c4"}]'></sf-breadcrumbs></sf-header-page>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">長い道のり:長い道のり:長い道のり:長い道のり:長い道のり:長い道のり:長い道のり:長い道のり:長い道のり:長い道のり:長い道のり:長い道のり:長い道のり:長い道のり: 「…」</figcaption>
+  </figure>
+</div>

@@ -1,0 +1,20 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b> — 対象を明記し、削除ボタンを赤で示す</span></figcaption>
+      <div class="flex-1 p-2"><sf-confirm lang="ja" question="「12月の見積書.xlsx」を削除しますか？" accept-text="削除" status="danger" size="1/2"></sf-confirm></div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b> — 対象が分からない質問と「確認」ボタン</span></figcaption>
+      <div class="flex-1 p-2"><sf-confirm lang="ja" question="よろしいですか？" size="1/2"></sf-confirm></div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>良い例</b> — 自分用の設定はすぐに削除し、「元に戻す」を用意する</span></figcaption>
+      <div class="flex-1 p-2"><sf-toast lang="ja" icon="delete" title="フィルター「大口注文」を削除しました" action-text="元に戻す" action="undo"></sf-toast></div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>避けたい例</b> — 取り消せる操作でも毎回確認する</span></figcaption>
+      <div class="flex-1 p-2"><sf-confirm lang="ja" question="フィルター「大口注文」を削除しますか？" accept-text="削除" status="danger" size="1/2"></sf-confirm></div>
+    </figure>
+  </div>
+</div>

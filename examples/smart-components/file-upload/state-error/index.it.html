@@ -1,0 +1,9 @@
+<sf-file-upload link-text="Aggiungi file" text="" aria-label="Aggiungi file"></sf-file-upload>
+<script>
+(() => {
+  const upload = document.currentScript.previousElementSibling;
+  customElements.whenDefined('sf-file-upload').then(() => {
+    upload.setItems([{ name: 'archive.zip', fileSize: '8,1 MB', progress: 0, state: 'error', errorMessage: 'il server non ha risposto' }]);
+  });
+})();
+</script>

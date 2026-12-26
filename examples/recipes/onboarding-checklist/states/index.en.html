@@ -1,0 +1,43 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="Getting started, loading">
+        <h4 class="m-0 text-1 weight-medium">Getting started</h4>
+        <sf-progress-bar value="0" label="Getting started"></sf-progress-bar>
+        <sf-list data-state="loading" label="Setup tasks" loading></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Loading: skeleton rows and an empty progress bar</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="Getting started, initial state">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">Getting started</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">0 of 3</span></div>
+        <sf-progress-bar value="0" label="Getting started" value-text="0 of 3 tasks"></sf-progress-bar>
+        <sf-list data-state="none" label="Setup tasks"></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Start: 0 of 3, the progress bar is empty</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="Getting started, complete">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">Getting started</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">3 of 3</span></div>
+        <p class="m-0 text-1/2 color-on-surface-variant">All set — your site is live.</p>
+        <sf-progress-bar value="100" status="success" label="Getting started" value-text="3 of 3 tasks"></sf-progress-bar>
+        <div class="flex content-main-end"><sf-button appearance="ghost" scheme="on-surface" text="Hide checklist"></sf-button></div>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">All set: confirm success and offer Hide. The checklist won’t appear on the next sign-in</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading-level="4" icon="language" heading="No domain connected yet" text="Connect your domain so visitors can open your site at that address.">
+        <sf-button slot="actions" icon-start="add" text="Connect a domain"></sf-button>
+      </sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Task links to an empty section: explain first use and offer one action</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading-level="4" heading="Couldn’t load the checklist" text="Refresh the page or select Retry."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Error: the checklist didn’t load. Offer Retry”</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading-level="4" text="Your checkmarks are safe. The checklist will update when you’re back online."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Offline: preserve checkmarks and retry automatically</span>
+    </div>
+  </div>
+</div>

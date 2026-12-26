@@ -1,0 +1,31 @@
+<div class="grid grid-col-1 md:grid-col-2 gap-4 items-cross-start">
+  <div class="flex flex-col gap-2">
+    <sf-menu label="サーバーのセクション" appearance="navigation" collapse="none" items='[
+      {"id": "health", "label": "状態", "href": "#health", "icon": "monitor_heart", "status": "success"},
+      {"id": "address", "label": "アドレス", "href": "#address", "icon": "language", "status": "warning"},
+      {"id": "backup", "label": "バックアップ", "href": "#backup", "icon": "backup", "status": "error"},
+      {"id": "updates", "label": "更新", "href": "#updates", "icon": "update", "status": "info"},
+      {"id": "archive", "label": "アーカイブ", "href": "#archive", "icon": "inventory_2", "status": "neutral"}
+    ]'></sf-menu>
+    <span class="text-1/2 color-on-surface-variant">status: success, warning, error, info, neutral</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-menu label="サイト内のカウンターを表示するセクション" appearance="navigation" collapse="none" items='[
+      {"id": "journal", "label": "ログ", "href": "#journal", "icon": "history", "status": "warning", "count": 3},
+      {"id": "data", "label": "データ", "href": "#data", "icon": "database", "count": 12},
+      {"id": "mail", "label": "メール", "href": "#mail", "icon": "mail", "count": 120}
+    ]'></sf-menu>
+    <span class="text-1/2 color-on-surface-variant">count, ポイントとなく</span>
+  </div>
+</div>
+<script>
+(() => {
+  // 例はサイトの動作を彷彿させます。プレスが現在のページを移動させます。
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

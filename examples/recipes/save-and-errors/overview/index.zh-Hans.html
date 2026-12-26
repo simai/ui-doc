@@ -1,0 +1,31 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="answer" size="1/2" aria-label="模拟服务器响应" value="ok"
+    items='[{"value":"ok","label":"保存成功"},{"value":"errors","label":"3 个错误"},{"value":"conflict","label":"编辑冲突"},{"value":"offline","label":"网络断开"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g6">
+    <div class="flex flex-wrap items-cross-baseline gap-1/2">
+      <h3 class="m-0 text-2 weight-medium">秋季特卖</h3>
+      <span class="text-1/2 color-on-surface-variant">新闻 · 草稿 · 今天 14:05</span>
+    </div>
+    <div id="summary"></div>
+    <sf-tabs id="record-tabs" aria-label="记录分区" items='[{"id":"main","label":"基本设置"},{"id":"seo","label":"搜索"},{"id":"access","label":"访问权限"}]'>
+      <div slot="panel-0" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-title" name="title" label="标题" required default-value="秋季特卖"></sf-input>
+        <sf-input id="f-slug" name="slug" label="页面地址" required default-value="osennyaya-rasprodazha" hint="拉丁字母、数字和连字符。" text-end=".html"></sf-input>
+      </div>
+      <div slot="panel-1" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-seo-title" name="seo-title" label="搜索标题" default-value="秋季特卖" hint="最多 70 个字符。"></sf-input>
+        <sf-input id="f-seo-desc" name="seo-desc" label="搜索描述" required hint="一至两句话，最多 160 个字符。"></sf-input>
+      </div>
+      <div slot="panel-2" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-group" name="group" label="可见范围" default-value="所有访客"></sf-input>
+      </div>
+    </sf-tabs>
+    <div class="flex flex-col gap-1/2 m-top-2">
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button id="save" text="保存"></sf-button>
+        <sf-button id="cancel" appearance="ghost" scheme="on-surface" text="取消"></sf-button>
+      </div>
+      <p id="dirty" class="m-0 text-1/2 color-on-surface-variant" hidden>有未保存的更改</p>
+    </div>
+  </div>
+</div>

@@ -10,7 +10,7 @@ description: "Утилиты для штриховки и фоновых пол�
 ## Материалы раздела
 - [Цвет полос](/ru/utilities/stripes/stripes-color/)
 - [Размер полосок](/ru/utilities/stripes/stripes-size/)
-- [Полосы](/ru/utilities/stripes/)
+- [Полосы](/ru/utilities/stripes/stripes/)
 
 ## Связанные категории
 - [Фоны](/ru/utilities/background/)

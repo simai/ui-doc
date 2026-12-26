@@ -1,0 +1,31 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="answer" size="1/2" aria-label="Resposta do servidor" value="ok"
+    items='[{"value":"ok","label":"Save Successs"},{"value":"errors","label":"3 erros"},{"value":"conflict","label":"Edição em conflito"},{"value":"offline","label":"Offline"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g6">
+    <div class="flex flex-wrap items-cross-baseline gap-1/2">
+      <h3 class="m-0 text-2 weight-medium">Venda outono</h3>
+      <span class="text-1/2 color-on-surface-variant">Notícias · Projeto · Atualizado hoje às 14:05</span>
+    </div>
+    <div id="summary"></div>
+    <sf-tabs id="record-tabs" aria-label="Seções de registro" items='[{"id":"main","label":"Geral"},{"id":"seo","label":"Buscar"},{"id":"access","label":"Acesso"}]'>
+      <div slot="panel-0" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-title" name="title" label="Título" required default-value="Venda outono"></sf-input>
+        <sf-input id="f-slug" name="slug" label="URL da página" required default-value="promocao-de-outono" hint="Letras A–Z, números e hífens." text-end=".html"></sf-input>
+      </div>
+      <div slot="panel-1" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-seo-title" name="seo-title" label="Título da pesquisa" default-value="Venda outono" hint="Até 70 caracteres."></sf-input>
+        <sf-input id="f-seo-desc" name="seo-desc" label="Descrição da pesquisa" required hint="Uma ou duas frases, até 160 caracteres."></sf-input>
+      </div>
+      <div slot="panel-2" class="flex flex-col gap-1 p-top-1">
+        <sf-input id="f-group" name="group" label="Visível para" default-value="Todos os visitantes"></sf-input>
+      </div>
+    </sf-tabs>
+    <div class="flex flex-col gap-1/2 m-top-2">
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button id="save" text="Salvar"></sf-button>
+        <sf-button id="cancel" appearance="ghost" scheme="on-surface" text="Cancelar"></sf-button>
+      </div>
+      <p id="dirty" class="m-0 text-1/2 color-on-surface-variant" hidden>Você tem mudanças não salvas</p>
+    </div>
+  </div>
+</div>

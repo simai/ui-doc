@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3 items-cross-center"><sf-button appearance="tonal" scheme="primary" icon-start="filter_list" text="Filtri · 2"></sf-button><sf-tag text="Pagato" closable></sf-tag><sf-tag text="Corriere" closable></sf-tag><sf-button appearance="ghost" scheme="on-surface" text="Ripristina"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Filtro attivo: mostra il numero di condizioni e le relative etichette</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="nothing-found" size="1/2" heading="Nessun ordine" text="Nessun ordine corrisponde a questi filtri. Rimuovere una condizione."><sf-button slot="actions" appearance="outline" scheme="on-surface" text="Cancella filtri"></sf-button></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Nessun risultato: filtri trasparenti</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="Mostra gli ordini" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Ripristina"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Applicazione: il pulsante è occupato</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="Mostra 12 ordini"></sf-button><sf-button appearance="ghost" scheme="on-surface" text="Ripristina"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Conta il risultato sul pulsante</span>
+    </div>
+  </div>
+</div>

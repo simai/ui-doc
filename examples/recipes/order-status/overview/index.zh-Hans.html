@@ -1,0 +1,21 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="order-state" size="1/2" aria-label="服务器返回的状态" value="shipping"
+    items='[{"value":"packed","label":"已备货"},{"value":"shipping","label":"配送中"},{"value":"late","label":"延迟"},{"value":"cancelled","label":"已取消"},{"value":"done","label":"已签收"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1/4">
+    <h3 class="m-0 text-2 weight-medium">订单 48215</h3>
+    <p class="m-0 text-1/2 color-on-surface-variant">11 月 12 日 · ¥507 · 快递配送</p>
+  </div>
+  <div id="order-notice"></div>
+  <div class="query-container">
+    <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">订单进度</h4>
+        <sf-steps id="order-steps" layout="column" aria-label="订单状态"></sf-steps>
+      </div>
+      <div class="flex flex-col gap-1 min-w-0">
+        <h4 class="m-0 text-1 weight-medium">历史记录</h4>
+        <sf-list-timeline id="order-history" now="2026-11-14T15:00:00+08:00" collapse="3" label="订单历史"></sf-list-timeline>
+      </div>
+    </div>
+  </div>
+</div>

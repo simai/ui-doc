@@ -1,0 +1,25 @@
+<div class="grid grid-col-1 cq-md:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="기간" presets="today,yesterday,last-7-days,last-30-days,this-month,last-month" locale="ko"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">기간 미선택: 필드에 현재 언어의 날짜 형식을 표시합니다</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="기간" start-value="2024-09-01" end-value="2026-11-14" invalid error-message="최대 1년까지 선택할 수 있습니다. 2년 분량은 ‘요약’에서 확인하세요’." locale="ko"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">오류 : 1년 이상의 기간</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-input-date range label="기간" start-value="2026-10-01" end-value="2026-10-31" readonly locale="ko"></sf-input-date>
+    <figcaption class="text-1/2 color-on-surface-variant">읽기 전용: 보고서가 기간을 정하므로 달력을 열지 않습니다</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="tiles" aria-busy="true">
+      <div class="flex flex-col gap-1/4 p-1 radius-surface border border-outline-variant"><sf-skeleton size="1/2" width="40%"></sf-skeleton><sf-skeleton size="2" width="60%"></sf-skeleton></div>
+      <div class="flex flex-col gap-1/4 p-1 radius-surface border border-outline-variant"><sf-skeleton size="1/2" width="40%"></sf-skeleton><sf-skeleton size="2" width="60%"></sf-skeleton></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">다시 계산하는 동안 수치가 들어갈 자리에 같은 크기의 스켈레톤을 표시합니다</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <sf-empty-state kind="nothing-found" size="1/2" heading="이 기간 동안 주문이 없습니다." text="더 긴 기간 또는 "지난 달"을 선택합니다.»."></sf-empty-state>
+    <figcaption class="text-1/2 color-on-surface-variant">빈 시간 : 아무것도 없습니다 - 무엇을해야하는지</figcaption>
+  </figure>
+</div>

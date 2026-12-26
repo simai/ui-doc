@@ -1,0 +1,8 @@
+<form id="choice-form" class="flex flex-col gap-4">
+  <sf-input-choice layout="list" label="Delivery" name="delivery" required items='[{"value": "courier", "label": "Courier", "caption": "We will deliver within your preferred time slot", "price": "RUB 350", "term": "2–3 days"}, {"value": "pickup", "label": "Pickup location", "caption": "More than 2,000 locations nationwide", "price": "RUB 150", "term": "1–2 days"}]'></sf-input-choice>
+  <sf-input-choice label="Backup destination" name="targets" multiple value="local" items='[{"value": "local", "label": "This server", "caption": "Fast, but backups are lost if the server fails"}, {"value": "s3", "label": "Storage S3", "caption": "Separate from the server"}]'></sf-input-choice>
+  <div class="flex gap-2">
+    <sf-button native-type="submit" text="Submit"></sf-button>
+    <sf-button native-type="reset" appearance="outline" scheme="on-surface" text="Reset"></sf-button>
+  </div>
+</form>

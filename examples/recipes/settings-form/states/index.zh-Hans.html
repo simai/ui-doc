@@ -1,0 +1,20 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-input label="网站名称" required invalid default-value="" error-message="请输入网站名称，此名称会显示在浏览器标签页和搜索结果中"></sf-input>
+      <span class="text-1/2 color-on-surface-variant">字段错误：在字段下说明需要修正的内容</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button text="保存" loading></sf-button><sf-button appearance="ghost" scheme="on-surface" text="取消" disabled></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">正在保存：按钮忙碌，无法重复点击</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="success" heading="设置已保存" supporting-text="访客会立即看到更改。"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">已保存：给出简短确认</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="未保存" supporting-text="服务器未响应。更改仍保留在表单中。" action-text="重试" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">保存失败：保留所有更改</span>
+    </div>
+  </div>
+</div>

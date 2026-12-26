@@ -1,0 +1,11 @@
+<div id="cart" class="flex flex-col gap-1 max-w-g8">
+  <h3 id="cart-heading" class="m-0 text-2 weight-medium" tabindex="-1">장바구니</h3>
+  <div class="flex flex-wrap items-cross-center gap-1 p-y-1/2 border-bottom-1 border-bottom-solid border-outline-variant">
+    <sf-checkbox id="cart-all" label="모두 선택"></sf-checkbox>
+    <span class="grow"></span>
+    <sf-button id="cart-delete" size="1/2" appearance="ghost" scheme="on-surface" icon-start="delete" text="선택 항목 삭제" disabled></sf-button>
+  </div>
+  <div id="cart-groups" class="flex flex-col gap-1"></div>
+  <sf-empty-state id="cart-empty" kind="no-data" size="1/2" heading="장바구니가 비어 있습니다" text="카탈로그에서 상품을 추가하면 여기에 표시됩니다" hidden></sf-empty-state>
+  <div id="cart-summary" class="flex content-main-between gap-1 weight-medium" role="status"></div>
+</div>

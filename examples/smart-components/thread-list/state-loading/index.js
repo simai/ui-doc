@@ -4,7 +4,8 @@ const initialize = async () => {
   const list = document.querySelector('#thread-list-loading');
   if (!list || list.dataset.exampleReady === 'true') return;
   list.dataset.exampleReady = 'true';
-  list.setLoading(true);
+  await list.whenRendered();
+  list.loading = true;
 };
 
 initialize();

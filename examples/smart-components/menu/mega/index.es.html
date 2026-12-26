@@ -1,0 +1,53 @@
+<div style="min-block-size: var(--sf-g6)">
+<sf-header-site collapse="md">
+  <a slot="brand" href="#home"><span class="weight-medium">Tecnoindustria</span></a>
+  <sf-menu id="row-region" label="Secciones del sitio" orientation="horizontal" appearance="navigation" overflow="more" collapse="none" open-on="click" current="console" items='[
+    {"id": "catalog", "label": "Catálogo", "href": "#catalog", "region": "catalog", "children": [
+      {"id": "pumps", "label": "Equipos de bombeo", "href": "#pumps", "children": [
+        {"id": "centrifugal", "label": "Bombas centrífugas", "href": "#centrifugal", "children": [
+          {"id": "console", "label": "De bancada", "href": "#console"},
+          {"id": "multistage", "label": "Multietapa", "href": "#multistage"},
+          {"id": "monoblock", "label": "Monobloque", "href": "#monoblock"}
+        ]},
+        {"id": "drainage", "label": "De drenaje y aguas residuales", "href": "#drainage", "children": [
+          {"id": "drain", "label": "De drenaje", "href": "#drain"},
+          {"id": "sewage", "label": "De aguas residuales", "href": "#sewage"}
+        ]},
+        {"id": "stations", "label": "Estaciones de bombeo", "href": "#stations"}
+      ]},
+      {"id": "valves", "label": "Accesorios de tuberías", "href": "#valves", "children": [
+        {"id": "gate", "label": "Válvulas de compuerta", "href": "#gate"},
+        {"id": "ball", "label": "Válvulas de bola", "href": "#ball"},
+        {"id": "check", "label": "Válvulas de retención", "href": "#check"}
+      ]},
+      {"id": "heat", "label": "Intercambiadores de calor", "href": "#heat"},
+      {"id": "parts", "label": "Repuestos y consumibles", "href": "#parts"}
+    ]},
+    {"id": "services", "label": "Servicios", "href": "#services", "children": [
+      {"id": "selection", "label": "Selección de equipos", "href": "#selection"},
+      {"id": "mount", "label": "Instalación y puesta en marcha", "href": "#mount"},
+      {"id": "service", "label": "Mantenimiento", "href": "#service"}
+    ]},
+    {"id": "projects", "label": "Proyectos", "href": "#projects"},
+    {"id": "about", "label": "Sobre la empresa", "href": "#about", "children": [
+      {"id": "history", "label": "Historial", "href": "#history"},
+      {"id": "jobs", "label": "Empleo", "href": "#jobs"},
+      {"id": "details", "label": "Datos de la empresa", "href": "#details"}
+    ]},
+    {"id": "partners", "label": "Para colaboradores", "href": "#partners"},
+    {"id": "news", "label": "Noticias", "href": "#news"},
+    {"id": "contacts", "label": "Contacto", "href": "#contacts"}
+  ]'></sf-menu>
+</sf-header-site>
+</div>
+<script>
+(() => {
+  // El ejemplo se comporta como un sitio: una prensa mueve la página actual.
+  const root = document.currentScript.previousElementSibling;
+  const menus = root.matches('sf-menu') ? [root] : root.querySelectorAll('sf-menu');
+  menus.forEach((menu) => menu.addEventListener('sf-menu-navigate', (event) => {
+    event.preventDefault();
+    menu.setAttribute('current', event.detail.id);
+  }));
+})();
+</script>

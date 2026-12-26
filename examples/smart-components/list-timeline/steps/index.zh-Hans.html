@@ -1,0 +1,14 @@
+<div class="query-container"><div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+  <div class="flex flex-col gap-2">
+    <sf-list-timeline now="2026-10-27T12:00:00+08:00" group="none" label="订单 4815">
+      <script type="application/json" data-sf-settings>{"items": [{"id": "paid", "state": "done", "time": "2026-10-25T10:12:00+08:00", "title": "已付款"}, {"id": "packed", "state": "done", "time": "2026-10-26T15:40:00+08:00", "title": "已在仓库备货"}, {"id": "road", "state": "current", "time": "2026-10-27T09:05:00+08:00", "title": "运输中", "text": "预计送达时间为 18:00"}, {"id": "given", "state": "upcoming", "title": "已签收"}]}</script>
+    </sf-list-timeline>
+    <span class="text-1/2 color-on-surface-variant">圆点：已完成、当前、待完成</span>
+  </div>
+  <div class="flex flex-col gap-2">
+    <sf-list-timeline now="2026-10-27T12:00:00+08:00" group="none" label="站点迁移">
+      <script type="application/json" data-sf-settings>{"items": [{"id": "copy", "state": "done", "icon": "content_copy", "time": "2026-10-27T08:00:00+08:00", "title": "复制文件"}, {"id": "db", "state": "current", "status": "warning", "icon": "database", "time": "2026-10-27T11:20:00+08:00", "title": "迁移数据库", "text": "慢于平常"}, {"id": "dns", "state": "upcoming", "icon": "dns", "title": "更换地址"}]}</script>
+    </sf-list-timeline>
+    <span class="text-1/2 color-on-surface-variant">图标和状态 warning 用于当前阶段</span>
+  </div>
+</div></div>

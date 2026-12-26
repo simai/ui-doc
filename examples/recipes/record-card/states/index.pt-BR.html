@@ -1,0 +1,27 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card" aria-busy="true" aria-label="Carregando detalhes">
+        <sf-skeleton kind="text" width="30%"></sf-skeleton>
+        <sf-skeleton kind="text" count="4"></sf-skeleton>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">Loading: um espaço reservado preenche a seção</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description empty-text="Não especificado">
+        <script type="application/json" data-sf-settings>{"items": [{"label": "Endereço", "value": "north-wind.example"}, {"label": "Responsável", "value": ""}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">Valor em falta: “Não especificado” em vez de um traço</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-description>
+        <script type="application/json" data-sf-settings>{"items": [{"label": "Certificado", "value": "Expirou em 2 de novembro", "status": "error", "hint": "Os visitantes veem um aviso ao abrir o site"}, {"label": "Backup", "value": "Nenhum backup hoje", "status": "warning"}]}</script>
+      </sf-list-description>
+      <span class="text-1/2 color-on-surface-variant">Problema: mostrar o status e uma explicação na linha</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="Você não tem acesso a este site" text="Peça ao proprietário do site para adicioná-lo à equipe."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Acesso negado: explique o próximo passo</span>
+    </div>
+  </div>
+</div>

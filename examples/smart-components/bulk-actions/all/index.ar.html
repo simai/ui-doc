@@ -1,0 +1,7 @@
+<div class="flex flex-col gap-2">
+  <div class="p-2 radius-2 bg-surface-container color-on-surface-variant">هذه الصفحة تعرض 12 أوامر الخروج من 240 مطابقة «في انتظار الدفع«. الكل 12.</div>
+  <sf-bulk-actions id="bulk-all" place="inline" count="12" page-count="12" total="240">
+    <script type="application/json" data-sf-settings>{"actions": [{"id": "remind", "text": "إرسال تذكير الدفع", "icon": "mail"}, {"id": "cancel", "text": "إلغاء أوامر", "icon": "block"}]}</script>
+  </sf-bulk-actions>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="bulk-all-said" role="status"></p>
+</div>

@@ -1,0 +1,16 @@
+<div class="query-container">
+  <div class="grid grid-col-1 gap-4">
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="Schritte in einer Zeile" layout="row" items='[{"label":"Warenkorb"},{"label":"Lieferung"},{"label":"Zahlung"},{"label":"Bestätigung"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="row"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="Schritte untereinander" layout="column" items='[{"label":"Warenkorb","text":"3 Artikel"},{"label":"Lieferung","text":"Kurierdienst, 12. November"},{"label":"Zahlung","text":"Per Karte oder auf Rechnung"},{"label":"Bestätigung"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="column"</span>
+    </div>
+    <div class="flex flex-col gap-1 min-w-0">
+      <sf-steps aria-label="Schrittzähler" layout="count" items='[{"label":"Warenkorb"},{"label":"Lieferung"},{"label":"Zahlung"},{"label":"Bestätigung"}]' current="1"></sf-steps>
+      <span class="text-1/2 color-on-surface-variant">layout="count"</span>
+    </div>
+  </div>
+</div>

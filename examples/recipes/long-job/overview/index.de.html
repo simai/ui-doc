@@ -1,0 +1,13 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented id="job-state" size="1/2" aria-label="Vorgangszustand" value="running"
+    items='[{"value":"running","label":"Läuft"},{"value":"unknown","label":"Umfang unbekannt"},{"value":"partial","label":"Mit Fehlern"},{"value":"failed","label":"Fehlgeschlagen"},{"value":"done","label":"Fertig"}]'></sf-segmented></div>
+  <div id="job-place" class="max-w-g8">
+    <sf-progress-run id="job" label="Artikelimport aus „Preisliste_November.xlsx“" caption="Katalog „Elektronik“ · gestartet um 14:02 Uhr"
+      unit="Artikel" cancelable pausable minimizable retryable hideable></sf-progress-run>
+  </div>
+  <p id="job-hidden" class="m-0 text-1/2 color-on-surface-variant" hidden>Karte ausgeblendet. Der Vorgang bleibt im Importprotokoll.</p>
+  <p id="job-live" class="sr-only" role="status"></p>
+  <div id="job-corner" class="job-corner" hidden>
+    <sf-progress-run id="job-notice" look="notice" label="Artikelimport" unit="Artikel" cancelable></sf-progress-run>
+  </div>
+</div>

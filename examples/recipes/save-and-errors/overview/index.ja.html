@@ -1,0 +1,31 @@
+<div class="flex flex-col gap-2">
+  <div class="flex"><sf-segmented lang="ja" id="answer" size="1/2" aria-label="サーバーの応答" value="ok"
+    items='[{"value":"ok","label":"保存される"},{"value":"errors","label":"3 ミス"},{"value":"conflict","label":"外国のパッケージ"},{"value":"offline","label":"つながりなし"}]'></sf-segmented></div>
+  <div class="flex flex-col gap-1 max-w-g6">
+    <div class="flex flex-wrap items-cross-baseline gap-1/2">
+      <h3 class="m-0 text-2 weight-medium">秋のセール</h3>
+      <span class="text-1/2 color-on-surface-variant">ニュース · 下書き · 本日 14:05 更新</span>
+    </div>
+    <div id="summary"></div>
+    <sf-tabs lang="ja" id="record-tabs" aria-label="レコードのセクション" items='[{"id":"main","label":"基本"},{"id":"seo","label":"検索"},{"id":"access","label":"アクセス"}]'>
+      <div slot="panel-0" class="flex flex-col gap-1 p-top-1">
+        <sf-input lang="ja" id="f-title" name="title" label="見出し" required default-value="秋のセール"></sf-input>
+        <sf-input lang="ja" id="f-slug" name="slug" label="ページの URL" required default-value="osennyaya-rasprodazha" hint="ラテン語の文字、数字、デフス." text-end=".html"></sf-input>
+      </div>
+      <div slot="panel-1" class="flex flex-col gap-1 p-top-1">
+        <sf-input lang="ja" id="f-seo-title" name="seo-title" label="検索タイトル" default-value="秋のセール" hint="前 70 標識."></sf-input>
+        <sf-input lang="ja" id="f-seo-desc" name="seo-desc" label="検索結果に表示する説明" required hint="1～2件の提案、 160 標識."></sf-input>
+      </div>
+      <div slot="panel-2" class="flex flex-col gap-1 p-top-1">
+        <sf-input lang="ja" id="f-group" name="group" label="公開範囲" default-value="すべての訪問者"></sf-input>
+      </div>
+    </sf-tabs>
+    <div class="flex flex-col gap-1/2 m-top-2">
+      <div class="flex flex-wrap gap-1/3">
+        <sf-button lang="ja" id="save" text="保存する"></sf-button>
+        <sf-button lang="ja" id="cancel" appearance="ghost" scheme="on-surface" text="キャンセル"></sf-button>
+      </div>
+      <p id="dirty" class="m-0 text-1/2 color-on-surface-variant" hidden>保存されていない変更があります</p>
+    </div>
+  </div>
+</div>

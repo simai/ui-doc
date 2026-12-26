@@ -1,0 +1,28 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-data" size="1/2" heading="Keine neuen Benachrichtigungen" text="Hier erscheinen Ereignisse von Websites und Servern."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Ohne Anlass erscheint keine Meldung. In der Zentrale erscheint ein leerer Zustand.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button loading text="Speichern"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Die Schaltfläche zeigt den laufenden Vorgang, während die Anfrage verarbeitet wird.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert status="error" heading="Bestellungen konnten nicht geladen werden" supporting-text="Der Server antwortet nicht. Auf der Seite steht der Datenstand von 14:20 Uhr." action-text="Erneut versuchen" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">Beim Seitenfehler bietet der Hinweis „Erneut versuchen“ an.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="error" heading="E-Mail nicht gesendet" supporting-text="ivanova@ ist keine vollständige E-Mail-Adresse." action-text="Korrigieren" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Eine fehlgeschlagene Aktion bleibt bis zum Schließen sichtbar.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast status="success" heading="Datensatz gespeichert" action-text="Rückgängig" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">Eine Erfolgsmeldung verschwindet nach fünf Sekunden.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button id="many" appearance="outline" scheme="on-surface" text="Fünf Meldungen nacheinander"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">Bis zu vier Meldungen bleiben sichtbar. Wiederholungen erhöhen einen Zähler.</span>
+    </div>
+  </div>
+</div>

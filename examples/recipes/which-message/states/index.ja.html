@@ -1,0 +1,28 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state lang="ja" kind="no-data" size="1/2" heading="新しい通知はありません。" text="サイトやサーバーのイベントが表示されます。."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">空:理由がない - メッセージがない; 中心に空の状態</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button lang="ja" loading text="保存する"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">待機:ボタンが動作し、浮かぶボタンではなく「保存する」…」</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-alert lang="ja" status="error" heading="注文はダウンロードできません。" supporting-text="サーバーは返信しません. ページ上のデータ - に 14:20." action-text="再試行" action="retry"></sf-alert>
+      <span class="text-1/2 color-on-surface-variant">ページのエラー: 通知「繰り返す」</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast lang="ja" status="error" heading="手紙は送られていない。" supporting-text="アドレス ivanova@ 郵便物とは似ていない。." action-text="修正" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">エラーの反応: クロスティックまで</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-toast lang="ja" status="success" heading="記録保存" action-text="キャンセルする" action="undo" closable duration="0"></sf-toast>
+      <span class="text-1/2 color-on-surface-variant">成功:一人で走る 5 秒</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <div class="flex flex-wrap gap-1/3"><sf-button lang="ja" id="many" appearance="outline" scheme="on-surface" text="5 連続回答"></sf-button></div>
+      <span class="text-1/2 color-on-surface-variant">数:見える4、繰り返すことは増えず、計算される</span>
+    </div>
+  </div>
+</div>

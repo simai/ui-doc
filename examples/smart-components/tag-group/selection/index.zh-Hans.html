@@ -1,0 +1,20 @@
+<div class="flex flex-col gap-4">
+  <div class="flex flex-col gap-2">
+    <span class="text-1/2 color-on-surface-variant">selection="one"</span>
+    <sf-tag-group id="tag-group-show" selection="one" aria-label="显示">
+      <sf-tag kind="checkbox" key="all" text="全部"></sf-tag>
+      <sf-tag kind="checkbox" key="new" text="新增" active></sf-tag>
+      <sf-tag kind="checkbox" key="mine" text="我的"></sf-tag>
+    </sf-tag-group>
+  </div>
+  <div class="flex flex-col gap-2">
+    <span class="text-1/2 color-on-surface-variant">selection="many"</span>
+    <sf-tag-group id="tag-group-status" selection="many" aria-label="订单状态">
+      <sf-tag kind="checkbox" key="paid" text="已付款" active></sf-tag>
+      <sf-tag kind="checkbox" key="sent" text="已发货"></sf-tag>
+      <sf-tag kind="checkbox" key="done" text="已送达"></sf-tag>
+      <sf-tag kind="checkbox" key="back" text="退货"></sf-tag>
+    </sf-tag-group>
+  </div>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="tag-group-chosen" role="status"></p>
+</div>

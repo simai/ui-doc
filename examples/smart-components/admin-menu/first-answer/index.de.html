@@ -1,0 +1,38 @@
+<div class="page-menu">
+  <sf-admin-menu lang="de" aria-label="Administrationsmenü">
+    <script type="application/json" data-sf-settings>
+      {"first-answer": {
+        "revision": "1",
+        "current": "sites",
+        "items": [
+          {"key": "sites", "kind": "page", "level": "site", "label": "Websites", "icon": "language", "href": "#/sites"},
+          {"key": "server", "kind": "root", "level": "site", "label": "Server", "icon": "dns", "children": [
+            {"key": "server.services", "kind": "page", "level": "site", "label": "Dienste", "icon": "settings_applications", "href": "#/server/services"}
+          ]}
+        ],
+        "context": {
+          "title": "example.ru",
+          "subtitle": "PHP 8.3",
+          "status": {"text": "In Betrieb", "status": "success"},
+          "back": {"label": "Alle Websites", "href": "#/sites"},
+          "groups": [
+            {"label": null, "items": [
+              {"key": "site.overview", "label": "Übersicht", "href": "#/sites/example", "icon": "dashboard"},
+              {"key": "site.files", "label": "Dateien", "href": "#/sites/example/files", "icon": "folder"},
+              {"key": "site.backups", "label": "Sicherungen", "href": "#/sites/example/backups", "icon": "backup", "badge": {"text": "1", "status": "error"}}
+            ]},
+            {"label": "Erweitert", "items": [
+              {"key": "site.php", "label": "PHP und Webserver", "href": "#/sites/example/php", "icon": "code"}
+            ]}
+          ],
+          "current": "site.overview"
+        },
+        "person": {"name": "Anna Becker", "language": "de", "languages": [{"code": "de", "native": "Deutsch", "english": "German"}]}
+      }}
+    </script>
+  </sf-admin-menu>
+  <div class="page-content">
+    <p class="page-title">example.ru</p>
+    <p class="m-0 color-on-surface-variant">Das Menü verwendet die in der Seite eingebettete Serverantwort und erscheint ohne Platzhalter oder verbundene Schnittstelle.</p>
+  </div>
+</div>

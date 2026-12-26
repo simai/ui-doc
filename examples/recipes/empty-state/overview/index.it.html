@@ -1,0 +1,15 @@
+<div data-sf-density="compact">
+  <div class="flex flex-col gap-3">
+    <sf-header-page id="first-header" heading="Prodotti">
+      <sf-breadcrumbs slot="path" aria-label="Pangrattato" items='[{"label":"Negozio","href":"#shop"},{"label":"Prodotti"}]'></sf-breadcrumbs>
+      <div slot="actions" id="first-add" hidden><sf-button icon-start="add" text="Aggiungi prodotto"></sf-button></div>
+    </sf-header-page>
+    <div id="first-empty" class="flex flex-col items-cross-center p-y-4 radius-surface border border-outline-variant">
+      <sf-empty-state id="first-state" kind="no-data" size="2" heading-level="2" heading="Nessun prodotto ancora" text="Aggiungi il tuo primo prodotto per iniziare ad accettare gli ordini.">
+        <sf-button slot="actions" icon-start="add" text="Aggiungi prodotto"></sf-button>
+      </sf-empty-state>
+    </div>
+    <sf-list id="first-list" label="Prodotti" hidden></sf-list>
+    <div><sf-button id="first-reset" appearance="outline" scheme="on-surface" icon-start="restart_alt" text="Ricomincia" hidden></sf-button></div>
+  </div>
+</div>

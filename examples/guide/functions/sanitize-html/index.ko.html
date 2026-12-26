@@ -1,0 +1,5 @@
+<div class="flex flex-col gap-3">
+  <label class="sf-textarea sf-textarea--size-1 sf-textarea--bordered flex flex-col"><span class="sf-textarea-label flex"><span class="sf-textarea-text">서버 응답의 HTML</span></span><textarea id="sanitize-source" class="transition" name="html" rows="4"><p>주문 <b>2041</b>번이 <a href="https://simai.io/">접수되었습니다</a>.</p><script type="application/json">{"internal":true}</script><a href="ftp://example.com/archive">보관 자료</a></textarea></label>
+  <div class="flex"><sf-button id="sanitize-run" text="정리 후 삽입" appearance="outline"></sf-button></div>
+  <div id="sanitize-output" class="p-3 radius-3 bg-surface-container" aria-live="polite"></div>
+</div>

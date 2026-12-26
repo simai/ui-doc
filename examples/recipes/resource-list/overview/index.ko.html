@@ -1,0 +1,14 @@
+<div class="flex flex-col gap-3" data-sf-density="compact">
+  <sf-header-page heading="사이트" count="9">
+    <sf-breadcrumbs slot="path" aria-label="페이지 경로" items='[{"label":"호스팅","href":"#hosting"},{"label":"사이트"}]'></sf-breadcrumbs>
+    <sf-button slot="actions" appearance="outline" scheme="on-surface" icon-start="download" text="내보내기"></sf-button>
+    <sf-button slot="actions" icon-start="add" text="사이트 만들기"></sf-button>
+  </sf-header-page>
+  <div class="flex flex-col md:flex-row gap-2 md:items-cross-center">
+    <sf-input id="sites-search" root-class="flex-1 min-w-0" input-type="search" icon-start="search" placeholder="이름 또는 도메인" aria-label="사이트 검색"></sf-input>
+    <sf-segmented id="sites-state" aria-label="표시할 사이트" value="all" items='[{"value":"all","label":"전체","count":9},{"value":"problems","label":"문제가 있는 사이트","count":4}]'></sf-segmented>
+  </div>
+  <sf-list id="sites" label="사이트">
+    <sf-empty-state slot="empty" id="sites-empty" kind="nothing-found" size="1/2" heading-level="3" text="검색어를 변경하거나 모든 사이트를 표시하세요."></sf-empty-state>
+  </sf-list>
+</div>

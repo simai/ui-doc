@@ -1,0 +1,22 @@
+<div data-sf-overlay-container>
+  <div class="flex flex-col gap-2 p-3 radius-3 bg-surface-container" data-sf-drawer-dock-host>
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-blocks">
+        <span class="sf-button-text-container">区块</span>
+      </button>
+      <button type="button" class="sf-button sf-button--default sf-button--primary sf-button--size-1" data-drawer="toggle" aria-controls="drawer-example-properties">
+        <span class="sf-button-text-container">属性</span>
+      </button>
+    </div>
+    <h3 class="m-0">编辑器中的页面</h3>
+    <p class="m-0">打开两个面板。在宽屏上，页面会让出空间，内容仍完整可见；在窄屏上，面板覆盖在页面上方。</p>
+    <p class="m-0">没有遮罩，也不锁定焦点。面板打开时仍可继续操作页面。</p>
+    <p class="m-0">全屏打开示例，可观察页面如何为面板让出空间。</p>
+  </div>
+  <sf-drawer lang="zh-Hans" id="drawer-example-blocks" docked placement="inline-start" size="1/2" heading="区块">
+    <p class="m-0">区块库。</p>
+  </sf-drawer>
+  <sf-drawer lang="zh-Hans" id="drawer-example-properties" docked placement="inline-end" size="1/2" heading="属性">
+    <p class="m-0">所选区块的属性。</p>
+  </sf-drawer>
+</div>

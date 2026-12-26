@@ -1,0 +1,24 @@
+<div class="look" data-sf-density="compact">
+  <div class="flex flex-col gap-1 min-w-0">
+    <sf-input-color id="brand" variant="brand" label="لون العلامة التجارية" name="brand" value="#0b57d0" swatches="#0b57d0|أزرق SIMAI, #e8a33d|الشعار, #1a7f37|أخضر" target="#sample" clearable></sf-input-color>
+    <div class="flex flex-col gap-1/4">
+      <span id="theme-label" class="text-1/2 color-on-surface-variant">سمة الموقع</span>
+      <sf-segmented id="site-theme" aria-labelledby="theme-label" name="theme" value="system" items='[{"value":"light","label":"فاتحة"},{"value":"dark","label":"داكنة"},{"value":"system","label":"حسب إعدادات النظام"}]'></sf-segmented>
+    </div>
+    <sf-alert id="save-error" status="error" heading="تعذّر حفظ المظهر" supporting-text="لم يستجب الخادم. ما زال الموقع يعرض الألوان السابقة. اضغط «حفظ» مجددًا." hidden></sf-alert>
+    <div class="flex flex-wrap items-cross-center gap-1/3">
+      <sf-button id="save" text="حفظ"></sf-button>
+      <sf-button id="reset" text="استعادة اللون SIMAI" appearance="ghost" scheme="on-surface"></sf-button>
+    </div>
+    <p id="look-status" class="m-0 text-1/2 color-on-surface-variant" role="status"></p>
+    <sf-switch id="look-fail" label="محاكاة خطأ في الخادم"></sf-switch>
+  </div>
+  <div class="sample" id="sample" aria-label="معاينة الموقع">
+    <div class="sample-head"><span class="sf-icon" aria-hidden="true">water_pump</span><b>أكوابور</b><span class="m-inline-start-auto">الكتالوج · التوصيل · اتصل بنا</span></div>
+    <div class="sample-cover"><p class="m-0 text-2 weight-medium">مضخات للمنازل والحدائق</p><p class="m-0">نوصّل غدًا ونركّب خلال يوم</p></div>
+    <div class="sample-body">
+      <div class="sample-card"><b>أكوابور-40</b><span>12٬490 ر.س.</span><sf-button size="1/2" text="أضف إلى السلة"></sf-button></div>
+      <div class="sample-card"><b>أكوابور-25</b><span>8٬990 ر.س.</span><sf-button size="1/2" text="أضف إلى السلة"></sf-button></div>
+    </div>
+  </div>
+</div>

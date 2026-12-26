@@ -1,0 +1,4 @@
+/* Raio do fundo e do segmento; a pista recebe o valor mais o seu espaço interno. */
+.segmented-soft-corners {
+  --sf-button-group-radius: 0.75rem;
+}

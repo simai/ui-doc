@@ -1,0 +1,17 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <figure class="m-0 flex flex-col radius-surface border border-success overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-success-container color-on-success-container"><i class="sf-icon" aria-hidden="true">check_circle</i><span><b>올바른 예</b> — 순서가 자유로운 작업은 체크리스트로 표시하고 ‘M개 중 N개 완료’라고 안내합니다.</span></figcaption>
+      <div class="flex flex-1 flex-col gap-1 p-2">
+        <sf-progress-bar value="33" label="시작 체크리스트" value-text="1 / 3 개 작업"></sf-progress-bar>
+        <sf-list data-demo="do" label="시작할 작업"></sf-list>
+      </div>
+    </figure>
+    <figure class="m-0 flex flex-col radius-surface border border-error overflow-hidden">
+      <figcaption class="flex items-start gap-1/3 p-x-1 p-y-1/2 text-1/2 bg-error-container color-on-error-container"><i class="sf-icon" aria-hidden="true">cancel</i><span><b>잘못된 예</b> — 순서가 없는 작업을 단계로 표시하면 로고를 등록하기 전에는 도메인을 연결할 수 없는 것처럼 보입니다.</span></figcaption>
+      <div class="flex flex-1 flex-col p-2">
+        <sf-steps current="2" aria-label="시작 체크리스트" items='[{"label":"화면 디자인"},{"label":"로고"},{"label":"도메인"}]'></sf-steps>
+      </div>
+    </figure>
+  </div>
+</div>

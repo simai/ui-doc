@@ -1,0 +1,11 @@
+<div class="flex flex-col items-cross-center gap-2">
+  <sf-settings look="rows" label="設定">
+    <script type="application/json" data-sf-settings>
+      {"items": [
+        {"id": "theme", "type": "choice", "text": "テーマ", "icon": "contrast", "value": "light", "options": [{"id": "system", "text": "システム設定に合わせる", "icon": "computer", "disabled": true}, {"id": "light", "text": "ライト", "icon": "light_mode"}, {"id": "dark", "text": "ダーク", "icon": "dark_mode"}]},
+        {"id": "sync", "type": "switch", "text": "同期化", "icon": "sync", "caption": "ログイン後には利用可能になります", "value": false, "disabled": true},
+        {"id": "sound", "type": "switch", "text": "音", "icon": "volume_up", "value": true}
+      ]}
+    </script>
+  </sf-settings>
+</div>

@@ -1,0 +1,43 @@
+<div class="query-container" data-sf-density="compact">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="첫 번째 단계, 충전">
+        <h4 class="m-0 text-1 weight-medium">시작 체크리스트</h4>
+        <sf-progress-bar value="0" label="시작 체크리스트"></sf-progress-bar>
+        <sf-list data-state="loading" label="시작할 작업" loading></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">배송: 배송, 배송 빈</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="첫 걸음, 시작">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">시작 체크리스트</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">0 / 3</span></div>
+        <sf-progress-bar value="0" label="시작 체크리스트" value-text="0 / 3 개 작업"></sf-progress-bar>
+        <sf-list data-state="none" label="시작할 작업"></sf-list>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">시작하기: 0 / 3, 빈 끈</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <section class="sf-card flex flex-col gap-1" aria-label="첫 걸음, 준비가 되었습니다.">
+        <div class="flex content-main-between items-cross-baseline gap-1"><h4 class="m-0 text-1 weight-medium">시작 체크리스트</h4><span class="text-1/2 color-on-surface-variant" aria-hidden="true">3 / 3</span></div>
+        <p class="m-0 text-1/2 color-on-surface-variant">모든 것이 준비되어 있습니다 - 웹사이트가 작동합니다..</p>
+        <sf-progress-bar value="100" status="success" label="시작 체크리스트" value-text="3 / 3 개 작업"></sf-progress-bar>
+        <div class="flex content-main-end"><sf-button appearance="ghost" scheme="on-surface" text="목록 숨기기"></sf-button></div>
+      </section>
+      <span class="text-1/2 color-on-surface-variant">모두 완료: 완료 문구와 ‘숨기기’를 표시하고 다음 로그인부터 목록을 숨깁니다</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="first-use" size="1/2" heading-level="4" icon="language" heading="도메인은 아직 연결되지 않았습니다." text="내 도메인을 연결하면 해당 주소로 사이트를 열 수 있습니다.">
+        <sf-button slot="actions" icon-start="add" text="도메인 연결"></sf-button>
+      </sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">작업이 빈 섹션으로 이어지면 첫 사용 안내와 행동 하나를 제시합니다</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading-level="4" heading="작업 목록이 충전되지 않았습니다." text="페이지를 업데이트하거나 "다시"를 누릅니다.»."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">오류: 목록이 다운로드되지 않았습니다, "다시 반복’</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="offline" size="1/2" heading-level="4" text="완료 표시는 유지됩니다. 연결되면 목록이 자동으로 갱신됩니다."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">링크 없음 : 표지판이 손실되지 않습니다, 자신을 반복</span>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,12 @@
+<div class="flex flex-col gap-2">
+  <div class="flex flex-wrap gap-2">
+    <sf-button id="accordion-open-price" text="Open Pricing" appearance="outline"></sf-button>
+    <sf-button id="accordion-toggle-stock" text="Toggle Inventory" appearance="outline"></sf-button>
+  </div>
+  <sf-accordion id="accordion-from-code" items='[
+    {"id":"main","title":"Basics","content":"Name, description, and catalog section.","open":true},
+    {"id":"price","title":"Pricing","content":"Base price, discount, and currency."},
+    {"id":"stock","title":"Inventory","content":"Stock, reservations, and storage location."}
+  ]'></sf-accordion>
+  <p class="m-0 text-1/2 color-on-surface-variant" id="accordion-from-code-state" role="status">Section URL: #main</p>
+</div>

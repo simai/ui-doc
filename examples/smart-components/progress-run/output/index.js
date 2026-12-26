@@ -1,6 +1,5 @@
-// chunk() appends to the output; the pane follows the newest line only while
-// the reader is at its end. Download is a request a page may cancel to serve
-// its own file; the toggle tells when the pane opens or closes.
+// chunk() добавляет строку. Панель прокручивается, только если читатель в конце вывода.
+// Страница может перехватить скачивание и отдать собственный файл.
 const initialize = async () => {
   await customElements.whenDefined('sf-progress-run');
   if (document.body.dataset.exampleReady === 'true') return;
@@ -14,7 +13,7 @@ const initialize = async () => {
   let count = 0;
   const timer = setInterval(() => {
     count += 1;
-    run.chunk({text: `packed ${count * 40} files\n`});
+    run.chunk({text: `Упаковано файлов: ${count * 40}\n`});
     if (count === 30) clearInterval(timer);
   }, 600);
 };

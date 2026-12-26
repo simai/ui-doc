@@ -1,0 +1,25 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-3">
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-skeleton kind="text" count="4" width="12rem"></sf-skeleton>
+      <sf-list-timeline loading label="Historie"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Lädt: Platzhalter für Etappen und Historie.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="error" size="1/2" heading="Bestellung konnte nicht geladen werden" text="Prüfen Sie die Verbindung und versuchen Sie es erneut."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Ladefehler</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-empty" label="Historie" empty-text="Noch keine Ereignisse"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Leer: Es gibt noch keine Ereignisse.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-list-timeline id="history-many" now="2026-11-14T15:00:00+03:00" collapse="3" has-more label="Historie"></sf-list-timeline>
+      <span class="text-1/2 color-on-surface-variant">Viele Änderungen: Serien bleiben eingeklappt. Weitere Ereignisse lassen sich nachladen.</span>
+    </div>
+    <div class="flex flex-col gap-1/2 min-w-0">
+      <sf-empty-state kind="no-access" size="1/2" heading="Die Bestellung gehört zu einer anderen Telefonnummer" text="Melden Sie sich mit der Telefonnummer an, die Sie für die Bestellung verwendet haben."></sf-empty-state>
+      <span class="text-1/2 color-on-surface-variant">Kein Zugriff</span>
+    </div>
+  </div>
+</div>

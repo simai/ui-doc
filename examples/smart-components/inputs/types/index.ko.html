@@ -1,0 +1,28 @@
+<div class="query-container">
+  <div class="grid grid-col-1 cq-md:grid-col-2 gap-4">
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="email" autocomplete="email" label="이메일" placeholder="name@example.com" hint="영수증을 보내겠습니다."></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">email</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="password" autocomplete="current-password" label="비밀번호" minlength="8" hint="더 길게 8 자"></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">password</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="tel" inputmode="tel" autocomplete="tel" label="전화" placeholder="+7 900 000-00-00" hint="배달 담당자와 연락하기 위해"></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">tel</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="url" inputmode="url" label="사이트" placeholder="https://example.com" hint="목적지를 완전히 포함한 https://"></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">url</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="search" icon-start="search" label="검색" placeholder="문서 제목" hint="제목과 저자에 대해"></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">search</span>
+    </div>
+    <div class="flex flex-col gap-2">
+      <sf-input input-type="number" inputmode="decimal" label="포장물의 무게" text-end="kg" min="0.1" max="30" step="0.1" value="2.5" hint="(번역 없음) 0,1 까지 30 kg"></sf-input>
+      <span class="text-1/2 color-on-surface-variant text-nowrap self-center">number</span>
+    </div>
+  </div>
+</div>

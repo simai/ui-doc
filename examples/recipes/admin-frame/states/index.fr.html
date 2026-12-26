@@ -1,0 +1,38 @@
+<div class="grid grid-col-1 cq-lg:grid-col-2 gap-2 query-container" data-sf-density="compact">
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Rubriques" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content"><sf-skeleton size="1/2" width="20%"></sf-skeleton><sf-skeleton size="3" width="40%"></sf-skeleton><sf-list label="Pages" size="1/2" loading></sf-list></div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Premier affichage : le menu est fourni par le serveur, seul le contenu utilise un squelette</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Rubriques" appearance="navigation" current="orders"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Commandes"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Boutique","href":"#shop"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="no-data" size="1/2" icon="shopping_bag" heading="Aucune commande pour le moment" text="La première commande passée par un client apparaîtra ici."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Rubrique vide : le cadre reste en place et le contenu propose la première action</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="short" label="Rubriques" appearance="navigation" current="pages"></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Pages"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Site","href":"#site"}]'></sf-breadcrumbs></sf-header-page>
+        <sf-empty-state kind="error" size="1/2" heading="Impossible de charger les pages" text="Le serveur n’a pas répondu. Les autres rubriques restent accessibles."></sf-empty-state>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Erreur : le menu reste utilisable, seule la zone de contenu affiche l’erreur</figcaption>
+  </figure>
+  <figure class="m-0 flex flex-col gap-1/2">
+    <div class="frame">
+      <div class="frame-side"><sf-menu data-menu="admin" label="Rubriques" appearance="navigation" current="filters" search></sf-menu></div>
+      <div class="frame-content">
+        <sf-header-page heading="Filtres à eau" count="36"><sf-breadcrumbs slot="path" current="none" items='[{"label":"Catalogue","href":"#c"},{"label":"Équipement pour la maison et le jardin","href":"#c1"},{"label":"Alimentation en eau","href":"#c2"},{"label":"Traitement de l’eau","href":"#c3"},{"label":"Filtres sous évier et filtres sur conduite","href":"#c4"}]'></sf-breadcrumbs></sf-header-page>
+      </div>
+    </div>
+    <figcaption class="text-1/2 color-on-surface-variant">Nombreuses rubriques : recherche au-dessus de la colonne ; les étapes intermédiaires d’un long fil d’Ariane sont regroupées sous «…»</figcaption>
+  </figure>
+</div>
